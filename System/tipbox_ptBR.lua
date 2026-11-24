@@ -1452,6 +1452,28 @@ tbl_string = {
 			}
 		}
 	},
+	[4100] = {
+		Title = "Missões",
+		Page = {
+			[1] = {
+				[1] = "Durante suas aventuras, você pode receber e cumprir pedidos ou missões de diversos personagens que encontrar pelo caminho. Também é possível realizar missões de mudança de classe e avançar para uma classe superior.",
+				[2] = "",
+				[3] = "<TIPBOX>>Episódios<INFO>4101</INFO></TIPBOX>",
+				[4] = "<TIPBOX>>Personagem: Classe<INFO>9031</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Ilusão<INFO>9085</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Missões de Guia<INFO>4175</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Missões por Nível<INFO>4115</INFO></TIPBOX>",
+				[8] = "<TIPBOX>>Missões por Região<INFO>4141</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Missões de Subjugação<INFO>4193</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Missões de Localização<INFO>4165</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>Masmorras Memoriais<INFO>7083</INFO></TIPBOX>",
+				[12] = "<TIPBOX>>Eventos Mensais<INFO>8353</INFO></TIPBOX>",
+				[13] = "<TIPBOX>>Coleção de Experiências Fantásticas VR-Books<INFO>4299</INFO></TIPBOX>",
+				[14] = "",
+				[15] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[4101] = {
 		Title = "Episódios",
 		Page = {
@@ -1514,11 +1536,11 @@ tbl_string = {
 			[1] = {
 				[1] = "Enquanto procuram por um laboratório secreto em Schwarzwald, a Rebelião e as Asas Secretas descobrem novas instalações de pesquisa ocultas. Chegou a hora de descobrir a verdade escondida junto com a Rebelião.",
 				[2] = "",
-				[3] = "<TIPBOX>»EP. 17.1 Ilusão<INFO>7055</INFO></TIPBOX>",
+				[3] = "<TIPBOX>»EP. 17.1 Ilusión<INFO>7055</INFO></TIPBOX>",
 				[4] = "<TIPBOX>»Episódio 17.2 Legado do Sábio<INFO>7068</INFO></TIPBOX>",
 				[5] = "",
-				[6] = "<TIPBOX>»Ep17.1 Séries Ilusão e OS<INFO>4110</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Ep17.2 Série Automática<INFO>4111</INFO></TIPBOX>",
+				[6] = "<TIPBOX>»Ep17.1 Séries Ilusión e OS<INFO>4110</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Ep17.2 Série Automatron<INFO>4111</INFO></TIPBOX>",
 				[8] = "<TIPBOX>»Ep17.1 Série Grace<INFO>4114</INFO></TIPBOX>",
 				[9] = "",
 				[10] = "As áreas relacionadas ao Episódio 17 podem ser acessadas facilmente através do Mago da Corte Nillem, que está visitando o 'Gato na Bala' de Einbroch.",
@@ -3802,6 +3824,173 @@ tbl_string = {
 			}
 		}
 	},
+	[4299] = {
+		Title = "Coleção de Experiências Fantásticas VR-Books#Livro de Ilusões",
+		Page = {
+			[1] = {
+				[1] = "Livro de Ilusões é um novo conceito de livro de histórias que permite interagir com os personagens dentro do livro e vivenciar a história em um espaço virtual. Você pode experimentá-lo na Biblioteca Leste de Prontera! Leia Livro de Ilusões e reúna os pertences dos personagens como recompensa! Um Minimi especial só seu está esperando por você.",
+				[2] = "",
+				[3] = "^663399§ Lista de Livros de Livro de Ilusões^000000",
+				[4] = "<TIPBOX>>A Jovem Nobre de Berço de Ouro Quer Viver em Paz.<INFO>4300</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Registro de Fuga de um Cientista<INFO>4301</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Elena Bolkova, a Grande Chama<INFO>4302</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Como Cultivar Plantas Ornamentais com Facilidade (Prática)<INFO>4303</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "^663399§ Itens Especiais^000000",
+				[10] = "<TIPBOX>>Ver Itens de Troca Gerais de Livro de Ilusões<INFO>4304</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>Ver Minimis de Livro de Ilusões<INFO>4305</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[14] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4300] = {
+		Title = "VR001 A Jovem Nobre de Berço de Ouro Quer Viver em Paz.#환총환상총서",
+		Page = {
+			[1] = {
+				[1] = "Chegou a Livro de Ilusões, a obra que está dando o que falar no gênero de fantasia romântica!",
+				[2] = "Uma colaboração caótica entre uma jovem duquesa que quer viver em paz e um ambiente que não ajuda em nada!",
+				[3] = "^4d4dff#Corte #FocoEmIncidentes #Mistério^000000",
+				[4] = "",
+				[5] = "^663399§Localização do Livro^000000",
+				[6] = ">Biblioteca Leste de Prontera",
+				[7] = "<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,54,60,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "^663399§Nível necessário para experimentar: 100 Lv^000000",
+				[10] = "^663399§Tipo de progresso: MD^000000",
+				[11] = "",
+				[12] = "Escrito por Spica Nerius",
+				[13] = "Produção e publicação: VR-Books",
+				[14] = "",
+				[15] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[16] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4301] = {
+		Title = "VR002 Registro de Fuga de um Cientista#환총환상총서",
+		Page = {
+			[1] = {
+				[1] = "Esta obra é uma reconstrução revisada pelos Rebeldes a partir dos registros de áudio de um cientista que fugiu durante a descoberta de um laboratório ilegal. Uma oportunidade de vislumbrar um pouco a mente de um criminoso especial de classe 1.",
+				[2] = "^4d4dff#Diário #Sobrevivência^000000",
+				[3] = "",
+				[4] = "^663399§Localização do Livro^000000",
+				[5] = ">Biblioteca Leste de Prontera",
+				[6] = "<NAVI>[Livro de Ilusões-002]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "^663399§Nível necessário para experimentar: 100 Lv^000000",
+				[9] = "^663399§Tipo de progresso: Campo^000000",
+				[10] = "",
+				[11] = "Registros de Eisen Werner, edição dos Rebeldes",
+				[12] = "Produção e publicação: VR-Books",
+				[13] = "",
+				[14] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[15] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4302] = {
+		Title = "VR003 Elena Bolkova, a Grande Chama#환총환상총서",
+		Page = {
+			[1] = {
+				[1] = "O espírito da Rebelião! O punho da Rebelião!",
+				[2] = "A capitã da USU, elogiada em uníssono pelos membros da Rebelião!",
+				[3] = "As cortinas se abrem para a grande heroína Elena Bolkova.",
+				[4] = "^4d4dff#Louvor #Biografia #Testemunho^000000",
+				[5] = "",
+				[6] = "^663399§Localização do Livro^000000",
+				[7] = ">Biblioteca Leste de Prontera",
+				[8] = "<NAVI>[Livro de Ilusões-003]<INFO>prt_elib,54,52,0,101,0</INFO></NAVI>",
+				[9] = "",
+				[10] = "^663399§Nível necessário para experimentar: 100 Lv^000000",
+				[11] = "^663399§Tipo de progresso: MD^000000",
+				[12] = "",
+				[13] = "Coautoria de Jana Lebedev e Ilya Lebedev",
+				[14] = "Produção e publicação:VR-Books",
+				[15] = "",
+				[16] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[17] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4303] = {
+		Title = "VR004 Como Cultivar Plantas Ornamentais com Facilidade (Prática)#환총환상총서",
+		Page = {
+			[1] = {
+				[1] = "O guia definitivo de plant décor! O primeiro passo para cultivar plantas ornamentais!",
+				[2] = "Com Debris ao seu lado, você não vai mais ser alguém que mata qualquer planta que toca.",
+				[3] = "Experimente e aprenda com antecedência para ter uma bela vida com suas plantas!!!",
+				[4] = "^4d4dff#Prático #Acadêmico #Registro^000000",
+				[5] = "",
+				[6] = "^663399§Localização do Livro^000000",
+				[7] = ">Biblioteca Leste de Prontera",
+				[8] = "<NAVI>[Livro de Ilusões-004]<INFO>prt_elib,59,52,0,101,0</INFO></NAVI>",
+				[9] = "",
+				[10] = "^663399§Nível necessário para experimentar: 100 Lv^000000",
+				[11] = "^663399§Tipo de progresso: MD^000000",
+				[12] = "",
+				[13] = "Escrito por Debris",
+				[14] = "Produção e publicação:VR-Books",
+				[15] = "",
+				[16] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[17] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4304] = {
+		Title = "Lista de Trocas Gerais de Livro de Ilusões#환총VR보상",
+		Page = {
+			[1] = {
+				[1] = "Com Cartão Comemorativo de Leitura Completa do Livro de Ilusões, você pode comprar itens úteis para suas aventuras.",
+				[2] = "",
+				[3] = "^663399§Local de Troca^000000",
+				[4] = "><NAVI>[Trocador de Cartões Comemorativos de Leitura Completa]<INFO>prt_elib,22,46,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Lista de Trocas Gerais^000000",
+				[7] = "<ITEM>[Poção de Crescimento da Ilusão]<INFO>101404</INFO></ITEM>",
+				[8] = "<ITEM>[Poção de Crescimento de Classe da Ilusão]<INFO>101406</INFO></ITEM>",
+				[9] = "<ITEM>[Asa de Borboleta Amarela Não Comercializável]<INFO>12507</INFO></ITEM>",
+				[10] = "<ITEM>[Asa de Borboleta Verde Não Comercializável]<INFO>12508</INFO></ITEM>",
+				[11] = "<ITEM>[Asa de Borboleta Vermelha Não Comercializável]<INFO>12509</INFO></ITEM>",
+				[12] = "<ITEM>[Asa de Borboleta Azul Não Comercializável]<INFO>12510</INFO></ITEM>",
+				[13] = "<ITEM>[Pergaminho de Teletransporte (Comodidade)]<INFO>101407</INFO></ITEM>",
+				[14] = "<ITEM>[Pergaminho de Teletransporte (Área Perigosa)]<INFO>101408</INFO></ITEM>",
+				[15] = "<ITEM>[Caixa de Pergaminhos de Ganância de Livro de Ilusões]<INFO>200206</INFO></ITEM>",
+				[16] = "",
+				[17] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[18] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4305] = {
+		Title = "Minimi de Livro de Ilusões#환총VR보상",
+		Page = {
+			[1] = {
+				[1] = "Reúna Cartão Comemorativo de Leitura Completa do Livro de Ilusões, Marcador do Livro de Ilusões e os pertences dos personagens para trocá-los por Minimis, bonecos automáticos dos personagens.",
+				[2] = "",
+				[3] = "^663399§Local de Troca^000000",
+				[4] = "><NAVI>[Trocador de Lembranças Especiais]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Lista de Minimis^000000",
+				[7] = "<ITEM>[Visual Minimi de Agnes]<INFO>410145</INFO></ITEM>",
+				[8] = "<TIPBOX>>A Jovem Nobre de Berço de Ouro Quer Viver em Paz.<INFO>4300</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "<ITEM>[Visual Minimi de Debris]<INFO>410146</INFO></ITEM>",
+				[11] = "<TIPBOX>>Como Cultivar Plantas Ornamentais com Facilidade (Prática)<INFO>4303</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<ITEM>[Visual Minimi de Elena Bolkova]<INFO>410147</INFO></ITEM>",
+				[14] = "<TIPBOX>>Elena Bolkova, a Grande Chama<INFO>4302</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "<ITEM>[Visual Minimi de Eisen Werner]<INFO>410149</INFO></ITEM>",
+				[17] = "<ITEM>[Visual Minimi da IA Borboleta]<INFO>400280</INFO></ITEM>",
+				[18] = "<TIPBOX>>Registro de Fuga de um Cientista<INFO>4301</INFO></TIPBOX>",
+				[19] = "",
+				[20] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[21] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[4365] = {
 		Title = "Ep19 Armas do Glaciar Sombrio",
 		Page = {
@@ -3848,7 +4037,7 @@ tbl_string = {
 		}
 	},
 	[5001] = {
-		Title = "MD Arena Noturna de Geffen(210)#ArenaNoturnadeGeffenTorneioRastrodoHeróiMagia",
+		Title = "Instância: Arena Noturna (210)#ArenaNoturnadeGeffenTorneioRastrodoHeróiMagia",
 		Page = {
 			[1] = {
 				[1] = "Há informações de que existe um local onde os lutadores que se destacavam no Torneio Mágico deixam suas máscaras de lado e travam brigas generalizadas. Talvez seja possível obter informações adequadas perguntando ao <NAVI>[Homem Carrancudo]<INFO>geffen_in,78,62,0,101,0</INFO></NAVI>.",
@@ -5117,6 +5306,77 @@ tbl_string = {
 			}
 		}
 	},
+	[7101] = {
+		Title = "MD Aos Pés do Rei (130)#Charleston#Aprimoramento#Suplemento#Bate-Estacas",
+		Page = {
+			[1] = {
+				[1] = "O Dr. Magnatum correu para a antiga cidade de Verus ao saber da descoberta de uma fenda dimensional, mas ficou desapontado com as cartas encontradas nas escavações. Ele pede que você entre na fenda dimensional e traga algumas cartas úteis.",
+				[2] = "",
+				[3] = "§ Detalhes da Masmorra",
+				[4] = "> Disponível diariamente (reinicia às 04:00 do dia seguinte)",
+				[5] = "> Limite de tempo: 60 minutos",
+				[6] = "> Nível Base 130 ou superior",
+				[7] = "",
+				[8] = "<NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>"
+			},
+			[2] = {
+				[1] = "§ Espólios da Masmorra",
+				[2] = "<ITEM>[Carta Dourada]<INFO>25627</INFO></ITEM>",
+				[3] = "<ITEM>[Componente de Charleston]<INFO>6752</INFO></ITEM>",
+				[4] = "",
+				[5] = "§ <NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>",
+				[6] = "> Troque <ITEM>[Cartas Douradas]<INFO>25627</INFO></ITEM> por <ITEM>[Tanques de Combustível Velhos]<INFO>6962</INFO></ITEM>",
+				[7] = "> Troque Tanques de Combustível Velhos por equipamentos com <NAVI>[PLUTO_09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>, ou use-os para aprimorar equipamentos com <NAVI>[MARS_01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "§ <NAVI>[Sue Winterguard]<INFO>verus04,75,114,0,101,0</INFO></NAVI>",
+				[10] = "> Traga <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> e equipamentos sem slots para adicionar um slot",
+				[11] = "> <ITEM>[Suplemento de FOR [1]]<INFO>15343</INFO></ITEM>",
+				[12] = "<ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM>",
+				[13] = "<ITEM>[Suplemento de FOR +9 (0)]<INFO>15110</INFO></ITEM> necessários",
+				[14] = "> <ITEM>[Peça de Aprimoramento - Armadura [1]]<INFO>15344</INFO></ITEM>",
+				[15] = "<ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM>",
+				[16] = "<ITEM>[Peça de Aprimoramento - Armadura +9 (0)]<INFO>15111</INFO></ITEM> necessários",
+				[17] = "> Suplemento de FOR (0) e Peça de Aprimoramento - Armadura (0) podem ser comprados com <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
+				[18] = "",
+				[19] = "§ <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
+				[20] = "> Troque <ITEM>[Bate-Estacas]<INFO>1549</INFO></ITEM>, <ITEM>[Placas de Ferro Amassadas]<INFO>6751</INFO></ITEM> e <ITEM>[Motores Quebrados]<INFO>6750</INFO></ITEM> obtidos na masmorra por um Bate-Estacas aprimorado",
+				[21] = "> Equipamentos disponíveis (escolha um)",
+				[22] = "<ITEM>[Bate-Estacas S]<INFO>16030</INFO></ITEM>",
+				[23] = "<ITEM>[Bate-Estacas P]<INFO>16031</INFO></ITEM>",
+				[24] = "<ITEM>[Bate-Estacas T]<INFO>16032</INFO></ITEM>",
+				[25] = "",
+				[26] = "§ <NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
+				[27] = "> Troque <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> por equipamentos ou componentes de aprimoramento",
+				[28] = "> Equipamentos disponíveis",
+				[29] = "<ITEM>[Peça de Aprimoramento - Motor]<INFO>20733</INFO></ITEM>",
+				[30] = "<ITEM>[Peça de Aprimoramento - Propulsor]<INFO>22044</INFO></ITEM>",
+				[31] = "<ITEM>[Peça de Aprimoramento - Cano]<INFO>2996</INFO></ITEM>",
+				[32] = "<ITEM>[Suplemento de VIT]<INFO>20732</INFO></ITEM>",
+				[33] = "<ITEM>[Suplemento de AGI]<INFO>22043</INFO></ITEM>",
+				[34] = "<ITEM>[Suplemento de DES]<INFO>2995</INFO></ITEM>",
+				[35] = "<ITEM>[Componente de Aprimoramento de Charleston (Físico)]<INFO>23706</INFO></ITEM>",
+				[36] = "<ITEM>[Componente de Aprimoramento]<INFO>23707</INFO></ITEM>",
+				[37] = "<ITEM>[de Charleston (À Distância)]<INFO>23707</INFO></ITEM>",
+				[38] = "",
+				[39] = "§ <NAVI>[Ingrata D]<INFO>verus04,68,115,0,101,0</INFO></NAVI>",
+				[40] = "> Use <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> para aprimorar equipamentos",
+				[41] = "> Equipamentos compatíveis",
+				[42] = "<ITEM>[Peça de Aprimoramento - Motor]<INFO>20733</INFO></ITEM>",
+				[43] = "<ITEM>[Peça de Aprimoramento - Propulsor]<INFO>22044</INFO></ITEM>",
+				[44] = "<ITEM>[Peça de Aprimoramento - Cano]<INFO>2996</INFO></ITEM>",
+				[45] = "<ITEM>[Suplemento de VIT]<INFO>20732</INFO></ITEM>",
+				[46] = "<ITEM>[Suplemento de AGI]<INFO>22043</INFO></ITEM>",
+				[47] = "<ITEM>[Suplemento de DES]<INFO>2995</INFO></ITEM>",
+				[48] = "<ITEM>[Suplemento de FOR (0)]<INFO>15110</INFO></ITEM>",
+				[49] = "<ITEM>[Suplemento de FOR [1]]<INFO>15343</INFO></ITEM>",
+				[50] = "<ITEM>[Peça de Aprimoramento - Armadura (0)]<INFO>15111</INFO></ITEM>",
+				[51] = "<ITEM>[Peça de Aprimoramento - Armadura [1]]<INFO>15344</INFO></ITEM>",
+				[52] = "",
+				[53] = "<TIPBOX>>Página Anterior<INFO>7084</INFO></TIPBOX>",
+				[54] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[7119] = {
 		Title = "MD 17.1 Operação de Reconquista de Regenschirm (110)",
 		Page = {
@@ -5822,6 +6082,48 @@ tbl_string = {
 			}
 		}
 	},
+	[8143] = {
+		Title = "Episode 16.2 Terra Gloria#Missões de Episódio",
+		Page = {
+			[1] = {
+				[1] = "Seguindo o rastro do tesouro real, o grupo parte para Schwarzwald. De quem precisarão obter ajuda por lá?",
+				[2] = "^663399§Nível Base 100 ou superior^000000",
+				[3] = "",
+				[4] = "> Missões Principais",
+				[5] = "<TIPBOX>Q Movimentações Secretas (100)<INFO>8144</INFO></TIPBOX>",
+				[6] = "<TIPBOX>Q Entre a Negociação e a Trapaça (100)<INFO>8145</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q Combate: a Linguagem do Belicista (100)<INFO>8146</INFO></TIPBOX>",
+				[8] = "<TIPBOX>Q Ressentimento Persistente (100)<INFO>8147</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Base Militar Heart Hunter (100)<INFO>8148</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Terra Gloria (100)<INFO>8149</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "> Missões Gerais",
+				[13] = "<TIPBOX>Q O Pedido de Seyren (100)<INFO>8150</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Yana e Ilya (100)<INFO>8151</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "> Missões Repetíveis",
+				[17] = "<TIPBOX>Q Eliminando os Remanescentes (100)<INFO>8152</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q O Pesquisador Escondido (100)<INFO>8153</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Tarefas da Rebelião (100)<INFO>8154</INFO></TIPBOX>",
+				[20] = "<TIPBOX>Q O Rancor da Arma Quebrada (100)<INFO>8155</INFO></TIPBOX>",
+				[21] = "<TIPBOX>Q Arredores da Base Heart Hunter (100)<INFO>8156</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Q O Antigo Dever de Ericsson (100)<INFO>8157</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Um Lanche para o Ancião (100)<INFO>8158</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Cuide do Gato, Por Favor (100)<INFO>8159</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q Habilidade e Materiais (100)<INFO>8160</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q Talento e Aptidão (100)<INFO>8161</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q O Chá Refinado de Dien (100)<INFO>8162</INFO></TIPBOX>",
+				[28] = "<TIPBOX>Q As Cartas Antigas de Ridsh (100)<INFO>8163</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q O Anel Reluzente de Cotness (100)<INFO>8164</INFO></TIPBOX>",
+				[30] = "",
+				[31] = "<TIPBOX>>Ep16.2 Recompensas por Fichas de Honra de Schwartz<INFO>4109</INFO></TIPBOX>",
+				[32] = "<TIPBOX>>Ep16.2 Série Imperial<INFO>4113</INFO></TIPBOX>",
+				[33] = "",
+				[34] = "<TIPBOX>>Ver Episódio 16<INFO>4105</INFO></TIPBOX>",
+				[35] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[9031] = {
 		Title = "Personagem: Classes",
 		Page = {
@@ -5982,6 +6284,315 @@ tbl_string = {
 			}
 		}
 	},
+	[9086] = {
+		Title = "Ilusão da Lua",
+		Page = {
+			[1] = {
+				[1] = "Parece que algo deu errado durante um ritual de purificação realizado regularmente em Payon.",
+				[2] = "Os anciãos procuram um aventureiro para resolver o problema. Envolvido nesses acontecimentos, você deverá investigar o pesadelo da Flor do Luar na vila abandonada... ou em algum lugar que apenas se parece com ela.",
+				[3] = "",
+				[4] = "^663399» Nível 100 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Ancião de Payon Sanyul]<INFO>payon,164,229,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão da Luz da Lua: Caça de 100 Monstros (100)<INFO>9127</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "<TIPBOX>Detenha o Arquimago! (100)<INFO>9094</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Sem Piedade para as Ilusões (100)<INFO>9095</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Em Honra aos Antepassados (100)<INFO>9096</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão da Luz da Lua para trocar certos equipamentos por versões mais poderosas.",
+				[17] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[18] = "^663399» Local de Troca^000000",
+				[19] = "» <NAVI>[Joalheiro]<INFO>pay_d03_i,160,45,0,101,0</INFO></NAVI>",
+				[20] = "",
+				[21] = "Ø <ITEM>[Cajado do Maestro Ilusional [2]]<INFO>26109</INFO></ITEM>",
+				[22] = "+9 <ITEM>[Cajado do Maestro]<INFO>1648</INFO></ITEM>, 30x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pedaço de Sonho]<INFO>25256</INFO></ITEM>",
+				[23] = "Ø <ITEM>[Maça Longa Ilusional [2]]<INFO>16063</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Maça Longa]<INFO>1525</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Pedaço de Sonho]<INFO>25256</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Walgwanggum Ilusional [1]]<INFO>28725</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Walgwanggum]<INFO>1234</INFO></ITEM>, 60x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pedaço de Sonho]<INFO>25256</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Lança Espectral Ilusional [1]]<INFO>26007</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Lança Espectral]<INFO>1477</INFO></ITEM>, 20x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pedaço de Sonho]<INFO>25256</INFO></ITEM>",
+				[29] = "Ø <ITEM>[Chapéu de Enfermagem Ilusional [1]]<INFO>19209</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Chapéu de Enfermeira]<INFO>2277</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Mensagem Sangrenta]<INFO>25257</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Maçã Ilusional [1]]<INFO>19210</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Maçã de Guilherme Tell]<INFO>2285</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Flecha Quebrada]<INFO>25258</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Sobrepeliz Ilusional [1]]<INFO>20838</INFO></ITEM>",
+				[34] = "+9 <ITEM>[Sobrepeliz [1]]<INFO>2504</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Bolinho de Lua]<INFO>23228</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Sapato Ilusional [1]]<INFO>22133</INFO></ITEM>",
+				[36] = "+9 <ITEM>[Sapatos [1]]<INFO>2404</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Bolinho de Lua]<INFO>23228</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Robe Puente Ilusional [1]]<INFO>15195</INFO></ITEM>",
+				[38] = "+9 <ITEM>[Robe Puente [1]]<INFO>15012</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pedaço de Sonho]<INFO>25256</INFO></ITEM>",
+				[39] = "",
+				[40] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[41] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9087] = {
+		Title = "Ilusão do Vampiro",
+		Page = {
+			[1] = {
+				[1] = "Um sacerdote e um mago estão discutindo em um canto do calabouço subterrâneo de Geffen.",
+				[2] = "Sacerdotes e magos se reuniram para dar descanso aos mortos, mas um caderno encontrado durante o trabalho parece ter o poder de levar às memórias de seu dono: outra dimensão...",
+				[3] = "",
+				[4] = "^663399» Nível 130 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Grimm]<INFO>gef_dun01,132,223,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão do Vampiro: Caça de 100 Monstros (130)<INFO>9128</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "<TIPBOX>Curiosidade é Instinto (130)<INFO>9097</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Todos os Mortos Voltam à Terra (130)<INFO>9098</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Bons Sonhos (130)<INFO>9099</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Sangue Falso Inquietante (130)<INFO>9100</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Uma Questão de Sensação (130)<INFO>9101</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Estudo Dedicado (130)<INFO>9102</INFO></TIPBOX>",
+				[18] = "",
+				[19] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão do Vampiro para trocar certos equipamentos por versões mais poderosas.",
+				[20] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[21] = "^663399» Local de Troca^000000",
+				[22] = "» <NAVI>[Grande Mercador]<INFO>gef_dun01,139,228,0,101,0</INFO></NAVI>",
+				[23] = "Ø <ITEM>[Infiltrador Ilusional [2]]<INFO>28022</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Infiltrador [1]]<INFO>1266</INFO></ITEM>, 80x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Papel Rasgado]<INFO>25261</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Osso Afiado Ilusional [2]]<INFO>28023</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Osso Afiado de Carniçal]<INFO>1260</INFO></ITEM>, 10x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Coágulo de Pesadelo]<INFO>25264</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Esfíngico Ilusional [2]]<INFO>2039</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Cajado Esfíngico]<INFO>1473</INFO></ITEM>, 40x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pentáculo Suspeito]<INFO>25267</INFO></ITEM>",
+				[29] = "Ø <ITEM>[Balista Ilusional [2]]<INFO>18149</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Balista [1]]<INFO>1727</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Esporo Brilhante]<INFO>25265</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Apocalipse Ilusional [2]]<INFO>28612</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Livro do Apocalipse]<INFO>1557</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 10x <ITEM>[Trevo Murcho]<INFO>25262</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Capa do Marquês Ilusional [1]]<INFO>20840</INFO></ITEM>",
+				[34] = "+9 <ITEM>[Capa do Marquês [1]]<INFO>2525</INFO></ITEM>, 30x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Cabelo de Morcego]<INFO>25263</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Anel de Caveira Ilusional [1]]<INFO>28508</INFO></ITEM>",
+				[36] = "<ITEM>[Anel de Caveira [1]]<INFO>2715</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 400x <ITEM>[Folha Seca de Yggdrasil]<INFO>25266</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Anel Ilusional [1]]<INFO>28509</INFO></ITEM>",
+				[38] = "<ITEM>[Anel [1]]<INFO>2621</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 400x <ITEM>[Pentáculo Suspeito]<INFO>25267</INFO></ITEM>",
+				[39] = "",
+				[40] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[41] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9088] = {
+		Title = "Ilusão do Gelo",
+		Page = {
+			[1] = {
+				[1] = "Uma fenda misteriosa surgiu de repente no segundo andar da Caverna de Gelo, perto de Rachel.",
+				[2] = "O que será que causou essa fenda? Dizem que algumas pessoas já entraram para investigar...",
+				[3] = "",
+				[4] = "^663399» Nível 120 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Jace]<INFO>ice_d03_i,155,43,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão do Gélido: Caça de 100 Monstros (120)<INFO>9129</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "Ø Esta missão pode ser repetida diariamente.",
+				[13] = "Os pedidos de caça do NPC podem variar um pouco.",
+				[14] = "",
+				[15] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão do Gélido para trocar certos equipamentos por versões mais poderosas.",
+				[16] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[17] = "^663399» Local de Troca^000000",
+				[18] = "» <NAVI>[Pesquisador de Pedras Ilusionais]<INFO>ice_dun02,153,18,0,101,0</INFO></NAVI>",
+				[19] = "Ø <ITEM>[Sancti Ilusional [1]]<INFO>28922</INFO></ITEM>",
+				[20] = "+9 <ITEM>[Spiritus Sancti [1]]<INFO>2128</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 300x <ITEM>[Gema Congelada]<INFO>25298</INFO></ITEM>",
+				[21] = "Ø <ITEM>[Sobrevivente Ilusional [1]]<INFO>20847</INFO></ITEM>",
+				[22] = "+9 <ITEM>[Capa do Sobrevivente]<INFO>2509</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Pedra Congelada]<INFO>25297</INFO></ITEM>",
+				[23] = "Ø <ITEM>[Nevasca Ilusional [2]]<INFO>13337</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Shuriken da Nevasca]<INFO>13314</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Olho de Ktullanux]<INFO>25300</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Combo Ilusional [2]]<INFO>1846</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Luva de Combo [4]]<INFO>1822</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Bola de Neve]<INFO>25299</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Barrete Ilusional [1]]<INFO>19223</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Barrete [1]]<INFO>2227</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Pedra Congelada]<INFO>25297</INFO></ITEM>",
+				[29] = "",
+				[30] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[31] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9089] = {
+		Title = "Ilusão da Tartaruga",
+		Page = {
+			[1] = {
+				[1] = "Um cavaleiro em Alberta pede ajuda. Seu amigo arqueólogo desapareceu de repente enquanto examinava um fragmento de carapaça de tartaruga encontrado por acaso.",
+				[2] = "Ele procurou o amigo em todos os lugares possíveis, sem sucesso. O único fragmento de carapaça restante é sua última pista...",
+				[3] = "",
+				[4] = "^663399» Nível 150 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Cavaleiro Aylvar]<INFO>alberta,211,28,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão de Gu Yanggong: Caça de 100 Monstros (150)<INFO>9130</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "<TIPBOX>Memórias que Não Devem Ser Esquecidas (150)<INFO>9103</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Desejos Vazios (150)<INFO>9104</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Fome sem Fim (150)<INFO>9105</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão de Gu Yanggong para trocar certos equipamentos por versões mais poderosas.",
+				[17] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[18] = "^663399» Local de Troca^000000",
+				[19] = "» <NAVI>[Pesquisador de Equipamentos]<INFO>alberta,226,28,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Espada Ilusional [2]]<INFO>13469</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Espada Imaterial]<INFO>1141</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Diário de Bordo]<INFO>25314</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Machado Ilusional [2]]<INFO>1326</INFO></ITEM>",
+				[23] = "+9 <ITEM>[Machado de Combate [1]]<INFO>1306</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Fragmento de Alma]<INFO>25311</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Bardiche Ilusional [2]]<INFO>32005</INFO></ITEM>",
+				[25] = "+9 <ITEM>[Bardiche [1]]<INFO>1417</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Fragmento de Alma]<INFO>25311</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Huuma Ilusional [2]]<INFO>13338</INFO></ITEM>",
+				[27] = "+9 <ITEM>[Shuriken Alado Huuma]<INFO>13300</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Carapaça de Tartaruga]<INFO>25313</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Taco Ilusional [2]]<INFO>16065</INFO></ITEM>",
+				[29] = "+9 <ITEM>[Taco]<INFO>1529</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Carapaça de Tartaruga]<INFO>25313</INFO></ITEM>",
+				[30] = "Ø <ITEM>[Florzinha Ilusional [1]]<INFO>19247</INFO></ITEM>",
+				[31] = "<ITEM>[Florzinha]<INFO>2207</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Bonequinha Velha]<INFO>25312</INFO></ITEM>",
+				[32] = "",
+				[33] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[34] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9090] = {
+		Title = "Ilusão do Ursinho",
+		Page = {
+			[1] = {
+				[1] = "Um jovem adoentado em Einbroch procura seu amigo, que saiu a trabalho e ainda não voltou.",
+				[2] = "Seu amigo tinha ido entregar suprimentos na Mina de Einbech...",
+				[3] = "",
+				[4] = "^663399» Nível 150 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Jovem com Tosse]<INFO>einbroch,149,242,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão do Ursinho: Caça de 100 Monstros (150)<INFO>9131</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "<TIPBOX>Fuja!!!! (150)<INFO>9106</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Um Ser que Não Deveria Existir (150)<INFO>9107</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Que a Luz Devore a Escuridão (150)<INFO>9108</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão do Ursinho para trocar certos equipamentos por versões mais poderosas.",
+				[17] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[18] = "^663399» Local de Troca^000000",
+				[19] = "» <NAVI>[Urso em Busca de Pedras Ilusionais]<INFO>ein_d02_i,177,158,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Certeira Ilusional [2]]<INFO>28745</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Adaga Certeira]<INFO>1242</INFO></ITEM>, 95x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 75x <ITEM>[Ursinho de Goma]<INFO>25616</INFO></ITEM>, 50x <ITEM>[ChonChon de Pelúcia]<INFO>25617</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Leão-de-Chácara Ilusional [2]]<INFO>28244</INFO></ITEM>",
+				[23] = "+9 <ITEM>[Leão-de-Chácara]<INFO>13167</INFO></ITEM>, 95x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 75x <ITEM>[ChonChon de Pelúcia]<INFO>25617</INFO></ITEM>, 150x <ITEM>[Alma de Nazarian]<INFO>25615</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Bastão Ilusional [2]]<INFO>2051</INFO></ITEM>",
+				[25] = "+9 <ITEM>[Bastão do Sobrevivente I [1]]<INFO>1618</INFO></ITEM>, +9 <ITEM>[Bastão do Sobrevivente II [1]]<INFO>1620</INFO></ITEM>, 125x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 15x <ITEM>[Boneca de Argila]<INFO>25619</INFO></ITEM>, 100x <ITEM>[Boneca de Porcelana]<INFO>25618</INFO></ITEM>, 100x <ITEM>[ChonChon de Pelúcia]<INFO>25617</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Bota Ilusional [1]]<INFO>22190</INFO></ITEM>",
+				[27] = "+9 <ITEM>[Botas [1]]<INFO>2406</INFO></ITEM>, 85x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Ursinho de Goma]<INFO>25616</INFO></ITEM>, 50x <ITEM>[Boneca de Porcelana]<INFO>25618</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Faixa Ilusional [1]]<INFO>19344</INFO></ITEM>",
+				[29] = "+9 <ITEM>[Faixa de Caratê]<INFO>5070</INFO></ITEM>, 115x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>, 5x <ITEM>[Boneca de Argila]<INFO>25619</INFO></ITEM>, 50x <ITEM>[ChonChon de Pelúcia]<INFO>25617</INFO></ITEM>, 100x <ITEM>[Alma de Nazarian]<INFO>25615</INFO></ITEM>",
+				[30] = "",
+				[31] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[32] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9091] = {
+		Title = "Ilusão de Luanda",
+		Page = {
+			[1] = {
+				[1] = "Ao passar distraidamente pelo conhecido totem da Caverna de Luanda, uma luz misteriosa faz você olhar para ele novamente...",
+				[2] = "",
+				[3] = "^663399» Nível 160 ou superior^000000",
+				[4] = "",
+				[5] = "<NAVI>[Totem da Caverna de Luanda]<INFO>beach_dun2,245,250,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[8] = "<TIPBOX>Ilusão de Luanda: Caça de 100 Monstros (160)<INFO>9132</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "» Missões diárias disponíveis após concluir a missão principal",
+				[11] = "<TIPBOX>Prova da Derrota dos Megalitos (160)<INFO>9109</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Prova da Derrota dos Wootans (160)<INFO>9110</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Extermínio dos Megalitos (160)<INFO>9111</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Extermínio dos Wootans (160)<INFO>9112</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão de Luanda para trocar certos equipamentos por versões mais poderosas.",
+				[17] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[18] = "^663399» Local de Troca^000000",
+				[19] = "» <NAVI>[Artesão da Vila Binu]<INFO>com_d02_i,234,266,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Tábula Ilusional [2]]<INFO>28626</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Tábula [1]]<INFO>1552</INFO></ITEM>, 100x <ITEM>[Verme Frágil]<INFO>25642</INFO></ITEM>, 50x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Arco de Caça Ilusional [2]]<INFO>18174</INFO></ITEM>",
+				[23] = "+9 1x <ITEM>[Arco de Caça [1]]<INFO>1726</INFO></ITEM>, 50x <ITEM>[Pedregulhos]<INFO>25636</INFO></ITEM>, 50x <ITEM>[Pote de Pedra]<INFO>25640</INFO></ITEM>, 50x <ITEM>[Cabelo de Folhas]<INFO>25637</INFO></ITEM>, 80x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Elmo Goibne Ilusional [1]]<INFO>19366</INFO></ITEM>",
+				[25] = "+9 1x <ITEM>[Elmo de Goibne]<INFO>5128</INFO></ITEM>, 30x <ITEM>[Pedaço de Escudo Wootan]<INFO>25634</INFO></ITEM>, 150x <ITEM>[Símbolo de Wootan]<INFO>25633</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Armadura Goibne Ilusional [1]]<INFO>15348</INFO></ITEM>",
+				[27] = "+9 1x <ITEM>[Armadura de Goibne]<INFO>2354</INFO></ITEM>, 100x <ITEM>[Lama Endurecida]<INFO>25641</INFO></ITEM>, 150x <ITEM>[Símbolo de Megalito]<INFO>25638</INFO></ITEM>, 80x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Greva Goibne Ilusional [1]]<INFO>22192</INFO></ITEM>",
+				[29] = "+9 1x <ITEM>[Grevas de Goibne]<INFO>2419</INFO></ITEM>, 100x <ITEM>[Cabelo de Wootan]<INFO>25635</INFO></ITEM>, 150x <ITEM>[Símbolo de Wootan]<INFO>25633</INFO></ITEM>, 80x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[30] = "Ø <ITEM>[Ombreira Goibne Ilusional [1]]<INFO>20923</INFO></ITEM>",
+				[31] = "+9 1x <ITEM>[Ombreiras de Goibne]<INFO>2520</INFO></ITEM>, 30x <ITEM>[Pedra Eletrizada]<INFO>25639</INFO></ITEM>, 150x <ITEM>[Símbolo de Megalito]<INFO>25638</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[32] = "",
+				[33] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[34] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9092] = {
+		Title = "Ilusão do Labirinto",
+		Page = {
+			[1] = {
+				[1] = "No Labirinto ao norte de Prontera, você encontra Irene em forma de fantasma.",
+				[2] = "Irene pede que você diga ao mestre da guilda para resgatar ela e seus companheiros.",
+				[3] = "",
+				[4] = "^663399» Nível 170 ou superior^000000",
+				[5] = "",
+				[6] = "<NAVI>[Irene]<INFO>prt_maze01,97,26,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Equipe de Pesquisa das Ilusões: Missão de Caça",
+				[9] = "<TIPBOX>Ilusão do Labirinto: Caça de 100 Monstros (170)<INFO>9133</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "» Missões diárias disponíveis após concluir a missão principal",
+				[12] = "<TIPBOX>Vingança de Andrea I (170)<INFO>9113</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Vingança de Andrea II (170)<INFO>9114</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Vingança de Anes I (170)<INFO>9115</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Vingança de Anes II (170)<INFO>9116</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Vingança de Silvano I (170)<INFO>9117</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Vingança de Silvano II (170)<INFO>9118</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Vingança de Cecilia I (170)<INFO>9119</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Vingança de Cecilia II (170)<INFO>9120</INFO></TIPBOX>",
+				[20] = "",
+				[21] = "» Missão semanal disponível após concluir a missão principal",
+				[22] = "<TIPBOX>Purificando Pensamentos Persistentes (170)<INFO>9121</INFO></TIPBOX>",
+				[23] = "",
+				[24] = "",
+				[25] = "Use <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM> e outros itens obtidos em Ilusão do Labirinto para trocar certos equipamentos por versões mais poderosas.",
+				[26] = "O equipamento a ser trocado deve estar refinado em +9 ou mais. Os aprimoramentos, as cartas inseridas e seus efeitos serão perdidos.",
+				[27] = "^663399» Local de Troca^000000",
+				[28] = "» <NAVI>[Esmeralda]<INFO>prt_fild01,141,367,0,101,0</INFO></NAVI>",
+				[29] = "Ø <ITEM>[Faixa Morpheus Ilusional [1]]<INFO>19428</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Capuz de Morpheus]<INFO>5126</INFO></ITEM>, 100x <ITEM>[Tecido Macio]<INFO>25775</INFO></ITEM>, 50x <ITEM>[Tigela de Água]<INFO>25783</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Véu Morpheus Ilusional [1]]<INFO>20948</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Véu de Morpheus]<INFO>2518</INFO></ITEM>, 100x <ITEM>[Geleia Brilhante]<INFO>25778</INFO></ITEM>, 50x <ITEM>[Saco de Remédios]<INFO>25782</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Anel Morpheus Ilusional [1]]<INFO>32238</INFO></ITEM>",
+				[34] = "<ITEM>[Anel de Morpheus]<INFO>2648</INFO></ITEM>, 100x <ITEM>[Casca Roxa]<INFO>25776</INFO></ITEM>, 50x <ITEM>[Pequena Vela Decorativa]<INFO>25781</INFO></ITEM>, 15x <ITEM>[Essência do Demônio]<INFO>25780</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Bracelete Morpheus Ilusional [1]]<INFO>32239</INFO></ITEM>",
+				[36] = "<ITEM>[Bracelete de Morpheus]<INFO>2649</INFO></ITEM>, 100x <ITEM>[Garrafa de Seiva]<INFO>25777</INFO></ITEM>, 50x <ITEM>[Lanterna Fraca]<INFO>25784</INFO></ITEM>, 15x <ITEM>[Essência do Demônio]<INFO>25780</INFO></ITEM>, 100x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Retalhadora Ilusional [2]]<INFO>28254</INFO></ITEM>",
+				[38] = "+9 <ITEM>[Retalhadora [1]]<INFO>13159</INFO></ITEM>, 150x <ITEM>[Barril de Suco]<INFO>25772</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[39] = "Ø <ITEM>[Tae Goo Lyeon Ilusional [2]]<INFO>21050</INFO></ITEM>",
+				[40] = "+9 <ITEM>[Tae Goo Lyeon [2]]<INFO>1181</INFO></ITEM>, 150x <ITEM>[Corda Curta]<INFO>25779</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[41] = "Ø <ITEM>[Brilho Ilusional [2]]<INFO>32301</INFO></ITEM>",
+				[42] = "+9 <ITEM>[Brilho Dourado]<INFO>13106</INFO></ITEM>, 150x <ITEM>[Veneno de Cobra]<INFO>25773</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[43] = "Ø <ITEM>[Bazerald Ilusional [2]]<INFO>28762</INFO></ITEM>",
+				[44] = "+9 <ITEM>[Bazerald]<INFO>1231</INFO></ITEM>, 150x <ITEM>[Alamanda Amarela]<INFO>25774</INFO></ITEM>, 120x <ITEM>[Pedra Ilusional]<INFO>25271</INFO></ITEM>",
+				[45] = "",
+				[46] = "<TIPBOX>§Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[47] = "<TIPBOX>§Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[9093] = {
 		Title = "Ilusão do Mar",
 		Page = {
@@ -6033,6 +6644,477 @@ tbl_string = {
 				[45] = "",
 				[46] = "<TIPBOX>» Lista de missões<INFO>9085</INFO></TIPBOX>",
 				[47] = "<TIPBOX>» Página inicial<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9094] = {
+		Title = "Q Detenha o Arquimago! (100)",
+		Page = {
+			[1] = {
+				[1] = "Dechunha acredita que eliminar a origem do pesadelo pode resolver esse fenômeno.",
+				[2] = "Ele suspeita que um mago estranho que anda por ali seja o responsável pelo pesadelo...",
+				[3] = "O mago e tudo que existe aqui podem ser parte de um sonho. Mesmo assim, enfrente o mago e descubra por que a fronteira entre o sonho e a realidade se desfez.",
+				[4] = "",
+				[5] = "<NAVI>[Acadêmico Dechunha]<INFO>pay_d03_i,149,45,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>>Ilusão do Luar<INFO>9086</INFO></TIPBOX> Concluído",
+				[8] = "^663399§Nível 100 ou superior^000000",
+				[9] = "",
+				[10] = "<TIPBOX>>Página Anterior<INFO>9086</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9095] = {
+		Title = "Q Sem Piedade para as Ilusões (100)",
+		Page = {
+			[1] = {
+				[1] = "Dechunha está sendo atrapalhado por Raposas de Nove Caudas. É possível entender a fúria delas, mas precisamos resolver esta situação.",
+				[2] = "Ajude a impedir que as Raposas de Nove Caudas continuem atrapalhando Dechunha.",
+				[3] = "",
+				[4] = "<NAVI>[Soldado Shin Junghee]<INFO>pay_d03_i,152,45,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Luar<INFO>9086</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 100 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9086</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9096] = {
+		Title = "Q Homenageando os Antepassados (100)",
+		Page = {
+			[1] = {
+				[1] = "É possível sentir o rancor dos soldados que tentaram proteger os moradores no passado.",
+				[2] = "Ajude as almas inquietas desses soldados a descansar em paz.",
+				[3] = "",
+				[4] = "<NAVI>[Soldado Shin Junghee]<INFO>pay_d03_i,152,45,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Luar<INFO>9086</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 100 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9086</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9097] = {
+		Title = "Q Curiosidade é Instinto (130)",
+		Page = {
+			[1] = {
+				[1] = "Mojo tem dificuldades para pesquisar os zumbis do passado devido à interferência de um Sacerdote Sombrio. Ajude-o a derrotar zumbis e reunir os itens solicitados.",
+				[2] = "",
+				[3] = "<NAVI>[Mago Mojo]<INFO>gef_dun01,134,224,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9098] = {
+		Title = "Q Todos os Mortos Voltam à Terra (130)",
+		Page = {
+			[1] = {
+				[1] = "A Irmã Gem pede aos aventureiros que ajudem todos os mortos a voltar à terra e descansar em paz.",
+				[2] = "",
+				[3] = "<NAVI>[Irmã Gem]<INFO>gef_d01_i,113,230,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9099] = {
+		Title = "Q Doces Sonhos (130)",
+		Page = {
+			[1] = {
+				[1] = "Antoine quer estudar as diferenças entre os Pesadelos que existem dentro e fora da Ilusão.",
+				[2] = "",
+				[3] = "<NAVI>[Mago Antoine]<INFO>gef_d01_i,116,228,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9100] = {
+		Title = "Q Sangue Falso Inquietante (130)",
+		Page = {
+			[1] = {
+				[1] = "Reúna os ingredientes para preparar sangue artificial para Bomi, que não pode beber o sangue dos vivos.",
+				[2] = "",
+				[3] = "<NAVI>[Bomi]<INFO>gef_d01_i,81,135,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9101] = {
+		Title = "Q Uma Questão de Sensação (130)",
+		Page = {
+			[1] = {
+				[1] = "King quer viver em paz e pede que você acabe com o tumulto ao redor. Derrote os morcegos e reúna materiais para um manto.",
+				[2] = "",
+				[3] = "<NAVI>[King]<INFO>gef_d01_i,185,97,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9102] = {
+		Title = "Q Estudo Diligente (130)",
+		Page = {
+			[1] = {
+				[1] = "Ajude Jojo, que continua cometendo erros ao escrever, levando materiais luminosos para que ele possa estudar no escuro.",
+				[2] = "",
+				[3] = "<NAVI>[Jojo]<INFO>gef_d01_i,191,96,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Ilusão do Vampiro<INFO>9087</INFO></TIPBOX> Concluído",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9103] = {
+		Title = "Q Memórias que Não Devem Ser Esquecidas (150)",
+		Page = {
+			[1] = {
+				[1] = "No dia seguinte ao fim de tudo, você visitou a garota, mas ela parece não se lembrar de nada.",
+				[2] = "Siga as instruções dela para ajudá-la a recuperar as memórias perdidas.",
+				[3] = "",
+				[4] = "<NAVI>[Girl]<INFO>tur_d03_i,139,186,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Gu Yanggong<INFO>9089</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9104] = {
+		Title = "Q Desejos Vazios (150)",
+		Page = {
+			[1] = {
+				[1] = "Um soldado está frustrado por não conseguir encontrar um tesouro devido aos monstros poderosos de Gu Yanggong.",
+				[2] = "Cace os monstros e recupere o que ele insiste ser um tesouro.",
+				[3] = "",
+				[4] = "<NAVI>[Soldado Sensível]<INFO>tur_d03_i,235,187,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Gu Yanggong<INFO>9089</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9105] = {
+		Title = "Q Fome Sem Fim (150)",
+		Page = {
+			[1] = {
+				[1] = "Uma mulher debilitada diz que está faminta e pede que você cace monstros tartaruga para conseguir carne.",
+				[2] = "Mas toda a carne que se pode obter dos monstros daqui é...",
+				[3] = "",
+				[4] = "<NAVI>[Mulher Debilitada]<INFO>tur_d04_i,97,112,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Gu Yanggong<INFO>9089</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9106] = {
+		Title = "Q Fuja!!!! (150)",
+		Page = {
+			[1] = {
+				[1] = "Steven diz que ficará na Ilusão para resgatar os outros artesãos de bonecos.",
+				[2] = "Ajude-o a permitir que os artesãos escapem.",
+				[3] = "",
+				[4] = "<NAVI>[Steven]<INFO>ein_d02_i,170,193,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão dos Ursinhos<INFO>9090</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9107] = {
+		Title = "Q Uma Existência que Não Deveria Existir (150)",
+		Page = {
+			[1] = {
+				[1] = "Um ursinho de pelúcia está caído num canto da mina abandonada.",
+				[2] = "O ursinho deprimido diz que eles não deveriam existir aqui e pede para voltar às profundezas da terra.",
+				[3] = "",
+				[4] = "<NAVI>[Ursinho Deprimido]<INFO>ein_d02_i,168,206,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão dos Ursinhos<INFO>9090</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9108] = {
+		Title = "Q Que a Luz Devore as Trevas (150)",
+		Page = {
+			[1] = {
+				[1] = "Um ursinho de pelúcia gigante e brilhante bloqueia a saída.",
+				[2] = "Derrote o boneco para que os artesãos possam escapar.",
+				[3] = "",
+				[4] = "<NAVI>[Artesão de Bonecos de Porcelana]<INFO>ein_d02_i,191,192,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão dos Ursinhos<INFO>9090</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 150 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9109] = {
+		Title = "Q Prova de Derrota dos Megalitos (160)",
+		Page = {
+			[1] = {
+				[1] = "O quadro de missões da aldeia contém pedidos publicados pelo chefe.",
+				[2] = "Derrote os Megalitos e leve três Insígnias de Megalito como prova para relatar a Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quadro de Missões]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Luanda<INFO>9091</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 160 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9110] = {
+		Title = "Q Prova de Derrota dos Wootans (160)",
+		Page = {
+			[1] = {
+				[1] = "O quadro de missões da aldeia contém pedidos publicados pelo chefe.",
+				[2] = "Derrote os Wootans e leve três Insígnias de Wootan como prova para relatar a Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quadro de Missões]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Luanda<INFO>9091</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 160 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9111] = {
+		Title = "Q Extermínio dos Megalitos (160)",
+		Page = {
+			[1] = {
+				[1] = "O quadro de missões da aldeia contém pedidos publicados pelo chefe.",
+				[2] = "Derrote cinco de cada: Tri-Joints Antigos, Golens Estalactíticos Antigos e Megalitos Antigos. Depois, relate a Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quadro de Missões]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Luanda<INFO>9091</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 160 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9112] = {
+		Title = "Q Extermínio dos Wootans (160)",
+		Page = {
+			[1] = {
+				[1] = "O quadro de missões da aldeia contém pedidos publicados pelo chefe.",
+				[2] = "Derrote cinco de cada: Atiradores de Pedra Antigos, Wootans Atiradores Antigos e Wootans Lutadores Antigos. Depois, relate a Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quadro de Missões]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão de Luanda<INFO>9091</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 160 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9113] = {
+		Title = "Q Vingança de Andrea I (170)",
+		Page = {
+			[1] = {
+				[1] = "Andrea recebeu um ferimento mortal da foice de uma criatura pequena que mal chegava a seus joelhos.",
+				[2] = "Derrote cinco Bafomés Júnior Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9114] = {
+		Title = "Q Vingança de Andrea II (170)",
+		Page = {
+			[1] = {
+				[1] = "Depois de receber um ferimento mortal, Andrea tentou se curar com seu poder espiritual, mas uma criatura caótica dominou sua alma e a forçou a desistir de reviver.",
+				[2] = "Derrote dois Ghostrings Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9115] = {
+		Title = "Q Vingança de Anes I (170)",
+		Page = {
+			[1] = {
+				[1] = "Esse inseto rápido e cruel deu o golpe final em Anes quando ela estava à beira da morte.",
+				[2] = "Derrote cinco Moscas Caçadoras Caóticas e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9116] = {
+		Title = "Q Vingança de Anes II (170)",
+		Page = {
+			[1] = {
+				[1] = "Perdida no labirinto, ela sofreu um ataque mortal de um predador cruel que saltou dos arbustos.",
+				[2] = "Derrote cinco Louva-a-deus Assassinos Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9117] = {
+		Title = "Q Vingança de Silvano I (170)",
+		Page = {
+			[1] = {
+				[1] = "Silvano se lembra claramente da criatura que o atacou e o deixou à beira da morte.",
+				[2] = "Derrote cinco Louva-a-deus Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9118] = {
+		Title = "Q Vingança de Silvano II (170)",
+		Page = {
+			[1] = {
+				[1] = "À beira da morte, Silvano não teve tempo de conjurar uma cura e tentou usar uma poção, mas um monstro viscoso já havia engolido todas as poções de seu inventário.",
+				[2] = "Derrote cinco Poporings Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9119] = {
+		Title = "Q Vingança de Cecilia I (170)",
+		Page = {
+			[1] = {
+				[1] = "Cecilia foi mordida por esse monstro enquanto descansava, exausta. O veneno paralisante se espalhou rapidamente por seu corpo e a impediu de se mover.",
+				[2] = "Derrote cinco Sidewinders Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9120] = {
+		Title = "Q Vingança de Cecilia II (170)",
+		Page = {
+			[1] = {
+				[1] = "Imobilizada pelo veneno paralisante, ela sofreu uma perfuração causada por esse monstro espinhoso.",
+				[2] = "Derrote três Stem Worms Caóticos e faça o relatório.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9121] = {
+		Title = "Q Purificação de Pensamentos Persistentes (170)",
+		Page = {
+			[1] = {
+				[1] = "Você pode aceitar a missão de Purificação dos Pensamentos Persistentes com Anes no primeiro andar do Labirinto de Prontera uma vez por semana.",
+				[2] = "Depois de aceitar, derrote um dos pensamentos persistentes dos quatro sacerdotes: Andrea Caótica, Anes Caótica, Silvano Caótico ou Cecilia Caótica. Eles surgem do rancor e do ódio condensados durante a purificação das almas, independentemente da vontade delas.",
+				[3] = "",
+				[4] = "<NAVI>[Anes]<INFO>prt_maze01,97,25,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Ilusão do Labirinto<INFO>9092</INFO></TIPBOX> Concluído",
+				[7] = "^663399§Nível 170 ou superior^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -6097,6 +7179,133 @@ tbl_string = {
 				[7] = "",
 				[8] = "<TIPBOX>» Lista de missões<INFO>9093</INFO></TIPBOX>",
 				[9] = "<TIPBOX>» Página inicial<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9126] = {
+		Title = "Sobre a Equipe de Pesquisa das Ilusões#Ilusão",
+		Page = {
+			[1] = {
+				[1] = "A Equipe de Pesquisa das Ilusões, dedicada a investigar as Ilusões, finalmente foi criada.",
+				[2] = "A primeira tarefa é medir a velocidade de recuperação das populações de monstros em cada Ilusão. Agentes foram enviados, mas não têm poder de combate suficiente.",
+				[3] = "Por isso, a equipe recebe aventureiros como membros e lhes atribui missões.",
+				[4] = "Depois de se inscrever com <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, líder da equipe em Prontera, você poderá realizar missões diárias adicionais em cada masmorra de Ilusão.",
+				[5] = "^663399§Nível 100 ou superior^000000",
+				[6] = "",
+				[7] = "<TIPBOX>>Página Anterior<INFO>9085</INFO></TIPBOX>",
+				[8] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9127] = {
+		Title = "Q Derrote 100 Monstros da Ilusão do Luar (100)",
+		Page = {
+			[1] = {
+				[1] = "O medroso Ziroker se gabou para impressionar Elysia, por quem é apaixonado, e acabou enviado à masmorra Pesadelo da Flor do Luar.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Ziroker está.",
+				[3] = "",
+				[4] = "<NAVI>[Ziroker]<INFO>pay_d03_i,149,34,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 100 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9086</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9128] = {
+		Title = "Q Derrote 100 Monstros da Ilusão do Vampiro (130)",
+		Page = {
+			[1] = {
+				[1] = "Radimir tem muita determinação, e sua coragem supera o medo.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Radimir está.",
+				[3] = "",
+				[4] = "<NAVI>[Radimir]<INFO>gef_d01_i,122,237,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 130 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9129] = {
+		Title = "Q Derrote 100 Monstros da Ilusão Congelada (120)",
+		Page = {
+			[1] = {
+				[1] = "Elysia está preocupada com Ziroker, seu colega enviado a outro lugar, mas sabe que a própria missão vem primeiro.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Elysia está.",
+				[3] = "",
+				[4] = "<NAVI>[Elysia]<INFO>ice_d03_i,145,25,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 120 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9088</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9130] = {
+		Title = "Q Derrote 100 Monstros da Ilusão de Gu Yanggong (150)",
+		Page = {
+			[1] = {
+				[1] = "Orian é uma pessoa prática e confiável, disposta a realizar qualquer trabalho desde que receba uma boa recompensa.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Orian está.",
+				[3] = "",
+				[4] = "<NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 150 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9089</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9131] = {
+		Title = "Q Derrote 100 Monstros da Ilusão dos Ursinhos (150)",
+		Page = {
+			[1] = {
+				[1] = "Machoko escolheu esta missão por causa da aparência fofa dos ursinhos. Apesar de sair ferido no corpo e no espírito, continua cumprindo o dever.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Machoko está.",
+				[3] = "",
+				[4] = "<NAVI>[Machoko]<INFO>ein_d02_i,161,180,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 150 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9090</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9132] = {
+		Title = "Q Derrote 100 Monstros da Ilusão de Luanda (160)",
+		Page = {
+			[1] = {
+				[1] = "Kesis entrou na equipe de pesquisa após sofrer com o atendimento ao público em sua loja de Prontera. Felizmente, parece ter encontrado sua vocação.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Kesis está.",
+				[3] = "",
+				[4] = "<NAVI>[Kesis]<INFO>com_d02_i,253,232,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 160 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9091</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9133] = {
+		Title = "Q Derrote 100 Monstros da Ilusão do Labirinto (170)",
+		Page = {
+			[1] = {
+				[1] = "Diferente dos outros investigadores, Terian parece ter entrado na equipe para pesquisar uma teoria própria.",
+				[2] = "Sua missão é derrotar 100 monstros no Labirinto de Prontera.",
+				[3] = "",
+				[4] = "<NAVI>[Terian]<INFO>prt_mz03_i,97,31,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 170 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9092</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -6383,7 +7592,7 @@ tbl_string = {
 		}
 	},
 	[9157] = {
-		Title = "Ilusão dos Gêmeos",
+		Title = "Ilusão das Gêmeas",
 		Page = {
 			[1] = {
 				[1] = "Um espaço desconhecido descoberto em algum lugar do 2º andar do Formigueiro.",
@@ -7009,6 +8218,22 @@ tbl_string = {
 				[7] = "",
 				[8] = "<TIPBOX>» Ver missões do EP 15<INFO>10013</INFO></TIPBOX>",
 				[9] = "<TIPBOX>» Ver lista de dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10088] = {
+		Title = "Q Derrote 100 Monstros da Ilusão dos Gêmeos (160)",
+		Page = {
+			[1] = {
+				[1] = "Seshin, que confiava em sua habilidade de explorar Ilusões, está em apuros após encontrar inimigos mais fortes do que esperava.",
+				[2] = "Sua missão é derrotar 100 monstros no mapa onde Seshin está.",
+				[3] = "",
+				[4] = "<NAVI>[Seshin]<INFO>ant_d02_i,167,184,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Nível 160 ou superior^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Página Anterior<INFO>9157</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -9516,119 +10741,6 @@ tbl_string = {
 				[17] = "<TIPBOX>»Ver Lista de Mascotes<INFO>10089</INFO></TIPBOX>",
 				[18] = "<TIPBOX>»Ver Sistema de Mascotes<INFO>47</INFO></TIPBOX>",
 				[19] = "<TIPBOX>»Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8143] = {
-		Title = "Episode 16.2 Terra Gloria#Missões de Episódio",
-		Page = {
-			[1] = {
-				[1] = "Seguindo o rastro do tesouro real, o grupo parte para Schwarzwald. De quem precisarão obter ajuda por lá?",
-				[2] = "^663399§Nível Base 100 ou superior^000000",
-				[3] = "",
-				[4] = "> Missões Principais",
-				[5] = "<TIPBOX>Q Movimentações Secretas (100)<INFO>8144</INFO></TIPBOX>",
-				[6] = "<TIPBOX>Q Entre a Negociação e a Trapaça (100)<INFO>8145</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q Combate: a Linguagem do Belicista (100)<INFO>8146</INFO></TIPBOX>",
-				[8] = "<TIPBOX>Q Ressentimento Persistente (100)<INFO>8147</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Base Militar Heart Hunter (100)<INFO>8148</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Terra Gloria (100)<INFO>8149</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "> Missões Gerais",
-				[13] = "<TIPBOX>Q O Pedido de Seyren (100)<INFO>8150</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Yana e Ilya (100)<INFO>8151</INFO></TIPBOX>",
-				[15] = "",
-				[16] = "> Missões Repetíveis",
-				[17] = "<TIPBOX>Q Eliminando os Remanescentes (100)<INFO>8152</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q O Pesquisador Escondido (100)<INFO>8153</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Tarefas da Rebelião (100)<INFO>8154</INFO></TIPBOX>",
-				[20] = "<TIPBOX>Q O Rancor da Arma Quebrada (100)<INFO>8155</INFO></TIPBOX>",
-				[21] = "<TIPBOX>Q Arredores da Base Heart Hunter (100)<INFO>8156</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Q O Antigo Dever de Ericsson (100)<INFO>8157</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Um Lanche para o Ancião (100)<INFO>8158</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Cuide do Gato, Por Favor (100)<INFO>8159</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Habilidade e Materiais (100)<INFO>8160</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Talento e Aptidão (100)<INFO>8161</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q O Chá Refinado de Dien (100)<INFO>8162</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q As Cartas Antigas de Ridsh (100)<INFO>8163</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q O Anel Reluzente de Cotness (100)<INFO>8164</INFO></TIPBOX>",
-				[30] = "",
-				[31] = "<TIPBOX>>Ep16.2 Recompensas por Fichas de Honra de Schwartz<INFO>4109</INFO></TIPBOX>",
-				[32] = "<TIPBOX>>Ep16.2 Série Imperial<INFO>4113</INFO></TIPBOX>",
-				[33] = "",
-				[34] = "<TIPBOX>>Ver Episódio 16<INFO>4105</INFO></TIPBOX>",
-				[35] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7101] = {
-		Title = "MD Aos Pés do Rei (130)#Charleston#Aprimoramento#Suplemento#Bate-Estacas",
-		Page = {
-			[1] = {
-				[1] = "O Dr. Magnatum correu para a antiga cidade de Verus ao saber da descoberta de uma fenda dimensional, mas ficou desapontado com as cartas encontradas nas escavações. Ele pede que você entre na fenda dimensional e traga algumas cartas úteis.",
-				[2] = "",
-				[3] = "§ Detalhes da Masmorra",
-				[4] = "> Disponível diariamente (reinicia às 04:00 do dia seguinte)",
-				[5] = "> Limite de tempo: 60 minutos",
-				[6] = "> Nível Base 130 ou superior",
-				[7] = "",
-				[8] = "<NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>"
-			},
-			[2] = {
-				[1] = "§ Espólios da Masmorra",
-				[2] = "<ITEM>[Carta Dourada]<INFO>25627</INFO></ITEM>",
-				[3] = "<ITEM>[Componente de Charleston]<INFO>6752</INFO></ITEM>",
-				[4] = "",
-				[5] = "§ <NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>",
-				[6] = "> Troque <ITEM>[Cartas Douradas]<INFO>25627</INFO></ITEM> por <ITEM>[Tanques de Combustível Velhos]<INFO>6962</INFO></ITEM>",
-				[7] = "> Troque Tanques de Combustível Velhos por equipamentos com <NAVI>[PLUTO_09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>, ou use-os para aprimorar equipamentos com <NAVI>[MARS_01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "§ <NAVI>[Sue Winterguard]<INFO>verus04,75,114,0,101,0</INFO></NAVI>",
-				[10] = "> Traga <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> e equipamentos sem slots para adicionar um slot",
-				[11] = "> <ITEM>[Suplemento de FOR [1]]<INFO>15343</INFO></ITEM>",
-				[12] = "<ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM>",
-				[13] = "<ITEM>[Suplemento de FOR +9 (0)]<INFO>15110</INFO></ITEM> necessários",
-				[14] = "> <ITEM>[Peça de Aprimoramento - Armadura [1]]<INFO>15344</INFO></ITEM>",
-				[15] = "<ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM>",
-				[16] = "<ITEM>[Peça de Aprimoramento - Armadura +9 (0)]<INFO>15111</INFO></ITEM> necessários",
-				[17] = "> Suplemento de FOR (0) e Peça de Aprimoramento - Armadura (0) podem ser comprados com <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
-				[18] = "",
-				[19] = "§ <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
-				[20] = "> Troque <ITEM>[Bate-Estacas]<INFO>1549</INFO></ITEM>, <ITEM>[Placas de Ferro Amassadas]<INFO>6751</INFO></ITEM> e <ITEM>[Motores Quebrados]<INFO>6750</INFO></ITEM> obtidos na masmorra por um Bate-Estacas aprimorado",
-				[21] = "> Equipamentos disponíveis (escolha um)",
-				[22] = "<ITEM>[Bate-Estacas S]<INFO>16030</INFO></ITEM>",
-				[23] = "<ITEM>[Bate-Estacas P]<INFO>16031</INFO></ITEM>",
-				[24] = "<ITEM>[Bate-Estacas T]<INFO>16032</INFO></ITEM>",
-				[25] = "",
-				[26] = "§ <NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
-				[27] = "> Troque <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> por equipamentos ou componentes de aprimoramento",
-				[28] = "> Equipamentos disponíveis",
-				[29] = "<ITEM>[Peça de Aprimoramento - Motor]<INFO>20733</INFO></ITEM>",
-				[30] = "<ITEM>[Peça de Aprimoramento - Propulsor]<INFO>22044</INFO></ITEM>",
-				[31] = "<ITEM>[Peça de Aprimoramento - Cano]<INFO>2996</INFO></ITEM>",
-				[32] = "<ITEM>[Suplemento de VIT]<INFO>20732</INFO></ITEM>",
-				[33] = "<ITEM>[Suplemento de AGI]<INFO>22043</INFO></ITEM>",
-				[34] = "<ITEM>[Suplemento de DES]<INFO>2995</INFO></ITEM>",
-				[35] = "<ITEM>[Componente de Aprimoramento de Charleston (Físico)]<INFO>23706</INFO></ITEM>",
-				[36] = "<ITEM>[Componente de Aprimoramento]<INFO>23707</INFO></ITEM>",
-				[37] = "<ITEM>[de Charleston (À Distância)]<INFO>23707</INFO></ITEM>",
-				[38] = "",
-				[39] = "§ <NAVI>[Ingrata D]<INFO>verus04,68,115,0,101,0</INFO></NAVI>",
-				[40] = "> Use <ITEM>[Componentes de Charleston]<INFO>6752</INFO></ITEM> para aprimorar equipamentos",
-				[41] = "> Equipamentos compatíveis",
-				[42] = "<ITEM>[Peça de Aprimoramento - Motor]<INFO>20733</INFO></ITEM>",
-				[43] = "<ITEM>[Peça de Aprimoramento - Propulsor]<INFO>22044</INFO></ITEM>",
-				[44] = "<ITEM>[Peça de Aprimoramento - Cano]<INFO>2996</INFO></ITEM>",
-				[45] = "<ITEM>[Suplemento de VIT]<INFO>20732</INFO></ITEM>",
-				[46] = "<ITEM>[Suplemento de AGI]<INFO>22043</INFO></ITEM>",
-				[47] = "<ITEM>[Suplemento de DES]<INFO>2995</INFO></ITEM>",
-				[48] = "<ITEM>[Suplemento de FOR (0)]<INFO>15110</INFO></ITEM>",
-				[49] = "<ITEM>[Suplemento de FOR [1]]<INFO>15343</INFO></ITEM>",
-				[50] = "<ITEM>[Peça de Aprimoramento - Armadura (0)]<INFO>15111</INFO></ITEM>",
-				[51] = "<ITEM>[Peça de Aprimoramento - Armadura [1]]<INFO>15344</INFO></ITEM>",
-				[52] = "",
-				[53] = "<TIPBOX>>Página Anterior<INFO>7084</INFO></TIPBOX>",
-				[54] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	}

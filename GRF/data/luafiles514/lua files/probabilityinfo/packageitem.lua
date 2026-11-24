@@ -52701,9 +52701,15 @@ tbl = {
 	},
 	[101161] = {
 		{
-			id = 31390,
+			id = 6635,
+			prob = 3,
+			name = "Bênção do Ferreiro 3",
+			group = 6
+		},
+		{
+			id = 31887,
 			prob = 50,
-			name = "[Visual] Chapéu da Nevasca",
+			name = "[Visual] Cachecol do Boneco de Neve",
 			group = 6
 		},
 		{
@@ -52713,33 +52719,21 @@ tbl = {
 			group = 6
 		},
 		{
-			id = 23548,
-			prob = 2300,
-			name = "Bombom Gelado",
+			id = 31390,
+			prob = 50,
+			name = "[Visual] Chapéu da Nevasca",
 			group = 6
 		},
 		{
-			id = 23549,
-			prob = 1600,
-			name = "Biscoito do Snow",
+			id = 23899,
+			prob = 300,
+			name = "[Evento] Bolinho Divino",
 			group = 6
 		},
 		{
-			id = 23550,
-			prob = 1600,
-			name = "Biscoito do Winter",
-			group = 6
-		},
-		{
-			id = 23551,
-			prob = 1600,
-			name = "Biscoito da Festie",
-			group = 6
-		},
-		{
-			id = 23552,
-			prob = 1600,
-			name = "Biscoito da Flora",
+			id = 23898,
+			prob = 300,
+			name = "[Evento] Poção Ilimitada",
 			group = 6
 		},
 		{
@@ -52755,15 +52749,33 @@ tbl = {
 			group = 6
 		},
 		{
-			id = 23898,
-			prob = 300,
-			name = "[Evento] Poção Ilimitada",
+			id = 23552,
+			prob = 1600,
+			name = "Biscoito da Flora 2",
 			group = 6
 		},
 		{
-			id = 23899,
-			prob = 300,
-			name = "[Evento] Bolinho Divino",
+			id = 23551,
+			prob = 1600,
+			name = "Biscoito da Festie 2",
+			group = 6
+		},
+		{
+			id = 23550,
+			prob = 1600,
+			name = "Biscoito do Winter 2",
+			group = 6
+		},
+		{
+			id = 23549,
+			prob = 1600,
+			name = "Biscoito do Snow 2",
+			group = 6
+		},
+		{
+			id = 23548,
+			prob = 2247,
+			name = "Bombom Gelado 3",
 			group = 6
 		}
 	},
@@ -53479,6 +53491,374 @@ tbl = {
 			group = 6
 		}
 	},
+	[101271] = {
+		{
+			id = 1000855,
+			prob = 1,
+			name = "Pedra de CRÍT +10 (Dual)",
+			group = 6
+		},
+		{
+			id = 1000856,
+			prob = 1,
+			name = "Pedra de CON +5 (Dual)",
+			group = 6
+		},
+		{
+			id = 25303,
+			prob = 2,
+			name = "Pedra de Mortal 4 (Capa)",
+			group = 6
+		},
+		{
+			id = 25067,
+			prob = 2,
+			name = "Pedra de Fixa -0, 5 (Capa)",
+			group = 6
+		},
+		{
+			id = 1000525,
+			prob = 4,
+			name = "Pedra de Absorção de SP (Dual)",
+			group = 6
+		},
+		{
+			id = 25000,
+			prob = 8,
+			name = "Pedra de Absorção de SP 1 (Topo)",
+			group = 6
+		},
+		{
+			id = 25306,
+			prob = 8,
+			name = "Pedra de Variável -10% (Capa)",
+			group = 6
+		},
+		{
+			id = 25068,
+			prob = 16,
+			name = "Pedra de Vel.Atq +1 (Topo)",
+			group = 6
+		},
+		{
+			id = 1000520,
+			prob = 8,
+			name = "Pedra de Vel.Atq +1 (Dual)",
+			group = 6
+		},
+		{
+			id = 1000526,
+			prob = 8,
+			name = "Pedra de Absorção de HP (Dual)",
+			group = 6
+		},
+		{
+			id = 25136,
+			prob = 16,
+			name = "Pedra Gráfica: Raios Azuis (Meio)",
+			group = 6
+		},
+		{
+			id = 25709,
+			prob = 8,
+			name = "Pedra de Arcebispo (Capa)",
+			group = 6
+		},
+		{
+			id = 1000019,
+			prob = 8,
+			name = "Pedra de Arcebispo II (Capa)",
+			group = 6
+		},
+		{
+			id = 25416,
+			prob = 8,
+			name = "Pedra de Sentinela (Capa)",
+			group = 6
+		},
+		{
+			id = 1000011,
+			prob = 8,
+			name = "Pedra de Sentinela II (Capa)",
+			group = 6
+		},
+		{
+			id = 25493,
+			prob = 8,
+			name = "Pedra de Renegado (Capa)",
+			group = 6
+		},
+		{
+			id = 25805,
+			prob = 8,
+			name = "Pedra de Renegado II (Capa)",
+			group = 6
+		},
+		{
+			id = 1000857,
+			prob = 8,
+			name = "Pedra de Arcebispo (Topo)",
+			group = 6
+		},
+		{
+			id = 1000858,
+			prob = 8,
+			name = "Pedra de Arcebispo (Meio)",
+			group = 6
+		},
+		{
+			id = 1000859,
+			prob = 8,
+			name = "Pedra de Arcebispo (Baixo)",
+			group = 6
+		},
+		{
+			id = 1000860,
+			prob = 8,
+			name = "Pedra de Sentinela (Topo)",
+			group = 6
+		},
+		{
+			id = 1000861,
+			prob = 8,
+			name = "Pedra de Sentinela (Meio)",
+			group = 6
+		},
+		{
+			id = 1000862,
+			prob = 8,
+			name = "Pedra de Sentinela (Baixo)",
+			group = 6
+		},
+		{
+			id = 1000863,
+			prob = 8,
+			name = "Pedra de Renegado (Topo)",
+			group = 6
+		},
+		{
+			id = 1000864,
+			prob = 8,
+			name = "Pedra de Renegado (Meio)",
+			group = 6
+		},
+		{
+			id = 1000865,
+			prob = 8,
+			name = "Pedra de Renegado (Baixo)",
+			group = 6
+		},
+		{
+			id = 100465,
+			prob = 16,
+			name = "Caixote de Pedras Visuais de Capa I",
+			group = 6
+		},
+		{
+			id = 100495,
+			prob = 16,
+			name = "Caixote de Pedras Visuais de Capa II",
+			group = 6
+		},
+		{
+			id = 25069,
+			prob = 24,
+			name = "Pedra de Demora 1 (Topo)",
+			group = 6
+		},
+		{
+			id = 25070,
+			prob = 24,
+			name = "Pedra de Demora 2 (Meio)",
+			group = 6
+		},
+		{
+			id = 25071,
+			prob = 24,
+			name = "Pedra de Demora 3 (Baixo)",
+			group = 6
+		},
+		{
+			id = 25706,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote (Topo)",
+			group = 6
+		},
+		{
+			id = 25707,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote (Meio)",
+			group = 6
+		},
+		{
+			id = 25708,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote (Baixo)",
+			group = 6
+		},
+		{
+			id = 1000016,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote II (Topo)",
+			group = 6
+		},
+		{
+			id = 1000017,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote II (Meio)",
+			group = 6
+		},
+		{
+			id = 1000018,
+			prob = 15,
+			name = "Pedra de Sumo Sacerdote II (Baixo)",
+			group = 6
+		},
+		{
+			id = 25413,
+			prob = 15,
+			name = "Pedra de Atirador de Elite (Topo)",
+			group = 6
+		},
+		{
+			id = 25414,
+			prob = 15,
+			name = "Pedra de Atirador de Elite (Meio)",
+			group = 6
+		},
+		{
+			id = 25415,
+			prob = 15,
+			name = "Pedra de Atirador de Elite (Baixo)",
+			group = 6
+		},
+		{
+			id = 1000008,
+			prob = 15,
+			name = "Pedra de Atirador de Elite II (Topo)",
+			group = 6
+		},
+		{
+			id = 1000009,
+			prob = 15,
+			name = "Pedra de Atirador de Elite II (Meio)",
+			group = 6
+		},
+		{
+			id = 1000010,
+			prob = 15,
+			name = "Pedra de Atirador de Elite II (Baixo)",
+			group = 6
+		},
+		{
+			id = 25490,
+			prob = 15,
+			name = "Pedra de Desordeiro(Topo)",
+			group = 6
+		},
+		{
+			id = 25491,
+			prob = 15,
+			name = "Pedra de Desordeiro (Meio)",
+			group = 6
+		},
+		{
+			id = 25492,
+			prob = 15,
+			name = "Pedra de Desordeiro (Baixo)",
+			group = 6
+		},
+		{
+			id = 25806,
+			prob = 15,
+			name = "Pedra de Desordeiro II (Baixo)",
+			group = 6
+		},
+		{
+			id = 25807,
+			prob = 15,
+			name = "Pedra de Desordeiro II (Meio)",
+			group = 6
+		},
+		{
+			id = 25808,
+			prob = 15,
+			name = "Pedra de Desordeiro II (Topo)",
+			group = 6
+		},
+		{
+			id = 100496,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Topo I",
+			group = 6
+		},
+		{
+			id = 100497,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Topo II",
+			group = 6
+		},
+		{
+			id = 100498,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Meio I",
+			group = 6
+		},
+		{
+			id = 100499,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Meio II",
+			group = 6
+		},
+		{
+			id = 100500,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Baixo I",
+			group = 6
+		},
+		{
+			id = 100501,
+			prob = 36,
+			name = "Caixote de Pedras Visuais de Baixo II",
+			group = 6
+		},
+		{
+			id = 25172,
+			prob = 36,
+			name = "Pedra de Variável -3% (Topo)",
+			group = 6
+		},
+		{
+			id = 25173,
+			prob = 36,
+			name = "Pedra de Variável -3% (Meio)",
+			group = 6
+		},
+		{
+			id = 25174,
+			prob = 36,
+			name = "Pedra de Variável -3% (Baixo)",
+			group = 6
+		},
+		{
+			id = 25060,
+			prob = 36,
+			name = "Pedra de Mortal 1 (Meio)",
+			group = 6
+		},
+		{
+			id = 25304,
+			prob = 36,
+			name = "Pedra de Mortal 2 (Topo)",
+			group = 6
+		},
+		{
+			id = 25305,
+			prob = 36,
+			name = "Pedra de Mortal 3 (Baixo)",
+			group = 6
+		}
+	},
 	[101314] = {
 		{
 			id = 400178,
@@ -53706,6 +54086,14 @@ tbl = {
 			id = 1000874,
 			prob = 1,
 			name = "Vale-Encanto 3",
+			group = 0
+		}
+	},
+	[101461] = {
+		{
+			id = 22997,
+			prob = 1,
+			name = "[Aluguel] Pergaminho de Ganância (1)",
 			group = 0
 		}
 	},
@@ -54380,6 +54768,58 @@ tbl = {
 			id = 24675,
 			prob = 10,
 			name = "+10 Malha Sombria de Pedras Preciosas",
+			group = 6
+		}
+	},
+	[101663] = {
+		{
+			id = 24425,
+			prob = 40,
+			name = "+7 Manopla Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 30,
+			name = "+8 Manopla Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 20,
+			name = "+9 Manopla Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 10,
+			name = "+10 Manopla Sombria Perfeita",
+			group = 6
+		}
+	},
+	[101664] = {
+		{
+			id = 24426,
+			prob = 40,
+			name = "+7 Malha Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 30,
+			name = "+8 Malha Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 20,
+			name = "+9 Malha Sombria Perfeita",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 10,
+			name = "+10 Malha Sombria Perfeita",
 			group = 6
 		}
 	},
@@ -55477,6 +55917,110 @@ tbl = {
 			prob = 10,
 			name = "+9 Colar Sombrio Tempeste",
 			group = 0
+		}
+	},
+	[102123] = {
+		{
+			id = 101922,
+			prob = 10,
+			name = "Mega Repente Selecionável",
+			group = 6
+		},
+		{
+			id = 101919,
+			prob = 10,
+			name = "Sombrio de EXP Selecionável",
+			group = 6
+		},
+		{
+			id = 101862,
+			prob = 10,
+			name = "Infinito Selecionável",
+			group = 6
+		},
+		{
+			id = 101856,
+			prob = 10,
+			name = "Automagia Selecionável",
+			group = 6
+		},
+		{
+			id = 101806,
+			prob = 10,
+			name = "Fugaz Selecionável",
+			group = 6
+		},
+		{
+			id = 101801,
+			prob = 10,
+			name = "Portador Selecionável",
+			group = 6
+		},
+		{
+			id = 101729,
+			prob = 10,
+			name = "Absorção Selecionável",
+			group = 6
+		},
+		{
+			id = 101728,
+			prob = 10,
+			name = "Feitiço Selecionável",
+			group = 6
+		},
+		{
+			id = 101727,
+			prob = 10,
+			name = "Mastodonte Selecionável",
+			group = 6
+		},
+		{
+			id = 101662,
+			prob = 10,
+			name = "Sombrio Perfeito Selecionável",
+			group = 6
+		},
+		{
+			id = 101657,
+			prob = 10,
+			name = "Pedra Preciosa Selecionável",
+			group = 6
+		},
+		{
+			id = 101654,
+			prob = 10,
+			name = "Total Selecionável",
+			group = 6
+		},
+		{
+			id = 101555,
+			prob = 10,
+			name = "Pontual Selecionável",
+			group = 6
+		},
+		{
+			id = 101552,
+			prob = 10,
+			name = "Durável Selecionável",
+			group = 6
+		},
+		{
+			id = 101547,
+			prob = 10,
+			name = "Tempestivo Selecionável",
+			group = 6
+		},
+		{
+			id = 101542,
+			prob = 10,
+			name = "Penetrante Selecionável",
+			group = 6
+		},
+		{
+			id = 101809,
+			prob = 10,
+			name = "Caixa de Escudo da Recarga",
+			group = 6
 		}
 	},
 	[102249] = {
@@ -60197,93 +60741,93 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 20541,
+			id = 480247,
 			prob = 150,
-			name = "[Visual] Laços Angelicais",
+			name = "[Visual] Angeling Gigante",
 			group = 6
 		},
 		{
-			id = 20605,
+			id = 480204,
 			prob = 300,
-			name = "[Visual] Guarda-chuva de Folha",
+			name = "[Visual] Sino Espalhafatoso Azul",
 			group = 6
 		},
 		{
-			id = 31943,
+			id = 31566,
 			prob = 500,
-			name = "[Visual] Capuz de Sapo",
+			name = "[Visual] Estola das Divindades",
 			group = 6
 		},
 		{
-			id = 420046,
+			id = 410236,
 			prob = 500,
-			name = "[Visual] Manto da Nobreza",
+			name = "[Visual] Castiçal Floral",
 			group = 6
 		},
 		{
-			id = 410121,
+			id = 410556,
 			prob = 650,
-			name = "[Visual] Elmo dos Guardiões",
+			name = "[Visual] Pinguim-Imperador",
 			group = 6
 		},
 		{
-			id = 31032,
+			id = 400633,
 			prob = 650,
-			name = "[Visual] Boneco de Loomin",
+			name = "[Visual] Chapéu Multiclasse Azul",
 			group = 6
 		},
 		{
-			id = 20075,
+			id = 31625,
 			prob = 650,
-			name = "[Visual] Chapéu do Doram de Botas",
+			name = "[Visual] Patrono Celeste",
 			group = 6
 		},
 		{
-			id = 31534,
+			id = 19990,
 			prob = 800,
-			name = "[Visual] Tiara Arco-íris",
+			name = "[Visual] Gorro de Eclipse",
 			group = 6
 		},
 		{
-			id = 20191,
+			id = 31189,
 			prob = 800,
-			name = "[Visual] Boina Felina Preta",
+			name = "[Visual] Ombreira Felina Vermelha",
 			group = 6
 		},
 		{
-			id = 400172,
+			id = 20503,
 			prob = 800,
-			name = "[Visual] Cocar Ati-Atihan",
+			name = "[Visual] Sacola Roubada do Antonio",
 			group = 6
 		},
 		{
-			id = 31290,
+			id = 410051,
 			prob = 800,
-			name = "[Visual] Boné do Bom Aluno",
+			name = "[Visual] Mini Geada",
 			group = 6
 		},
 		{
-			id = 31380,
+			id = 15904,
 			prob = 800,
-			name = "[Visual] Corvo",
+			name = "[Visual] Mitra da Guardiã",
 			group = 6
 		},
 		{
-			id = 400224,
+			id = 31433,
 			prob = 800,
-			name = "[Visual] Boina Militar Azul",
+			name = "[Visual] Auréola Benevolente",
 			group = 6
 		},
 		{
-			id = 400174,
+			id = 31309,
 			prob = 900,
-			name = "[Visual] Copo de Cerveja",
+			name = "[Visual] Chapéu da Banda Fantasma",
 			group = 6
 		},
 		{
-			id = 19606,
+			id = 20240,
 			prob = 900,
-			name = "[Visual] Pergaminho Ninja",
+			name = "[Visual] Flocos de Neve",
 			group = 6
 		}
 	},
@@ -89997,6 +90541,856 @@ tbl = {
 			group = 0
 		}
 	},
+	[108599] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bênção do Ferreiro 100",
+			group = 0
+		},
+		{
+			id = 480866,
+			prob = 0,
+			name = "[Visual] Pentáculo Dourado",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Pedra de Pegada: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108600] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP 3",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martelo Sombrio +9 10",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergaminho de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergaminho de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caixa de Materiais de Itens Divinos 5",
+			group = 0
+		}
+	},
+	[108601] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bênção do Ferreiro 50",
+			group = 0
+		},
+		{
+			id = 480867,
+			prob = 0,
+			name = "[Visual] Pentáculo Escarlate",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Pedra de Pegada: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108602] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP 2",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martelo Sombrio +9 8",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergaminho de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergaminho de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caixa de Materiais de Itens Divinos 4",
+			group = 0
+		}
+	},
+	[108603] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bênção do Ferreiro 50",
+			group = 0
+		},
+		{
+			id = 480868,
+			prob = 0,
+			name = "[Visual] Pentáculo Bronze",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Pedra de Pegada: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108604] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martelo Sombrio +9 6",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergaminho de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergaminho de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caixa de Materiais de Itens Divinos 3",
+			group = 0
+		}
+	},
+	[108642] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupom da Kachua",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Caixa de Palitos 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Produtos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Pílula de Combate 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Evento] Abrasivo 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bênção de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual & Chiclete",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poção Menor de Mana 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Poção Energizante 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitado] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bênção do Ferreiro (3)",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Caixa de Culinária Avançada",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "Seguro Estendido 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cx. Cartão Pata de Gato (1 dia)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caixa de Martelos Sombrios",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Protetor Paenitentia [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Broche Primordial [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Martelo Inferno-Celeste Selecionável",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Malha Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Greva Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Brinco Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Colar Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Caixa de Âmagos Sombrios",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Envelope de Encantos",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Coroa Ambivalente Abissal [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Coroa Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Coroa Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Bota Ambivalente Abissal [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Bota Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Bota Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Martelo de Refino Ambivalente (Coroa)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Martelo de Refino Ambivalente (Bota)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Tsume Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Férula Celestial [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Facínora Infernal [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Manuscrito Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Âmago Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caixa de Sombrios Aleatórios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Envelope de Alto Refino",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Anel dos Esquecidos [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Anel do Palácio [1]",
+			group = 6
+		}
+	},
+	[108643] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupom da Kachua",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Caixa de Palitos 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Produtos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Pílula de Combate 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Evento] Abrasivo 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bênção de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual & Chiclete",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poção Menor de Mana 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Poção Energizante 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitado] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bênção do Ferreiro (3)",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Caixa de Culinária Avançada",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "Seguro Estendido 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cx. Cartão Pata de Gato (1 dia)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caixa de Martelos Sombrios",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Protetor Paenitentia [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Broche Primordial [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Martelo Inferno-Celeste Selecionável",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Malha Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Greva Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Brinco Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Colar Magistral dos Cardeais",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Caixa de Âmagos Sombrios",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Envelope de Encantos",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Coroa Ambivalente Abissal [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Coroa Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Coroa Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Bota Ambivalente Abissal [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Bota Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Bota Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Martelo de Refino Ambivalente (Coroa)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Martelo de Refino Ambivalente (Bota)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Tsume Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Férula Celestial [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Facínora Infernal [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Manuscrito Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Âmago Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caixa de Sombrios Aleatórios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Envelope de Alto Refino",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Anel dos Esquecidos [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Anel do Palácio [1]",
+			group = 6
+		}
+	},
+	[108644] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal",
+			group = 0
+		}
+	},
+	[108651] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 11",
+			group = 0
+		}
+	},
+	[108652] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 40",
+			group = 0
+		}
+	},
+	[108653] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 85",
+			group = 0
+		}
+	},
+	[108654] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 127",
+			group = 0
+		}
+	},
+	[108655] = {
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Evento] Manual & Chiclete 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 0,
+			name = "Grimório de Combate 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 0,
+			name = "[Evento] Tomo de Batalha 2",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 11",
+			group = 0
+		}
+	},
+	[108656] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "MiauMiau 100",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Moeda de Visual 12",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 6",
+			group = 0
+		}
+	},
+	[108657] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "MiauMiau 200",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Moeda de Visual 25",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefato Oval Invernal 12",
+			group = 0
+		}
+	},
+	[108660] = {
+		{
+			id = 1002237,
+			prob = 0,
+			name = "Ticket de Mascote Celine Kimi",
+			group = 0
+		}
+	},
+	[108661] = {
+		{
+			id = 480055,
+			prob = 0,
+			name = "Visual] Asas Esvoaçantes de Rudra",
+			group = 0
+		}
+	},
+	[108662] = {
+		{
+			id = 1002623,
+			prob = 0,
+			name = "Pedra de Pegada: Estrela Azul (Capa)",
+			group = 0
+		}
+	},
+	[108663] = {
+		{
+			id = 1002235,
+			prob = 0,
+			name = "Ticket de Mascote Poltergeist Sangrento",
+			group = 0
+		}
+	},
+	[108664] = {
+		{
+			id = 6138,
+			prob = 0,
+			name = "Ticket de Mascote Marionete",
+			group = 0
+		}
+	},
+	[108665] = {
+		{
+			id = 14602,
+			prob = 0,
+			name = "Pergaminho de Tao Gunka 3",
+			group = 0
+		}
+	},
+	[108666] = {
+		{
+			id = 16555,
+			prob = 0,
+			name = "Caixa de Pedra das Valquírias",
+			group = 0
+		}
+	},
+	[108667] = {
+		{
+			id = 103050,
+			prob = 0,
+			name = "[Evento] Manual Kafra (1 dia)",
+			group = 0
+		}
+	},
+	[108668] = {
+		{
+			id = 12928,
+			prob = 0,
+			name = "Pergaminho de Aspersio 5",
+			group = 0
+		}
+	},
+	[108669] = {
+		{
+			id = 9610,
+			prob = 0,
+			name = "[Evento] Água Milagrosa 5",
+			group = 0
+		}
+	},
 	[200001] = {
 		{
 			id = 25793,
@@ -90465,9 +91859,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars 11",
+			name = "Bolsa de Artefato Invernal 11",
 			group = 0
 		}
 	},
@@ -90479,9 +91873,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars",
+			name = "Bolsa de Artefato Invernal",
 			group = 0
 		}
 	},
@@ -90605,9 +91999,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars 11",
+			name = "Bolsa de Artefato Invernal 11",
 			group = 0
 		}
 	},
@@ -90619,9 +92013,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars",
+			name = "Bolsa de Artefato Invernal",
 			group = 0
 		}
 	},
@@ -90699,9 +92093,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars 11",
+			name = "Bolsa de Artefato Invernal 11",
 			group = 0
 		}
 	},
@@ -90713,9 +92107,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars",
+			name = "Bolsa de Artefato Invernal",
 			group = 0
 		}
 	},
@@ -91197,9 +92591,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefato Oval ROStars 11",
+			name = "Bolsa de Artefato Invernal 11",
 			group = 0
 		}
 	},

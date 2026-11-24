@@ -1,77 +1,82 @@
 {
     "APf3Cw": {
-        "en-US": "Frog Hood",
-        "pt-BR": "Capuz de Sapo",
-        "es-ES": "Capucha de Sapo"
+        "en-US": "Eclipse Hat",
+        "pt-BR": "Gorro de Eclipse",
+        "es-ES": "Gorro de Eclipse"
     },
     "Aff3Cw": {
-        "en-US": "Loomin Doll",
-        "pt-BR": "Boneco de Loomin",
-        "es-ES": "Muñeco de Loomin"
+        "en-US": "Ghost Band Hat",
+        "pt-BR": "Chapéu da Banda Fantasma",
+        "es-ES": "Sombrero de la Banda Fantasma"
     },
     "Avf3Cw": {
-        "en-US": "Doram Boots Hat",
-        "pt-BR": "Chapéu do Doram de Botas",
-        "es-ES": "Sombrero del Doram de Botas"
+        "en-US": "Benevolent Halo",
+        "pt-BR": "Auréola Benevolente",
+        "es-ES": "Aureola Benevolente"
     },
     "A/f3Cw": {
-        "en-US": "Black Feline Beret",
-        "pt-BR": "Boina Felina Negra",
-        "es-ES": "Boina Felina Negra"
+        "en-US": "Blue Multiclass Hat",
+        "pt-BR": "Chapéu Multiclasse Azul",
+        "es-ES": "Sombrero Multiclas Azul"
     },
     "BPf3Cw": {
-        "en-US": "Ati-Atihan Headdress",
-        "pt-BR": "Cocar Ati-Atihan",
-        "es-ES": "Tocado Ati-Atihan"
+        "en-US": "Guardian's Miter",
+        "pt-BR": "Mitra da Guardiã",
+        "es-ES": "Mitra de la Guardiana"
     },
     "Bff3Cw": {
-        "en-US": "Good Student Cap",
-        "pt-BR": "Boné do Bom Aluno",
-        "es-ES": "Gorra del Buen Alumno"
+        "en-US": "Mini Frost",
+        "pt-BR": "Mini Geada",
+        "es-ES": "Mini Escarcha"
     },
     "Bvf3Cw": {
-        "en-US": "Blue Military Beret",
-        "pt-BR": "Boina Militar Azul",
-        "es-ES": "Boina Militar Azul"
+        "en-US": "Floral Candlestick",
+        "pt-BR": "Castiçal Floral",
+        "es-ES": "Candelabro Floral"
     },
     "B/f3Cw": {
-        "en-US": "Beer Glass",
-        "pt-BR": "Copo de Cerveja",
-        "es-ES": "Vaso de Cerveza"
+        "en-US": "Emperor Penguin",
+        "pt-BR": "Pinguim-Imperador",
+        "es-ES": "Pingüino Emperador"
     },
     "CPf3Cw": {
-        "en-US": "Guardian Helm",
-        "pt-BR": "Elmo dos Guardiões",
-        "es-ES": "Casco de los Guardianes"
+        "en-US": "Snowflakes",
+        "pt-BR": "Flocos de Neve",
+        "es-ES": "Copos de Nieve"
     },
     "Cff3Cw": {
-        "en-US": "Rainbow Tiara",
-        "pt-BR": "Tiara Arco-íris",
-        "es-ES": "Tiara Arcoíris"
+        "en-US": "Red Feline Shoulder",
+        "pt-BR": "Ombreira Felina Vermelha",
+        "es-ES": "Hombrera Felina Roja"
     },
     "Cvf3Cw": {
-        "en-US": "Raven",
-        "pt-BR": "Corvo",
-        "es-ES": "Cuervo"
+        "en-US": "Stole of the Divinities",
+        "pt-BR": "Estola das Divindades",
+        "es-ES": "Estola de las Divinidades"
     },
     "C/f3Cw": {
-        "en-US": "Nobility Mantle",
-        "pt-BR": "Manto da Nobreza",
-        "es-ES": "Manto de la Nobleza"
+        "en-US": "Celestial Patron",
+        "pt-BR": "Patrono Celeste",
+        "es-ES": "Patrono Celeste"
     },
     "DPf3Cw": {
-        "en-US": "Ninja Scroll",
-        "pt-BR": "Pergaminho Ninja",
-        "es-ES": "Pergamino Ninja"
+        "en-US": "Antonio's Stolen Sack",
+        "pt-BR": "Sacola Roubada do Antonio",
+        "es-ES": "Saco Robado de Antonio"
     },
     "Dff3Cw": {
-        "en-US": "Angelic Ribbons",
-        "pt-BR": "Laços Angelicais",
-        "es-ES": "Lazos Angelicales"
+        "en-US": "Blue Flashy Bell",
+        "pt-BR": "Sino Espalhafatoso Azul",
+        "es-ES": "Campana Llamativa Azul"
     },
     "Dvf3Cw": {
-        "en-US": "Leaf Umbrella",
-        "pt-BR": "Guarda-chuva de Folha",
-        "es-ES": "Paraguas de Hoja"
+        "en-US": "Giant Angeling",
+        "pt-BR": "Angeling Gigante",
+        "es-ES": "Angeling Gigante"
+    },
+    "D/f3Cw": {
+        "en-US": "Magnus Dominus",
+        "pt-BR": "Magnus Dominus",
+        "es-ES": "Magnus Dominus"
     }
 }

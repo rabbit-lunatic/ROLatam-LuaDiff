@@ -1293,6 +1293,123 @@
         "en-US": "변-신-!! 상급 르간 포-옴!!"
     },
     "cQ4D": {
-        "en-US": "Trans-form!! Advanced Rgan Fo-orm!!"
+        "en-US": "Trans-form!! Advanced Rgan Fo-orm!!",
+        "pt-BR": "Trans-formação!! Fo-orma de Rgan Avançado!!",
+        "es-ES": "¡¡Trans-formación!! ¡¡Fo-orma de Rgan avanzado!!"
+    },
+    "cg4D": {
+        "en-US": "Kachua in Comodo",
+        "pt-BR": "Kachua em Comodo",
+        "es-ES": "Kachua en Comodo"
+    },
+    "cw4D": {
+        "en-US": "Rekenber Laboratory",
+        "pt-BR": "Laboratório Rekenber",
+        "es-ES": "Laboratorio Rekenber"
+    },
+    "dA4D": {
+        "en-US": "Item Mall",
+        "pt-BR": "Loja de itens",
+        "es-ES": "Tienda de objetos"
+    },
+    "dQ4D": {
+        "en-US": "Grade Enhancement",
+        "pt-BR": "Aprimoramento de grau",
+        "es-ES": "Mejora de grado"
+    },
+    "dg4D": {
+        "en-US": "Refine Guarantee Tickets",
+        "pt-BR": "Tickets de refino garantido",
+        "es-ES": "Boletos de refinamiento garantizado"
+    },
+    "dw4D": {
+        "en-US": "Para Market",
+        "pt-BR": "Mercado Para",
+        "es-ES": "Mercado Para"
+    },
+    "eA4D": {
+        "en-US": "Prontera Refinery",
+        "pt-BR": "Refinaria de Prontera",
+        "es-ES": "Refinería de Prontera"
+    },
+    "eQ4D": {
+        "en-US": "Prontera Outskirts Training Grounds",
+        "pt-BR": "Campo de treinamento dos arredores de Prontera",
+        "es-ES": "Campo de entrenamiento de las afueras de Prontera"
+    },
+    "eg4D": {
+        "en-US": "Juno Library (Rebirth)",
+        "pt-BR": "Biblioteca de Juno (Renascimento)",
+        "es-ES": "Biblioteca de Juno (Renacimiento)"
+    },
+    "ew4D": {
+        "en-US": "Aldebaran Clock Tower",
+        "pt-BR": "Torre do Relógio de Aldebaran",
+        "es-ES": "Torre del Reloj de Aldebaran"
+    },
+    "fA4D": {
+        "en-US": "Illusion of Abyss",
+        "pt-BR": "Ilusão do Abismo",
+        "es-ES": "Ilusión del Abismo"
+    },
+    "fQ4D": {
+        "en-US": "Glast Heim Underprison",
+        "pt-BR": "Prisão subterrânea de Glast Heim",
+        "es-ES": "Prisión subterránea de Glast Heim"
+    },
+    "fg4D": {
+        "en-US": "Rachel Ice Dungeon",
+        "pt-BR": "Calabouço de Gelo de Rachel",
+        "es-ES": "Mazmorra de Hielo de Rachel"
+    },
+    "fw4D": {
+        "en-US": "Malaya Forest",
+        "pt-BR": "Floresta de Malaya",
+        "es-ES": "Bosque de Malaya"
+    },
+    "gA4D": {
+        "en-US": "Kamidal Tunnel",
+        "pt-BR": "Túnel de Kamidal",
+        "es-ES": "Túnel de Kamidal"
+    },
+    "gQ4D": {
+        "en-US": "Prontera Underground Prison",
+        "pt-BR": "Prisão subterrânea de Prontera",
+        "es-ES": "Prisión subterránea de Prontera"
+    },
+    "gg4D": {
+        "en-US": "Nightmare Clock Tower",
+        "pt-BR": "Torre do Relógio do Pesadelo",
+        "es-ES": "Torre del Reloj de Pesadilla"
+    },
+    "gw4D": {
+        "en-US": "Glast Heim Abyss Dungeon",
+        "pt-BR": "Calabouço do Abismo de Glast Heim",
+        "es-ES": "Mazmorra del Abismo de Glast Heim"
+    },
+    "hA4D": {
+        "en-US": "Einbech Mine",
+        "pt-BR": "Mina de Einbech",
+        "es-ES": "Mina de Einbech"
+    },
+    "hQ4D": {
+        "en-US": "Odin's Temple (Past)",
+        "pt-BR": "Templo de Odin (Passado)",
+        "es-ES": "Templo de Odín (Pasado)"
+    },
+    "hg4D": {
+        "en-US": "Abyss Lake Underground Cave",
+        "pt-BR": "Caverna subterrânea do Lago do Abismo",
+        "es-ES": "Cueva subterránea del Lago del Abismo"
+    },
+    "hw4D": {
+        "en-US": "Banquet Hall of the Dead",
+        "pt-BR": "Salão do Banquete dos Mortos",
+        "es-ES": "Salón del Banquete de los Muertos"
+    },
+    "iA4D": {
+        "en-US": "Amicitia Laboratory",
+        "pt-BR": "Laboratório Amicitia",
+        "es-ES": "Laboratorio Amicitia"
     }
 }

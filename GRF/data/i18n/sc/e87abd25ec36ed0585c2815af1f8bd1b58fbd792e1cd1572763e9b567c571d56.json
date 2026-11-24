@@ -1,0 +1,1762 @@
+{
+    "IOkkDg": {
+        "en-US": "A Scientist's...",
+        "pt-BR": "De um certo cientista...",
+        "es-ES": "De cierto científico..."
+    },
+    "IekkDg": {
+        "en-US": "<Fantasy Book-002>",
+        "pt-BR": "<Livro de Ilusões-002>",
+        "es-ES": "<Libro de Ilusiones-002>"
+    },
+    "IukkDg": {
+        "en-US": "[Ink]\nDid you enjoy experiencing A Scientist's Escape Record?\nI'll take back the book you borrowed and give you a reward for finishing it.",
+        "pt-BR": "[Ink]\nVocê gostou de vivenciar Registro de Fuga de um Cientista?\nVou recolher o livro emprestado e entregar sua recompensa pela leitura completa.",
+        "es-ES": "[Ink]\n¿Disfrutaste la experiencia de Registro de escape de cierto científico?\nTe devolveré el libro que te presté y te entregaré la recompensa por terminar de leerlo."
+    },
+    "I+kkDg": {
+        "en-US": "[Ink]\nOh my, you're carrying too many items.\nCould you organize your inventory and come back?",
+        "pt-BR": "[Ink]\nNossa, você está carregando itens demais.\nPoderia organizar seu inventário e voltar depois?",
+        "es-ES": "[Ink]\nVaya, llevas demasiados objetos contigo.\n¿Podrías organizar tu inventario y volver?"
+    },
+    "JOkkDg": {
+        "en-US": "[Ink]\nUnlike the other books in the series, this one took you on a journey of exploration because the events weren't confined to a single location, right?\nThank you for sticking with it and completing the journey.",
+        "pt-BR": "[Ink]\nComo os acontecimentos não se passavam em um espaço limitado, esta obra foi criada no formato de exploração, diferente das outras séries, não é?\nAgradeço por acompanhar esta jornada até o fim sem desistir.",
+        "es-ES": "[Ink]\nA diferencia de las otras entregas de la serie, esta obra se diseñó como un recorrido de exploración porque los acontecimientos no ocurrían en un espacio limitado, ¿verdad?\nGracias por acompañarnos en este viaje sin rendirte hasta el final."
+    },
+    "JekkDg": {
+        "en-US": "[Ink]\nI'll give you <ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>,\nand <ITEM>[Butterfly Sticker]<INFO>1000926</INFO></ITEM>.\nYou can collect these items and exchange them for various goods, so visit the exchange agent near the exit.",
+        "pt-BR": "[Ink]\nVou entregar a você <ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> e\n<ITEM>[Adesivo de Borboleta]<INFO>1000926</INFO></ITEM>.\nVocê pode juntar esses itens e trocá-los por diversos produtos. Procure o responsável pelas trocas perto da saída.",
+        "es-ES": "[Ink]\nTe entregaré <ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> y\n<ITEM>[Pegatina de mariposa]<INFO>1000926</INFO></ITEM>.\nPuedes reunir estos objetos e intercambiarlos por diversos artículos. Visita al encargado de intercambios cerca de la salida."
+    },
+    "JukkDg": {
+        "en-US": "[Ink]\nWe give a small amount of EXP to our loyal Fantasy Book readers,\nbut readers who are ^4D4DFFLv. 130 or higher can choose to receive^000000\n^4D4DFFan <ITEM>[Illusion Growth Potion]<INFO>101404</INFO></ITEM> packed with EXP^000000 instead.",
+        "pt-BR": "[Ink]\nOferecemos uma pequena quantidade de experiência aos leitores assíduos de Livro de Ilusões, mas\n^4D4DFFos leitores de nível 130 ou superior podem receber, em vez de experiência,^000000\n^4D4DFFuma <ITEM>[Poção de Crescimento Fantástica]<INFO>101404</INFO></ITEM> concentrada em experiência^000000.",
+        "es-ES": "[Ink]\nOfrecemos una pequeña cantidad de experiencia a los lectores habituales de Libro de Ilusiones, pero\n^4D4DFFsi tienes nivel 130 o superior, en lugar de experiencia^000000\ntambién puedes recibir ^4D4DFF<ITEM>[Poción de Crecimiento Fantástico]<INFO>101404</INFO></ITEM> con experiencia concentrada^000000."
+    },
+    "J+kkDg": {
+        "en-US": "[Ink]\nThe number you receive depends on your level.\nLv. 130 or higher, but below Lv. 150: 1\nLv. 150 or higher, but below Lv. 170: 2\nLv. 170 or higher: 5\nWhich reward would you prefer?\nThe other item rewards will be the same.",
+        "pt-BR": "[Ink]\nA quantidade recebida na troca varia conforme o nível do leitor.\nNível 130 ou superior e inferior a 150: 1 unidade\nNível 150 ou superior e inferior a 170: 2 unidades\nNível 170 ou superior: 5 unidades\nQual recompensa você prefere receber?\nAs recompensas em itens são as mesmas.",
+        "es-ES": "[Ink]\nLa cantidad que puedes recibir depende de tu nivel.\nNivel 130 o superior e inferior a 150: 1\nNivel 150 o superior e inferior a 170: 2\nNivel 170 o superior: 5\n¿Qué recompensa prefieres recibir?\nLa recompensa de objetos es la misma."
+    },
+    "KOkkDg": {
+        "en-US": "I'll take the EXP directly.",
+        "pt-BR": "Quero receber a experiência diretamente.",
+        "es-ES": "Quiero recibir la experiencia directamente."
+    },
+    "KekkDg": {
+        "en-US": "I'll take the Illusion Growth Potions.",
+        "pt-BR": "Quero receber a Poção de Crescimento Fantástica.",
+        "es-ES": "Quiero recibir la Poción de Crecimiento Fantástico."
+    },
+    "KukkDg": {
+        "en-US": "[Ink]\nI hope this helps you grow stronger!",
+        "pt-BR": "[Ink]\nEspero que isso ajude muito no seu crescimento!",
+        "es-ES": "[Ink]\n¡Espero que sea de gran ayuda para tu crecimiento!"
+    },
+    "K+kkDg": {
+        "en-US": "You received EXP because your level is below 130.",
+        "pt-BR": "Como seu nível é inferior a 130, você recebeu experiência.",
+        "es-ES": "Como tu nivel es inferior a 130, recibiste experiencia."
+    },
+    "LOkkDg": {
+        "en-US": "[Ink]\nHuh? You don't have the book with you?\nIf you left it at home, please go get it right away.\nIt's a valuable part of the library's collection.",
+        "pt-BR": "[Ink]\nUé? Você não está com o livro?\nSe deixou em casa, vá buscá-lo logo.\nÉ um patrimônio precioso da biblioteca.",
+        "es-ES": "[Ink]\n¿Eh? ¿No tienes el libro contigo?\nSi lo dejaste en casa, ve a buscarlo cuanto antes.\nEs un valioso recurso de la biblioteca."
+    },
+    "LekkDg": {
+        "en-US": "Fantasy Book-002\nCriminal Records Series:",
+        "pt-BR": "Livro de Ilusões-002\nSérie de Registros Criminais:",
+        "es-ES": "Libro de Ilusiones-002\nSerie de registros criminales:"
+    },
+    "LukkDg": {
+        "en-US": "<FONT SIZE = 15><B>A Scientist's</B></FONT>\n<FONT SIZE = 15><B>Escape Record</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Registro de Fuga</B></FONT>\n<FONT SIZE = 15><B>de um Cientista</B></FONT>",
+        "es-ES": "<FONT SIZE = 15><B>Registro de escape</B></FONT>\n<FONT SIZE = 15><B>de cierto científico</B></FONT>"
+    },
+    "L+kkDg": {
+        "en-US": "Original work by Eisen Werner, translated by Rebellion",
+        "pt-BR": "Obra original de Eisen Werner, adaptada pela Rebelião",
+        "es-ES": "Obra original de Eisen Werner, adaptada por Rebelión"
+    },
+    "MOkkDg": {
+        "en-US": "^4D4DFF#Diary #SurvivalStory^000000",
+        "pt-BR": "^4D4DFF#Diário #RelatoDeSobrevivência^000000",
+        "es-ES": "^4D4DFF#Diario #RelatoDeSupervivencia^000000"
+    },
+    "MekkDg": {
+        "en-US": "Experience the Story",
+        "pt-BR": "Vivenciar a obra",
+        "es-ES": "Experimentar la obra"
+    },
+    "MukkDg": {
+        "en-US": "View Experience Precautions",
+        "pt-BR": "Ver precauções da experiência",
+        "es-ES": "Ver precauciones de la experiencia"
+    },
+    "M+kkDg": {
+        "en-US": "View Book Information",
+        "pt-BR": "Ver informações do livro",
+        "es-ES": "Ver información del libro"
+    },
+    "NOkkDg": {
+        "en-US": "Return Book",
+        "pt-BR": "Devolver o livro",
+        "es-ES": "Devolver el libro"
+    },
+    "NekkDg": {
+        "en-US": "[Ink]\nHello, dear reader!\nYou've come back again!\nUnfortunately, this book is still recharging its magical energy.\nIt takes time to recharge, so please come back tomorrow!",
+        "pt-BR": "[Ink]\nOlá, leitor!\nVocê voltou!\nMas este livro ainda está recarregando sua energia mágica.\nComo a recarga leva algum tempo, volte amanhã!",
+        "es-ES": "[Ink]\n¡Hola, estimado lector!\n¡Has vuelto a visitarnos!\nSin embargo, este libro todavía está recargando su poder mágico.\nLa recarga lleva tiempo, ¡así que vuelve mañana!"
+    },
+    "NukkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou are currently experiencing this story.\nSummoning the Table of Contents Fairy to guide you.\nPlease follow the fairy's instructions!",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê está vivenciando esta obra no momento.\nVamos invocar a Fada do Índice para orientar você.\nSiga as instruções da Fada do Índice para prosseguir!",
+        "es-ES": "[Registro de escape de cierto científico]\nActualmente estás experimentando esta obra.\nSe invocará al Hada del Índice para guiarte.\n¡Sigue sus indicaciones para continuar!"
+    },
+    "N+kkDg": {
+        "en-US": "[A Scientist's Escape Record]\nThis story involves exploring actual locations.\nYou may encounter situations that are difficult to handle at your current level.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra envolve a exploração de locais reais.\nDependendo do seu nível, você poderá enfrentar algumas dificuldades durante a experiência.\nO nível recomendado para vivenciar esta obra é ^4D4DFF100^000000 ou superior.",
+        "es-ES": "[Registro de escape de cierto científico]\nEsta obra consiste en explorar lugares reales.\nDebido a tu nivel, podrías encontrarte con situaciones difíciles durante la experiencia.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
+    },
+    "OOkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nThis story involves exploring actual locations.\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra envolve a exploração de locais reais.\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.",
+        "es-ES": "[Registro de escape de cierto científico]\nEsta obra consiste en explorar lugares reales.\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate."
+    },
+    "OekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nSince this story involves exploring actual locations, you will be lent a book that you can use to travel to the exploration sites.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nComo esta obra envolve exploração, vamos emprestar um livro que permitirá que você se desloque até os locais de exploração.",
+        "es-ES": "[Registro de escape de cierto científico]\nComo esta obra requiere explorar lugares reales, se te prestará un libro que podrás utilizar para trasladarte a los lugares de exploración."
+    },
+    "OukkDg": {
+        "en-US": "[A Scientist's Escape Record]\nFor your safety, please pay close attention to your surroundings at each exploration site.\nOnce you have reviewed all the precautions, we will begin the experience.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nPara garantir uma experiência segura, observe atentamente os arredores dos locais de exploração.\nSe você leu todas as precauções, vamos iniciar a experiência.",
+        "es-ES": "[Registro de escape de cierto científico]\nPara disfrutar de una experiencia segura, presta atención a los alrededores de los lugares de exploración.\nSi has leído todas las precauciones, comenzaremos la experiencia."
+    },
+    "O+kkDg": {
+        "en-US": "Begin.",
+        "pt-BR": "Iniciar.",
+        "es-ES": "Comenzar."
+    },
+    "POkkDg": {
+        "en-US": "Cancel.",
+        "pt-BR": "Cancelar.",
+        "es-ES": "Cancelar."
+    },
+    "PekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nSince you will be borrowing a physical book for this experience, you need enough inventory space to store it.\nPlease organize your inventory and try borrowing the book again.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nComo esta obra exige o empréstimo de um livro físico, você precisa ter espaço suficiente para guardá-lo.\nOrganize seu inventário e tente pegar o livro emprestado novamente.",
+        "es-ES": "[Registro de escape de cierto científico]\nPara experimentar esta obra, se te prestará un libro físico, por lo que necesitas espacio suficiente para guardarlo.\nOrganiza tu inventario y vuelve a solicitar el préstamo."
+    },
+    "PukkDg": {
+        "en-US": "[A Scientist's Escape Record]",
+        "pt-BR": "[Registro de Fuga de um Cientista]",
+        "es-ES": "[Registro de escape de cierto científico]"
+    },
+    "P+kkDg": {
+        "en-US": "<I>This is a reconstructed account based on the audio recordings of a scientist who escaped from the scene of a raid on an illegal research facility, reviewed and compiled by Rebellion.</I>",
+        "pt-BR": "<I>Este é um registro de áudio de um cientista que fugiu durante uma operação de descoberta de um laboratório ilegal, revisado e reconstruído pela Rebelião.</I>",
+        "es-ES": "<I>Este documento es una reconstrucción de las grabaciones de voz de un científico que huyó durante una redada en un laboratorio ilegal. Rebelión revisó y reconstruyó su contenido.</I>"
+    },
+    "QOkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou will soon be transported to the location where your exploration experience will begin.\nOnce you arrive, find ^4D4DFFA Scientist's Escape Record Chapter 1-1^000000 and follow the instructions provided there.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê será transportado em breve para o local da experiência de exploração.\nAo chegar, procure ^4D4DFFRegistro de Fuga de um Cientista Capítulo 1-1^000000 e siga as instruções disponíveis no local.",
+        "es-ES": "[Registro de escape de cierto científico]\nPronto serás trasladado al lugar donde comenzará la experiencia de exploración.\nUna vez allí, busca ^4D4DFFRegistro de escape de cierto científico Capítulo 1-1^000000 y sigue las indicaciones que encuentres en el lugar."
+    },
+    "QekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou have canceled.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê cancelou.",
+        "es-ES": "[Registro de escape de cierto científico]\nHas cancelado."
+    },
+    "QukkDg": {
+        "en-US": "[A Scientist's Escape Record]\nThis is an interactive book that takes you to actual locations for exploration.\nSince the experience takes place in the field, you must be strong enough to protect yourself.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra é um livro interativo que envolve a exploração de locais reais.\nComo a experiência ocorre em áreas reais do jogo, você precisa ter habilidades suficientes para se proteger.\nO nível recomendado para vivenciar esta obra é ^4D4DFF100^000000 ou superior.",
+        "es-ES": "[Registro de escape de cierto científico]\nEsta obra es un libro interactivo que consiste en explorar lugares reales.\nComo la experiencia se desarrolla en el campo, necesitas contar con la capacidad suficiente para protegerte.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
+    },
+    "Q+kkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.\nIf you wish to stop the experience, activate the book to summon the Table of Contents Fairy.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.\nSe quiser interromper a experiência, ative o livro para invocar a Fada do Índice.",
+        "es-ES": "[Registro de escape de cierto científico]\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate.\nSi deseas interrumpir la experiencia, activa el libro para invocar al Hada del Índice."
+    },
+    "ROkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nFantasy Book:002\nCriminal Records Series\nOriginal Work: Eisen Werner\nAdapted by: Rebellion\nCategory: Interactive Exploration Book\nRecommended Level: Lv100",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nLivro de Ilusões:002\nSérie de Registros Criminais\nObra original: Eisen Werner\nAdaptação: Rebelião\nCategoria: Livro interativo de exploração\nNível recomendado: Lv100",
+        "es-ES": "[Registro de escape de cierto científico]\nLibro de Ilusiones:002\nSerie de registros criminales\nObra original: Eisen Werner\nAdaptación: Rebelión\nCategoría: Libro interactivo de exploración\nNivel recomendado para la experiencia: Lv100"
+    },
+    "RekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou can return the book you borrowed.\nReturning it will reset all your progress.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê pode devolver o livro emprestado.\nSe devolvê-lo, todo o seu progresso será reiniciado.",
+        "es-ES": "[Registro de escape de cierto científico]\nPuedes devolver el libro que tienes en préstamo.\nSi lo devuelves, se reiniciará todo el progreso realizado hasta ahora."
+    },
+    "RukkDg": {
+        "en-US": "Return Book.",
+        "pt-BR": "Devolver.",
+        "es-ES": "Devolver."
+    },
+    "R+kkDg": {
+        "en-US": "Keep Reading.",
+        "pt-BR": "Continuar lendo.",
+        "es-ES": "Seguir leyendo."
+    },
+    "SOkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nThank you for experiencing this story.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nAgradecemos por vivenciar esta obra.",
+        "es-ES": "[Registro de escape de cierto científico]\nGracias por disfrutar de esta obra."
+    },
+    "SekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou have no book to return.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê não tem nenhum livro para devolver.",
+        "es-ES": "[Registro de escape de cierto científico]\nNo tienes ningún libro para devolver."
+    },
+    "SukkDg": {
+        "en-US": "[A Scientist's Escape Record]\nYou'll receive a special reward for finishing this story, so don't miss out!",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê receberá uma pequena recompensa ao concluir a leitura desta obra. Não perca!",
+        "es-ES": "[Registro de escape de cierto científico]\n¡No te pierdas las recompensas que recibirás al completar la lectura de esta obra!"
+    },
+    "S+kkDg": {
+        "en-US": "Chapter 1-1",
+        "pt-BR": "Capítulo 1-1",
+        "es-ES": "Capítulo 1-1"
+    },
+    "TOkkDg": {
+        "en-US": "A Scientist's Escape Record",
+        "pt-BR": "Registro de Fuga de um Cientista",
+        "es-ES": "Registro de escape de cierto científico"
+    },
+    "TekkDg": {
+        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before beginning this experience.\nAre your surroundings safe?",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nOs arredores estão seguros?",
+        "es-ES": "[Registro de escape de cierto científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\n¿Es seguro el entorno?"
+    },
+    "TukkDg": {
+        "en-US": "It's safe.",
+        "pt-BR": "Está seguro.",
+        "es-ES": "Es seguro."
+    },
+    "T+kkDg": {
+        "en-US": "It's not safe.",
+        "pt-BR": "Não está seguro.",
+        "es-ES": "No es seguro."
+    },
+    "UOkkDg": {
+        "en-US": "A Scientist's Escape Record\nChapter 1-1",
+        "pt-BR": "Registro de Fuga de um Cientista\nCapítulo 1-1",
+        "es-ES": "Registro de escape de cierto científico\nCapítulo 1-1"
+    },
+    "UekkDg": {
+        "en-US": "The Table of Contents Fairy will be summoned to guide you.",
+        "pt-BR": "A Fada do Índice será invocada para orientar o progresso.",
+        "es-ES": "Se invocará al Hada del Índice para guiarte."
+    },
+    "UukkDg": {
+        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before continuing the experience.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nGaranta a segurança dos arredores antes de iniciar a experiência desta obra.",
+        "es-ES": "[Registro de escape de cierto científico]\nAsegúrate de que los alrededores sean seguros antes de comenzar la experiencia de esta obra."
+    },
+    "U+kkDg": {
+        "en-US": "[Ink]\nHello, dear reader!\nThank you for choosing A Scientist's Escape Record~!",
+        "pt-BR": "[Ink]\nOlá, leitor!\nAgradeço por escolher Registro de Fuga de um Cientista~!",
+        "es-ES": "[Ink]\n¡Hola, estimado lector!\n¡Gracias por elegir Registro de escape de cierto científico~!"
+    },
+    "VOkkDg": {
+        "en-US": "[Ink]\nIn this story, you'll take on the role of ^4D4DFFNavi^000000, one of the characters.\nNavi is an AI assistant capable of recording video.",
+        "pt-BR": "[Ink]\nNesta obra, você assumirá o papel de ^4D4DFFNavi^000000, uma personagem da história.\nNavi é uma assistente de inteligência artificial capaz de gravar vídeos.",
+        "es-ES": "[Ink]\nEn esta obra asumirás el papel de ^4D4DFFNavi^000000, un personaje de la historia.\nNavi es una asistente de inteligencia artificial capaz de grabar videos."
+    },
+    "VekkDg": {
+        "en-US": "[Ink]\nEisen Werner used Navi to record his experiments and daily activities.\nIn this story, you'll play the role of Navi and listen to Eisen Werner's account.",
+        "pt-BR": "[Ink]\nEisen Werner costumava registrar seus experimentos e sua rotina diária por meio de Navi.\nNesta obra, você assumirá o papel de Navi e poderá ouvir a história de Eisen Werner.",
+        "es-ES": "[Ink]\nEisen Werner solía utilizar a Navi para registrar sus experimentos y actividades diarias.\nEn esta obra asumirás el papel de Navi y podrás escuchar la historia de Eisen Werner."
+    },
+    "VukkDg": {
+        "en-US": "[Ink]\nWhile playing the role of Navi, your actions and dialogue will be restricted.\nSince this is an exploration-based experience, combat elements have also been added to keep things interesting.",
+        "pt-BR": "[Ink]\nEnquanto estiver desempenhando o papel de Navi, suas ações e falas serão limitadas.\nComo esta é uma experiência de exploração, também foram adicionados elementos de combate para evitar que fique entediante.",
+        "es-ES": "[Ink]\nMientras desempeñes el papel de Navi, tus acciones y palabras estarán restringidas.\nComo se trata de una experiencia de exploración, también se han incluido elementos de combate para que no te aburras."
+    },
+    "V+kkDg": {
+        "en-US": "[Table of Contents Fairy]\nWell then,\nA Scientist's Escape Record\nbegins now.",
+        "pt-BR": "[Fada do Índice]\nEntão,\nvamos começar\nRegistro de Fuga de um Cientista.",
+        "es-ES": "[Hada del Índice]\nEntonces,\ncomienza\nRegistro de escape de cierto científico."
+    },
+    "WOkkDg": {
+        "en-US": "[Eisen Werner]\nNavi, begin recording.\nCurrent location: a field near Hugel.\nI've arrived at one of the designated emergency escape points.",
+        "pt-BR": "[Eisen Werner]\nNavi, comece a gravação.\nLocalização atual: campo próximo a Hugel.\nCheguei a um dos pontos de fuga preparados para emergências.",
+        "es-ES": "[Eisen Werner]\nNavi, comienza a grabar.\nUbicación actual: campo cercano a Hugel.\nHe llegado a uno de los puntos de escape previstos para emergencias."
+    },
+    "WekkDg": {
+        "en-US": "[Eisen Werner]\nI'll head to Hugel, get some rest, and then make my way to Illusion's base.\nI've lost the laboratory, but I still have the key experimental records, so there's no problem.",
+        "pt-BR": "[Eisen Werner]\nAgora vou até Hugel para descansar e depois seguirei para a base da Ilusão.\nPerdi o laboratório, mas ainda tenho os principais registros dos experimentos, então não há problema.",
+        "es-ES": "[Eisen Werner]\nAhora me dirigiré a Hugel para descansar y luego iré a la base de Ilusión.\nAunque me arrebataron el laboratorio, todavía conservo los principales registros de los experimentos, así que no hay problema."
+    },
+    "WukkDg": {
+        "en-US": "[Eisen Werner]\nPhew...\nFirst, I need somewhere safe.\nNavi, which way is the town?",
+        "pt-BR": "[Eisen Werner]\nUfa...\nPrimeiro, preciso de um lugar seguro.\nNavi, por onde devo ir para chegar à cidade?",
+        "es-ES": "[Eisen Werner]\nUf...\nPrimero necesito encontrar un lugar seguro.\nNavi, ¿por dónde debo ir para llegar al pueblo?"
+    },
+    "W+kkDg": {
+        "en-US": "[Navi] Meow! Guiding you to the nearest town!",
+        "pt-BR": "[Navi] Miau! Vou guiar você até a cidade mais próxima!",
+        "es-ES": "[Navi] ¡Miau! ¡Te guiaré al pueblo más cercano!"
+    },
+    "XOkkDg": {
+        "en-US": "Eisen Werner: Hmm. Navi, what monsters inhabit this area?",
+        "pt-BR": "Eisen Werner: Hmm. Navi, quais monstros habitam esta região?",
+        "es-ES": "Eisen Werner: Mmm. Navi, ¿qué monstruos habitan por aquí?"
+    },
+    "XekkDg": {
+        "en-US": "[Navi] Meow! This area is a Novus habitat. Multiple Novus detected!",
+        "pt-BR": "[Navi] Miau! Esta região é o habitat dos Novus. Vários Novus detectados!",
+        "es-ES": "[Navi] ¡Miau! Esta zona es el hábitat de los Novus. ¡Se han detectado numerosos Novus!"
+    },
+    "XukkDg": {
+        "en-US": "[Eisen Werner]\nI see.\nI suppose I'll have to clear the Novus from our route for safety.\nNavi, go drive away the nearby Novus.\nMake sure the path is safe.",
+        "pt-BR": "[Eisen Werner]\nEntendo.\nParece que preciso eliminar os Novus do caminho para garantir a segurança.\nNavi, vá expulsar os Novus das proximidades.\nGaranta que o caminho esteja seguro.",
+        "es-ES": "[Eisen Werner]\nYa veo.\nPor seguridad, será mejor despejar la ruta de los Novus.\nNavi, ve a ahuyentar a los Novus cercanos.\nAsegúrate de que el camino sea seguro."
+    },
+    "X+kkDg": {
+        "en-US": "[Eisen Werner]\nWe'll move once the area is secure.",
+        "pt-BR": "[Eisen Werner]\nVamos seguir viagem quando a segurança estiver garantida.",
+        "es-ES": "[Eisen Werner]\nNos moveremos cuando la zona sea segura."
+    },
+    "YOkkDg": {
+        "en-US": "Eisen Werner",
+        "pt-BR": "Eisen Werner",
+        "es-ES": "Eisen Werner"
+    },
+    "YekkDg": {
+        "en-US": "[Eisen Werner]\nNavi, deal with the Novus in the area and secure the route.\nWe'll move once the area is safe.",
+        "pt-BR": "[Eisen Werner]\nNavi, elimine os Novus das proximidades e garanta a segurança.\nVamos seguir viagem quando a segurança estiver garantida.",
+        "es-ES": "[Eisen Werner]\nNavi, elimina a los Novus que habitan cerca y asegura la zona.\nNos moveremos cuando la zona sea segura."
+    },
+    "YukkDg": {
+        "en-US": "[Eisen Werner]\nNavi, begin recording.\nJudging by the appearance of these Novus, this must be a breeding ground.\nAbyss Lake must be nearby.",
+        "pt-BR": "[Eisen Werner]\nNavi, comece a gravação.\nPela aparência dos Novus, é possível concluir que este é um local de criação de filhotes.\nO Lago do Abismo deve estar próximo.",
+        "es-ES": "[Eisen Werner]\nNavi, comienza a grabar.\nPor el aspecto de los Novus, puedo deducir que este lugar es una zona de cría.\nEl Lago del Abismo debe estar cerca."
+    },
+    "Y+kkDg": {
+        "en-US": "[Eisen Werner]\nThe hatchling stage of the dragon species Ferus, which inhabits Abyss Lake, is known as Novus,\nbut this classification is inappropriate because it disregards their attributes and characteristics.",
+        "pt-BR": "[Eisen Werner]\nEmbora os dragões Ferus que habitam o Lago do Abismo sejam chamados de Novus durante a fase de filhotes recém-nascidos,\nessa classificação não é adequada, pois ignora seus elementos e características.",
+        "es-ES": "[Eisen Werner]\nAunque se llama Novus a las crías de la especie de dragón Ferus que habita en el Lago del Abismo,\nesta clasificación no es adecuada porque ignora sus atributos y características."
+    },
+    "ZOkkDg": {
+        "en-US": "[Eisen Werner]\n.... Sigh. What am I doing?\nNavi, guide me along the route again.",
+        "pt-BR": "[Eisen Werner]\n.... Suspiro. O que estou fazendo?\nNavi, indique a rota novamente.",
+        "es-ES": "[Eisen Werner]\n.... Suspiro. ¿Qué estoy haciendo?\nNavi, vuelve a indicarme la ruta."
+    },
+    "ZekkDg": {
+        "en-US": "[Navi] Meow! Guiding you along the route!",
+        "pt-BR": "[Navi] Miau! Vou indicar a rota!",
+        "es-ES": "[Navi] ¡Miau! ¡Te indicaré la ruta!"
+    },
+    "ZukkDg": {
+        "en-US": "Eisen Werner: Let's move quietly so we don't provoke the Novus.",
+        "pt-BR": "Eisen Werner: Vamos seguir em silêncio para não provocar os Novus.",
+        "es-ES": "Eisen Werner: Avancemos en silencio para no provocar a los Novus."
+    },
+    "Z+kkDg": {
+        "en-US": "Checkpoint 2-1",
+        "pt-BR": "Ponto de Controle 2-1",
+        "es-ES": "Punto de control 2-1"
+    },
+    "aOkkDg": {
+        "en-US": "Starting Checkpoint 2-1.",
+        "pt-BR": "Iniciando o Ponto de Controle 2-1.",
+        "es-ES": "Comienza el punto de control 2-1."
+    },
+    "aekkDg": {
+        "en-US": "[Eisen Werner]\nPhew.... It's been a while since I've been outdoors. I'm exhausted.\nEven this small hill is quite a struggle.\nBut Navi...",
+        "pt-BR": "[Eisen Werner]\nUfa.... Faz tanto tempo que não saio ao ar livre que estou exausto.\nMesmo sendo uma colina baixa, é bastante cansativo.\nMas, Navi...",
+        "es-ES": "[Eisen Werner]\nUf.... Hace mucho que no salgo al aire libre. Debe ser por eso que estoy tan cansado.\nAunque es una colina baja, cuesta bastante subirla.\nPero, Navi..."
+    },
+    "aukkDg": {
+        "en-US": "[Eisen Werner]\nThere's a path down there that seems to lead in the same direction, doesn't it?\nWhy did you guide me over the hill?\nIs there an error in the terrain data?",
+        "pt-BR": "[Eisen Werner]\nHá outro caminho lá embaixo. Não segue na mesma direção?\nPor que você me guiou pela colina?\nHá algum erro nos dados do terreno?",
+        "es-ES": "[Eisen Werner]\nHay otro camino más abajo. ¿No va en la misma dirección?\n¿Por qué me guiaste por la colina?\n¿Hay algún error en los datos del terreno?"
+    },
+    "a+kkDg": {
+        "en-US": "[Navi] Meow! New route discovered!!",
+        "pt-BR": "[Navi] Miau! Nova rota descoberta!!",
+        "es-ES": "[Navi] ¡Miau! ¡¡He encontrado una nueva ruta!!"
+    },
+    "bOkkDg": {
+        "en-US": "Eisen Werner: What? Are you saying that path wasn't in the data to begin with? What about the route to Hugel?",
+        "pt-BR": "Eisen Werner: O quê? Quer dizer que esse caminho nem estava nos dados? E a rota até Hugel?",
+        "es-ES": "Eisen Werner: ¿Qué? ¿Quieres decir que ese camino ni siquiera estaba registrado en los datos? ¿Y la ruta a Hugel?"
+    },
+    "bekkDg": {
+        "en-US": "[Navi] Meow! Route data to Hugel is complete. Navigation is available immediately!",
+        "pt-BR": "[Navi] Miau! Os dados da rota até Hugel estão perfeitos. Posso indicar o caminho imediatamente!",
+        "es-ES": "[Navi] ¡Miau! Los datos de la ruta a Hugel están completos. ¡Puedo guiarte de inmediato!"
+    },
+    "bukkDg": {
+        "en-US": "Eisen Werner: Then that path must be fairly new. It has to be.",
+        "pt-BR": "Eisen Werner: Então aquele caminho deve ter surgido recentemente. Só pode ser isso.",
+        "es-ES": "Eisen Werner: Entonces debe ser un camino que apareció hace poco. Más vale que así sea."
+    },
+    "b+kkDg": {
+        "en-US": "Eisen Werner: I'm uneasy about this, but let's get going.",
+        "pt-BR": "Eisen Werner: Ainda estou apreensivo. Mas vamos em frente.",
+        "es-ES": "Eisen Werner: Aunque no me da mucha confianza. En fin, sigamos adelante."
+    },
+    "cOkkDg": {
+        "en-US": "Chapter 1-2",
+        "pt-BR": "Capítulo 1-2",
+        "es-ES": "Capítulo 1-2"
+    },
+    "cekkDg": {
+        "en-US": "Starting Chapter 1-2.",
+        "pt-BR": "Iniciando o Capítulo 1-2.",
+        "es-ES": "Comienza el capítulo 1-2."
+    },
+    "cukkDg": {
+        "en-US": "[Eisen Werner]\nPhew.. This path is rougher than I expected.\nNavi, is this really the best route?\nWon't we end up at Abyss Lake if we keep going this way?",
+        "pt-BR": "[Eisen Werner]\nUfa.. O caminho é mais difícil do que eu imaginava.\nNavi, esta é realmente a melhor rota?\nSe continuarmos assim, não vamos acabar chegando ao Lago do Abismo?",
+        "es-ES": "[Eisen Werner]\nUf... El camino es más difícil de lo que esperaba.\nNavi, ¿esta es la mejor ruta?\nSi seguimos por aquí, ¿no llegaremos al Lago del Abismo?"
+    },
+    "c+kkDg": {
+        "en-US": "[Eisen Werner]\nHold on, boy. Are you from Hugel?",
+        "pt-BR": "[Eisen Werner]\nEspere, garoto. Você mora em Hugel?",
+        "es-ES": "[Eisen Werner]\nEspera, muchacho. ¿Eres de Hugel?"
+    },
+    "dOkkDg": {
+        "en-US": "[Village Boy]\nYeah? What's the matter?",
+        "pt-BR": "[Garoto da Vila]\nMoro, sim. O que foi?",
+        "es-ES": "[Niño del pueblo]\nSí, ¿por qué? ¿Qué sucede?"
+    },
+    "dekkDg": {
+        "en-US": "[Eisen Werner]\nThis area is dangerous because of the Novus. What are you doing out here alone?\nIs the town nearby?",
+        "pt-BR": "[Eisen Werner]\nEsta região é perigosa por causa dos Novus. Como você está aqui sozinho?\nA vila fica perto daqui?",
+        "es-ES": "[Eisen Werner]\nEsta zona es peligrosa por los Novus. ¿Qué haces aquí tú solo?\n¿Acaso el pueblo está cerca?"
+    },
+    "dukkDg": {
+        "en-US": "[Village Boy]\nOh, is that all?\nThere's a safe shortcut that goes around Abyss Lake.",
+        "pt-BR": "[Garoto da Vila]\nAh, era só isso?\nExiste um atalho seguro que contorna o Lago do Abismo.",
+        "es-ES": "[Niño del pueblo]\nAh, ¿solo era eso?\nHay un atajo seguro que rodea el Lago del Abismo sin tener que pasar por él."
+    },
+    "d+kkDg": {
+        "en-US": "[Village Boy]\nAre you trying to get to Hugel?\nWant me to show you the safe shortcut? It's safe enough even for a kid like me.",
+        "pt-BR": "[Garoto da Vila]\nO senhor está tentando chegar a Hugel?\nQuer que eu mostre o atalho seguro? Até uma criança como eu pode passar por lá sem perigo.",
+        "es-ES": "[Niño del pueblo]\n¿Acaso quiere ir a Hugel?\n¿Quiere que le indique el atajo seguro? Es tan seguro que hasta un niño como yo puede recorrerlo sin problemas."
+    },
+    "eOkkDg": {
+        "en-US": "[Eisen Werner]\nI'd appreciate that.\nWhat a kind boy.",
+        "pt-BR": "[Eisen Werner]\nEu agradeceria muito.\nVocê é um garoto gentil.",
+        "es-ES": "[Eisen Werner]\nTe lo agradecería mucho.\nQué niño tan amable."
+    },
+    "eekkDg": {
+        "en-US": "[Village Boy]\nFor free?",
+        "pt-BR": "[Garoto da Vila]\nE vou fazer isso de graça?",
+        "es-ES": "[Niño del pueblo]\n¿Y qué me dará a cambio?"
+    },
+    "eukkDg": {
+        "en-US": "[Eisen Werner]\nI'll make sure you're well rewarded. Is there something you want?",
+        "pt-BR": "[Eisen Werner]\nVou recompensar você muito bem. Tem algo que deseja?",
+        "es-ES": "[Eisen Werner]\nTe recompensaré bien. ¿Hay algo que quieras?"
+    },
+    "e+kkDg": {
+        "en-US": "[Village Boy]\nThen help me find some Fairy Grass, mister.\nI heard someone saw it around here, but I can't find it.\nFairy Grass looks something like this ......",
+        "pt-BR": "[Garoto da Vila]\nEntão me ajude a encontrar a Erva das Fadas.\nDisseram que viram uma por aqui, mas não consigo encontrar.\nA Erva das Fadas é uma planta assim ......",
+        "es-ES": "[Niño del pueblo]\nEntonces, señor, ayúdeme a buscar hierba de hada.\nDicen que la vieron por aquí, pero no logro encontrarla.\nLa hierba de hada tiene este aspecto ......"
+    },
+    "fOkkDg": {
+        "en-US": "[Eisen Werner]\nHmm.\nI've never heard of that plant. Perhaps it's a local name.\nNavi, find a plant that matches the description.",
+        "pt-BR": "[Eisen Werner]\nHmm.\nNunca ouvi falar dessa planta. Talvez seja um nome usado apenas nesta região.\nNavi, procure uma planta que corresponda à descrição.",
+        "es-ES": "[Eisen Werner]\nMmm.\nNunca había oído hablar de esa planta. ¿Será un nombre que solo se usa en esta región?\nNavi, busca una planta que coincida con la descripción."
+    },
+    "fekkDg": {
+        "en-US": "[Navi] Meow! Searching the area for a plant matching the description of Fairy Grass.",
+        "pt-BR": "[Navi] Miau! Vou vasculhar esta região em busca de uma planta que corresponda à Erva das Fadas.",
+        "es-ES": "[Navi] ¡Miau! Buscaré en esta zona una planta que coincida con la descripción de la hierba de hada."
+    },
+    "fukkDg": {
+        "en-US": "Boy: Whoa, that's amazing. It can talk!",
+        "pt-BR": "Garoto: Uau, que incrível. Ela até fala.",
+        "es-ES": "Niño: ¡Oh, qué increíble! ¡También habla!"
+    },
+    "f+kkDg": {
+        "en-US": "[Eisen Werner]\nHe called it Fairy Grass.\nNavi, find a plant that looks like the one the boy described.\nHe said it grows around here, so we should find it if we search nearby.",
+        "pt-BR": "[Eisen Werner]\nEle disse Erva das Fadas.\nNavi, procure uma planta com a aparência descrita pelo garoto.\nComo ele disse que fica nesta região, devemos encontrá-la procurando nas proximidades.",
+        "es-ES": "[Eisen Werner]\nDijo que se llamaba hierba de hada.\nNavi, busca una planta que tenga el aspecto que describió el muchacho.\nSi está por esta zona, deberías encontrarla buscando en los alrededores."
+    },
+    "gOkkDg": {
+        "en-US": "Boy",
+        "pt-BR": "Garoto",
+        "es-ES": "Niño"
+    },
+    "gekkDg": {
+        "en-US": "[Village Boy]\nYou look pretty amazing yourself.\nAnyway, Fairy Grass has these plump leaves that......\n(The boy continues his explanation. Sufficient information has been recorded.)",
+        "pt-BR": "[Garoto da Vila]\nMas você também tem uma aparência muito curiosa.\nEnfim, a Erva das Fadas tem umas folhas bem gordinhas que......\n(O garoto continua explicando. Informações suficientes foram registradas.)",
+        "es-ES": "[Niño del pueblo]\nPero tú también tienes un aspecto muy curioso.\nEn fin, la hierba de hada tiene unas hojas así de gruesas y redondeadas ......\n(El niño continúa con su explicación. Se ha ingresado suficiente información)."
+    },
+    "gukkDg": {
+        "en-US": "Unusual Grass",
+        "pt-BR": "Erva Estranha",
+        "es-ES": "Hierba extraña"
+    },
+    "g+kkDg": {
+        "en-US": "[A Scientist's Escape Record]\nThick leaves are visible beneath a low shrub. They look like two hands cupped together, concealing something precious.\nCould this be the Fairy Grass the village boy mentioned?",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nSob um arbusto baixo, é possível ver folhas grossas e carnudas. Elas parecem duas mãos unidas, escondendo algo precioso entre si.\nSerá que esta é a Erva das Fadas mencionada pelo garoto da vila?",
+        "es-ES": "[Registro de escape de cierto científico]\nBajo un arbusto bajo se distinguen unas hojas gruesas y carnosas. Parecen dos manos juntas que ocultan algo valioso entre ellas.\n¿Será esta la hierba de hada de la que habló el niño?"
+    },
+    "hOkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nAre your surroundings safe?\nIf the area is secure, please proceed to the next step.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nOs arredores estão seguros?\nSe a segurança estiver garantida, prossiga para a próxima etapa.",
+        "es-ES": "[Registro de escape de cierto científico]\n¿Es seguro el entorno?\nSi la zona es segura, continúa con el siguiente paso."
+    },
+    "hekkDg": {
+        "en-US": "Continue.",
+        "pt-BR": "Continuar.",
+        "es-ES": "Continuar."
+    },
+    "hukkDg": {
+        "en-US": "Do Not Continue.",
+        "pt-BR": "Não continuar.",
+        "es-ES": "No continuar."
+    },
+    "h+kkDg": {
+        "en-US": "Navi activated a signal light to alert its user, Eisen Werner.\nIt's time to confirm whether the plant is indeed Fairy Grass.",
+        "pt-BR": "Navi acendeu uma luz de sinalização para que seu usuário, Eisen Werner, pudesse localizá-la.\nChegou a hora de verificar se a planta encontrada é realmente a Erva das Fadas.",
+        "es-ES": "Navi encendió una luz de señalización para que su usuario, Eisen Werner, pudiera verla.\nEs hora de comprobar si la planta encontrada es realmente hierba de hada."
+    },
+    "iOkkDg": {
+        "en-US": "[Eisen Werner]\nNavi, did you find a plant that matches the criteria?\nHmm. This is it ..?\n....?",
+        "pt-BR": "[Eisen Werner]\nNavi, encontrou uma planta que atende aos critérios?\nHmm. É esta aqui ..?\n....?",
+        "es-ES": "[Eisen Werner]\nNavi, ¿encontraste una planta que cumpla con las condiciones?\nMmm. ¿Dices que es esta ..?\n....?"
+    },
+    "iekkDg": {
+        "en-US": "[Eisen Werner]\nThis is definitely... !",
+        "pt-BR": "[Eisen Werner]\nIsto é sem dúvida... !",
+        "es-ES": "[Eisen Werner]\n¡Esto es claramente...!"
+    },
+    "iukkDg": {
+        "en-US": "[Village Boy]\nOh, it really is Fairy Grass!\nSee? I knew it was here!\nAmazing! You said your name was Navi, right? Are you a fairy too?",
+        "pt-BR": "[Garoto da Vila]\nAh, é mesmo a Erva das Fadas!\nEu sabia que tinha uma por aqui!\nIncrível. Seu nome era Navi, não era? Você também é uma fada?",
+        "es-ES": "[Niño del pueblo]\n¡Oh, de verdad es hierba de hada!\n¡Sabía que había por aquí!\n¡Increíble! ¿Dijiste que te llamabas Navi? ¿Tú también eres un hada?"
+    },
+    "i+kkDg": {
+        "en-US": "[Eisen Werner]\nNavi is an AI assistant android, not some fairy.\nBut why is that thing here?",
+        "pt-BR": "[Eisen Werner]\nNavi é uma assistente robótica com inteligência artificial. Não é uma fada.\nMas por que isso está aqui?",
+        "es-ES": "[Eisen Werner]\nNavi es una asistente androide con inteligencia artificial. No es ninguna hada.\nPero ¿qué hace eso aquí?"
+    },
+    "jOkkDg": {
+        "en-US": "[Eisen Werner]\nI'm certain we disposed of it back then.... Could it have grown in the wild?\nHey, kid. What are you planning to do with it?",
+        "pt-BR": "[Eisen Werner]\nTenho certeza de que descartei isso naquela época.... Será que cresceu espontaneamente?\nEi, garoto. O que pretende fazer com isso?",
+        "es-ES": "[Eisen Werner]\nEstoy seguro de que lo deseché en aquel entonces.... ¿Acaso creció por su cuenta?\nOye, niño. ¿Qué piensas hacer con eso?"
+    },
+    "jekkDg": {
+        "en-US": "[Village Boy]\nWhat else? I'll mark the spot and transplant it into a flowerpot later.\nI'm going to grow it in my room. Then I can brag about having a fairy too!",
+        "pt-BR": "[Garoto da Vila]\nO que mais eu faria? Vou marcar bem o lugar e depois transplantar para um vaso.\nVou cultivar no meu quarto. Também vou me gabar de ter uma fada.",
+        "es-ES": "[Niño del pueblo]\n¿Qué voy a hacer? Marcaré bien el lugar y después la trasplantaré a una maceta.\nLa cuidaré en mi habitación. ¡Así podré presumir de que también tengo un hada!"
+    },
+    "jukkDg": {
+        "en-US": "[Eisen Werner]\nIn that case, keep it out of direct sunlight and place it somewhere shady.\nWhen its leaves are closed together, don't try to force them open.",
+        "pt-BR": "[Eisen Werner]\nNesse caso, evite a luz solar direta e deixe a planta em um lugar sombreado.\nQuando as folhas estiverem fechadas, não tente abri-las à força.",
+        "es-ES": "[Eisen Werner]\nEntonces, evita la luz solar directa y colócala en un lugar sombreado.\nCuando las hojas estén cerradas, no intentes abrirlas a la fuerza."
+    },
+    "j+kkDg": {
+        "en-US": "[Eisen Werner]\nAnd as for watering... Give it a little sugar water around the roots.\nOtherwise, regular water is fine.",
+        "pt-BR": "[Eisen Werner]\nQuanto à água... Coloque um pouco de água com açúcar ao redor das raízes.\nFora isso, pode usar água comum.",
+        "es-ES": "[Eisen Werner]\nY en cuanto al riego... échale un poco de agua con azúcar alrededor de las raíces.\nEl resto del tiempo puedes regarla con agua normal."
+    },
+    "kOkkDg": {
+        "en-US": "[Village Boy]\nWow..... How do you know all that?",
+        "pt-BR": "[Garoto da Vila]\nUau..... Como o senhor sabe de tudo isso?",
+        "es-ES": "[Niño del pueblo]\nVaya..... ¿Cómo sabe tantas cosas?"
+    },
+    "kekkDg": {
+        "en-US": "[Eisen Werner]\nCan't you tell from what I'm wearing, you cheeky brat?\nNow hurry up and show me the shortcut to Hugel, as promised.",
+        "pt-BR": "[Eisen Werner]\nNão consegue perceber pelas minhas roupas, seu moleque atrevido?\nAgora, cumpra sua promessa e mostre logo o atalho para Hugel.",
+        "es-ES": "[Eisen Werner]\n¿No te das cuenta por mi ropa, mocoso insolente?\nAhora cumple tu promesa y muéstrame el atajo a Hugel."
+    },
+    "kukkDg": {
+        "en-US": "[Village Boy]\nYeah, yeah. Adults, I swear.",
+        "pt-BR": "[Garoto da Vila]\nTá bom, tá bom. Esses adultos, viu.",
+        "es-ES": "[Niño del pueblo]\nSí, sí. Los adultos siempre son iguales."
+    },
+    "k+kkDg": {
+        "en-US": "Grass is growing between the shrubs.",
+        "pt-BR": "Há uma planta crescendo entre os arbustos.",
+        "es-ES": "Hay hierba creciendo entre los arbustos."
+    },
+    "lOkkDg": {
+        "en-US": "Chapter 1-3",
+        "pt-BR": "Capítulo 1-3",
+        "es-ES": "Capítulo 1-3"
+    },
+    "lekkDg": {
+        "en-US": "Starting Chapter 1-3.",
+        "pt-BR": "Iniciando o Capítulo 1-3.",
+        "es-ES": "Comienza el capítulo 1-3."
+    },
+    "lukkDg": {
+        "en-US": "[Eisen Werner]\nHelping that kid was a good decision.\nThanks to him, I was able to get some proper rest.\nBut what happened to that chimera?",
+        "pt-BR": "[Eisen Werner]\nAjudar aquele garoto foi uma boa decisão.\nGraças a ele, pude descansar confortavelmente.\nMas o que aconteceu com aquela quimera?",
+        "es-ES": "[Eisen Werner]\nFue una buena decisión ayudar a ese mocoso.\nGracias a él pude descansar cómodamente.\nPero ¿qué pasó con aquella quimera?"
+    },
+    "l+kkDg": {
+        "en-US": "[Eisen Werner]\nNavi, begin recording.\nDiscovered a discarded chimera in a Novus habitat near Abyss Lake.\nIt is a Fake Fairy, a type of plant-based, mobile hybrid chimera used in our early research.",
+        "pt-BR": "[Eisen Werner]\nNavi, comece a gravação.\nEncontrei uma quimera descartada no habitat dos Novus, próximo ao Lago do Abismo.\nTrata-se da Falsa Fada, uma quimera híbrida usada nas pesquisas iniciais, um tipo de quimera dinâmica de origem vegetal.",
+        "es-ES": "[Eisen Werner]\nNavi, comienza a grabar.\nEncontré una quimera desechada en el hábitat de los Novus, cerca del Lago del Abismo.\nSe trata de Fake Fairy, una quimera híbrida utilizada en las primeras investigaciones y perteneciente a una clase de quimeras dinámicas de origen vegetal."
+    },
+    "mOkkDg": {
+        "en-US": "[Eisen Werner]\nIt was a variant that emerged while developing a trap-type chimera by incorporating the neural activity of a mimosa into a flytrap.\nOnce we obtained the necessary data, the project was terminated, and all chimeras cultivated during the experiments were disposed of.",
+        "pt-BR": "[Eisen Werner]\nEra uma variante que surgiu durante o desenvolvimento de uma quimera do tipo armadilha, combinando uma planta carnívora com a atividade nervosa da mimosa.\nApós obter os dados necessários, o projeto foi encerrado e todas as quimeras cultivadas nos experimentos foram descartadas.",
+        "es-ES": "[Eisen Werner]\nEra una variante que surgió mientras desarrollábamos una quimera de tipo trampa, combinando una planta atrapamoscas con la actividad nerviosa de la mimosa.\nUna vez obtenidos los datos necesarios, el proyecto se dio por terminado y todas las quimeras cultivadas durante los experimentos fueron desechadas."
+    },
+    "mekkDg": {
+        "en-US": "[Eisen Werner]\nBut I have no idea why it was found here.\nJudging by its growth, it most likely germinated naturally.\n....",
+        "pt-BR": "[Eisen Werner]\nMas não sei por que ela foi encontrada aqui.\nPelo seu estágio de crescimento, é muito provável que tenha germinado naturalmente.\n....",
+        "es-ES": "[Eisen Werner]\nSin embargo, no sé por qué apareció aquí.\nPor su estado de crecimiento, es muy probable que haya germinado de forma natural.\n...."
+    },
+    "mukkDg": {
+        "en-US": "[Eisen Werner]\nIt's merely an ornamental variant. A dioecious plant.\nWithout a male plant, it won't survive beyond the first generation.\n... Someone may have stolen some seeds, thinking it was that simple.\nThat's the kind of place Hugel is.",
+        "pt-BR": "[Eisen Werner]\nAfinal, é uma variante ornamental. Uma espécie dioica.\nSem uma planta masculina, não passará da primeira geração.\n... Talvez alguém tenha roubado algumas sementes pensando dessa maneira simplista.\nHugel é esse tipo de lugar.",
+        "es-ES": "[Eisen Werner]\nDespués de todo, es una variante ornamental y dioica.\nSin un ejemplar masculino, no podrá reproducirse más allá de la primera generación.\n... Quizá alguien robó algunas semillas pensando de una forma tan simplista.\nAsí es Hugel."
+    },
+    "m+kkDg": {
+        "en-US": "[Eisen Werner]\n.... It's about time I figured out how to leave.\nNavi, go down to the first floor and find out the local airship schedule.\nCheck whether the Rebellion has entered Hugel. If you spot any of its members, secretly record their conversations.",
+        "pt-BR": "[Eisen Werner]\n.... Está na hora de descobrir como vou seguir viagem.\nNavi, desça até o primeiro andar e verifique os horários dos dirigíveis daqui.\nVerifique também se os membros da Rebelião entraram em Hugel. Se encontrar algum deles, grave suas conversas discretamente.",
+        "es-ES": "[Eisen Werner]\n.... Ya es hora de averiguar cómo continuar el viaje.\nNavi, baja al primer piso y averigua los horarios de los dirigibles de este lugar.\nComprueba también si los miembros de Rebelión han entrado en Hugel. Si encuentras alguno, graba sus conversaciones en secreto."
+    },
+    "nOkkDg": {
+        "en-US": "[Eisen Werner]\nIt's time to start thinking about how to leave.\nNavi, go down to the first floor and find out the local airship schedule.\nCheck whether the Rebellion has entered Hugel. If you spot any of its members, secretly record their conversations.",
+        "pt-BR": "[Eisen Werner]\nEstá na hora de pensar em como seguir viagem.\nNavi, desça até o primeiro andar e verifique os horários dos dirigíveis daqui.\nVerifique também se os membros da Rebelião entraram em Hugel. Se encontrar algum deles, grave suas conversas discretamente.",
+        "es-ES": "[Eisen Werner]\nYa es hora de pensar cómo continuar el viaje.\nNavi, baja al primer piso y averigua los horarios de los dirigibles de este lugar.\nComprueba también si los miembros de Rebelión han entrado en Hugel. Si encuentras alguno, graba sus conversaciones en secreto."
+    },
+    "nekkDg": {
+        "en-US": "[Eisen Werner]\nNavi, do you have something to report?\nHmm. So the Rebellion has already made it this far and is searching the area.",
+        "pt-BR": "[Eisen Werner]\nNavi, tem algo a relatar?\nHmm. Então a Rebelião já chegou até aqui e está fazendo buscas.",
+        "es-ES": "[Eisen Werner]\nNavi, ¿tienes algo que informar?\nMmm. ¿Así que Rebelión ya llegó hasta aquí y está realizando una búsqueda?"
+    },
+    "nukkDg": {
+        "en-US": "[Eisen Werner]\nBut Hugel's unique atmosphere works in my favor.\nIt's certainly a town of fugitives. I should at least have time for a leisurely meal.",
+        "pt-BR": "[Eisen Werner]\nMas a atmosfera peculiar de Hugel está me favorecendo.\nComo era de se esperar de uma vila de fugitivos. Acho que ainda tenho tempo para fazer uma refeição tranquilamente.",
+        "es-ES": "[Eisen Werner]\nPero el ambiente tan particular de Hugel me favorece.\nNo por nada es el pueblo de los fugitivos. Supongo que al menos tendré tiempo de comer tranquilamente."
+    },
+    "n+kkDg": {
+        "en-US": "[Eisen Werner]\nAnd I need to review my research records before going to sleep.\nMy calculations were flawless. The more I think about it, the more absurd it seems.",
+        "pt-BR": "[Eisen Werner]\nE preciso examinar os registros da pesquisa antes de dormir.\nMeus cálculos estavam perfeitos. Mesmo pensando nisso novamente, não consigo acreditar no que aconteceu.",
+        "es-ES": "[Eisen Werner]\nY antes de dormir, debería revisar mis registros de investigación.\nMis cálculos eran perfectos. Cuanto más lo pienso, más absurdo me parece."
+    },
+    "oOkkDg": {
+        "en-US": "[Eisen Werner]\nFirst, I should head to my room.\nI'll think about it there. I'm exhausted.",
+        "pt-BR": "[Eisen Werner]\nPrimeiro, preciso ir para o quarto.\nVou pensar nisso quando chegar lá. Estou exausto.",
+        "es-ES": "[Eisen Werner]\nPrimero iré a la habitación.\nPensaré en ello cuando llegue. Estoy demasiado cansado."
+    },
+    "oekkDg": {
+        "en-US": "Moving to the next progression point.",
+        "pt-BR": "Indo para o próximo ponto de progressão.",
+        "es-ES": "Te trasladarás al siguiente punto de la historia."
+    },
+    "oukkDg": {
+        "en-US": "[Navi] Rebellion members detected during reconnaissance. Beginning recording.",
+        "pt-BR": "[Navi] Membros da Rebelião detectados durante o reconhecimento. Iniciando a gravação.",
+        "es-ES": "[Navi] Rebelión detectada durante el reconocimiento. Comenzaré a grabar."
+    },
+    "o+kkDg": {
+        "en-US": "Man, finding someone here is such a pain. Why does everyone keep saying they don't know anything?",
+        "pt-BR": "Ah, como é difícil encontrar alguém aqui. Por que todo mundo diz que não sabe de nada?",
+        "es-ES": "Ah, qué difícil es encontrar a alguien aquí. ¿Por qué todos dicen que no saben nada?"
+    },
+    "pOkkDg": {
+        "en-US": "Maybe he never came here. It's pretty far away, after all.",
+        "pt-BR": "Talvez ele nem tenha vindo para cá. Afinal, é bem longe.",
+        "es-ES": "Quizá no haya venido hasta aquí. La verdad es que queda bastante lejos."
+    },
+    "pekkDg": {
+        "en-US": "Didn't they say he escaped using a teleportation item? Couldn't he have made it to Hugel?",
+        "pt-BR": "Disseram que ele fugiu usando um item de transporte, não foi? Então não poderia ter chegado a Hugel?",
+        "es-ES": "¿No dijeron que escapó usando un objeto de transporte? Entonces, ¿no podría haber llegado perfectamente a Hugel?"
+    },
+    "pukkDg": {
+        "en-US": "That also means he could've already crossed the border.",
+        "pt-BR": "Isso também significa que ele pode já ter cruzado a fronteira.",
+        "es-ES": "Eso también significa que podría haber cruzado ya la frontera."
+    },
+    "p+kkDg": {
+        "en-US": "Yeah, I guess so. But why are the townspeople being so uncooperative?",
+        "pt-BR": "Pode ser mesmo. Mas por que os moradores daqui são tão pouco cooperativos?",
+        "es-ES": "Supongo que sí. Pero, aun así, ¿por qué los habitantes del pueblo son tan poco colaboradores?"
+    },
+    "qOkkDg": {
+        "en-US": "You folks ready to order?",
+        "pt-BR": "Vão querer pedir alguma coisa?",
+        "es-ES": "¿Van a ordenar algo?"
+    },
+    "qekkDg": {
+        "en-US": "Uh, have you seen anyone who looks like this?",
+        "pt-BR": "Ah, por acaso você viu alguém com esta aparência?",
+        "es-ES": "Ah, disculpe. ¿No ha visto a alguien con este aspecto?"
+    },
+    "qukkDg": {
+        "en-US": "Hmm... Can't say I have. And don't go around asking about people's identities in this town.",
+        "pt-BR": "Hmm… Não sei de nada. E não fiquem por aí investigando a identidade das pessoas nesta vila.",
+        "es-ES": "Mmm... No sabría decirles. Y no anden por aquí investigando la identidad de la gente."
+    },
+    "q+kkDg": {
+        "en-US": "It's an unwritten rule here in Hugel. It's not like we know the faces of every outsider who comes through.",
+        "pt-BR": "É uma regra não escrita de Hugel. Além disso, não conhecemos o rosto de todos os forasteiros.",
+        "es-ES": "Es una regla no escrita de Hugel. Además, no conocemos las caras de todos los forasteros."
+    },
+    "rOkkDg": {
+        "en-US": "Oh, here we go again. We'll just have something simple. Whatever that person over there is having.",
+        "pt-BR": "Ah, está vendo? Lá vem isso de novo. Vamos querer só uma refeição simples, igual à daquela pessoa ali.",
+        "es-ES": "Ah, ya ve. Otra vez con lo mismo. Solo denos algo sencillo, lo mismo que está comiendo aquella persona."
+    },
+    "rekkDg": {
+        "en-US": "If you don't like it, you can leave.",
+        "pt-BR": "Se não estão satisfeitos, podem ir embora.",
+        "es-ES": "Si no les gusta, pueden irse."
+    },
+    "rukkDg": {
+        "en-US": "What do we do now?",
+        "pt-BR": "E agora, o que fazemos?",
+        "es-ES": "¿Y ahora qué hacemos?"
+    },
+    "r+kkDg": {
+        "en-US": "What else can we do? We'll have to keep an eye on the airship. Just eat your food.",
+        "pt-BR": "O que mais podemos fazer? Agora só nos resta vigiar a área dos dirigíveis. Coma logo.",
+        "es-ES": "¿Qué más vamos a hacer? En estas circunstancias, tendremos que vigilar la zona de los dirigibles. Mejor come."
+    },
+    "sOkkDg": {
+        "en-US": "The Rebellion members began chatting over their food as soon as it arrived.\nNavi headed upstairs to the second floor to report the recorded conversation to Eisen Werner.",
+        "pt-BR": "Os membros da Rebelião começaram a conversar casualmente enquanto comiam a comida que acabara de ser servida.\nNavi subiu ao segundo andar para relatar a conversa gravada a Eisen Werner.",
+        "es-ES": "Los miembros de Rebelión comenzaron a comer la comida que acababan de servirles mientras charlaban tranquilamente.\nNavi subió al segundo piso para informar a Eisen Werner sobre la conversación que había grabado."
+    },
+    "sekkDg": {
+        "en-US": "Rebellion",
+        "pt-BR": "Rebelião",
+        "es-ES": "Rebelión"
+    },
+    "sukkDg": {
+        "en-US": "Waiter",
+        "pt-BR": "Atendente",
+        "es-ES": "Empleado"
+    },
+    "s+kkDg": {
+        "en-US": "Chapter 1-4",
+        "pt-BR": "Capítulo 1-4",
+        "es-ES": "Capítulo 1-4"
+    },
+    "tOkkDg": {
+        "en-US": "Starting Chapter 1-4.",
+        "pt-BR": "Iniciando o Capítulo 1-4.",
+        "es-ES": "Comienza el capítulo 1-4."
+    },
+    "tekkDg": {
+        "en-US": "[Eisen Werner]\nGood. I'll rest here and leave early tomorrow morning.\nNavi, bring up the records for test subject YSF01.",
+        "pt-BR": "[Eisen Werner]\nMuito bem. Vou descansar aqui e partir amanhã bem cedo.\nNavi, mostre os registros da cobaia YSF01.",
+        "es-ES": "[Eisen Werner]\nBien. Descansaré aquí y partiré temprano por la mañana.\nNavi, muéstrame los registros del sujeto experimental YSF01."
+    },
+    "tukkDg": {
+        "en-US": "[Eisen Werner]\nHmm…. When I first acquired it, was I able to control it for reasons other than the restraints working properly?",
+        "pt-BR": "[Eisen Werner]\nHmm…. Então, quando acabei de capturá-la, será que consegui controlá-la não porque os dispositivos de contenção funcionaram bem?",
+        "es-ES": "[Eisen Werner]\nMmm…. Entonces, ¿la razón por la que pude controlarlo cuando acababa de obtenerlo no fue que los dispositivos de restricción funcionaran correctamente?"
+    },
+    "t+kkDg": {
+        "en-US": "[Eisen Werner]\nNo. The control was perfect. It's virtually impossible for an organism consumed by the core to regain its sense of self on its own.\nThe only variable was that a piece of the real Heart of Ymir was present at the scene.",
+        "pt-BR": "[Eisen Werner]\nNão. O controle era perfeito. É praticamente impossível que um organismo dominado pelo núcleo recupere a própria consciência por conta própria.\nA única variável era a presença de uma parte de um fragmento do verdadeiro Coração de Ymir naquele local.",
+        "es-ES": "[Eisen Werner]\nNo. El control era perfecto. Es prácticamente imposible que un organismo dominado por el núcleo recupere su propia conciencia por sí solo.\nLa única variable fue que, en aquel momento, había una parte de un fragmento del auténtico Corazón de Ymir en el lugar."
+    },
+    "uOkkDg": {
+        "en-US": "[Eisen Werner]\nBut the way it acted back then was almost as if...\nIt had completely regained its sense of self.\nJust thinking about it sends chills down my spine.\nI pretended it was nothing, but.... I never want to experience anything like that again.",
+        "pt-BR": "[Eisen Werner]\nMas a aparência dela naquele momento era como se...\nTivesse recuperado completamente a própria consciência.\nSó de lembrar, sinto um arrepio.\nFingi que não era nada, mas....na verdade, não quero passar por aquilo nunca mais.",
+        "es-ES": "[Eisen Werner]\nSin embargo, su comportamiento en aquel momento fue como si...\nHubiera recuperado por completo su propia conciencia.\nSolo recordarlo me produce escalofríos.\nFingí que no me afectaba, pero.... en realidad, no quiero volver a enfrentarme a algo así."
+    },
+    "uekkDg": {
+        "en-US": "[Eisen Werner]\nMy original research focused on reversing and freezing time.\nThat's what earned me funding from Rekenber.\nI only implanted the state-reversal code into test subject YSF01 for physical restoration.",
+        "pt-BR": "[Eisen Werner]\nMinha pesquisa original era sobre a reversão e a fixação do tempo.\nFoi por isso que recebi financiamento da Rekenber.\nO código de reversão de estado foi implantado na cobaia YSF01 apenas para restaurar seu corpo.",
+        "es-ES": "[Eisen Werner]\nOriginalmente, mi investigación se centraba en la regresión y la fijación del tiempo.\nPor eso recibí financiación de Rekenber.\nEl código de regresión de estado que implanté en el sujeto experimental YSF01 solo tenía la función de restaurar su cuerpo."
+    },
+    "uukkDg": {
+        "en-US": "[Eisen Werner]\nAfter all, its sense of self had already been completely erased.\nBut what if, through an extraordinary series of coincidences, the magic of the real Heart of Ymir,\nalong with Terra Gloria, which was also present, affected the reversal code?",
+        "pt-BR": "[Eisen Werner]\nAfinal, sua consciência já havia desaparecido completamente.\nMas e se, por uma série de coincidências, o poder mágico do verdadeiro Coração de Ymir\ne a Terra Gloria que estava naquele local tivessem afetado o código de reversão?",
+        "es-ES": "[Eisen Werner]\nDespués de todo, su conciencia ya había desaparecido por completo.\nPero ¿y si, por una serie de coincidencias, el poder mágico del auténtico Corazón de Ymir\ny la Terra Gloria que estaba allí hubieran influido en el código de regresión?"
+    },
+    "u+kkDg": {
+        "en-US": "[Eisen Werner]\nSigh…. I need to rejoin them, if only to investigate this.\nI must reach Illusion's current base as soon as possible. It's a chance to see the Sage's Mansion for myself, so I'd better hurry.",
+        "pt-BR": "[Eisen Werner]\nSuspiro…. Preciso me reunir com eles, nem que seja para confirmar essa hipótese.\nTenho que chegar à base atual da Ilusão o quanto antes. É uma oportunidade de ver a Mansão dos Sábios pessoalmente, então preciso me apressar.",
+        "es-ES": "[Eisen Werner]\nSuspiro…. Tengo que reunirme con ellos, aunque solo sea para comprobar esta hipótesis.\nDebo llegar cuanto antes a la base actual de Ilusión. Es una oportunidad de ver personalmente la Mansión del Sabio, así que tendré que apresurarme."
+    },
+    "vOkkDg": {
+        "en-US": "[Eisen Werner]\nFirst, I need a good night's sleep.\nNavi, wake me in the morning.",
+        "pt-BR": "[Eisen Werner]\nPor enquanto, vou dormir bem.\nNavi, me acorde de manhã.",
+        "es-ES": "[Eisen Werner]\nPor ahora, será mejor dormir bien.\nNavi, despiértame cuando amanezca."
+    },
+    "vekkDg": {
+        "en-US": "Exhausted, Eisen Werner quickly fell asleep.\nThe peaceful night passed swiftly,\nand Navi searched for an appropriate alarm message to wake Eisen Werner as instructed.",
+        "pt-BR": "Exausto, Eisen Werner logo adormeceu.\nA noite tranquila passou rapidamente e\nNavi procurou uma mensagem adequada para tocar o alarme e despertar Eisen Werner, conforme a ordem recebida.",
+        "es-ES": "El cuerpo agotado de Eisen Werner cayó rápidamente en un profundo sueño.\nLa tranquila noche pasó rápidamente y\nNavi buscó un mensaje apropiado para activar la alarma y despertar a Eisen Werner, siguiendo las instrucciones recibidas."
+    },
+    "vukkDg": {
+        "en-US": "Please enter an alarm message to wake Eisen Werner.",
+        "pt-BR": "Digite uma mensagem de alarme para acordar Eisen Werner.",
+        "es-ES": "Ingresa un mensaje de alarma para despertar a Eisen Werner."
+    },
+    "v+kkDg": {
+        "en-US": "^e[17] <FONT SIZE = 20><B>{0}!!!</B></FONT> ^e[17]",
+        "pt-BR": "^e[17] <FONT SIZE = 20><B>{0}!!!</B></FONT> ^e[17]",
+        "es-ES": "^e[17] <FONT SIZE = 20><B>{0}!!!</B></FONT> ^e[17]"
+    },
+    "wOkkDg": {
+        "en-US": "?! {0}!!!???",
+        "pt-BR": "?! {0}!!!???",
+        "es-ES": "¡¿{0}!!!???"
+    },
+    "wekkDg": {
+        "en-US": "Eisen Werner: Wh-whoa! What was that? Was that the alarm...?",
+        "pt-BR": "Eisen Werner: Ah.. ahh.. O que foi isso? Era o alarme...",
+        "es-ES": "Eisen Werner: ¡Ah...! ¡Ah...! ¿Qué fue eso? ¿Era la alarma...?"
+    },
+    "wukkDg": {
+        "en-US": "Navi's alarm was successful.\nAfter getting up, Eisen Werner quickly freshens up and prepares to leave.",
+        "pt-BR": "O alarme de Navi funcionou perfeitamente.\nAo se levantar, Eisen Werner se arruma rapidamente e se prepara para partir.",
+        "es-ES": "La alarma de Navi funcionó correctamente.\nEisen Werner se levantó, se arregló rápidamente y comenzó a prepararse para partir."
+    },
+    "w+kkDg": {
+        "en-US": "[Eisen Werner]\nAs expected, I can't use the airship or teleportation with the Rebellion watching them.\nI guess I'll have to travel on foot after all....",
+        "pt-BR": "[Eisen Werner]\nComo eu imaginava, não poderei usar os dirigíveis nem o teletransporte por causa da vigilância da Rebelião.\nSerá que vou ter que seguir por conta própria....",
+        "es-ES": "[Eisen Werner]\nComo esperaba, no podré utilizar los dirigibles ni la teletransportación debido a la vigilancia de Rebelión.\n¿Tendré que ir por mi cuenta después de todo...?"
+    },
+    "xOkkDg": {
+        "en-US": "[Eisen Werner]\nNavi, use the shortcut that boy showed us yesterday to find the shortest route to the Cor area.",
+        "pt-BR": "[Eisen Werner]\nNavi, encontre a rota mais curta até a região de Cor usando o atalho que o garoto nos mostrou ontem.",
+        "es-ES": "[Eisen Werner]\nNavi, busca la ruta más corta hasta la región de Cor utilizando el atajo que nos mostró el muchacho ayer."
+    },
+    "xekkDg": {
+        "en-US": "Should I calculate a route over land? Some terrain data is missing along the way and will need to be updated manually.",
+        "pt-BR": "Devo calcular uma rota terrestre? Faltam informações sobre algumas regiões no caminho, então será necessário atualizá-las diretamente.",
+        "es-ES": "¿Calculo la ruta por tierra? Faltan datos de algunas zonas del trayecto, por lo que será necesario actualizarlos directamente."
+    },
+    "xukkDg": {
+        "en-US": "[Eisen Werner]\nDoesn't matter. The Rebellion will be stationed along all the known routes anyway.\nWe need to avoid them.\nFortunately, those Rebellion fools don't know about the Cor area either, so we just need to get there somehow.",
+        "pt-BR": "[Eisen Werner]\nNão importa. A Rebelião deve estar espalhada por todas as rotas conhecidas.\nPrecisamos evitá-las.\nFelizmente, aqueles sujeitos da Rebelião também não conhecem a região de Cor. Só precisamos chegar lá de alguma forma.",
+        "es-ES": "[Eisen Werner]\nNo importa. Seguro que los miembros de Rebelión están vigilando todas las rutas conocidas.\nTenemos que evitarlas.\nPor suerte, esos tipos tampoco conocen la región de Cor, así que solo tenemos que encontrar la manera de llegar hasta allí."
+    },
+    "x+kkDg": {
+        "en-US": "[Eisen Werner]\nNavi, have you located all the Illusion members? Are you receiving their signals?",
+        "pt-BR": "[Eisen Werner]\nNavi, você conseguiu localizar todos os membros da Ilusão? Está recebendo os sinais?",
+        "es-ES": "[Eisen Werner]\nNavi, ¿tienes localizadas todas las posiciones de los miembros de Ilusión? ¿Estás recibiendo sus señales?"
+    },
+    "yOkkDg": {
+        "en-US": "[Navi]\nMeow! Searching for signals.",
+        "pt-BR": "[Navi]\nMiau! Procurando sinais.",
+        "es-ES": "[Navi]\n¡Miau! Buscando señales."
+    },
+    "yekkDg": {
+        "en-US": "[Navi]\nMeow! Currently, one location signal is detected within Navi's detection range.\nBased on distance calculations, probability of being in the Cor area: 99%",
+        "pt-BR": "[Navi]\nMiau! Atualmente, estou detectando o sinal de localização de uma pessoa dentro do meu alcance.\nCom base no cálculo da distância, a probabilidade de estar na região de Cor é de 99%.",
+        "es-ES": "[Navi]\n¡Miau! Actualmente se detecta la señal de ubicación de una persona dentro del alcance de Navi.\nSegún el cálculo de distancia, la probabilidad de que esté en la región de Cor es del 99%."
+    },
+    "yukkDg": {
+        "en-US": "[Eisen Werner]\nNavi, we'll head toward the location of that signal.",
+        "pt-BR": "[Eisen Werner]\nNavi, vamos seguir até a localização desse sinal.",
+        "es-ES": "[Eisen Werner]\nNavi, nos dirigiremos hacia la ubicación de esa señal."
+    },
+    "y+kkDg": {
+        "en-US": "[Navi]\nMeow! Should we take the shortest route no matter what?",
+        "pt-BR": "[Navi]\nMiau! Devo seguir pela rota mais curta a qualquer custo?",
+        "es-ES": "[Navi]\n¡Miau! ¿Debemos tomar la ruta más corta sin importar las circunstancias?"
+    },
+    "zOkkDg": {
+        "en-US": "[Eisen Werner]\nYes. We'll take the shortest route by any means necessary.",
+        "pt-BR": "[Eisen Werner]\nSim. Vamos seguir pela rota mais curta, custe o que custar.",
+        "es-ES": "[Eisen Werner]\nSí. Tomaremos la ruta más corta, cueste lo que cueste."
+    },
+    "zekkDg": {
+        "en-US": "[Navi]Meow! Guiding you to the next destination!",
+        "pt-BR": "[Navi]Miau! Vou indicar a rota até o próximo destino!",
+        "es-ES": "[Navi] ¡Miau! ¡Te indicaré la ruta hacia el siguiente destino!"
+    },
+    "zukkDg": {
+        "en-US": "[Eisen Werner]\nNavi, guide me to the next destination.",
+        "pt-BR": "[Eisen Werner]\nNavi, indique o caminho até o próximo destino.",
+        "es-ES": "[Eisen Werner]\nNavi, guíame al siguiente destino."
+    },
+    "z+kkDg": {
+        "en-US": "Chapter 2-1",
+        "pt-BR": "Capítulo 2-1",
+        "es-ES": "Capítulo 2-1"
+    },
+    "0OkkDg": {
+        "en-US": "Starting Chapter 2-1.",
+        "pt-BR": "Iniciando o Capítulo 2-1.",
+        "es-ES": "Comienza el capítulo 2-1."
+    },
+    "0ekkDg": {
+        "en-US": "[Eisen Werner]\nWe made it out of Hugel safely.\nNavi, where do we go now?",
+        "pt-BR": "[Eisen Werner]\nConseguimos sair de Hugel em segurança.\nNavi, para onde devemos ir agora?",
+        "es-ES": "[Eisen Werner]\nLogré salir de Hugel sin problemas.\nNavi, ¿hacia dónde debemos ir ahora?"
+    },
+    "0ukkDg": {
+        "en-US": "Meow! Insufficient local terrain data. Scanning required.",
+        "pt-BR": "Miau! Os dados do terreno local são insuficientes. É necessário fazer uma varredura.",
+        "es-ES": "¡Miau! Faltan datos del terreno de esta zona, por lo que es necesario realizar un escaneo."
+    },
+    "0+kkDg": {
+        "en-US": "[Navi]\nMeow! Insufficient local terrain data. Scanning required.\nPlease climb to the highest point possible to collect data.",
+        "pt-BR": "[Navi]\nMiau! Os dados do terreno local são insuficientes. É necessário fazer uma varredura.\nSuba até o ponto mais alto possível para coletar os dados.",
+        "es-ES": "[Navi]\n¡Miau! Faltan datos del terreno de esta zona, por lo que es necesario realizar un escaneo.\nSube al lugar más alto posible para recopilar datos."
+    },
+    "1OkkDg": {
+        "en-US": "[Eisen Werner]\nNavi, what are you talking about?",
+        "pt-BR": "[Eisen Werner]\nNavi, o que você quer dizer com isso?",
+        "es-ES": "[Eisen Werner]\nNavi, ¿qué acabas de decir?"
+    },
+    "1ekkDg": {
+        "en-US": "[Navi]\nMeow! I reported that some terrain data was missing and needed to be collected.\nPlaying back the conversation from 8 hours 43 minutes 23 seconds ago.",
+        "pt-BR": "[Navi]\nMiau! Informei que faltam informações sobre parte do terreno e que é necessário coletar dados.\nReproduzindo a conversa de 8 horas, 43 minutos e 23 segundos atrás.",
+        "es-ES": "[Navi]\n¡Miau! Informé que faltan algunos datos del terreno y que es necesario recopilarlos.\nReproduciendo la conversación de hace 8 horas, 43 minutos y 23 segundos."
+    },
+    "1ukkDg": {
+        "en-US": "[Navi]\n<I>Meow! Should I calculate a route over land? Some terrain data is missing along the way and will need to be updated manually.</I>\n<I>Doesn't matter. The Rebellion will be stationed along all the known routes anyway….</I>",
+        "pt-BR": "[Navi]\n<I>Miau! Devo calcular uma rota terrestre? Faltam informações sobre algumas regiões no caminho, então será necessário atualizá-las diretamente.</I>\n<I>Não importa. A Rebelião deve estar espalhada por todas as rotas conhecidas….</I>",
+        "es-ES": "[Navi]\n<I>¡Miau! ¿Calculo la ruta por tierra? Faltan datos de algunas zonas del trayecto, por lo que será necesario actualizarlos directamente.</I>\n<I>No importa. Seguro que los miembros de Rebelión están vigilando todas las rutas conocidas….</I>"
+    },
+    "1+kkDg": {
+        "en-US": "[Eisen Werner]\nAll right, I get it. Stop already. So, somewhere high up?\nNavi, how high up are we talking?",
+        "pt-BR": "[Eisen Werner]\nAh, entendi. Já chega. Então, um lugar alto?\nNavi, exatamente qual deve ser a altura?",
+        "es-ES": "[Eisen Werner]\nAh, sí. Ya entendí, basta. ¿Dijiste que un lugar alto?\nNavi, ¿qué tan alto exactamente?"
+    },
+    "2OkkDg": {
+        "en-US": "Say the mountaintop.",
+        "pt-BR": "Responder que é o topo de uma montanha.",
+        "es-ES": "Responder que la cima de una montaña."
+    },
+    "2ekkDg": {
+        "en-US": "Say somewhere high, anyway.",
+        "pt-BR": "Responder que basta ser um lugar alto.",
+        "es-ES": "Responder que un lugar alto, sin más."
+    },
+    "2ukkDg": {
+        "en-US": "Make him keep climbing higher.",
+        "pt-BR": "Fazê-lo subir a qualquer custo.",
+        "es-ES": "Hacer que suba sin importar qué tan alto."
+    },
+    "2+kkDg": {
+        "en-US": "[Navi]\nMeow! Scanning nearby terrain.\nData can be collected from the summit of a nearby mountain.\nPlease follow the route!",
+        "pt-BR": "[Navi]\nMiau! Escaneando o terreno próximo.\nÉ possível coletar os dados no topo de uma montanha próxima.\nSiga a rota indicada!",
+        "es-ES": "[Navi]\n¡Miau! Escaneando el terreno cercano.\nPuedes recopilar datos desde la cima de una montaña cercana.\n¡Sigue la ruta indicada!"
+    },
+    "3OkkDg": {
+        "en-US": "[Eisen Werner]\nThe mountain... summit...\n.. .... ... I guess I have no choice....\nI can do this. You can do this, Eisen Werner.",
+        "pt-BR": "[Eisen Werner]\nO topo da mon..tanha...\n.. .... ... Não tenho escolha....\nEu consigo. Eu consigo, Eisen Werner.",
+        "es-ES": "[Eisen Werner]\nLa ci..ma... de la montaña...\n.. .... ... Supongo que no hay otra opción....\nPuedo hacerlo. Tú puedes, Eisen Werner."
+    },
+    "3ekkDg": {
+        "en-US": "Eisen Werner: So, where am I supposed to go?",
+        "pt-BR": "Eisen Werner: Então, para onde devo ir?",
+        "es-ES": "Eisen Werner: Entonces, ¿por dónde tengo que ir?"
+    },
+    "3ukkDg": {
+        "en-US": "[Navi]Meow! Collecting data while traveling. Please follow the route!",
+        "pt-BR": "[Navi]Miau! Vou coletar os dados durante o deslocamento. Siga a rota indicada!",
+        "es-ES": "[Navi] ¡Miau! Recopilaré datos mientras avanzamos. ¡Sigue la ruta indicada!"
+    },
+    "3+kkDg": {
+        "en-US": "Checkpoint 9-1",
+        "pt-BR": "Ponto de Controle 9-1",
+        "es-ES": "Punto de control 9-1"
+    },
+    "4OkkDg": {
+        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before beginning this experience.\nOnce you've confirmed it's safe, proceed with the character's dialogue.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nApós confirmar a segurança, prossiga com o diálogo com o personagem.",
+        "es-ES": "[Registro de escape de cierto científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\nUna vez que hayas confirmado que la zona es segura, continúa la conversación con el personaje."
+    },
+    "4ekkDg": {
+        "en-US": "Eisen Werner: Where am I supposed to go from here?",
+        "pt-BR": "Eisen Werner: Para onde devo ir a partir daqui?",
+        "es-ES": "Eisen Werner: ¿Por dónde tengo que ir desde aquí?"
+    },
+    "4ukkDg": {
+        "en-US": "[Navi] Meow! Analyzing terrain. Data collection complete. Guiding you along the next route.",
+        "pt-BR": "[Navi] Miau! Reconhecendo o terreno. Coleta de dados concluída. Vou indicar a próxima rota.",
+        "es-ES": "[Navi] ¡Miau! Reconociendo el terreno. Recopilación de datos completada. Te indicaré la siguiente ruta."
+    },
+    "4+kkDg": {
+        "en-US": "Eisen Werner: What? A steep slope? I'd better be careful...",
+        "pt-BR": "Eisen Werner: Mas que ladeira é essa? Preciso tomar cuidado...",
+        "es-ES": "Eisen Werner: ¿Qué clase de pendiente es esta? Tendré que tener cuidado..."
+    },
+    "5OkkDg": {
+        "en-US": "As Eisen Werner cautiously tried to descend the slope, he lost his footing and slipped.\nThe impact seemed severe, leaving him standing there in a daze for quite some time.",
+        "pt-BR": "Ao tentar descer a ladeira com passos inseguros, Eisen Werner perdeu o equilíbrio e escorregou.\nO impacto parece ter sido tão forte que ele ficou parado por algum tempo, atordoado e sem reação.",
+        "es-ES": "Eisen Werner intentó bajar la pendiente con pasos inseguros, pero perdió el equilibrio y resbaló.\nEl golpe pareció ser tan fuerte que se quedó inmóvil y aturdido durante un buen rato."
+    },
+    "5ekkDg": {
+        "en-US": "The impact of the fall shattered one of the potions he was carrying.\nUnfortunately, it was his only healing potion.",
+        "pt-BR": "Com o impacto da queda, uma das poções que carregava junto ao corpo se quebrou.\nInfelizmente, era sua única poção de cura.",
+        "es-ES": "El impacto de la caída rompió una de las pociones que llevaba consigo.\nPor desgracia, era su única poción curativa."
+    },
+    "5ukkDg": {
+        "en-US": "[Eisen Werner]\nG... Grr..... !!!\nWhat the... ???\n... Damn it! My potion shattered too?!",
+        "pt-BR": "[Eisen Werner]\nGrr... Argh..... !!!\nMas que diabos.. ???\n... Maldição, a poção também se espatifou?!",
+        "es-ES": "[Eisen Werner]\n¡Ma... maldición..... !!!\n¿¡Qué demonios acaba de pasar.. ???!\n... ¡¿La maldita poción también se hizo pedazos?!"
+    },
+    "5+kkDg": {
+        "en-US": "Master, an injury has been detected.",
+        "pt-BR": "Ferimento detectado, mestre.",
+        "es-ES": "Se han detectado lesiones en el usuario."
+    },
+    "6OkkDg": {
+        "en-US": "[Eisen Werner]\nI think I hit my shin on something when I slipped.\nLuckily, it's not broken, but.. I've scraped the skin.... Ha.. Haha..",
+        "pt-BR": "[Eisen Werner]\nAcho que bati a canela em algum lugar quando escorreguei.\nFelizmente, não quebrou, mas.. a pele ficou esfolada.... Ha.. hahaha..",
+        "es-ES": "[Eisen Werner]\nCreo que me golpeé la espinilla contra algo al resbalar.\nPor suerte, no está rota, pero.. me raspé la piel.... Ja.. Jaja.."
+    },
+    "6ekkDg": {
+        "en-US": "[Eisen Werner]\nNavi!! Where's the next route?\nFind some healing herbs along the way.\nThey need to be Green Herbs and Yellow Herbs for disinfection and treatment.\nJust hurry up and guide me!",
+        "pt-BR": "[Eisen Werner]\nNavi!! Qual é a próxima rota?\nProcure ervas medicinais pelo caminho.\nPrecisam ser Ervas Verdes e Ervas Amarelas, para desinfecção e tratamento.\nMostre logo o caminho!",
+        "es-ES": "[Eisen Werner]\n¡¡Navi!! ¿Cuál es la siguiente ruta?\nBusca hierbas medicinales por el camino.\nTienen que ser hierbas verdes y amarillas para desinfectar y tratar la herida.\n¡Date prisa y guíame!"
+    },
+    "6ukkDg": {
+        "en-US": "[Navi] Meow! Route guidance is already active.",
+        "pt-BR": "[Navi] Miau! A orientação de rota já está ativada.",
+        "es-ES": "[Navi] ¡Miau! La guía de ruta ya está activada."
+    },
+    "6+kkDg": {
+        "en-US": "Eisen Werner: Look for herbs along the way! What's the next route?!",
+        "pt-BR": "Eisen Werner: Procure ervas pelo caminho! Qual é a próxima rota?!",
+        "es-ES": "Eisen Werner: ¡Busca hierbas mientras avanzamos! ¡¿Cuál es la siguiente ruta?!"
+    },
+    "7OkkDg": {
+        "en-US": "Checkpoint 9-2",
+        "pt-BR": "Ponto de Controle9-2",
+        "es-ES": "Punto de control9-2"
+    },
+    "7ekkDg": {
+        "en-US": "Every time his clothes brush against his wounds, Eisen Werner seems to feel pain, making his steps unsteady.\nEventually, unable to walk much farther, he finds a rock to lean against, stops, and silently holds out his hand.",
+        "pt-BR": "A cada vez que a roupa roça nos ferimentos, Eisen Werner parece sentir dor e seus passos ficam cambaleantes.\nPor fim, aparentemente sem conseguir continuar andando, encontra uma rocha para se apoiar, para e estende a mão em silêncio.",
+        "es-ES": "Parece que las heridas le duelen cada vez que la ropa le roza, y Eisen Werner camina con dificultad, tambaleándose.\nFinalmente, parece que ya no puede seguir caminando. Encuentra una roca en la que apoyarse, se detiene y extiende la mano en silencio."
+    },
+    "7ukkDg": {
+        "en-US": "Eisen Werner: Herbs.",
+        "pt-BR": "Eisen Werner: Ervas medicinais.",
+        "es-ES": "Eisen Werner: Hierbas medicinales."
+    },
+    "7+kkDg": {
+        "en-US": "Eisen Werner: ...Ugh... .. ..Mmm...",
+        "pt-BR": "Eisen Werner: ...Ah... .. ..Hmm..",
+        "es-ES": "Eisen Werner: ...Uh... .. ..Mmm..."
+    },
+    "8OkkDg": {
+        "en-US": "Eisen Werner: .. ♬♪..♩♬♪..!!!",
+        "pt-BR": "Eisen Werner: .. ♬♪..♩♬♪..!!!",
+        "es-ES": "Eisen Werner: .. ♬♪..♩♬♪..!!!"
+    },
+    "8ekkDg": {
+        "en-US": "Master, severe profanity detected.",
+        "pt-BR": "Mestre, foram detectados palavrões graves.",
+        "es-ES": "Amo, se han detectado insultos graves."
+    },
+    "8ukkDg": {
+        "en-US": "[Eisen Werner]\nDo you think I have the luxury of being polite in this situation?\nIt's my mouth, and I'll say whatever I want! What's it to you?!",
+        "pt-BR": "[Eisen Werner]\nVocê acha que vou ficar me fazendo de refinado numa situação dessas?\nSe eu quero falar com a minha própria boca, o que você tem a ver com isso?!",
+        "es-ES": "[Eisen Werner]\n¿Crees que voy a cuidar mis modales en una situación como esta?\n¡¿Qué te importa si digo lo que se me dé la gana?!"
+    },
+    "8+kkDg": {
+        "en-US": "Eisen Werner:.... Enough. I need to rest. While I take it easy on the way, go ahead and clear out the Novus.",
+        "pt-BR": "Eisen Werner:.... Chega, preciso descansar. Vá na frente e elimine os Novus enquanto eu sigo descansando pelo caminho.",
+        "es-ES": "Eisen Werner:.... Como sea, necesito descansar. Mientras avanzo a mi ritmo, ve adelante y elimina a los Novus."
+    },
+    "9OkkDg": {
+        "en-US": "[Navi] Meow! Proceeding to the next destination while securing a safe route.",
+        "pt-BR": "[Navi] Miau! Avançando até o próximo destino enquanto garanto a segurança do caminho.",
+        "es-ES": "[Navi] ¡Miau! Avanzaremos asegurando el camino hasta el siguiente destino."
+    },
+    "9ekkDg": {
+        "en-US": "Every time his clothes brush against his wounds, Eisen Werner seems to feel pain, making his steps unsteady.\nEventually, unable to walk much farther, he finds some shade, stops, and silently holds out his hand.",
+        "pt-BR": "A cada vez que a roupa roça nos ferimentos, Eisen Werner parece sentir dor e seus passos ficam cambaleantes.\nPor fim, aparentemente sem conseguir continuar andando, procura um lugar à sombra, para e estende a mão em silêncio.",
+        "es-ES": "Parece que las heridas le duelen cada vez que la ropa le roza, y Eisen Werner camina con dificultad, tambaleándose.\nFinalmente, parece que ya no puede seguir caminando. Encuentra un lugar con sombra, se detiene y extiende la mano en silencio."
+    },
+    "9ukkDg": {
+        "en-US": "[Eisen Werner]\nGreen Herbs for disinfecting and Yellow Herbs for treating wounds!\nGet them immediately.\nPick them by the roadside or beat them out of the Novus. I don't care how you get them!",
+        "pt-BR": "[Eisen Werner]\nErvas Verdes para desinfetar e Ervas Amarelas para tratar os ferimentos!\nTraga tudo imediatamente.\nNão importa se vai colher à beira do caminho ou acabar com os Novus, dê um jeito de conseguir!",
+        "es-ES": "[Eisen Werner]\n¡Hierbas verdes para desinfectar y hierbas amarillas para tratar las heridas!\n¡Consíguelas de inmediato!\n¡No me importa si las recoges al borde del camino o si tienes que acabar con los Novus para conseguirlas!"
+    },
+    "9+kkDg": {
+        "en-US": "Checkpoint 9-3",
+        "pt-BR": "Ponto de Controle9-3",
+        "es-ES": "Punto de control9-3"
+    },
+    "+OkkDg": {
+        "en-US": "In the distance, Navi spots Eisen Werner struggling uphill, panting heavily.\nThe path seems rather steep, as he's using both hands to climb.",
+        "pt-BR": "Ao longe, Navi avista Eisen Werner subindo com dificuldade e ofegante.\nComo o caminho parece bastante íngreme, ele está usando as duas mãos para subir.",
+        "es-ES": "A lo lejos, Navi alcanza a ver a Eisen Werner subiendo con dificultad y jadeando.\nParece que el camino es bastante empinado, pues está usando ambas manos para ascender."
+    },
+    "+ekkDg": {
+        "en-US": "Navi decides that a few more Novus in the area need to be cleared out to secure the safe route Eisen Werner ordered.",
+        "pt-BR": "Navi concluiu que precisava eliminar mais alguns Novus nas proximidades para garantir o caminho seguro ordenado por Eisen Werner.",
+        "es-ES": "Navi determina que debe eliminar a más Novus de los alrededores para asegurar el camino, tal como ordenó Eisen Werner."
+    },
+    "+ukkDg": {
+        "en-US": "As the wind whips Eisen Werner's long hair around, he irritably jerks his head and slips.\nFortunately, he is already climbing on all fours, so he doesn't tumble down the slope like before.",
+        "pt-BR": "Quando o vento agita os cabelos longos de Eisen Werner, ele sacode a cabeça irritado e escorrega.\nFelizmente, como já estava subindo de quatro, não acabou rolando pela encosta como antes.",
+        "es-ES": "Cuando el viento agita el largo cabello de Eisen Werner, este sacude la cabeza con irritación y resbala.\nPor suerte, ya estaba subiendo a cuatro patas, así que no vuelve a rodar por la pendiente como antes."
+    },
+    "++kkDg": {
+        "en-US": "Should Navi send a message of encouragement to Eisen Werner, who's struggling along the mountain path?",
+        "pt-BR": "Que tal enviar uma mensagem de incentivo para Eisen Werner, que está enfrentando dificuldades na trilha da montanha?",
+        "es-ES": "¿Debería enviarle un mensaje de ánimo a Eisen Werner, que está luchando por avanzar por el camino de montaña?"
+    },
+    "/OkkDg": {
+        "en-US": "You can do it, Master~ You've got Navi by your side~",
+        "pt-BR": "Força, mestre~ Você tem a Navi ao seu lado~",
+        "es-ES": "¡Ánimo, amo~! ¡Navi está aquí para ayudarte~!"
+    },
+    "/ekkDg": {
+        "en-US": "Master, the summit is just a little farther. You're almost there.",
+        "pt-BR": "Mestre, falta pouco para chegar ao topo. Estamos quase lá.",
+        "es-ES": "Amo, falta muy poco para llegar a la cima. ¡Ya casi llegamos!"
+    },
+    "/ukkDg": {
+        "en-US": "Eisen Werner looks up at Navi with an ominous glare.\nThe breaths he forces through clenched teeth sound more like curses than exhalations.\nNavi cheerfully emphasizes once more, \"Master, the summit is right up ahead!\"",
+        "pt-BR": "Eisen Werner levanta a cabeça e lança um olhar nada amigável para Navi.\nA maneira como ele solta o ar entre os dentes faz parecer que está xingando em vez de respirar.\nNavi reforça alegremente mais uma vez. 'Mestre, o topo está logo ali!'",
+        "es-ES": "Eisen Werner levanta la cabeza y mira a Navi con una expresión inquietante.\nPor la forma en que expulsa el aire entre dientes, parece que está soltando insultos en lugar de respirar.\nNavi repite alegremente: '¡Amo, la cima está justo aquí adelante!'."
+    },
+    "/+kkDg": {
+        "en-US": "Eisen Werner, panting too hard to speak, raises his hand and gives a small wave.\nNavi correctly interprets the gesture as a request to show the next route and draws a guiding path along the mountain trail.",
+        "pt-BR": "Sem forças nem para falar, Eisen Werner, que estava ofegante, levanta a mão e faz um pequeno gesto.\nNavi entende perfeitamente que ele está pedindo para indicar a próxima rota e traça o caminho pela trilha da montanha.",
+        "es-ES": "Eisen Werner, que jadea como si ya no tuviera fuerzas para hablar, levanta una mano y hace un gesto.\nNavi comprende perfectamente que le está indicando que muestre la siguiente ruta y traza un camino de guía por la montaña."
+    },
+    "AOokDg": {
+        "en-US": "Chapter 2-2",
+        "pt-BR": "Capítulo2-2",
+        "es-ES": "Capítulo2-2"
+    },
+    "AeokDg": {
+        "en-US": "Proceeding with Chapter 2-2.",
+        "pt-BR": "Iniciando o Capítulo 2-2.",
+        "es-ES": "Se inicia el capítulo 2-2."
+    },
+    "AuokDg": {
+        "en-US": "Gasp.. Pant.. Damn.. Pant.. No.. Phew……",
+        "pt-BR": "Ah.. Arf.. Maldição.. Arf.. Não.. Ufa……",
+        "es-ES": "Jadeo.. Jadeo.. Maldición.. Jadeo.. No.. Uf……"
+    },
+    "A+okDg": {
+        "en-US": "Eisen Werner seems to need some time to catch his breath.\nAfter several heaving breaths, he finally manages to sit up and operates Navi to scan the surrounding terrain.",
+        "pt-BR": "Eisen Werner parece precisar de um tempo para recuperar o fôlego.\nDepois de várias tentativas, finalmente consegue se levantar e manipula Navi para escanear o terreno ao redor.",
+        "es-ES": "Parece que Eisen Werner necesita un momento para recuperar el aliento.\nTras varios intentos, consigue incorporarse y maneja a Navi para escanear el terreno circundante."
+    },
+    "BOokDg": {
+        "en-US": "[Eisen Werner]\n... You.... Hah...\nWhat's the point of getting angry at a machine...",
+        "pt-BR": "[Eisen Werner]\n... Você.... Haa...\nDe que adianta ficar com raiva de uma máquina...",
+        "es-ES": "[Eisen Werner]\n... Tú.... Ahhh...\n¿De qué sirve enojarme con una máquina...?"
+    },
+    "BeokDg": {
+        "en-US": "[Eisen Werner]\nNo choice. We'll have to camp here.\nThe sun is already setting. Wandering around the mountains after dark is dangerous.\nI want no part of that.",
+        "pt-BR": "[Eisen Werner]\nNão tem jeito. Vamos ter que acampar aqui.\nO sol já está quase se pondo. É perigoso andar sem rumo pela montanha depois de escurecer.\nDetesto isso.",
+        "es-ES": "[Eisen Werner]\nNo queda otra opción. Tendré que acampar aquí.\nEl sol ya está por ponerse. Es peligroso deambular por las montañas después del anochecer.\nDetesto hacerlo."
+    },
+    "BuokDg": {
+        "en-US": "[Eisen Werner]\nNavi, secure the surrounding area.\nIf there are any monsters, eliminate them or drive them away.\nI need some rest. Phew...",
+        "pt-BR": "[Eisen Werner]\nNavi, transforme os arredores em uma área segura.\nSe houver monstros, elimine-os e afaste-os.\nPreciso descansar um pouco. Ufa...",
+        "es-ES": "[Eisen Werner]\nNavi, convierte los alrededores en una zona segura.\nSi hay monstruos, elimínalos y mantenlos alejados.\nNecesito descansar un poco. Uf..."
+    },
+    "B+okDg": {
+        "en-US": "[Eisen Werner]\nThis should be enough.\nWe need to prepare camp, so I'll activate the safety device to keep any more monsters from approaching.",
+        "pt-BR": "[Eisen Werner]\nAcho que isso deve ser suficiente.\nPrecisamos preparar o acampamento, então vou ativar o dispositivo de segurança para impedir que os monstros se aproximem novamente.",
+        "es-ES": "[Eisen Werner]\nCon esto debería bastar.\nTengo que preparar el campamento, así que activaré el dispositivo de seguridad para impedir que se acerquen más monstruos."
+    },
+    "COokDg": {
+        "en-US": "[Eisen Werner]\nNavi, I'm activating the safety device.\nDuration…… The sun sets early in the mountains.\nIt's still early evening, so I'll set it to 12 hours.",
+        "pt-BR": "[Eisen Werner]\nNavi, vou ativar o dispositivo de segurança.\nO tempo de duração será…… Nas montanhas, o sol se põe cedo.\nComo ainda é começo da noite, vou configurar para 12 horas.",
+        "es-ES": "[Eisen Werner]\nNavi, voy a activar el dispositivo de seguridad.\nLa duración será…… En las montañas, el sol se pone temprano.\nComo apenas está anocheciendo, lo configuraré para 12 horas."
+    },
+    "CeokDg": {
+        "en-US": "[Navi] Meow! Activating the safety device!",
+        "pt-BR": "[Navi] Miau! Ativando o dispositivo de segurança!",
+        "es-ES": "[Navi]¡Miau! ¡Activando el dispositivo de seguridad!"
+    },
+    "CuokDg": {
+        "en-US": "Eisen Werner: Navi, let's activate the safety device.",
+        "pt-BR": "Eisen Werner: Navi, vamos ativar o dispositivo de segurança.",
+        "es-ES": "Eisen Werner:Navi, activemos el dispositivo de seguridad."
+    },
+    "C+okDg": {
+        "en-US": "Safe Campfire",
+        "pt-BR": "Fogueira Segura",
+        "es-ES": "Fogata segura"
+    },
+    "DOokDg": {
+        "en-US": "[Navi]\nMeow! Safety device activation complete.\nAll living creatures except humans will be kept out!",
+        "pt-BR": "[Navi]\nMiau! Ativação do dispositivo de segurança concluída.\nExcluindo todos os seres vivos, exceto humanos!",
+        "es-ES": "[Navi]\n¡Miau! Se ha completado la activación del dispositivo de seguridad.\n¡Se excluirá a todos los seres vivos excepto a los humanos!"
+    },
+    "DeokDg": {
+        "en-US": "[Eisen Werner]\nFinally, I can catch my breath.\nLet's review the records from when I acquired Seyren. I might have missed something.",
+        "pt-BR": "[Eisen Werner]\nFinalmente posso respirar aliviado.\nVamos revisar os dados da época em que obtive Seyren. Talvez eu tenha deixado passar alguma coisa.",
+        "es-ES": "[Eisen Werner]\nPor fin puedo tomar un respiro.\nRevisaré los datos de cuando obtuve a Seyren. Puede que haya pasado algo por alto."
+    },
+    "DuokDg": {
+        "en-US": "[Eisen Werner]\nBack then, Vercébu's reckless experiments left an entire laboratory half-destroyed.\nThe divided specimens made it impossible to approach.\nBut by bringing in adventurers, we were finally able to gain access…….\nUp to that point, everything had gone according to Vercébu's plan.",
+        "pt-BR": "[Eisen Werner]\nNaquela época, os experimentos absurdos de Varmunt destruíram metade de um laboratório.\nEra impossível se aproximar por causa dos indivíduos que haviam se dividido.\nMas, ao envolver aventureiros, conseguimos acesso ao local…….\nAté esse ponto, tudo estava conforme os planos de Varmunt.",
+        "es-ES": "[Eisen Werner]\nEn aquel entonces, los experimentos descabellados de Varmundt destruyeron la mitad de un laboratorio.\nNo podíamos acercarnos debido a los individuos que se habían dividido.\nSin embargo, al involucrar a un aventurero, logramos acceder al lugar…….\nHasta ese punto, todo había ocurrido según lo planeado por Varmundt."
+    },
+    "D+okDg": {
+        "en-US": "[Eisen Werner]\nI went there to mock that arrogant fool for the disaster he'd caused, but I happened to find a rare, intact specimen.\nA specimen that could be controlled would have been valuable research material, but Vercébu gave up on it far too soon.\nNo, to be precise, I suppose he turned his attention to another experimental subject.",
+        "pt-BR": "[Eisen Werner]\nFui até lá para zombar do tamanho do desastre causado por aquele sujeito arrogante e acabei encontrando um raro espécime intacto.\nUm indivíduo que podia ser controlado seria um material de pesquisa valioso, mas Varmunt desistiu cedo demais.\nNão, para ser mais exato, ele voltou sua atenção para outro objeto de experimentação.",
+        "es-ES": "[Eisen Werner]\nFui a burlarme de aquel arrogante por el enorme desastre que había causado y encontré un ejemplar que, sorprendentemente, estaba intacto.\nUn individuo que podía ser controlado habría sido un valioso material de investigación, pero Varmundt se rindió demasiado pronto.\nNo, para ser precisos, debería decir que dirigió su atención hacia otro sujeto experimental."
+    },
+    "EOokDg": {
+        "en-US": "[Eisen Werner]\nIf the force exerted on the body by a core made from an imitation Heart of Ymir were reversed,\nwould the divided specimens merge into one, or would their scattered consciousnesses reunite as a single self?",
+        "pt-BR": "[Eisen Werner]\nSe a força que o núcleo feito de um Coração de Ymir artificial exerce sobre o corpo fosse revertida,\nos indivíduos divididos se reuniriam em um só, ou as consciências dispersas se fundiriam em uma única consciência?",
+        "es-ES": "[Eisen Werner]\nSi se invirtiera la fuerza que ejerce sobre el cuerpo un núcleo creado a partir de una imitación del Corazón de Ymir,\n¿los individuos divididos volverían a unirse en uno solo o las conciencias dispersas se reunirían en una sola?"
+    },
+    "EeokDg": {
+        "en-US": "[Eisen Werner]\nThose are questions any researcher would naturally ask.\nTo find the answers, I would have gladly endured that insufferable glare of Vercébu's.",
+        "pt-BR": "[Eisen Werner]\nÉ natural que qualquer pesquisador tenha esse tipo de dúvida.\nPara descobrir a resposta, eu até estaria disposto a suportar os olhares desagradáveis daquele Varmunt.",
+        "es-ES": "[Eisen Werner]\nEs natural que cualquier investigador se plantee esas preguntas.\nPor encontrar las respuestas, incluso habría soportado con gusto las miradas de desprecio de ese Varmundt."
+    },
+    "EuokDg": {
+        "en-US": "Eisen Werner: Navi, pull up the records for Test Subject Purity.",
+        "pt-BR": "Eisen Werner: Navi, vou consultar os registros da cobaia Pureza.",
+        "es-ES": "Eisen Werner: Navi, quiero consultar los registros del sujeto experimental Pureza."
+    },
+    "E+okDg": {
+        "en-US": "[Navi] Meow! Here are the records for Experiment No.: MT-Wxx0s57b.",
+        "pt-BR": "[Navi] Miau! Estes são os registros do experimento número: MT-Wxx0s57b.",
+        "es-ES": "[Navi]¡Miau! Estos son los registros del experimento número: MT-Wxx0s57b."
+    },
+    "FOokDg": {
+        "en-US": "[Eisen Werner]\nThis was the first test subject to successfully undergo reversal at the cellular level.\nIt was based on the cellular reversal process of the immortal jellyfish.\nBut in reality, it merely produced identical new, young cells to replace the originals. It wasn't true reversal.",
+        "pt-BR": "[Eisen Werner]\nFoi a primeira cobaia em que consegui reverter o tempo em nível celular.\nO experimento se baseava na reversão celular da água-viva-imortal.\nMas, na verdade, apenas produzia novas células jovens idênticas que substituíam as originais. Não era uma verdadeira reversão.",
+        "es-ES": "[Eisen Werner]\nFue el primer sujeto experimental con el que logré revertir el tiempo a nivel celular.\nSe basaba en la reversión celular de la medusa inmortal.\nSin embargo, en realidad solo se producían nuevas células jóvenes idénticas que reemplazaban a las originales. No era una verdadera reversión."
+    },
+    "FeokDg": {
+        "en-US": "[Eisen Werner]\nI couldn't stop the process at a specific point in time as I'd intended, either.\nBut I did succeed in transforming something old and ugly into the form of a newborn organism.\nNavi, pull up the records for Test Subject Eternity.",
+        "pt-BR": "[Eisen Werner]\nTambém não consegui interromper o processo em um momento específico, como eu queria.\nMas consegui transformar algo velho e repugnante em um organismo recém-nascido.\nNavi, vou consultar os registros da cobaia Eternidade.",
+        "es-ES": "[Eisen Werner]\nTampoco pude detener el tiempo en un momento específico, como quería.\nPero sí logré transformar algo viejo y deforme en un organismo recién nacido.\nNavi, quiero consultar los registros del sujeto experimental Eternidad."
+    },
+    "FuokDg": {
+        "en-US": "[Navi] Meow! Here are the records for Experiment No.: MT-Wx267b.",
+        "pt-BR": "[Navi] Miau! Estes são os registros do experimento número: MT-Wx267b.",
+        "es-ES": "[Navi]¡Miau! Estos son los registros del experimento número: MT-Wx267b."
+    },
+    "F+okDg": {
+        "en-US": "[Eisen Werner]\nAfter Purity, countless failures finally led to successful reversal in medium-sized organisms.\nI was even able to stop cellular aging and lock the cells in that state.\nBut the subject died.",
+        "pt-BR": "[Eisen Werner]\nDepois de inúmeros fracassos após Pureza, consegui realizar a reversão em organismos de médio porte.\nTambém consegui interromper e estabilizar o envelhecimento em nível celular.\nMas a cobaia morreu.",
+        "es-ES": "[Eisen Werner]\nDespués de Pureza y de innumerables fracasos, logré revertir el tiempo en organismos de tamaño mediano.\nIncluso podía detener el envejecimiento a nivel celular y mantener las células en ese estado.\nAunque el sujeto terminó muriendo."
+    },
+    "GOokDg": {
+        "en-US": "[Eisen Werner]\nWith all cellular activity stopped, death was inevitable.\nBut the body never decomposed afterward. It was as though time itself had stopped.",
+        "pt-BR": "[Eisen Werner]\nCom a atividade celular interrompida, a morte era inevitável.\nMas, depois disso, o corpo também não se decompôs. Era como se o tempo tivesse parado.",
+        "es-ES": "[Eisen Werner]\nEra inevitable que muriera cuando se detuvo la actividad celular.\nSin embargo, después tampoco se descompuso. Era como si el tiempo se hubiera detenido."
+    },
+    "GeokDg": {
+        "en-US": "[Eisen Werner]\nI thought that was the best I could achieve with an imitation Heart of Ymir.\nThen some eccentrics at the laboratory approached me with an offer to harness the power of the real Heart of Ymir.\nAnd now…. Look what I've gotten myself into.",
+        "pt-BR": "[Eisen Werner]\nEu acreditava que esse era o melhor resultado possível com um Coração de Ymir artificial.\nFoi então que aqueles excêntricos do laboratório me perguntaram se eu não gostaria de trabalhar com o poder do verdadeiro Coração de Ymir.\nE agora…. Veja só a situação em que me encontro.",
+        "es-ES": "[Eisen Werner]\nCreía que eso era lo máximo que podía conseguir con una imitación del Corazón de Ymir.\nEntonces, unos excéntricos del laboratorio me propusieron experimentar con el poder del auténtico Corazón de Ymir.\nY ahora…. Mírenme, en qué estado he terminado."
+    },
+    "GuokDg": {
+        "en-US": "[Eisen Werner]\nWhat exactly was Rekenber plotting?\nWhen I submitted my report on time reversal experiments, they said I'd be authorized to use a fragment of the Heart of Ymir.\nBut all I received was Terra Gloria, nothing more than a mere scrap.",
+        "pt-BR": "[Eisen Werner]\nAfinal, o que a Rekenber estava tramando?\nQuando apresentei o relatório dos experimentos de reversão temporal, disseram que autorizariam o uso de um fragmento do Coração de Ymir.\nMas tudo o que recebi foi Terra Gloria, que não passava de uma migalha.",
+        "es-ES": "[Eisen Werner]\n¿Qué estaba tramando Rekenber?\nCuando presenté el informe de mis experimentos sobre la reversión del tiempo, me dijeron que autorizarían el uso de un fragmento del Corazón de Ymir.\nPero lo único que recibí fue Terra Gloria, que no era más que una migaja."
+    },
+    "G+okDg": {
+        "en-US": "[Eisen Werner]\nAnd it was stolen, no less. Heh heh heh…\nIsn't that what got me into this mess in the first place?\nWhat on earth was Rekenber, that corporation, thinking when it gave those lunatics free rein?",
+        "pt-BR": "[Eisen Werner]\nE ainda por cima, tinha sido roubada. Hehehe…\nNo fim, foi por causa disso que acabei neste estado.\nO que a Rekenber, essa corporação, estava pensando ao dar rédea solta àqueles lunáticos?",
+        "es-ES": "[Eisen Werner]\nY para colmo, era robada. Je, je, je…\nAl final, ¿no fue precisamente por eso que terminé en este estado?\n¿Qué diablos estaba pensando Rekenber, qué estaba pensando esa corporación al dejar que esos lunáticos actuaran sin control?"
+    },
+    "HOokDg": {
+        "en-US": "Eisen Werner: Navi, why did the corporation betray us?",
+        "pt-BR": "Eisen Werner: Navi, por que a corporação nos traiu?",
+        "es-ES": "Eisen Werner:Navi, ¿por qué nos traicionó la corporación?"
+    },
+    "HeokDg": {
+        "en-US": "[Navi] Meow! I don't understand the question.",
+        "pt-BR": "[Navi] Miau! Não entendi a pergunta.",
+        "es-ES": "[Navi]¡Miau! No entendí la pregunta."
+    },
+    "HuokDg": {
+        "en-US": "Navi..... Say meow.",
+        "pt-BR": "Navi..... Diga miau.",
+        "es-ES": "Navi..... Di miau."
+    },
+    "H+okDg": {
+        "en-US": "[Navi] Meow! Navi is not a cat!",
+        "pt-BR": "[Navi] Miau! Navi não é um gato!",
+        "es-ES": "[Navi]¡Miau! ¡Navi no es un gato!"
+    },
+    "IOokDg": {
+        "en-US": "[Eisen Werner]\nHeh heh heh. Life is fleeting, isn't it? Sooner or later, everything fades away in an ugly end.\nEverything precious eventually falls apart.\nWas my desire to preserve those things forever at their most radiant really so unrealistic? I don't know.",
+        "pt-BR": "[Eisen Werner]\nHehehehe. A vida é efêmera, não é? Um dia, tudo acaba desaparecendo de forma horrível.\nTudo o que é precioso acaba se deteriorando.\nSerá que meu desejo de preservar essas coisas eternamente em sua forma mais esplêndida era tão absurdo assim? Não sei.",
+        "es-ES": "[Eisen Werner]\nJe, je, je, je. La vida es efímera, ¿verdad? Algún día, inevitablemente, desaparecerá de una forma miserable.\nTodo lo que apreciamos termina deteriorándose.\n¿Era tan descabellado mi deseo de conservar esas cosas para siempre en su estado más esplendoroso? No lo sé."
+    },
+    "IeokDg": {
+        "en-US": "[Eisen Werner]\nNavi, monitor the surroundings and wake me in 8 hours. I need some rest.",
+        "pt-BR": "[Eisen Werner]\nNavi, monitore os arredores e me acorde daqui a 8 horas. Preciso descansar.",
+        "es-ES": "[Eisen Werner]\nNavi, vigila los alrededores y despiértame dentro de 8 horas. Necesito descansar."
+    },
+    "IuokDg": {
+        "en-US": "Meow! Alarm set for 6:34 AM.",
+        "pt-BR": "Miau! Alarme configurado para as 6 horas e 34 minutos da manhã.",
+        "es-ES": "¡Miau! Alarma configurada para las 6:34 a. m."
+    },
+    "I+okDg": {
+        "en-US": "[Ink]\nMoving to the next chapter.",
+        "pt-BR": "[Ink]\nVamos avançar para o próximo capítulo.",
+        "es-ES": "[Ink]\nPasaremos al siguiente capítulo."
+    },
+    "JOokDg": {
+        "en-US": "Chapter 2-3",
+        "pt-BR": "Capítulo2-3",
+        "es-ES": "Capítulo2-3"
+    },
+    "JeokDg": {
+        "en-US": "Proceeding with Chapter 2-3.\nPlease secure the surrounding area.",
+        "pt-BR": "Iniciando o Capítulo 2-3.\nGaranta a segurança dos arredores.",
+        "es-ES": "Se inicia el capítulo 2-3.\nAsegura los alrededores."
+    },
+    "JuokDg": {
+        "en-US": "The area is secure.",
+        "pt-BR": "A área está segura.",
+        "es-ES": "La zona está asegurada."
+    },
+    "J+okDg": {
+        "en-US": "Proceed later.",
+        "pt-BR": "Continuar mais tarde.",
+        "es-ES": "Continuar más tarde."
+    },
+    "KOokDg": {
+        "en-US": "[Eisen Werner]\nNavi, why is this path so rough? Are we even going the right way?",
+        "pt-BR": "[Eisen Werner]\nNavi, por que esse caminho é tão acidentado? Estamos mesmo indo na direção certa?",
+        "es-ES": "[Eisen Werner]\nNavi, ¿por qué es tan accidentado este camino? ¿Seguro que vamos por la ruta correcta?"
+    },
+    "KeokDg": {
+        "en-US": "Meow! Approximately 83% of the route to the destination has been completed.",
+        "pt-BR": "Miau! Já percorremos aproximadamente 83% do caminho até o destino.",
+        "es-ES": "¡Miau! Hemos recorrido aproximadamente el 83% del trayecto hasta el destino."
+    },
+    "KuokDg": {
+        "en-US": "[Eisen Werner]\n….. How much longer do I have to follow this wretched mountain path?\nNavi, check if there are any houses nearby.",
+        "pt-BR": "[Eisen Werner]\n….. Até quando vou ter que continuar por essa trilha da montanha?\nNavi, verifique se há alguma residência por perto.",
+        "es-ES": "[Eisen Werner]\n….. ¿Hasta cuándo tendremos que seguir por este maldito camino de montaña?\nNavi, comprueba si hay alguna vivienda cerca."
+    },
+    "K+okDg": {
+        "en-US": "[Navi]\nMeow! Executing initial command!\nFollowing the shortest route through unpopulated areas.\nThere are no houses in this vicinity. Further route adjustments are not possible.",
+        "pt-BR": "[Navi]\nMiau! Executando a ordem inicial!\nSeguindo pela rota mais curta, evitando caminhos frequentados por pessoas.\nNão há residências nas proximidades. Não é possível modificar a rota novamente.",
+        "es-ES": "[Navi]\n¡Miau! ¡Ejecutando la orden inicial!\nEstamos siguiendo la ruta más corta por caminos sin presencia humana.\nNo hay viviendas en los alrededores. No es posible modificar más la ruta."
+    },
+    "LOokDg": {
+        "en-US": "[Eisen Werner]\nDamn it! I'll die before I even reach the base.\nNavi!!!! I can't take another step, so find somewhere nearby where I can rest! Now!",
+        "pt-BR": "[Eisen Werner]\nMaldição! Vou morrer antes mesmo de chegar à base.\nNavi!!!! Não consigo dar mais um passo, então procure algum lugar para descansar por perto! Agora!",
+        "es-ES": "[Eisen Werner]\n¡Maldita sea! Voy a morir antes de llegar a la base.\n¡Navi!!!! ¡No puedo dar ni un paso más, así que busca un lugar cercano donde pueda descansar! ¡Ahora mismo!"
+    },
+    "LeokDg": {
+        "en-US": "[Eisen Werner]\nMeow! There is a campsite nearby. Life signs detected. Presumed to be human.",
+        "pt-BR": "[Eisen Werner]\nMiau! Há um acampamento nas proximidades. Sinais vitais detectados. Provavelmente são humanos.",
+        "es-ES": "[Eisen Werner]\n¡Miau! Hay un campamento cerca. Se han detectado señales de vida. Se presume que son humanos."
+    },
+    "LuokDg": {
+        "en-US": "[Eisen Werner]\nA campsite? With people? They're not Rebellion members, are they? If it's a campsite, I might finally get some proper rest!\nWith any luck, I might even get a sip of water!\nNavi, take me to that campsite immediately!",
+        "pt-BR": "[Eisen Werner]\nUm acampamento? Com pessoas? Não devem ser da Rebelião, certo? Se for um acampamento, talvez eu possa descansar confortavelmente!\nCom sorte, posso até conseguir um pouco de água!\nNavi, vamos imediatamente para esse acampamento!",
+        "es-ES": "[Eisen Werner]\n¿Un campamento? ¿Hay personas? No serán de la Rebelión, ¿verdad? ¡Si hay un campamento, podré descansar cómodamente!\n¡Con suerte, incluso podré conseguir un poco de agua!\n¡Navi, vayamos a ese campamento de inmediato!"
+    },
+    "L+okDg": {
+        "en-US": "[A Scientist's Escape Record]\nPlease secure the surrounding area for safe viewing.",
+        "pt-BR": "[Registro de Fuga de um Cientista]\nGaranta a segurança da área para acompanhar os acontecimentos sem riscos.",
+        "es-ES": "[Registro de escape de cierto científico]\nAsegura los alrededores para poder contemplar la historia sin peligro."
+    },
+    "MOokDg": {
+        "en-US": "Checkpoint 13-1",
+        "pt-BR": "Ponto de Controle13-1",
+        "es-ES": "Punto de control13-1"
+    },
+    "MeokDg": {
+        "en-US": "Eisen Werner: ... Hah.. Hah... Hah.. Hah......Hah..",
+        "pt-BR": "Eisen Werner: ... Haa.. ah... Haa.. ah...... haa..",
+        "es-ES": "Eisen Werner: ... Ah.. ah... Ah.. ah......ah..."
+    },
+    "MuokDg": {
+        "en-US": "Eisen Werner: People.. where.. are they? When.. will we arrive..?",
+        "pt-BR": "Eisen Werner: Onde.. ficam.. as pessoas..? Quando vamos chegar..?",
+        "es-ES": "Eisen Werner:Personas.. ¿dón..de? ¿Cuándo llegamos..?"
+    },
+    "M+okDg": {
+        "en-US": "[Navi] Meow! 70% of the route to the destination remains.",
+        "pt-BR": "[Navi] Miau! Faltam 70% do caminho até o destino.",
+        "es-ES": "[Navi] ¡Miau! Falta el 70% del trayecto hasta el destino."
+    },
+    "NOokDg": {
+        "en-US": "Eisen Werner: .. S .. l... i",
+        "pt-BR": "Eisen Werner: .. S .. L... I",
+        "es-ES": "Eisen Werner: .. E .. S... O"
+    },
+    "NeokDg": {
+        "en-US": "[Navi] Meow! I don't understand the command.",
+        "pt-BR": "[Navi] Miau! Não entendi a ordem.",
+        "es-ES": "[Navi] ¡Miau! No entendí la orden."
+    },
+    "NuokDg": {
+        "en-US": "Eisen Werner: Pant.. Sl...i...p...per!",
+        "pt-BR": "Eisen Werner: Arf.. S...li...p...er!",
+        "es-ES": "Eisen Werner: Jadeo.. S...li...p...per!"
+    },
+    "N+okDg": {
+        "en-US": "[Eisen Werner]\nSleeper!! Sleeperrrrr!!!!\nA Sleeper over there!!!!\nPant.. Pant... Hah, hah...",
+        "pt-BR": "[Eisen Werner]\nSleeper!! Sleepeeer!!!!\nTem um Sleeper ali!!!!\nArf.. Arf... Arf, arf...",
+        "es-ES": "[Eisen Werner]\n¡¡Sleeper!! ¡¡¡Sleepeeeer!!!!\n¡¡¡Hay un Sleeper por allá!!!!\nJadeo.. Jadeo... Jadeo..."
+    },
+    "OOokDg": {
+        "en-US": "Checkpoint 13-2",
+        "pt-BR": "Ponto de Controle13-2",
+        "es-ES": "Punto de control13-2"
+    },
+    "OeokDg": {
+        "en-US": "In the distance, Eisen Werner can be seen barely managing to move his legs, recoiling from the sand spewed by the Sleepers.\nNavi, the capable assistant, begins clearing out the nearby Sleepers to ensure its master's physical and mental well-being.",
+        "pt-BR": "Ao longe, Eisen Werner mal consegue mover as pernas, estremecendo com a areia lançada pelos Sleepers.\nNavi, a competente assistente, começa a eliminar os Sleepers das proximidades para garantir a tranquilidade e o bem-estar físico e mental de seu mestre.",
+        "es-ES": "A lo lejos se ve a Eisen Werner, que apenas consigue mover las piernas mientras se estremece por la arena que lanzan los Sleeper.\nNavi, la competente asistente, comienza a eliminar a los Sleeper de los alrededores para garantizar la tranquilidad y el bienestar físico y mental de su amo."
+    },
+    "OuokDg": {
+        "en-US": "Eisen Werner: .... Aaaaaah!!",
+        "pt-BR": "Eisen Werner: .... Aaaaaah!!",
+        "es-ES": "Eisen Werner: .... ¡¡Aaaaaah!!"
+    },
+    "O+okDg": {
+        "en-US": "Eisen Werner: Why is there a sandstorm halfway up a mountain!!!!",
+        "pt-BR": "Eisen Werner: Como pode haver uma tempestade de areia no meio da montanha!!!!",
+        "es-ES": "Eisen Werner:¡¡¡¿Por qué hay una tormenta de arena a mitad de la montaña?!!!!"
+    },
+    "POokDg": {
+        "en-US": "[Navi] Meow! This area is inhabited by Sleepers, and the sand comes from them!",
+        "pt-BR": "[Navi] Miau! Esta área é habitada por Sleepers, e há areia produzida por eles!",
+        "es-ES": "[Navi] ¡Miau! ¡Esta zona está habitada por Sleeper y contiene la arena que producen!"
+    },
+    "PeokDg": {
+        "en-US": "His eyes are practically cursing.",
+        "pt-BR": "Seu olhar está cheio de insultos.",
+        "es-ES": "Su mirada está llena de insultos."
+    },
+    "PuokDg": {
+        "en-US": "[Navi] Meow! Go another 50% of the way to the destination, and ta-da! People!",
+        "pt-BR": "[Navi] Miau! Andando mais 50% do caminho até o destino, vão aparecer pessoas! Tcharam!",
+        "es-ES": "[Navi] ¡Miau! ¡Solo falta recorrer otro 50% del trayecto hasta el destino y aparecerán personas! ¡Tachán!"
+    },
+    "P+okDg": {
+        "en-US": "Eisen Werner: Whoa?!",
+        "pt-BR": "Eisen Werner: Uaaah?!",
+        "es-ES": "Eisen Werner: ¡¿Uaaah?!"
+    },
+    "QOokDg": {
+        "en-US": "Eisen Werner: What was that? What just happened?",
+        "pt-BR": "Eisen Werner: O quê? O que foi isso agora?",
+        "es-ES": "Eisen Werner: ¿Qué fue eso? ¿Qué acaba de pasar?"
+    },
+    "QeokDg": {
+        "en-US": "Eisen Werner: Did I just get hit by sand? Again?",
+        "pt-BR": "Eisen Werner: Acabei de levar areia na cara? De novo?",
+        "es-ES": "Eisen Werner: ¿Me acaba de caer arena? ¿Otra vez me cayó arena?"
+    },
+    "QuokDg": {
+        "en-US": "Eisen Werner: Ugh! Those damn Sleepers!!",
+        "pt-BR": "Eisen Werner: Ugh! Maldito Sleeper!!",
+        "es-ES": "Eisen Werner: ¡Argh! ¡¡Maldito Sleeper!!"
+    },
+    "Q+okDg": {
+        "en-US": "[Navi] Meow! Master's shoe hit the Sleeper ahead! Combat initiated.",
+        "pt-BR": "[Navi] Miau! O sapato do mestre acertou o Sleeper à frente! Um combate vai começar.",
+        "es-ES": "[Navi] ¡Miau! ¡El zapato del amo ha impactado contra el Sleeper que está enfrente! Se inicia un combate."
+    },
+    "ROokDg": {
+        "en-US": "Eisen Werner: ..Heh heh... *Sob*... Why is this happening to me..",
+        "pt-BR": "Eisen Werner: ..Hehe... Huuuu... Por que isso está acontecendo comigo..",
+        "es-ES": "Eisen Werner: ..Je, je... Snifff... ¿Por qué me pasa esto a mí..?"
+    },
+    "ReokDg": {
+        "en-US": "Master, are you crying?",
+        "pt-BR": "Mestre, você está chorando?",
+        "es-ES": "Amo, ¿estás llorando?"
+    },
+    "RuokDg": {
+        "en-US": "Eisen Werner: Who's crying?!!",
+        "pt-BR": "Eisen Werner: Quem disse que estou chorando?!!",
+        "es-ES": "Eisen Werner: ¡¿Quién está llorando?!!"
+    },
+    "R+okDg": {
+        "en-US": "Eisen Werner glares at Navi with bloodshot eyes, then raises his index finger and points to the corner of his eye, as if telling Navi to take a closer look.\nTears are welling up, barely holding on without spilling over.\nThat's right. Eisen Werner wants to cry, but he isn't crying.",
+        "pt-BR": "Com os olhos completamente vermelhos, Eisen Werner encara Navi e levanta o indicador para apontar para os próprios olhos, como se pedisse que ela olhasse com atenção.\nAs lágrimas se acumulam em seus olhos, mas ele se esforça para não deixá-las cair.\nIsso mesmo. Eisen Werner queria chorar, mas não chorou.",
+        "es-ES": "Eisen Werner mira furiosamente a Navi con los ojos completamente enrojecidos y levanta el dedo índice para señalarse el borde de los ojos, como invitándola a mirar más de cerca.\nSus ojos están llenos de lágrimas que apenas consigue contener, pero ninguna llega a caer.\nAsí es. Eisen Werner tenía ganas de llorar, pero no estaba llorando."
+    },
+    "SOokDg": {
+        "en-US": "[Navi] Meow! Master is exhausted, so proceeding with maximum caution to ensure safety!",
+        "pt-BR": "[Navi] Miau! Como o mestre está sem forças, vamos avançar garantindo o máximo de segurança possível!",
+        "es-ES": "[Navi] ¡Miau! ¡Como el amo está agotado, avanzaremos garantizando la máxima seguridad posible!"
+    },
+    "SeokDg": {
+        "en-US": "Sleeper",
+        "pt-BR": "Sleeper",
+        "es-ES": "Sleeper"
+    },
+    "SuokDg": {
+        "en-US": "Eisen Werner:... Stop talking to me and lead the way.",
+        "pt-BR": "Eisen Werner:... Não fale comigo e vá na frente.",
+        "es-ES": "Eisen Werner:... No me hables y ve adelante."
+    },
+    "S+okDg": {
+        "en-US": "[Navi] Meow! Proceeding while ensuring safety!",
+        "pt-BR": "[Navi] Miau! Avançando enquanto garanto a segurança!",
+        "es-ES": "[Navi] ¡Miau! ¡Avanzaremos asegurando el camino!"
+    },
+    "TOokDg": {
+        "en-US": "Sleeper#",
+        "pt-BR": "Sleeper#",
+        "es-ES": "Sleeper#"
+    },
+    "TeokDg": {
+        "en-US": "Checkpoint 13-3",
+        "pt-BR": "Ponto de Controle13-3",
+        "es-ES": "Punto de control13-3"
+    },
+    "TuokDg": {
+        "en-US": "If the nearby Sleepers aren't cleared out, Eisen Werner will be blasted by sand again.\nNavi, the loyal assistant, decides to eliminate the Sleepers and provide its master with clean air.",
+        "pt-BR": "Se os Sleepers das proximidades não forem eliminados, Eisen Werner vai acabar levando outra tempestade de areia na cara.\nNavi, a fiel assistente, decidiu eliminar os Sleepers para proporcionar ar puro ao seu mestre.",
+        "es-ES": "Si no elimina a los Sleeper de los alrededores, Eisen Werner volverá a recibir una tormenta de arena.\nNavi, la fiel asistente, decide eliminar a los Sleeper para proporcionarle aire limpio a su amo."
+    },
+    "T+okDg": {
+        "en-US": "Eisen Werner: .... ....",
+        "pt-BR": "Eisen Werner: .... ....",
+        "es-ES": "Eisen Werner: .... ...."
+    },
+    "UOokDg": {
+        "en-US": "..Pant...",
+        "pt-BR": "..Ar..f...",
+        "es-ES": "..Jadeo..."
+    },
+    "UeokDg": {
+        "en-US": "[Navi] Meow! Master, we're almost at the campsite. Master! Keep breathing!",
+        "pt-BR": "[Navi] Miau! Mestre, estamos quase chegando ao acampamento. Mestre! Respire!",
+        "es-ES": "[Navi] ¡Miau! ¡Amo, ya casi llegamos al campamento! ¡Amo! ¡Respira!"
+    },
+    "UuokDg": {
+        "en-US": "Eisen Werner: .... W.. a...ter..",
+        "pt-BR": "Eisen Werner: .... Á.. g...ua..",
+        "es-ES": "Eisen Werner: .... A.. gu...a.."
+    },
+    "U+okDg": {
+        "en-US": "[Navi] Meow! Stay with me, Master!",
+        "pt-BR": "[Navi] Miau! Reaja! Mestre!",
+        "es-ES": "[Navi] ¡Miau! ¡Recupera el conocimiento! ¡Amo!"
+    },
+    "VOokDg": {
+        "en-US": "[Navi] Meow! Master?",
+        "pt-BR": "[Navi] Miau! Mestre?",
+        "es-ES": "[Navi] ¡Miau! ¿Amo?"
+    },
+    "VeokDg": {
+        "en-US": "[Bard]\nHuh? Someone out here...?\nDid you collapse?\nHello? Can you hear me?",
+        "pt-BR": "[Bardo]\nUé? Uma pessoa por aqui...?\nDesmaiou?\nAlô? Consegue acordar?",
+        "es-ES": "[Bardo]\n¿Eh? ¿Una persona en un lugar como este...?\n¿Se desmayó?\n¿Hola? ¿Puede reaccionar?"
+    },
+    "VuokDg": {
+        "en-US": "[Bard]\nThere's a campsite nearby, so I'll take you there!\nStay with me, sir!",
+        "pt-BR": "[Bardo]\nHá um acampamento aqui perto, então vou levar você até lá!\nTente acordar, senhor!",
+        "es-ES": "[Bardo]\n¡Hay un campamento cerca, así que lo llevaré allí!\n¡Reaccione, señor!"
+    },
+    "V+okDg": {
+        "en-US": "[Navi] Meow! Please save my master!!",
+        "pt-BR": "[Navi] Miau! Por favor, salve meu mestre!!",
+        "es-ES": "[Navi] ¡Miau! ¡¡Por favor, salve a mi amo!!"
+    },
+    "WOokDg": {
+        "en-US": "[Bard]\nThere's a campsite nearby, so I'll take you there!",
+        "pt-BR": "[Bardo]\nHá um acampamento aqui perto, então vou levar você até lá!",
+        "es-ES": "[Bardo]\n¡Hay un campamento cerca, así que lo llevaré allí!"
+    },
+    "WeokDg": {
+        "en-US": "Chapter 2-4",
+        "pt-BR": "Capítulo2-4",
+        "es-ES": "Capítulo2-4"
+    },
+    "WuokDg": {
+        "en-US": "Proceeding with Chapter 2-4.\nPlease secure the surrounding area before meeting the characters.",
+        "pt-BR": "Iniciando o Capítulo 2-4.\nGaranta a segurança dos arredores antes de encontrar os personagens.",
+        "es-ES": "Se inicia el capítulo 2-4.\nAsegura los alrededores antes de reunirte con los personajes."
+    },
+    "W+okDg": {
+        "en-US": "[Ink]\nCongratulations! You've finished reading 'A Scientist's Escape Record'!\nPlease return to the Prontera Library and return the book!\nWould you like to return now?",
+        "pt-BR": "[Ink]\nParabéns! Você terminou de ler 'Registro de Fuga de um Cientista'!\nVolte à Biblioteca de Prontera para devolver o livro!\nDeseja retornar agora?",
+        "es-ES": "[Ink]\n¡Felicidades! ¡Has terminado de leer 'Registro de escape de cierto científico'!\n¡Regresa a la Biblioteca de Prontera para devolver el libro!\n¿Quieres regresar ahora?"
+    },
+    "XOokDg": {
+        "en-US": "I want to return to the library!",
+        "pt-BR": "Quero voltar à biblioteca!",
+        "es-ES": "¡Quiero regresar a la biblioteca!"
+    },
+    "XeokDg": {
+        "en-US": "Just a moment~!",
+        "pt-BR": "Só um momento~!",
+        "es-ES": "¡Un momento~!"
+    },
+    "XuokDg": {
+        "en-US": "[Ink]\nOnce you return to the East Prontera Library, click the book on the reading stand to return it.\nYou'll receive your completion reward then!",
+        "pt-BR": "[Ink]\nAo retornar à Biblioteca Leste de Prontera, clique no livro disponível na estante de leitura para devolvê-lo imediatamente.\nA recompensa pela leitura completa será entregue nesse momento!",
+        "es-ES": "[Ink]\nCuando regreses a la Biblioteca del Este de Prontera, haz clic en el libro que está en el atril para devolverlo.\n¡Recibirás la recompensa por completar la lectura en ese momento!"
+    },
+    "X+okDg": {
+        "en-US": "[Ink]\nYou can also go directly to the East Prontera Library!\nDouble-click the borrowed book or click Chapter 2-4 for directions.",
+        "pt-BR": "[Ink]\nVocê também pode ir diretamente à Biblioteca Leste de Prontera!\nSe clicar duas vezes no livro emprestado ou clicar no Capítulo2-4, também vou orientar você.",
+        "es-ES": "[Ink]\n¡También puedes ir directamente a la Biblioteca del Este de Prontera!\nPuedes hacer doble clic en el libro que tomaste prestado o hacer clic en el capítulo2-4 para recibir indicaciones."
+    },
+    "YOokDg": {
+        "en-US": "[Eisen Werner]\nGasp! A person! An actual person!\nPeople actually come through this remote wilderness!",
+        "pt-BR": "[Eisen Werner]\nAh! Uma pessoa! É uma pessoa!\nAté neste lugar remoto há pessoas passando!",
+        "es-ES": "[Eisen Werner]\n¡Ah! ¡Una persona! ¡Hay gente!\n¡Así que incluso por estos lugares remotos pasa gente!"
+    },
+    "YeokDg": {
+        "en-US": "[Bard]\nWow, you're awake!\nSir, do you remember how you got here?\nYou nearly died out there!",
+        "pt-BR": "[Bardo]\nUau, você acordou!\nSenhor, lembra como chegou até aqui?\nPor pouco não aconteceu uma tragédia!",
+        "es-ES": "[Bardo]\n¡Vaya, ha recuperado el conocimiento!\nSeñor, ¿recuerda cómo llegó hasta aquí?\n¡Estuvo a punto de pasarle algo terrible!"
+    },
+    "YuokDg": {
+        "en-US": "[Bard]\nAs you can see, I'm a bard, and since fate brought us together, how about I play you a song?",
+        "pt-BR": "[Bardo]\nComo pode ver, sou um bardo. Já que o destino nos fez encontrar, que tal eu tocar uma música para você?",
+        "es-ES": "[Bardo]\nComo puede ver, soy un bardo y, ya que el destino nos ha hecho encontrarnos, ¿le gustaría que tocara algo para usted?"
+    },
+    "Y+okDg": {
+        "en-US": "[Eisen Werner]\nOh, wait, did I collapse from exhaustion? And you brought me here...?\nI should have thanked you first. You saved my life!",
+        "pt-BR": "[Eisen Werner]\nAh, espera, eu desmaiei de exaustão? Foi você que me trouxe até aqui...?\nEu deveria ter agradecido primeiro. Você salvou minha vida!",
+        "es-ES": "[Eisen Werner]\nAh, ¿me desplomé por el agotamiento? ¿Tú me trajiste hasta aquí...?\nDebí haberte dado las gracias primero. ¡Me salvaste la vida!"
+    },
+    "ZOokDg": {
+        "en-US": "[Bard]\nOh, it's nothing. We all have to help each other out.\nLuckily, there was a campsite nearby.\nAre you feeling better now?",
+        "pt-BR": "[Bardo]\nOra, as pessoas precisam ajudar umas às outras.\nAinda bem que havia um acampamento por perto.\nVocê está bem agora, não está?",
+        "es-ES": "[Bardo]\nNo es nada, estamos aquí para ayudarnos unos a otros.\nPor suerte, había un campamento cerca.\n¿Ya se encuentra bien?"
+    },
+    "ZeokDg": {
+        "en-US": "[Eisen Werner]\nAh... the campsite... That's right. I was looking for a campsite.\nI heard there was one somewhere around here.\nThough I can't imagine why anyone would set up camp in a place like this.",
+        "pt-BR": "[Eisen Werner]\nAh... O acampamento... Isso mesmo. Eu estava procurando um acampamento.\nDisseram que havia um em algum lugar por aqui.\nMas não faço ideia de por que existe um acampamento num lugar desses.",
+        "es-ES": "[Eisen Werner]\nAh... El campamento... Es cierto. Estaba buscando un campamento.\nMe dijeron que había uno por aquí.\nAunque no sé por qué hay un campamento en un lugar como este."
+    },
+    "ZuokDg": {
+        "en-US": "[Bard]\nAh.... The Monster Society in Juno occasionally commissions us to survey monster populations.\nWe stay here regularly, so having a campsite set up makes things convenient.",
+        "pt-BR": "[Bardo]\nAh.... Às vezes, a Associação de Estudos de Monstros de Juno nos contrata para pesquisar a distribuição dos monstros.\nComo ficamos por aqui periodicamente, é conveniente manter um acampamento montado.",
+        "es-ES": "[Bardo]\nAh... Verá, la Sociedad de Monstruos de Yuno nos encarga de vez en cuando investigar la distribución de monstruos.\nPor eso venimos a quedarnos aquí periódicamente, y resulta conveniente tener un campamento preparado."
+    },
+    "Z+okDg": {
+        "en-US": "[Bard]\nAnd what about you, sir...?\nYou don't look like an adventurer.",
+        "pt-BR": "[Bardo]\nE o senhor...?\nNão parece ser um aventureiro.",
+        "es-ES": "[Bardo]\nY usted, señor... ¿Qué lo trae por aquí?\nNo parece ser un aventurero."
+    },
+    "aOokDg": {
+        "en-US": "[Eisen Werner]\nAh, I research medicines. I heard there were rare medicinal herbs in this area, so I came looking for them and got lost.\nI'm fortunate to have met you.",
+        "pt-BR": "[Eisen Werner]\nAh, eu pesquiso medicamentos. Vim porque soube que poderia encontrar ervas medicinais raras nesta região, mas acabei me perdendo.\nAinda bem que encontrei você.",
+        "es-ES": "[Eisen Werner]\nAh, me dedico a investigar medicamentos. Vine porque escuché que se podían conseguir hierbas medicinales raras por esta zona, pero terminé perdiéndome.\nQué suerte haberte encontrado."
+    },
+    "aeokDg": {
+        "en-US": "[Eisen Werner]\nIf you don't mind, could you spare me something to eat?\nI set out thinking it would be a simple trip, but things went terribly wrong.",
+        "pt-BR": "[Eisen Werner]\nSe não for incômodo, poderia compartilhar um pouco de comida comigo?\nSaí sem me preocupar muito e acabei numa situação terrível.",
+        "es-ES": "[Eisen Werner]\nSi no es mucha molestia, ¿podrías compartir algo de comida conmigo?\nSalí pensando que sería algo sencillo y terminé en un buen aprieto."
+    },
+    "auokDg": {
+        "en-US": "Hand over the emergency potions.",
+        "pt-BR": "Entregue as poções de emergência.",
+        "es-ES": "Entréguele las pociones de emergencia."
+    },
+    "a+okDg": {
+        "en-US": "Silence him and...",
+        "pt-BR": "Silencie-o e...",
+        "es-ES": "Silenciarlo y..."
+    },
+    "bOokDg": {
+        "en-US": "[Eisen Werner]\n(Navi, I've already made up a cover story, so there's no need to silence him. Besides, I'm in no condition to fight him right now..)",
+        "pt-BR": "[Eisen Werner]\n(Navi, como inventei uma história para esconder minha identidade, não será necessário silenciá-lo. Além disso, no meu estado atual, não consigo enfrentá-lo..)",
+        "es-ES": "[Eisen Werner]\n(Navi, ya inventé una identidad falsa, así que no será necesario silenciarlo. Además, en mi estado actual no puedo enfrentarme a él...)"
+    },
+    "beokDg": {
+        "en-US": "[Bard]\nHuh? Did you hear something just now?\nIs someone else here besides us?\nCome to think of it, when I found you, I heard something chattering beside you...?",
+        "pt-BR": "[Bardo]\nHã? Você não ouviu algum barulho?\nSerá que tem mais alguém aqui além de nós?\nAgora que penso nisso, quando encontrei o senhor, também ouvi alguma coisa tagarelando ao seu lado...?",
+        "es-ES": "[Bardo]\n¿Eh? ¿No escuchó algún ruido?\n¿Hay alguien más aparte de nosotros?\nAhora que lo pienso, cuando lo encontré también escuché algo que parloteaba a su lado..."
+    },
+    "buokDg": {
+        "en-US": "[Eisen Werner]\nIt must have come from the machine I carry around.\nAnyway, take this. I'll give you some potions in exchange for food.",
+        "pt-BR": "[Eisen Werner]\nDeve ter sido o som da máquina que carrego comigo.\nDe qualquer forma, aceite isto. Vou lhe dar algumas poções e gostaria de trocá-las por comida.",
+        "es-ES": "[Eisen Werner]\nParece que el sonido venía de la máquina que llevo conmigo.\nPor ahora, toma esto. Te daré unas pociones a cambio de algo de comida."
+    },
+    "b+okDg": {
+        "en-US": "[Bard]\nOh, these are nice.\nPotions made by a pharmacist must be quite effective, right?\nI'll share some of my bread and water with you, so get some rest.\nWould you like me to sing you a song?",
+        "pt-BR": "[Bardo]\nAh, que ótimo.\nAs poções feitas por um farmacêutico devem ser bem eficazes, não é?\nEntão vou compartilhar meu pão e minha água com o senhor. Descanse um pouco.\nQuer que eu cante uma música?",
+        "es-ES": "[Bardo]\nAh, esto está muy bien.\nSi son pociones preparadas por un farmacéutico, deben ser bastante eficaces, ¿verdad?\nEntonces compartiré con usted el pan y el agua que tengo. Descanse un poco.\n¿Quiere que le cante una canción?"
+    },
+    "cOokDg": {
+        "en-US": "[Eisen Werner]\nNo, actually, isn't Einbroch near here?\nIt's been a long time since I last visited Einbroch. How are things there these days?",
+        "pt-BR": "[Eisen Werner]\nNão, em vez disso, esta região fica perto de Einbroch, não é?\nFaz muito tempo que não vou a Einbroch. Como estão as coisas por lá ultimamente?",
+        "es-ES": "[Eisen Werner]\nNo, mejor dime, ¿estamos cerca de Einbroch?\nHace mucho que no voy a Einbroch. ¿Cómo están las cosas por allá últimamente?"
+    },
+    "ceokDg": {
+        "en-US": "[Bard]\nHmm. Nothing major has happened, but things have been a little unsettled.\nIt feels like the Rebellion has tightened security lately....?",
+        "pt-BR": "[Bardo]\nHmm. Não aconteceu nada muito grave, mas o clima anda meio agitado.\nParece que os membros da Rebelião reforçaram a vigilância recentemente....?",
+        "es-ES": "[Bardo]\nMmm. No ha ocurrido ningún incidente importante, pero el ambiente está algo inquieto.\nEs como si los miembros de la Rebelión hubieran reforzado la vigilancia últimamente...?"
+    },
+    "cuokDg": {
+        "en-US": "Master! It looks like there's a wanted notice out!",
+        "pt-BR": "Mestre! Parece que emitiram uma ordem de captura!",
+        "es-ES": "¡Amo! ¡Parece que han emitido una orden de búsqueda!"
+    },
+    "c+okDg": {
+        "en-US": "[Bard]\nOh? So this little thing was the one talking!\nBut a wanted notice? What does that mean?",
+        "pt-BR": "[Bardo]\nOh? Então é essa coisinha que estava falando como uma pessoa!\nMas uma ordem de captura? O que isso quer dizer?",
+        "es-ES": "[Bardo]\n¿Oh? ¡Así que esta cosita puede hablar como una persona!\nPero ¿una orden de búsqueda? ¿A qué se refiere?"
+    },
+    "dOokDg": {
+        "en-US": "[Eisen Werner]\nNavi has AI that can think independently and draw its own conclusions.\nWhen you mentioned heightened security, it must have concluded that the Rebellion is pursuing some criminal.",
+        "pt-BR": "[Eisen Werner]\nNavi possui uma inteligência artificial capaz de pensar por conta própria e tirar conclusões.\nAo ouvir que a vigilância foi reforçada, parece ter concluído que os membros da Rebelião estão perseguindo algum criminoso.",
+        "es-ES": "[Eisen Werner]\nNavi tiene una IA capaz de pensar por sí misma y sacar conclusiones.\nAl escuchar que se había reforzado la vigilancia, parece que dedujo que los miembros de la Rebelión están persiguiendo a algún criminal."
+    },
+    "deokDg": {
+        "en-US": "[Bard]\nAha...!\nWhat a remarkable little device.\nOh, you said you were lost, right? Head south and you'll reach the city.\nWell, get some rest. I should be going now.",
+        "pt-BR": "[Bardo]\nAh, entendi...!\nQue aparelho impressionante.\nAh, é mesmo, o senhor disse que estava perdido, não foi? Siga para o sul e encontrará a cidade.\nEntão descanse. Preciso ir agora.",
+        "es-ES": "[Bardo]\n¡Ah, ya veo...!\nQué aparato tan extraordinario.\nPor cierto, dijo que se había perdido, ¿verdad? Si va hacia el sur, encontrará la ciudad.\nBueno, descanse. Yo tengo que irme."
+    },
+    "duokDg": {
+        "en-US": "[Eisen Werner]\nSigh.... Navi, that man nearly discovered who we really are.\nYou'd better stay in mute mode for a while.",
+        "pt-BR": "[Eisen Werner]\nHaa.... Navi, aquele sujeito quase descobriu nossa verdadeira identidade.\nÉ melhor você ficar no modo silencioso por enquanto.",
+        "es-ES": "[Eisen Werner]\nSuspiro.... Navi, ese hombre estuvo a punto de descubrir quiénes somos.\nSerá mejor que permanezcas en modo silencioso por un tiempo."
+    },
+    "d+okDg": {
+        "en-US": "Master! What if that man reports us?",
+        "pt-BR": "Mestre! E se aquele homem nos denunciar?",
+        "es-ES": "¡Amo! ¿Y si ese hombre nos denuncia?"
+    },
+    "eOokDg": {
+        "en-US": "[Eisen Werner]\nI gave him a Potion of Forgetfulness.\nAs he travels through the fields, he'll soon have a reason to use it.\nSo there's no need to worry.\nNavi, just show me the next route.",
+        "pt-BR": "[Eisen Werner]\nDei a ele uma Poção do Esquecimento.\nAo atravessar os campos, logo surgirá uma ocasião para usá-la.\nPortanto, não precisa se preocupar.\nNavi, limite-se a indicar a próxima rota.",
+        "es-ES": "[Eisen Werner]\nLe di una poción del olvido.\nSeguramente tendrá ocasión de usarla pronto mientras recorre el campo.\nAsí que no tienes que preocuparte.\nNavi, limítate a indicarme la siguiente ruta."
+    },
+    "eeokDg": {
+        "en-US": "[Navi]\nKeep going! We're almost there!",
+        "pt-BR": "[Navi]\nAnime-se! Estamos quase chegando!",
+        "es-ES": "[Navi]\n¡Ánimo! ¡Ya casi llegamos!"
+    },
+    "euokDg": {
+        "en-US": "[Eisen Werner]\nDo you realize you've been saying that for three days now?!\nJust get over this mountain, we're almost there. Just a little farther!!!!!",
+        "pt-BR": "[Eisen Werner]\nVocê sabe que está dizendo isso há três dias?!\nBasta atravessar esta montanha, estamos quase chegando. Só mais um pouco!!!!!",
+        "es-ES": "[Eisen Werner]\n¡¿Sabes que llevas tres días diciendo lo mismo?!\n¡Solo hay que cruzar esta montaña, ya casi llegamos! ¡¡¡¡¡Solo falta un poco más!!!!!"
+    },
+    "e+okDg": {
+        "en-US": "[Navi]\nIt's true. We're almost there. Keep going, Master.\nWe just need to get past that mountain!\nIt's right up ahead!",
+        "pt-BR": "[Navi]\nÉ verdade. Estamos quase chegando. Força, mestre.\nSó precisamos passar por aquela montanha!\nÉ logo ali!",
+        "es-ES": "[Navi]\nEs verdad. Ya casi llegamos. Ánimo, amo.\n¡Solo tenemos que pasar aquella montaña!\n¡Está justo enfrente!"
+    },
+    "fOokDg": {
+        "en-US": "[Eisen Werner]\n... Right. I suppose so. This is why you have to be careful when giving orders.\nNo point regretting it now.....\nI should be able to join the others at the base tomorrow.....",
+        "pt-BR": "[Eisen Werner]\n... Certo. Deve ser isso mesmo. É por isso que precisamos ter cuidado ao dar ordens.\nMas de que adianta me arrepender agora.....\nAmanhã devo conseguir chegar à base.....",
+        "es-ES": "[Eisen Werner]\n... Sí. Supongo que así será. Por eso hay que tener cuidado al dar órdenes.\nDe nada sirve arrepentirse ahora.....\nSupongo que mañana podré reunirme con los demás en la base....."
+    },
+    "feokDg": {
+        "en-US": "This concludes the information recorded by Navi that has been approved for public disclosure.\nLater, Eisen Werner was apprehended by Rebellion member Elena Bolkova, who was carrying out a mission at the Sage's Mansion.\nBased on the research data recorded by Navi, it was revealed that Eisen Werner had primarily conducted experiments on living organisms.\nEisen Werner is currently being held in custody for a Class 1 Special Crime.\nWhat led him to research the eternal preservation of life?\nHad someone close to him suffered a tragic death?\nWhatever his reasons, his methods were wrong, and he will receive the punishment he deserves.",
+        "pt-BR": "Este é o limite das informações registradas em Navi cuja divulgação foi autorizada.\nPosteriormente, Eisen Werner foi capturado pela integrante da Rebelião Elena Bolkova, que estava cumprindo uma missão na Mansão do Sábio.\nCom base nos dados de pesquisa registrados em Navi, descobriu-se que Eisen Werner realizava principalmente experimentos com organismos vivos.\nAtualmente, Eisen Werner está detido por um crime especial de 1ª categoria.\nO que o levou a pesquisar a perpetuação da vida?\nSerá que alguém próximo a ele teve uma morte trágica?\nSeja qual for o motivo, seus métodos foram errados e ele receberá a punição adequada.",
+        "es-ES": "Hasta aquí llega la información registrada en Navi cuya divulgación está autorizada.\nPosteriormente, Eisen Werner fue arrestado por Elena Bolkova, miembro de la Rebelión que se encontraba cumpliendo una misión en la Mansión del Sabio.\nSegún los datos de investigación registrados en Navi, se descubrió que Eisen Werner realizaba principalmente experimentos con organismos vivos.\nActualmente, Eisen Werner se encuentra detenido por un delito especial de primer grado.\n¿Qué lo llevó a investigar cómo perpetuar la existencia de los seres vivos?\n¿Acaso sufrió la trágica pérdida de alguien cercano?\nSea cual sea el motivo, sus métodos fueron incorrectos y recibirá el castigo que merece."
+    },
+    "fuokDg": {
+        "en-US": "End of A Scientist's Escape Record",
+        "pt-BR": "Fim de Registro de Fuga de um Cientista",
+        "es-ES": "Fin de Registro de escape de cierto científico"
+    },
+    "f+okDg": {
+        "en-US": "Bard",
+        "pt-BR": "Bardo",
+        "es-ES": "Bardo"
+    }
+}

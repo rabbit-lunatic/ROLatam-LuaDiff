@@ -267,7 +267,7 @@
     "FYPs": {
         "en-US": "Fallen Warrior Manteau[1]",
         "pt-BR": "Manto dos Esquecidos [1]",
-        "es-ES": "Manto de Guerrero Caído [1]"
+        "es-ES": "Manto de los Olvidados [1]"
     },
     "FoPs": {
         "en-US": "- Old Rune Circlet -\n^006400This item cannot be traded with other accounts.^000000\n^006400All State + 1, MDEF+ 5^000000\n^006400ATK + 4 per 1 refinement level increase^000000\n^006400ASPD + 1 per 5 refinement level increase^000000\n^006400Increases MHP, MSP by 1% 2 each refinement level increase^000000\n^006400Increases Ignition Break damage by 20%^000000\n^006400per 2 refinement level increase^000000\n^006400Increases Hundred Spear damage by 15%^000000\n^006400per 2 refinement level increase^000000\n^006400Type: Helmet Defense: 10^000000\n^006400Location: Top Weight: 10^000000\n^006400SLOT: 1^000000\n^006400Required Level: 170 Job: Rune Knight^000000",
@@ -787,7 +787,7 @@
     "fYPs": {
         "en-US": "- Fallen Warrior Manteau [1] -\n^006400Legendary clock known to have been worn by those^000000 ^006400who fought bravely and were killed in the battle.^000000",
         "pt-BR": "[Sombra do Remorso]\nPara adicionar 1 slot de carta no\n<ITEM>Manto dos Esquecidos<INFO>20748</INFO></ITEM>\ntraga-me os seguintes materiais...\n20 ^006400Frio dos Mortos^000000...\n100 ^006400Partículas de Energia^000000...\n1 ^006400Manto dos Esquecidos [0]^000000",
-        "es-ES": "[Sombra del Remordimiento]\nPara añadir 1 slot de carta en el\n<ITEM>Manto de Guerrero Caído<INFO>20748</INFO></ITEM>\ntráeme los siguientes materiales...\n20 ^006400Escalofrío Fantasma^000000...\n100 ^006400Fragmentos de Energía^000000...\n1 ^006400Manto de Guerrero Caído [0]^000000"
+        "es-ES": "[Sombra del Remordimiento]\nPara añadir 1 slot de carta en el\n<ITEM>Manto de los Olvidados<INFO>20748</INFO></ITEM>\ntráeme los siguientes materiales...\n20 ^006400Escalofrío Fantasma^000000...\n100 ^006400Fragmentos de Energía^000000...\n1 ^006400Manto de los Olvidados [0]^000000"
     },
     "foPs": {
         "en-US": "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000\n^006400ATK + 10 when your character's pure STR reaches 90.^000000\n^006400(Additional ATK + 2 per each refinement level increase)^000000\n^006400MATK + 20 when your character's pure INT reaches 90.^000000\n^006400(Additional MATK + 3 per each refinement level increase)^000000\n^006400when your character's pure VIT reaches 90^000000\n^0064003% resistance against normal attack^000000\n^006400(Additional 3% when refinement level reaches 8,^000000\n^006400Additional 4% when refinement level reaches 10)^000000\n^006400when your character's pure AGI reaches 90^000000\n^006400Increased attack speed (3% attack delay reduction)^000000\n^006400(Attack delay additionally decreased by 1% per 2 refinement level increase)^000000\n^006400(Additional ASPD + 1 when your character's refinement level reaches 10.)^000000\n^006400When your character's pure DEX reaches 90^000000\n^006400Increases ranged attack power by 3%^000000\n^006400(Additional 1% per 2 refinement level increase)^000000\n^006400When your character's LUK reaches 90^000000\n^006400Increases critical damage by 5%.^000000\n^006400(Additional 1% per each refinement level increase)^000000\n^006400Type: Robe Defense: 30^000000\n^006400Weight: 60^000000\n^006400SLOT: 1^000000\n^006400Required Level: 170 Job: All^000000",
@@ -802,7 +802,7 @@
     "gIPs": {
         "en-US": "[Sorrowful Soul's Mind]\nI need 1 Fallen Warrior Manteau... 20 chills of the dead... 100 Energy Fragments...",
         "pt-BR": "[Sombra do Remorso]\nPara ser um sucesso, entregue-me...\n100 ^006400Frio dos Mortos^000000...\n500 ^006400Partículas de Energia^000000...\n1 ^006400Manto dos Esquecidos [0]^000000.",
-        "es-ES": "[Sombra del Remordimiento]\nPara tener éxito, entrégame...\n100 ^006400Escalofrío Fantasma^000000...\n500 ^006400Fragmentos de Energía^000000...\n1 ^006400Manto de Guerrero Caído [0]^000000."
+        "es-ES": "[Sombra del Remordimiento]\nPara tener éxito, entrégame...\n100 ^006400Escalofrío Fantasma^000000...\n500 ^006400Fragmentos de Energía^000000...\n1 ^006400Manto de los Olvidados [0]^000000."
     },
     "gYPs": {
         "en-US": "If 5 energy fragments and chills are collected... you... will never fail... How... would... you do it?",
@@ -822,22 +822,22 @@
     "hIPs": {
         "en-US": "[Sorrowful Soul's Mind]\nHere... is the... ^006400Fallen Warrior Manteau[1]^000000...",
         "pt-BR": "[Sombra do Remorso]\nAqui... está o... ^006400Manto dos Esquecidos [1]^000000...",
-        "es-ES": "[Sombra del Remordimiento]\nAquí... está el... ^006400Manto de Guerrero Caído [1]^000000..."
+        "es-ES": "[Sombra del Remordimiento]\nAquí... está el... ^006400Manto de los Olvidados [1]^000000..."
     },
     "hYPs": {
         "en-US": "[Sorrowful Soul's Mind]\n^006400Fallen Warrior Manteau[1]^000000... has failed...",
         "pt-BR": "[Sombra do Remorso]\n^006400Manto dos Esquecidos [1]^000000... foi destruído no processo de criação...",
-        "es-ES": "[Sombra del Remordimiento]\n^006400Manto de Guerrero Caído [1]^000000... fue destruido en el proceso de creación..."
+        "es-ES": "[Sombra del Remordimiento]\n^006400Manto de los Olvidados [1]^000000... fue destruido en el proceso de creación..."
     },
     "hoPs": {
         "en-US": "[Sorrowful Soul's Mind]\nYou don't... have... enough material... to make ^006400Fallen Warrior Manteau[1]^000000...",
         "pt-BR": "[Sombra do Remorso]\nVocê não tem o necessário para fazer o... ^006400Manto dos Esquecidos [1]^000000...",
-        "es-ES": "[Sombra del Remordimiento]\nNo tienes lo necesario para hacer el... ^006400Manto de Guerrero Caído [1]^000000..."
+        "es-ES": "[Sombra del Remordimiento]\nNo tienes lo necesario para hacer el... ^006400Manto de los Olvidados [1]^000000..."
     },
     "h4Ps": {
         "en-US": "[Sorrowful Soul's Mind]\nHere... is... ^006400Fallen Warrior Manteau[1]^000000...",
         "pt-BR": "[Sombra do Remorso]\nAqui... está... o ^006400Manto dos Esquecidos [1]^000000...",
-        "es-ES": "[Sombra del Remordimiento]\nAquí... está... el ^006400Manto de Guerrero Caído [1]^000000..."
+        "es-ES": "[Sombra del Remordimiento]\nAquí... está... el ^006400Manto de los Olvidados [1]^000000..."
     },
     "iIPs": {
         "en-US": "[Sorrowful Soul's Mind]\n...I wish... you... can come back... to me again...",

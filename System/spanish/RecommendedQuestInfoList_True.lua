@@ -126,6 +126,25 @@ RecommendedQuestInfoList = {
 			"^ff0000 Esta página es una presentación de la actualización, no una misión. Ten en cuenta que no se eliminará aunque completes la misión.^000000"
 		}
 	},
+	[74] = {
+		Title = "Libro de Ilusiones",
+		IconName = "ico_vr.bmp",
+		Summary = "Nos vemos en la Biblioteca Este de Prontera.",
+		BgName = "reco_74.bmp",
+		QuestInfo1 = {
+			"¡Ha llegado un nuevo tipo de libro que te permite adentrarte en un espacio virtual, convivir con los personajes y vivir la historia junto a ellos!",
+			"Y justo a tiempo, ^3169ce¡la Biblioteca Este de Prontera ha sido ampliada enormemente!^000000",
+			"¡Visita ahora mismo la <NAVI>[Biblioteca Este de Prontera]<INFO>prt_elib,18,46,0,101,0</INFO></NAVI>!"
+		},
+		QuestInfo2 = {
+			"¡Impactante!",
+			"Y además...",
+			"^3275f0¡¡¡¡Un giro inesperado!!!!^000000"
+		},
+		QuestInfo3 = {
+			"^ff0000 Esta página es una presentación de la actualización, no una misión. Ten en cuenta que no se eliminará aunque completes la misión.^000000"
+		}
+	},
 	[75] = {
 		Title = "Episodio 19: Tierra de las Flores Invernales",
 		IconName = "ico_ep.bmp",

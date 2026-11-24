@@ -1425,6 +1425,51 @@ tbl_string = {
 			}
 		}
 	},
+	[4100] = {
+		Title = "Quests",
+		Page = {
+			[1] = {
+				[1] = "During your adventures, you can accept and complete requests or missions from various characters you encounter. You can also complete Job Change Quests to advance to higher classes.",
+				[2] = "",
+				[3] = "<TIPBOX>>Episodes<INFO>4101</INFO></TIPBOX>",
+				[4] = "<TIPBOX>>Character: Jobs<INFO>9031</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Illusion<INFO>9085</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Guide Quests<INFO>4175</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Quests by Level<INFO>4115</INFO></TIPBOX>",
+				[8] = "<TIPBOX>>Quests by Region<INFO>4141</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>Hunting Quests<INFO>4193</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>Localization Quests<INFO>4165</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>Memorial Dungeons<INFO>7083</INFO></TIPBOX>",
+				[12] = "<TIPBOX>>Monthly Events<INFO>8353</INFO></TIPBOX>",
+				[13] = "<TIPBOX>>Fantasy Experience Collection VR-Books<INFO>4299</INFO></TIPBOX>",
+				[14] = "",
+				[15] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4101] = {
+		Title = "Episodes",
+		Page = {
+			[1] = {
+				[1] = "A collection of quests and content that follows the game's major storylines.",
+				[2] = "",
+				[3] = "<TIPBOX>»Episode 13<INFO>4102</INFO></TIPBOX>",
+				[4] = "<TIPBOX>»Episode 14<INFO>4103</INFO></TIPBOX>",
+				[5] = "<TIPBOX>»Episode 15<INFO>4104</INFO></TIPBOX>",
+				[6] = "<TIPBOX>»Episode 16<INFO>4105</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Episode 17<INFO>4106</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»Episode 18<INFO>4216</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»Episode 20<INFO>4327</INFO></TIPBOX>",
+				[11] = "<TIPBOX>»Episode 21<INFO>4366</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[14] = "",
+				[15] = "<TIPBOX>»See Quests<INFO>4100</INFO></TIPBOX>",
+				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[4104] = {
 		Title = "Episode 15#ep",
 		Page = {
@@ -1436,6 +1481,46 @@ tbl_string = {
 				[5] = "",
 				[6] = "<TIPBOX>> View Episode List<INFO>4101</INFO></TIPBOX>",
 				[7] = "<TIPBOX>> View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4105] = {
+		Title = "Episode 16",
+		Page = {
+			[1] = {
+				[1] = "Prontera Palace invites the adventurers who took part in the New World expedition to a banquet held in their honor. Attend as guests of Rune-Midgarts' Seven Royal Families and enjoy the banquet.",
+				[2] = "",
+				[3] = "<TIPBOX>»Episode 16.1 Banquet for Heroes<INFO>8118</INFO></TIPBOX>",
+				[4] = "<TIPBOX>»EP 16.2 Terra Gloria<INFO>8143</INFO></TIPBOX>",
+				[5] = "",
+				[6] = "<TIPBOX>»Ep16.1 Honor Token Rewards<INFO>4108</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Ep16.2 Schwartz Honor Token Rewards<INFO>4109</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»Ep16.1 Noblesse Series<INFO>4112</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Ep16.2 Imperial Series<INFO>4113</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4106] = {
+		Title = "Episode 17",
+		Page = {
+			[1] = {
+				[1] = "While searching across Schwarzwald for a secret laboratory, the Rebellion and Secret Wings discover new hidden research facilities. The time has come to uncover the hidden truth together with the Rebellion.",
+				[2] = "",
+				[3] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX>",
+				[4] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX>",
+				[5] = "",
+				[6] = "<TIPBOX>»Ep17.1 Illusion, OS Series<INFO>4110</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Ep17.2 Automatron Series<INFO>4111</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»Ep17.1 Grace Series<INFO>4114</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "Areas related to Episode 17 can be reached conveniently through Court Magician Nillem, who is visiting Einbroch's 'Cat on a Bullet.'",
+				[11] = "<NAVI>[Court Magician Nillem]<INFO>pub_cat,86,105,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -1550,6 +1635,41 @@ tbl_string = {
 				[38] = "<TIPBOX>>Appears in Ep17.1, Illusion<INFO>7055</INFO></TIPBOX>",
 				[39] = "<TIPBOX>>Episode Rewards<INFO>4107</INFO></TIPBOX>",
 				[40] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4111] = {
+		Title = "Ep17.2 Automatic Series",
+		Page = {
+			[1] = {
+				[1] = "You can exchange <ITEM>[Varmundt Ticket]<INFO>1000103</INFO></ITEM> and <ITEM>[Cor Core]<INFO>1000104</INFO></ITEM>, obtained while progressing through the episode, for various useful items at the Varmundt Mansion inn.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Automatic Armor Exchange",
+				[5] = "»<NAVI>[Yecheong]<INFO>ba_in01,87,380,0,101,0</INFO></NAVI> Module and Modification Device Exchange",
+				[6] = "»<NAVI>[Cubrain]<INFO>ba_in01,87,376,0,101,0</INFO></NAVI> Upgrade Cube Shop",
+				[7] = "»<NAVI>[Spiera]<INFO>ba_in01,87,373,0,101,0</INFO></NAVI> Automatic Module Exchange",
+				[8] = "",
+				[9] = "^663399§Automatic Series^000000",
+				[10] = "» Requires +9 refined Illusion armor.",
+				[11] = "<ITEM>[Automatic Armor Type A]<INFO>450127</INFO></ITEM>",
+				[12] = "<ITEM>[Automatic Armor Type B]<INFO>450128</INFO></ITEM>",
+				[13] = "<ITEM>[Automatic Engine Wing Type A]<INFO>480020</INFO></ITEM>",
+				[14] = "<ITEM>[Automatic Engine Wing Type B]<INFO>480021</INFO></ITEM>",
+				[15] = "<ITEM>[Automatic Leg Type A]<INFO>470022</INFO></ITEM>",
+				[16] = "<ITEM>[Automatic Leg Type B]<INFO>470023</INFO></ITEM>",
+				[17] = "<ITEM>[Automatic Booster R]<INFO>490024</INFO></ITEM>",
+				[18] = "<ITEM>[Automatic Booster L]<INFO>490025</INFO></ITEM>",
+				[19] = "<ITEM>[Automatic Battle Chip R]<INFO>490026</INFO></ITEM>",
+				[20] = "<ITEM>[Automatic Battle Chip L]<INFO>490027</INFO></ITEM>",
+				[21] = "",
+				[22] = "^663399§Other Items^000000",
+				[23] = "<ITEM>[Illusion Upgrade Cube]<INFO>100251</INFO></ITEM>",
+				[24] = "<ITEM>[Automatic Upgrade Cube]<INFO>100252</INFO></ITEM>",
+				[25] = "",
+				[26] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX>",
+				[27] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[28] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -2150,6 +2270,2447 @@ tbl_string = {
 			}
 		}
 	},
+	[4216] = {
+		Title = "Episode 18",
+		Page = {
+			[1] = {
+				[1] = "According to information analyzed at Varmundt's Mansion, some members of Illusion appear to be carrying out an operation in Rachel. An adventurer is needed to investigate why they are targeting Rachel.",
+				[2] = "",
+				[3] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[4] = "",
+				[5] = "<TIPBOX>»Ep18 Gray Wolf Series<INFO>4218</INFO></TIPBOX>",
+				[6] = "<TIPBOX>»Ep18 Adulter Fides Series<INFO>4219</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Ep18 Vivatus Fides Series<INFO>4220</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4217] = {
+		Title = "Episode 18 Direction of Prayer",
+		Page = {
+			[1] = {
+				[1] = "Airship Manager Ellie discovers from the information analyzed so far that Illusion is also active in Rachel. With the Rebellion needing to settle matters involving Varmundt's Mansion and the Republic, the adventurer heads to Rachel in their place, only to encounter distrust and agitation there.",
+				[2] = "",
+				[3] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "»Starting Quest",
+				[7] = "<TIPBOX>Q To the Holy Kingdom<INFO>4221</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "»Main Quests",
+				[10] = "<TIPBOX>Q Niren's Request<INFO>4222</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q Children in Gray<INFO>4223</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q Qualification for the Great Council<INFO>4224</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Gray Wolf Forest Great Council<INFO>4225</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Origin of the Weapons<INFO>4226</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Rebels<INFO>4227</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Wolf in Sheep's Clothing<INFO>4228</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q When Dialogue Is Needed<INFO>4229</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Investigating the High Priest's Villa<INFO>4230</INFO></TIPBOX>",
+				[19] = "",
+				[20] = "»Side Quests",
+				[21] = "<TIPBOX>Q Steward of Gray Wolf Village<INFO>4232</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Q I Can't Sleep<INFO>4233</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Collect the Stories<INFO>4234</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q This Isn't the Place<INFO>4235</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q Our Daily Bread<INFO>4236</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q Relic for Water Purification<INFO>4237</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q Belated Migration<INFO>4238</INFO></TIPBOX>",
+				[28] = "<TIPBOX>Q Where Is My Home?<INFO>4239</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q There Are No Bad Beasts<INFO>4240</INFO></TIPBOX>",
+				[30] = "<TIPBOX>Q Oz's Labyrinth and the Peddler<INFO>4241</INFO></TIPBOX>",
+				[31] = "<TIPBOX>Q Read the Room<INFO>4242</INFO></TIPBOX>",
+				[32] = "<TIPBOX>Q Even Children Know<INFO>4243</INFO></TIPBOX>",
+				[33] = "<TIPBOX>Q The Price of Labor<INFO>4244</INFO></TIPBOX>",
+				[34] = "<TIPBOX>Q Flower of the Gray Wolf Forest<INFO>4245</INFO></TIPBOX>",
+				[35] = "<TIPBOX>Q Flower Room Work<INFO>4246</INFO></TIPBOX>",
+				[36] = "<TIPBOX>Q Make Gray Wolf Forest Safer<INFO>4247</INFO></TIPBOX>",
+				[37] = "",
+				[38] = "<TIPBOX>»Ep18 Gray Wolf Series<INFO>4218</INFO></TIPBOX>",
+				[39] = "<TIPBOX>»Ep18 Adulter Fides Series<INFO>4219</INFO></TIPBOX>",
+				[40] = "<TIPBOX>»Ep18 Vivatus Fides Series<INFO>4220</INFO></TIPBOX>",
+				[41] = "",
+				[42] = "<TIPBOX>»Episode 18<INFO>4216</INFO></TIPBOX>",
+				[43] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
+				[44] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4218] = {
+		Title = "Ep18 Gray Wolf Series",
+		Page = {
+			[1] = {
+				[1] = "You can exchange <ITEM>[Amethyst Fragment]<INFO>1000405</INFO></ITEM>, obtained while progressing through the episode, for various useful equipment in Gray Wolf Village.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "»<NAVI>[Emmett]<INFO>wolfvill,164,137,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Gray Wolf Series^000000",
+				[7] = "<ITEM>[Gray Wolf Suit]<INFO>450177</INFO></ITEM>",
+				[8] = "<ITEM>[Gray Wolf Robe]<INFO>450178</INFO></ITEM>",
+				[9] = "<ITEM>[Gray Wolf Manteau]<INFO>480091</INFO></ITEM>",
+				[10] = "<ITEM>[Gray Wolf Muffler]<INFO>480090</INFO></ITEM>",
+				[11] = "<ITEM>[Gray Wolf Boots]<INFO>470087</INFO></ITEM>",
+				[12] = "<ITEM>[Gray Wolf Shoes]<INFO>470088</INFO></ITEM>",
+				[13] = "<ITEM>[Gray Wolf Pendant]<INFO>490106</INFO></ITEM>",
+				[14] = "<ITEM>[Gray Wolf Ring]<INFO>490107</INFO></ITEM>",
+				[15] = "<ITEM>[Gray Wolf Earring]<INFO>490108</INFO></ITEM>",
+				[16] = "<ITEM>[Gray Wolf Necklace]<INFO>490109</INFO></ITEM>",
+				[17] = "",
+				[18] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[19] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[20] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4219] = {
+		Title = "Ep18 Adulter Fides Series",
+		Page = {
+			[1] = {
+				[1] = "These weapons can be obtained from the Villa of Deception Memorial Dungeon, accessible after clearing the episode.",
+				[2] = "",
+				[3] = "^663399§Adulter Fides Series^000000",
+				[4] = "They can be obtained from the normal difficulty of the Villa of Deception Memorial Dungeon.",
+				[5] = "<ITEM>[Two-Handed Sword]<INFO>600017</INFO></ITEM>",
+				[6] = "<ITEM>[Lance]<INFO>630012</INFO></ITEM>",
+				[7] = "<ITEM>[Guardian Sword]<INFO>500025</INFO></ITEM>",
+				[8] = "<ITEM>[Guardian Spear]<INFO>530013</INFO></ITEM>",
+				[9] = "<ITEM>[Axe]<INFO>520008</INFO></ITEM>",
+				[10] = "<ITEM>[Mace]<INFO>590021</INFO></ITEM>",
+				[11] = "<ITEM>[Rapier]<INFO>500026</INFO></ITEM>",
+				[12] = "<ITEM>[Hall]<INFO>590022</INFO></ITEM>",
+				[13] = "<ITEM>[Chakram]<INFO>610020</INFO></ITEM>",
+				[14] = "<ITEM>[Katar]<INFO>610021</INFO></ITEM>",
+				[15] = "<ITEM>[Dagger]<INFO>510032</INFO></ITEM>",
+				[16] = "<ITEM>[Crossbow]<INFO>700030</INFO></ITEM>",
+				[17] = "<ITEM>[Two-Handed Staff]<INFO>640019</INFO></ITEM>",
+				[18] = "<ITEM>[Rod]<INFO>640020</INFO></ITEM>",
+				[19] = "<ITEM>[Magic Book]<INFO>540019</INFO></ITEM>",
+				[20] = "<ITEM>[Poison Book]<INFO>540020</INFO></ITEM>",
+				[21] = "<ITEM>[Bible]<INFO>540021</INFO></ITEM>",
+				[22] = "<ITEM>[Wand]<INFO>550024</INFO></ITEM>",
+				[23] = "<ITEM>[Knuckle]<INFO>560018</INFO></ITEM>",
+				[24] = "<ITEM>[Claw]<INFO>560019</INFO></ITEM>",
+				[25] = "<ITEM>[Ballista]<INFO>700031</INFO></ITEM>",
+				[26] = "<ITEM>[Aiming Bow]<INFO>700032</INFO></ITEM>",
+				[27] = "<ITEM>[Violin]<INFO>570017</INFO></ITEM>",
+				[28] = "<ITEM>[Chain Rope]<INFO>580017</INFO></ITEM>",
+				[29] = "<ITEM>[Harp]<INFO>570018</INFO></ITEM>",
+				[30] = "<ITEM>[Ribbon]<INFO>580018</INFO></ITEM>",
+				[31] = "<ITEM>[Fuuma Shuriken]<INFO>650008</INFO></ITEM>",
+				[32] = "<ITEM>[Cross Fuuma Shuriken]<INFO>650009</INFO></ITEM>",
+				[33] = "<ITEM>[Revolver]<INFO>800003</INFO></ITEM>",
+				[34] = "<ITEM>[Shotgun]<INFO>820002</INFO></ITEM>",
+				[35] = "<ITEM>[Rifle]<INFO>810002</INFO></ITEM>",
+				[36] = "<ITEM>[Gatling Gun]<INFO>830003</INFO></ITEM>",
+				[37] = "<ITEM>[Launcher]<INFO>840002</INFO></ITEM>",
+				[38] = "<ITEM>[Moon Book]<INFO>540022</INFO></ITEM>",
+				[39] = "<ITEM>[Stardust Book]<INFO>540023</INFO></ITEM>",
+				[40] = "<ITEM>[Soul Stick]<INFO>550025</INFO></ITEM>",
+				[41] = "<ITEM>[Dark Wand]<INFO>550026</INFO></ITEM>",
+				[42] = "<ITEM>[Foxtail Wand]<INFO>550027</INFO></ITEM>",
+				[43] = "<ITEM>[Foxtail Model]<INFO>550028</INFO></ITEM>",
+				[44] = "",
+				[45] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[46] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[47] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4220] = {
+		Title = "Ep18 Vivatus Fides Series",
+		Page = {
+			[1] = {
+				[1] = "These weapons can be obtained from the Villa of Deception Memorial Dungeon, accessible after clearing the episode. They can be acquired on advanced difficulty or crafted by purifying Adulter Fides weapons. The purification ritual requires a +9 refined Adulter Fides weapon.",
+				[2] = "",
+				[3] = "^663399§Purification Ritual Location^000000",
+				[4] = "»<NAVI>[Bamdat]<INFO>wolfvill,170,131,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Vivatus Fides Series^000000",
+				[7] = "<ITEM>[Two-Handed Sword]<INFO>600018</INFO></ITEM>",
+				[8] = "<ITEM>[Lance]<INFO>630013</INFO></ITEM>",
+				[9] = "<ITEM>[Guardian Sword]<INFO>500027</INFO></ITEM>",
+				[10] = "<ITEM>[Guardian Spear]<INFO>530014</INFO></ITEM>",
+				[11] = "<ITEM>[Axe]<INFO>520009</INFO></ITEM>",
+				[12] = "<ITEM>[Mace]<INFO>590023</INFO></ITEM>",
+				[13] = "<ITEM>[Rapier]<INFO>500028</INFO></ITEM>",
+				[14] = "<ITEM>[Hall]<INFO>590024</INFO></ITEM>",
+				[15] = "<ITEM>[Chakram]<INFO>610022</INFO></ITEM>",
+				[16] = "<ITEM>[Katar]<INFO>610023</INFO></ITEM>",
+				[17] = "<ITEM>[Dagger]<INFO>510033</INFO></ITEM>",
+				[18] = "<ITEM>[Crossbow]<INFO>700033</INFO></ITEM>",
+				[19] = "<ITEM>[Two-Handed Staff]<INFO>640021</INFO></ITEM>",
+				[20] = "<ITEM>[Rod]<INFO>640022</INFO></ITEM>",
+				[21] = "<ITEM>[Magic Book]<INFO>540024</INFO></ITEM>",
+				[22] = "<ITEM>[Poison Book]<INFO>540025</INFO></ITEM>",
+				[23] = "<ITEM>[Bible]<INFO>540026</INFO></ITEM>",
+				[24] = "<ITEM>[Wand]<INFO>550029</INFO></ITEM>",
+				[25] = "<ITEM>[Knuckle]<INFO>560020</INFO></ITEM>",
+				[26] = "<ITEM>[Claw]<INFO>560021</INFO></ITEM>",
+				[27] = "<ITEM>[Ballista]<INFO>700034</INFO></ITEM>",
+				[28] = "<ITEM>[Aiming Bow]<INFO>700035</INFO></ITEM>",
+				[29] = "<ITEM>[Violin]<INFO>570019</INFO></ITEM>",
+				[30] = "<ITEM>[Chain Rope]<INFO>580019</INFO></ITEM>",
+				[31] = "<ITEM>[Harp]<INFO>570020</INFO></ITEM>",
+				[32] = "<ITEM>[Ribbon]<INFO>580020</INFO></ITEM>",
+				[33] = "",
+				[34] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[35] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[36] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4221] = {
+		Title = "Q To the Holy Kingdom (170)",
+		Page = {
+			[1] = {
+				[1] = "The automatic dolls of Varmundt's Mansion, who said time was on our side, really did find a clue.",
+				[2] = "Where are the fugitives now, and what are they doing?",
+				[3] = "",
+				[4] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 170 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Smart Ellie]<INFO>ba_in01,26,266,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4222] = {
+		Title = "Q Niren's Request (170)",
+		Page = {
+			[1] = {
+				[1] = "After learning about the intruders who entered the temple, Niren seems to have a request for the adventurer so she can focus on guarding the temple.",
+				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Security Officer Dent]<INFO>ra_temin,173,40,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4223] = {
+		Title = "Q Children in Gray (170)",
+		Page = {
+			[1] = {
+				[1] = "Maram, Niren's son, seems to have something urgent to take care of.",
+				[2] = "Is there anything the adventurer can help with?",
+				[3] = "<TIPBOX>»Niren's Request<INFO>4222</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Maram]<INFO>rachel,70,147,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4224] = {
+		Title = "Q Qualification for the Great Council (170)",
+		Page = {
+			[1] = {
+				[1] = "To attend the great council in Gray Wolf Village, you must first be accepted as a member of the village. Complete tasks around the village and eventually you will earn the right to attend the council.",
+				[2] = "»Complete 10 General Quests in Gray Wolf Village",
+				[3] = "<TIPBOX>»Steward of Gray Wolf Village<INFO>4232</INFO></TIPBOX>",
+				[4] = "<TIPBOX>»I Can't Sleep<INFO>4233</INFO></TIPBOX>",
+				[5] = "<TIPBOX>»Collect the Stories<INFO>4234</INFO></TIPBOX>",
+				[6] = "<TIPBOX>»This Isn't the Place<INFO>4235</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Our Daily Bread<INFO>4236</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»Relic for Water Purification<INFO>4237</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Belated Migration<INFO>4238</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»Where Is My Home?<INFO>4239</INFO></TIPBOX>",
+				[11] = "<TIPBOX>»There Are No Bad Beasts<INFO>4240</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»Oz's Labyrinth and the Peddler<INFO>4241</INFO></TIPBOX>",
+				[13] = "^663399§Level 170 or higher^000000",
+				[14] = "",
+				[15] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4225] = {
+		Title = "Q Gray Wolf Forest Great Council (170)",
+		Page = {
+			[1] = {
+				[1] = "After building ties with the people of Gray Wolf Forest and being accepted as one of them, the adventurer is recognized for those efforts and invited to the great council that will decide the forest's future.",
+				[2] = "The great council has finally begun. What will be the outcome of the meeting?",
+				[3] = "»Progress \"Qualification for the Great Council\"",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Village Boy]<INFO>wolfvill,180,179,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4226] = {
+		Title = "Q Origin of the Weapons (170)",
+		Page = {
+			[1] = {
+				[1] = "After a heated debate, the great council comes to an end. Among the dispersing crowd, Miriam notices something strange.",
+				[2] = "Several residents are unusually heavily armed. Where did those weapons come from, and why are the residents arming themselves?",
+				[3] = "<TIPBOX>»Gray Wolf Forest Great Council<INFO>4225</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Miriam]<INFO>wolfvill,148,151,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4227] = {
+		Title = "Q Rebels (170)",
+		Page = {
+			[1] = {
+				[1] = "While Suad is still pondering the weapons that appeared in Gray Wolf Village and where they came from, news arrives that a member of the village has attacked a merchant caravan.",
+				[2] = "<TIPBOX>»Origin of the Weapons<INFO>4226</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Suad]<INFO>wolfvill,140,112,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4228] = {
+		Title = "Q Wolf in Sheep's Clothing (170)",
+		Page = {
+			[1] = {
+				[1] = "At last, the people of Gray Wolf Village have gathered in front of the temple.",
+				[2] = "Will they be able to make their voices heard by the people of Rachel?",
+				[3] = "<TIPBOX>»Rebels<INFO>4227</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Ordinary Person]<INFO>rachel,169,245,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4229] = {
+		Title = "Q When Dialogue Is Needed (170)",
+		Page = {
+			[1] = {
+				[1] = "Shocked by the betrayal of a trusted companion, Suad and the priests are shaken. Before long, however, they regain their composure and decide to restore order to the village and the temple.",
+				[2] = "Miriam leaves for the place her father went to so she can investigate what happened.",
+				[3] = "<TIPBOX>»Wolf in Sheep's Clothing<INFO>4228</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Niren]<INFO>rachel,116,200,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4230] = {
+		Title = "Q Investigating the High Priest's Villa (170)",
+		Page = {
+			[1] = {
+				[1] = "It seems Illusion, working together with High Priest Amal, is behind everything. Can you discover what they are trying to do at the High Priest's villa and why they caused turmoil in Rachel?",
+				[2] = "<TIPBOX>»When Dialogue Is Needed<INFO>4229</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Meeting Point]<INFO>oz_dun01,223,116,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4232] = {
+		Title = "Q Steward of Gray Wolf Village (170)",
+		Page = {
+			[1] = {
+				[1] = "Hazar, the chief merchant steward of Gray Wolf Village, wants to train his disciple Kamil, but things do not seem to be going smoothly from the very beginning.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Hazar]<INFO>wolfvill,54,237,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4233] = {
+		Title = "Q I Can't Sleep (170)",
+		Page = {
+			[1] = {
+				[1] = "A child in Gray Wolf Forest looks exhausted from lack of sleep. Why have they been unable to sleep at all? The child seems to flinch every time the Firewind Kite cries. Let's hear what happened.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Ahir]<INFO>wolfvill,147,97,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4234] = {
+		Title = "Q Collect the Stories (170)",
+		Page = {
+			[1] = {
+				[1] = "Gudra may not look like a scholar, but is actually an excellent one. It seems Gudra wants to gather stories from the people of Gray Wolf Village for some kind of research. Can you help?",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Gudra]<INFO>wolfvill,61,170,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4235] = {
+		Title = "Q This Isn't the Place (170)",
+		Page = {
+			[1] = {
+				[1] = "Some young people have gathered by the quiet lakeside of Gray Wolf Village, muttering complaints about someone. Let's listen in and find out what they are talking about.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Julan]<INFO>wolfvill,85,111,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4236] = {
+		Title = "Q Our Daily Bread (170)",
+		Page = {
+			[1] = {
+				[1] = "Eruin, who lives in Gray Wolf Village, is a trap hunter. Every day, Eruin looks for workers to retrieve the game caught in the traps.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Eruin]<INFO>wolfvill,202,166,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4237] = {
+		Title = "Q Relic for Water Purification (170)",
+		Page = {
+			[1] = {
+				[1] = "Budan, who manages the water supply in Gray Wolf Village, is looking for someone to bring a sacred relic from Rachel for purifying drinking water.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "^663399§Required Quest for the Great Council^000000",
+				[5] = "",
+				[6] = "<NAVI>[Budan]<INFO>wolfvill,103,230,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4238] = {
+		Title = "Q Belated Migration (170)",
+		Page = {
+			[1] = {
+				[1] = "Horim, an employee at a hotel in Rachel, wants to leave for Gray Wolf Village.",
+				[2] = "Help Horim reach Gray Wolf Village.",
+				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "^663399§Required Quest for the Great Council^000000",
+				[6] = "",
+				[7] = "<NAVI>[Horim]<INFO>ra_in01,388,59,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4239] = {
+		Title = "Q Where Is My Home? (170)",
+		Page = {
+			[1] = {
+				[1] = "Gray Wolf Village was meant to become a place to call home, but achieving that hope is not easy.",
+				[2] = "What is Ezekiel planning?",
+				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "^663399§Required Quest for the Great Council^000000",
+				[6] = "",
+				[7] = "<NAVI>[Ezekiel]<INFO>wolfvill,171,253,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4240] = {
+		Title = "Q There Are No Bad Beasts (170)",
+		Page = {
+			[1] = {
+				[1] = "Humans are not the only members of Gray Wolf Village.",
+				[2] = "What is needed for everyone to live together in harmony?",
+				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "^663399§Required Quest for the Great Council^000000",
+				[6] = "",
+				[7] = "<NAVI>[Scania]<INFO>wolfvill,117,119,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4241] = {
+		Title = "Q Oz's Labyrinth and the Peddler (170)",
+		Page = {
+			[1] = {
+				[1] = "Crossing Oz's Labyrinth, the only route leading to Gray Wolf Village, is no easy task.",
+				[2] = "What kind of trouble is there in Oz's Labyrinth?",
+				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[4] = "^663399§Level 170 or higher^000000",
+				[5] = "^663399§Required Quest for the Great Council^000000",
+				[6] = "",
+				[7] = "<NAVI>[Imril]<INFO>wolfvill,143,113,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4242] = {
+		Title = "Q Read the Room (170)",
+		Page = {
+			[1] = {
+				[1] = "Junok, a priest of Rachel, is deeply troubled by the conflict between immigrants and native residents. At Junok's request, investigate what kind of friction exists between the two sides.",
+				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Junok]<INFO>rachel,155,236,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4243] = {
+		Title = "Q Even Children Know (170)",
+		Page = {
+			[1] = {
+				[1] = "The adventurer finds a child in a corner of Rachel who seems to be excluded by several friends. What happened? Let's hear it directly from the child.",
+				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Samariam]<INFO>rachel,38,44,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4244] = {
+		Title = "Q The Price of Labor (170)",
+		Page = {
+			[1] = {
+				[1] = "In a residential area of Rachel, a poorly dressed person keeps sighing and staring at the sky. It seems something is troubling them... Let's hear the story.",
+				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Amodifin]<INFO>rachel,181,51,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4245] = {
+		Title = "Q Flower of the Gray Wolf Forest (170)",
+		Page = {
+			[1] = {
+				[1] = "An uncomfortable truth is revealed in an alley of Rachel. Even so, the child refuses to give up and wants to keep trying.",
+				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Abused Child]<INFO>rachel,176,80,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Flower Room Work<INFO>4246</INFO></TIPBOX> continues with.",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4246] = {
+		Title = "Q Flower Room Work (170)",
+		Page = {
+			[1] = {
+				[1] = "Mejai escaped the mistreatment she suffered in Rachel and started a business in pursuit of her dream. You are the partner who goes to Gray Wolf Forest every day to help with Mejai's business.",
+				[2] = "<TIPBOX>»Flower of the Gray Wolf Forest<INFO>4245</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Mejai]<INFO>rachel,70,135,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4247] = {
+		Title = "Q Make Gray Wolf Forest Safer (170)",
+		Page = {
+			[1] = {
+				[1] = "The gatekeeper at the entrance to Gray Wolf Village is constantly troubled by monsters from the forest. It would be nice if someone kind could make Gray Wolf Forest safer.",
+				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 170 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Camper]<INFO>gw_fild01,32,101,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4249] = {
+		Title = "Expanded Class Advanced Job Change Guide",
+		Page = {
+			[1] = {
+				[1] = "Expanded classes with Base Level 200 and Job Level 70 or higher can change to advanced expanded classes.",
+				[2] = "<TIPBOX>-Hyper Novice<INFO>4250</INFO></TIPBOX>",
+				[3] = "<TIPBOX>-Spirit Handler<INFO>4251</INFO></TIPBOX>",
+				[4] = "<TIPBOX>-Sky Emperor<INFO>4252</INFO></TIPBOX>",
+				[5] = "<TIPBOX>-Soul Ascetic<INFO>4253</INFO></TIPBOX>",
+				[6] = "<TIPBOX>-Shinkiro/Shiranui<INFO>4254</INFO></TIPBOX>",
+				[7] = "<TIPBOX>-Night Watch<INFO>4255</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»Character: Jobs<INFO>9031</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4250] = {
+		Title = "JQ Hyper Novice Job Change",
+		Page = {
+			[1] = {
+				[1] = "Hyper Novice, which changes from Super Novice, further studies skills from other classes, improves them so weaker Novices can make better use of them, and recreates them as unique enhancement skills. Super Novice is still weak, but uses these improved skills to subdue enemies in an instant.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Super Novice^000000",
+				[5] = "",
+				[6] = "<NAVI>[Grape]<INFO>aldebaran,110,70,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Super Novice Job Change<INFO>9043</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4251] = {
+		Title = "JQ Spirit Handler Job Change",
+		Page = {
+			[1] = {
+				[1] = "Spirit Handler, which changes from Summoner, walks a new path after meeting special spirit beasts. Doram who become Spirit Handler can use the power of mighty spirit beasts to enjoy even more exciting adventures with their companions.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 60 or higher^000000",
+				[4] = "^663399§Target: Summoner^000000",
+				[5] = "",
+				[6] = "<NAVI>[Request Board]<INFO>payon,165,116,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Doram Race Guide<INFO>9044</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4252] = {
+		Title = "JQ Sky Emperor Job Change",
+		Page = {
+			[1] = {
+				[1] = "Star Emperor, who has realized the laws of Celestial Movement, is reborn as Sky Emperor and becomes able to focus and wield the energies of the sun, moon, and stars.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Star Emperor^000000",
+				[5] = "",
+				[6] = "<NAVI>[Sign]<INFO>payon,213,202,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Star Emperor Job Change<INFO>9047</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4253] = {
+		Title = "JQ Soul Ascetic Job Change",
+		Page = {
+			[1] = {
+				[1] = "Soul Ascetic, which changes from Soul Reaper, has trained in talisman arts as a powerful means to support soul manipulation. Soul Ascetic can use various talismans to perform more powerful support and attack skills.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Soul Reaper^000000",
+				[5] = "",
+				[6] = "<NAVI>[Clerk]<INFO>payon,197,119,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Soul Reaper Job Change<INFO>9048</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4254] = {
+		Title = "JQ Shinkiro/Shiranui Job Change",
+		Page = {
+			[1] = {
+				[1] = "Shinkiro/Shiranui, which change from Kagerou/Oboro, have learned the lost secret arts of the ancient Ninja and can use powerful stealth arts and ninjutsu.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Kagerou/Oboro^000000",
+				[5] = "",
+				[6] = "<NAVI>[Seoyeon]<INFO>amatsu,82,118,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Kagerou/Oboro Job Change<INFO>9049</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4255] = {
+		Title = "JQ Night Watch Job Change",
+		Page = {
+			[1] = {
+				[1] = "Rebellion chooses to become Night Watch, a watcher who monitors corporations and governments for the stability of the people. You can enjoy the explosive combat of Night Watch, heavily armed with powerful firearms.",
+				[2] = "^663399§Base Level 200 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Rebellion^000000",
+				[5] = "",
+				[6] = "<NAVI>[Yana]<INFO>einbroch,313,324,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»JQ Rebellion Job Change<INFO>9050</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4256] = {
+		Title = "Episode 19#Quest",
+		Page = {
+			[1] = {
+				[1] = "Bagot, the last member of Illusion, headed to Issgard, where Jormungandr is said to be sealed. Episode 19 takes place in the new region of Issgard.",
+				[2] = "",
+				[3] = "<TIPBOX>»EP 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[4] = "",
+				[5] = "<TIPBOX>»Ep19 Snow Flower Armor Series<INFO>4258</INFO></TIPBOX>",
+				[6] = "<TIPBOX>»Ep19 Glacier Weapon Series<INFO>4259</INFO></TIPBOX>",
+				[7] = "<TIPBOX>»Ep19 Dim Glacier Weapons<INFO>4365</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»View Episodes<INFO>4101</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4257] = {
+		Title = "Episode 19 Issgard, Land of Snow Flowers#QuestEpisode",
+		Page = {
+			[1] = {
+				[1] = "Bagot threw Rachel's temple into chaos and used a stolen fragment of Ymir's Heart to create a chimera that imitated a god. According to the priest Yus, Bagot's destination is not merely northern Midgard, but Issgard, a land of ice across the sea. The adventurer and their companions set out for Issgard, where ancient legends still endure.",
+				[2] = "",
+				[3] = "<TIPBOX>»EP. 18 Direction of Prayer<INFO>4217</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "»Starting Quest",
+				[7] = "<TIPBOX>Q Guests on the North Wind, Meeting at Ice Castle(200)<INFO>4260</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "»Main Quests",
+				[10] = "<TIPBOX>Q Eagle Patrol(200)<INFO>4261</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q Encounter with Experiment 210426(200)<INFO>4262</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q Lazy's Plan(200)<INFO>4263</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Infiltrating the Snake's Nest(200)<INFO>4264</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Infiltration Progress Report(200)<INFO>4265</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Searching for Clues(200)<INFO>4266</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Slipping in Silently(200)<INFO>4267</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Growing Suspicion(200)<INFO>4268</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q A Narrow Miss, Bagot's True Intentions(200)<INFO>4269</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Chaos in the Snake's Nest, the Missing People(200)<INFO>4270</INFO></TIPBOX>",
+				[20] = "",
+				[21] = "»Side Quests",
+				[22] = "<TIPBOX>Q Saint of Purification(200)<INFO>4271</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Frozen Sea(200)<INFO>4272</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Things to Know(200)<INFO>4273</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q An Old Snake(200)<INFO>4274</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q Doctrine and Sermons(200)<INFO>4275</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q A Special Way to Survive(200)<INFO>4276</INFO></TIPBOX>",
+				[28] = "",
+				[29] = "»Daily Quests",
+				[30] = "<TIPBOX>Q Searching for a Hideout on the Surface(200)<INFO>4277</INFO></TIPBOX>",
+				[31] = "<TIPBOX>Q Helping Moryara Fish(200)<INFO>4278</INFO></TIPBOX>",
+				[32] = "<TIPBOX>Q Joryara's Happy Lunchtime(200)<INFO>4279</INFO></TIPBOX>",
+				[33] = "<TIPBOX>Q Do Not Feed the Animals!(200)<INFO>4280</INFO></TIPBOX>",
+				[34] = "<TIPBOX>Q Secret Fun(200)<INFO>4281</INFO></TIPBOX>",
+				[35] = "<TIPBOX>Q Lunch's Menu Choice(200)<INFO>4282</INFO></TIPBOX>",
+				[36] = "<TIPBOX>Q Priest, Have Mercy(200)<INFO>4283</INFO></TIPBOX>",
+				[37] = "<TIPBOX>Q An Unfamiliar Face(200)<INFO>4284</INFO></TIPBOX>",
+				[38] = "<TIPBOX>Q Gathering Bellgund's Research Materials(200)<INFO>4285</INFO></TIPBOX>",
+				[39] = "<TIPBOX>Q Searching for the Stranded(200)<INFO>4286</INFO></TIPBOX>",
+				[40] = "<TIPBOX>Q An Elegant Hobby(200)<INFO>4287</INFO></TIPBOX>",
+				[41] = "<TIPBOX>Q For Safe Working Conditions(200)<INFO>4288</INFO></TIPBOX>",
+				[42] = "<TIPBOX>Q Our Precious Sustenance(200)<INFO>4289</INFO></TIPBOX>",
+				[43] = "<TIPBOX>Q Friederike's Day(200)<INFO>4290</INFO></TIPBOX>",
+				[44] = "<TIPBOX>Q Do We Need a Refrigerator?(200)<INFO>4291</INFO></TIPBOX>",
+				[45] = "<TIPBOX>Q Crispy Tools(200)<INFO>4292</INFO></TIPBOX>",
+				[46] = "<TIPBOX>Q A Place to Be Abandoned 1(220)<INFO>4293</INFO></TIPBOX>",
+				[47] = "<TIPBOX>Q A Place to Be Abandoned 2(240)<INFO>4294</INFO></TIPBOX>",
+				[48] = "<TIPBOX>Q Digging Again and Again(200)<INFO>4295</INFO></TIPBOX>",
+				[49] = "<TIPBOX>Q Patrolling with the Iwins(200)<INFO>4296</INFO></TIPBOX>",
+				[50] = "<TIPBOX>MD 19 Simulation Juncea<INFO>4297</INFO></TIPBOX>",
+				[51] = "<TIPBOX>MD 19 Airship Destruction<INFO>4298</INFO></TIPBOX>",
+				[52] = "",
+				[53] = "<TIPBOX>»Ep19 Snow Flower Armor Series<INFO>4258</INFO></TIPBOX>",
+				[54] = "<TIPBOX>»Ep19 Glacier Weapon Series<INFO>4259</INFO></TIPBOX>",
+				[55] = "",
+				[56] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
+				[57] = "<TIPBOX>»View Episodes<INFO>4101</INFO></TIPBOX>",
+				[58] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4258] = {
+		Title = "Ep19 Snow Flower Armor Series#SnowFlowerPetals",
+		Page = {
+			[1] = {
+				[1] = "You can exchange <ITEM>[Snow Flower Petals]<INFO>1000608</INFO></ITEM> obtained while progressing through the episode for various useful equipment items at Ice Castle.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "»<NAVI>[Maram]<INFO>icas_in,180,61,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Snow Flower Armor Series^000000",
+				[7] = "<ITEM>[Snow Flower Armor]<INFO>450206</INFO></ITEM>",
+				[8] = "<ITEM>[Snow Flower Robe]<INFO>450207</INFO></ITEM>",
+				[9] = "<ITEM>[Snow Flower Manteau]<INFO>480159</INFO></ITEM>",
+				[10] = "<ITEM>[Snow Flower Muffler]<INFO>480160</INFO></ITEM>",
+				[11] = "<ITEM>[Snow Flower Boots]<INFO>470115</INFO></ITEM>",
+				[12] = "<ITEM>[Snow Flower Shoes]<INFO>470116</INFO></ITEM>",
+				[13] = "<ITEM>[Snow Flower Pendant]<INFO>490176</INFO></ITEM>",
+				[14] = "<ITEM>[Snow Flower Ring]<INFO>490177</INFO></ITEM>",
+				[15] = "<ITEM>[Snow Flower Necklace]<INFO>490178</INFO></ITEM>",
+				[16] = "<ITEM>[Snow Flower Earring]<INFO>490179</INFO></ITEM>",
+				[17] = "",
+				[18] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[19] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[20] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4259] = {
+		Title = "Ep19 Glacier Weapon Series#Zeny",
+		Page = {
+			[1] = {
+				[1] = "These weapons are a masterpiece series created by Voglinde at Ice Castle in Issgard. With support from Maram, they can be purchased with Zeny.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "»<NAVI>[Maram]<INFO>icas_in,180,61,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Glacier Weapon Series^000000",
+				[7] = "<ITEM>[Glacier Two-Handed Sword]<INFO>600027</INFO></ITEM>",
+				[8] = "<ITEM>[Glacier Lance]<INFO>630018</INFO></ITEM>",
+				[9] = "<ITEM>[Glacier Sword]<INFO>500049</INFO></ITEM>",
+				[10] = "<ITEM>[Glacier Basic Sword]<INFO>500050</INFO></ITEM>",
+				[11] = "<ITEM>[Glacier Spear]<INFO>530025</INFO></ITEM>",
+				[12] = "<ITEM>[Glacier Mechanic Axe]<INFO>620017</INFO></ITEM>",
+				[13] = "<ITEM>[Glacier Axe]<INFO>520017</INFO></ITEM>",
+				[14] = "<ITEM>[Glacier Mace]<INFO>590038</INFO></ITEM>",
+				[15] = "<ITEM>[Glacier Mechanic Mace]<INFO>590039</INFO></ITEM>",
+				[16] = "<ITEM>[Glacier Rogue Knife]<INFO>510061</INFO></ITEM>",
+				[17] = "<ITEM>[Glacier Basic Knife]<INFO>510062</INFO></ITEM>",
+				[18] = "<ITEM>[Glacier Bow]<INFO>700052</INFO></ITEM>",
+				[19] = "<ITEM>[Glacier Knuckle]<INFO>560032</INFO></ITEM>",
+				[20] = "<ITEM>[Glacier Book]<INFO>540049</INFO></ITEM>",
+				[21] = "<ITEM>[Glacier Katar]<INFO>610037</INFO></ITEM>",
+				[22] = "<ITEM>[Glacier Wand]<INFO>550069</INFO></ITEM>",
+				[23] = "<ITEM>[Glacier Staff]<INFO>640033</INFO></ITEM>",
+				[24] = "<ITEM>[Glacier Foxtail]<INFO>550070</INFO></ITEM>",
+				[25] = "<ITEM>[Glacier Violin]<INFO>570029</INFO></ITEM>",
+				[26] = "<ITEM>[Glacier Whip]<INFO>580030</INFO></ITEM>",
+				[27] = "<ITEM>[Glacier Huuma Shuriken]<INFO>650025</INFO></ITEM>",
+				[28] = "<ITEM>[Glacier Revolver]<INFO>800014</INFO></ITEM>",
+				[29] = "<ITEM>[Glacier Rifle]<INFO>810010</INFO></ITEM>",
+				[30] = "<ITEM>[Glacier Shotgun]<INFO>820008</INFO></ITEM>",
+				[31] = "<ITEM>[Glacier Gatling Gun]<INFO>830013</INFO></ITEM>",
+				[32] = "<ITEM>[Glacier Launcher]<INFO>840009</INFO></ITEM>",
+				[33] = "",
+				[34] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[35] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[36] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4260] = {
+		Title = "Q Guests on the North Wind, Meeting at Ice Castle(200)#QuestEpisode19Start",
+		Page = {
+			[1] = {
+				[1] = "At the entrance to Gray Wolf Village, Maram passes on a message from Ely: a sea route to Issgard has been found, and you are asked to come to Varmundt's Mansion. Maram and Miriam want to join the journey to Issgard to recover the fragment of Ymir's Heart stolen by Bagot.",
+				[2] = "",
+				[3] = "<TIPBOX>»EP. 18 Direction of Prayer<INFO>4217</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Gray Wolf Village Resident]<INFO>wolfvill,223,83,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4261] = {
+		Title = "Q Eagle Patrol(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Ice Castle in Issgard is home to the proud Eagle Patrol. To learn about the area around the castle, you need to join the Eagle Patrol and accompany them on patrol.",
+				[2] = "",
+				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Patrol Captain]<INFO>icecastle,23,115,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4262] = {
+		Title = "Q Encounter with Experiment 210426(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "While patrolling the harsh icy plains of Issgard with the Eagle Patrol, you discover some suspicious traces...",
+				[2] = "",
+				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Mysterious Young Man]<INFO>1@iwp,240,373,0,101,0</INFO></NAVI>",
+				[7] = "※Navigation is only available on the map where the patrol is taking place.",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4263] = {
+		Title = "Q Lazy's Plan(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "The mysterious young man you met while patrolling the Frozen Scale Plains possessed remarkable powers. After seeing a mysterious scroll, Lazy comes up with a plan.",
+				[2] = "",
+				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> In progress",
+				[4] = "<TIPBOX>»Encounter with Experiment 210426<INFO>4262</INFO></TIPBOX> Completed",
+				[5] = "^663399§Level 200 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Horr]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4264] = {
+		Title = "Q Infiltrating the Snake's Nest(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "You and Lazy decide to use Rgan Transformation Scrolls outside the Snake's Nest to disguise yourselves as Rgans and infiltrate it. Lazy's latest scheme unfolds far from home, near Ice Castle in Issgard! Will it work this time?",
+				[2] = "",
+				[3] = "<TIPBOX>»Lazy's Plan<INFO>4263</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Horr]<INFO>jor_back3,88,318,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4265] = {
+		Title = "Q Infiltration Progress Report(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Unable to gather any more information in the Snake's Nest, the adventurer and Lazy decide to return to Ice Castle and report what they learned about the airship and the abducted people.",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Lazy]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4266] = {
+		Title = "Q Searching for Clues(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "While the humans in the Snake's Nest are away, Lazy suggests searching their living quarters for information. The goal is to find clues about Illusion's research and the conflict between Bagot and Juncea.",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltration Progress Report<INFO>4265</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Lazy]<INFO>jor_nest,124,204,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4267] = {
+		Title = "Q Slipping in Silently(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Juncea arrived in Issgard before Bagot and built up her position by working with the Rgans. She is upset that Bagot, who joined later, is receiving all the benefits. Taking advantage of the tension between them might yield good results.",
+				[2] = "",
+				[3] = "<TIPBOX>»Searching for Clues<INFO>4266</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Juncea]<INFO>jor_nset,31,140,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4268] = {
+		Title = "Q Growing Suspicion(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Lazy, who is working with you at Ice Castle in Issgard, suggests trying to win Juncea over now that a rift has formed between her and Bagot.",
+				[2] = "",
+				[3] = "<TIPBOX>»Slipping in Silently<INFO>4267</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Lazy]<INFO>icas_in,245,197,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4269] = {
+		Title = "Q A Narrow Miss, Bagot's True Intentions(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "You rush to the Snake's Nest, home of the Rgans, as Lazy suggested, but something feels wrong. Searching Juncea's laboratory might reveal a clue.",
+				[2] = "",
+				[3] = "<TIPBOX>»Growing Suspicion<INFO>4268</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Unfamiliar Box]<INFO>jor_nest,19,190,0,101,0</INFO></NAVI>",
+				[7] = "※This leads to an MD for story progression.",
+				[8] = "",
+				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4270] = {
+		Title = "Q Chaos in the Snake's Nest, the Missing People(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Horr, who helps the adventurer at Ice Castle in Issgard, wants to restore Juncea to her original form. Meanwhile, Lazy says the activity in the Snake's Nest is suspicious and suggests investigating.",
+				[2] = "",
+				[3] = "<TIPBOX>»A Narrow Miss, Bagot's True Intentions<INFO>4269</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Horr]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4271] = {
+		Title = "Q Saint of Purification(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Voglinde is waiting for her nephew at Ice Castle in Issgard. She is troubled because her nephew Lehar has not brought Friederike, the saint needed for purification.",
+				[2] = "",
+				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Voglinde]<INFO>icas_in,162,224,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4272] = {
+		Title = "Q Frozen Sea(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Shurr at Ice Castle in Issgard wants to find a friend. It seems the friend went out to the plains and has not returned. Help Shurr find them!",
+				[2] = "",
+				[3] = "<TIPBOX>»Saint of Purification<INFO>4271</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4273] = {
+		Title = "Q Things to Know(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Delphanagand, a highest-ranking Rgan near the hatchery, wants you to hear what the middle-ranking Rgans working there have to say. ",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Delphanagand]<INFO>jor_nest,239,239,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4274] = {
+		Title = "Q An Old Snake(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Aleigand, a highest-ranking Rgan, suddenly threatens the adventurer disguised as a Rgan...! What could be making Aleigand act this way?",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Aleigand]<INFO>jor_nest,74,100,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4275] = {
+		Title = "Q Doctrine and Sermons(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Somewhere in their nest, one Rgan stands out by calmly speaking to the others. What could he be telling them...?",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Bernagand]<INFO>jor_nest,17,97,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4276] = {
+		Title = "Q A Special Way to Survive(200)#QuestEpisode19",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Mimirgand wants to teach the fresh-faced new priest all sorts of things. Learn the Rgan way of survival, starting with the basics.",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Mimirgand]<INFO>jor_nest,34,79,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4277] = {
+		Title = "Q Searching for a Hideout on the Surface(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Horr wants to investigate all the fields of Issgard to find the hideout of the Rgan leaders who vanished. Help Horr search for their hideout.",
+				[2] = "",
+				[3] = "<TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Horr]<INFO>icecastle,32,184,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4278] = {
+		Title = "Q Helping Moryara Fish(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "At the frozen tip of Issgard, the Iwin Moryara gazes alone at the gentle waves in a secluded place. He wants to have the adventurer he has just met try fishing. But...?",
+				[2] = "",
+				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Moryara]<INFO>jor_tail,48,241,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4279] = {
+		Title = "Q Joryara's Happy Lunchtime(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Joryara is the cook at the Iwin-only dining hall, Ice Castle's only welfare facility in Issgard. Yet Joryara has a duty even more important than cooking. What could it be...?",
+				[2] = "",
+				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Joryara]<INFO>icas_in,241,66,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4280] = {
+		Title = "Q Do Not Feed the Animals!(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "The quartermaster of the Ice Castle patrol in Issgard is troubled by food someone has recently been hiding for wild animals in the Frozen Scale Hills.",
+				[2] = "",
+				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Quartermaster]<INFO>icecastle,97,177,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4281] = {
+		Title = "Q Secret Fun(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Issgard is bitterly cold. Even the warmly fur-clad Iwins cannot escape the chill. Private Horiryu wants to use the adventurer to replace the supplies with warmer feathers.",
+				[2] = "",
+				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Private Horiryu]<INFO>icas_in,33,53,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4282] = {
+		Title = "Q Lunch's Menu Choice(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Lunch is surviving in the Frozen Scale Plains of Issgard while dreaming of a bright future. Help feed hungry Lunch in this land of nothing but ice.",
+				[2] = "",
+				[3] = "<TIPBOX>»Encounter with Experiment 210426<INFO>4262</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Lunch]<INFO>jor_back2,250,30,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4283] = {
+		Title = "Q Priest, Have Mercy(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. A loyal Rgan named Pabuyasabigand wants you to bring him shells from outside.",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Pabuyasabigand]<INFO>jor_nest,235,57,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4284] = {
+		Title = "Q An Unfamiliar Face(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Among them is one who keeps making very strange requests. Listen to what the odd Rgan Sidrgand has to say.",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Sidrgand]<INFO>jor_nest,239,244,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4285] = {
+		Title = "Q Gathering Bellgund's Research Materials(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Bellgund, who is researching at Ice Castle in Issgard, needs magic cores for his research. Just then, an adventurer happens to pass by.",
+				[2] = "",
+				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Bellgund]<INFO>icas_in,185,63,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4286] = {
+		Title = "Q Searching for the Stranded(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "While infiltrating the Snake's Nest, you discovered evidence that many people from Midgard had been abducted.",
+				[2] = "You rescued the captives, but some seem to have escaped from the Rgan nest and become stranded in the snowfields.",
+				[3] = "",
+				[4] = "<TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
+				[5] = "^663399§Level 200 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Leon]<INFO>icas_in,42,252,0,101,0</INFO></NAVI>",
+				[8] = "<NAVI>[Miriam]<INFO>icas_in,48,252,0,101,0</INFO></NAVI>",
+				[9] = "",
+				[10] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[11] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4287] = {
+		Title = "Q An Elegant Hobby(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Berbergand's hobby is handicrafts, and once he starts, there is no end to his work or his demands for materials.",
+				[2] = "",
+				[3] = "<TIPBOX>»A Special Way to Survive<INFO>4276</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Berbergand]<INFO>jor_nest,37,75,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4288] = {
+		Title = "Q For Safe Working Conditions(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Hanadeosaragand, who is responsible for gathering ice, has a serious concern. Priest, please help!",
+				[2] = "",
+				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Hanadeosaragand]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4289] = {
+		Title = "Q Our Precious Sustenance(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Rgans live in the Snake's Nest in Issgard. Mimirgand wants your help gathering fuel and magical power the Rgan way.",
+				[2] = "",
+				[3] = "<TIPBOX>»A Special Way to Survive<INFO>4276</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Name]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4290] = {
+		Title = "Q Friederike's Day(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Friederike, the Saint of Purification sent to Ice Castle in Issgard, is tasked with purifying Rgan magic cores. She is looking for an adventurer to gather the magic stones she needs to purify.",
+				[2] = "",
+				[3] = "<TIPBOX>»Saint of Purification<INFO>4271</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Friederike]<INFO>icas_in,32,123,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4291] = {
+		Title = "Q Do We Need a Refrigerator?(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Tataring, who narrowly survived being stranded in Issgard, is staying at Ice Castle. From time to time, Tataring asks for help obtaining food.",
+				[2] = "",
+				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Tataring]<INFO>icas_in,27,122,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4292] = {
+		Title = "Q Crispy Tools(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Tataring is settling in well at Ice Castle and seems to have set traps to obtain food. Shall we check whether the traps are working properly?",
+				[2] = "",
+				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Tataring]<INFO>icas_in,27,122,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4293] = {
+		Title = "Q A Place to Be Abandoned 1(220)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, thinks the monsters living on floor 1 of the Abandoned Pit need to be thinned out. Adventurers are just the people for an aggressive cleanup.",
+				[2] = "",
+				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4294] = {
+		Title = "Q A Place to Be Abandoned 2(240)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, thinks the monsters living on floor 2 of the Abandoned Pit need to be thinned out. Adventurers are just the people for an aggressive cleanup.",
+				[2] = "",
+				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4295] = {
+		Title = "Q Digging Again and Again(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, wants to regularly investigate ominous traces in the Abandoned Pit to ensure safety.",
+				[2] = "",
+				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4296] = {
+		Title = "Q Patrolling with the Iwins(200)#QuestEpisode19DailyQuest",
+		Page = {
+			[1] = {
+				[1] = "The Eagle Patrol of Ice Castle in Issgard is a dependable force. The patrol captain is always recruiting people to join the rounds. If you wish, you can join their patrol every day.",
+				[2] = "",
+				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
+				[4] = "^663399§Level 200 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4297] = {
+		Title = "MD 19 Simulation Juncea#200EpisodeDailyQuest",
+		Page = {
+			[1] = {
+				[1] = "Ice Castle's researchers decided that the monster data from Juncea's transformation could be used for combat training. Based on the adventurer's testimony, they created data for Simulation Juncea. A training ground that recreates the battle with Juncea has been built in a corner of the Snake's Nest.",
+				[2] = "",
+				[3] = "§ Prerequisite: <TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
+				[4] = "",
+				[5] = "§ Dungeon Details",
+				[6] = "> Can be completed daily (resets at 04:00 the next day)",
+				[7] = "> Time limit: 60 minutes",
+				[8] = "> Level 200 or higher",
+				[9] = "",
+				[10] = "<NAVI>[Arorong]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>",
+				[11] = "",
+				[12] = "<TIPBOX>»Episode 18 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[13] = "<TIPBOX>»EPISODE MD<INFO>7107</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4298] = {
+		Title = "MD 19 Airship Destruction#200EpisodeDailyQuest",
+		Page = {
+			[1] = {
+				[1] = "The airship stolen by Illusion is in the Snake's Nest. After discussing it with your companions, you decide to destroy it so that Illusion and the Rgans can no longer use it. But the airship, which embodies Varmundt's ingenuity, will not be easy to take down...",
+				[2] = "",
+				[3] = "§ Prerequisite: <TIPBOX>»Infiltration Progress Report<INFO>4265</INFO></TIPBOX> Completed",
+				[4] = "",
+				[5] = "§ Dungeon Details",
+				[6] = "> Can be completed daily (resets at 04:00 the next day)",
+				[7] = "> Time limit: 60 minutes",
+				[8] = "> Level 200 or higher",
+				[9] = "^663399§This MD is used for quest progression.^000000",
+				[10] = "",
+				[11] = "<NAVI>[Rope]<INFO>jor_nest,21,258,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»Episode 18 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»EPISODE MD<INFO>7107</INFO></TIPBOX>",
+				[15] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4299] = {
+		Title = "Fantasy Experience Collection VR-Books#Fantasy Book",
+		Page = {
+			[1] = {
+				[1] = "Fantasy Book is a new type of storybook that lets you enter a virtual world and experience the story alongside the characters within. You can experience it at Prontera East Library! Read Fantasy Book and collect the characters' belongings as rewards! Your very own special Minimi is waiting for you.",
+				[2] = "",
+				[3] = "^663399§ Fantasy Book Book List^000000",
+				[4] = "<TIPBOX>>The Golden-Spoon Young Lady Wants to Live Quietly.<INFO>4300</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>A Scientist's Escape Record<INFO>4301</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Elena Bolkova, The Great Flame<INFO>4302</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Easy Ornamental Plant Growing for Everyone (Practical Edition)<INFO>4303</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "^663399§ Special Items^000000",
+				[10] = "<TIPBOX>>View Fantasy Book General Exchange Items<INFO>4304</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>View Fantasy Book Minimi<INFO>4305</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[14] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4300] = {
+		Title = "VR001 The Golden-Spoon Young Lady Wants to Live Quietly.#Fantasy BookFantasy Book",
+		Page = {
+			[1] = {
+				[1] = "Now launching the hottest title in romance fantasy on Fantasy Book!",
+				[2] = "A chaotic collaboration between a young lady who wants to live quietly and an environment that refuses to let her!",
+				[3] = "^4d4dff#CourtDrama #IncidentDriven #Mystery^000000",
+				[4] = "",
+				[5] = "^663399§Book Location^000000",
+				[6] = ">Prontera East Library",
+				[7] = "<NAVI>[Fantasy Book-001]<INFO>prt_elib,54,60,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "^663399§Available Level: 100 Lv^000000",
+				[10] = "^663399§Progress Type: MD^000000",
+				[11] = "",
+				[12] = "Written by Spica Nerius",
+				[13] = "Produced and Published by: VR-Books",
+				[14] = "",
+				[15] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[16] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4301] = {
+		Title = "VR002 A Scientist's Escape Record#Fantasy BookFantasy Book",
+		Page = {
+			[1] = {
+				[1] = "This work is a reconstruction reviewed by the Rebellion based on audio records left by a scientist who fled the scene of an illegal laboratory raid. A rare opportunity to glimpse the mind of a Class 1 special criminal.",
+				[2] = "^4d4dff#Diary #SurvivalStory^000000",
+				[3] = "",
+				[4] = "^663399§Book Location^000000",
+				[5] = ">Prontera East Library",
+				[6] = "<NAVI>[Fantasy Book-002]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "^663399§Available Level: 100 Lv^000000",
+				[9] = "^663399§Progress Type: Field^000000",
+				[10] = "",
+				[11] = "Record by Eisen Werner, edited by the Rebellion",
+				[12] = "Produced and Published by: VR-Books",
+				[13] = "",
+				[14] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[15] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4302] = {
+		Title = "VR003 Elena Bolkova, The Great Flame#Fantasy BookFantasy Book",
+		Page = {
+			[1] = {
+				[1] = "The spirit of the Rebellion! The fist of the Rebellion!",
+				[2] = "The USU captain praised unanimously by Rebellion members!",
+				[3] = "The curtain rises on Elena Bolkova, that great hero.",
+				[4] = "^4d4dff#Praise #Biography #Testimony^000000",
+				[5] = "",
+				[6] = "^663399§Book Location^000000",
+				[7] = ">Prontera East Library",
+				[8] = "<NAVI>[Fantasy Book-003]<INFO>prt_elib,54,52,0,101,0</INFO></NAVI>",
+				[9] = "",
+				[10] = "^663399§Available Level: 100 Lv^000000",
+				[11] = "^663399§Progress Type: MD^000000",
+				[12] = "",
+				[13] = "Co-written by Jana Lebedev and Ilya Lebedev",
+				[14] = "Produced and Published by:VR-Books",
+				[15] = "",
+				[16] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[17] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4303] = {
+		Title = "VR004 Easy Ornamental Plant Growing for Everyone (Practical Edition)#Fantasy BookFantasy Book",
+		Page = {
+			[1] = {
+				[1] = "The ultimate guide to plant interiors! Your first step toward growing ornamental plants!",
+				[2] = "With Debris by your side, you too can stop being a plant killer.",
+				[3] = "Experience it in advance and learn your way toward a beautiful life with plants!!!",
+				[4] = "^4d4dff#Practical #Academic #Record^000000",
+				[5] = "",
+				[6] = "^663399§Book Location^000000",
+				[7] = ">Prontera East Library",
+				[8] = "<NAVI>[Fantasy Book-004]<INFO>prt_elib,59,52,0,101,0</INFO></NAVI>",
+				[9] = "",
+				[10] = "^663399§Available Level: 100 Lv^000000",
+				[11] = "^663399§Progress Type: MD^000000",
+				[12] = "",
+				[13] = "Written by Debris",
+				[14] = "Produced and Published by:VR-Books",
+				[15] = "",
+				[16] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[17] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4304] = {
+		Title = "Fantasy Book General Exchange List#Fantasy BookVRRewards",
+		Page = {
+			[1] = {
+				[1] = "You can use Fantasy Book Completion Card to purchase useful items for your adventures.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "><NAVI>[Completion Card Exchange Agent]<INFO>prt_elib,22,46,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§General Exchange List^000000",
+				[7] = "<ITEM>[Fantasy Growth Potion]<INFO>101404</INFO></ITEM>",
+				[8] = "<ITEM>[Fantasy Job Growth Potion]<INFO>101406</INFO></ITEM>",
+				[9] = "<ITEM>[Non-Tradable Yellow Butterfly Wing]<INFO>12507</INFO></ITEM>",
+				[10] = "<ITEM>[Non-Tradable Green Butterfly Wing]<INFO>12508</INFO></ITEM>",
+				[11] = "<ITEM>[Non-Tradable Red Butterfly Wing]<INFO>12509</INFO></ITEM>",
+				[12] = "<ITEM>[Non-Tradable Blue Butterfly Wing]<INFO>12510</INFO></ITEM>",
+				[13] = "<ITEM>[Warp Scroll (Convenience)]<INFO>101407</INFO></ITEM>",
+				[14] = "<ITEM>[Warp Scroll (Danger Zone)]<INFO>101408</INFO></ITEM>",
+				[15] = "<ITEM>[Fantasy Book Greed Scroll Box]<INFO>200206</INFO></ITEM>",
+				[16] = "",
+				[17] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[18] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4305] = {
+		Title = "Fantasy Book Minimi#Fantasy BookVRRewards",
+		Page = {
+			[1] = {
+				[1] = "Collect Fantasy Book Completion Card, Fantasy Book Bookmark, and the characters' belongings to exchange them for Minimi character automata.",
+				[2] = "",
+				[3] = "^663399§Exchange Location^000000",
+				[4] = "><NAVI>[Special Souvenir Exchange Agent]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Minimi List^000000",
+				[7] = "<ITEM>[Costume Agnes Minimi]<INFO>410145</INFO></ITEM>",
+				[8] = "<TIPBOX>>The Golden-Spoon Young Lady Wants to Live Quietly.<INFO>4300</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "<ITEM>[Costume Debris Minimi]<INFO>410146</INFO></ITEM>",
+				[11] = "<TIPBOX>>Easy Ornamental Plant Growing for Everyone (Practical Edition)<INFO>4303</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<ITEM>[Costume Elena Bolkova Minimi]<INFO>410147</INFO></ITEM>",
+				[14] = "<TIPBOX>>Elena Bolkova, The Great Flame<INFO>4302</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "<ITEM>[Costume Eisen Werner Minimi]<INFO>410149</INFO></ITEM>",
+				[17] = "<ITEM>[Costume AI Navi Minimi]<INFO>400280</INFO></ITEM>",
+				[18] = "<TIPBOX>>A Scientist's Escape Record<INFO>4301</INFO></TIPBOX>",
+				[19] = "",
+				[20] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[21] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[4365] = {
+		Title = "Ep19 Dim Glacier Weapons",
+		Page = {
+			[1] = {
+				[1] = "Weapons obtainable from the Warmth of the Serpent God and Abandoned Pit dungeons, as well as the Bagot's Laboratory and Airship Destruction MDs.",
+				[2] = "<TIPBOX>»MD 19 Simulation Juncea<INFO>4297</INFO></TIPBOX>",
+				[3] = "<TIPBOX>»MD 19 Airship Destruction<INFO>4298</INFO></TIPBOX>",
+				[4] = "",
+				[5] = "^663399§Related NPCs^000000",
+				[6] = "»<NAVI>[Poruru]<INFO>icas_in,188,60,0,101,0</INFO></NAVI>",
+				[7] = "»<NAVI>[Incinerator]<INFO>icas_in,191,57,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "^663399§Dim Glacier Weapon List^000000",
+				[10] = "<ITEM>[Dim Glacier Sword]<INFO>500054</INFO></ITEM>",
+				[11] = "<ITEM>[Dim Glacier Basic Sword]<INFO>500055</INFO></ITEM>",
+				[12] = "<ITEM>[Dim Glacier Rogue Knife]<INFO>510075</INFO></ITEM>",
+				[13] = "<ITEM>[Dim Glacier Basic Knife]<INFO>510076</INFO></ITEM>",
+				[14] = "<ITEM>[Dim Glacier Axe]<INFO>520021</INFO></ITEM>",
+				[15] = "<ITEM>[Dim Glacier Spear]<INFO>530034</INFO></ITEM>",
+				[16] = "<ITEM>[Dim Glacier Book]<INFO>540056</INFO></ITEM>",
+				[17] = "<ITEM>[Dim Glacier Wand]<INFO>550089</INFO></ITEM>",
+				[18] = "<ITEM>[Dim Glacier Foxtail]<INFO>550090</INFO></ITEM>",
+				[19] = "<ITEM>[Dim Glacier Knuckle]<INFO>560037</INFO></ITEM>",
+				[20] = "<ITEM>[Dim Glacier Violin]<INFO>570032</INFO></ITEM>",
+				[21] = "<ITEM>[Dim Glacier Whip]<INFO>580033</INFO></ITEM>",
+				[22] = "<ITEM>[Dim Glacier Mace]<INFO>590047</INFO></ITEM>",
+				[23] = "<ITEM>[Dim Glacier Mechanic Mace]<INFO>590048</INFO></ITEM>",
+				[24] = "<ITEM>[Dim Glacier Two-handed Sword]<INFO>600030</INFO></ITEM>",
+				[25] = "<ITEM>[Dim Glacier Katar]<INFO>610041</INFO></ITEM>",
+				[26] = "<ITEM>[Dim Glacier Mechanic Axe]<INFO>620019</INFO></ITEM>",
+				[27] = "<ITEM>[Dim Glacier Staff]<INFO>640034</INFO></ITEM>",
+				[28] = "<ITEM>[Dim Glacier Huuma Shuriken]<INFO>650028</INFO></ITEM>",
+				[29] = "<ITEM>[Dim Glacier Bow]<INFO>700059</INFO></ITEM>",
+				[30] = "<ITEM>[Dim Glacier Revolver]<INFO>800015</INFO></ITEM>",
+				[31] = "<ITEM>[Dim Glacier Rifle]<INFO>810015</INFO></ITEM>",
+				[32] = "<ITEM>[Dim Glacier Shotgun]<INFO>820011</INFO></ITEM>",
+				[33] = "<ITEM>[Dim Glacier Gatling Gun]<INFO>830015</INFO></ITEM>",
+				[34] = "<ITEM>[Dim Glacier Launcher]<INFO>840010</INFO></ITEM>",
+				[35] = "",
+				[36] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
+				[37] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
+				[38] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[5001] = {
+		Title = "MD Geffen Night Arena(210)#GeffenNightArenaTournamentHero'sTraceMagic",
+		Page = {
+			[1] = {
+				[1] = "There is intelligence that there is a place where the fighters who were active in the Magic Tournament take off their masks and brawl. Perhaps if you ask the gruff-looking man, you can get some useful information?",
+				[2] = "",
+				[3] = "» Dungeon Layout",
+				[4] = "§ Can be challenged repeatedly once every 3 days",
+				[5] = "§ Time limit: 60 minutes",
+				[6] = "(However, each round has a 1-minute time limit)",
+				[7] = "§ Level 210 or higher",
+				[8] = "",
+				[9] = "Initial Starting Point",
+				[10] = "<NAVI>[Gruff-Looking Man]<INFO>geffen_in,78,62,0,101,0</INFO></NAVI>",
+				[11] = "",
+				[12] = "Dungeon Entrance Location",
+				[13] = "<NAVI>[Abandoned Portal]<INFO>dali02,80,61,0,101,0</INFO></NAVI>",
+				[14] = "",
+				[15] = "Equipment Exchange Location",
+				[16] = "<NAVI>[Abandoned Vending Machine]<INFO>dali02,83,67,0,101,0</INFO></NAVI>",
+				[17] = "",
+				[18] = "<TIPBOX>»Previous Page<INFO>7129</INFO></TIPBOX>",
+				[19] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6015] = {
+		Title = "New World Entry Quests",
+		Page = {
+			[1] = {
+				[1] = "» Entry Quests",
+				[2] = "<TIPBOX>Q Unfulfilled Greed, and Humans to the New World (95)<INFO>6005</INFO></TIPBOX>",
+				[3] = "<TIPBOX>Q Contract with the Cat Hand Agent (95)<INFO>6030</INFO></TIPBOX>",
+				[4] = "[ ! ] Complete either of the two quests to gain access to the New World!",
+				[5] = "",
+				[6] = "» Translator Quest",
+				[7] = "<TIPBOX>Q Translator (95)<INFO>6018</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»Ash Vacuum Quests<INFO>6004</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»Encounter with the Unknown Quests<INFO>6016</INFO></TIPBOX>",
+				[11] = "<TIPBOX>»El Dicastes Quests<INFO>6028</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6016] = {
+		Title = "Episode 13.2 Encounter with the Unknown#Unknown#Encounter#13.2#",
+		Page = {
+			[1] = {
+				[1] = "Episode 13.2",
+				[2] = "Encounter with the Unknown",
+				[3] = "",
+				[4] = ">Encounter with the Unknown Main Quests",
+				[5] = "<TIPBOX>Q Translator (95)<INFO>6018</INFO></TIPBOX>",
+				[6] = "",
+				[7] = ">Encounter with the Unknown General Quests",
+				[8] = "<TIPBOX>Q Nidhogg, Guardian of Yggdrasil - Seeking the Truth (95)<INFO>6019</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Messenger (95)<INFO>6020</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Proof of Valor (95)<INFO>6021</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q Wanted - Eliminate the Remnants (95)<INFO>6022</INFO></TIPBOX>",
+				[12] = "",
+				[13] = ">Encounter with the Unknown Repeatable Quests",
+				[14] = "<TIPBOX>Q Mysterious Ore - Refined Bradium (95)<INFO>6023</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Craftsmanship - Yai's Decoration Materials (95)<INFO>6024</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q For a Cute Pet - Collect Draco Eggs (95)<INFO>6025</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Working Hard Every Day (95)<INFO>6026</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Continuing Research (95)<INFO>6027</INFO></TIPBOX>",
+				[19] = "",
+				[20] = "<TIPBOX>>View Episode 13<INFO>4102</INFO></TIPBOX>",
+				[21] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6028] = {
+		Title = "Episode 13.3 El Dicastes#Dicastes#El#13.3#",
+		Page = {
+			[1] = {
+				[1] = "Episode 13.3",
+				[2] = "El Dicastes",
+				[3] = "",
+				[4] = ">El Dicastes Main Quests",
+				[5] = "<TIPBOX>Q Sapha's Invitation (95)<INFO>6029</INFO></TIPBOX>",
+				[6] = "",
+				[7] = ">El Dicastes General Quests",
+				[8] = "<TIPBOX>Q Doha's Secret Order (95)<INFO>6081</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Contract with a Cat Hand Agent (95)<INFO>6030</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Fred's Request (95)<INFO>6031</INFO></TIPBOX>",
+				[11] = "",
+				[12] = ">El Dicastes Repeatable Quests",
+				[13] = "<TIPBOX>Q Ancient Relic Documents (95)<INFO>6034</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Hunting Division 1 Request (95)<INFO>6035</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Hunting Division 2 Request (95)<INFO>6036</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Supply Division 1 Request (95)<INFO>6037</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Supply Division 2 Request (95)<INFO>6038</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Transport Division 1 Request (95)<INFO>6039</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Transport Division 2 Request (95)<INFO>6040</INFO></TIPBOX>",
+				[20] = "",
+				[21] = ">Kamidal Tunnel",
+				[22] = "<TIPBOX>Purchase Scaraba Perfume<INFO>6032</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Enter Scaraba Hall Nightmare<INFO>6033</INFO></TIPBOX>",
+				[24] = "",
+				[25] = "<TIPBOX>>View Episode 13<INFO>4102</INFO></TIPBOX>",
+				[26] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6041] = {
+		Title = "Episode 14.1 Bifrost#Bifrost#14.1#",
+		Page = {
+			[1] = {
+				[1] = "Episode 14.1",
+				[2] = "Bifrost",
+				[3] = "",
+				[4] = ">Bifrost Main Quests",
+				[5] = "<TIPBOX>Q Wandering Guardian (100)<INFO>6043</INFO></TIPBOX>",
+				[6] = "",
+				[7] = ">Bifrost General Quests",
+				[8] = "<TIPBOX>Q Theore's Report (100)<INFO>6044</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Cheshire's New Job (100)<INFO>6045</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Mora Village Bathhouse Research (100)<INFO>6046</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q Lope and Euridi (100)<INFO>6047</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q Local Knights - The Commander's Errand (100)<INFO>6048</INFO></TIPBOX>",
+				[13] = "",
+				[14] = ">Bifrost Repeatable Quests",
+				[15] = "<TIPBOX>Q Local Knights - The Boss's Errand<INFO>6049</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Mora Village General Merchant's Request (100)<INFO>6051</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Mora Village Necessities Merchant's Request (100)<INFO>6052</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Recovering Remains (100)<INFO>6053</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Mora Village Patrol's Request (100)<INFO>6050</INFO></TIPBOX>",
+				[20] = "",
+				[21] = ">Bifrost Other",
+				[22] = "<TIPBOX>MD Misty Forest Maze<INFO>6042</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Art with Kalgari<INFO>6054</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Crafting the Guardian's Pendant<INFO>6055</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Premium Repair of Loki's Muffler<INFO>6056</INFO></TIPBOX>",
+				[26] = "",
+				[27] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
+				[28] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6057] = {
+		Title = "Episode 14.2 Eclage#Eclage#14.2#",
+		Page = {
+			[1] = {
+				[1] = "Episode 14.2",
+				[2] = "Eclage",
+				[3] = "",
+				[4] = ">Eclage Main Quests",
+				[5] = "<TIPBOX>Q Gate of Eclage<INFO>6058</INFO></TIPBOX>",
+				[6] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q Dreaming Time (120)<INFO>6060</INFO></TIPBOX>",
+				[8] = "<TIPBOX>Q Meeting in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Rumors About the King (120)<INFO>6062</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Brothers and the Magic Scholar (120)<INFO>6063</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q The Missing Orb (120)<INFO>6064</INFO></TIPBOX>",
+				[12] = "",
+				[13] = ">Eclage General Quests",
+				[14] = "<TIPBOX>Q Light and Darkness (120)<INFO>6065</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Mysterious Theft Case (120)<INFO>6066</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Laphine Fili (120)<INFO>6067</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q The Mischief-Makers of Eclage (120)<INFO>6068</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q I Wanted to Become Big and Beautiful (120)<INFO>6069</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Finding «T:Scholar» Worm's Memories (120)<INFO>6070</INFO></TIPBOX>",
+				[20] = "",
+				[21] = ">Eclage Repeatable Quests",
+				[22] = "<TIPBOX>Q Wild and Rugged Yai (120)<INFO>6071</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Courier Running Through Space (120)<INFO>6072</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Troublemaker of the Flowering Land (120)<INFO>6073</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q Laphine Who Loves the Earth (120)<INFO>6074</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q Checking on the Adventurers (120)<INFO>6075</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q Procuring Food (120)<INFO>6076</INFO></TIPBOX>",
+				[28] = "<TIPBOX>Q Removing Dust (120)<INFO>6077</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q Collecting Souvenirs (120)<INFO>6078</INFO></TIPBOX>",
+				[30] = "",
+				[31] = ">Eclage Other",
+				[32] = "<TIPBOX>Activate Glove Socket<INFO>6079</INFO></TIPBOX>",
+				[33] = "<TIPBOX>Craft Costume Headgear<INFO>6080</INFO></TIPBOX>",
+				[34] = "",
+				[35] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
+				[36] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6058] = {
+		Title = "Q Eclage Entrance",
+		Page = {
+			[1] = {
+				[1] = "First-time visitors to Eclage must fill out the required documents here before entering. Due to the recent increase in visitors from the Midgard continent, this procedure has become necessary. Thank you for your understanding.",
+				[2] = "<NAVI>[Security Guard]<INFO>ecl_fild01,94,322,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "None",
+				[6] = "",
+				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6059] = {
+		Title = "Q Goliath (120)",
+		Page = {
+			[1] = {
+				[1] = "Could you bring me a new bridge piece for the repairs? I'll use magic to keep the bridge in place so no one falls while passing by!",
+				[2] = "<NAVI>[Fairy Carpenter]<INFO>eclage,102,32,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Eclage Entrance<INFO>6058</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6060] = {
+		Title = "Q Dreaming Time (120)",
+		Page = {
+			[1] = {
+				[1] = "You're heading to Eclage now, right? On your way, could you tell my friend Glacies near the entrance that I don't think I'll be able to make it today?",
+				[2] = "<NAVI>[Fairy Carpenter]<INFO>eclage,102,32,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Eclage Entrance<INFO>6058</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6061] = {
+		Title = "Q Encounter in a Strange Land (120)",
+		Page = {
+			[1] = {
+				[1] = "Come over and let's have a chat. I'm Fome, from central Alfheim. And you are...",
+				[2] = "<NAVI>[Traveler Fome]<INFO>ecl_in01,32,52,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6062] = {
+		Title = "Q A Rumor About the King (120)",
+		Page = {
+			[1] = {
+				[1] = "Let's ask various people around Eclage about the rumors surrounding the new king.",
+				[2] = "<NAVI>[Traveler Fome]<INFO>ecl_in01,32,52,0,101,0</INFO></NAVI>",
+				[3] = "<NAVI>[Eclage Guard Leo]<INFO>eclage,112,40,0,101,0</INFO></NAVI>",
+				[4] = "<NAVI>[Laphine in Conversation]<INFO>eclage,274,294,0,101,0</INFO></NAVI>",
+				[5] = "<NAVI>[Eclage Resident]<INFO>eclage,275,294,0,101,0</INFO></NAVI>",
+				[6] = "<NAVI>[Resting Laphine]<INFO>ecl_in03,244,57,0,101,0</INFO></NAVI>",
+				[7] = "<NAVI>[Laphine on Duty]<INFO>ecl_in03,245,54,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "» Quest Requirements",
+				[10] = "^663399§Level 120^000000",
+				[11] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[12] = "",
+				[13] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6063] = {
+		Title = "Q Kardui's Big Brother (120)",
+		Page = {
+			[1] = {
+				[1] = "My older brother is in Bifrost Tower. I'd like you to deliver a letter to him. It's a very personal matter, so I'm asking you as a friend. Will you do it?",
+				[2] = "<NAVI>[Mayor Jun Kardui]<INFO>ecl_in03,41,90,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q A Rumor About the King (120)<INFO>6062</INFO></TIPBOX>",
+				[8] = "",
+				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6064] = {
+		Title = "Q The Missing Orb (120)",
+		Page = {
+			[1] = {
+				[1] = "It wouldn't look good for either me or Kardui to get directly involved. I'm counting on you. If you learn anything, come to where Kardui is.",
+				[2] = "<NAVI>[Hisie]<INFO>ecl_tdun04,32,35,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q A Rumor About the King (120)<INFO>6062</INFO></TIPBOX>",
+				[8] = "<TIPBOX>Q Kardui's Big Brother (120)<INFO>6063</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[11] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6065] = {
+		Title = "Q Light & Darkness (120)",
+		Page = {
+			[1] = {
+				[1] = "Please, I beg you. Make Mr. Clever stop talking. I've been listening to him for a year, and I'm about to break out in hives.",
+				[2] = "<NAVI>[Prison Guard]<INFO>ecl_in02,133,115,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX> In Progress",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6066] = {
+		Title = "Q The Case of the Mysterious Burglar (120)",
+		Page = {
+			[1] = {
+				[1] = "What's that strange sound? I think I should go in and check it out.",
+				[2] = "<NAVI>[Location of the Suspicious Sound]<INFO>eclage,154,52,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6067] = {
+		Title = "Q Laphine Pilly (120)",
+		Page = {
+			[1] = {
+				[1] = "Look at this beautiful field. Every little blade of grass and every branch is alive with beauty...",
+				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6068] = {
+		Title = "Q Pranksters of Eclage (120)",
+		Page = {
+			[1] = {
+				[1] = "Several things have gone missing. This seems a little too strange to be just the pranksters' doing, doesn't it?",
+				[2] = "<NAVI>[Eirinn]<INFO>ecl_in02,160,37,0,101,0</INFO></NAVI>",
+				[3] = "<NAVI>[Bourbon]<INFO>ecl_in03,175,69,0,101,0</INFO></NAVI>",
+				[4] = "<NAVI>[Cecilia]<INFO>ecl_in01,26,88,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "» Quest Requirements",
+				[7] = "^663399§Level 120^000000",
+				[8] = "",
+				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6069] = {
+		Title = "Q Wish to Be Big and Beautiful (120)",
+		Page = {
+			[1] = {
+				[1] = "My brother and I only kept in touch by letter. When the letters stopped, I rushed here to see him, only to find out he'd been taken to prison. Could you deliver my letter to him?",
+				[2] = "<NAVI>[Wuhari]<INFO>eclage,282,255,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6070] = {
+		Title = "Q Getting Back Professor Worm's Memory (120)",
+		Page = {
+			[1] = {
+				[1] = "You have something you want to ask, don't you? My memory may have gotten worse, but my intuition has become incredibly sharp! If you want the answer you're looking for, help me recover my memories!",
+				[2] = "<NAVI>[Professor Worm]<INFO>ecl_tdun04,26,39,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6071] = {
+		Title = "Q Yai of the Wild (120)",
+		Page = {
+			[1] = {
+				[1] = "The monster materials you brought me last time became popular among my friends. Would you mind getting a few more?",
+				[2] = "<NAVI>[Eclage Guard]<INFO>ecl_in01,82,70,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6072] = {
+		Title = "Q Deliveryman That Runs Through Space (120)",
+		Page = {
+			[1] = {
+				[1] = "Um, sorry to ask, but could you go to Splendide again today to pick up the mail?",
+				[2] = "<NAVI>[Eclage Messenger Roy]<INFO>ecl_fild01,205,86,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6073] = {
+		Title = "Q Troublemakers in the Land of Blooming Flowers (120)",
+		Page = {
+			[1] = {
+				[1] = "We've received many complaints that the Menblatts and Petals in the Land of Blooming Flowers are harassing travelers for no reason. Would you help me deal with them?",
+				[2] = "<NAVI>[Eclage Guard Leo]<INFO>eclage,112,40,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6074] = {
+		Title = "Q Laphines That Love the Land (120)",
+		Page = {
+			[1] = {
+				[1] = "Please let the Laphines know it's time to start work today!",
+				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6075] = {
+		Title = "Q Lost Adventurers (120)",
+		Page = {
+			[1] = {
+				[1] = "It's not really my responsibility, but I'd hate to see adventurers from another world get hurt. I think even the land itself would be saddened. Could you help me check that everyone is safe?",
+				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6076] = {
+		Title = "Q Food Supply (120)",
+		Page = {
+			[1] = {
+				[1] = "Food... I need food... Everything's starting to look yellow...",
+				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6077] = {
+		Title = "Q Dusting Off (120)",
+		Page = {
+			[1] = {
+				[1] = "They're hard to see and extremely annoying. Ah... It's not because I'm too lazy to deal with them myself. Hahaha...",
+				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6078] = {
+		Title = "Q Collecting Souvenirs (120)",
+		Page = {
+			[1] = {
+				[1] = "When I came to my senses, all the souvenirs you collected for me were gone! I'm sure I stored them right here...",
+				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 120^000000",
+				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6079] = {
+		Title = "Glove Socket Activation",
+		Page = {
+			[1] = {
+				[1] = "I'm Natullo, a socket specialist. Bring me an item sold by my younger brother Napara and 5 <ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM>, and I'll open one socket for you.",
+				[2] = "<NAVI>[Socket Specialist Natullo]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Socket Targets",
+				[5] = "<ITEM>[Str Glove]<INFO>2917</INFO></ITEM>",
+				[6] = "<ITEM>[Int Glove]<INFO>2918</INFO></ITEM>",
+				[7] = "<ITEM>[Agi Glove]<INFO>2919</INFO></ITEM>",
+				[8] = "<ITEM>[Vit Glove]<INFO>2920</INFO></ITEM>",
+				[9] = "<ITEM>[Dex Glove]<INFO>2921</INFO></ITEM>",
+				[10] = "<ITEM>[Luk Glove]<INFO>2922</INFO></ITEM>",
+				[11] = "",
+				[12] = "» Cost",
+				[13] = "<ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM> 5",
+				[14] = "",
+				[15] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6080] = {
+		Title = "Costume Headgear Crafting",
+		Page = {
+			[1] = {
+				[1] = "Oh, goodness. The Laphines only care about decorating Yais, so I thought I'd starve because no one was interested in pretty hats. If there's a hat you've always wanted, choose one from the list.",
+				[2] = "<NAVI>[Replication Specialist Paltu]<INFO>ecl_in01,67,39,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Common Materials",
+				[5] = "<ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM> 50",
+				[6] = "<ITEM>[Crystal Mirror]<INFO>747</INFO></ITEM> 4",
+				[7] = "<ITEM>[Fairy Magic Powder]<INFO>6395</INFO></ITEM> 1",
+				[8] = "<ITEM>[Emerald]<INFO>721</INFO></ITEM> 10",
+				[9] = "<ITEM>[Ruby]<INFO>723</INFO></ITEM> 10",
+				[10] = "<ITEM>[Topaz]<INFO>728</INFO></ITEM> 10",
+				[11] = "<ITEM>[Zircon]<INFO>729</INFO></ITEM> 10",
+				[12] = "",
+				[13] = "» Craftable List",
+				[14] = "<ITEM>[Frog Hat]<INFO>5447</INFO></ITEM>",
+				[15] = "<ITEM>[Romantic Flower]<INFO>2269</INFO></ITEM>",
+				[16] = "<ITEM>[Magestic Goat]<INFO>2256</INFO></ITEM>",
+				[17] = "<ITEM>[Blush]<INFO>5040</INFO></ITEM>",
+				[18] = "<ITEM>[Valkyrie Helm]<INFO>5171</INFO></ITEM>",
+				[19] = "<ITEM>[Deviruchi Hat]<INFO>5038</INFO></ITEM>",
+				[20] = "<ITEM>[Assassin Mask]<INFO>5096</INFO></ITEM>",
+				[21] = "<ITEM>[Elven Ears]<INFO>2286</INFO></ITEM>",
+				[22] = "<ITEM>[Hahoe Mask]<INFO>5176</INFO></ITEM>",
+				[23] = "<ITEM>[Boy's Cap]<INFO>5016</INFO></ITEM>",
+				[24] = "",
+				[25] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
+				[26] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6082] = {
+		Title = "Episode 14.3 Decisive Battle#Decisive Battle#14.3#",
+		Page = {
+			[1] = {
+				[1] = "Episode 14.3",
+				[2] = "Decisive Battle",
+				[3] = "",
+				[4] = ">Decisive Battle Main Quests",
+				[5] = "<TIPBOX>Q Burning Land (140)<INFO>6083</INFO></TIPBOX>",
+				[6] = "",
+				[7] = ">Decisive Battle General Quests",
+				[8] = "<TIPBOX>Q Doom Prayers (150)<INFO>6093</INFO></TIPBOX>",
+				[9] = "",
+				[10] = ">Decisive Battle Repeatable Quests",
+				[11] = "<TIPBOX>Q Blocking the Threat (140)<INFO>6087</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q Recovering Magic (140)<INFO>6088</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Rampaging Box (140)<INFO>6089</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Demon God Subjugation (160)<INFO>6084</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Magic of the Wandering Orb (160)<INFO>6085</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Frost Spider and Flame Wolf (160)<INFO>6086</INFO></TIPBOX>",
+				[17] = "",
+				[18] = ">Decisive Battle Other",
+				[19] = "<TIPBOX>MD Morse's Cave<INFO>6090</INFO></TIPBOX>",
+				[20] = "<TIPBOX>MD Temple of the Demon God<INFO>6091</INFO></TIPBOX>",
+				[21] = "<TIPBOX>MD Bios Island<INFO>6092</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Hero's Ring Enchantment<INFO>6094</INFO></TIPBOX>",
+				[23] = "",
+				[24] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
+				[25] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6090] = {
+		Title = "MD Morse's Cave#Decisive Battle#14.3#",
+		Page = {
+			[1] = {
+				[1] = "According to my information, Morroc is hiding and attempting to recover his strength. You seem to be tracking Morroc's movements, so how about becoming a hero who brings peace to the world?",
+				[2] = "<NAVI>[Senior Tracker]<INFO>moro_cav,61,69,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "> Quest Requirements",
+				[5] = "^663399§«T:Base Lv» 160^000000",
+				[6] = "<TIPBOX>Q Translator (70)<INFO>6018</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>>View Decisive Battle Quests<INFO>6082</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6092] = {
+		Title = "MD Bios Island#Decisive Battle#14.3#",
+		Page = {
+			[1] = {
+				[1] = "This place... It's the place I saw in that dream. The very place where Demon God Morroc was resurrected! If the dream I had was right, there's no doubt that Demon God Morroc's forces are inside that yellow seed!",
+				[2] = "<NAVI>[Wandering Old Man]<INFO>moro_cav,45,60,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "> Quest Requirements",
+				[5] = "^663399§«T:Base Lv» 160^000000",
+				[6] = "",
+				[7] = "<TIPBOX>>View Decisive Battle Quests<INFO>6082</INFO></TIPBOX>",
+				[8] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6095] = {
+		Title = "Airship Crash Site#Airship#Crash Site#Memorial#Side Story#Hero's Trail#",
+		Page = {
+			[1] = {
+				[1] = "Hero's Trail Side Story! Airship Crash Site",
+				[2] = "A Dimensional Gap leading to the Mjolnir Mountains, where the airship crashed, was discovered by a Laphine. Explore the hollow found at the crash site.",
+				[3] = "<NAVI>[Dr. Dry Circle Strong]<INFO>dali02,137,86,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "» Quest Requirements",
+				[6] = "^663399§ Level 200^000000",
+				[7] = "",
+				[8] = "<TIPBOX>»View Airship Crash Site Rewards<INFO>6096</INFO></TIPBOX>",
+				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[6096] = {
+		Title = "Airship Crash Site Rewards#Airship#Crash Site#Memorial#Side Story#Hero's Trail#Rewards#",
+		Page = {
+			[1] = {
+				[1] = "<ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM>, obtainable from Airship Crash Site, can be exchanged for various rewards.",
+				[2] = "» Elixirs & Storage Devices",
+				[3] = "<ITEM>[Purified Growth Potion]<INFO>100460</INFO></ITEM>",
+				[4] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x5",
+				[5] = "",
+				[6] = "<ITEM>[Purple Special Storage Device]<INFO>100475</INFO></ITEM>",
+				[7] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[8] = "§ <ITEM>[Purified Growth Potion]<INFO>100460</INFO></ITEM> x10",
+				[9] = "",
+				[10] = "» Unknown Boots & Enhancement Items",
+				[11] = "<ITEM>[Unknown Power Boots]<INFO>470071</INFO></ITEM>",
+				[12] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[13] = "",
+				[14] = "<ITEM>[Unknown Dexterity Boots]<INFO>470072</INFO></ITEM>",
+				[15] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[16] = "",
+				[17] = "<ITEM>[Unknown Vitality Boots]<INFO>470073</INFO></ITEM>",
+				[18] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[19] = "",
+				[20] = "<ITEM>[Unknown Magic Boots]<INFO>470074</INFO></ITEM>",
+				[21] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[22] = "",
+				[23] = "<ITEM>[Unknown Agility Boots]<INFO>470076</INFO></ITEM>",
+				[24] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[25] = "",
+				[26] = "<ITEM>[Unknown Luck Boots]<INFO>470077</INFO></ITEM>",
+				[27] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
+				[28] = "",
+				[29] = "<ITEM>[Magic-Charged Orb]<INFO>100476</INFO></ITEM>",
+				[30] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x5",
+				[31] = "§ 30,000 Zeny",
+				[32] = "",
+				[33] = "» Card Albums",
+				[34] = "<ITEM>[Contaminated Card Album]<INFO>100462</INFO></ITEM>",
+				[35] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x50",
+				[36] = "",
+				[37] = "<TIPBOX>»View Airship Crash Site<INFO>6095</INFO></TIPBOX>",
+				[38] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[7055] = {
 		Title = "Episode 17.1 Appearance, Illusion#Quest Episode",
 		Page = {
@@ -2400,6 +4961,389 @@ tbl_string = {
 				[9] = "",
 				[10] = "<TIPBOX>Ø Back to previous page<INFO>7055</INFO></TIPBOX>",
 				[11] = "<TIPBOX>Ø View tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7068] = {
+		Title = "Episode 17.2 Legacy of the Wise One",
+		Page = {
+			[1] = {
+				[1] = "The adventurer and their companions enter the mansion to reclaim it from the Illusion forces holding out inside Great Sage Varmundt's estate.",
+				[2] = "Expecting fierce resistance, the group braces themselves and enters, only to be greeted by some unexpected faces.",
+				[3] = "",
+				[4] = "Welcome, guests, to the Sage's Mansion.",
+				[5] = "",
+				[6] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX> completed",
+				[7] = "^663399§Level 130 or higher^000000",
+				[8] = "",
+				[9] = "»Starting Quest",
+				[10] = "<TIPBOX>Q Secret Entrance of the Mansion<INFO>7069</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "»Main Quests",
+				[13] = "<TIPBOX>Q Straggler in the Sewage<INFO>7070</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Mansion Guest<INFO>7071</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q What We Want to Know<INFO>7072</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Pest Extermination Operation<INFO>7073</INFO></TIPBOX>",
+				[17] = "",
+				[18] = "»Side Quests",
+				[19] = "<TIPBOX>Q Attend the Coronation<INFO>7074</INFO></TIPBOX>",
+				[20] = "<TIPBOX>Q Water Garden<INFO>7075</INFO></TIPBOX>",
+				[21] = "<TIPBOX>Q Quiet in the Library<INFO>7076</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Q Safe Warehouse<INFO>7077</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q The Bathhouse, Strange Creatures and Me<INFO>7078</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Breeding Grounds Forgotten by Time<INFO>7079</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q Hidden Flower Garden<INFO>7080</INFO></TIPBOX>",
+				[26] = "",
+				[27] = "»Daily Quests",
+				[28] = "<TIPBOX>Q Sewage Treatment Plant, Power Plant No. 1<INFO>7081</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q Potato Chips Scattered by Illusion<INFO>7082</INFO></TIPBOX>",
+				[30] = "",
+				[31] = "<TIPBOX>»Ep17.2 Automatic Series<INFO>4111</INFO></TIPBOX>",
+				[32] = "",
+				[33] = "<TIPBOX>»Episode 17<INFO>4106</INFO></TIPBOX>",
+				[34] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7069] = {
+		Title = "Q Secret Entrance of the Mansion (130)",
+		Page = {
+			[1] = {
+				[1] = "The Sage's Mansion is finally open. But there is something odd about the entrance...",
+				[2] = "Pass through the sewage treatment plant leading into the mansion and check whether anyone has fallen behind.",
+				[3] = "",
+				[4] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 130 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Rookie]<INFO>sp_cor,255,285,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7070] = {
+		Title = "Q Straggler in the Sewage (130)",
+		Page = {
+			[1] = {
+				[1] = "While quickly pushing through the sewage treatment plant with your guard up, you hear a desperate voice from somewhere nearby.",
+				[2] = "You approach cautiously and find a familiar face... on the verge of death?!",
+				[3] = "",
+				[4] = "<TIPBOX>»Secret Entrance of the Mansion<INFO>7069</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 130 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[???????????????]<INFO>ba_pw02,93,93,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7071] = {
+		Title = "Q Mansion Guest (130)",
+		Page = {
+			[1] = {
+				[1] = "The automatic dolls that guarded Varmundt's enormous mansion strangely welcome the adventurers they have never met and offer their cooperation.",
+				[2] = "Alpha registers the guests according to procedure, but says a problem has occurred and asks the adventurer for help.",
+				[3] = "",
+				[4] = "- A daily quest becomes available after completing this quest.",
+				[5] = "No Signal (130)",
+				[6] = "",
+				[7] = "<TIPBOX>»Straggler in the Sewage<INFO>7070</INFO></TIPBOX> completed",
+				[8] = "^663399§Level 130 or higher^000000",
+				[9] = "",
+				[10] = "<NAVI>[Mansion Manager α]<INFO>ba_maison,74,150,0,101,0</INFO></NAVI>",
+				[11] = "",
+				[12] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[13] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7072] = {
+		Title = "Q What We Want to Know (130)",
+		Page = {
+			[1] = {
+				[1] = "After reexamining the old mercenary rebellion using government records, Tess finds discrepancies when comparing them with the testimony of Rebellion elders and is left puzzled.",
+				[2] = "He decides to reinvestigate by questioning witnesses who still remember exactly how the mansion looked when it served as a base during the mercenary rebellion.",
+				[3] = "",
+				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 130 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Philopontes]<INFO>ba_in01,206,106,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7073] = {
+		Title = "Q Pest Extermination Operation (130)",
+		Page = {
+			[1] = {
+				[1] = "After securing a promise of corporate responsibility, the adventurer tours the mansion and, at the manager's request, agrees to collect the cores of broken automatic dolls.",
+				[2] = "Then, an unexpected person suddenly appears before them...!",
+				[3] = "With a radar for tracking Illusion in hand, the adventurers pursue them to the bitter end!",
+				[4] = "",
+				[5] = "- Two daily quests become available after completing this quest.",
+				[6] = "Hey! Sweetie (130)",
+				[7] = "Core Collection (130)",
+				[8] = "",
+				[9] = "<TIPBOX>»What We Want to Know<INFO>7072</INFO></TIPBOX> completed",
+				[10] = "^663399§Level 130 or higher^000000",
+				[11] = "",
+				[12] = "<NAVI>[Rookie]<INFO>ba_maison,116,67,0,101,0</INFO></NAVI>",
+				[13] = "",
+				[14] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[15] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7074] = {
+		Title = "Q Attend the Coronation (130)",
+		Page = {
+			[1] = {
+				[1] = "The long journey began with the coronation of the Rune-Midgarts Kingdom and the stolen Terra Gloria.",
+				[2] = "Now that everything is beginning to return to its rightful place, let us witness the birth of a new king.",
+				[3] = "",
+				[4] = "<TIPBOX>»Pest Extermination Operation<INFO>7073</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 130 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Crux]<INFO>ba_maison,33,220,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7075] = {
+		Title = "Q Water Garden (130)",
+		Page = {
+			[1] = {
+				[1] = "The scientific criminal Elyumina fell in love at first sight with the mansion's automatic dolls. Unfortunately, the feeling was not mutual.",
+				[2] = "How about finding medicine for Elyumina, who has fallen ill from her unrequited love? Like it or not, you are all in the same boat now.",
+				[3] = "",
+				[4] = "- Four daily quests become available after completing this quest.",
+				[5] = "Whereabouts of the Gardener (130)",
+				[6] = "Hunt Silva Papilia (130)",
+				[7] = "Hunt Gran Papilia (180)",
+				[8] = "MD Water Garden (130, 180)",
+				[9] = "",
+				[10] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[11] = "^663399§Level 130 or higher^000000",
+				[12] = "",
+				[13] = "<NAVI>[Rensiz]<INFO>ba_pw02,46,267,0,101,0</INFO></NAVI>",
+				[14] = "",
+				[15] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7076] = {
+		Title = "Q Quiet in the Library (130)",
+		Page = {
+			[1] = {
+				[1] = "Tamarin and the others head to the library to investigate the legacy left by the Sage. The mansion may be exceptionally well preserved, but this is too much... and there is even a mysterious visitor?",
+				[2] = "",
+				[3] = "- Three daily quests become available after completing this quest.",
+				[4] = "Ultimate Scrap Collection (130)",
+				[5] = "Ultimate Bookworm (130)",
+				[6] = "Ultimate Book Organization (130)",
+				[7] = "",
+				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[9] = "^663399§Level 130 or higher^000000",
+				[10] = "",
+				[11] = "<NAVI>[Tamarin]<INFO>ba_maison,70,145,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7077] = {
+		Title = "Q Safe Warehouse (160)",
+		Page = {
+			[1] = {
+				[1] = "The Great Sage's estate has several enormous warehouses befitting its size. While looking around one of them, the adventurer unexpectedly ends up running errands for an extreme-minded automatic doll.",
+				[2] = "",
+				[3] = "- Two daily quests become available after completing this quest.",
+				[4] = "Organize the Ground-Floor Warehouse (160)",
+				[5] = "Organize the Basement Warehouse (170)",
+				[6] = "",
+				[7] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[8] = "^663399§Level 160 or higher^000000",
+				[9] = "",
+				[10] = "<NAVI>[Jjak]<INFO>ba_2whs01,150,51,0,101,0</INFO></NAVI>",
+				[11] = "",
+				[12] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[13] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7078] = {
+		Title = "Q The Bathhouse, Strange Creatures and Me (130)",
+		Page = {
+			[1] = {
+				[1] = "After passing through the sewage treatment plant, you arrive at the bathhouse to wash off the grime. However, entry is blocked because strange creatures have appeared inside.",
+				[2] = "An old mansion just would not be complete without at least one ghost.",
+				[3] = "",
+				[4] = "- Two daily quests become available after completing this quest.",
+				[5] = "Between the Hot and Cold Baths (130)",
+				[6] = "Bathhouse Cleaning in Progress (130)",
+				[7] = "",
+				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[9] = "^663399§Level 130 or higher^000000",
+				[10] = "",
+				[11] = "<NAVI>[Gentleman]<INFO>ba_in01,384,38,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7079] = {
+		Title = "Q Breeding Grounds Forgotten by Time (130)",
+		Page = {
+			[1] = {
+				[1] = "A magnificent and beautiful breeding ground stands in one corner of the grand estate. It is home to cats and Pitayas.",
+				[2] = "How about taking a tour of the breeding ground and trying the harvest experience under the guidance of the automatic dolls?",
+				[3] = "",
+				[4] = "- Two daily quests become available after completing this quest.",
+				[5] = "Harvest Pitaya Tails (130)",
+				[6] = "Play with the Pitayas (150)",
+				[7] = "",
+				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[9] = "^663399§Level 130 or higher^000000",
+				[10] = "",
+				[11] = "<NAVI>[Ruinan]<INFO>ba_maison,311,206,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7080] = {
+		Title = "Q Hidden Flower Garden (130)",
+		Page = {
+			[1] = {
+				[1] = "The automatic dolls finished their assignments but had no one to inspect them, so they have been waiting endlessly. They want to appoint the adventurer, whose magic reading resembles Varmundt's, as a temporary administrator to evaluate their work.",
+				[2] = "But it seems each administrator doll has a different idea in mind...?",
+				[3] = "",
+				[4] = "- Two daily quests become available after completing this quest.",
+				[5] = "Security Area 1 (130)",
+				[6] = "Security Area 2 (180)",
+				[7] = "",
+				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[9] = "^663399§Level 130 or higher^000000",
+				[10] = "",
+				[11] = "<NAVI>[Garden Access Manager]<INFO>ba_maison,120,321,0,101,0</INFO></NAVI>",
+				[12] = "",
+				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7081] = {
+		Title = "Q Sewage Treatment Plant, Power Plant No. 1 (130)",
+		Page = {
+			[1] = {
+				[1] = "Cleaning robots are so cute... The small and adorable Cleaning Robot Ω is sad because terrifying monsters are keeping it from cleaning.",
+				[2] = "Defeat the monsters in the sewage treatment plant and Power Plant No. 1 for the little cleaning robot.",
+				[3] = "",
+				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 130 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Cleaning Robot Ω]<INFO>ba_in01,30,329,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7082] = {
+		Title = "Q Potato Chips Scattered by Illusion (180)",
+		Page = {
+			[1] = {
+				[1] = "Illusion scattered signal-jamming chips throughout Power Plant No. 2 to interfere with the automatic dolls' communications.",
+				[2] = "They are deadly to automatic dolls, but to a living adventurer they look like delicious, nutritious snacks. Let me try one.",
+				[3] = "",
+				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
+				[5] = "^663399§Level 180 or higher^000000",
+				[6] = "",
+				[7] = "<NAVI>[Eorpa]<INFO>ba_maison,79,278,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
+				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[7101] = {
+		Title = "MD At the King's Heel (130)#Charleston#Upgrade#Supplement#Pile Bunker",
+		Page = {
+			[1] = {
+				[1] = "Dr. Magnatum rushed to the ancient city of Verus upon hearing that a dimensional rift had been discovered, but was disappointed by the cards unearthed there. He asks you to enter the dimensional rift and bring back some useful cards.",
+				[2] = "",
+				[3] = "§ Dungeon Details",
+				[4] = "> Available daily (resets at 04:00 the following day)",
+				[5] = "> Time limit: 60 minutes",
+				[6] = "> Base Lv. 130 or higher",
+				[7] = "",
+				[8] = "<NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>"
+			},
+			[2] = {
+				[1] = "§ Dungeon Loot",
+				[2] = "<ITEM>[Golden Card]<INFO>25627</INFO></ITEM>",
+				[3] = "<ITEM>[Charleston Component]<INFO>6752</INFO></ITEM>",
+				[4] = "",
+				[5] = "§ <NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>",
+				[6] = "> Exchange <ITEM>[Golden Cards]<INFO>25627</INFO></ITEM> for <ITEM>[Old Fuel Tanks]<INFO>6962</INFO></ITEM>",
+				[7] = "> Exchange Old Fuel Tanks for equipment with <NAVI>[PLUTO_09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>, or use them to enhance equipment with <NAVI>[MARS_01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+				[8] = "",
+				[9] = "§ <NAVI>[Sue Winterguard]<INFO>verus04,75,114,0,101,0</INFO></NAVI>",
+				[10] = "> Bring <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> and equipment without slots to add a slot",
+				[11] = "> <ITEM>[STR Supplement [1]]<INFO>15343</INFO></ITEM>",
+				[12] = "<ITEM>[Charleston Components]<INFO>6752</INFO></ITEM>",
+				[13] = "<ITEM>[+9 STR Supplement (0)]<INFO>15110</INFO></ITEM> required",
+				[14] = "> <ITEM>[Upgrade Part - Plate [1]]<INFO>15344</INFO></ITEM>",
+				[15] = "<ITEM>[Charleston Components]<INFO>6752</INFO></ITEM>",
+				[16] = "<ITEM>[+9 Upgrade Part - Plate (0)]<INFO>15111</INFO></ITEM> required",
+				[17] = "> STR Supplement (0) and Upgrade Part - Plate (0) can be purchased from <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
+				[18] = "",
+				[19] = "§ <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
+				[20] = "> Exchange <ITEM>[Pile Bunkers]<INFO>1549</INFO></ITEM>, <ITEM>[Dented Iron Plates]<INFO>6751</INFO></ITEM>, and <ITEM>[Broken Engines]<INFO>6750</INFO></ITEM> obtained in the dungeon for an upgraded Pile Bunker",
+				[21] = "> Available equipment (choose one)",
+				[22] = "<ITEM>[Pile Bunker S]<INFO>16030</INFO></ITEM>",
+				[23] = "<ITEM>[Pile Bunker P]<INFO>16031</INFO></ITEM>",
+				[24] = "<ITEM>[Pile Bunker T]<INFO>16032</INFO></ITEM>",
+				[25] = "",
+				[26] = "§ <NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
+				[27] = "> Exchange <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> for equipment or upgrade components",
+				[28] = "> Available equipment",
+				[29] = "<ITEM>[Upgrade Part - Engine]<INFO>20733</INFO></ITEM>",
+				[30] = "<ITEM>[Upgrade Part - Booster]<INFO>22044</INFO></ITEM>",
+				[31] = "<ITEM>[Upgrade Part - Gun Barrel]<INFO>2996</INFO></ITEM>",
+				[32] = "<ITEM>[VIT Supplement]<INFO>20732</INFO></ITEM>",
+				[33] = "<ITEM>[AGI Supplement]<INFO>22043</INFO></ITEM>",
+				[34] = "<ITEM>[DEX Supplement]<INFO>2995</INFO></ITEM>",
+				[35] = "<ITEM>[Charleston Upgrade Component (Physical)]<INFO>23706</INFO></ITEM>",
+				[36] = "<ITEM>[Charleston Upgrade]<INFO>23707</INFO></ITEM>",
+				[37] = "<ITEM>[Component (Ranged)]<INFO>23707</INFO></ITEM>",
+				[38] = "",
+				[39] = "§ <NAVI>[Ingrata D]<INFO>verus04,68,115,0,101,0</INFO></NAVI>",
+				[40] = "> Use <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> to enhance equipment",
+				[41] = "> Eligible equipment",
+				[42] = "<ITEM>[Upgrade Part - Engine]<INFO>20733</INFO></ITEM>",
+				[43] = "<ITEM>[Upgrade Part - Booster]<INFO>22044</INFO></ITEM>",
+				[44] = "<ITEM>[Upgrade Part - Gun Barrel]<INFO>2996</INFO></ITEM>",
+				[45] = "<ITEM>[VIT Supplement]<INFO>20732</INFO></ITEM>",
+				[46] = "<ITEM>[AGI Supplement]<INFO>22043</INFO></ITEM>",
+				[47] = "<ITEM>[DEX Supplement]<INFO>2995</INFO></ITEM>",
+				[48] = "<ITEM>[STR Supplement (0)]<INFO>15110</INFO></ITEM>",
+				[49] = "<ITEM>[STR Supplement [1]]<INFO>15343</INFO></ITEM>",
+				[50] = "<ITEM>[Upgrade Part - Plate (0)]<INFO>15111</INFO></ITEM>",
+				[51] = "<ITEM>[Upgrade Part - Plate [1]]<INFO>15344</INFO></ITEM>",
+				[52] = "",
+				[53] = "<TIPBOX>>Previous Page<INFO>7084</INFO></TIPBOX>",
+				[54] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -2695,6 +5639,595 @@ tbl_string = {
 			}
 		}
 	},
+	[8118] = {
+		Title = "Episode 16.1 Banquet for Heroes",
+		Page = {
+			[1] = {
+				[1] = "The Seven Royal Families wish to entrust an important task to the hero who returned from the expedition to the New World.",
+				[2] = "",
+				[3] = "»Main Quests",
+				[4] = "<TIPBOX>Q Banquet for Heroes (100)<INFO>8119</INFO></TIPBOX>",
+				[5] = "<TIPBOX>Q Blessing Ritual (100)<INFO>8120</INFO></TIPBOX>",
+				[6] = "<TIPBOX>Q Clue to the Truth (100)<INFO>8121</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "»General Quests",
+				[9] = "<TIPBOX>Q House Walter (100)<INFO>8122</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q House Wigner (100)<INFO>8123</INFO></TIPBOX>",
+				[11] = "<TIPBOX>Q House Roegenburg (100)<INFO>8124</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q House Georg (100)<INFO>8125</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Why Am I Preparing the Banquet? (100)<INFO>8130</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Prontera Dungeon (100)<INFO>8134</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Prontera Underground Prison (100)<INFO>8135</INFO></TIPBOX>",
+				[16] = "",
+				[17] = "»Repeatable Quests",
+				[18] = "<TIPBOX>Q An Unreachable Past (100)<INFO>8126</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Please Deliver My Feelings (100)<INFO>8127</INFO></TIPBOX>",
+				[20] = "<TIPBOX>Q Jewels and Fabric (100)<INFO>8128</INFO></TIPBOX>",
+				[21] = "<TIPBOX>Q Martial Training (100)<INFO>8129</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Q Unexpected Sauce (100)<INFO>8131</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Whole-Roasted Griffon (100)<INFO>8132</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Washing Fifteen Plates (100)<INFO>8133</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q For a Precious Companion (100)<INFO>8136</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q No Eye for Beauty (100)<INFO>8137</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q A Clean Life (100)<INFO>8138</INFO></TIPBOX>",
+				[28] = "<TIPBOX>Q It's Dark, Human (100)<INFO>8139</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q A Fresh Prison Life (100)<INFO>8140</INFO></TIPBOX>",
+				[30] = "<TIPBOX>Q Suppressing the Darkness (100)<INFO>8141</INFO></TIPBOX>",
+				[31] = "<TIPBOX>Q Small but Annoying (100)<INFO>8142</INFO></TIPBOX>",
+				[32] = "",
+				[33] = "<TIPBOX>»Ep16.1 Honor Token Rewards<INFO>4108</INFO></TIPBOX>",
+				[34] = "<TIPBOX>»Ep16.1 Noblesse Series<INFO>4112</INFO></TIPBOX>",
+				[35] = "",
+				[36] = "<TIPBOX>»Episode 16<INFO>4105</INFO></TIPBOX>",
+				[37] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8119] = {
+		Title = "Q Banquet for Heroes (100)",
+		Page = {
+			[1] = {
+				[1] = "Royal messengers in Prontera, Geffen, and other regions are looking for the hero who returned from the New World expedition.",
+				[2] = "<TIPBOX>»New World Entry Quests<INFO>6015</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "Speak with one of the royal messengers below.",
+				[6] = "Prontera <NAVI>[Royal Messenger]<INFO>prontera,121,72,0,101,0</INFO></NAVI>",
+				[7] = "Geffen <NAVI>[Royal Messenger]<INFO>geffen,123,68,0,101,0</INFO></NAVI>",
+				[8] = "Payon <NAVI>[Royal Messenger]<INFO>payon,168,65,0,101,0</INFO></NAVI>",
+				[9] = "Morroc <NAVI>[Royal Messenger]<INFO>morocc,152,97,0,101,0</INFO></NAVI>",
+				[10] = "Alberta <NAVI>[Royal Messenger]<INFO>alberta,119,59,0,101,0</INFO></NAVI>",
+				[11] = "Aldebaran <NAVI>[Royal Messenger]<INFO>aldebaran,159,113,0,101,0</INFO></NAVI>",
+				[12] = "Juno <NAVI>[Royal Messenger]<INFO>yuno,162,132,0,101,0</INFO></NAVI>",
+				[13] = "Lighthalzen <NAVI>[Royal Messenger]<INFO>lighthalzen,150,100,0,101,0</INFO></NAVI>",
+				[14] = "Rachel <NAVI>[Royal Messenger]<INFO>rachel,119,131,0,101,0</INFO></NAVI>",
+				[15] = "Veins <NAVI>[Royal Messenger]<INFO>veins,200,108,0,101,0</INFO></NAVI>",
+				[16] = "",
+				[17] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[18] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8120] = {
+		Title = "Q Blessing Ritual (100)",
+		Page = {
+			[1] = {
+				[1] = "Bell, an attendant at Prontera Palace, has invited the adventurer to attend the banquet.",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8121] = {
+		Title = "Q Clue to the Truth (100)",
+		Page = {
+			[1] = {
+				[1] = "In a room of Prontera Palace, attendant Bell has summoned Nillem. What will you uncover about the royal family's past while investigating with him?",
+				[2] = "<TIPBOX>»Blessing Ritual<INFO>8120</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8122] = {
+		Title = "Q House Walter (100)",
+		Page = {
+			[1] = {
+				[1] = "You visited House Walter in Prontera Palace and heard Walter Eisenach's concerns.",
+				[2] = "<TIPBOX>»Blessing Ritual<INFO>8120</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Ian Walter]<INFO>prt_cas_q,20,184,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8123] = {
+		Title = "Q House Wigner (100)",
+		Page = {
+			[1] = {
+				[1] = "You visited House Wigner in Prontera Palace and were introduced to the three Wigner siblings.",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Le Vieux Wigner]<INFO>prt_cas_q,82,20,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8124] = {
+		Title = "Q House Roegenburg (100)",
+		Page = {
+			[1] = {
+				[1] = "You visited House Roegenburg in Prontera Palace and looked into the rumors surrounding the Roegenburg family.",
+				[2] = "<TIPBOX>»House Wigner<INFO>8123</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Maximilian Roegenburg]<INFO>prt_cas_q,90,186,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8125] = {
+		Title = "Q House Georg (100)",
+		Page = {
+			[1] = {
+				[1] = "You visited House Georg in Prontera Palace, met the queen, and learned about several rumors.",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Queen]<INFO>prt_cas_q,93,129,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8126] = {
+		Title = "Q An Unreachable Past (100)",
+		Page = {
+			[1] = {
+				[1] = "Friedrich S. Heine of Prontera Palace wants to cling to even the faintest hope each day.",
+				[2] = "<TIPBOX>»Clue to the Truth<INFO>8121</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Friedrich S. Heine]<INFO>prt_cas_q,21,83,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8127] = {
+		Title = "Q Please Deliver My Feelings (100)",
+		Page = {
+			[1] = {
+				[1] = "Jurgen Wigner of House Wigner in Prontera Palace seems to have found true love.",
+				[2] = "<TIPBOX>»House Wigner<INFO>8123</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Jurgen Wigner]<INFO>prt_cas_q,95,9,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8128] = {
+		Title = "Q Jewels and Fabric (100)",
+		Page = {
+			[1] = {
+				[1] = "The young lady of House Roegenburg wants a beautiful dress and rare accessories to match it.",
+				[2] = "<TIPBOX>»House Roegenburg<INFO>8124</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Agnes Roegenburg]<INFO>prt_cas_q,96,184,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8129] = {
+		Title = "Q Martial Training (100)",
+		Page = {
+			[1] = {
+				[1] = "The butler of House Richard believes you are capable of easily completing the family's martial training.",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[House Richard Butler]<INFO>prt_cas_q,80,80,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8130] = {
+		Title = "Q Why Am I Preparing the Banquet? (100)",
+		Page = {
+			[1] = {
+				[1] = "The royal head chef in the Prontera Palace kitchen is urging you to hurry and start preparing the banquet dishes!",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Royal Cook]<INFO>prt_cas,213,177,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8131] = {
+		Title = "Q Unexpected Sauce (100)",
+		Page = {
+			[1] = {
+				[1] = "For the perfect banquet, help the sauce master in the Prontera Palace kitchen make the perfect sauce.",
+				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Sauce Master]<INFO>prt_cas,319,211,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8132] = {
+		Title = "Q Whole-Roasted Griffon (100)",
+		Page = {
+			[1] = {
+				[1] = "In the Prontera Palace kitchen, today you roast Griffons once again. You also serve them.",
+				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Royal Head Chef]<INFO>prt_cas,309,200,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8133] = {
+		Title = "Q Washing Fifteen Plates (100)",
+		Page = {
+			[1] = {
+				[1] = "Empty plates that need washing are scattered all around the Prontera Palace dining hall. Somehow, there are even some on the floor.",
+				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Dishwasher]<INFO>prt_cas,302,205,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8134] = {
+		Title = "Q Prontera Dungeon (100)",
+		Page = {
+			[1] = {
+				[1] = "The guard captain is looking for someone to help Prontera residents who are facing various problems.",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI> will guide you to the Guard Captain with Nillem.",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8135] = {
+		Title = "Q Prontera Underground Prison (100)",
+		Page = {
+			[1] = {
+				[1] = "I'm a big fan! Would you please inspect the Prontera Underground Prison and help resolve the prisoners' difficulties?",
+				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Elond Lawrence]<INFO>prt_pri00,51,116,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8136] = {
+		Title = "Q For a Precious Companion (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 243AD265 in the Prontera Underground Prison hears a familiar voice they have longed for.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 243AD265]<INFO>prt_prison,243,259,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8137] = {
+		Title = "Q No Eye for Beauty (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 267BD184 in the Prontera Underground Prison needs more pretty eyes. Eyes.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 267BD184]<INFO>prt_prison,267,188,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8138] = {
+		Title = "Q A Clean Life (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 267BD184 wants to live a clean and hygienic life even inside a prison cell.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 267BD184]<INFO>prt_prison,260,154,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8139] = {
+		Title = "Q It's Dark, Human (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 95EB72 wants to drive away the darkness of the Prontera Underground Prison.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 95EB72]<INFO>prt_prison,101,72,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8140] = {
+		Title = "Q A Fresh Prison Life (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 117FM188 cannot stand the damp, humid interior of the Prontera Underground Prison.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 117FM188]<INFO>prt_prison,111,188,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8141] = {
+		Title = "Q Suppressing the Darkness (100)",
+		Page = {
+			[1] = {
+				[1] = "There is something essential for driving the dark darkness out of prisoner 103GD214's heart.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 103GD214]<INFO>prt_prison,98,214,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8142] = {
+		Title = "Q Small but Annoying (100)",
+		Page = {
+			[1] = {
+				[1] = "Prisoner 55HK115 seems to have something they absolutely must obtain, and intends to have you fetch it.",
+				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
+				[3] = "^663399§Level 100 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Prisoner 55HK115]<INFO>prt_prison,55,118,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[8143] = {
+		Title = "Episode 16.2 Terra Gloria#Episode Quests",
+		Page = {
+			[1] = {
+				[1] = "Following the trail of the royal treasure, the party heads to Schwarzwald. Whose cooperation will they need there?",
+				[2] = "^663399§Base Lv. 100 or higher^000000",
+				[3] = "",
+				[4] = "> Main Quests",
+				[5] = "<TIPBOX>Q Covert Movements (100)<INFO>8144</INFO></TIPBOX>",
+				[6] = "<TIPBOX>Q Between Negotiation and Deception (100)<INFO>8145</INFO></TIPBOX>",
+				[7] = "<TIPBOX>Q Combat: The Warmonger's Language (100)<INFO>8146</INFO></TIPBOX>",
+				[8] = "<TIPBOX>Q Lingering Resentment (100)<INFO>8147</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Heart Hunter Military Base (100)<INFO>8148</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Terra Gloria (100)<INFO>8149</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "> General Quests",
+				[13] = "<TIPBOX>Q Seyren's Request (100)<INFO>8150</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Yana and Ilya (100)<INFO>8151</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "> Repeatable Quests",
+				[17] = "<TIPBOX>Q Wiping Out the Remnants (100)<INFO>8152</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q The Hiding Researcher (100)<INFO>8153</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Rebellion Errands (100)<INFO>8154</INFO></TIPBOX>",
+				[20] = "<TIPBOX>Q The Broken Gun's Grudge (100)<INFO>8155</INFO></TIPBOX>",
+				[21] = "<TIPBOX>Q Heart Hunter Base Outskirts (100)<INFO>8156</INFO></TIPBOX>",
+				[22] = "<TIPBOX>Q Ericsson's Longstanding Duty (100)<INFO>8157</INFO></TIPBOX>",
+				[23] = "<TIPBOX>Q Refreshments for the Elder (100)<INFO>8158</INFO></TIPBOX>",
+				[24] = "<TIPBOX>Q Please Look After the Cat (100)<INFO>8159</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Q Skill and Materials (100)<INFO>8160</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Q Talent and Aptitude (100)<INFO>8161</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Q Dien's Fine Tea (100)<INFO>8162</INFO></TIPBOX>",
+				[28] = "<TIPBOX>Q Ridsh's Old Letters (100)<INFO>8163</INFO></TIPBOX>",
+				[29] = "<TIPBOX>Q Cotness's Shining Ring (100)<INFO>8164</INFO></TIPBOX>",
+				[30] = "",
+				[31] = "<TIPBOX>>Ep16.2 Schwartz's Honor Token Rewards<INFO>4109</INFO></TIPBOX>",
+				[32] = "<TIPBOX>>Ep16.2 Imperial Series<INFO>4113</INFO></TIPBOX>",
+				[33] = "",
+				[34] = "<TIPBOX>>View Episode 16<INFO>4105</INFO></TIPBOX>",
+				[35] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9031] = {
+		Title = "Character: Jobs",
+		Page = {
+			[1] = {
+				[1] = "Various jobs exist in the world of Ragnarok.",
+				[2] = "<TIPBOX>§First Job Change Guide<INFO>9032</INFO></TIPBOX>",
+				[3] = "<TIPBOX>§Second Job Change Guide<INFO>9000</INFO></TIPBOX>",
+				[4] = "<TIPBOX>§About Transcendent Classes<INFO>9051</INFO></TIPBOX>",
+				[5] = "<TIPBOX>§Third Job Change Guide<INFO>9052</INFO></TIPBOX>",
+				[6] = "<TIPBOX>§Fourth Job Change Guide<INFO>9136</INFO></TIPBOX>",
+				[7] = "",
+				[8] = "<TIPBOX>§Expanded Class Job Change Guide<INFO>9039</INFO></TIPBOX>",
+				[9] = "<TIPBOX>§Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
+				[10] = "<TIPBOX>§Doram Race Guide<INFO>9044</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "<TIPBOX>»Production Classes<INFO>9068</INFO></TIPBOX>",
+				[13] = "<TIPBOX>»To Character Page<INFO>1001</INFO></TIPBOX>",
+				[14] = "<TIPBOX>»Quests<INFO>4100</INFO></TIPBOX>",
+				[15] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9043] = {
+		Title = "JQ Super Novice Job Change",
+		Page = {
+			[1] = {
+				[1] = "Unlike the Super Novice that can only use First Aid and Play Dead, Super Novice is a class that can use most skills from the six first job classes. The greatest appeal of Super Novice is that it can learn most skills from the first job classes.",
+				[2] = "However, Super Novice is still a class, so once you become a Super Novice, you cannot change to another first job class.",
+				[3] = "^663399§Base Level 45 or higher^000000",
+				[4] = "^663399§Job Level 10 or higher^000000",
+				[5] = "^663399§Target: Super Novice^000000",
+				[6] = "",
+				[7] = "<NAVI>[Tzerero]<INFO>aldeba_in,223,167,0,101,0,</INFO></NAVI>",
+				[8] = "",
+				[9] = "Super Novice characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
+				[10] = "<TIPBOX>-Hyper Novice<INFO>4250</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "<TIPBOX>»Previous Page<INFO>9039</INFO></TIPBOX>",
+				[13] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9044] = {
+		Title = "JQ Doram Race Guide",
+		Page = {
+			[1] = {
+				[1] = "Doram have exceptional abilities as Summoner and generally choose the path of becoming a Summoner.",
+				[2] = "The adventure of a newly debuted Doram Summoner across Midgard begins now.",
+				[3] = "",
+				[4] = "Summoner characters with Base Level 200 and Job Level 60 or higher can change to an advanced expanded class.",
+				[5] = "<TIPBOX>-Spirit Handler<INFO>4251</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Previous Page<INFO>9039</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9047] = {
+		Title = "JQ Star Emperor Job Change",
+		Page = {
+			[1] = {
+				[1] = "Among the Taekwon Master who wield the power of the sun, moon, and stars, those who sought broader knowledge to strengthen their power learned the knowledge of the universe, the principle of all things, and came to call themselves Star Emperors.",
+				[2] = "^663399§Base Level 99 or higher^000000",
+				[3] = "^663399§Job Level 50 or higher^000000",
+				[4] = "^663399§Target: Taekwon Master^000000",
+				[5] = "",
+				[6] = "<NAVI>[Man in Star Emperor Uniform]<INFO>payon,171,171,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "Star Emperor characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
+				[9] = "<TIPBOX>-Sky Emperor<INFO>4252</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "<TIPBOX>»Previous Page<INFO>9045</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9048] = {
+		Title = "JQ Soul Reaper Job Change",
+		Page = {
+			[1] = {
+				[1] = "The great Soul Linker who gained enlightenment about soul energy became a Soul Reaper, but could no longer return to the surface. Instead, she waits for a Soul Linker who will come to the afterlife to study souls, just as she did.",
+				[2] = "^663399§Base Level 99 or higher^000000",
+				[3] = "^663399§Job Level 50 or higher^000000",
+				[4] = "^663399§Target: Soul Linker^000000",
+				[5] = "",
+				[6] = "<NAVI>[Banyak]<INFO>pay_fild08,51,82,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "Soul Reaper characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
+				[9] = "<TIPBOX>-Soul Ascetic<INFO>4253</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "<TIPBOX>»Previous Page<INFO>9046</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9049] = {
+		Title = "JQ Kagerou/Oboro Job Change",
+		Page = {
+			[1] = {
+				[1] = "The clan that had long held its breath while hiding in the Shadow of the world revealed itself when an age of disorder and chaos arrived, but no one has yet appeared to inherit their true name.",
+				[2] = "^663399§Base Level 99 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Ninja^000000",
+				[5] = "",
+				[6] = "<NAVI>[Road to the Ninja Job Change Office]<INFO>que_ng,28,156,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "Kagerou/Oboro characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
+				[9] = "<TIPBOX>-Shinkiro/Shiranui<INFO>4254</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "<TIPBOX>»Previous Page<INFO>9041</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9050] = {
+		Title = "JQ Rebellion Job Change",
+		Page = {
+			[1] = {
+				[1] = "Rebellion, the advanced class of Gunslinger who can skillfully handle all firearms, can not only make use of every firearm, but also mark targets or deal powerful damage to marked targets.",
+				[2] = "^663399§Base Level 99 or higher^000000",
+				[3] = "^663399§Job Level 70 or higher^000000",
+				[4] = "^663399§Target: Gunslinger^000000",
+				[5] = "",
+				[6] = "<NAVI>[Suspicious Man]<INFO>moc_fild12,261,318,0,101,0,</INFO></NAVI>",
+				[7] = "",
+				[8] = "Rebellion characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
+				[9] = "<TIPBOX>-Night Watch<INFO>4255</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "<TIPBOX>»Previous Page<INFO>9042</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[9085] = {
 		Title = "Illusion",
 		Page = {
@@ -2719,6 +6252,315 @@ tbl_string = {
 				[18] = "",
 				[19] = "<TIPBOX>Back to Previous Page<INFO>4100</INFO></TIPBOX>",
 				[20] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9086] = {
+		Title = "Illusion of Moonlight",
+		Page = {
+			[1] = {
+				[1] = "Something seems to have gone wrong during a purification ritual held regularly in Payon.",
+				[2] = "The elders are seeking an adventurer to resolve the problem. Drawn into these events, you must investigate Moonlight Flower's nightmare in the abandoned village... or somewhere that only resembles it.",
+				[3] = "",
+				[4] = "^663399> Level 100 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Payon Elder Sanyul]<INFO>payon,164,229,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Moonlight 100 Monster Hunt (100)<INFO>9127</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "<TIPBOX>Q Stop the Archmage! (100)<INFO>9094</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q No Mercy for Illusions (100)<INFO>9095</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Honoring the Ancestors (100)<INFO>9096</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Moonlight to exchange certain equipment for more powerful versions.",
+				[17] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[18] = "^663399> Exchange Location^000000",
+				[19] = "> <NAVI>[Jeweler]<INFO>pay_d03_i,160,45,0,101,0</INFO></NAVI>",
+				[20] = "",
+				[21] = "Ø <ITEM>[Illusion Staff of Bordeaux [2]]<INFO>26109</INFO></ITEM>",
+				[22] = "+9 <ITEM>[Staff Of Bordeaux]<INFO>1648</INFO></ITEM>, 30x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Dream Fragment]<INFO>25256</INFO></ITEM>",
+				[23] = "Ø <ITEM>[Illusion Long Mace [2]]<INFO>16063</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Long Mace]<INFO>1525</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Hazy Dream Fragment]<INFO>25256</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Illusion Moonlight Dagger [1]]<INFO>28725</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Moonlight Dagger]<INFO>1234</INFO></ITEM>, 60x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Dream Fragment]<INFO>25256</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Illusion Spectral Spear [1]]<INFO>26007</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Spectral Spear]<INFO>1477</INFO></ITEM>, 20x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Dream Fragment]<INFO>25256</INFO></ITEM>",
+				[29] = "Ø <ITEM>[Illusion Nurse Cap [1]]<INFO>19209</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Nurse Cap]<INFO>2277</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Bloody Love Letter]<INFO>25257</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Illusion Apple of Archer [1]]<INFO>19210</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Apple of Archer]<INFO>2285</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Broken Arrow]<INFO>25258</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Illusion Muffler [1]]<INFO>20838</INFO></ITEM>",
+				[34] = "+9 <ITEM>[Muffler [1]]<INFO>2504</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Mooncake]<INFO>23228</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Illusion shoes [1]]<INFO>22133</INFO></ITEM>",
+				[36] = "+9 <ITEM>[Shoes [1]]<INFO>2404</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Mooncake]<INFO>23228</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Illusion Puente Robe [1]]<INFO>15195</INFO></ITEM>",
+				[38] = "+9 <ITEM>[Puente Robe [1]]<INFO>15012</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Hazy Dream Fragment]<INFO>25256</INFO></ITEM>",
+				[39] = "",
+				[40] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[41] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9087] = {
+		Title = "Illusion of Vampire",
+		Page = {
+			[1] = {
+				[1] = "A priest and a wizard are arguing in a corner of Geffen Dungeon.",
+				[2] = "Priests and wizards gathered to put the dead to rest, but a notebook found during their work apparently holds the power to enter its owner's memories: another dimension...",
+				[3] = "",
+				[4] = "^663399> Level 130 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Grimm]<INFO>gef_dun01,132,223,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Vampire 100 Monster Hunt (130)<INFO>9128</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "<TIPBOX>Q Curiosity Is Instinct (130)<INFO>9097</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q All the Dead Return to the Earth (130)<INFO>9098</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Sweet Dreams (130)<INFO>9099</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Unsettling Fake Blood (130)<INFO>9100</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q A Matter of Feeling (130)<INFO>9101</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Diligent Study (130)<INFO>9102</INFO></TIPBOX>",
+				[18] = "",
+				[19] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Vampire to exchange certain equipment for more powerful versions.",
+				[20] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[21] = "^663399> Exchange Location^000000",
+				[22] = "> <NAVI>[Master Merchant]<INFO>gef_dun01,139,228,0,101,0</INFO></NAVI>",
+				[23] = "Ø <ITEM>[Illusion Infiltrator [2]]<INFO>28022</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Infiltrator [1]]<INFO>1266</INFO></ITEM>, 80x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Torn Paper]<INFO>25261</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Illusion Sharpened Legbone of Ghoul [2]]<INFO>28023</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Sharpened Ghoul Leg Bone]<INFO>1260</INFO></ITEM>, 10x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Cluster of Nightmares]<INFO>25264</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Illusion Wizardry Staff [2]]<INFO>2039</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Wizardry Staff]<INFO>1473</INFO></ITEM>, 40x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Suspicious Pentacles]<INFO>25267</INFO></ITEM>",
+				[29] = "Ø <ITEM>[Illusion Ballista [2]]<INFO>18149</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Ballista [1]]<INFO>1727</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Shining Spore]<INFO>25265</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Illusion Book of the Apocalypse [2]]<INFO>28612</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Book of the Apocalypse]<INFO>1557</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 10x <ITEM>[Well-dried Clover]<INFO>25262</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Illusion Ancient Cape [1]]<INFO>20840</INFO></ITEM>",
+				[34] = "+9 <ITEM>[Ancient Cape [1]]<INFO>2525</INFO></ITEM>, 30x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Short Bat Hair]<INFO>25263</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Illusion Skull Ring [1]]<INFO>28508</INFO></ITEM>",
+				[36] = "<ITEM>[Skull Ring [1]]<INFO>2715</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 400x <ITEM>[Dried Yggdrasil Leaves]<INFO>25266</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Illusion Ring [1]]<INFO>28509</INFO></ITEM>",
+				[38] = "<ITEM>[Ring [1]]<INFO>2621</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 400x <ITEM>[Suspicious Pentacles]<INFO>25267</INFO></ITEM>",
+				[39] = "",
+				[40] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[41] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9088] = {
+		Title = "Illusion of Frozen",
+		Page = {
+			[1] = {
+				[1] = "A mysterious rift has suddenly appeared on the second floor of the Ice Cave near Rachel.",
+				[2] = "What could have caused this rift? Some people have already ventured inside to investigate...",
+				[3] = "",
+				[4] = "^663399> Level 120 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Jace]<INFO>ice_d03_i,155,43,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Frozen 100 Monster Hunt (120)<INFO>9129</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "Ø This quest can be repeated daily.",
+				[13] = "The NPC's hunting requests may vary slightly.",
+				[14] = "",
+				[15] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Frozen to exchange certain equipment for more powerful versions.",
+				[16] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[17] = "^663399> Exchange Location^000000",
+				[18] = "> <NAVI>[Illusion Stone Researcher]<INFO>ice_dun02,153,18,0,101,0</INFO></NAVI>",
+				[19] = "Ø <ITEM>[Illusion Sacred Mission [1]]<INFO>28922</INFO></ITEM>",
+				[20] = "+9 <ITEM>[Sacred Mission [1]]<INFO>2128</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 300x <ITEM>[Spirit Jewel]<INFO>25298</INFO></ITEM>",
+				[21] = "Ø <ITEM>[Illusion Survivor's Manteau [1]]<INFO>20847</INFO></ITEM>",
+				[22] = "+9 <ITEM>[Survivor's Manteau]<INFO>2509</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Frozen Stone Fragment]<INFO>25297</INFO></ITEM>",
+				[23] = "Ø <ITEM>[Illusion Huuma Fluttering Snow [2]]<INFO>13337</INFO></ITEM>",
+				[24] = "+9 <ITEM>[Huuma Fluttering Snow]<INFO>13314</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 20x <ITEM>[Ktullanux Eye]<INFO>25300</INFO></ITEM>",
+				[25] = "Ø <ITEM>[Illusion Combo Battle Glove [2]]<INFO>1846</INFO></ITEM>",
+				[26] = "+9 <ITEM>[Combo Battle Glove [4]]<INFO>1822</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Snowball]<INFO>25299</INFO></ITEM>",
+				[27] = "Ø <ITEM>[Illusion Cap [1]]<INFO>19223</INFO></ITEM>",
+				[28] = "+9 <ITEM>[Cap [1]]<INFO>2227</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 100x <ITEM>[Frozen Stone Fragment]<INFO>25297</INFO></ITEM>",
+				[29] = "",
+				[30] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[31] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9089] = {
+		Title = "Illusion of Turtle",
+		Page = {
+			[1] = {
+				[1] = "A knight in Alberta is asking for help. His archaeologist friend suddenly vanished while examining a turtle shell fragment he had found by chance.",
+				[2] = "He has searched everywhere he could think of without finding his friend. The one remaining shell fragment is his last clue...",
+				[3] = "",
+				[4] = "^663399> Level 150 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Knight Aylvar]<INFO>alberta,211,28,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Gu Yanggong 100 Monster Hunt (150)<INFO>9130</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "<TIPBOX>Q Memories That Must Not Be Forgotten (150)<INFO>9103</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Empty Desires (150)<INFO>9104</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Endless Hunger (150)<INFO>9105</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Gu Yanggong to exchange certain equipment for more powerful versions.",
+				[17] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[18] = "^663399> Exchange Location^000000",
+				[19] = "> <NAVI>[Equipment Researcher]<INFO>alberta,226,28,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Illusion Immaterial Sword [2]]<INFO>13469</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Immaterial Sword]<INFO>1141</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Logbooks]<INFO>25314</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Illusion War Axe [2]]<INFO>1326</INFO></ITEM>",
+				[23] = "+9 <ITEM>[War Axe [1]]<INFO>1306</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Dark Soul Fragment]<INFO>25311</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Illusion Pole Axe [2]]<INFO>32005</INFO></ITEM>",
+				[25] = "+9 <ITEM>[Pole Axe [1]]<INFO>1417</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Dark Soul Fragment]<INFO>25311</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Illusion Wing Shuriken [2]]<INFO>13338</INFO></ITEM>",
+				[27] = "+9 <ITEM>[Huuma Wing Shuriken]<INFO>13300</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Old Turtle Shells]<INFO>25313</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Illusion Iron Driver [2]]<INFO>16065</INFO></ITEM>",
+				[29] = "+9 <ITEM>[Iron Driver]<INFO>1529</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 200x <ITEM>[Old Turtle Shells]<INFO>25313</INFO></ITEM>",
+				[30] = "Ø <ITEM>[Illusion Fancy Flower [1]]<INFO>19247</INFO></ITEM>",
+				[31] = "<ITEM>[Fancy Flower]<INFO>2207</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Old Doll]<INFO>25312</INFO></ITEM>",
+				[32] = "",
+				[33] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[34] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9090] = {
+		Title = "Illusion of Teddy Bear",
+		Page = {
+			[1] = {
+				[1] = "A sickly young man in Einbroch is searching for his friend, who left on a work trip and has not returned.",
+				[2] = "His friend was supposed to deliver supplies to the Einbech Mine...",
+				[3] = "",
+				[4] = "^663399> Level 150 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Coughing Young Man]<INFO>einbroch,149,242,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Bear 100 Monster Hunt (150)<INFO>9131</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "<TIPBOX>Q Run!!!! (150)<INFO>9106</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q A Being That Should Not Exist (150)<INFO>9107</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Let Light Devour the Darkness (150)<INFO>9108</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Bear to exchange certain equipment for more powerful versions.",
+				[17] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[18] = "^663399> Exchange Location^000000",
+				[19] = "> <NAVI>[Bear Seeking Illusion Stones]<INFO>ein_d02_i,177,158,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Illusion Counter Dagger [2]]<INFO>28745</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Counter Dagger]<INFO>1242</INFO></ITEM>, 95x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 75x <ITEM>[Green Bearopy]<INFO>25616</INFO></ITEM>, 50x <ITEM>[Finest Chonchon Doll]<INFO>25617</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Illusion Gate Keeper-DD [2]]<INFO>28244</INFO></ITEM>",
+				[23] = "+9 <ITEM>[Gate Keeper-DD]<INFO>13167</INFO></ITEM>, 95x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 75x <ITEM>[Finest Chonchon Doll]<INFO>25617</INFO></ITEM>, 150x <ITEM>[Nasarian Soulstone]<INFO>25615</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Illusion Survivor's Staff [2]]<INFO>2051</INFO></ITEM>",
+				[25] = "+9 <ITEM>[Survivor's Rod (Dex) [1]]<INFO>1618</INFO></ITEM>, +9 <ITEM>[Survivor's Rod (INT) [1]]<INFO>1620</INFO></ITEM>, 125x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 15x <ITEM>[Clay Doll]<INFO>25619</INFO></ITEM>, 100x <ITEM>[Gothic Porcelain Doll]<INFO>25618</INFO></ITEM>, 100x <ITEM>[Finest Chonchon Doll]<INFO>25617</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Illusion Boots [1]]<INFO>22190</INFO></ITEM>",
+				[27] = "+9 <ITEM>[Boots [1]]<INFO>2406</INFO></ITEM>, 85x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 50x <ITEM>[Green Bearopy]<INFO>25616</INFO></ITEM>, 50x <ITEM>[Gothic Porcelain Doll]<INFO>25618</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Illusion Hot-Blooded Headband [1]]<INFO>19344</INFO></ITEM>",
+				[29] = "+9 <ITEM>[Hot-blooded Headband]<INFO>5070</INFO></ITEM>, 115x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>, 5x <ITEM>[Clay Doll]<INFO>25619</INFO></ITEM>, 50x <ITEM>[Finest Chonchon Doll]<INFO>25617</INFO></ITEM>, 100x <ITEM>[Nasarian Soulstone]<INFO>25615</INFO></ITEM>",
+				[30] = "",
+				[31] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[32] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9091] = {
+		Title = "Illusion of Luanda",
+		Page = {
+			[1] = {
+				[1] = "As you casually pass the familiar totem in Luanda Cave, a mysterious light draws your attention back to it...",
+				[2] = "",
+				[3] = "^663399> Level 160 or higher^000000",
+				[4] = "",
+				[5] = "<NAVI>[Totem in Luanda Cave]<INFO>beach_dun2,245,250,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "> Illusion Research Team: Hunting Quest",
+				[8] = "<TIPBOX>Q Illusion of Luanda 100 Monster Hunt (160)<INFO>9132</INFO></TIPBOX>",
+				[9] = "",
+				[10] = "> Daily quests available after completing the main quest",
+				[11] = "<TIPBOX>Q Proof of Defeating Megaliths (160)<INFO>9109</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Q Proof of Defeating Wootans (160)<INFO>9110</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Megalith Extermination (160)<INFO>9111</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Wootan Extermination (160)<INFO>9112</INFO></TIPBOX>",
+				[15] = "",
+				[16] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Luanda to exchange certain equipment for more powerful versions.",
+				[17] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[18] = "^663399> Exchange Location^000000",
+				[19] = "> <NAVI>[Village Artisan Binu]<INFO>com_d02_i,234,266,0,101,0</INFO></NAVI>",
+				[20] = "Ø <ITEM>[Illusion Tablet [2]]<INFO>28626</INFO></ITEM>",
+				[21] = "+9 <ITEM>[Tablet [1]]<INFO>1552</INFO></ITEM>, 100x <ITEM>[Fragile Worm]<INFO>25642</INFO></ITEM>, 50x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[22] = "Ø <ITEM>[Illusion Hunter Bow [2]]<INFO>18174</INFO></ITEM>",
+				[23] = "+9 1x <ITEM>[Hunter Bow [1]]<INFO>1726</INFO></ITEM>, 50x <ITEM>[Good Shooting Stone]<INFO>25636</INFO></ITEM>, 50x <ITEM>[Flowerpot Stone]<INFO>25640</INFO></ITEM>, 50x <ITEM>[Hair-like Leaf]<INFO>25637</INFO></ITEM>, 80x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[24] = "Ø <ITEM>[Illusion Goibne's Helm [1]]<INFO>19366</INFO></ITEM>",
+				[25] = "+9 1x <ITEM>[Goibne's Helm]<INFO>5128</INFO></ITEM>, 30x <ITEM>[Wootan Defender's Shield Fragment]<INFO>25634</INFO></ITEM>, 150x <ITEM>[Wootan Token]<INFO>25633</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[26] = "Ø <ITEM>[Illusion Goibne's Armor [1]]<INFO>15348</INFO></ITEM>",
+				[27] = "+9 1x <ITEM>[Goibne's Armor]<INFO>2354</INFO></ITEM>, 100x <ITEM>[Solid Clay]<INFO>25641</INFO></ITEM>, 150x <ITEM>[Megalith Token]<INFO>25638</INFO></ITEM>, 80x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[28] = "Ø <ITEM>[Illusion Goibne's Greaves [1]]<INFO>22192</INFO></ITEM>",
+				[29] = "+9 1x <ITEM>[Goibne's Greaves]<INFO>2419</INFO></ITEM>, 100x <ITEM>[Wootan Warrior's Fur]<INFO>25635</INFO></ITEM>, 150x <ITEM>[Wootan Token]<INFO>25633</INFO></ITEM>, 80x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[30] = "Ø <ITEM>[Illusion Goibne's Spaulders [1]]<INFO>20923</INFO></ITEM>",
+				[31] = "+9 1x <ITEM>[Goibne's Spaulders]<INFO>2520</INFO></ITEM>, 30x <ITEM>[Lightning Stone Fragment]<INFO>25639</INFO></ITEM>, 150x <ITEM>[Megalith Token]<INFO>25638</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[32] = "",
+				[33] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[34] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9092] = {
+		Title = "Illusion of Labyrinth",
+		Page = {
+			[1] = {
+				[1] = "In the Labyrinth Forest north of Prontera, you encounter Irene in a ghostly form.",
+				[2] = "Irene asks you to tell the guild master to rescue her and her companions.",
+				[3] = "",
+				[4] = "^663399> Level 170 or higher^000000",
+				[5] = "",
+				[6] = "<NAVI>[Irene]<INFO>prt_maze01,97,26,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "> Illusion Research Team: Hunting Quest",
+				[9] = "<TIPBOX>Q Illusion of Labyrinth 100 Monster Hunt (170)<INFO>9133</INFO></TIPBOX>",
+				[10] = "",
+				[11] = "> Daily quests available after completing the main quest",
+				[12] = "<TIPBOX>Q Andrea's Revenge I (170)<INFO>9113</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Q Andrea's Revenge II (170)<INFO>9114</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Anes's Revenge I (170)<INFO>9115</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q Anes's Revenge II (170)<INFO>9116</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Silvano's Revenge I (170)<INFO>9117</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q Silvano's Revenge II (170)<INFO>9118</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Cecilia's Revenge I (170)<INFO>9119</INFO></TIPBOX>",
+				[19] = "<TIPBOX>Q Cecilia's Revenge II (170)<INFO>9120</INFO></TIPBOX>",
+				[20] = "",
+				[21] = "> Weekly quest available after completing the main quest",
+				[22] = "<TIPBOX>Q Purifying Lingering Thoughts (170)<INFO>9121</INFO></TIPBOX>",
+				[23] = "",
+				[24] = "",
+				[25] = "Use <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM> and other items obtained in Illusion of Labyrinth to exchange certain equipment for more powerful versions.",
+				[26] = "Equipment to be exchanged must be refined to +9 or higher. Existing upgrades, inserted cards and their effects will be lost.",
+				[27] = "^663399> Exchange Location^000000",
+				[28] = "> <NAVI>[Esmeralda]<INFO>prt_fild01,141,367,0,101,0</INFO></NAVI>",
+				[29] = "Ø <ITEM>[Illusion Morpheus's Hood [1]]<INFO>19428</INFO></ITEM>",
+				[30] = "+9 <ITEM>[Morpheus's Hood]<INFO>5126</INFO></ITEM>, 100x <ITEM>[Soft Fabric]<INFO>25775</INFO></ITEM>, 50x <ITEM>[Cold Holy Water]<INFO>25783</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[31] = "Ø <ITEM>[Illusion Morpheus's Shawl [1]]<INFO>20948</INFO></ITEM>",
+				[32] = "+9 <ITEM>[Morpheus's Shawl]<INFO>2518</INFO></ITEM>, 100x <ITEM>[Glossy Jelly]<INFO>25778</INFO></ITEM>, 50x <ITEM>[Medicine Bag]<INFO>25782</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[33] = "Ø <ITEM>[Morpheus Illusional Ring [1]]<INFO>32238</INFO></ITEM>",
+				[34] = "<ITEM>[Morpheus's Ring]<INFO>2648</INFO></ITEM>, 100x <ITEM>[Purple Shell]<INFO>25776</INFO></ITEM>, 50x <ITEM>[Small Decorative Candle]<INFO>25781</INFO></ITEM>, 15x <ITEM>[Essence of the Devil]<INFO>25780</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[35] = "Ø <ITEM>[Morpheus Illusional Bracelet [1]]<INFO>32239</INFO></ITEM>",
+				[36] = "<ITEM>[Morpheus's Bracelet]<INFO>2649</INFO></ITEM>, 100x <ITEM>[Sap Bottle]<INFO>25777</INFO></ITEM>, 50x <ITEM>[Weak Flashlight]<INFO>25784</INFO></ITEM>, 15x <ITEM>[Essence of the Devil]<INFO>25780</INFO></ITEM>, 100x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[37] = "Ø <ITEM>[Illusion Butcher [2]]<INFO>28254</INFO></ITEM>",
+				[38] = "+9 <ITEM>[Butcher [1]]<INFO>13159</INFO></ITEM>, 150x <ITEM>[Juice Barrel]<INFO>25772</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[39] = "Ø <ITEM>[Illusion Tae Goo Lyeon [2]]<INFO>21050</INFO></ITEM>",
+				[40] = "+9 <ITEM>[Tae Goo Lyeon [2]]<INFO>1181</INFO></ITEM>, 150x <ITEM>[Short Rope]<INFO>25779</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[41] = "Ø <ITEM>[Illusion Gold Lux [2]]<INFO>32301</INFO></ITEM>",
+				[42] = "+9 <ITEM>[Gold Lux]<INFO>13106</INFO></ITEM>, 150x <ITEM>[Snake Venom]<INFO>25773</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[43] = "Ø <ITEM>[Illusion Bazerald [2]]<INFO>28762</INFO></ITEM>",
+				[44] = "+9 <ITEM>[Bazerald]<INFO>1231</INFO></ITEM>, 150x <ITEM>[Yellow Alamanda]<INFO>25774</INFO></ITEM>, 120x <ITEM>[Illusion Stone]<INFO>25271</INFO></ITEM>",
+				[45] = "",
+				[46] = "<TIPBOX>Back to Previous Page<INFO>9085</INFO></TIPBOX>",
+				[47] = "<TIPBOX>View Tip List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -2773,6 +6615,477 @@ tbl_string = {
 				[45] = "",
 				[46] = "<TIPBOX>> Main Quest Line<INFO>9085</INFO></TIPBOX>",
 				[47] = "<TIPBOX>> Beginner's Guide<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9094] = {
+		Title = "Q Stop the Archmage! (100)",
+		Page = {
+			[1] = {
+				[1] = "Dechunha believes that eliminating the source of the nightmare may resolve this phenomenon.",
+				[2] = "He suspects that a strange mage wandering around must be responsible for the nightmare...",
+				[3] = "The mage and everything here may be part of a dream, but first, confront the mage and discover why the boundary between dreams and reality has collapsed.",
+				[4] = "",
+				[5] = "<NAVI>[Scholar Dechunha]<INFO>pay_d03_i,149,45,0,101,0</INFO></NAVI>",
+				[6] = "",
+				[7] = "<TIPBOX>>Illusion of Moonlight<INFO>9086</INFO></TIPBOX> Complete",
+				[8] = "^663399§Level 100 or higher^000000",
+				[9] = "",
+				[10] = "<TIPBOX>>Previous Page<INFO>9086</INFO></TIPBOX>",
+				[11] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9095] = {
+		Title = "Q No Mercy for Illusions (100)",
+		Page = {
+			[1] = {
+				[1] = "Dechunha is being harassed by Nine Tails. Although we understand why the enraged Nine Tails is upset, we must resolve this situation.",
+				[2] = "Help keep Nine Tails from interfering with Dechunha.",
+				[3] = "",
+				[4] = "<NAVI>[Soldier Shin Junghee]<INFO>pay_d03_i,152,45,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Moonlight<INFO>9086</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 100 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9086</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9096] = {
+		Title = "Q Honoring the Ancestors (100)",
+		Page = {
+			[1] = {
+				[1] = "The lingering resentment of soldiers who once tried to defend the village can be felt nearby.",
+				[2] = "Help the restless souls of these soldiers find peace.",
+				[3] = "",
+				[4] = "<NAVI>[Soldier Shin Junghee]<INFO>pay_d03_i,152,45,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Moonlight<INFO>9086</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 100 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9086</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9097] = {
+		Title = "Q Curiosity Is Instinct (130)",
+		Page = {
+			[1] = {
+				[1] = "Mojo is having trouble researching the zombies of the past because of interference from a Grim Priest. Help Mojo by defeating zombies and collecting the requested items.",
+				[2] = "",
+				[3] = "<NAVI>[Mage Mojo]<INFO>gef_dun01,134,224,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9098] = {
+		Title = "Q All the Dead Return to the Earth (130)",
+		Page = {
+			[1] = {
+				[1] = "Sister Gem asks adventurers to help the dead return to the earth and rest in peace.",
+				[2] = "",
+				[3] = "<NAVI>[Sister Gem]<INFO>gef_d01_i,113,230,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9099] = {
+		Title = "Q Sweet Dreams (130)",
+		Page = {
+			[1] = {
+				[1] = "Antoine wants to study the differences between Nightmares inside and outside the Illusion.",
+				[2] = "",
+				[3] = "<NAVI>[Mage Antoine]<INFO>gef_d01_i,116,228,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9100] = {
+		Title = "Q Unsettling Fake Blood (130)",
+		Page = {
+			[1] = {
+				[1] = "Gather the ingredients needed to make artificial blood for Bomi, who cannot drink the blood of the living.",
+				[2] = "",
+				[3] = "<NAVI>[Bomi]<INFO>gef_d01_i,81,135,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9101] = {
+		Title = "Q A Matter of Feeling (130)",
+		Page = {
+			[1] = {
+				[1] = "King asks you to get rid of the disturbances so he can live quietly. Defeat the bats and collect materials for a cloak to restore the peace.",
+				[2] = "",
+				[3] = "<NAVI>[King]<INFO>gef_d01_i,185,97,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9102] = {
+		Title = "Q Diligent Study (130)",
+		Page = {
+			[1] = {
+				[1] = "Help Jojo, who keeps making writing mistakes, by bringing him glowing materials so he can study in the dark.",
+				[2] = "",
+				[3] = "<NAVI>[Jojo]<INFO>gef_d01_i,191,96,0,101,0</INFO></NAVI>",
+				[4] = "",
+				[5] = "<TIPBOX>>Illusion of Vampire<INFO>9087</INFO></TIPBOX> Complete",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9103] = {
+		Title = "Q Memories That Must Not Be Forgotten (150)",
+		Page = {
+			[1] = {
+				[1] = "The day after everything ended, you visited the girl, but she seems unable to remember anything.",
+				[2] = "Follow her instructions to help her recover her lost memories.",
+				[3] = "",
+				[4] = "<NAVI>[Girl]<INFO>tur_d03_i,139,186,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Gu Yanggong<INFO>9089</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9104] = {
+		Title = "Q Empty Desires (150)",
+		Page = {
+			[1] = {
+				[1] = "A soldier is upset because powerful monsters in Gu Yanggong prevented him from finding treasure.",
+				[2] = "Hunt the monsters for him and recover what he claims is treasure.",
+				[3] = "",
+				[4] = "<NAVI>[Sensitive Soldier]<INFO>tur_d03_i,235,187,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Gu Yanggong<INFO>9089</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9105] = {
+		Title = "Q Endless Hunger (150)",
+		Page = {
+			[1] = {
+				[1] = "A weakened woman says she has been starving and asks you to hunt turtle monsters for meat.",
+				[2] = "But all the meat you can obtain from the monsters here is...",
+				[3] = "",
+				[4] = "<NAVI>[Weakened Woman]<INFO>tur_d04_i,97,112,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Gu Yanggong<INFO>9089</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9089</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9106] = {
+		Title = "Q Run!!!! (150)",
+		Page = {
+			[1] = {
+				[1] = "Steven says he will stay in the Illusion to rescue the other doll artisans.",
+				[2] = "Help him so the artisans can escape.",
+				[3] = "",
+				[4] = "<NAVI>[Steven]<INFO>ein_d02_i,170,193,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Bear<INFO>9090</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9107] = {
+		Title = "Q A Being That Should Not Exist (150)",
+		Page = {
+			[1] = {
+				[1] = "A teddy bear lies collapsed in a corner of the abandoned mine.",
+				[2] = "The gloomy teddy bear says that they should not exist here and asks to be returned to the depths of the earth.",
+				[3] = "",
+				[4] = "<NAVI>[Gloomy Teddy Bear]<INFO>ein_d02_i,168,206,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Bear<INFO>9090</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9108] = {
+		Title = "Q Let Light Devour the Darkness (150)",
+		Page = {
+			[1] = {
+				[1] = "A gigantic glowing teddy bear is blocking the way out.",
+				[2] = "Defeat the doll so the artisans can escape.",
+				[3] = "",
+				[4] = "<NAVI>[Porcelain Doll Artisan]<INFO>ein_d02_i,191,192,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Bear<INFO>9090</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 150 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9090</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9109] = {
+		Title = "Q Proof of Defeating Megaliths (160)",
+		Page = {
+			[1] = {
+				[1] = "The village quest board contains requests posted by the village chief.",
+				[2] = "Defeat the Megaliths and bring three Megalith Tokens as proof to report to Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quest Board]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Luanda<INFO>9091</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 160 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9110] = {
+		Title = "Q Proof of Defeating Wootans (160)",
+		Page = {
+			[1] = {
+				[1] = "The village quest board contains requests posted by the village chief.",
+				[2] = "Defeat the Wootans and bring three Wootan Tokens as proof to report to Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quest Board]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Luanda<INFO>9091</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 160 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9111] = {
+		Title = "Q Megalith Extermination (160)",
+		Page = {
+			[1] = {
+				[1] = "The village quest board contains requests posted by the village chief.",
+				[2] = "Defeat five each of Ancient Tri Joints, Ancient Stalactic Golems, and Ancient Megaliths, then report to Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quest Board]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Luanda<INFO>9091</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 160 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9112] = {
+		Title = "Q Wootan Extermination (160)",
+		Page = {
+			[1] = {
+				[1] = "The village quest board contains requests posted by the village chief.",
+				[2] = "Defeat five each of Ancient Stone Shooters, Ancient Wootan Shooters, and Ancient Wootan Fighters, then report to Luanda.",
+				[3] = "",
+				[4] = "<NAVI>[Quest Board]<INFO>com_d02_i,238,266,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Luanda<INFO>9091</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 160 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9091</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9113] = {
+		Title = "Q Andrea's Revenge I (170)",
+		Page = {
+			[1] = {
+				[1] = "Andrea suffered a fatal wound from the scythe of a tiny creature no taller than her knee.",
+				[2] = "Defeat five Chaotic Baphomet Juniors and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9114] = {
+		Title = "Q Andrea's Revenge II (170)",
+		Page = {
+			[1] = {
+				[1] = "After suffering a fatal wound, Andrea tried to heal herself with spiritual power, but a chaotic being overwhelmed her soul and forced her to abandon the attempt to revive herself.",
+				[2] = "Defeat two Chaotic Ghostrings and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9115] = {
+		Title = "Q Anes's Revenge I (170)",
+		Page = {
+			[1] = {
+				[1] = "This swift and vicious insect dealt Anes the final blow as she neared death.",
+				[2] = "Defeat five Chaotic Hunter Flies and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9116] = {
+		Title = "Q Anes's Revenge II (170)",
+		Page = {
+			[1] = {
+				[1] = "Lost in the maze, she was fatally attacked by a cruel predator that leapt out of the bushes.",
+				[2] = "Defeat five Chaotic Killer Mantises and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9117] = {
+		Title = "Q Silvano's Revenge I (170)",
+		Page = {
+			[1] = {
+				[1] = "Silvano clearly remembers the creature that attacked him and brought him to the brink of death.",
+				[2] = "Defeat five Chaotic Mantises and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9118] = {
+		Title = "Q Silvano's Revenge II (170)",
+		Page = {
+			[1] = {
+				[1] = "Near death, Silvano had no time to cast a healing spell and tried to use a potion, but a slimy monster had already swallowed every potion in his inventory.",
+				[2] = "Defeat five Chaotic Poporings and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9119] = {
+		Title = "Q Cecilia's Revenge I (170)",
+		Page = {
+			[1] = {
+				[1] = "Cecilia was bitten by this monster while resting from exhaustion. The paralyzing poison quickly spread through her body, leaving her unable to move.",
+				[2] = "Defeat five Chaotic Side Winders and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9120] = {
+		Title = "Q Cecilia's Revenge II (170)",
+		Page = {
+			[1] = {
+				[1] = "Unable to move because of the paralyzing poison, she suffered a piercing wound from this spiky monster.",
+				[2] = "Defeat three Chaotic Stem Worms and report back.",
+				[3] = "",
+				[4] = "<NAVI>[Andrea]<INFO>prt_maze01,97,21,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9121] = {
+		Title = "Q Purifying Lingering Thoughts (170)",
+		Page = {
+			[1] = {
+				[1] = "You can accept the Lingering Thought Purification quest from Anes on the first floor of Prontera Maze Forest once per week.",
+				[2] = "After accepting it, defeat one of the lingering thoughts of the four priests: Chaotic Andrea, Chaotic Anes, Chaotic Silvano, or Chaotic Cecilia. These beings form when resentment and hatred escape and condense as souls are purified, independent of the souls' own wishes.",
+				[3] = "",
+				[4] = "<NAVI>[Anes]<INFO>prt_maze01,97,25,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "<TIPBOX>>Illusion of Labyrinth<INFO>9092</INFO></TIPBOX> Complete",
+				[7] = "^663399§Level 170 or higher^000000",
+				[8] = "",
+				[9] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[10] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -2840,6 +7153,133 @@ tbl_string = {
 				[8] = "",
 				[9] = "<TIPBOX>> Main Quest Line<INFO>9093</INFO></TIPBOX>",
 				[10] = "<TIPBOX>> Beginner's Guide<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9126] = {
+		Title = "About the Illusion Research Team#Illusion",
+		Page = {
+			[1] = {
+				[1] = "The Illusion Research Team, dedicated to investigating Illusions, has finally been established.",
+				[2] = "The team's first task is to measure how quickly monster populations recover in each Illusion. Agents have been dispatched, but they lack sufficient combat ability.",
+				[3] = "The team therefore welcomes adventurers as members and assigns them missions.",
+				[4] = "After applying to team leader <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI> in Prontera, you can undertake additional daily quests in each Illusion dungeon.",
+				[5] = "^663399§Level 100 or higher^000000",
+				[6] = "",
+				[7] = "<TIPBOX>>Previous Page<INFO>9085</INFO></TIPBOX>",
+				[8] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9127] = {
+		Title = "Q Illusion of Moonlight 100 Monster Hunt (100)",
+		Page = {
+			[1] = {
+				[1] = "Cowardly Ziroker boasted to impress Elysia, whom he secretly admires, and was assigned to the Moonlight Flower Nightmare dungeon.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Ziroker is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Ziroker]<INFO>pay_d03_i,149,34,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 100 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9086</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9128] = {
+		Title = "Q Illusion of Vampire 100 Monster Hunt (130)",
+		Page = {
+			[1] = {
+				[1] = "Radimir is full of determination, and his courage outweighs his fear.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Radimir is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Radimir]<INFO>gef_d01_i,122,237,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 130 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9087</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9129] = {
+		Title = "Q Illusion of Frozen 100 Monster Hunt (120)",
+		Page = {
+			[1] = {
+				[1] = "Elysia worries about her colleague Ziroker, who was dispatched elsewhere, but she knows that her own mission comes first.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Elysia is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Elysia]<INFO>ice_d03_i,145,25,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 120 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9088</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9130] = {
+		Title = "Q Illusion of Gu Yanggong 100 Monster Hunt (150)",
+		Page = {
+			[1] = {
+				[1] = "Pragmatic Orian is a dependable worker who seems willing to do any job as long as the pay is fair.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Orian is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 150 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9089</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9131] = {
+		Title = "Q Illusion of Bear 100 Monster Hunt (150)",
+		Page = {
+			[1] = {
+				[1] = "Machoko chose this assignment after being fooled by the cute appearance of the teddy bears. Despite being battered in body and spirit, Machoko dutifully carries out the mission.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Machoko is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Machoko]<INFO>ein_d02_i,161,180,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 150 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9090</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9132] = {
+		Title = "Q Illusion of Luanda 100 Monster Hunt (160)",
+		Page = {
+			[1] = {
+				[1] = "Kesis joined the investigation team after feeling stressed by customer-facing work at a shop in Prontera. Fortunately, this work seems to suit Kesis.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Kesis is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Kesis]<INFO>com_d02_i,253,232,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 160 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9091</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[9133] = {
+		Title = "Q Illusion of Labyrinth 100 Monster Hunt (170)",
+		Page = {
+			[1] = {
+				[1] = "Unlike the other investigators, Terian seems to have joined to research a personal theory.",
+				[2] = "Your mission is to defeat 100 monsters in Prontera Maze Forest.",
+				[3] = "",
+				[4] = "<NAVI>[Terian]<INFO>prt_mz03_i,97,31,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 170 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9092</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -3352,6 +7792,188 @@ tbl_string = {
 			}
 		}
 	},
+	[10001] = {
+		Title = "Episode 15.1 Phantasmagorika!!",
+		Page = {
+			[1] = {
+				[1] = "Phantasmagorika is a massive excavation project that tells the story of the secrets surrounding Verus City and the people who lived in its advanced civilization.",
+				[2] = "",
+				[3] = "",
+				[4] = "»Phantasmagorika Main Quests",
+				[5] = "<TIPBOX>Q To Phantasmagorika! (140)<INFO>10002</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "»Phantasmagorika Side Quests",
+				[8] = "<TIPBOX>Excavation Team Registration (140)<INFO>10003</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Atnaad Excavation Team (140)<INFO>10004</INFO></TIPBOX>",
+				[10] = "<TIPBOX>Q Daily Performance Report (140)<INFO>10005</INFO></TIPBOX>",
+				[11] = "",
+				[12] = "»Phantasmagorika General Quests",
+				[13] = "<TIPBOX>Q Clear the Passage (140)<INFO>10006</INFO></TIPBOX>",
+				[14] = "<TIPBOX>Q Block the Threat (140)<INFO>10007</INFO></TIPBOX>",
+				[15] = "<TIPBOX>Q New Power Source (140)<INFO>10008</INFO></TIPBOX>",
+				[16] = "<TIPBOX>Q Core Collection (140)<INFO>10009</INFO></TIPBOX>",
+				[17] = "<TIPBOX>Q A Lap Around the Area (140)<INFO>10010</INFO></TIPBOX>",
+				[18] = "<TIPBOX>Q Blessing of Destruction Raid (140)<INFO>10011</INFO></TIPBOX>",
+				[19] = "",
+				[20] = "<TIPBOX>»Episode 15<INFO>4104</INFO></TIPBOX>",
+				[21] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10002] = {
+		Title = "Q To Phantasmagorika! (140)",
+		Page = {
+			[1] = {
+				[1] = "Rekenber is recruiting capable people to join the Phantasmagorika project at the newly discovered ruins of Juperos!",
+				[2] = "<NAVI>[Promoter (Prontera)]<INFO>prontera,121,77,0,101,0</INFO></NAVI>",
+				[3] = "<NAVI>[Promoter (Morroc)]<INFO>morocc,208,287,0,101,0</INFO></NAVI>",
+				[4] = "<NAVI>[Promoter (Payon)]<INFO>payon,174,113,0,101,0</INFO></NAVI>",
+				[5] = "<NAVI>[Promoter (Geffen)]<INFO>geffen,135,64,0,101,0</INFO></NAVI>",
+				[6] = "<NAVI>[Promoter (Alberta)]<INFO>alberta,119,65,0,101,0</INFO></NAVI>",
+				[7] = "",
+				[8] = "» Quest Requirements",
+				[9] = "^663399§Level 140^000000",
+				[10] = "",
+				[11] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10003] = {
+		Title = "Excavation Team Registration (140)",
+		Page = {
+			[1] = {
+				[1] = "Ask Nara at the Phantasmagorika Excavation Team reception desk to handle the registration procedure.",
+				[2] = "<NAVI>[Nara]<INFO>verus04,182,168,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 140^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10004] = {
+		Title = "Q Atnaad Excavation Team (140)",
+		Page = {
+			[1] = {
+				[1] = "After entering the Eden Group, you can receive instructions on how to join the Atnaad Excavation Team.",
+				[2] = "<NAVI>[Lime]<INFO>moc_para01,31,14,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 140^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10005] = {
+		Title = "Q Daily Performance Report (140)",
+		Page = {
+			[1] = {
+				[1] = "Submit the daily performance report, stamped by the leader of the Atnaad Excavation Team, to Commander Louis.",
+				[2] = "<NAVI>[Louis]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10006] = {
+		Title = "Q Clear the Passage (140)",
+		Page = {
+			[1] = {
+				[1] = "Eliminate the monsters in the passage toward the eastern ruins, then report back to Manager Michelle.",
+				[2] = "<NAVI>[Manager Michelle]<INFO>ver_eju,114,40,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10007] = {
+		Title = "Q Block the Threat (140)",
+		Page = {
+			[1] = {
+				[1] = "Aggressive mechanical monsters roam the main excavation site of Phantasmagorika. Defeat them so the work can proceed smoothly.",
+				[2] = "<NAVI>[Louis]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10008] = {
+		Title = "Q New Power Source (140)",
+		Page = {
+			[1] = {
+				[1] = "To help Lloyd's research, prepare 10 empty glass bottles and collect the condensed energy found among the mechanical debris.",
+				[2] = "<NAVI>[Lloyd]<INFO>verus03,103,177,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "<TIPBOX>Atnaad Excavation Team<INFO>10004</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10009] = {
+		Title = "Q Core Collection (140)",
+		Page = {
+			[1] = {
+				[1] = "To help Ian Atnaad's research, collect 20 operation control devices from the inner plaza.",
+				[2] = "<NAVI>[Ian Atnaad]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10010] = {
+		Title = "Q A Lap Around the Area (140)",
+		Page = {
+			[1] = {
+				[1] = "Help the busy security captain Kesler by listening to the concerns of his officers: Salgran, Geref, Sweden, and Fifth.",
+				[2] = "<NAVI>[Security Captain Kesler]<INFO>verus04,133,212,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 140^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10011] = {
+		Title = "Q Blessing of Destruction Raid (140)",
+		Page = {
+			[1] = {
+				[1] = "A random event! Stop the Blessing of Destruction group from attacking and destroying the ruins.",
+				[2] = "<NAVI>[Security Captain Kesler]<INFO>verus04,133,212,0,101,0</INFO></NAVI>",
+				[3] = "",
+				[4] = "» Quest Requirements",
+				[5] = "^663399§Level 140^000000",
+				[6] = "",
+				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
+				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
 	[10013] = {
 		Title = "Episode 15.2#Episode Quests",
 		Page = {
@@ -3570,6 +8192,22 @@ tbl_string = {
 				[7] = "",
 				[8] = "<TIPBOX>> View EP 15 Quests<INFO>10013</INFO></TIPBOX>",
 				[9] = "<TIPBOX>> View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[10088] = {
+		Title = "Q Defeat 100 Illusion of Twins monsters (160)",
+		Page = {
+			[1] = {
+				[1] = "Seshin, who felt confident exploring Illusions, is in trouble after encountering stronger enemies than expected.",
+				[2] = "Your mission is to defeat 100 monsters on the map where Seshin is stationed.",
+				[3] = "",
+				[4] = "<NAVI>[Seshin]<INFO>ant_d02_i,167,184,0,101,0</INFO></NAVI>",
+				[5] = "",
+				[6] = "^663399§Level 160 or higher^000000",
+				[7] = "",
+				[8] = "<TIPBOX>>Previous Page<INFO>9157</INFO></TIPBOX>",
+				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -6077,3575 +10715,6 @@ tbl_string = {
 				[17] = "<TIPBOX>>View Pet List<INFO>10089</INFO></TIPBOX>",
 				[18] = "<TIPBOX>>View Pet System<INFO>47</INFO></TIPBOX>",
 				[19] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9031] = {
-		Title = "Character: Jobs",
-		Page = {
-			[1] = {
-				[1] = "Various jobs exist in the world of Ragnarok.",
-				[2] = "<TIPBOX>§First Job Change Guide<INFO>9032</INFO></TIPBOX>",
-				[3] = "<TIPBOX>§Second Job Change Guide<INFO>9000</INFO></TIPBOX>",
-				[4] = "<TIPBOX>§About Transcendent Classes<INFO>9051</INFO></TIPBOX>",
-				[5] = "<TIPBOX>§Third Job Change Guide<INFO>9052</INFO></TIPBOX>",
-				[6] = "<TIPBOX>§Fourth Job Change Guide<INFO>9136</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>§Expanded Class Job Change Guide<INFO>9039</INFO></TIPBOX>",
-				[9] = "<TIPBOX>§Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>§Doram Race Guide<INFO>9044</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "<TIPBOX>»Production Classes<INFO>9068</INFO></TIPBOX>",
-				[13] = "<TIPBOX>»To Character Page<INFO>1001</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»Quests<INFO>4100</INFO></TIPBOX>",
-				[15] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9043] = {
-		Title = "JQ Super Novice Job Change",
-		Page = {
-			[1] = {
-				[1] = "Unlike the Super Novice that can only use First Aid and Play Dead, Super Novice is a class that can use most skills from the six first job classes. The greatest appeal of Super Novice is that it can learn most skills from the first job classes.",
-				[2] = "However, Super Novice is still a class, so once you become a Super Novice, you cannot change to another first job class.",
-				[3] = "^663399§Base Level 45 or higher^000000",
-				[4] = "^663399§Job Level 10 or higher^000000",
-				[5] = "^663399§Target: Super Novice^000000",
-				[6] = "",
-				[7] = "<NAVI>[Tzerero]<INFO>aldeba_in,223,167,0,101,0,</INFO></NAVI>",
-				[8] = "",
-				[9] = "Super Novice characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
-				[10] = "<TIPBOX>-Hyper Novice<INFO>4250</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "<TIPBOX>»Previous Page<INFO>9039</INFO></TIPBOX>",
-				[13] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9044] = {
-		Title = "JQ Doram Race Guide",
-		Page = {
-			[1] = {
-				[1] = "Doram have exceptional abilities as Summoner and generally choose the path of becoming a Summoner.",
-				[2] = "The adventure of a newly debuted Doram Summoner across Midgard begins now.",
-				[3] = "",
-				[4] = "Summoner characters with Base Level 200 and Job Level 60 or higher can change to an advanced expanded class.",
-				[5] = "<TIPBOX>-Spirit Handler<INFO>4251</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous Page<INFO>9039</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9047] = {
-		Title = "JQ Star Emperor Job Change",
-		Page = {
-			[1] = {
-				[1] = "Among the Taekwon Master who wield the power of the sun, moon, and stars, those who sought broader knowledge to strengthen their power learned the knowledge of the universe, the principle of all things, and came to call themselves Star Emperors.",
-				[2] = "^663399§Base Level 99 or higher^000000",
-				[3] = "^663399§Job Level 50 or higher^000000",
-				[4] = "^663399§Target: Taekwon Master^000000",
-				[5] = "",
-				[6] = "<NAVI>[Man in Star Emperor Uniform]<INFO>payon,171,171,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "Star Emperor characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
-				[9] = "<TIPBOX>-Sky Emperor<INFO>4252</INFO></TIPBOX>",
-				[10] = "",
-				[11] = "<TIPBOX>»Previous Page<INFO>9045</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9048] = {
-		Title = "JQ Soul Reaper Job Change",
-		Page = {
-			[1] = {
-				[1] = "The great Soul Linker who gained enlightenment about soul energy became a Soul Reaper, but could no longer return to the surface. Instead, she waits for a Soul Linker who will come to the afterlife to study souls, just as she did.",
-				[2] = "^663399§Base Level 99 or higher^000000",
-				[3] = "^663399§Job Level 50 or higher^000000",
-				[4] = "^663399§Target: Soul Linker^000000",
-				[5] = "",
-				[6] = "<NAVI>[Banyak]<INFO>pay_fild08,51,82,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "Soul Reaper characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
-				[9] = "<TIPBOX>-Soul Ascetic<INFO>4253</INFO></TIPBOX>",
-				[10] = "",
-				[11] = "<TIPBOX>»Previous Page<INFO>9046</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9049] = {
-		Title = "JQ Kagerou/Oboro Job Change",
-		Page = {
-			[1] = {
-				[1] = "The clan that had long held its breath while hiding in the Shadow of the world revealed itself when an age of disorder and chaos arrived, but no one has yet appeared to inherit their true name.",
-				[2] = "^663399§Base Level 99 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Ninja^000000",
-				[5] = "",
-				[6] = "<NAVI>[Road to the Ninja Job Change Office]<INFO>que_ng,28,156,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "Kagerou/Oboro characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
-				[9] = "<TIPBOX>-Shinkiro/Shiranui<INFO>4254</INFO></TIPBOX>",
-				[10] = "",
-				[11] = "<TIPBOX>»Previous Page<INFO>9041</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[9050] = {
-		Title = "JQ Rebellion Job Change",
-		Page = {
-			[1] = {
-				[1] = "Rebellion, the advanced class of Gunslinger who can skillfully handle all firearms, can not only make use of every firearm, but also mark targets or deal powerful damage to marked targets.",
-				[2] = "^663399§Base Level 99 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Gunslinger^000000",
-				[5] = "",
-				[6] = "<NAVI>[Suspicious Man]<INFO>moc_fild12,261,318,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "Rebellion characters with Base Level 200 and Job Level 70 or higher can change to an advanced expanded class.",
-				[9] = "<TIPBOX>-Night Watch<INFO>4255</INFO></TIPBOX>",
-				[10] = "",
-				[11] = "<TIPBOX>»Previous Page<INFO>9042</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4249] = {
-		Title = "Expanded Class Advanced Job Change Guide",
-		Page = {
-			[1] = {
-				[1] = "Expanded classes with Base Level 200 and Job Level 70 or higher can change to advanced expanded classes.",
-				[2] = "<TIPBOX>-Hyper Novice<INFO>4250</INFO></TIPBOX>",
-				[3] = "<TIPBOX>-Spirit Handler<INFO>4251</INFO></TIPBOX>",
-				[4] = "<TIPBOX>-Sky Emperor<INFO>4252</INFO></TIPBOX>",
-				[5] = "<TIPBOX>-Soul Ascetic<INFO>4253</INFO></TIPBOX>",
-				[6] = "<TIPBOX>-Shinkiro/Shiranui<INFO>4254</INFO></TIPBOX>",
-				[7] = "<TIPBOX>-Night Watch<INFO>4255</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»Character: Jobs<INFO>9031</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4250] = {
-		Title = "JQ Hyper Novice Job Change",
-		Page = {
-			[1] = {
-				[1] = "Hyper Novice, which changes from Super Novice, further studies skills from other classes, improves them so weaker Novices can make better use of them, and recreates them as unique enhancement skills. Super Novice is still weak, but uses these improved skills to subdue enemies in an instant.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Super Novice^000000",
-				[5] = "",
-				[6] = "<NAVI>[Grape]<INFO>aldebaran,110,70,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Super Novice Job Change<INFO>9043</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4251] = {
-		Title = "JQ Spirit Handler Job Change",
-		Page = {
-			[1] = {
-				[1] = "Spirit Handler, which changes from Summoner, walks a new path after meeting special spirit beasts. Doram who become Spirit Handler can use the power of mighty spirit beasts to enjoy even more exciting adventures with their companions.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 60 or higher^000000",
-				[4] = "^663399§Target: Summoner^000000",
-				[5] = "",
-				[6] = "<NAVI>[Request Board]<INFO>payon,165,116,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Doram Race Guide<INFO>9044</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4252] = {
-		Title = "JQ Sky Emperor Job Change",
-		Page = {
-			[1] = {
-				[1] = "Star Emperor, who has realized the laws of Celestial Movement, is reborn as Sky Emperor and becomes able to focus and wield the energies of the sun, moon, and stars.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Star Emperor^000000",
-				[5] = "",
-				[6] = "<NAVI>[Sign]<INFO>payon,213,202,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Star Emperor Job Change<INFO>9047</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4253] = {
-		Title = "JQ Soul Ascetic Job Change",
-		Page = {
-			[1] = {
-				[1] = "Soul Ascetic, which changes from Soul Reaper, has trained in talisman arts as a powerful means to support soul manipulation. Soul Ascetic can use various talismans to perform more powerful support and attack skills.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Soul Reaper^000000",
-				[5] = "",
-				[6] = "<NAVI>[Clerk]<INFO>payon,197,119,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Soul Reaper Job Change<INFO>9048</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4254] = {
-		Title = "JQ Shinkiro/Shiranui Job Change",
-		Page = {
-			[1] = {
-				[1] = "Shinkiro/Shiranui, which change from Kagerou/Oboro, have learned the lost secret arts of the ancient Ninja and can use powerful stealth arts and ninjutsu.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Kagerou/Oboro^000000",
-				[5] = "",
-				[6] = "<NAVI>[Seoyeon]<INFO>amatsu,82,118,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Kagerou/Oboro Job Change<INFO>9049</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4255] = {
-		Title = "JQ Night Watch Job Change",
-		Page = {
-			[1] = {
-				[1] = "Rebellion chooses to become Night Watch, a watcher who monitors corporations and governments for the stability of the people. You can enjoy the explosive combat of Night Watch, heavily armed with powerful firearms.",
-				[2] = "^663399§Base Level 200 or higher^000000",
-				[3] = "^663399§Job Level 70 or higher^000000",
-				[4] = "^663399§Target: Rebellion^000000",
-				[5] = "",
-				[6] = "<NAVI>[Yana]<INFO>einbroch,313,324,0,101,0,</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»JQ Rebellion Job Change<INFO>9050</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Expanded Class Advanced Job Change Guide<INFO>4249</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[5001] = {
-		Title = "MD Geffen Night Arena(210)#GeffenNightArenaTournamentHero'sTraceMagic",
-		Page = {
-			[1] = {
-				[1] = "There is intelligence that there is a place where the fighters who were active in the Magic Tournament take off their masks and brawl. Perhaps if you ask the gruff-looking man, you can get some useful information?",
-				[2] = "",
-				[3] = "» Dungeon Layout",
-				[4] = "§ Can be challenged repeatedly once every 3 days",
-				[5] = "§ Time limit: 60 minutes",
-				[6] = "(However, each round has a 1-minute time limit)",
-				[7] = "§ Level 210 or higher",
-				[8] = "",
-				[9] = "Initial Starting Point",
-				[10] = "<NAVI>[Gruff-Looking Man]<INFO>geffen_in,78,62,0,101,0</INFO></NAVI>",
-				[11] = "",
-				[12] = "Dungeon Entrance Location",
-				[13] = "<NAVI>[Abandoned Portal]<INFO>dali02,80,61,0,101,0</INFO></NAVI>",
-				[14] = "",
-				[15] = "Equipment Exchange Location",
-				[16] = "<NAVI>[Abandoned Vending Machine]<INFO>dali02,83,67,0,101,0</INFO></NAVI>",
-				[17] = "",
-				[18] = "<TIPBOX>»Previous Page<INFO>7129</INFO></TIPBOX>",
-				[19] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6095] = {
-		Title = "Airship Crash Site#Airship#Crash Site#Memorial#Side Story#Hero's Trail#",
-		Page = {
-			[1] = {
-				[1] = "Hero's Trail Side Story! Airship Crash Site",
-				[2] = "A Dimensional Gap leading to the Mjolnir Mountains, where the airship crashed, was discovered by a Laphine. Explore the hollow found at the crash site.",
-				[3] = "<NAVI>[Dr. Dry Circle Strong]<INFO>dali02,137,86,0,101,0</INFO></NAVI>",
-				[4] = "",
-				[5] = "» Quest Requirements",
-				[6] = "^663399§ Level 200^000000",
-				[7] = "",
-				[8] = "<TIPBOX>»View Airship Crash Site Rewards<INFO>6096</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6096] = {
-		Title = "Airship Crash Site Rewards#Airship#Crash Site#Memorial#Side Story#Hero's Trail#Rewards#",
-		Page = {
-			[1] = {
-				[1] = "<ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM>, obtainable from Airship Crash Site, can be exchanged for various rewards.",
-				[2] = "» Elixirs & Storage Devices",
-				[3] = "<ITEM>[Purified Growth Potion]<INFO>100460</INFO></ITEM>",
-				[4] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x5",
-				[5] = "",
-				[6] = "<ITEM>[Purple Special Storage Device]<INFO>100475</INFO></ITEM>",
-				[7] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[8] = "§ <ITEM>[Purified Growth Potion]<INFO>100460</INFO></ITEM> x10",
-				[9] = "",
-				[10] = "» Unknown Boots & Enhancement Items",
-				[11] = "<ITEM>[Unknown Power Boots]<INFO>470071</INFO></ITEM>",
-				[12] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[13] = "",
-				[14] = "<ITEM>[Unknown Dexterity Boots]<INFO>470072</INFO></ITEM>",
-				[15] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[16] = "",
-				[17] = "<ITEM>[Unknown Vitality Boots]<INFO>470073</INFO></ITEM>",
-				[18] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[19] = "",
-				[20] = "<ITEM>[Unknown Magic Boots]<INFO>470074</INFO></ITEM>",
-				[21] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[22] = "",
-				[23] = "<ITEM>[Unknown Agility Boots]<INFO>470076</INFO></ITEM>",
-				[24] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[25] = "",
-				[26] = "<ITEM>[Unknown Luck Boots]<INFO>470077</INFO></ITEM>",
-				[27] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x25",
-				[28] = "",
-				[29] = "<ITEM>[Magic-Charged Orb]<INFO>100476</INFO></ITEM>",
-				[30] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x5",
-				[31] = "§ 30,000 Zeny",
-				[32] = "",
-				[33] = "» Card Albums",
-				[34] = "<ITEM>[Contaminated Card Album]<INFO>100462</INFO></ITEM>",
-				[35] = "§ <ITEM>[Magic-Infused Stone]<INFO>1000363</INFO></ITEM> x50",
-				[36] = "",
-				[37] = "<TIPBOX>»View Airship Crash Site<INFO>6095</INFO></TIPBOX>",
-				[38] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6057] = {
-		Title = "Episode 14.2 Eclage",
-		Page = {
-			[1] = {
-				[1] = "Episode 14.2",
-				[2] = "Eclage",
-				[3] = "",
-				[4] = "»Eclage Main Quests",
-				[5] = "<TIPBOX>Q Eclage Entrance<INFO>6058</INFO></TIPBOX>",
-				[6] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q Dreaming Time (120)<INFO>6060</INFO></TIPBOX>",
-				[8] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q A Rumor About the King (120)<INFO>6062</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Kardui's Big Brother (120)<INFO>6063</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q The Missing Orb (120)<INFO>6064</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "»Eclage General Quests",
-				[14] = "<TIPBOX>Q Light & Darkness (120)<INFO>6065</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q The Case of the Mysterious Burglar (120)<INFO>6066</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q Pranksters of Eclage (120)<INFO>6068</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Wish to Be Big and Beautiful (120)<INFO>6069</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Getting Back Professor Worm's Memory (120)<INFO>6070</INFO></TIPBOX>",
-				[20] = "",
-				[21] = "»Eclage Repeatable Quests",
-				[22] = "<TIPBOX>Q Yai of the Wild (120)<INFO>6071</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Deliveryman That Runs Through Space (120)<INFO>6072</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Troublemakers in the Land of Blooming Flowers (120)<INFO>6073</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Laphines That Love the Land (120)<INFO>6074</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Lost Adventurers (120)<INFO>6075</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q Food Supply (120)<INFO>6076</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q Dusting Off (120)<INFO>6077</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q Collecting Souvenirs (120)<INFO>6078</INFO></TIPBOX>",
-				[30] = "",
-				[31] = "»Eclage Other",
-				[32] = "<TIPBOX>Glove Socket Activation<INFO>6079</INFO></TIPBOX>",
-				[33] = "<TIPBOX>Costume Headgear Crafting<INFO>6080</INFO></TIPBOX>",
-				[34] = "",
-				[35] = "<TIPBOX>»See Episode 14<INFO>4103</INFO></TIPBOX>",
-				[36] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6058] = {
-		Title = "Q Eclage Entrance",
-		Page = {
-			[1] = {
-				[1] = "First-time visitors to Eclage must fill out the required documents here before entering. Due to the recent increase in visitors from the Midgard continent, this procedure has become necessary. Thank you for your understanding.",
-				[2] = "<NAVI>[Security Guard]<INFO>ecl_fild01,94,322,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "None",
-				[6] = "",
-				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6059] = {
-		Title = "Q Goliath (120)",
-		Page = {
-			[1] = {
-				[1] = "Could you bring me a new bridge piece for the repairs? I'll use magic to keep the bridge in place so no one falls while passing by!",
-				[2] = "<NAVI>[Fairy Carpenter]<INFO>eclage,102,32,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Eclage Entrance<INFO>6058</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6060] = {
-		Title = "Q Dreaming Time (120)",
-		Page = {
-			[1] = {
-				[1] = "You're heading to Eclage now, right? On your way, could you tell my friend Glacies near the entrance that I don't think I'll be able to make it today?",
-				[2] = "<NAVI>[Fairy Carpenter]<INFO>eclage,102,32,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Eclage Entrance<INFO>6058</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6061] = {
-		Title = "Q Encounter in a Strange Land (120)",
-		Page = {
-			[1] = {
-				[1] = "Come over and let's have a chat. I'm Fome, from central Alfheim. And you are...",
-				[2] = "<NAVI>[Traveler Fome]<INFO>ecl_in01,32,52,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6062] = {
-		Title = "Q A Rumor About the King (120)",
-		Page = {
-			[1] = {
-				[1] = "Let's ask various people around Eclage about the rumors surrounding the new king.",
-				[2] = "<NAVI>[Traveler Fome]<INFO>ecl_in01,32,52,0,101,0</INFO></NAVI>",
-				[3] = "<NAVI>[Eclage Guard Leo]<INFO>eclage,112,40,0,101,0</INFO></NAVI>",
-				[4] = "<NAVI>[Laphine in Conversation]<INFO>eclage,274,294,0,101,0</INFO></NAVI>",
-				[5] = "<NAVI>[Eclage Resident]<INFO>eclage,275,294,0,101,0</INFO></NAVI>",
-				[6] = "<NAVI>[Resting Laphine]<INFO>ecl_in03,244,57,0,101,0</INFO></NAVI>",
-				[7] = "<NAVI>[Laphine on Duty]<INFO>ecl_in03,245,54,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "» Quest Requirements",
-				[10] = "^663399§Level 120^000000",
-				[11] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6063] = {
-		Title = "Q Kardui's Big Brother (120)",
-		Page = {
-			[1] = {
-				[1] = "My older brother is in Bifrost Tower. I'd like you to deliver a letter to him. It's a very personal matter, so I'm asking you as a friend. Will you do it?",
-				[2] = "<NAVI>[Mayor Jun Kardui]<INFO>ecl_in03,41,90,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q A Rumor About the King (120)<INFO>6062</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6064] = {
-		Title = "Q The Missing Orb (120)",
-		Page = {
-			[1] = {
-				[1] = "It wouldn't look good for either me or Kardui to get directly involved. I'm counting on you. If you learn anything, come to where Kardui is.",
-				[2] = "<NAVI>[Hisie]<INFO>ecl_tdun04,32,35,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q A Rumor About the King (120)<INFO>6062</INFO></TIPBOX>",
-				[8] = "<TIPBOX>Q Kardui's Big Brother (120)<INFO>6063</INFO></TIPBOX>",
-				[9] = "",
-				[10] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[11] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6065] = {
-		Title = "Q Light & Darkness (120)",
-		Page = {
-			[1] = {
-				[1] = "Please, I beg you. Make Mr. Clever stop talking. I've been listening to him for a year, and I'm about to break out in hives.",
-				[2] = "<NAVI>[Prison Guard]<INFO>ecl_in02,133,115,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX> In Progress",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6066] = {
-		Title = "Q The Case of the Mysterious Burglar (120)",
-		Page = {
-			[1] = {
-				[1] = "What's that strange sound? I think I should go in and check it out.",
-				[2] = "<NAVI>[Location of the Suspicious Sound]<INFO>eclage,154,52,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6067] = {
-		Title = "Q Laphine Pilly (120)",
-		Page = {
-			[1] = {
-				[1] = "Look at this beautiful field. Every little blade of grass and every branch is alive with beauty...",
-				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6068] = {
-		Title = "Q Pranksters of Eclage (120)",
-		Page = {
-			[1] = {
-				[1] = "Several things have gone missing. This seems a little too strange to be just the pranksters' doing, doesn't it?",
-				[2] = "<NAVI>[Eirinn]<INFO>ecl_in02,160,37,0,101,0</INFO></NAVI>",
-				[3] = "<NAVI>[Bourbon]<INFO>ecl_in03,175,69,0,101,0</INFO></NAVI>",
-				[4] = "<NAVI>[Cecilia]<INFO>ecl_in01,26,88,0,101,0</INFO></NAVI>",
-				[5] = "",
-				[6] = "» Quest Requirements",
-				[7] = "^663399§Level 120^000000",
-				[8] = "",
-				[9] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6069] = {
-		Title = "Q Wish to Be Big and Beautiful (120)",
-		Page = {
-			[1] = {
-				[1] = "My brother and I only kept in touch by letter. When the letters stopped, I rushed here to see him, only to find out he'd been taken to prison. Could you deliver my letter to him?",
-				[2] = "<NAVI>[Wuhari]<INFO>eclage,282,255,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6070] = {
-		Title = "Q Getting Back Professor Worm's Memory (120)",
-		Page = {
-			[1] = {
-				[1] = "You have something you want to ask, don't you? My memory may have gotten worse, but my intuition has become incredibly sharp! If you want the answer you're looking for, help me recover my memories!",
-				[2] = "<NAVI>[Professor Worm]<INFO>ecl_tdun04,26,39,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6071] = {
-		Title = "Q Yai of the Wild (120)",
-		Page = {
-			[1] = {
-				[1] = "The monster materials you brought me last time became popular among my friends. Would you mind getting a few more?",
-				[2] = "<NAVI>[Eclage Guard]<INFO>ecl_in01,82,70,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6072] = {
-		Title = "Q Deliveryman That Runs Through Space (120)",
-		Page = {
-			[1] = {
-				[1] = "Um, sorry to ask, but could you go to Splendide again today to pick up the mail?",
-				[2] = "<NAVI>[Eclage Messenger Roy]<INFO>ecl_fild01,205,86,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6073] = {
-		Title = "Q Troublemakers in the Land of Blooming Flowers (120)",
-		Page = {
-			[1] = {
-				[1] = "We've received many complaints that the Menblatts and Petals in the Land of Blooming Flowers are harassing travelers for no reason. Would you help me deal with them?",
-				[2] = "<NAVI>[Eclage Guard Leo]<INFO>eclage,112,40,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Encounter in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6074] = {
-		Title = "Q Laphines That Love the Land (120)",
-		Page = {
-			[1] = {
-				[1] = "Please let the Laphines know it's time to start work today!",
-				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6075] = {
-		Title = "Q Lost Adventurers (120)",
-		Page = {
-			[1] = {
-				[1] = "It's not really my responsibility, but I'd hate to see adventurers from another world get hurt. I think even the land itself would be saddened. Could you help me check that everyone is safe?",
-				[2] = "<NAVI>[Pilly]<INFO>ecl_fild01,190,93,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6076] = {
-		Title = "Q Food Supply (120)",
-		Page = {
-			[1] = {
-				[1] = "Food... I need food... Everything's starting to look yellow...",
-				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6077] = {
-		Title = "Q Dusting Off (120)",
-		Page = {
-			[1] = {
-				[1] = "They're hard to see and extremely annoying. Ah... It's not because I'm too lazy to deal with them myself. Hahaha...",
-				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6078] = {
-		Title = "Q Collecting Souvenirs (120)",
-		Page = {
-			[1] = {
-				[1] = "When I came to my senses, all the souvenirs you collected for me were gone! I'm sure I stored them right here...",
-				[2] = "<NAVI>[New Oz]<INFO>ecl_tdun03,68,80,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 120^000000",
-				[6] = "<TIPBOX>Q Laphine Pilly (120)<INFO>6067</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6079] = {
-		Title = "Glove Socket Activation",
-		Page = {
-			[1] = {
-				[1] = "I'm Natullo, a socket specialist. Bring me an item sold by my younger brother Napara and 5 <ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM>, and I'll open one socket for you.",
-				[2] = "<NAVI>[Socket Specialist Natullo]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Socket Targets",
-				[5] = "<ITEM>[Str Glove]<INFO>2917</INFO></ITEM>",
-				[6] = "<ITEM>[Int Glove]<INFO>2918</INFO></ITEM>",
-				[7] = "<ITEM>[Agi Glove]<INFO>2919</INFO></ITEM>",
-				[8] = "<ITEM>[Vit Glove]<INFO>2920</INFO></ITEM>",
-				[9] = "<ITEM>[Dex Glove]<INFO>2921</INFO></ITEM>",
-				[10] = "<ITEM>[Luk Glove]<INFO>2922</INFO></ITEM>",
-				[11] = "",
-				[12] = "» Cost",
-				[13] = "<ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM> 5",
-				[14] = "",
-				[15] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6080] = {
-		Title = "Costume Headgear Crafting",
-		Page = {
-			[1] = {
-				[1] = "Oh, goodness. The Laphines only care about decorating Yais, so I thought I'd starve because no one was interested in pretty hats. If there's a hat you've always wanted, choose one from the list.",
-				[2] = "<NAVI>[Replication Specialist Paltu]<INFO>ecl_in01,67,39,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Common Materials",
-				[5] = "<ITEM>[Splendide Coin]<INFO>6081</INFO></ITEM> 50",
-				[6] = "<ITEM>[Crystal Mirror]<INFO>747</INFO></ITEM> 4",
-				[7] = "<ITEM>[Fairy Magic Powder]<INFO>6395</INFO></ITEM> 1",
-				[8] = "<ITEM>[Emerald]<INFO>721</INFO></ITEM> 10",
-				[9] = "<ITEM>[Ruby]<INFO>723</INFO></ITEM> 10",
-				[10] = "<ITEM>[Topaz]<INFO>728</INFO></ITEM> 10",
-				[11] = "<ITEM>[Zircon]<INFO>729</INFO></ITEM> 10",
-				[12] = "",
-				[13] = "» Craftable List",
-				[14] = "<ITEM>[Frog Hat]<INFO>5447</INFO></ITEM>",
-				[15] = "<ITEM>[Romantic Flower]<INFO>2269</INFO></ITEM>",
-				[16] = "<ITEM>[Magestic Goat]<INFO>2256</INFO></ITEM>",
-				[17] = "<ITEM>[Blush]<INFO>5040</INFO></ITEM>",
-				[18] = "<ITEM>[Valkyrie Helm]<INFO>5171</INFO></ITEM>",
-				[19] = "<ITEM>[Deviruchi Hat]<INFO>5038</INFO></ITEM>",
-				[20] = "<ITEM>[Assassin Mask]<INFO>5096</INFO></ITEM>",
-				[21] = "<ITEM>[Elven Ears]<INFO>2286</INFO></ITEM>",
-				[22] = "<ITEM>[Hahoe Mask]<INFO>5176</INFO></ITEM>",
-				[23] = "<ITEM>[Boy's Cap]<INFO>5016</INFO></ITEM>",
-				[24] = "",
-				[25] = "<TIPBOX>»See Eclage Quests<INFO>6057</INFO></TIPBOX>",
-				[26] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7068] = {
-		Title = "Episode 17.2 Legacy of the Wise One",
-		Page = {
-			[1] = {
-				[1] = "The adventurer and their companions enter the mansion to reclaim it from the Illusion forces holding out inside Great Sage Varmundt's estate.",
-				[2] = "Expecting fierce resistance, the group braces themselves and enters, only to be greeted by some unexpected faces.",
-				[3] = "",
-				[4] = "Welcome, guests, to the Sage's Mansion.",
-				[5] = "",
-				[6] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX> completed",
-				[7] = "^663399§Level 130 or higher^000000",
-				[8] = "",
-				[9] = "»Starting Quest",
-				[10] = "<TIPBOX>Q Secret Entrance of the Mansion<INFO>7069</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "»Main Quests",
-				[13] = "<TIPBOX>Q Straggler in the Sewage<INFO>7070</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Mansion Guest<INFO>7071</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q What We Want to Know<INFO>7072</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Pest Extermination Operation<INFO>7073</INFO></TIPBOX>",
-				[17] = "",
-				[18] = "»Side Quests",
-				[19] = "<TIPBOX>Q Attend the Coronation<INFO>7074</INFO></TIPBOX>",
-				[20] = "<TIPBOX>Q Water Garden<INFO>7075</INFO></TIPBOX>",
-				[21] = "<TIPBOX>Q Quiet in the Library<INFO>7076</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Q Safe Warehouse<INFO>7077</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q The Bathhouse, Strange Creatures and Me<INFO>7078</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Breeding Grounds Forgotten by Time<INFO>7079</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Hidden Flower Garden<INFO>7080</INFO></TIPBOX>",
-				[26] = "",
-				[27] = "»Daily Quests",
-				[28] = "<TIPBOX>Q Sewage Treatment Plant, Power Plant No. 1<INFO>7081</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q Potato Chips Scattered by Illusion<INFO>7082</INFO></TIPBOX>",
-				[30] = "",
-				[31] = "<TIPBOX>»Ep17.2 Automatic Series<INFO>4111</INFO></TIPBOX>",
-				[32] = "",
-				[33] = "<TIPBOX>»Episode 17<INFO>4106</INFO></TIPBOX>",
-				[34] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7069] = {
-		Title = "Q Secret Entrance of the Mansion (130)",
-		Page = {
-			[1] = {
-				[1] = "The Sage's Mansion is finally open. But there is something odd about the entrance...",
-				[2] = "Pass through the sewage treatment plant leading into the mansion and check whether anyone has fallen behind.",
-				[3] = "",
-				[4] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 130 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Rookie]<INFO>sp_cor,255,285,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7070] = {
-		Title = "Q Straggler in the Sewage (130)",
-		Page = {
-			[1] = {
-				[1] = "While quickly pushing through the sewage treatment plant with your guard up, you hear a desperate voice from somewhere nearby.",
-				[2] = "You approach cautiously and find a familiar face... on the verge of death?!",
-				[3] = "",
-				[4] = "<TIPBOX>»Secret Entrance of the Mansion<INFO>7069</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 130 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[???????????????]<INFO>ba_pw02,93,93,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7071] = {
-		Title = "Q Mansion Guest (130)",
-		Page = {
-			[1] = {
-				[1] = "The automatic dolls that guarded Varmundt's enormous mansion strangely welcome the adventurers they have never met and offer their cooperation.",
-				[2] = "Alpha registers the guests according to procedure, but says a problem has occurred and asks the adventurer for help.",
-				[3] = "",
-				[4] = "- A daily quest becomes available after completing this quest.",
-				[5] = "No Signal (130)",
-				[6] = "",
-				[7] = "<TIPBOX>»Straggler in the Sewage<INFO>7070</INFO></TIPBOX> completed",
-				[8] = "^663399§Level 130 or higher^000000",
-				[9] = "",
-				[10] = "<NAVI>[Mansion Manager α]<INFO>ba_maison,74,150,0,101,0</INFO></NAVI>",
-				[11] = "",
-				[12] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[13] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7072] = {
-		Title = "Q What We Want to Know (130)",
-		Page = {
-			[1] = {
-				[1] = "After reexamining the old mercenary rebellion using government records, Tess finds discrepancies when comparing them with the testimony of Rebellion elders and is left puzzled.",
-				[2] = "He decides to reinvestigate by questioning witnesses who still remember exactly how the mansion looked when it served as a base during the mercenary rebellion.",
-				[3] = "",
-				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 130 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Philopontes]<INFO>ba_in01,206,106,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7073] = {
-		Title = "Q Pest Extermination Operation (130)",
-		Page = {
-			[1] = {
-				[1] = "After securing a promise of corporate responsibility, the adventurer tours the mansion and, at the manager's request, agrees to collect the cores of broken automatic dolls.",
-				[2] = "Then, an unexpected person suddenly appears before them...!",
-				[3] = "With a radar for tracking Illusion in hand, the adventurers pursue them to the bitter end!",
-				[4] = "",
-				[5] = "- Two daily quests become available after completing this quest.",
-				[6] = "Hey! Sweetie (130)",
-				[7] = "Core Collection (130)",
-				[8] = "",
-				[9] = "<TIPBOX>»What We Want to Know<INFO>7072</INFO></TIPBOX> completed",
-				[10] = "^663399§Level 130 or higher^000000",
-				[11] = "",
-				[12] = "<NAVI>[Rookie]<INFO>ba_maison,116,67,0,101,0</INFO></NAVI>",
-				[13] = "",
-				[14] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[15] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7074] = {
-		Title = "Q Attend the Coronation (130)",
-		Page = {
-			[1] = {
-				[1] = "The long journey began with the coronation of the Rune-Midgarts Kingdom and the stolen Terra Gloria.",
-				[2] = "Now that everything is beginning to return to its rightful place, let us witness the birth of a new king.",
-				[3] = "",
-				[4] = "<TIPBOX>»Pest Extermination Operation<INFO>7073</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 130 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Crux]<INFO>ba_maison,33,220,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7075] = {
-		Title = "Q Water Garden (130)",
-		Page = {
-			[1] = {
-				[1] = "The scientific criminal Elyumina fell in love at first sight with the mansion's automatic dolls. Unfortunately, the feeling was not mutual.",
-				[2] = "How about finding medicine for Elyumina, who has fallen ill from her unrequited love? Like it or not, you are all in the same boat now.",
-				[3] = "",
-				[4] = "- Four daily quests become available after completing this quest.",
-				[5] = "Whereabouts of the Gardener (130)",
-				[6] = "Hunt Silva Papilia (130)",
-				[7] = "Hunt Gran Papilia (180)",
-				[8] = "MD Water Garden (130, 180)",
-				[9] = "",
-				[10] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[11] = "^663399§Level 130 or higher^000000",
-				[12] = "",
-				[13] = "<NAVI>[Rensiz]<INFO>ba_pw02,46,267,0,101,0</INFO></NAVI>",
-				[14] = "",
-				[15] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7076] = {
-		Title = "Q Quiet in the Library (130)",
-		Page = {
-			[1] = {
-				[1] = "Tamarin and the others head to the library to investigate the legacy left by the Sage. The mansion may be exceptionally well preserved, but this is too much... and there is even a mysterious visitor?",
-				[2] = "",
-				[3] = "- Three daily quests become available after completing this quest.",
-				[4] = "Ultimate Scrap Collection (130)",
-				[5] = "Ultimate Bookworm (130)",
-				[6] = "Ultimate Book Organization (130)",
-				[7] = "",
-				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[9] = "^663399§Level 130 or higher^000000",
-				[10] = "",
-				[11] = "<NAVI>[Tamarin]<INFO>ba_maison,70,145,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7077] = {
-		Title = "Q Safe Warehouse (160)",
-		Page = {
-			[1] = {
-				[1] = "The Great Sage's estate has several enormous warehouses befitting its size. While looking around one of them, the adventurer unexpectedly ends up running errands for an extreme-minded automatic doll.",
-				[2] = "",
-				[3] = "- Two daily quests become available after completing this quest.",
-				[4] = "Organize the Ground-Floor Warehouse (160)",
-				[5] = "Organize the Basement Warehouse (170)",
-				[6] = "",
-				[7] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[8] = "^663399§Level 160 or higher^000000",
-				[9] = "",
-				[10] = "<NAVI>[Jjak]<INFO>ba_2whs01,150,51,0,101,0</INFO></NAVI>",
-				[11] = "",
-				[12] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[13] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7078] = {
-		Title = "Q The Bathhouse, Strange Creatures and Me (130)",
-		Page = {
-			[1] = {
-				[1] = "After passing through the sewage treatment plant, you arrive at the bathhouse to wash off the grime. However, entry is blocked because strange creatures have appeared inside.",
-				[2] = "An old mansion just would not be complete without at least one ghost.",
-				[3] = "",
-				[4] = "- Two daily quests become available after completing this quest.",
-				[5] = "Between the Hot and Cold Baths (130)",
-				[6] = "Bathhouse Cleaning in Progress (130)",
-				[7] = "",
-				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[9] = "^663399§Level 130 or higher^000000",
-				[10] = "",
-				[11] = "<NAVI>[Gentleman]<INFO>ba_in01,384,38,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7079] = {
-		Title = "Q Breeding Grounds Forgotten by Time (130)",
-		Page = {
-			[1] = {
-				[1] = "A magnificent and beautiful breeding ground stands in one corner of the grand estate. It is home to cats and Pitayas.",
-				[2] = "How about taking a tour of the breeding ground and trying the harvest experience under the guidance of the automatic dolls?",
-				[3] = "",
-				[4] = "- Two daily quests become available after completing this quest.",
-				[5] = "Harvest Pitaya Tails (130)",
-				[6] = "Play with the Pitayas (150)",
-				[7] = "",
-				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[9] = "^663399§Level 130 or higher^000000",
-				[10] = "",
-				[11] = "<NAVI>[Ruinan]<INFO>ba_maison,311,206,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7080] = {
-		Title = "Q Hidden Flower Garden (130)",
-		Page = {
-			[1] = {
-				[1] = "The automatic dolls finished their assignments but had no one to inspect them, so they have been waiting endlessly. They want to appoint the adventurer, whose magic reading resembles Varmundt's, as a temporary administrator to evaluate their work.",
-				[2] = "But it seems each administrator doll has a different idea in mind...?",
-				[3] = "",
-				[4] = "- Two daily quests become available after completing this quest.",
-				[5] = "Security Area 1 (130)",
-				[6] = "Security Area 2 (180)",
-				[7] = "",
-				[8] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[9] = "^663399§Level 130 or higher^000000",
-				[10] = "",
-				[11] = "<NAVI>[Garden Access Manager]<INFO>ba_maison,120,321,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7081] = {
-		Title = "Q Sewage Treatment Plant, Power Plant No. 1 (130)",
-		Page = {
-			[1] = {
-				[1] = "Cleaning robots are so cute... The small and adorable Cleaning Robot Ω is sad because terrifying monsters are keeping it from cleaning.",
-				[2] = "Defeat the monsters in the sewage treatment plant and Power Plant No. 1 for the little cleaning robot.",
-				[3] = "",
-				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 130 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Cleaning Robot Ω]<INFO>ba_in01,30,329,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7082] = {
-		Title = "Q Potato Chips Scattered by Illusion (180)",
-		Page = {
-			[1] = {
-				[1] = "Illusion scattered signal-jamming chips throughout Power Plant No. 2 to interfere with the automatic dolls' communications.",
-				[2] = "They are deadly to automatic dolls, but to a living adventurer they look like delicious, nutritious snacks. Let me try one.",
-				[3] = "",
-				[4] = "<TIPBOX>»Mansion Guest<INFO>7071</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 180 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Eorpa]<INFO>ba_maison,79,278,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Previous page<INFO>7068</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8118] = {
-		Title = "Episode 16.1 Banquet for Heroes",
-		Page = {
-			[1] = {
-				[1] = "The Seven Royal Families wish to entrust an important task to the hero who returned from the expedition to the New World.",
-				[2] = "",
-				[3] = "»Main Quests",
-				[4] = "<TIPBOX>Q Banquet for Heroes (100)<INFO>8119</INFO></TIPBOX>",
-				[5] = "<TIPBOX>Q Blessing Ritual (100)<INFO>8120</INFO></TIPBOX>",
-				[6] = "<TIPBOX>Q Clue to the Truth (100)<INFO>8121</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "»General Quests",
-				[9] = "<TIPBOX>Q House Walter (100)<INFO>8122</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q House Wigner (100)<INFO>8123</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q House Roegenburg (100)<INFO>8124</INFO></TIPBOX>",
-				[12] = "<TIPBOX>Q House Georg (100)<INFO>8125</INFO></TIPBOX>",
-				[13] = "<TIPBOX>Q Why Am I Preparing the Banquet? (100)<INFO>8130</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Prontera Dungeon (100)<INFO>8134</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Prontera Underground Prison (100)<INFO>8135</INFO></TIPBOX>",
-				[16] = "",
-				[17] = "»Repeatable Quests",
-				[18] = "<TIPBOX>Q An Unreachable Past (100)<INFO>8126</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Please Deliver My Feelings (100)<INFO>8127</INFO></TIPBOX>",
-				[20] = "<TIPBOX>Q Jewels and Fabric (100)<INFO>8128</INFO></TIPBOX>",
-				[21] = "<TIPBOX>Q Martial Training (100)<INFO>8129</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Q Unexpected Sauce (100)<INFO>8131</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Whole-Roasted Griffon (100)<INFO>8132</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Washing Fifteen Plates (100)<INFO>8133</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q For a Precious Companion (100)<INFO>8136</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q No Eye for Beauty (100)<INFO>8137</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q A Clean Life (100)<INFO>8138</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q It's Dark, Human (100)<INFO>8139</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q A Fresh Prison Life (100)<INFO>8140</INFO></TIPBOX>",
-				[30] = "<TIPBOX>Q Suppressing the Darkness (100)<INFO>8141</INFO></TIPBOX>",
-				[31] = "<TIPBOX>Q Small but Annoying (100)<INFO>8142</INFO></TIPBOX>",
-				[32] = "",
-				[33] = "<TIPBOX>»Ep16.1 Honor Token Rewards<INFO>4108</INFO></TIPBOX>",
-				[34] = "<TIPBOX>»Ep16.1 Noblesse Series<INFO>4112</INFO></TIPBOX>",
-				[35] = "",
-				[36] = "<TIPBOX>»Episode 16<INFO>4105</INFO></TIPBOX>",
-				[37] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8119] = {
-		Title = "Q Banquet for Heroes (100)",
-		Page = {
-			[1] = {
-				[1] = "Royal messengers in Prontera, Geffen, and other regions are looking for the hero who returned from the New World expedition.",
-				[2] = "<TIPBOX>»New World Entry Quests<INFO>6015</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "Speak with one of the royal messengers below.",
-				[6] = "Prontera <NAVI>[Royal Messenger]<INFO>prontera,121,72,0,101,0</INFO></NAVI>",
-				[7] = "Geffen <NAVI>[Royal Messenger]<INFO>geffen,123,68,0,101,0</INFO></NAVI>",
-				[8] = "Payon <NAVI>[Royal Messenger]<INFO>payon,168,65,0,101,0</INFO></NAVI>",
-				[9] = "Morroc <NAVI>[Royal Messenger]<INFO>morocc,152,97,0,101,0</INFO></NAVI>",
-				[10] = "Alberta <NAVI>[Royal Messenger]<INFO>alberta,119,59,0,101,0</INFO></NAVI>",
-				[11] = "Aldebaran <NAVI>[Royal Messenger]<INFO>aldebaran,159,113,0,101,0</INFO></NAVI>",
-				[12] = "Juno <NAVI>[Royal Messenger]<INFO>yuno,162,132,0,101,0</INFO></NAVI>",
-				[13] = "Lighthalzen <NAVI>[Royal Messenger]<INFO>lighthalzen,150,100,0,101,0</INFO></NAVI>",
-				[14] = "Rachel <NAVI>[Royal Messenger]<INFO>rachel,119,131,0,101,0</INFO></NAVI>",
-				[15] = "Veins <NAVI>[Royal Messenger]<INFO>veins,200,108,0,101,0</INFO></NAVI>",
-				[16] = "",
-				[17] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[18] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8120] = {
-		Title = "Q Blessing Ritual (100)",
-		Page = {
-			[1] = {
-				[1] = "Bell, an attendant at Prontera Palace, has invited the adventurer to attend the banquet.",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8121] = {
-		Title = "Q Clue to the Truth (100)",
-		Page = {
-			[1] = {
-				[1] = "In a room of Prontera Palace, attendant Bell has summoned Nillem. What will you uncover about the royal family's past while investigating with him?",
-				[2] = "<TIPBOX>»Blessing Ritual<INFO>8120</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8122] = {
-		Title = "Q House Walter (100)",
-		Page = {
-			[1] = {
-				[1] = "You visited House Walter in Prontera Palace and heard Walter Eisenach's concerns.",
-				[2] = "<TIPBOX>»Blessing Ritual<INFO>8120</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Ian Walter]<INFO>prt_cas_q,20,184,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8123] = {
-		Title = "Q House Wigner (100)",
-		Page = {
-			[1] = {
-				[1] = "You visited House Wigner in Prontera Palace and were introduced to the three Wigner siblings.",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Le Vieux Wigner]<INFO>prt_cas_q,82,20,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8124] = {
-		Title = "Q House Roegenburg (100)",
-		Page = {
-			[1] = {
-				[1] = "You visited House Roegenburg in Prontera Palace and looked into the rumors surrounding the Roegenburg family.",
-				[2] = "<TIPBOX>»House Wigner<INFO>8123</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Maximilian Roegenburg]<INFO>prt_cas_q,90,186,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8125] = {
-		Title = "Q House Georg (100)",
-		Page = {
-			[1] = {
-				[1] = "You visited House Georg in Prontera Palace, met the queen, and learned about several rumors.",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Queen]<INFO>prt_cas_q,93,129,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8126] = {
-		Title = "Q An Unreachable Past (100)",
-		Page = {
-			[1] = {
-				[1] = "Friedrich S. Heine of Prontera Palace wants to cling to even the faintest hope each day.",
-				[2] = "<TIPBOX>»Clue to the Truth<INFO>8121</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Friedrich S. Heine]<INFO>prt_cas_q,21,83,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8127] = {
-		Title = "Q Please Deliver My Feelings (100)",
-		Page = {
-			[1] = {
-				[1] = "Jurgen Wigner of House Wigner in Prontera Palace seems to have found true love.",
-				[2] = "<TIPBOX>»House Wigner<INFO>8123</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Jurgen Wigner]<INFO>prt_cas_q,95,9,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8128] = {
-		Title = "Q Jewels and Fabric (100)",
-		Page = {
-			[1] = {
-				[1] = "The young lady of House Roegenburg wants a beautiful dress and rare accessories to match it.",
-				[2] = "<TIPBOX>»House Roegenburg<INFO>8124</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Agnes Roegenburg]<INFO>prt_cas_q,96,184,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8129] = {
-		Title = "Q Martial Training (100)",
-		Page = {
-			[1] = {
-				[1] = "The butler of House Richard believes you are capable of easily completing the family's martial training.",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[House Richard Butler]<INFO>prt_cas_q,80,80,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8130] = {
-		Title = "Q Why Am I Preparing the Banquet? (100)",
-		Page = {
-			[1] = {
-				[1] = "The royal head chef in the Prontera Palace kitchen is urging you to hurry and start preparing the banquet dishes!",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Royal Cook]<INFO>prt_cas,213,177,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8131] = {
-		Title = "Q Unexpected Sauce (100)",
-		Page = {
-			[1] = {
-				[1] = "For the perfect banquet, help the sauce master in the Prontera Palace kitchen make the perfect sauce.",
-				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Sauce Master]<INFO>prt_cas,319,211,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8132] = {
-		Title = "Q Whole-Roasted Griffon (100)",
-		Page = {
-			[1] = {
-				[1] = "In the Prontera Palace kitchen, today you roast Griffons once again. You also serve them.",
-				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Royal Head Chef]<INFO>prt_cas,309,200,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8133] = {
-		Title = "Q Washing Fifteen Plates (100)",
-		Page = {
-			[1] = {
-				[1] = "Empty plates that need washing are scattered all around the Prontera Palace dining hall. Somehow, there are even some on the floor.",
-				[2] = "<TIPBOX>»Why Am I Preparing the Banquet?<INFO>8130</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Dishwasher]<INFO>prt_cas,302,205,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8134] = {
-		Title = "Q Prontera Dungeon (100)",
-		Page = {
-			[1] = {
-				[1] = "The guard captain is looking for someone to help Prontera residents who are facing various problems.",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Attendant Bell]<INFO>prt_cas_q,26,30,0,101,0</INFO></NAVI> will guide you to the Guard Captain with Nillem.",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8135] = {
-		Title = "Q Prontera Underground Prison (100)",
-		Page = {
-			[1] = {
-				[1] = "I'm a big fan! Would you please inspect the Prontera Underground Prison and help resolve the prisoners' difficulties?",
-				[2] = "<TIPBOX>»Banquet for Heroes<INFO>8119</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Elond Lawrence]<INFO>prt_pri00,51,116,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8136] = {
-		Title = "Q For a Precious Companion (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 243AD265 in the Prontera Underground Prison hears a familiar voice they have longed for.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 243AD265]<INFO>prt_prison,243,259,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8137] = {
-		Title = "Q No Eye for Beauty (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 267BD184 in the Prontera Underground Prison needs more pretty eyes. Eyes.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 267BD184]<INFO>prt_prison,267,188,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8138] = {
-		Title = "Q A Clean Life (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 267BD184 wants to live a clean and hygienic life even inside a prison cell.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 267BD184]<INFO>prt_prison,260,154,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8139] = {
-		Title = "Q It's Dark, Human (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 95EB72 wants to drive away the darkness of the Prontera Underground Prison.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 95EB72]<INFO>prt_prison,101,72,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8140] = {
-		Title = "Q A Fresh Prison Life (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 117FM188 cannot stand the damp, humid interior of the Prontera Underground Prison.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 117FM188]<INFO>prt_prison,111,188,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8141] = {
-		Title = "Q Suppressing the Darkness (100)",
-		Page = {
-			[1] = {
-				[1] = "There is something essential for driving the dark darkness out of prisoner 103GD214's heart.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 103GD214]<INFO>prt_prison,98,214,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8142] = {
-		Title = "Q Small but Annoying (100)",
-		Page = {
-			[1] = {
-				[1] = "Prisoner 55HK115 seems to have something they absolutely must obtain, and intends to have you fetch it.",
-				[2] = "<TIPBOX>»Prontera Underground Prison<INFO>8135</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 100 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Prisoner 55HK115]<INFO>prt_prison,55,118,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Previous page<INFO>8118</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10001] = {
-		Title = "Episode 15.1 Phantasmagorika!!",
-		Page = {
-			[1] = {
-				[1] = "Phantasmagorika is a massive excavation project that tells the story of the secrets surrounding Verus City and the people who lived in its advanced civilization.",
-				[2] = "",
-				[3] = "",
-				[4] = "»Phantasmagorika Main Quests",
-				[5] = "<TIPBOX>Q To Phantasmagorika! (140)<INFO>10002</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "»Phantasmagorika Side Quests",
-				[8] = "<TIPBOX>Excavation Team Registration (140)<INFO>10003</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Atnaad Excavation Team (140)<INFO>10004</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Daily Performance Report (140)<INFO>10005</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "»Phantasmagorika General Quests",
-				[13] = "<TIPBOX>Q Clear the Passage (140)<INFO>10006</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Block the Threat (140)<INFO>10007</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q New Power Source (140)<INFO>10008</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Core Collection (140)<INFO>10009</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q A Lap Around the Area (140)<INFO>10010</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Blessing of Destruction Raid (140)<INFO>10011</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "<TIPBOX>»Episode 15<INFO>4104</INFO></TIPBOX>",
-				[21] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10002] = {
-		Title = "Q To Phantasmagorika! (140)",
-		Page = {
-			[1] = {
-				[1] = "Rekenber is recruiting capable people to join the Phantasmagorika project at the newly discovered ruins of Juperos!",
-				[2] = "<NAVI>[Promoter (Prontera)]<INFO>prontera,121,77,0,101,0</INFO></NAVI>",
-				[3] = "<NAVI>[Promoter (Morroc)]<INFO>morocc,208,287,0,101,0</INFO></NAVI>",
-				[4] = "<NAVI>[Promoter (Payon)]<INFO>payon,174,113,0,101,0</INFO></NAVI>",
-				[5] = "<NAVI>[Promoter (Geffen)]<INFO>geffen,135,64,0,101,0</INFO></NAVI>",
-				[6] = "<NAVI>[Promoter (Alberta)]<INFO>alberta,119,65,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "» Quest Requirements",
-				[9] = "^663399§Level 140^000000",
-				[10] = "",
-				[11] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10003] = {
-		Title = "Excavation Team Registration (140)",
-		Page = {
-			[1] = {
-				[1] = "Ask Nara at the Phantasmagorika Excavation Team reception desk to handle the registration procedure.",
-				[2] = "<NAVI>[Nara]<INFO>verus04,182,168,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 140^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10004] = {
-		Title = "Q Atnaad Excavation Team (140)",
-		Page = {
-			[1] = {
-				[1] = "After entering the Eden Group, you can receive instructions on how to join the Atnaad Excavation Team.",
-				[2] = "<NAVI>[Lime]<INFO>moc_para01,31,14,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 140^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10005] = {
-		Title = "Q Daily Performance Report (140)",
-		Page = {
-			[1] = {
-				[1] = "Submit the daily performance report, stamped by the leader of the Atnaad Excavation Team, to Commander Louis.",
-				[2] = "<NAVI>[Louis]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10006] = {
-		Title = "Q Clear the Passage (140)",
-		Page = {
-			[1] = {
-				[1] = "Eliminate the monsters in the passage toward the eastern ruins, then report back to Manager Michelle.",
-				[2] = "<NAVI>[Manager Michelle]<INFO>ver_eju,114,40,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10007] = {
-		Title = "Q Block the Threat (140)",
-		Page = {
-			[1] = {
-				[1] = "Aggressive mechanical monsters roam the main excavation site of Phantasmagorika. Defeat them so the work can proceed smoothly.",
-				[2] = "<NAVI>[Louis]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10008] = {
-		Title = "Q New Power Source (140)",
-		Page = {
-			[1] = {
-				[1] = "To help Lloyd's research, prepare 10 empty glass bottles and collect the condensed energy found among the mechanical debris.",
-				[2] = "<NAVI>[Lloyd]<INFO>verus03,103,177,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "<TIPBOX>Atnaad Excavation Team<INFO>10004</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10009] = {
-		Title = "Q Core Collection (140)",
-		Page = {
-			[1] = {
-				[1] = "To help Ian Atnaad's research, collect 20 operation control devices from the inner plaza.",
-				[2] = "<NAVI>[Ian Atnaad]<INFO>verus04,179,165,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "<TIPBOX>Excavation Team Registration<INFO>10003</INFO></TIPBOX>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10010] = {
-		Title = "Q A Lap Around the Area (140)",
-		Page = {
-			[1] = {
-				[1] = "Help the busy security captain Kesler by listening to the concerns of his officers: Salgran, Geref, Sweden, and Fifth.",
-				[2] = "<NAVI>[Security Captain Kesler]<INFO>verus04,133,212,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 140^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[10011] = {
-		Title = "Q Blessing of Destruction Raid (140)",
-		Page = {
-			[1] = {
-				[1] = "A random event! Stop the Blessing of Destruction group from attacking and destroying the ruins.",
-				[2] = "<NAVI>[Security Captain Kesler]<INFO>verus04,133,212,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "» Quest Requirements",
-				[5] = "^663399§Level 140^000000",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 15.1 Phantasmagorika!!<INFO>10001</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4217] = {
-		Title = "Episode 18 Direction of Prayer",
-		Page = {
-			[1] = {
-				[1] = "Airship Manager Ellie discovers from the information analyzed so far that Illusion is also active in Rachel. With the Rebellion needing to settle matters involving Varmundt's Mansion and the Republic, the adventurer heads to Rachel in their place, only to encounter distrust and agitation there.",
-				[2] = "",
-				[3] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "»Starting Quest",
-				[7] = "<TIPBOX>Q To the Holy Kingdom<INFO>4221</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "»Main Quests",
-				[10] = "<TIPBOX>Q Niren's Request<INFO>4222</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q Children in Gray<INFO>4223</INFO></TIPBOX>",
-				[12] = "<TIPBOX>Q Qualification for the Great Council<INFO>4224</INFO></TIPBOX>",
-				[13] = "<TIPBOX>Q Gray Wolf Forest Great Council<INFO>4225</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Origin of the Weapons<INFO>4226</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Rebels<INFO>4227</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Wolf in Sheep's Clothing<INFO>4228</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q When Dialogue Is Needed<INFO>4229</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Investigating the High Priest's Villa<INFO>4230</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "»Side Quests",
-				[21] = "<TIPBOX>Q Steward of Gray Wolf Village<INFO>4232</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Q I Can't Sleep<INFO>4233</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Collect the Stories<INFO>4234</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q This Isn't the Place<INFO>4235</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Our Daily Bread<INFO>4236</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Relic for Water Purification<INFO>4237</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q Belated Migration<INFO>4238</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q Where Is My Home?<INFO>4239</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q There Are No Bad Beasts<INFO>4240</INFO></TIPBOX>",
-				[30] = "<TIPBOX>Q Oz's Labyrinth and the Peddler<INFO>4241</INFO></TIPBOX>",
-				[31] = "<TIPBOX>Q Read the Room<INFO>4242</INFO></TIPBOX>",
-				[32] = "<TIPBOX>Q Even Children Know<INFO>4243</INFO></TIPBOX>",
-				[33] = "<TIPBOX>Q The Price of Labor<INFO>4244</INFO></TIPBOX>",
-				[34] = "<TIPBOX>Q Flower of the Gray Wolf Forest<INFO>4245</INFO></TIPBOX>",
-				[35] = "<TIPBOX>Q Flower Room Work<INFO>4246</INFO></TIPBOX>",
-				[36] = "<TIPBOX>Q Make Gray Wolf Forest Safer<INFO>4247</INFO></TIPBOX>",
-				[37] = "",
-				[38] = "<TIPBOX>»Ep18 Gray Wolf Series<INFO>4218</INFO></TIPBOX>",
-				[39] = "<TIPBOX>»Ep18 Adulter Fides Series<INFO>4219</INFO></TIPBOX>",
-				[40] = "<TIPBOX>»Ep18 Vivatus Fides Series<INFO>4220</INFO></TIPBOX>",
-				[41] = "",
-				[42] = "<TIPBOX>»Episode 18<INFO>4216</INFO></TIPBOX>",
-				[43] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
-				[44] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4221] = {
-		Title = "Q To the Holy Kingdom (170)",
-		Page = {
-			[1] = {
-				[1] = "The automatic dolls of Varmundt's Mansion, who said time was on our side, really did find a clue.",
-				[2] = "Where are the fugitives now, and what are they doing?",
-				[3] = "",
-				[4] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX> completed",
-				[5] = "^663399§Level 170 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Smart Ellie]<INFO>ba_in01,26,266,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4222] = {
-		Title = "Q Niren's Request (170)",
-		Page = {
-			[1] = {
-				[1] = "After learning about the intruders who entered the temple, Niren seems to have a request for the adventurer so she can focus on guarding the temple.",
-				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Security Officer Dent]<INFO>ra_temin,173,40,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4223] = {
-		Title = "Q Children in Gray (170)",
-		Page = {
-			[1] = {
-				[1] = "Maram, Niren's son, seems to have something urgent to take care of.",
-				[2] = "Is there anything the adventurer can help with?",
-				[3] = "<TIPBOX>»Niren's Request<INFO>4222</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Maram]<INFO>rachel,70,147,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4224] = {
-		Title = "Q Qualification for the Great Council (170)",
-		Page = {
-			[1] = {
-				[1] = "To attend the great council in Gray Wolf Village, you must first be accepted as a member of the village. Complete tasks around the village and eventually you will earn the right to attend the council.",
-				[2] = "»Complete 10 General Quests in Gray Wolf Village",
-				[3] = "<TIPBOX>»Steward of Gray Wolf Village<INFO>4232</INFO></TIPBOX>",
-				[4] = "<TIPBOX>»I Can't Sleep<INFO>4233</INFO></TIPBOX>",
-				[5] = "<TIPBOX>»Collect the Stories<INFO>4234</INFO></TIPBOX>",
-				[6] = "<TIPBOX>»This Isn't the Place<INFO>4235</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Our Daily Bread<INFO>4236</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»Relic for Water Purification<INFO>4237</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Belated Migration<INFO>4238</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»Where Is My Home?<INFO>4239</INFO></TIPBOX>",
-				[11] = "<TIPBOX>»There Are No Bad Beasts<INFO>4240</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»Oz's Labyrinth and the Peddler<INFO>4241</INFO></TIPBOX>",
-				[13] = "^663399§Level 170 or higher^000000",
-				[14] = "",
-				[15] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4225] = {
-		Title = "Q Gray Wolf Forest Great Council (170)",
-		Page = {
-			[1] = {
-				[1] = "After building ties with the people of Gray Wolf Forest and being accepted as one of them, the adventurer is recognized for those efforts and invited to the great council that will decide the forest's future.",
-				[2] = "The great council has finally begun. What will be the outcome of the meeting?",
-				[3] = "»Progress \"Qualification for the Great Council\"",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Village Boy]<INFO>wolfvill,180,179,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4226] = {
-		Title = "Q Origin of the Weapons (170)",
-		Page = {
-			[1] = {
-				[1] = "After a heated debate, the great council comes to an end. Among the dispersing crowd, Miriam notices something strange.",
-				[2] = "Several residents are unusually heavily armed. Where did those weapons come from, and why are the residents arming themselves?",
-				[3] = "<TIPBOX>»Gray Wolf Forest Great Council<INFO>4225</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Miriam]<INFO>wolfvill,148,151,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4227] = {
-		Title = "Q Rebels (170)",
-		Page = {
-			[1] = {
-				[1] = "While Suad is still pondering the weapons that appeared in Gray Wolf Village and where they came from, news arrives that a member of the village has attacked a merchant caravan.",
-				[2] = "<TIPBOX>»Origin of the Weapons<INFO>4226</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Suad]<INFO>wolfvill,140,112,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4228] = {
-		Title = "Q Wolf in Sheep's Clothing (170)",
-		Page = {
-			[1] = {
-				[1] = "At last, the people of Gray Wolf Village have gathered in front of the temple.",
-				[2] = "Will they be able to make their voices heard by the people of Rachel?",
-				[3] = "<TIPBOX>»Rebels<INFO>4227</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Ordinary Person]<INFO>rachel,169,245,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4229] = {
-		Title = "Q When Dialogue Is Needed (170)",
-		Page = {
-			[1] = {
-				[1] = "Shocked by the betrayal of a trusted companion, Suad and the priests are shaken. Before long, however, they regain their composure and decide to restore order to the village and the temple.",
-				[2] = "Miriam leaves for the place her father went to so she can investigate what happened.",
-				[3] = "<TIPBOX>»Wolf in Sheep's Clothing<INFO>4228</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Niren]<INFO>rachel,116,200,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4230] = {
-		Title = "Q Investigating the High Priest's Villa (170)",
-		Page = {
-			[1] = {
-				[1] = "It seems Illusion, working together with High Priest Amal, is behind everything. Can you discover what they are trying to do at the High Priest's villa and why they caused turmoil in Rachel?",
-				[2] = "<TIPBOX>»When Dialogue Is Needed<INFO>4229</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Meeting Point]<INFO>oz_dun01,223,116,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4232] = {
-		Title = "Q Steward of Gray Wolf Village (170)",
-		Page = {
-			[1] = {
-				[1] = "Hazar, the chief merchant steward of Gray Wolf Village, wants to train his disciple Kamil, but things do not seem to be going smoothly from the very beginning.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Hazar]<INFO>wolfvill,54,237,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4233] = {
-		Title = "Q I Can't Sleep (170)",
-		Page = {
-			[1] = {
-				[1] = "A child in Gray Wolf Forest looks exhausted from lack of sleep. Why have they been unable to sleep at all? The child seems to flinch every time the Firewind Kite cries. Let's hear what happened.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Ahir]<INFO>wolfvill,147,97,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4234] = {
-		Title = "Q Collect the Stories (170)",
-		Page = {
-			[1] = {
-				[1] = "Gudra may not look like a scholar, but is actually an excellent one. It seems Gudra wants to gather stories from the people of Gray Wolf Village for some kind of research. Can you help?",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Gudra]<INFO>wolfvill,61,170,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4235] = {
-		Title = "Q This Isn't the Place (170)",
-		Page = {
-			[1] = {
-				[1] = "Some young people have gathered by the quiet lakeside of Gray Wolf Village, muttering complaints about someone. Let's listen in and find out what they are talking about.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Julan]<INFO>wolfvill,85,111,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4236] = {
-		Title = "Q Our Daily Bread (170)",
-		Page = {
-			[1] = {
-				[1] = "Eruin, who lives in Gray Wolf Village, is a trap hunter. Every day, Eruin looks for workers to retrieve the game caught in the traps.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Eruin]<INFO>wolfvill,202,166,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4237] = {
-		Title = "Q Relic for Water Purification (170)",
-		Page = {
-			[1] = {
-				[1] = "Budan, who manages the water supply in Gray Wolf Village, is looking for someone to bring a sacred relic from Rachel for purifying drinking water.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "^663399§Required Quest for the Great Council^000000",
-				[5] = "",
-				[6] = "<NAVI>[Budan]<INFO>wolfvill,103,230,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4238] = {
-		Title = "Q Belated Migration (170)",
-		Page = {
-			[1] = {
-				[1] = "Horim, an employee at a hotel in Rachel, wants to leave for Gray Wolf Village.",
-				[2] = "Help Horim reach Gray Wolf Village.",
-				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "^663399§Required Quest for the Great Council^000000",
-				[6] = "",
-				[7] = "<NAVI>[Horim]<INFO>ra_in01,388,59,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4239] = {
-		Title = "Q Where Is My Home? (170)",
-		Page = {
-			[1] = {
-				[1] = "Gray Wolf Village was meant to become a place to call home, but achieving that hope is not easy.",
-				[2] = "What is Ezekiel planning?",
-				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "^663399§Required Quest for the Great Council^000000",
-				[6] = "",
-				[7] = "<NAVI>[Ezekiel]<INFO>wolfvill,171,253,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4240] = {
-		Title = "Q There Are No Bad Beasts (170)",
-		Page = {
-			[1] = {
-				[1] = "Humans are not the only members of Gray Wolf Village.",
-				[2] = "What is needed for everyone to live together in harmony?",
-				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "^663399§Required Quest for the Great Council^000000",
-				[6] = "",
-				[7] = "<NAVI>[Scania]<INFO>wolfvill,117,119,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4241] = {
-		Title = "Q Oz's Labyrinth and the Peddler (170)",
-		Page = {
-			[1] = {
-				[1] = "Crossing Oz's Labyrinth, the only route leading to Gray Wolf Village, is no easy task.",
-				[2] = "What kind of trouble is there in Oz's Labyrinth?",
-				[3] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[4] = "^663399§Level 170 or higher^000000",
-				[5] = "^663399§Required Quest for the Great Council^000000",
-				[6] = "",
-				[7] = "<NAVI>[Imril]<INFO>wolfvill,143,113,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4242] = {
-		Title = "Q Read the Room (170)",
-		Page = {
-			[1] = {
-				[1] = "Junok, a priest of Rachel, is deeply troubled by the conflict between immigrants and native residents. At Junok's request, investigate what kind of friction exists between the two sides.",
-				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Junok]<INFO>rachel,155,236,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4243] = {
-		Title = "Q Even Children Know (170)",
-		Page = {
-			[1] = {
-				[1] = "The adventurer finds a child in a corner of Rachel who seems to be excluded by several friends. What happened? Let's hear it directly from the child.",
-				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Samariam]<INFO>rachel,38,44,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4244] = {
-		Title = "Q The Price of Labor (170)",
-		Page = {
-			[1] = {
-				[1] = "In a residential area of Rachel, a poorly dressed person keeps sighing and staring at the sky. It seems something is troubling them... Let's hear the story.",
-				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Amodifin]<INFO>rachel,181,51,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4245] = {
-		Title = "Q Flower of the Gray Wolf Forest (170)",
-		Page = {
-			[1] = {
-				[1] = "An uncomfortable truth is revealed in an alley of Rachel. Even so, the child refuses to give up and wants to keep trying.",
-				[2] = "<TIPBOX>»To the Holy Kingdom<INFO>4221</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Abused Child]<INFO>rachel,176,80,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Flower Room Work<INFO>4246</INFO></TIPBOX> continues with.",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4246] = {
-		Title = "Q Flower Room Work (170)",
-		Page = {
-			[1] = {
-				[1] = "Mejai escaped the mistreatment she suffered in Rachel and started a business in pursuit of her dream. You are the partner who goes to Gray Wolf Forest every day to help with Mejai's business.",
-				[2] = "<TIPBOX>»Flower of the Gray Wolf Forest<INFO>4245</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Mejai]<INFO>rachel,70,135,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4247] = {
-		Title = "Q Make Gray Wolf Forest Safer (170)",
-		Page = {
-			[1] = {
-				[1] = "The gatekeeper at the entrance to Gray Wolf Village is constantly troubled by monsters from the forest. It would be nice if someone kind could make Gray Wolf Forest safer.",
-				[2] = "<TIPBOX>»Children in Gray<INFO>4223</INFO></TIPBOX> completed",
-				[3] = "^663399§Level 170 or higher^000000",
-				[4] = "",
-				[5] = "<NAVI>[Camper]<INFO>gw_fild01,32,101,0,101,0</INFO></NAVI>",
-				[6] = "",
-				[7] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4111] = {
-		Title = "Ep17.2 Automatic Series",
-		Page = {
-			[1] = {
-				[1] = "You can exchange <ITEM>[Varmundt Ticket]<INFO>1000103</INFO></ITEM> and <ITEM>[Cor Core]<INFO>1000104</INFO></ITEM>, obtained while progressing through the episode, for various useful items at the Varmundt Mansion inn.",
-				[2] = "",
-				[3] = "^663399§Exchange Location^000000",
-				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Automatic Armor Exchange",
-				[5] = "»<NAVI>[Yecheong]<INFO>ba_in01,87,380,0,101,0</INFO></NAVI> Module and Modification Device Exchange",
-				[6] = "»<NAVI>[Cubrain]<INFO>ba_in01,87,376,0,101,0</INFO></NAVI> Upgrade Cube Shop",
-				[7] = "»<NAVI>[Spiera]<INFO>ba_in01,87,373,0,101,0</INFO></NAVI> Automatic Module Exchange",
-				[8] = "",
-				[9] = "^663399§Automatic Series^000000",
-				[10] = "» Requires +9 refined Illusion armor.",
-				[11] = "<ITEM>[Automatic Armor Type A]<INFO>450127</INFO></ITEM>",
-				[12] = "<ITEM>[Automatic Armor Type B]<INFO>450128</INFO></ITEM>",
-				[13] = "<ITEM>[Automatic Engine Wing Type A]<INFO>480020</INFO></ITEM>",
-				[14] = "<ITEM>[Automatic Engine Wing Type B]<INFO>480021</INFO></ITEM>",
-				[15] = "<ITEM>[Automatic Leg Type A]<INFO>470022</INFO></ITEM>",
-				[16] = "<ITEM>[Automatic Leg Type B]<INFO>470023</INFO></ITEM>",
-				[17] = "<ITEM>[Automatic Booster R]<INFO>490024</INFO></ITEM>",
-				[18] = "<ITEM>[Automatic Booster L]<INFO>490025</INFO></ITEM>",
-				[19] = "<ITEM>[Automatic Battle Chip R]<INFO>490026</INFO></ITEM>",
-				[20] = "<ITEM>[Automatic Battle Chip L]<INFO>490027</INFO></ITEM>",
-				[21] = "",
-				[22] = "^663399§Other Items^000000",
-				[23] = "<ITEM>[Illusion Upgrade Cube]<INFO>100251</INFO></ITEM>",
-				[24] = "<ITEM>[Automatic Upgrade Cube]<INFO>100252</INFO></ITEM>",
-				[25] = "",
-				[26] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX>",
-				[27] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[28] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4106] = {
-		Title = "Episode 17",
-		Page = {
-			[1] = {
-				[1] = "While searching across Schwarzwald for a secret laboratory, the Rebellion and Secret Wings discover new hidden research facilities. The time has come to uncover the hidden truth together with the Rebellion.",
-				[2] = "",
-				[3] = "<TIPBOX>»EP. 17.1 Illusion<INFO>7055</INFO></TIPBOX>",
-				[4] = "<TIPBOX>»Episode 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX>",
-				[5] = "",
-				[6] = "<TIPBOX>»Ep17.1 Illusion, OS Series<INFO>4110</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Ep17.2 Automatic Series<INFO>4111</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»Ep17.1 Grace Series<INFO>4114</INFO></TIPBOX>",
-				[9] = "",
-				[10] = "Areas related to Episode 17 can be reached conveniently through Court Magician Nillem, who is visiting Einbroch's 'Cat on a Bullet.'",
-				[11] = "<NAVI>[Court Magician Nillem]<INFO>pub_cat,86,105,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4105] = {
-		Title = "Episode 16",
-		Page = {
-			[1] = {
-				[1] = "Prontera Palace invites the adventurers who took part in the New World expedition to a banquet held in their honor. Attend as guests of Rune-Midgarts' Seven Royal Families and enjoy the banquet.",
-				[2] = "",
-				[3] = "<TIPBOX>»Episode 16.1 Banquet for Heroes<INFO>8118</INFO></TIPBOX>",
-				[4] = "<TIPBOX>»EP 16.2 Terra Gloria<INFO>8143</INFO></TIPBOX>",
-				[5] = "",
-				[6] = "<TIPBOX>»Ep16.1 Honor Token Rewards<INFO>4108</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Ep16.2 Schwartz Honor Token Rewards<INFO>4109</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»Ep16.1 Noblesse Series<INFO>4112</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Ep16.2 Imperial Series<INFO>4113</INFO></TIPBOX>",
-				[10] = "",
-				[11] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4218] = {
-		Title = "Ep18 Gray Wolf Series",
-		Page = {
-			[1] = {
-				[1] = "You can exchange <ITEM>[Amethyst Fragment]<INFO>1000405</INFO></ITEM>, obtained while progressing through the episode, for various useful equipment in Gray Wolf Village.",
-				[2] = "",
-				[3] = "^663399§Exchange Location^000000",
-				[4] = "»<NAVI>[Emmett]<INFO>wolfvill,164,137,0,101,0</INFO></NAVI>",
-				[5] = "",
-				[6] = "^663399§Gray Wolf Series^000000",
-				[7] = "<ITEM>[Gray Wolf Suit]<INFO>450177</INFO></ITEM>",
-				[8] = "<ITEM>[Gray Wolf Robe]<INFO>450178</INFO></ITEM>",
-				[9] = "<ITEM>[Gray Wolf Manteau]<INFO>480091</INFO></ITEM>",
-				[10] = "<ITEM>[Gray Wolf Muffler]<INFO>480090</INFO></ITEM>",
-				[11] = "<ITEM>[Gray Wolf Boots]<INFO>470087</INFO></ITEM>",
-				[12] = "<ITEM>[Gray Wolf Shoes]<INFO>470088</INFO></ITEM>",
-				[13] = "<ITEM>[Gray Wolf Pendant]<INFO>490106</INFO></ITEM>",
-				[14] = "<ITEM>[Gray Wolf Ring]<INFO>490107</INFO></ITEM>",
-				[15] = "<ITEM>[Gray Wolf Earring]<INFO>490108</INFO></ITEM>",
-				[16] = "<ITEM>[Gray Wolf Necklace]<INFO>490109</INFO></ITEM>",
-				[17] = "",
-				[18] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[19] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[20] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4219] = {
-		Title = "Ep18 Adulter Fides Series",
-		Page = {
-			[1] = {
-				[1] = "These weapons can be obtained from the Villa of Deception Memorial Dungeon, accessible after clearing the episode.",
-				[2] = "",
-				[3] = "^663399§Adulter Fides Series^000000",
-				[4] = "They can be obtained from the normal difficulty of the Villa of Deception Memorial Dungeon.",
-				[5] = "<ITEM>[Two-Handed Sword]<INFO>600017</INFO></ITEM>",
-				[6] = "<ITEM>[Lance]<INFO>630012</INFO></ITEM>",
-				[7] = "<ITEM>[Guardian Sword]<INFO>500025</INFO></ITEM>",
-				[8] = "<ITEM>[Guardian Spear]<INFO>530013</INFO></ITEM>",
-				[9] = "<ITEM>[Axe]<INFO>520008</INFO></ITEM>",
-				[10] = "<ITEM>[Mace]<INFO>590021</INFO></ITEM>",
-				[11] = "<ITEM>[Rapier]<INFO>500026</INFO></ITEM>",
-				[12] = "<ITEM>[Hall]<INFO>590022</INFO></ITEM>",
-				[13] = "<ITEM>[Chakram]<INFO>610020</INFO></ITEM>",
-				[14] = "<ITEM>[Katar]<INFO>610021</INFO></ITEM>",
-				[15] = "<ITEM>[Dagger]<INFO>510032</INFO></ITEM>",
-				[16] = "<ITEM>[Crossbow]<INFO>700030</INFO></ITEM>",
-				[17] = "<ITEM>[Two-Handed Staff]<INFO>640019</INFO></ITEM>",
-				[18] = "<ITEM>[Rod]<INFO>640020</INFO></ITEM>",
-				[19] = "<ITEM>[Magic Book]<INFO>540019</INFO></ITEM>",
-				[20] = "<ITEM>[Poison Book]<INFO>540020</INFO></ITEM>",
-				[21] = "<ITEM>[Bible]<INFO>540021</INFO></ITEM>",
-				[22] = "<ITEM>[Wand]<INFO>550024</INFO></ITEM>",
-				[23] = "<ITEM>[Knuckle]<INFO>560018</INFO></ITEM>",
-				[24] = "<ITEM>[Claw]<INFO>560019</INFO></ITEM>",
-				[25] = "<ITEM>[Ballista]<INFO>700031</INFO></ITEM>",
-				[26] = "<ITEM>[Aiming Bow]<INFO>700032</INFO></ITEM>",
-				[27] = "<ITEM>[Violin]<INFO>570017</INFO></ITEM>",
-				[28] = "<ITEM>[Chain Rope]<INFO>580017</INFO></ITEM>",
-				[29] = "<ITEM>[Harp]<INFO>570018</INFO></ITEM>",
-				[30] = "<ITEM>[Ribbon]<INFO>580018</INFO></ITEM>",
-				[31] = "<ITEM>[Fuuma Shuriken]<INFO>650008</INFO></ITEM>",
-				[32] = "<ITEM>[Cross Fuuma Shuriken]<INFO>650009</INFO></ITEM>",
-				[33] = "<ITEM>[Revolver]<INFO>800003</INFO></ITEM>",
-				[34] = "<ITEM>[Shotgun]<INFO>820002</INFO></ITEM>",
-				[35] = "<ITEM>[Rifle]<INFO>810002</INFO></ITEM>",
-				[36] = "<ITEM>[Gatling Gun]<INFO>830003</INFO></ITEM>",
-				[37] = "<ITEM>[Launcher]<INFO>840002</INFO></ITEM>",
-				[38] = "<ITEM>[Moon Book]<INFO>540022</INFO></ITEM>",
-				[39] = "<ITEM>[Stardust Book]<INFO>540023</INFO></ITEM>",
-				[40] = "<ITEM>[Soul Stick]<INFO>550025</INFO></ITEM>",
-				[41] = "<ITEM>[Dark Wand]<INFO>550026</INFO></ITEM>",
-				[42] = "<ITEM>[Foxtail Wand]<INFO>550027</INFO></ITEM>",
-				[43] = "<ITEM>[Foxtail Model]<INFO>550028</INFO></ITEM>",
-				[44] = "",
-				[45] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[46] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[47] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4220] = {
-		Title = "Ep18 Vivatus Fides Series",
-		Page = {
-			[1] = {
-				[1] = "These weapons can be obtained from the Villa of Deception Memorial Dungeon, accessible after clearing the episode. They can be acquired on advanced difficulty or crafted by purifying Adulter Fides weapons. The purification ritual requires a +9 refined Adulter Fides weapon.",
-				[2] = "",
-				[3] = "^663399§Purification Ritual Location^000000",
-				[4] = "»<NAVI>[Bamdat]<INFO>wolfvill,170,131,0,101,0</INFO></NAVI>",
-				[5] = "",
-				[6] = "^663399§Vivatus Fides Series^000000",
-				[7] = "<ITEM>[Two-Handed Sword]<INFO>600018</INFO></ITEM>",
-				[8] = "<ITEM>[Lance]<INFO>630013</INFO></ITEM>",
-				[9] = "<ITEM>[Guardian Sword]<INFO>500027</INFO></ITEM>",
-				[10] = "<ITEM>[Guardian Spear]<INFO>530014</INFO></ITEM>",
-				[11] = "<ITEM>[Axe]<INFO>520009</INFO></ITEM>",
-				[12] = "<ITEM>[Mace]<INFO>590023</INFO></ITEM>",
-				[13] = "<ITEM>[Rapier]<INFO>500028</INFO></ITEM>",
-				[14] = "<ITEM>[Hall]<INFO>590024</INFO></ITEM>",
-				[15] = "<ITEM>[Chakram]<INFO>610022</INFO></ITEM>",
-				[16] = "<ITEM>[Katar]<INFO>610023</INFO></ITEM>",
-				[17] = "<ITEM>[Dagger]<INFO>510033</INFO></ITEM>",
-				[18] = "<ITEM>[Crossbow]<INFO>700033</INFO></ITEM>",
-				[19] = "<ITEM>[Two-Handed Staff]<INFO>640021</INFO></ITEM>",
-				[20] = "<ITEM>[Rod]<INFO>640022</INFO></ITEM>",
-				[21] = "<ITEM>[Magic Book]<INFO>540024</INFO></ITEM>",
-				[22] = "<ITEM>[Poison Book]<INFO>540025</INFO></ITEM>",
-				[23] = "<ITEM>[Bible]<INFO>540026</INFO></ITEM>",
-				[24] = "<ITEM>[Wand]<INFO>550029</INFO></ITEM>",
-				[25] = "<ITEM>[Knuckle]<INFO>560020</INFO></ITEM>",
-				[26] = "<ITEM>[Claw]<INFO>560021</INFO></ITEM>",
-				[27] = "<ITEM>[Ballista]<INFO>700034</INFO></ITEM>",
-				[28] = "<ITEM>[Aiming Bow]<INFO>700035</INFO></ITEM>",
-				[29] = "<ITEM>[Violin]<INFO>570019</INFO></ITEM>",
-				[30] = "<ITEM>[Chain Rope]<INFO>580019</INFO></ITEM>",
-				[31] = "<ITEM>[Harp]<INFO>570020</INFO></ITEM>",
-				[32] = "<ITEM>[Ribbon]<INFO>580020</INFO></ITEM>",
-				[33] = "",
-				[34] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[35] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[36] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4216] = {
-		Title = "Episode 18",
-		Page = {
-			[1] = {
-				[1] = "According to information analyzed at Varmundt's Mansion, some members of Illusion appear to be carrying out an operation in Rachel. An adventurer is needed to investigate why they are targeting Rachel.",
-				[2] = "",
-				[3] = "<TIPBOX>»Episode 18 Direction of Prayer<INFO>4217</INFO></TIPBOX>",
-				[4] = "",
-				[5] = "<TIPBOX>»Ep18 Gray Wolf Series<INFO>4218</INFO></TIPBOX>",
-				[6] = "<TIPBOX>»Ep18 Adulter Fides Series<INFO>4219</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Ep18 Vivatus Fides Series<INFO>4220</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»See Episodes<INFO>4101</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4101] = {
-		Title = "Episodes",
-		Page = {
-			[1] = {
-				[1] = "A collection of quests and content that follows the game's major storylines.",
-				[2] = "",
-				[3] = "<TIPBOX>»Episode 13<INFO>4102</INFO></TIPBOX>",
-				[4] = "<TIPBOX>»Episode 14<INFO>4103</INFO></TIPBOX>",
-				[5] = "<TIPBOX>»Episode 15<INFO>4104</INFO></TIPBOX>",
-				[6] = "<TIPBOX>»Episode 16<INFO>4105</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Episode 17<INFO>4106</INFO></TIPBOX>",
-				[8] = "<TIPBOX>»Episode 18<INFO>4216</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»Episode 20<INFO>4327</INFO></TIPBOX>",
-				[11] = "<TIPBOX>»Episode 21<INFO>4366</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[14] = "",
-				[15] = "<TIPBOX>»See Quests<INFO>4100</INFO></TIPBOX>",
-				[16] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6015] = {
-		Title = "New World Entry Quests",
-		Page = {
-			[1] = {
-				[1] = "» Entry Quests",
-				[2] = "<TIPBOX>Q Unfulfilled Greed, and Humans to the New World (95)<INFO>6005</INFO></TIPBOX>",
-				[3] = "<TIPBOX>Q Contract with the Cat Hand Agent (95)<INFO>6030</INFO></TIPBOX>",
-				[4] = "[ ! ] Complete either of the two quests to gain access to the New World!",
-				[5] = "",
-				[6] = "» Translator Quest",
-				[7] = "<TIPBOX>Q Translator (95)<INFO>6018</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»Ash Vacuum Quests<INFO>6004</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»Encounter with the Unknown Quests<INFO>6016</INFO></TIPBOX>",
-				[11] = "<TIPBOX>»El Dicastes Quests<INFO>6028</INFO></TIPBOX>",
-				[12] = "<TIPBOX>»See tip list<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4256] = {
-		Title = "Episode 19#Quest",
-		Page = {
-			[1] = {
-				[1] = "Bagot, the last member of Illusion, headed to Issgard, where Jormungandr is said to be sealed. Episode 19 takes place in the new region of Issgard.",
-				[2] = "",
-				[3] = "<TIPBOX>»EP 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[4] = "",
-				[5] = "<TIPBOX>»Ep19 Snow Flower Armor Series<INFO>4258</INFO></TIPBOX>",
-				[6] = "<TIPBOX>»Ep19 Glacier Weapon Series<INFO>4259</INFO></TIPBOX>",
-				[7] = "<TIPBOX>»Ep19 Dim Glacier Weapons<INFO>4365</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "<TIPBOX>»View Episodes<INFO>4101</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4257] = {
-		Title = "Episode 19 Issgard, Land of Snow Flowers#QuestEpisode",
-		Page = {
-			[1] = {
-				[1] = "Bagot threw Rachel's temple into chaos and used a stolen fragment of Ymir's Heart to create a chimera that imitated a god. According to the priest Yus, Bagot's destination is not merely northern Midgard, but Issgard, a land of ice across the sea. The adventurer and their companions set out for Issgard, where ancient legends still endure.",
-				[2] = "",
-				[3] = "<TIPBOX>»EP. 18 Direction of Prayer<INFO>4217</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "»Starting Quest",
-				[7] = "<TIPBOX>Q Guests on the North Wind, Meeting at Ice Castle(200)<INFO>4260</INFO></TIPBOX>",
-				[8] = "",
-				[9] = "»Main Quests",
-				[10] = "<TIPBOX>Q Eagle Patrol(200)<INFO>4261</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q Encounter with Experiment 210426(200)<INFO>4262</INFO></TIPBOX>",
-				[12] = "<TIPBOX>Q Lazy's Plan(200)<INFO>4263</INFO></TIPBOX>",
-				[13] = "<TIPBOX>Q Infiltrating the Snake's Nest(200)<INFO>4264</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Infiltration Progress Report(200)<INFO>4265</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Searching for Clues(200)<INFO>4266</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Slipping in Silently(200)<INFO>4267</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q Growing Suspicion(200)<INFO>4268</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q A Narrow Miss, Bagot's True Intentions(200)<INFO>4269</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Chaos in the Snake's Nest, the Missing People(200)<INFO>4270</INFO></TIPBOX>",
-				[20] = "",
-				[21] = "»Side Quests",
-				[22] = "<TIPBOX>Q Saint of Purification(200)<INFO>4271</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Frozen Sea(200)<INFO>4272</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Things to Know(200)<INFO>4273</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q An Old Snake(200)<INFO>4274</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Doctrine and Sermons(200)<INFO>4275</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q A Special Way to Survive(200)<INFO>4276</INFO></TIPBOX>",
-				[28] = "",
-				[29] = "»Daily Quests",
-				[30] = "<TIPBOX>Q Searching for a Hideout on the Surface(200)<INFO>4277</INFO></TIPBOX>",
-				[31] = "<TIPBOX>Q Helping Moryara Fish(200)<INFO>4278</INFO></TIPBOX>",
-				[32] = "<TIPBOX>Q Joryara's Happy Lunchtime(200)<INFO>4279</INFO></TIPBOX>",
-				[33] = "<TIPBOX>Q Do Not Feed the Animals!(200)<INFO>4280</INFO></TIPBOX>",
-				[34] = "<TIPBOX>Q Secret Fun(200)<INFO>4281</INFO></TIPBOX>",
-				[35] = "<TIPBOX>Q Lunch's Menu Choice(200)<INFO>4282</INFO></TIPBOX>",
-				[36] = "<TIPBOX>Q Priest, Have Mercy(200)<INFO>4283</INFO></TIPBOX>",
-				[37] = "<TIPBOX>Q An Unfamiliar Face(200)<INFO>4284</INFO></TIPBOX>",
-				[38] = "<TIPBOX>Q Gathering Bellgund's Research Materials(200)<INFO>4285</INFO></TIPBOX>",
-				[39] = "<TIPBOX>Q Searching for the Stranded(200)<INFO>4286</INFO></TIPBOX>",
-				[40] = "<TIPBOX>Q An Elegant Hobby(200)<INFO>4287</INFO></TIPBOX>",
-				[41] = "<TIPBOX>Q For Safe Working Conditions(200)<INFO>4288</INFO></TIPBOX>",
-				[42] = "<TIPBOX>Q Our Precious Sustenance(200)<INFO>4289</INFO></TIPBOX>",
-				[43] = "<TIPBOX>Q Friederike's Day(200)<INFO>4290</INFO></TIPBOX>",
-				[44] = "<TIPBOX>Q Do We Need a Refrigerator?(200)<INFO>4291</INFO></TIPBOX>",
-				[45] = "<TIPBOX>Q Crispy Tools(200)<INFO>4292</INFO></TIPBOX>",
-				[46] = "<TIPBOX>Q A Place to Be Abandoned 1(220)<INFO>4293</INFO></TIPBOX>",
-				[47] = "<TIPBOX>Q A Place to Be Abandoned 2(240)<INFO>4294</INFO></TIPBOX>",
-				[48] = "<TIPBOX>Q Digging Again and Again(200)<INFO>4295</INFO></TIPBOX>",
-				[49] = "<TIPBOX>Q Patrolling with the Iwins(200)<INFO>4296</INFO></TIPBOX>",
-				[50] = "<TIPBOX>MD 19 Simulation Juncea<INFO>4297</INFO></TIPBOX>",
-				[51] = "<TIPBOX>MD 19 Airship Destruction<INFO>4298</INFO></TIPBOX>",
-				[52] = "",
-				[53] = "<TIPBOX>»Ep19 Snow Flower Armor Series<INFO>4258</INFO></TIPBOX>",
-				[54] = "<TIPBOX>»Ep19 Glacier Weapon Series<INFO>4259</INFO></TIPBOX>",
-				[55] = "",
-				[56] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
-				[57] = "<TIPBOX>»View Episodes<INFO>4101</INFO></TIPBOX>",
-				[58] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4258] = {
-		Title = "Ep19 Snow Flower Armor Series#SnowFlowerPetals",
-		Page = {
-			[1] = {
-				[1] = "You can exchange <ITEM>[Snow Flower Petals]<INFO>1000608</INFO></ITEM> obtained while progressing through the episode for various useful equipment items at Ice Castle.",
-				[2] = "",
-				[3] = "^663399§Exchange Location^000000",
-				[4] = "»<NAVI>[Maram]<INFO>icas_in,180,61,0,101,0</INFO></NAVI>",
-				[5] = "",
-				[6] = "^663399§Snow Flower Armor Series^000000",
-				[7] = "<ITEM>[Snow Flower Armor]<INFO>450206</INFO></ITEM>",
-				[8] = "<ITEM>[Snow Flower Robe]<INFO>450207</INFO></ITEM>",
-				[9] = "<ITEM>[Snow Flower Manteau]<INFO>480159</INFO></ITEM>",
-				[10] = "<ITEM>[Snow Flower Muffler]<INFO>480160</INFO></ITEM>",
-				[11] = "<ITEM>[Snow Flower Boots]<INFO>470115</INFO></ITEM>",
-				[12] = "<ITEM>[Snow Flower Shoes]<INFO>470116</INFO></ITEM>",
-				[13] = "<ITEM>[Snow Flower Pendant]<INFO>490176</INFO></ITEM>",
-				[14] = "<ITEM>[Snow Flower Ring]<INFO>490177</INFO></ITEM>",
-				[15] = "<ITEM>[Snow Flower Necklace]<INFO>490178</INFO></ITEM>",
-				[16] = "<ITEM>[Snow Flower Earring]<INFO>490179</INFO></ITEM>",
-				[17] = "",
-				[18] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[19] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[20] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4259] = {
-		Title = "Ep19 Glacier Weapon Series#Zeny",
-		Page = {
-			[1] = {
-				[1] = "These weapons are a masterpiece series created by Voglinde at Ice Castle in Issgard. With support from Maram, they can be purchased with Zeny.",
-				[2] = "",
-				[3] = "^663399§Exchange Location^000000",
-				[4] = "»<NAVI>[Maram]<INFO>icas_in,180,61,0,101,0</INFO></NAVI>",
-				[5] = "",
-				[6] = "^663399§Glacier Weapon Series^000000",
-				[7] = "<ITEM>[Glacier Two-Handed Sword]<INFO>600027</INFO></ITEM>",
-				[8] = "<ITEM>[Glacier Lance]<INFO>630018</INFO></ITEM>",
-				[9] = "<ITEM>[Glacier Sword]<INFO>500049</INFO></ITEM>",
-				[10] = "<ITEM>[Glacier Basic Sword]<INFO>500050</INFO></ITEM>",
-				[11] = "<ITEM>[Glacier Spear]<INFO>530025</INFO></ITEM>",
-				[12] = "<ITEM>[Glacier Mechanic Axe]<INFO>620017</INFO></ITEM>",
-				[13] = "<ITEM>[Glacier Axe]<INFO>520017</INFO></ITEM>",
-				[14] = "<ITEM>[Glacier Mace]<INFO>590038</INFO></ITEM>",
-				[15] = "<ITEM>[Glacier Mechanic Mace]<INFO>590039</INFO></ITEM>",
-				[16] = "<ITEM>[Glacier Rogue Knife]<INFO>510061</INFO></ITEM>",
-				[17] = "<ITEM>[Glacier Basic Knife]<INFO>510062</INFO></ITEM>",
-				[18] = "<ITEM>[Glacier Bow]<INFO>700052</INFO></ITEM>",
-				[19] = "<ITEM>[Glacier Knuckle]<INFO>560032</INFO></ITEM>",
-				[20] = "<ITEM>[Glacier Book]<INFO>540049</INFO></ITEM>",
-				[21] = "<ITEM>[Glacier Katar]<INFO>610037</INFO></ITEM>",
-				[22] = "<ITEM>[Glacier Wand]<INFO>550069</INFO></ITEM>",
-				[23] = "<ITEM>[Glacier Staff]<INFO>640033</INFO></ITEM>",
-				[24] = "<ITEM>[Glacier Foxtail]<INFO>550070</INFO></ITEM>",
-				[25] = "<ITEM>[Glacier Violin]<INFO>570029</INFO></ITEM>",
-				[26] = "<ITEM>[Glacier Whip]<INFO>580030</INFO></ITEM>",
-				[27] = "<ITEM>[Glacier Huuma Shuriken]<INFO>650025</INFO></ITEM>",
-				[28] = "<ITEM>[Glacier Revolver]<INFO>800014</INFO></ITEM>",
-				[29] = "<ITEM>[Glacier Rifle]<INFO>810010</INFO></ITEM>",
-				[30] = "<ITEM>[Glacier Shotgun]<INFO>820008</INFO></ITEM>",
-				[31] = "<ITEM>[Glacier Gatling Gun]<INFO>830013</INFO></ITEM>",
-				[32] = "<ITEM>[Glacier Launcher]<INFO>840009</INFO></ITEM>",
-				[33] = "",
-				[34] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[35] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[36] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4260] = {
-		Title = "Q Guests on the North Wind, Meeting at Ice Castle(200)#QuestEpisode19Start",
-		Page = {
-			[1] = {
-				[1] = "At the entrance to Gray Wolf Village, Maram passes on a message from Ely: a sea route to Issgard has been found, and you are asked to come to Varmundt's Mansion. Maram and Miriam want to join the journey to Issgard to recover the fragment of Ymir's Heart stolen by Bagot.",
-				[2] = "",
-				[3] = "<TIPBOX>»EP. 18 Direction of Prayer<INFO>4217</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Gray Wolf Village Resident]<INFO>wolfvill,223,83,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4261] = {
-		Title = "Q Eagle Patrol(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Ice Castle in Issgard is home to the proud Eagle Patrol. To learn about the area around the castle, you need to join the Eagle Patrol and accompany them on patrol.",
-				[2] = "",
-				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Patrol Captain]<INFO>icecastle,23,115,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4262] = {
-		Title = "Q Encounter with Experiment 210426(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "While patrolling the harsh icy plains of Issgard with the Eagle Patrol, you discover some suspicious traces...",
-				[2] = "",
-				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Mysterious Young Man]<INFO>1@iwp,240,373,0,101,0</INFO></NAVI>",
-				[7] = "※Navigation is only available on the map where the patrol is taking place.",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4263] = {
-		Title = "Q Lazy's Plan(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "The mysterious young man you met while patrolling the Frozen Scale Plains possessed remarkable powers. After seeing a mysterious scroll, Lazy comes up with a plan.",
-				[2] = "",
-				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> In progress",
-				[4] = "<TIPBOX>»Encounter with Experiment 210426<INFO>4262</INFO></TIPBOX> Completed",
-				[5] = "^663399§Level 200 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Horr]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4264] = {
-		Title = "Q Infiltrating the Snake's Nest(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "You and Lazy decide to use Rgan Transformation Scrolls outside the Snake's Nest to disguise yourselves as Rgans and infiltrate it. Lazy's latest scheme unfolds far from home, near Ice Castle in Issgard! Will it work this time?",
-				[2] = "",
-				[3] = "<TIPBOX>»Lazy's Plan<INFO>4263</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Horr]<INFO>jor_back3,88,318,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4265] = {
-		Title = "Q Infiltration Progress Report(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Unable to gather any more information in the Snake's Nest, the adventurer and Lazy decide to return to Ice Castle and report what they learned about the airship and the abducted people.",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Lazy]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4266] = {
-		Title = "Q Searching for Clues(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "While the humans in the Snake's Nest are away, Lazy suggests searching their living quarters for information. The goal is to find clues about Illusion's research and the conflict between Bagot and Juncea.",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltration Progress Report<INFO>4265</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Lazy]<INFO>jor_nest,124,204,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4267] = {
-		Title = "Q Slipping in Silently(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Juncea arrived in Issgard before Bagot and built up her position by working with the Rgans. She is upset that Bagot, who joined later, is receiving all the benefits. Taking advantage of the tension between them might yield good results.",
-				[2] = "",
-				[3] = "<TIPBOX>»Searching for Clues<INFO>4266</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Juncea]<INFO>jor_nset,31,140,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4268] = {
-		Title = "Q Growing Suspicion(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Lazy, who is working with you at Ice Castle in Issgard, suggests trying to win Juncea over now that a rift has formed between her and Bagot.",
-				[2] = "",
-				[3] = "<TIPBOX>»Slipping in Silently<INFO>4267</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Lazy]<INFO>icas_in,245,197,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4269] = {
-		Title = "Q A Narrow Miss, Bagot's True Intentions(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "You rush to the Snake's Nest, home of the Rgans, as Lazy suggested, but something feels wrong. Searching Juncea's laboratory might reveal a clue.",
-				[2] = "",
-				[3] = "<TIPBOX>»Growing Suspicion<INFO>4268</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Unfamiliar Box]<INFO>jor_nest,19,190,0,101,0</INFO></NAVI>",
-				[7] = "※This leads to an MD for story progression.",
-				[8] = "",
-				[9] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[10] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4270] = {
-		Title = "Q Chaos in the Snake's Nest, the Missing People(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Horr, who helps the adventurer at Ice Castle in Issgard, wants to restore Juncea to her original form. Meanwhile, Lazy says the activity in the Snake's Nest is suspicious and suggests investigating.",
-				[2] = "",
-				[3] = "<TIPBOX>»A Narrow Miss, Bagot's True Intentions<INFO>4269</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Horr]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4271] = {
-		Title = "Q Saint of Purification(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Voglinde is waiting for her nephew at Ice Castle in Issgard. She is troubled because her nephew Lehar has not brought Friederike, the saint needed for purification.",
-				[2] = "",
-				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Voglinde]<INFO>icas_in,162,224,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4272] = {
-		Title = "Q Frozen Sea(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Shurr at Ice Castle in Issgard wants to find a friend. It seems the friend went out to the plains and has not returned. Help Shurr find them!",
-				[2] = "",
-				[3] = "<TIPBOX>»Saint of Purification<INFO>4271</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4273] = {
-		Title = "Q Things to Know(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Delphanagand, a highest-ranking Rgan near the hatchery, wants you to hear what the middle-ranking Rgans working there have to say. ",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Delphanagand]<INFO>jor_nest,239,239,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4274] = {
-		Title = "Q An Old Snake(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Aleigand, a highest-ranking Rgan, suddenly threatens the adventurer disguised as a Rgan...! What could be making Aleigand act this way?",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Aleigand]<INFO>jor_nest,74,100,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4275] = {
-		Title = "Q Doctrine and Sermons(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Somewhere in their nest, one Rgan stands out by calmly speaking to the others. What could he be telling them...?",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Bernagand]<INFO>jor_nest,17,97,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4276] = {
-		Title = "Q A Special Way to Survive(200)#QuestEpisode19",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Mimirgand wants to teach the fresh-faced new priest all sorts of things. Learn the Rgan way of survival, starting with the basics.",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Mimirgand]<INFO>jor_nest,34,79,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4277] = {
-		Title = "Q Searching for a Hideout on the Surface(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Horr wants to investigate all the fields of Issgard to find the hideout of the Rgan leaders who vanished. Help Horr search for their hideout.",
-				[2] = "",
-				[3] = "<TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Horr]<INFO>icecastle,32,184,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4278] = {
-		Title = "Q Helping Moryara Fish(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "At the frozen tip of Issgard, the Iwin Moryara gazes alone at the gentle waves in a secluded place. He wants to have the adventurer he has just met try fishing. But...?",
-				[2] = "",
-				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Moryara]<INFO>jor_tail,48,241,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4279] = {
-		Title = "Q Joryara's Happy Lunchtime(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Joryara is the cook at the Iwin-only dining hall, Ice Castle's only welfare facility in Issgard. Yet Joryara has a duty even more important than cooking. What could it be...?",
-				[2] = "",
-				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Joryara]<INFO>icas_in,241,66,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4280] = {
-		Title = "Q Do Not Feed the Animals!(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "The quartermaster of the Ice Castle patrol in Issgard is troubled by food someone has recently been hiding for wild animals in the Frozen Scale Hills.",
-				[2] = "",
-				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Quartermaster]<INFO>icecastle,97,177,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4281] = {
-		Title = "Q Secret Fun(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Issgard is bitterly cold. Even the warmly fur-clad Iwins cannot escape the chill. Private Horiryu wants to use the adventurer to replace the supplies with warmer feathers.",
-				[2] = "",
-				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Private Horiryu]<INFO>icas_in,33,53,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4282] = {
-		Title = "Q Lunch's Menu Choice(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Lunch is surviving in the Frozen Scale Plains of Issgard while dreaming of a bright future. Help feed hungry Lunch in this land of nothing but ice.",
-				[2] = "",
-				[3] = "<TIPBOX>»Encounter with Experiment 210426<INFO>4262</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Lunch]<INFO>jor_back2,250,30,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4283] = {
-		Title = "Q Priest, Have Mercy(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. A loyal Rgan named Pabuyasabigand wants you to bring him shells from outside.",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Pabuyasabigand]<INFO>jor_nest,235,57,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4284] = {
-		Title = "Q An Unfamiliar Face(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Among them is one who keeps making very strange requests. Listen to what the odd Rgan Sidrgand has to say.",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Sidrgand]<INFO>jor_nest,239,244,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4285] = {
-		Title = "Q Gathering Bellgund's Research Materials(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Bellgund, who is researching at Ice Castle in Issgard, needs magic cores for his research. Just then, an adventurer happens to pass by.",
-				[2] = "",
-				[3] = "<TIPBOX>»Guests on the North Wind, Meeting at Ice Castle<INFO>4260</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Bellgund]<INFO>icas_in,185,63,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4286] = {
-		Title = "Q Searching for the Stranded(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "While infiltrating the Snake's Nest, you discovered evidence that many people from Midgard had been abducted.",
-				[2] = "You rescued the captives, but some seem to have escaped from the Rgan nest and become stranded in the snowfields.",
-				[3] = "",
-				[4] = "<TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
-				[5] = "^663399§Level 200 or higher^000000",
-				[6] = "",
-				[7] = "<NAVI>[Leon]<INFO>icas_in,42,252,0,101,0</INFO></NAVI>",
-				[8] = "<NAVI>[Miriam]<INFO>icas_in,48,252,0,101,0</INFO></NAVI>",
-				[9] = "",
-				[10] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[11] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4287] = {
-		Title = "Q An Elegant Hobby(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Berbergand's hobby is handicrafts, and once he starts, there is no end to his work or his demands for materials.",
-				[2] = "",
-				[3] = "<TIPBOX>»A Special Way to Survive<INFO>4276</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Berbergand]<INFO>jor_nest,37,75,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4288] = {
-		Title = "Q For Safe Working Conditions(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Hanadeosaragand, who is responsible for gathering ice, has a serious concern. Priest, please help!",
-				[2] = "",
-				[3] = "<TIPBOX>»Infiltrating the Snake's Nest<INFO>4264</INFO></TIPBOX> In progress",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Hanadeosaragand]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4289] = {
-		Title = "Q Our Precious Sustenance(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Rgans live in the Snake's Nest in Issgard. Mimirgand wants your help gathering fuel and magical power the Rgan way.",
-				[2] = "",
-				[3] = "<TIPBOX>»A Special Way to Survive<INFO>4276</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Name]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4290] = {
-		Title = "Q Friederike's Day(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Friederike, the Saint of Purification sent to Ice Castle in Issgard, is tasked with purifying Rgan magic cores. She is looking for an adventurer to gather the magic stones she needs to purify.",
-				[2] = "",
-				[3] = "<TIPBOX>»Saint of Purification<INFO>4271</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Friederike]<INFO>icas_in,32,123,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4291] = {
-		Title = "Q Do We Need a Refrigerator?(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Tataring, who narrowly survived being stranded in Issgard, is staying at Ice Castle. From time to time, Tataring asks for help obtaining food.",
-				[2] = "",
-				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Tataring]<INFO>icas_in,27,122,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4292] = {
-		Title = "Q Crispy Tools(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Tataring is settling in well at Ice Castle and seems to have set traps to obtain food. Shall we check whether the traps are working properly?",
-				[2] = "",
-				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Tataring]<INFO>icas_in,27,122,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4293] = {
-		Title = "Q A Place to Be Abandoned 1(220)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, thinks the monsters living on floor 1 of the Abandoned Pit need to be thinned out. Adventurers are just the people for an aggressive cleanup.",
-				[2] = "",
-				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4294] = {
-		Title = "Q A Place to Be Abandoned 2(240)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, thinks the monsters living on floor 2 of the Abandoned Pit need to be thinned out. Adventurers are just the people for an aggressive cleanup.",
-				[2] = "",
-				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4295] = {
-		Title = "Q Digging Again and Again(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Shurr, the impressive diving Iwin at Ice Castle in Issgard, wants to regularly investigate ominous traces in the Abandoned Pit to ensure safety.",
-				[2] = "",
-				[3] = "<TIPBOX>»Frozen Sea<INFO>4272</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4296] = {
-		Title = "Q Patrolling with the Iwins(200)#QuestEpisode19DailyQuest",
-		Page = {
-			[1] = {
-				[1] = "The Eagle Patrol of Ice Castle in Issgard is a dependable force. The patrol captain is always recruiting people to join the rounds. If you wish, you can join their patrol every day.",
-				[2] = "",
-				[3] = "<TIPBOX>»Eagle Patrol<INFO>4261</INFO></TIPBOX> Completed",
-				[4] = "^663399§Level 200 or higher^000000",
-				[5] = "",
-				[6] = "<NAVI>[Shurr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>",
-				[7] = "",
-				[8] = "<TIPBOX>»Episode 19 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[9] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4297] = {
-		Title = "MD 19 Simulation Juncea#200EpisodeDailyQuest",
-		Page = {
-			[1] = {
-				[1] = "Ice Castle's researchers decided that the monster data from Juncea's transformation could be used for combat training. Based on the adventurer's testimony, they created data for Simulation Juncea. A training ground that recreates the battle with Juncea has been built in a corner of the Snake's Nest.",
-				[2] = "",
-				[3] = "§ Prerequisite: <TIPBOX>»Chaos in the Snake's Nest, the Missing People<INFO>4270</INFO></TIPBOX> Completed",
-				[4] = "",
-				[5] = "§ Dungeon Details",
-				[6] = "> Can be completed daily (resets at 04:00 the next day)",
-				[7] = "> Time limit: 60 minutes",
-				[8] = "> Level 200 or higher",
-				[9] = "",
-				[10] = "<NAVI>[Arorong]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>",
-				[11] = "",
-				[12] = "<TIPBOX>»Episode 18 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[13] = "<TIPBOX>»EPISODE MD<INFO>7107</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4298] = {
-		Title = "MD 19 Airship Destruction#200EpisodeDailyQuest",
-		Page = {
-			[1] = {
-				[1] = "The airship stolen by Illusion is in the Snake's Nest. After discussing it with your companions, you decide to destroy it so that Illusion and the Rgans can no longer use it. But the airship, which embodies Varmundt's ingenuity, will not be easy to take down...",
-				[2] = "",
-				[3] = "§ Prerequisite: <TIPBOX>»Infiltration Progress Report<INFO>4265</INFO></TIPBOX> Completed",
-				[4] = "",
-				[5] = "§ Dungeon Details",
-				[6] = "> Can be completed daily (resets at 04:00 the next day)",
-				[7] = "> Time limit: 60 minutes",
-				[8] = "> Level 200 or higher",
-				[9] = "^663399§This MD is used for quest progression.^000000",
-				[10] = "",
-				[11] = "<NAVI>[Rope]<INFO>jor_nest,21,258,0,101,0</INFO></NAVI>",
-				[12] = "",
-				[13] = "<TIPBOX>»Episode 18 Issgard, Land of Snow Flowers<INFO>4257</INFO></TIPBOX>",
-				[14] = "<TIPBOX>»EPISODE MD<INFO>7107</INFO></TIPBOX>",
-				[15] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[4365] = {
-		Title = "Ep19 Dim Glacier Weapons",
-		Page = {
-			[1] = {
-				[1] = "Weapons obtainable from the Warmth of the Serpent God and Abandoned Pit dungeons, as well as the Bagot's Laboratory and Airship Destruction MDs.",
-				[2] = "<TIPBOX>»MD 19 Simulation Juncea<INFO>4297</INFO></TIPBOX>",
-				[3] = "<TIPBOX>»MD 19 Airship Destruction<INFO>4298</INFO></TIPBOX>",
-				[4] = "",
-				[5] = "^663399§Related NPCs^000000",
-				[6] = "»<NAVI>[Poruru]<INFO>icas_in,188,60,0,101,0</INFO></NAVI>",
-				[7] = "»<NAVI>[Incinerator]<INFO>icas_in,191,57,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "^663399§Dim Glacier Weapon List^000000",
-				[10] = "<ITEM>[Dim Glacier Sword]<INFO>500054</INFO></ITEM>",
-				[11] = "<ITEM>[Dim Glacier Basic Sword]<INFO>500055</INFO></ITEM>",
-				[12] = "<ITEM>[Dim Glacier Rogue Knife]<INFO>510075</INFO></ITEM>",
-				[13] = "<ITEM>[Dim Glacier Basic Knife]<INFO>510076</INFO></ITEM>",
-				[14] = "<ITEM>[Dim Glacier Axe]<INFO>520021</INFO></ITEM>",
-				[15] = "<ITEM>[Dim Glacier Spear]<INFO>530034</INFO></ITEM>",
-				[16] = "<ITEM>[Dim Glacier Book]<INFO>540056</INFO></ITEM>",
-				[17] = "<ITEM>[Dim Glacier Wand]<INFO>550089</INFO></ITEM>",
-				[18] = "<ITEM>[Dim Glacier Foxtail]<INFO>550090</INFO></ITEM>",
-				[19] = "<ITEM>[Dim Glacier Knuckle]<INFO>560037</INFO></ITEM>",
-				[20] = "<ITEM>[Dim Glacier Violin]<INFO>570032</INFO></ITEM>",
-				[21] = "<ITEM>[Dim Glacier Whip]<INFO>580033</INFO></ITEM>",
-				[22] = "<ITEM>[Dim Glacier Mace]<INFO>590047</INFO></ITEM>",
-				[23] = "<ITEM>[Dim Glacier Mechanic Mace]<INFO>590048</INFO></ITEM>",
-				[24] = "<ITEM>[Dim Glacier Two-handed Sword]<INFO>600030</INFO></ITEM>",
-				[25] = "<ITEM>[Dim Glacier Katar]<INFO>610041</INFO></ITEM>",
-				[26] = "<ITEM>[Dim Glacier Mechanic Axe]<INFO>620019</INFO></ITEM>",
-				[27] = "<ITEM>[Dim Glacier Staff]<INFO>640034</INFO></ITEM>",
-				[28] = "<ITEM>[Dim Glacier Huuma Shuriken]<INFO>650028</INFO></ITEM>",
-				[29] = "<ITEM>[Dim Glacier Bow]<INFO>700059</INFO></ITEM>",
-				[30] = "<ITEM>[Dim Glacier Revolver]<INFO>800015</INFO></ITEM>",
-				[31] = "<ITEM>[Dim Glacier Rifle]<INFO>810015</INFO></ITEM>",
-				[32] = "<ITEM>[Dim Glacier Shotgun]<INFO>820011</INFO></ITEM>",
-				[33] = "<ITEM>[Dim Glacier Gatling Gun]<INFO>830015</INFO></ITEM>",
-				[34] = "<ITEM>[Dim Glacier Launcher]<INFO>840010</INFO></ITEM>",
-				[35] = "",
-				[36] = "<TIPBOX>»Episode 19<INFO>4256</INFO></TIPBOX>",
-				[37] = "<TIPBOX>»Episode Rewards<INFO>4107</INFO></TIPBOX>",
-				[38] = "<TIPBOX>»View Tip List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6016] = {
-		Title = "Episode 13.2 Encounter with the Unknown#Unknown#Encounter#13.2#",
-		Page = {
-			[1] = {
-				[1] = "Episode 13.2",
-				[2] = "Encounter with the Unknown",
-				[3] = "",
-				[4] = ">Encounter with the Unknown Main Quests",
-				[5] = "<TIPBOX>Q Translator (95)<INFO>6018</INFO></TIPBOX>",
-				[6] = "",
-				[7] = ">Encounter with the Unknown General Quests",
-				[8] = "<TIPBOX>Q Nidhogg, Guardian of Yggdrasil - Seeking the Truth (95)<INFO>6019</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Messenger (95)<INFO>6020</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Proof of Valor (95)<INFO>6021</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q Wanted - Eliminate the Remnants (95)<INFO>6022</INFO></TIPBOX>",
-				[12] = "",
-				[13] = ">Encounter with the Unknown Repeatable Quests",
-				[14] = "<TIPBOX>Q Mysterious Ore - Refined Bradium (95)<INFO>6023</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Craftsmanship - Yai's Decoration Materials (95)<INFO>6024</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q For a Cute Pet - Collect Draco Eggs (95)<INFO>6025</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q Working Hard Every Day (95)<INFO>6026</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Continuing Research (95)<INFO>6027</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "<TIPBOX>>View Episode 13<INFO>4102</INFO></TIPBOX>",
-				[21] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6028] = {
-		Title = "Episode 13.3 El Dicastes#Dicastes#El#13.3#",
-		Page = {
-			[1] = {
-				[1] = "Episode 13.3",
-				[2] = "El Dicastes",
-				[3] = "",
-				[4] = ">El Dicastes Main Quests",
-				[5] = "<TIPBOX>Q Sapha's Invitation (95)<INFO>6029</INFO></TIPBOX>",
-				[6] = "",
-				[7] = ">El Dicastes General Quests",
-				[8] = "<TIPBOX>Q Doha's Secret Order (95)<INFO>6081</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Contract with a Cat Hand Agent (95)<INFO>6030</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Fred's Request (95)<INFO>6031</INFO></TIPBOX>",
-				[11] = "",
-				[12] = ">El Dicastes Repeatable Quests",
-				[13] = "<TIPBOX>Q Ancient Relic Documents (95)<INFO>6034</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Hunting Division 1 Request (95)<INFO>6035</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Hunting Division 2 Request (95)<INFO>6036</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Supply Division 1 Request (95)<INFO>6037</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q Supply Division 2 Request (95)<INFO>6038</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Transport Division 1 Request (95)<INFO>6039</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Transport Division 2 Request (95)<INFO>6040</INFO></TIPBOX>",
-				[20] = "",
-				[21] = ">Kamidal Tunnel",
-				[22] = "<TIPBOX>Purchase Scaraba Perfume<INFO>6032</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Enter Scaraba Hall Nightmare<INFO>6033</INFO></TIPBOX>",
-				[24] = "",
-				[25] = "<TIPBOX>>View Episode 13<INFO>4102</INFO></TIPBOX>",
-				[26] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6041] = {
-		Title = "Episode 14.1 Bifrost#Bifrost#14.1#",
-		Page = {
-			[1] = {
-				[1] = "Episode 14.1",
-				[2] = "Bifrost",
-				[3] = "",
-				[4] = ">Bifrost Main Quests",
-				[5] = "<TIPBOX>Q Wandering Guardian (100)<INFO>6043</INFO></TIPBOX>",
-				[6] = "",
-				[7] = ">Bifrost General Quests",
-				[8] = "<TIPBOX>Q Theore's Report (100)<INFO>6044</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Cheshire's New Job (100)<INFO>6045</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Mora Village Bathhouse Research (100)<INFO>6046</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q Lope and Euridi (100)<INFO>6047</INFO></TIPBOX>",
-				[12] = "<TIPBOX>Q Local Knights - The Commander's Errand (100)<INFO>6048</INFO></TIPBOX>",
-				[13] = "",
-				[14] = ">Bifrost Repeatable Quests",
-				[15] = "<TIPBOX>Q Local Knights - The Boss's Errand<INFO>6049</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Mora Village General Merchant's Request (100)<INFO>6051</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q Mora Village Necessities Merchant's Request (100)<INFO>6052</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q Recovering Remains (100)<INFO>6053</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Mora Village Patrol's Request (100)<INFO>6050</INFO></TIPBOX>",
-				[20] = "",
-				[21] = ">Bifrost Other",
-				[22] = "<TIPBOX>MD Misty Forest Maze<INFO>6042</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Art with Kalgari<INFO>6054</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Crafting the Guardian's Pendant<INFO>6055</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Premium Repair of Loki's Muffler<INFO>6056</INFO></TIPBOX>",
-				[26] = "",
-				[27] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
-				[28] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6057] = {
-		Title = "Episode 14.2 Eclage#Eclage#14.2#",
-		Page = {
-			[1] = {
-				[1] = "Episode 14.2",
-				[2] = "Eclage",
-				[3] = "",
-				[4] = ">Eclage Main Quests",
-				[5] = "<TIPBOX>Q Gate of Eclage<INFO>6058</INFO></TIPBOX>",
-				[6] = "<TIPBOX>Q Goliath (120)<INFO>6059</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q Dreaming Time (120)<INFO>6060</INFO></TIPBOX>",
-				[8] = "<TIPBOX>Q Meeting in a Strange Land (120)<INFO>6061</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Rumors About the King (120)<INFO>6062</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Brothers and the Magic Scholar (120)<INFO>6063</INFO></TIPBOX>",
-				[11] = "<TIPBOX>Q The Missing Orb (120)<INFO>6064</INFO></TIPBOX>",
-				[12] = "",
-				[13] = ">Eclage General Quests",
-				[14] = "<TIPBOX>Q Light and Darkness (120)<INFO>6065</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Mysterious Theft Case (120)<INFO>6066</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Laphine Fili (120)<INFO>6067</INFO></TIPBOX>",
-				[17] = "<TIPBOX>Q The Mischief-Makers of Eclage (120)<INFO>6068</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q I Wanted to Become Big and Beautiful (120)<INFO>6069</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Finding «T:Scholar» Worm's Memories (120)<INFO>6070</INFO></TIPBOX>",
-				[20] = "",
-				[21] = ">Eclage Repeatable Quests",
-				[22] = "<TIPBOX>Q Wild and Rugged Yai (120)<INFO>6071</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Courier Running Through Space (120)<INFO>6072</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Troublemaker of the Flowering Land (120)<INFO>6073</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Laphine Who Loves the Earth (120)<INFO>6074</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Checking on the Adventurers (120)<INFO>6075</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q Procuring Food (120)<INFO>6076</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q Removing Dust (120)<INFO>6077</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q Collecting Souvenirs (120)<INFO>6078</INFO></TIPBOX>",
-				[30] = "",
-				[31] = ">Eclage Other",
-				[32] = "<TIPBOX>Activate Glove Socket<INFO>6079</INFO></TIPBOX>",
-				[33] = "<TIPBOX>Craft Costume Headgear<INFO>6080</INFO></TIPBOX>",
-				[34] = "",
-				[35] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
-				[36] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6082] = {
-		Title = "Episode 14.3 Decisive Battle#Decisive Battle#14.3#",
-		Page = {
-			[1] = {
-				[1] = "Episode 14.3",
-				[2] = "Decisive Battle",
-				[3] = "",
-				[4] = ">Decisive Battle Main Quests",
-				[5] = "<TIPBOX>Q Burning Land (140)<INFO>6083</INFO></TIPBOX>",
-				[6] = "",
-				[7] = ">Decisive Battle General Quests",
-				[8] = "<TIPBOX>Q Doom Prayers (150)<INFO>6093</INFO></TIPBOX>",
-				[9] = "",
-				[10] = ">Decisive Battle Repeatable Quests",
-				[11] = "<TIPBOX>Q Blocking the Threat (140)<INFO>6087</INFO></TIPBOX>",
-				[12] = "<TIPBOX>Q Recovering Magic (140)<INFO>6088</INFO></TIPBOX>",
-				[13] = "<TIPBOX>Q Rampaging Box (140)<INFO>6089</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Demon God Subjugation (160)<INFO>6084</INFO></TIPBOX>",
-				[15] = "<TIPBOX>Q Magic of the Wandering Orb (160)<INFO>6085</INFO></TIPBOX>",
-				[16] = "<TIPBOX>Q Frost Spider and Flame Wolf (160)<INFO>6086</INFO></TIPBOX>",
-				[17] = "",
-				[18] = ">Decisive Battle Other",
-				[19] = "<TIPBOX>MD Morse's Cave<INFO>6090</INFO></TIPBOX>",
-				[20] = "<TIPBOX>MD Temple of the Demon God<INFO>6091</INFO></TIPBOX>",
-				[21] = "<TIPBOX>MD Bios Island<INFO>6092</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Hero's Ring Enchantment<INFO>6094</INFO></TIPBOX>",
-				[23] = "",
-				[24] = "<TIPBOX>>View Episode 14<INFO>4103</INFO></TIPBOX>",
-				[25] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6090] = {
-		Title = "MD Morse's Cave#Decisive Battle#14.3#",
-		Page = {
-			[1] = {
-				[1] = "According to my information, Morroc is hiding and attempting to recover his strength. You seem to be tracking Morroc's movements, so how about becoming a hero who brings peace to the world?",
-				[2] = "<NAVI>[Senior Tracker]<INFO>moro_cav,61,69,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "> Quest Requirements",
-				[5] = "^663399§«T:Base Lv» 160^000000",
-				[6] = "<TIPBOX>Q Translator (70)<INFO>6018</INFO></TIPBOX>",
-				[7] = "",
-				[8] = "<TIPBOX>>View Decisive Battle Quests<INFO>6082</INFO></TIPBOX>",
-				[9] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[6092] = {
-		Title = "MD Bios Island#Decisive Battle#14.3#",
-		Page = {
-			[1] = {
-				[1] = "This place... It's the place I saw in that dream. The very place where Demon God Morroc was resurrected! If the dream I had was right, there's no doubt that Demon God Morroc's forces are inside that yellow seed!",
-				[2] = "<NAVI>[Wandering Old Man]<INFO>moro_cav,45,60,0,101,0</INFO></NAVI>",
-				[3] = "",
-				[4] = "> Quest Requirements",
-				[5] = "^663399§«T:Base Lv» 160^000000",
-				[6] = "",
-				[7] = "<TIPBOX>>View Decisive Battle Quests<INFO>6082</INFO></TIPBOX>",
-				[8] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[8143] = {
-		Title = "Episode 16.2 Terra Gloria#Episode Quests",
-		Page = {
-			[1] = {
-				[1] = "Following the trail of the royal treasure, the party heads to Schwarzwald. Whose cooperation will they need there?",
-				[2] = "^663399§Base Lv. 100 or higher^000000",
-				[3] = "",
-				[4] = "> Main Quests",
-				[5] = "<TIPBOX>Q Covert Movements (100)<INFO>8144</INFO></TIPBOX>",
-				[6] = "<TIPBOX>Q Between Negotiation and Deception (100)<INFO>8145</INFO></TIPBOX>",
-				[7] = "<TIPBOX>Q Combat: The Warmonger's Language (100)<INFO>8146</INFO></TIPBOX>",
-				[8] = "<TIPBOX>Q Lingering Resentment (100)<INFO>8147</INFO></TIPBOX>",
-				[9] = "<TIPBOX>Q Heart Hunter Military Base (100)<INFO>8148</INFO></TIPBOX>",
-				[10] = "<TIPBOX>Q Terra Gloria (100)<INFO>8149</INFO></TIPBOX>",
-				[11] = "",
-				[12] = "> General Quests",
-				[13] = "<TIPBOX>Q Seyren's Request (100)<INFO>8150</INFO></TIPBOX>",
-				[14] = "<TIPBOX>Q Yana and Ilya (100)<INFO>8151</INFO></TIPBOX>",
-				[15] = "",
-				[16] = "> Repeatable Quests",
-				[17] = "<TIPBOX>Q Wiping Out the Remnants (100)<INFO>8152</INFO></TIPBOX>",
-				[18] = "<TIPBOX>Q The Hiding Researcher (100)<INFO>8153</INFO></TIPBOX>",
-				[19] = "<TIPBOX>Q Rebellion Errands (100)<INFO>8154</INFO></TIPBOX>",
-				[20] = "<TIPBOX>Q The Broken Gun's Grudge (100)<INFO>8155</INFO></TIPBOX>",
-				[21] = "<TIPBOX>Q Heart Hunter Base Outskirts (100)<INFO>8156</INFO></TIPBOX>",
-				[22] = "<TIPBOX>Q Ericsson's Longstanding Duty (100)<INFO>8157</INFO></TIPBOX>",
-				[23] = "<TIPBOX>Q Refreshments for the Elder (100)<INFO>8158</INFO></TIPBOX>",
-				[24] = "<TIPBOX>Q Please Look After the Cat (100)<INFO>8159</INFO></TIPBOX>",
-				[25] = "<TIPBOX>Q Skill and Materials (100)<INFO>8160</INFO></TIPBOX>",
-				[26] = "<TIPBOX>Q Talent and Aptitude (100)<INFO>8161</INFO></TIPBOX>",
-				[27] = "<TIPBOX>Q Dien's Fine Tea (100)<INFO>8162</INFO></TIPBOX>",
-				[28] = "<TIPBOX>Q Ridsh's Old Letters (100)<INFO>8163</INFO></TIPBOX>",
-				[29] = "<TIPBOX>Q Cotness's Shining Ring (100)<INFO>8164</INFO></TIPBOX>",
-				[30] = "",
-				[31] = "<TIPBOX>>Ep16.2 Schwartz's Honor Token Rewards<INFO>4109</INFO></TIPBOX>",
-				[32] = "<TIPBOX>>Ep16.2 Imperial Series<INFO>4113</INFO></TIPBOX>",
-				[33] = "",
-				[34] = "<TIPBOX>>View Episode 16<INFO>4105</INFO></TIPBOX>",
-				[35] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
-			}
-		}
-	},
-	[7101] = {
-		Title = "MD At the King's Heel (130)#Charleston#Upgrade#Supplement#Pile Bunker",
-		Page = {
-			[1] = {
-				[1] = "Dr. Magnatum rushed to the ancient city of Verus upon hearing that a dimensional rift had been discovered, but was disappointed by the cards unearthed there. He asks you to enter the dimensional rift and bring back some useful cards.",
-				[2] = "",
-				[3] = "§ Dungeon Details",
-				[4] = "> Available daily (resets at 04:00 the following day)",
-				[5] = "> Time limit: 60 minutes",
-				[6] = "> Base Lv. 130 or higher",
-				[7] = "",
-				[8] = "<NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>"
-			},
-			[2] = {
-				[1] = "§ Dungeon Loot",
-				[2] = "<ITEM>[Golden Card]<INFO>25627</INFO></ITEM>",
-				[3] = "<ITEM>[Charleston Component]<INFO>6752</INFO></ITEM>",
-				[4] = "",
-				[5] = "§ <NAVI>[Dr. Magnatum]<INFO>verus04,79,114,0,101,0</INFO></NAVI>",
-				[6] = "> Exchange <ITEM>[Golden Cards]<INFO>25627</INFO></ITEM> for <ITEM>[Old Fuel Tanks]<INFO>6962</INFO></ITEM>",
-				[7] = "> Exchange Old Fuel Tanks for equipment with <NAVI>[PLUTO_09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>, or use them to enhance equipment with <NAVI>[MARS_01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
-				[8] = "",
-				[9] = "§ <NAVI>[Sue Winterguard]<INFO>verus04,75,114,0,101,0</INFO></NAVI>",
-				[10] = "> Bring <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> and equipment without slots to add a slot",
-				[11] = "> <ITEM>[STR Supplement [1]]<INFO>15343</INFO></ITEM>",
-				[12] = "<ITEM>[Charleston Components]<INFO>6752</INFO></ITEM>",
-				[13] = "<ITEM>[+9 STR Supplement (0)]<INFO>15110</INFO></ITEM> required",
-				[14] = "> <ITEM>[Upgrade Part - Plate [1]]<INFO>15344</INFO></ITEM>",
-				[15] = "<ITEM>[Charleston Components]<INFO>6752</INFO></ITEM>",
-				[16] = "<ITEM>[+9 Upgrade Part - Plate (0)]<INFO>15111</INFO></ITEM> required",
-				[17] = "> STR Supplement (0) and Upgrade Part - Plate (0) can be purchased from <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
-				[18] = "",
-				[19] = "§ <NAVI>[Ingrata A]<INFO>verus04,65,112,0,101,0</INFO></NAVI>",
-				[20] = "> Exchange <ITEM>[Pile Bunkers]<INFO>1549</INFO></ITEM>, <ITEM>[Dented Iron Plates]<INFO>6751</INFO></ITEM>, and <ITEM>[Broken Engines]<INFO>6750</INFO></ITEM> obtained in the dungeon for an upgraded Pile Bunker",
-				[21] = "> Available equipment (choose one)",
-				[22] = "<ITEM>[Pile Bunker S]<INFO>16030</INFO></ITEM>",
-				[23] = "<ITEM>[Pile Bunker P]<INFO>16031</INFO></ITEM>",
-				[24] = "<ITEM>[Pile Bunker T]<INFO>16032</INFO></ITEM>",
-				[25] = "",
-				[26] = "§ <NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
-				[27] = "> Exchange <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> for equipment or upgrade components",
-				[28] = "> Available equipment",
-				[29] = "<ITEM>[Upgrade Part - Engine]<INFO>20733</INFO></ITEM>",
-				[30] = "<ITEM>[Upgrade Part - Booster]<INFO>22044</INFO></ITEM>",
-				[31] = "<ITEM>[Upgrade Part - Gun Barrel]<INFO>2996</INFO></ITEM>",
-				[32] = "<ITEM>[VIT Supplement]<INFO>20732</INFO></ITEM>",
-				[33] = "<ITEM>[AGI Supplement]<INFO>22043</INFO></ITEM>",
-				[34] = "<ITEM>[DEX Supplement]<INFO>2995</INFO></ITEM>",
-				[35] = "<ITEM>[Charleston Upgrade Component (Physical)]<INFO>23706</INFO></ITEM>",
-				[36] = "<ITEM>[Charleston Upgrade]<INFO>23707</INFO></ITEM>",
-				[37] = "<ITEM>[Component (Ranged)]<INFO>23707</INFO></ITEM>",
-				[38] = "",
-				[39] = "§ <NAVI>[Ingrata D]<INFO>verus04,68,115,0,101,0</INFO></NAVI>",
-				[40] = "> Use <ITEM>[Charleston Components]<INFO>6752</INFO></ITEM> to enhance equipment",
-				[41] = "> Eligible equipment",
-				[42] = "<ITEM>[Upgrade Part - Engine]<INFO>20733</INFO></ITEM>",
-				[43] = "<ITEM>[Upgrade Part - Booster]<INFO>22044</INFO></ITEM>",
-				[44] = "<ITEM>[Upgrade Part - Gun Barrel]<INFO>2996</INFO></ITEM>",
-				[45] = "<ITEM>[VIT Supplement]<INFO>20732</INFO></ITEM>",
-				[46] = "<ITEM>[AGI Supplement]<INFO>22043</INFO></ITEM>",
-				[47] = "<ITEM>[DEX Supplement]<INFO>2995</INFO></ITEM>",
-				[48] = "<ITEM>[STR Supplement (0)]<INFO>15110</INFO></ITEM>",
-				[49] = "<ITEM>[STR Supplement [1]]<INFO>15343</INFO></ITEM>",
-				[50] = "<ITEM>[Upgrade Part - Plate (0)]<INFO>15111</INFO></ITEM>",
-				[51] = "<ITEM>[Upgrade Part - Plate [1]]<INFO>15344</INFO></ITEM>",
-				[52] = "",
-				[53] = "<TIPBOX>>Previous Page<INFO>7084</INFO></TIPBOX>",
-				[54] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	}

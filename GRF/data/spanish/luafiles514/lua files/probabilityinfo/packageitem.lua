@@ -663,7 +663,7 @@ tbl = {
 		{
 			id = 4115,
 			prob = 1,
-			name = "Carta Mosca cazadora",
+			name = "Carta Mosca Cazadora",
 			group = 6
 		},
 		{
@@ -1335,7 +1335,7 @@ tbl = {
 		{
 			id = 4255,
 			prob = 1,
-			name = "Carta Dama orco",
+			name = "Carta Dama Orco",
 			group = 6
 		},
 		{
@@ -1911,7 +1911,7 @@ tbl = {
 		{
 			id = 4379,
 			prob = 1,
-			name = "Carta Ácido azul",
+			name = "Carta Acidus Azul",
 			group = 6
 		},
 		{
@@ -3315,7 +3315,7 @@ tbl = {
 		{
 			id = 27337,
 			prob = 1,
-			name = "Carta Mosca Cazadora Caótica",
+			name = "Carta Mosca Caótica",
 			group = 6
 		},
 		{
@@ -6749,13 +6749,13 @@ tbl = {
 		{
 			id = 12431,
 			prob = 150,
-			name = "Filete de Minor",
+			name = "Filete al Vino",
 			group = 1
 		},
 		{
 			id = 12429,
 			prob = 150,
-			name = "Barbacoa salvaje",
+			name = "Asado de Salvaje",
 			group = 1
 		},
 		{
@@ -6805,25 +6805,25 @@ tbl = {
 		{
 			id = 12432,
 			prob = 300,
-			name = "Té helado de Siroma",
+			name = "Té Helado de Siroma",
 			group = 1
 		},
 		{
 			id = 12430,
 			prob = 220,
-			name = "Cóctel de sangre de Warg",
+			name = "Cóctel de Sangre de Worg",
 			group = 1
 		},
 		{
 			id = 12431,
 			prob = 130,
-			name = "Filete de Minor",
+			name = "Filete al Vino",
 			group = 1
 		},
 		{
 			id = 12429,
 			prob = 130,
-			name = "Barbacoa salvaje",
+			name = "Asado de Salvaje",
 			group = 1
 		},
 		{
@@ -6855,31 +6855,31 @@ tbl = {
 		{
 			id = 12433,
 			prob = 220,
-			name = "Estofado de Drosera y hierbas",
+			name = "Estofado de Drosera",
 			group = 1
 		},
 		{
 			id = 12432,
 			prob = 180,
-			name = "Té helado de Siroma",
+			name = "Té Helado de Siroma",
 			group = 1
 		},
 		{
 			id = 12430,
 			prob = 120,
-			name = "Cóctel de sangre de Warg",
+			name = "Cóctel de Sangre de Worg",
 			group = 1
 		},
 		{
 			id = 12431,
 			prob = 60,
-			name = "Filete de Minor",
+			name = "Filete al Vino",
 			group = 1
 		},
 		{
 			id = 12429,
 			prob = 60,
-			name = "Barbacoa salvaje",
+			name = "Asado de Salvaje",
 			group = 1
 		},
 		{
@@ -6917,31 +6917,31 @@ tbl = {
 		{
 			id = 12433,
 			prob = 120,
-			name = "Estofado de Drosera y hierbas",
+			name = "Estofado de Drosera",
 			group = 1
 		},
 		{
 			id = 12432,
 			prob = 80,
-			name = "Té helado de Siroma",
+			name = "Té Helado de Siroma",
 			group = 1
 		},
 		{
 			id = 12430,
 			prob = 60,
-			name = "Cóctel de sangre de Warg",
+			name = "Cóctel de Sangre de Worg",
 			group = 1
 		},
 		{
 			id = 12431,
 			prob = 20,
-			name = "Filete de Minor",
+			name = "Filete al Vino",
 			group = 1
 		},
 		{
 			id = 12429,
 			prob = 20,
-			name = "Barbacoa salvaje",
+			name = "Asado de Salvaje",
 			group = 1
 		}
 	},
@@ -9425,7 +9425,7 @@ tbl = {
 		{
 			id = 4115,
 			prob = 1,
-			name = "Carta Mosca cazadora",
+			name = "Carta Mosca Cazadora",
 			group = 6
 		},
 		{
@@ -10097,7 +10097,7 @@ tbl = {
 		{
 			id = 4255,
 			prob = 1,
-			name = "Carta Dama orco",
+			name = "Carta Dama Orco",
 			group = 6
 		},
 		{
@@ -10673,7 +10673,7 @@ tbl = {
 		{
 			id = 4379,
 			prob = 1,
-			name = "Carta Ácido azul",
+			name = "Carta Acidus Azul",
 			group = 6
 		},
 		{
@@ -12077,7 +12077,7 @@ tbl = {
 		{
 			id = 27337,
 			prob = 1,
-			name = "Carta Mosca Cazadora Caótica",
+			name = "Carta Mosca Caótica",
 			group = 6
 		},
 		{
@@ -17445,13 +17445,13 @@ tbl = {
 		{
 			id = 12190,
 			prob = 150,
-			name = "Pastel lunar 10",
+			name = "Pastel Lunar 10",
 			group = 1
 		},
 		{
 			id = 12191,
 			prob = 150,
-			name = "Pastel lunar especial 10",
+			name = "Pastel Lunar Especial 10",
 			group = 1
 		},
 		{
@@ -22319,37 +22319,37 @@ tbl = {
 		{
 			id = 12429,
 			prob = 1,
-			name = "Barbacoa salvaje",
+			name = "Asado de Salvaje",
 			group = 0
 		},
 		{
 			id = 12430,
 			prob = 1,
-			name = "Cóctel de sangre de Warg",
+			name = "Cóctel de Sangre de Worg",
 			group = 0
 		},
 		{
 			id = 12431,
 			prob = 1,
-			name = "Filete de Minor",
+			name = "Filete al Vino",
 			group = 0
 		},
 		{
 			id = 12432,
 			prob = 1,
-			name = "Té helado de Siroma",
+			name = "Té Helado de Siroma",
 			group = 0
 		},
 		{
 			id = 12433,
 			prob = 1,
-			name = "Estofado de Drosera y hierbas",
+			name = "Estofado de Drosera",
 			group = 0
 		},
 		{
 			id = 12434,
 			prob = 1,
-			name = "Fideos con cola de Petite",
+			name = "Fideos con Petite",
 			group = 0
 		}
 	},
@@ -33725,7 +33725,7 @@ tbl = {
 		{
 			id = 23548,
 			prob = 3000,
-			name = "Caramelos Congelados 3",
+			name = "Caramelo Congelado 3",
 			group = 1
 		},
 		{
@@ -33785,7 +33785,7 @@ tbl = {
 		{
 			id = 23549,
 			prob = 600,
-			name = "Galleta de Nieve",
+			name = "Galleta de Snow",
 			group = 1
 		},
 		{
@@ -33797,7 +33797,7 @@ tbl = {
 		{
 			id = 23550,
 			prob = 600,
-			name = "Galleta de Nieve",
+			name = "Galleta de Winter",
 			group = 1
 		},
 		{
@@ -39549,7 +39549,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 4",
+			name = "Moneda de Apoyo 4",
 			group = 0
 		},
 		{
@@ -39605,7 +39605,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 8",
+			name = "Moneda de Apoyo 8",
 			group = 0
 		},
 		{
@@ -39655,7 +39655,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 10",
+			name = "Moneda de Apoyo 10",
 			group = 0
 		},
 		{
@@ -39711,7 +39711,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 15",
+			name = "Moneda de Apoyo 15",
 			group = 0
 		},
 		{
@@ -39767,7 +39767,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 20",
+			name = "Moneda de Apoyo 20",
 			group = 0
 		},
 		{
@@ -39823,7 +39823,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 22",
+			name = "Moneda de Apoyo 22",
 			group = 0
 		},
 		{
@@ -39903,7 +39903,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 25",
+			name = "Moneda de Apoyo 25",
 			group = 0
 		},
 		{
@@ -39977,7 +39977,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 30",
+			name = "Moneda de Apoyo 30",
 			group = 0
 		},
 		{
@@ -40021,7 +40021,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 32",
+			name = "Moneda de Apoyo 32",
 			group = 0
 		},
 		{
@@ -40071,7 +40071,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 36",
+			name = "Moneda de Apoyo 36",
 			group = 0
 		},
 		{
@@ -40133,7 +40133,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 40",
+			name = "Moneda de Apoyo 40",
 			group = 0
 		},
 		{
@@ -40183,7 +40183,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 44",
+			name = "Moneda de Apoyo 44",
 			group = 0
 		},
 		{
@@ -40393,7 +40393,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 20",
+			name = "Moneda de Apoyo 20",
 			group = 0
 		}
 	},
@@ -44179,7 +44179,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 48",
+			name = "Moneda de Apoyo 48",
 			group = 0
 		},
 		{
@@ -44205,7 +44205,7 @@ tbl = {
 		{
 			id = 1000254,
 			prob = 1,
-			name = "Moneda de Booster 52",
+			name = "Moneda de Apoyo 52",
 			group = 0
 		}
 	},
@@ -52701,9 +52701,15 @@ tbl = {
 	},
 	[101161] = {
 		{
-			id = 31390,
+			id = 6635,
+			prob = 3,
+			name = "Bendición del Herrero 3",
+			group = 6
+		},
+		{
+			id = 31887,
 			prob = 50,
-			name = "[Disfraz] Que Caiga Nieve",
+			name = "[Disfraz] Bufanda del Muñeco de Nieve",
 			group = 6
 		},
 		{
@@ -52713,33 +52719,21 @@ tbl = {
 			group = 6
 		},
 		{
-			id = 23548,
-			prob = 2300,
-			name = "Caramelos Congelados",
+			id = 31390,
+			prob = 50,
+			name = "[Disfraz] Que Caiga Nieve",
 			group = 6
 		},
 		{
-			id = 23549,
-			prob = 1600,
-			name = "Galleta de Nieve",
+			id = 23899,
+			prob = 300,
+			name = "[Evento] Todopoderoso",
 			group = 6
 		},
 		{
-			id = 23550,
-			prob = 1600,
-			name = "Galleta de Nieve",
-			group = 6
-		},
-		{
-			id = 23551,
-			prob = 1600,
-			name = "Galleta de Festie",
-			group = 6
-		},
-		{
-			id = 23552,
-			prob = 1600,
-			name = "Galleta de Flora",
+			id = 23898,
+			prob = 300,
+			name = "[Evento] Poción Ilimitada",
 			group = 6
 		},
 		{
@@ -52755,15 +52749,33 @@ tbl = {
 			group = 6
 		},
 		{
-			id = 23898,
-			prob = 300,
-			name = "[Evento] Poción Ilimitada",
+			id = 23552,
+			prob = 1600,
+			name = "Galleta de Flora 2",
 			group = 6
 		},
 		{
-			id = 23899,
-			prob = 300,
-			name = "[Evento] Todopoderoso",
+			id = 23551,
+			prob = 1600,
+			name = "Galleta de Festie 2",
+			group = 6
+		},
+		{
+			id = 23550,
+			prob = 1600,
+			name = "Galleta de Winter 2",
+			group = 6
+		},
+		{
+			id = 23549,
+			prob = 1600,
+			name = "Galleta de Snow 2",
+			group = 6
+		},
+		{
+			id = 23548,
+			prob = 2247,
+			name = "Caramelo Congelado 3",
 			group = 6
 		}
 	},
@@ -53479,6 +53491,374 @@ tbl = {
 			group = 6
 		}
 	},
+	[101271] = {
+		{
+			id = 1000855,
+			prob = 1,
+			name = "Piedra de CRÍT +10 (Dual)",
+			group = 6
+		},
+		{
+			id = 1000856,
+			prob = 1,
+			name = "Piedra de CON +5 (Dual)",
+			group = 6
+		},
+		{
+			id = 25303,
+			prob = 2,
+			name = "Piedra Mortal 4",
+			group = 6
+		},
+		{
+			id = 25067,
+			prob = 2,
+			name = "Piedra de Lanzamiento Fijo 1 (Prenda)",
+			group = 6
+		},
+		{
+			id = 1000525,
+			prob = 4,
+			name = "Piedra de Absorción de SP (Dual)",
+			group = 6
+		},
+		{
+			id = 25000,
+			prob = 8,
+			name = "Piedra de Absorción de PE (Parte Superior)",
+			group = 6
+		},
+		{
+			id = 25306,
+			prob = 8,
+			name = "Piedra de Variable -10% (Capa)",
+			group = 6
+		},
+		{
+			id = 25068,
+			prob = 16,
+			name = "Piedra de Velocidad de Ataque 1 (Parte Superior)",
+			group = 6
+		},
+		{
+			id = 1000520,
+			prob = 8,
+			name = "VELA +1 (Dual)",
+			group = 6
+		},
+		{
+			id = 1000526,
+			prob = 8,
+			name = "Piedra de Absorción de HP (Dual)",
+			group = 6
+		},
+		{
+			id = 25136,
+			prob = 16,
+			name = "Piedra de Rayos Azules (Centro)",
+			group = 6
+		},
+		{
+			id = 25709,
+			prob = 8,
+			name = "Piedra de Arzobispo (Capa)",
+			group = 6
+		},
+		{
+			id = 1000019,
+			prob = 8,
+			name = "Piedra de Arzobispo II (Capa)",
+			group = 6
+		},
+		{
+			id = 25416,
+			prob = 8,
+			name = "Piedra de Centinela (Capa)",
+			group = 6
+		},
+		{
+			id = 1000011,
+			prob = 8,
+			name = "Piedra de Errante II (Capa)",
+			group = 6
+		},
+		{
+			id = 25493,
+			prob = 8,
+			name = "Piedra de Renegado (Capa)",
+			group = 6
+		},
+		{
+			id = 25805,
+			prob = 8,
+			name = "Piedra de Perseguidor de Sombras II (Capa)",
+			group = 6
+		},
+		{
+			id = 1000857,
+			prob = 8,
+			name = "Piedra de Arzobispo (Superior)",
+			group = 6
+		},
+		{
+			id = 1000858,
+			prob = 8,
+			name = "Piedra de Arzobispo (Medio)",
+			group = 6
+		},
+		{
+			id = 1000859,
+			prob = 8,
+			name = "Piedra de Arzobispo (Inferior)",
+			group = 6
+		},
+		{
+			id = 1000860,
+			prob = 8,
+			name = "Piedra de Guardabosques (Superior)",
+			group = 6
+		},
+		{
+			id = 1000861,
+			prob = 8,
+			name = "Piedra de Guardabosques (Medio)",
+			group = 6
+		},
+		{
+			id = 1000862,
+			prob = 8,
+			name = "Piedra de Guardabosques (Inferior)",
+			group = 6
+		},
+		{
+			id = 1000863,
+			prob = 8,
+			name = "Piedra de Cazador de Sombras (Superior)",
+			group = 6
+		},
+		{
+			id = 1000864,
+			prob = 8,
+			name = "Piedra de Cazador de Sombras (Medio)",
+			group = 6
+		},
+		{
+			id = 1000865,
+			prob = 8,
+			name = "Piedra de Cazador de Sombras (Inferior)",
+			group = 6
+		},
+		{
+			id = 100465,
+			prob = 16,
+			name = "Cajón de Piedras de Disfraz I (Capa)",
+			group = 6
+		},
+		{
+			id = 100495,
+			prob = 16,
+			name = "Cajón de Piedras de Disfraz II (Capa)",
+			group = 6
+		},
+		{
+			id = 25069,
+			prob = 24,
+			name = "Piedra de Retraso de Habilidad 1 (Parte Superior)",
+			group = 6
+		},
+		{
+			id = 25070,
+			prob = 24,
+			name = "Piedra de Retraso de Habilidad 2 (Parte Media)",
+			group = 6
+		},
+		{
+			id = 25071,
+			prob = 24,
+			name = "Piedra de Retraso de Habilidad 3 (Parte Inferior)",
+			group = 6
+		},
+		{
+			id = 25706,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote (Superior)",
+			group = 6
+		},
+		{
+			id = 25707,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote (Media)",
+			group = 6
+		},
+		{
+			id = 25708,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote (Inferior)",
+			group = 6
+		},
+		{
+			id = 1000016,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote II (Superior)",
+			group = 6
+		},
+		{
+			id = 1000017,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote II (Media)",
+			group = 6
+		},
+		{
+			id = 1000018,
+			prob = 15,
+			name = "Piedra de Sumo Sacerdote II (Inferior)",
+			group = 6
+		},
+		{
+			id = 25413,
+			prob = 15,
+			name = "Piedra de Francotirador (Superior)",
+			group = 6
+		},
+		{
+			id = 25414,
+			prob = 15,
+			name = "Piedra de Francotirador (Medio)",
+			group = 6
+		},
+		{
+			id = 25415,
+			prob = 15,
+			name = "Piedra de Francotirador (Bajo)",
+			group = 6
+		},
+		{
+			id = 1000008,
+			prob = 15,
+			name = "Piedra de Francoatirador II (Superior)",
+			group = 6
+		},
+		{
+			id = 1000009,
+			prob = 15,
+			name = "Piedra de Francoatirador II (Media)",
+			group = 6
+		},
+		{
+			id = 1000010,
+			prob = 15,
+			name = "Piedra de Francoatirador II (Inferior)",
+			group = 6
+		},
+		{
+			id = 25490,
+			prob = 15,
+			name = "Piedra de Desertor (Superior)",
+			group = 6
+		},
+		{
+			id = 25491,
+			prob = 15,
+			name = "Piedra de Pícaro (Medio)",
+			group = 6
+		},
+		{
+			id = 25492,
+			prob = 15,
+			name = "Piedra de Pícaro (Bajo)",
+			group = 6
+		},
+		{
+			id = 25806,
+			prob = 15,
+			name = "Piedra de Perseguidor II (Inferior)",
+			group = 6
+		},
+		{
+			id = 25807,
+			prob = 15,
+			name = "Piedra de Perseguidor II (Centro)",
+			group = 6
+		},
+		{
+			id = 25808,
+			prob = 15,
+			name = "Piedra de Perseguidor II (Superior)",
+			group = 6
+		},
+		{
+			id = 100496,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz I (Superior)",
+			group = 6
+		},
+		{
+			id = 100497,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz II (Superior)",
+			group = 6
+		},
+		{
+			id = 100498,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz I (Centro)",
+			group = 6
+		},
+		{
+			id = 100499,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz II (Centro)",
+			group = 6
+		},
+		{
+			id = 100500,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz I (Inferior)",
+			group = 6
+		},
+		{
+			id = 100501,
+			prob = 36,
+			name = "Cajón de Piedras de Disfraz II (Inferior)",
+			group = 6
+		},
+		{
+			id = 25172,
+			prob = 36,
+			name = "Piedra de Variable -3% (Superior)",
+			group = 6
+		},
+		{
+			id = 25173,
+			prob = 36,
+			name = "Piedra de Variable -3% (Centro)",
+			group = 6
+		},
+		{
+			id = 25174,
+			prob = 36,
+			name = "Piedra de Variable -3% (Inferior)",
+			group = 6
+		},
+		{
+			id = 25060,
+			prob = 36,
+			name = "Piedra Crítico 1 (Parte Media)",
+			group = 6
+		},
+		{
+			id = 25304,
+			prob = 36,
+			name = "Piedra Mortal 2",
+			group = 6
+		},
+		{
+			id = 25305,
+			prob = 36,
+			name = "Piedra Mortal 3",
+			group = 6
+		}
+	},
 	[101314] = {
 		{
 			id = 400178,
@@ -53706,6 +54086,14 @@ tbl = {
 			id = 1000874,
 			prob = 1,
 			name = "Vale Encantamiento 3",
+			group = 0
+		}
+	},
+	[101461] = {
+		{
+			id = 22997,
+			prob = 1,
+			name = "[Alquiler] Pergamino de Codicia (1)",
 			group = 0
 		}
 	},
@@ -54380,6 +54768,58 @@ tbl = {
 			id = 24675,
 			prob = 10,
 			name = "+10 Malla Sombría de Piedras Preciosas",
+			group = 6
+		}
+	},
+	[101663] = {
+		{
+			id = 24425,
+			prob = 40,
+			name = "+7 Guantelete Sombrío Perfecto",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 30,
+			name = "+8 Guantelete Sombrío Perfecto",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 20,
+			name = "+9 Guantelete Sombrío Perfecto",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 10,
+			name = "+10 Guantelete Sombrío Perfecto",
+			group = 6
+		}
+	},
+	[101664] = {
+		{
+			id = 24426,
+			prob = 40,
+			name = "+7 Malla Sombría Perfecta",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 30,
+			name = "+8 Malla Sombría Perfecta",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 20,
+			name = "+9 Malla Sombría Perfecta",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 10,
+			name = "+10 Malla Sombría Perfecta",
 			group = 6
 		}
 	},
@@ -55107,25 +55547,25 @@ tbl = {
 		{
 			id = 24729,
 			prob = 40,
-			name = "+7 Greba Sombría de Automagia",
+			name = "+7 Grebas Sombrías de Automagia",
 			group = 6
 		},
 		{
 			id = 24729,
 			prob = 30,
-			name = "+8 Greba Sombría de Automagia",
+			name = "+8 Grebas Sombrías de Automagia",
 			group = 6
 		},
 		{
 			id = 24729,
 			prob = 20,
-			name = "+9 Greba Sombría de Automagia",
+			name = "+9 Grebas Sombrías de Automagia",
 			group = 6
 		},
 		{
 			id = 24729,
 			prob = 10,
-			name = "+10 Greba Sombría de Automagia",
+			name = "+10 Grebas Sombrías de Automagia",
 			group = 6
 		}
 	},
@@ -55477,6 +55917,110 @@ tbl = {
 			prob = 10,
 			name = "+9 Collar Sombrío de Tempestad",
 			group = 0
+		}
+	},
+	[102123] = {
+		{
+			id = 101922,
+			prob = 10,
+			name = "Mega Repente Seleccionable",
+			group = 6
+		},
+		{
+			id = 101919,
+			prob = 10,
+			name = "Sombrío de EXP Seleccionable",
+			group = 6
+		},
+		{
+			id = 101862,
+			prob = 10,
+			name = "Infinito Seleccionable",
+			group = 6
+		},
+		{
+			id = 101856,
+			prob = 10,
+			name = "Automagia Seleccionable",
+			group = 6
+		},
+		{
+			id = 101806,
+			prob = 10,
+			name = "Fugaz Seleccionable",
+			group = 6
+		},
+		{
+			id = 101801,
+			prob = 10,
+			name = "Portador Seleccionable",
+			group = 6
+		},
+		{
+			id = 101729,
+			prob = 10,
+			name = "Absorción Seleccionable",
+			group = 6
+		},
+		{
+			id = 101728,
+			prob = 10,
+			name = "Hechizo Seleccionable",
+			group = 6
+		},
+		{
+			id = 101727,
+			prob = 10,
+			name = "Mastodonte Seleccionable",
+			group = 6
+		},
+		{
+			id = 101662,
+			prob = 10,
+			name = "Sombrío Perfecto Seleccionable",
+			group = 6
+		},
+		{
+			id = 101657,
+			prob = 10,
+			name = "Piedra Preciosa Seleccionable",
+			group = 6
+		},
+		{
+			id = 101654,
+			prob = 10,
+			name = "Todopoderoso Seleccionable",
+			group = 6
+		},
+		{
+			id = 101555,
+			prob = 10,
+			name = "Seleccionable Puntual",
+			group = 6
+		},
+		{
+			id = 101552,
+			prob = 10,
+			name = "Seleccionable Duradero",
+			group = 6
+		},
+		{
+			id = 101547,
+			prob = 10,
+			name = "Tempestuoso Seleccionable",
+			group = 6
+		},
+		{
+			id = 101542,
+			prob = 10,
+			name = "Penetrante Seleccionable",
+			group = 6
+		},
+		{
+			id = 101809,
+			prob = 10,
+			name = "Caja de Escudo de Recarga",
+			group = 6
 		}
 	},
 	[102249] = {
@@ -60197,93 +60741,93 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 20541,
+			id = 480247,
 			prob = 150,
-			name = "[Disfraz] Lazos Angelicales",
+			name = "[Disfraz] Angeling Gigante",
 			group = 6
 		},
 		{
-			id = 20605,
+			id = 480204,
 			prob = 300,
-			name = "[Disfraz] Paraguas de Hoja",
+			name = "[Disfraz] Campana Llamativa Azul",
 			group = 6
 		},
 		{
-			id = 31943,
+			id = 31566,
 			prob = 500,
-			name = "[Disfraz] Capucha de Sapo",
+			name = "[Disfraz] Estola de las Divinidades",
 			group = 6
 		},
 		{
-			id = 420046,
+			id = 410236,
 			prob = 500,
-			name = "[Disfraz] Manto de la Nobleza",
+			name = "[Disfraz] Candelabro Floral",
 			group = 6
 		},
 		{
-			id = 410121,
+			id = 410556,
 			prob = 650,
-			name = "[Disfraz] Casco de los Guardias",
+			name = "[Disfraz] Pingüino Emperador",
 			group = 6
 		},
 		{
-			id = 31032,
+			id = 400633,
 			prob = 650,
-			name = "[Disfraz] Muñeco de Loomin",
+			name = "[Disfraz] Sombrero Multiclas Azul",
 			group = 6
 		},
 		{
-			id = 20075,
+			id = 31625,
 			prob = 650,
-			name = "[Disfraz] Sombrero del Doram de Botas",
+			name = "[Disfraz] Patrono Celeste",
 			group = 6
 		},
 		{
-			id = 31534,
+			id = 19990,
 			prob = 800,
-			name = "[Disfraz] Diadema Arcoíris",
+			name = "[Disfraz] Gorro de Eclipse",
 			group = 6
 		},
 		{
-			id = 20191,
+			id = 31189,
 			prob = 800,
-			name = "[Disfraz] Gorra Felina Negra",
+			name = "[Disfraz] Hombrera Felina Roja",
 			group = 6
 		},
 		{
-			id = 400172,
+			id = 20503,
 			prob = 800,
-			name = "[Disfraz] Tocado Ati-Atihan",
+			name = "[Disfraz] Saco Robado de Antonio",
 			group = 6
 		},
 		{
-			id = 31290,
+			id = 410051,
 			prob = 800,
-			name = "[Disfraz] Gorra del Buen Alumno",
+			name = "[Disfraz] Mini Escarcha",
 			group = 6
 		},
 		{
-			id = 31380,
+			id = 15904,
 			prob = 800,
-			name = "[Disfraz] Cuervo",
+			name = "[Disfraz] Mitra de la Guardiana",
 			group = 6
 		},
 		{
-			id = 400224,
+			id = 31433,
 			prob = 800,
-			name = "[Disfraz] Gorra Militar Azul",
+			name = "[Disfraz] Aureola Benevolente",
 			group = 6
 		},
 		{
-			id = 400174,
+			id = 31309,
 			prob = 900,
-			name = "[Disfraz] Vaso de Cerveza",
+			name = "[Disfraz] Sombrero de la Banda Fantasma",
 			group = 6
 		},
 		{
-			id = 19606,
+			id = 20240,
 			prob = 900,
-			name = "[Disfraz] Pergamino Ninja",
+			name = "[Disfraz] Copos de Nieve",
 			group = 6
 		}
 	},
@@ -81889,7 +82433,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -82149,7 +82693,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -84177,7 +84721,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -84431,7 +84975,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -84919,7 +85463,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -85173,7 +85717,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -85685,7 +86229,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -85939,7 +86483,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -86453,7 +86997,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -86707,7 +87251,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 300,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -89297,7 +89841,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 500,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -89315,25 +89859,25 @@ tbl = {
 		{
 			id = 24832,
 			prob = 400,
-			name = "Malla Magistral de los Halcones",
+			name = "Malla Magistral Cazavientos",
 			group = 6
 		},
 		{
 			id = 24833,
 			prob = 400,
-			name = "Grebas Magistrales de los Halcones",
+			name = "Grebas Magistrales Cazavientos",
 			group = 6
 		},
 		{
 			id = 24834,
 			prob = 400,
-			name = "Aretes Magistrales de los Halcones",
+			name = "Arete Magistral Cazavientos",
 			group = 6
 		},
 		{
 			id = 24835,
 			prob = 300,
-			name = "Collar Magistral de los Halcones",
+			name = "Collar Magistral Cazavientos",
 			group = 6
 		},
 		{
@@ -89387,7 +89931,7 @@ tbl = {
 		{
 			id = 101919,
 			prob = 80,
-			name = "Sombra de EXP Seleccionable",
+			name = "Sombrío de EXP Seleccionable",
 			group = 6
 		},
 		{
@@ -89551,7 +90095,7 @@ tbl = {
 		{
 			id = 24792,
 			prob = 500,
-			name = "Guantalete Sombría Magistral",
+			name = "Guantalete Sombrío Magistral",
 			group = 6
 		},
 		{
@@ -89569,25 +90113,25 @@ tbl = {
 		{
 			id = 24832,
 			prob = 400,
-			name = "Malla Magistral de los Halcones",
+			name = "Malla Magistral Cazavientos",
 			group = 6
 		},
 		{
 			id = 24833,
 			prob = 400,
-			name = "Grebas Magistrales de los Halcones",
+			name = "Grebas Magistrales Cazavientos",
 			group = 6
 		},
 		{
 			id = 24834,
 			prob = 400,
-			name = "Aretes Magistrales de los Halcones",
+			name = "Arete Magistral Cazavientos",
 			group = 6
 		},
 		{
 			id = 24835,
 			prob = 300,
-			name = "Collar Magistral de los Halcones",
+			name = "Collar Magistral Cazavientos",
 			group = 6
 		},
 		{
@@ -89641,7 +90185,7 @@ tbl = {
 		{
 			id = 101919,
 			prob = 80,
-			name = "Sombra de EXP Seleccionable",
+			name = "Sombrío de EXP Seleccionable",
 			group = 6
 		},
 		{
@@ -89709,7 +90253,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars",
+			name = "[Evento] Artefacto Ovalado ROStars",
 			group = 0
 		}
 	},
@@ -89735,7 +90279,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 2",
+			name = "[Evento] Artefacto Ovalado ROStars 2",
 			group = 0
 		}
 	},
@@ -89761,7 +90305,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 6",
+			name = "[Evento] Artefacto Ovalado ROStars 6",
 			group = 0
 		}
 	},
@@ -89799,7 +90343,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 2",
+			name = "[Evento] Artefacto Ovalado ROStars 2",
 			group = 0
 		}
 	},
@@ -89825,7 +90369,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 11",
+			name = "[Evento] Artefacto Ovalado ROStars 11",
 			group = 0
 		}
 	},
@@ -89863,7 +90407,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 11",
+			name = "[Evento] Artefacto Ovalado ROStars 11",
 			group = 0
 		}
 	},
@@ -89883,7 +90427,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 6",
+			name = "[Evento] Artefacto Ovalado ROStars 6",
 			group = 0
 		}
 	},
@@ -89903,7 +90447,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 12",
+			name = "[Evento] Artefacto Ovalado ROStars 12",
 			group = 0
 		}
 	},
@@ -89923,7 +90467,7 @@ tbl = {
 		{
 			id = 108540,
 			prob = 0,
-			name = "[Evento] Artefacto Oval ROStars 18",
+			name = "[Evento] Artefacto Ovalado ROStars 18",
 			group = 0
 		}
 	},
@@ -89994,6 +90538,856 @@ tbl = {
 			id = 14593,
 			prob = 0,
 			name = "Pergamino de amplificación mística 50",
+			group = 0
+		}
+	},
+	[108599] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bendición del Herrero 100",
+			group = 0
+		},
+		{
+			id = 480866,
+			prob = 0,
+			name = "[Disfraz] Pentáculo de Oro",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Piedra de Huella: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108600] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP 3",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martillo Sombrío +9 10",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergamino de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergamino de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caja de materiales de Dios 5",
+			group = 0
+		}
+	},
+	[108601] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bendición del Herrero 50",
+			group = 0
+		},
+		{
+			id = 480867,
+			prob = 0,
+			name = "[Disfraz] Pentáculo Escarlata",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Piedra de Huella: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108602] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP 2",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martillo Sombrío +9 8",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergamino de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergamino de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caja de materiales de Dios 4",
+			group = 0
+		}
+	},
+	[108603] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bendición del Herrero 50",
+			group = 0
+		},
+		{
+			id = 480868,
+			prob = 0,
+			name = "[Disfraz] Pentáculo de Bronce",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Piedra de Huella: ROStars (Capa)",
+			group = 0
+		}
+	},
+	[108604] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "Álbum de Cartas de MVP",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Martillo Sombrío +9 6",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Pergamino de Armadura +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Pergamino de Arma +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Caja de materiales de Dios 3",
+			group = 0
+		}
+	},
+	[108642] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupón de Millas Kachua",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Caja de Barritas 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Productos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Píldora de Combate 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Evento] Pulidor de Armas 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bendición de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual y Goma de Mascar",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poción de Maná Pequeña 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Poción energizante 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitada] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Caja con 3 Bendiciones de Herrero",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Caja de Cocina Avanzada",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "Seguro Nuevo 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cj. Tarjeta Pata de Gato (1 día)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caja de Martillos Sombríos",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Protector Paenitentia [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Broche Primordial [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Martillo Inferno-Celestial Seleccionable",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Malla Magistral de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Grebas Magistrales de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Aretes Magistrales de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Collar Magistral de los Cardenales",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Caja de Esencia Sombría",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Sobre de Encantamientos",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Corona Ambivalente Abisal [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Corona Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Corona Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Bota Ambivalente Abisal [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Bota Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Bota Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Martillo de Refinamiento Ambivalente (Corona)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Martillo de Refinamiento Ambivalente (Bota)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Tsume Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Férula Celestial [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Facineroso Infernal [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Manuscrito Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Núcleo Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caja de Sombríos Aleatorios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Sobre de Alto Refino",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Anillo de los Olvidados [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Anillo del Palacio [1]",
+			group = 6
+		}
+	},
+	[108643] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupón de Millas Kachua",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Caja de Barritas 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Productos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Píldora de Combate 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Evento] Pulidor de Armas 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bendición de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual y Goma de Mascar",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poción de Maná Pequeña 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Poción energizante 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitada] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Caja con 3 Bendiciones de Herrero",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Caja de Cocina Avanzada",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "Seguro Nuevo 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cj. Tarjeta Pata de Gato (1 día)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caja de Martillos Sombríos",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Protector Paenitentia [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Broche Primordial [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Martillo Inferno-Celestial Seleccionable",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Malla Magistral de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Grebas Magistrales de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Aretes Magistrales de los Cardenales",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Collar Magistral de los Cardenales",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Caja de Esencia Sombría",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Sobre de Encantamientos",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Corona Ambivalente Abisal [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Corona Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Corona Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Bota Ambivalente Abisal [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Bota Ambivalente Oriental [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Bota Ambivalente Divina [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Martillo de Refinamiento Ambivalente (Corona)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Martillo de Refinamiento Ambivalente (Bota)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Tsume Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Férula Celestial [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Facineroso Infernal [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Manuscrito Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Núcleo Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caja de Sombríos Aleatorios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Sobre de Alto Refino",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Anillo de los Olvidados [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Anillo del Palacio [1]",
+			group = 6
+		}
+	},
+	[108644] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal",
+			group = 0
+		}
+	},
+	[108651] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 11",
+			group = 0
+		}
+	},
+	[108652] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 40",
+			group = 0
+		}
+	},
+	[108653] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 85",
+			group = 0
+		}
+	},
+	[108654] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 127",
+			group = 0
+		}
+	},
+	[108655] = {
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Evento] Manual y Goma de Mascar 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 0,
+			name = "Manual de Combate Avanzado 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 0,
+			name = "[Evento] Tomo de Batalla 2",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 11",
+			group = 0
+		}
+	},
+	[108656] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "Miaufruto 100",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Moneda de Disfraz 12",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 6",
+			group = 0
+		}
+	},
+	[108657] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "Miaufruto 200",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Moneda de Disfraz 25",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Evento] Artefacto Oval Invernal 12",
+			group = 0
+		}
+	},
+	[108660] = {
+		{
+			id = 1002237,
+			prob = 0,
+			name = "Boleto de Mascota Celine Kimi",
+			group = 0
+		}
+	},
+	[108661] = {
+		{
+			id = 480055,
+			prob = 0,
+			name = "Disfraz] Alas Ondulantes de Rudra",
+			group = 0
+		}
+	},
+	[108662] = {
+		{
+			id = 1002623,
+			prob = 0,
+			name = "Piedra de Huella: Estrella Azul (Capa)",
+			group = 0
+		}
+	},
+	[108663] = {
+		{
+			id = 1002235,
+			prob = 0,
+			name = "Boleto de Mascota Poltergeist Sangriento",
+			group = 0
+		}
+	},
+	[108664] = {
+		{
+			id = 6138,
+			prob = 0,
+			name = "Boleto de Mascota Marioneta",
+			group = 0
+		}
+	},
+	[108665] = {
+		{
+			id = 14602,
+			prob = 0,
+			name = "Pergamino de Tao Gunka 3",
+			group = 0
+		}
+	},
+	[108666] = {
+		{
+			id = 16555,
+			prob = 0,
+			name = "Caja de piedra mágica Playspan",
+			group = 0
+		}
+	},
+	[108667] = {
+		{
+			id = 103050,
+			prob = 0,
+			name = "[Evento] Buff de Kafra (1 Día)",
+			group = 0
+		}
+	},
+	[108668] = {
+		{
+			id = 12928,
+			prob = 0,
+			name = "Pergamino de Aspersio Sagrado 5",
+			group = 0
+		}
+	},
+	[108669] = {
+		{
+			id = 9610,
+			prob = 0,
+			name = "[Evento] Agua Misteriosa 5",
 			group = 0
 		}
 	},
@@ -90465,9 +91859,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars 11",
+			name = "Bolsa de Artefacto Invernal 11",
 			group = 0
 		}
 	},
@@ -90479,9 +91873,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars",
+			name = "Bolsa de Artefacto Invernal",
 			group = 0
 		}
 	},
@@ -90605,9 +91999,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars 11",
+			name = "Bolsa de Artefacto Invernal 11",
 			group = 0
 		}
 	},
@@ -90619,9 +92013,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars",
+			name = "Bolsa de Artefacto Invernal",
 			group = 0
 		}
 	},
@@ -90699,9 +92093,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars 11",
+			name = "Bolsa de Artefacto Invernal 11",
 			group = 0
 		}
 	},
@@ -90713,9 +92107,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars",
+			name = "Bolsa de Artefacto Invernal",
 			group = 0
 		}
 	},
@@ -91197,9 +92591,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "Bolsa de Artefacto Oval ROStars 11",
+			name = "Bolsa de Artefacto Invernal 11",
 			group = 0
 		}
 	},

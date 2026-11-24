@@ -328,7 +328,17 @@ RobeNameTable = {
 	[SPRITE_ROBE_IDs.ROBE_C_2026RosFesta_4th] = "C_2026RosFesta_4th",
 	[SPRITE_ROBE_IDs.ROBE_C_Han_Do] = "C_Han_Do",
 	[SPRITE_ROBE_IDs.ROBE_C_Smokie_Basket] = "C_Smokie_Basket",
-	[SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan] = "C_Cat_Fryingpan"
+	[SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan] = "C_Cat_Fryingpan",
+	[SPRITE_ROBE_IDs.ROBE_Dimension_Criminal_Arc] = "Dimension_Criminal_Arc",
+	[SPRITE_ROBE_IDs.ROBE_C_Rose_Garden_Scythe] = "C_Rose_Garden_Scythe",
+	[SPRITE_ROBE_IDs.ROBE_C_Deviling_Little_BP] = "C_Deviling_Little_BP",
+	[SPRITE_ROBE_IDs.ROBE_Wing_Of_Angel_Move_LB] = "Wing_Of_Angel_Move_LB",
+	[SPRITE_ROBE_IDs.ROBE_Victor_Caeli_Aura] = "Victor_Caeli_Aura",
+	[SPRITE_ROBE_IDs.ROBE_C_Iwin_Doll] = "C_Iwin_Doll",
+	[SPRITE_ROBE_IDs.ROBE_Nox_Gratia] = "Nox_Gratia",
+	[SPRITE_ROBE_IDs.ROBE_C_RSX_Chain_Arm] = "C_RSX_Chain_Arm",
+	[SPRITE_ROBE_IDs.ROBE_C_CLB_NOA_Tube] = "C_CLB_NOA_Tube",
+	[SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell] = "C_Holynight_Bell"
 }
 RobeNameTable_Eng = {
 	[SPRITE_ROBE_IDs.ROBE_WINGS] = "ANGEL_WINGS",
@@ -660,7 +670,17 @@ RobeNameTable_Eng = {
 	[SPRITE_ROBE_IDs.ROBE_C_2026RosFesta_4th] = "C_2026RosFesta_4th",
 	[SPRITE_ROBE_IDs.ROBE_C_Han_Do] = "C_Han_Do",
 	[SPRITE_ROBE_IDs.ROBE_C_Smokie_Basket] = "C_Smokie_Basket",
-	[SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan] = "C_Cat_Fryingpan"
+	[SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan] = "C_Cat_Fryingpan",
+	[SPRITE_ROBE_IDs.ROBE_Dimension_Criminal_Arc] = "Dimension_Criminal_Arc",
+	[SPRITE_ROBE_IDs.ROBE_C_Rose_Garden_Scythe] = "C_Rose_Garden_Scythe",
+	[SPRITE_ROBE_IDs.ROBE_C_Deviling_Little_BP] = "C_Deviling_Little_BP",
+	[SPRITE_ROBE_IDs.ROBE_Wing_Of_Angel_Move_LB] = "Wing_Of_Angel_Move_LB",
+	[SPRITE_ROBE_IDs.ROBE_Victor_Caeli_Aura] = "Victor_Caeli_Aura",
+	[SPRITE_ROBE_IDs.ROBE_C_Iwin_Doll] = "C_Iwin_Doll",
+	[SPRITE_ROBE_IDs.ROBE_Nox_Gratia] = "Nox_Gratia",
+	[SPRITE_ROBE_IDs.ROBE_C_RSX_Chain_Arm] = "C_RSX_Chain_Arm",
+	[SPRITE_ROBE_IDs.ROBE_C_CLB_NOA_Tube] = "C_CLB_NOA_Tube",
+	[SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell] = "C_Holynight_Bell"
 }
 RobeTopLayer = {
 	SPRITE_ROBE_IDs.ROBE_BAG_OF_ADVENTURER,
@@ -888,5 +908,23 @@ RobeTopLayer = {
 	SPRITE_ROBE_IDs.ROBE_C_2026RosFesta_4th,
 	SPRITE_ROBE_IDs.ROBE_C_Han_Do,
 	SPRITE_ROBE_IDs.ROBE_C_Smokie_Basket,
-	SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan
+	SPRITE_ROBE_IDs.ROBE_C_Cat_Fryingpan,
+	SPRITE_ROBE_IDs.ROBE_Dimension_Criminal_Arc,
+	SPRITE_ROBE_IDs.ROBE_C_Rose_Garden_Scythe,
+	SPRITE_ROBE_IDs.ROBE_C_Deviling_Little_BP,
+	SPRITE_ROBE_IDs.ROBE_Wing_Of_Angel_Move_LB,
+	SPRITE_ROBE_IDs.ROBE_Victor_Caeli_Aura,
+	SPRITE_ROBE_IDs.ROBE_C_Iwin_Doll,
+	SPRITE_ROBE_IDs.ROBE_Nox_Gratia,
+	SPRITE_ROBE_IDs.ROBE_C_RSX_Chain_Arm,
+	SPRITE_ROBE_IDs.ROBE_C_CLB_NOA_Tube,
+	SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell
+}
+RobeSideLayer = {
+	SPRITE_ROBE_IDs.ROBE_C_Juncea_Wing,
+	SPRITE_ROBE_IDs.ROBE_Wing_Of_Angel_Move_LB,
+	SPRITE_ROBE_IDs.ROBE_Victor_Caeli_Aura,
+	SPRITE_ROBE_IDs.ROBE_C_Iwin_Doll,
+	SPRITE_ROBE_IDs.ROBE_Nox_Gratia,
+	SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell
 }

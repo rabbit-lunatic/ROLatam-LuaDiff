@@ -616,6 +616,27 @@ mapTbl_string = {
 			mainTitle = "The Last Room"
 		}
 	},
+	["1@vrcas.rsw"] = {
+		displayName = "Fantasy Book - Lilium Palace",
+		signName = {
+			mainTitle = "Lilium Palace",
+			subTitle = "Fantasy Book - 001"
+		}
+	},
+	["1@vrev.rsw"] = {
+		displayName = "Fantasy Book - Amicitia Secret Laboratory",
+		signName = {
+			mainTitle = "Amicitia Secret Laboratory",
+			subTitle = "Fantasy Book - 003"
+		}
+	},
+	["1@vrgen.rsw"] = {
+		displayName = "Fantasy Book - Genetic Research Institute",
+		signName = {
+			mainTitle = "Genetic Research Institute",
+			subTitle = "Fantasy Book - 004"
+		}
+	},
 	["1@vrsn.rsw"] = {
 		displayName = "Dr. Eggman's Secret Base",
 		signName = {
@@ -4312,9 +4333,9 @@ mapTbl_string = {
 		}
 	},
 	["prt_elib.rsw"] = {
-		displayName = "East Prontera Library",
+		displayName = "Prontera East Library",
 		signName = {
-			subTitle = "East Prontera Library"
+			subTitle = "Prontera East Library"
 		}
 	},
 	["prt_evt_in.rsw"] = {

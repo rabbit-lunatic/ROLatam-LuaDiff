@@ -248,5 +248,125 @@ FootPrintEffectTable = {
 		Scale_Top = 0.2,
 		Stride = 60,
 		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_footprint_fox] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_fox\\footprint_fox\\footprint_fox.str",
+		StrFile_Top_Right = "footprint_fox\\footprint_fox\\footprint_fox.str",
+		Scale_Top = 0,
+		Gap = 0.25,
+		IsAdjustAngle = true
+	},
+	[HatEFID.FOOTPRINT_EF_footprint_mushroom] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_mushroom\\footprint_mushroom_left\\footprint_mushroom_left.str",
+		StrFile_Top_Right = "footprint_mushroom\\footprint_mushroom_right\\footprint_mushroom_right.str",
+		Scale_Top = 0.2,
+		Stride = 60,
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_MOON_YELLOW] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_moon_yellow\\footprint_moon_yellow_bottom\\footprint_moon_yellow_bottom.str",
+		StrFile_Bottom_Right = "footprint_moon_yellow\\footprint_moon_yellow_bottom\\footprint_moon_yellow_bottom.str",
+		StrFile_Top_Left = "footprint_moon_yellow\\footprint_moon_yellow\\footprint_moon_yellow.str",
+		StrFile_Top_Right = "footprint_moon_yellow\\footprint_moon_yellow\\footprint_moon_yellow.str",
+		Scale_Bottom = 0.05,
+		Scale_Top = 0.05,
+		Height_Top = 0,
+		Stride = 50,
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_MOON_RABBIT] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_moon_rabbit\\footprint_moon_rabbit_left\\footprint_moon_rabbit_left.str",
+		StrFile_Top_Right = "footprint_moon_rabbit\\footprint_moon_rabbit_right\\footprint_moon_rabbit_right.str",
+		Stride = 120,
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_shield_kite] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_shield_kite\\footprint_shield_kite.str",
+		StrFile_Top_Right = "footprint_shield_kite\\footprint_shield_kite.str",
+		Stride = 80,
+		Gap = 2
+	},
+	[HatEFID.FOOTPRINT_EF_sns_hate] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_sns_hate\\footprint_sns_hate_bottom\\footprint_sns_hate_bottom.str",
+		StrFile_Bottom_Right = "footprint_sns_hate\\footprint_sns_hate_bottom\\footprint_sns_hate_bottom.str",
+		StrFile_Top_Left = "footprint_sns_hate\\footprint_sns_hate\\footprint_sns_hate.str",
+		StrFile_Top_Right = "footprint_sns_hate\\footprint_sns_hate\\footprint_sns_hate.str",
+		Scale_Bottom = 0.07,
+		Scale_Top = 0.07,
+		IsAdjustAngle = true
+	},
+	[HatEFID.FOOTPRINT_EF_sns_like] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_sns_like\\footprint_sns_like_bottom\\footprint_sns_like_bottom.str",
+		StrFile_Bottom_Right = "footprint_sns_like\\footprint_sns_like_bottom\\footprint_sns_like_bottom.str",
+		StrFile_Top_Left = "footprint_sns_like\\footprint_sns_like\\footprint_sns_like.str",
+		StrFile_Top_Right = "footprint_sns_like\\footprint_sns_like\\footprint_sns_like.str",
+		Scale_Bottom = 0.07,
+		Scale_Top = 0.07,
+		IsAdjustAngle = true
+	},
+	[HatEFID.FOOTPRINT_EF_MOON_BLUE] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_moon_blue\\footprint_moon_blue_bottom\\footprint_moon_blue_bottom.str",
+		StrFile_Bottom_Right = "footprint_moon_blue\\footprint_moon_blue_bottom\\footprint_moon_blue_bottom.str",
+		StrFile_Top_Left = "footprint_moon_blue\\footprint_moon_blue\\footprint_moon_blue.str",
+		StrFile_Top_Right = "footprint_moon_blue\\footprint_moon_blue\\footprint_moon_blue.str",
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_MOON_RED] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_moon_red\\footprint_moon_red_bottom\\footprint_moon_red_bottom.str",
+		StrFile_Bottom_Right = "footprint_moon_red\\footprint_moon_red_bottom\\footprint_moon_red_bottom.str",
+		StrFile_Top_Left = "footprint_moon_red\\footprint_moon_red\\footprint_moon_red.str",
+		StrFile_Top_Right = "footprint_moon_red\\footprint_moon_red\\footprint_moon_red.str",
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_MOON_PURPLE] = {
+		Type = STR,
+		StrFile_Bottom_Left = "footprint_moon_purple\\footprint_moon_purple_bottom\\footprint_moon_purple_bottom.str",
+		StrFile_Bottom_Right = "footprint_moon_purple\\footprint_moon_purple_bottom\\footprint_moon_purple_bottom.str",
+		StrFile_Top_Left = "footprint_moon_purple\\footprint_moon_purple\\footprint_moon_purple.str",
+		StrFile_Top_Right = "footprint_moon_purple\\footprint_moon_purple\\footprint_moon_purple.str",
+		Gap = 0
+	},
+	[HatEFID.FOOTPRINT_EF_Little_Porings] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_little_porings\\footprint_little_porings_left\\footprint_little_porings_left.str",
+		StrFile_Top_Right = "footprint_little_porings\\footprint_little_porings_right\\footprint_little_porings_right.str",
+		Scale_Bottom = 0.05,
+		Scale_Top = 0.05,
+		Height_Top = 0,
+		Stride = 90,
+		Gap = 0,
+		IsAdjustAngle = true
+	},
+	[HatEFID.FOOTPRINT_EF_Hunger_Dream] = {
+		Type = STR,
+		StrFile_Bottom_Left = "",
+		StrFile_Bottom_Right = "",
+		StrFile_Top_Left = "footprint_hunger_dream\\footprint_hunger_dream_left\\footprint_hunger_dream_left.str",
+		StrFile_Top_Right = "footprint_hunger_dream\\footprint_hunger_dream_right\\footprint_hunger_dream_right.str",
+		Scale_Bottom = 0.05,
+		Scale_Top = 0.05,
+		Height_Top = 9,
+		Stride = 150,
+		Gap = 0,
+		IsAdjustAngle = true
 	}
 }

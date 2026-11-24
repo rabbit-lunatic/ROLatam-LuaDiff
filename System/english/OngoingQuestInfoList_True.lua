@@ -7626,7 +7626,7 @@ QuestInfoList = {
 		Title = "[Cooldown] Survey - Illusion of Abyss Turtle Island",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"This quest is a daily quest and can be completed again when the waiting time expires. Talk to <NAVI>[Orian]<INFO>tur_d03_i,125,86,0,101,0</INFO></NAVI> to retake the quest."
+			"This quest is a daily quest and can be completed again when the waiting time expires. Talk to <NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI> to retake the quest."
 		},
 		Summary = "Reset at 4 AM"
 	},
@@ -25579,6 +25579,102 @@ QuestInfoList = {
 		IconName = "ico_ep.bmp",
 		Summary = ""
 	},
+	[8806] = {
+		Title = "Grew a Plant",
+		Description = {
+			"Somehow managed to grow a plant from start to finish. Checked upon completing Fantasy Book Plant Practicum 1 time."
+		},
+		Summary = ""
+	},
+	[8807] = {
+		Title = "Fantasy Book: Plant Practicum - Cooldown",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"This is a daily quest. Once the cooldown expires, you can read <NAVI>[the book]<INFO>prt_elib,59,53,0,101,0</INFO></NAVI> again."
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1
+	},
+	[8808] = {
+		Title = "To Make Fertilizer",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Debris says there's a book that briefly explains things that would take too long to describe, so I should read it."
+		},
+		Summary = "Read Fertilizer Making for Beginners"
+	},
+	[8809] = {
+		Title = "Let's Make Fertilizer (1)",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Combine the fertilizer ingredients at the prepared laboratory table according to Debris's instructions."
+		},
+		Summary = "Work at the Laboratory Table"
+	},
+	[8810] = {
+		Title = "Let's Make Fertilizer (2)",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Show the beaker to Debris. It's fascinating to see familiar things being used in such different ways."
+		},
+		Summary = "Talk to Debris"
+	},
+	[8811] = {
+		Title = "Apply the Fertilizer",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Mix the fertilizer into the potting soil in the middle of Debris's laboratory. Working with soil feels better than I expected."
+		},
+		Summary = "Apply Fertilizer to the Potting Soil"
+	},
+	[8812] = {
+		Title = "A Sprout Has Grown!",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"The seed I just planted sprouted in an instant! Let's take good care of it until it's fully grown. I need to prepare a nutrient solution at the laboratory table."
+		},
+		Summary = "Work at the Laboratory Table"
+	},
+	[8813] = {
+		Title = "Apply the Nutrient Solution",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"I need to apply the nutrient solution to the sprouted plant or mushroom. Let's harvest the plants in the laboratory to make the nutrient solution."
+		},
+		Summary = "Apply Nutrient Solution to the Potting Soil"
+	},
+	[8814] = {
+		Title = "Cultivation Successful!",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"I've successfully grown a healthy plant! Let's have Debris evaluate it."
+		},
+		Summary = "Talk to Debris"
+	},
+	[8815] = {
+		Title = "Ink's Gift",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Claim a completion gift from Ink. You can receive EXP directly or convert it into a <ITEM>[Potion]<INFO>101404</INFO></ITEM>, though some efficiency will be lost."
+		},
+		Summary = "Talk to Ink"
+	},
+	[8816] = {
+		Title = "The World's Easiest Alchemy",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"If alchemy were that easy, wouldn't everyone be an Alchemist? But today, a skilled Alchemist is doing everything except making the choices. And... the book makes it sound easy, too... See? Easy, right?"
+		},
+		Summary = "Read The World's Easiest Alchemy"
+	},
+	[8817] = {
+		Title = "Choose a Plant",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Anyway, I need to choose a plant. The book, which wasn't easy to understand at all, had detailed information about the plants, so let's refer to it."
+		},
+		Summary = "Choose a Plant Based on the Book"
+	},
 	[8859] = {
 		Title = "Recovered 5 trapped things",
 		IconName = "ico_dq.bmp",
@@ -34384,7 +34480,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"We need to return to Midgard to find the Saint. Let's find <NAVI>[Hellock]<INFO>jor_tail,211,63,0,101,0</INFO></NAVI> at Frozen Tail."
+			"We need to return to Midgard to find the Saint. Let's find <NAVI>[Hellock]<INFO>jor_tail,211,63,0,101,0</INFO></NAVI>, at Frozen Tail."
 		},
 		Summary = "Talk to Hellock"
 	},
@@ -34392,7 +34488,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"We arrived in Aldebaran on Hellock's sleigh. Speak again with <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI>."
+			"We arrived in Al De Baran on Hellock's sleigh. Speak again with <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Talk to Hellock"
 	},
@@ -34400,7 +34496,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Let's meet <NAVI>[Copy Officer Alice]<INFO>prontera,254,309,0,101,0</INFO></NAVI> in Prontera to gather information about the Saint."
+			"Let's meet <NAVI>[Copy Officer Alice]<INFO>prontera,254,309,0,101,0</INFO></NAVI>, in Prontera, to gather information about the Saint."
 		},
 		Summary = "Talk to Alice"
 	},
@@ -34416,7 +34512,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"We found the <NAVI>[Saint]<INFO>prt_cas,18,32,0,101,0</INFO></NAVI> at Prontera Palace. She seems to be packing for the trip to Issgard, so let's keep watch until Alice, who went to fetch a porter, returns."
+			"We found the <NAVI>[Saint]<INFO>prt_cas,18,32,0,101,0</INFO></NAVI>, at Prontera Palace. She seems to be packing for the trip to Issgard, so let's keep watch until Alice, who went to fetch a porter, returns."
 		},
 		Summary = "Talk to Saint"
 	},
@@ -34424,7 +34520,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Alice returned to Prontera Palace with a porter, but Friederike's belongings are still completely unpacked and there seem to be far too many of them. Let's check the <NAVI>[Travel Bag]<INFO>prt_cas,15,31,0,101,0</INFO></NAVI> to reduce the luggage."
+			"Alice returned to Prontera Palace with a porter, but Friederike's belongings are still completely unpacked and there seem to be far too many of them. Let's check the <NAVI>[Travel Bag]<INFO>prt_cas,15,31,0,101,0</INFO></NAVI>, to reduce the luggage."
 		},
 		Summary = "Check Travel Bag"
 	},
@@ -34432,7 +34528,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,16,27,0,101,0</INFO></NAVI> in Friederike's quarters inside Prontera Palace."
+			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,16,27,0,101,0</INFO></NAVI>, in Friederike's quarters, inside Prontera Palace."
 		},
 		Summary = "Check Travel Bag"
 	},
@@ -34440,7 +34536,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,26,27,0,101,0</INFO></NAVI> in Friederike's quarters inside Prontera Palace."
+			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,26,27,0,101,0</INFO></NAVI>, in Friederike's quarters, inside Prontera Palace."
 		},
 		Summary = "Check Travel Bag"
 	},
@@ -34448,7 +34544,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,23,36,0,101,0</INFO></NAVI> in Friederike's quarters inside Prontera Palace."
+			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,23,36,0,101,0</INFO></NAVI>, in Friederike's quarters, inside Prontera Palace."
 		},
 		Summary = "Check Travel Bag"
 	},
@@ -34456,7 +34552,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,22,30,0,101,0</INFO></NAVI> in Friederike's quarters inside Prontera Palace."
+			"Let's also check another <NAVI>[Travel Bag]<INFO>prt_cas,22,30,0,101,0</INFO></NAVI>, in Friederike's quarters, inside Prontera Palace."
 		},
 		Summary = "Check Travel Bag"
 	},
@@ -34464,7 +34560,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Packing is complete. Let's talk to <NAVI>[Copy Officer Alice]<INFO>prt_cas,21,31,0,101,0</INFO></NAVI> in Friederike's quarters inside Prontera Palace."
+			"Packing is complete. Let's talk to <NAVI>[Copy Officer Alice]<INFO>prt_cas,21,31,0,101,0</INFO></NAVI>, in Friederike's quarters, inside Prontera Palace."
 		},
 		Summary = "Talk to Alice"
 	},
@@ -34472,7 +34568,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Preparations to leave for Issgard are complete. Meet <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI> in Aldebaran and travel to Issgard."
+			"Preparations to leave for Issgard are complete. Meet <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI>, in Al De Baran, and travel to Issgard."
 		},
 		Summary = "Talk to Hellock"
 	},
@@ -34480,7 +34576,7 @@ QuestInfoList = {
 		Title = "Saint of Purification",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"We arrived in Issgard again. Take Friederike to <NAVI>[Ice Castle]<INFO>icecastle,23,123,0,101,0</INFO></NAVI>."
+			"We arrived at Issgard again. Take Friederike to <NAVI>[Ice Castle]<INFO>icecastle,23,123,0,101,0</INFO></NAVI>."
 		},
 		Summary = "To Ice Castle"
 	},
@@ -34501,7 +34597,7 @@ QuestInfoList = {
 		Summary = "Talk to Lehar"
 	},
 	[11812] = {
-		Title = "A Day in Friederike's Life",
+		Title = "Friederike's Day",
 		IconName = "ico_ep.bmp",
 		Description = {
 			"<NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI>, now staying in her room at Ice Castle, says Voglinde assigned her the task of purifying Rgan Magic Core. Let's hear more."
@@ -34509,7 +34605,7 @@ QuestInfoList = {
 		Summary = "Talk to Friederike"
 	},
 	[11813] = {
-		Title = "A Day in Friederike's Life",
+		Title = "Friederike's Day",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Defeat 10 Primitive Rgan and 10 Lowest Rgan at Snake God's Warmth, collect 10 Rgan Magic Core, and return to <NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI>."
@@ -34517,10 +34613,10 @@ QuestInfoList = {
 		Summary = "Collect Rgan Magic Core"
 	},
 	[11814] = {
-		Title = "A Day in Friederike's Life - Standby",
+		Title = "[Waiting] Friederike's Day",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Friederike with her work. Let's try again tomorrow."
+			"I've helped Friederike with her work. Let's try again tomorrow."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -34529,15 +34625,15 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Tataring, brought to Friederike's room at Ice Castle by Shururu, was purified by Friederike's power. Let's hear what happened from the awakened <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
+			"Tamarin, brought to Friederike's room at Ice Castle by Surr, was purified by Friederike's power. Let's hear what happened from the awakened <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Talk to Tataring"
+		Summary = "Talk to Tamarin"
 	},
 	[11816] = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Tataring says the pit he fell into needs to be investigated. Before investigating the pit, let's inspect the nearby <NAVI>[Hunting Trap]<INFO>jor_back1,300,272,0,101,0</INFO></NAVI> at Frozen Scale Hill for anything unusual."
+			"Tamarin says the pit he fell into needs to be investigated. Before investigating the pit, let's inspect the nearby <NAVI>[Hunting Trap]<INFO>jor_back1,300,272,0,101,0</INFO></NAVI>, at Frozen Scale Hill for anything unusual."
 		},
 		Summary = "Inspect Hunting Trap"
 	},
@@ -34545,7 +34641,7 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"There was nothing unusual with the Hunting Trap. Let's inspect another <NAVI>[Hunting Trap]<INFO>jor_back2,346,203,0,101,0</INFO></NAVI> at Frozen Scale Hill for anything unusual."
+			"There was nothing unusual with the Hunting Trap. Let's inspect another <NAVI>[Hunting Trap]<INFO>jor_back2,346,203,0,101,0</INFO></NAVI>, at Frozen Scale Hill for anything unusual."
 		},
 		Summary = "Inspect Hunting Trap"
 	},
@@ -34553,7 +34649,7 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"There was nothing unusual with the Hunting Trap. Let's inspect the <NAVI>[Hunting Trap]<INFO>jor_back2,260,294,0,101,0</INFO></NAVI> at Frozen Scale Plains, where the pit is located."
+			"There was nothing unusual with the Hunting Trap. Let's inspect the <NAVI>[Hunting Trap]<INFO>jor_back2,260,294,0,101,0</INFO></NAVI>, at Frozen Scale Plains, where the pit is located."
 		},
 		Summary = "Inspect Hunting Trap"
 	},
@@ -34561,15 +34657,15 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Signs of decay were found on the Hunting Trap. Report about the Hunting Trap to <NAVI>[Shururu]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI> near the pit at Frozen Scale Plains."
+			"Signs of decay were found on the Hunting Trap. Report about the Hunting Trap to <NAVI>[Surr]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI>, near the pit at Frozen Scale Plains."
 		},
-		Summary = "Talk to Shururu"
+		Summary = "Talk to Surr"
 	},
 	[11820] = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"The toxic fumes in the pit where Tataring fell were apparently too strong to enter even while wearing a diving suit. Return to <NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI> in her room at Ice Castle and ask for help."
+			"The toxic fumes in the pit where Tamarin fell were apparently too strong to enter even while wearing a diving suit. Return to <NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI>, in her room at Ice Castle, and ask for help."
 		},
 		Summary = "Talk to Friederike"
 	},
@@ -34577,7 +34673,7 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Friederike has been persuaded. Return to the <NAVI>[pit]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI> at Frozen Scale Plains and purify the toxic fumes."
+			"Friederike has been persuaded. Return to the <NAVI>[pit]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI>, at Frozen Scale Plains, and purify the toxic fumes."
 		},
 		Summary = "Back to the Pit"
 	},
@@ -34585,15 +34681,15 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"The pit has been purified. In case of danger, Shururu, wearing a diving suit, says he will investigate first. While Shururu investigates the pit, defeat 10 monsters around Frozen Scale Plains to keep them away, collect 3 Frozen Meat, then talk to <NAVI>[Shururu]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI> after he finishes the investigation."
+			"The pit has been purified. In case of danger, Surr, wearing a diving suit, says he will investigate first. While Surr investigates the pit, defeat 10 monsters around Frozen Scale Plains to keep them away, collect 3x Frozen Meat, then talk to <NAVI>[Surr]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI>, after he finishes the investigation."
 		},
-		Summary = "3 Frozen Meat"
+		Summary = "3x Frozen Meat"
 	},
 	[11823] = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Shururu at Frozen Scale Plains tells you about investigating the <NAVI>[pit]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI> and suggests going down together."
+			"Surr at Frozen Scale Plains tells you about his investigation at the <NAVI>[pit]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI>. He suggests going down together."
 		},
 		Summary = "Enter the Pit"
 	},
@@ -34625,7 +34721,7 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Found a passage leading to Abandoned Pit 2F. Defeat 5 monsters in Abandoned Pit 1F, gather 2 Frozen Meat, then <NAVI>[move to the next area]<INFO>jor_ab01,16,235,0,101,0</INFO></NAVI>."
+			"I've found a passage leading to Abandoned Pit 2F. Defeat 5 monsters in Abandoned Pit 1F, gather 2 Frozen Meat, then <NAVI>[move to the next area]<INFO>jor_ab01,16,235,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Move to Another Area"
 	},
@@ -34633,7 +34729,7 @@ QuestInfoList = {
 		Title = "Frozen Sea",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Moved to Abandoned Pit 2F. Defeat 10 monsters in Abandoned Pit 2F, gather 2 Frozen Meat, then <NAVI>[check]<INFO>jor_ab02,28,253,0,101,0</INFO></NAVI> whether there are any additional connected areas."
+			"I've moved to Abandoned Pit 2F. Defeat 10 monsters in Abandoned Pit 2F, gather 2x Frozen Meat, then [<NAVI>check<INFO>jor_ab02,28,253,0,101,0</INFO></NAVI>] whether there are any additional connected areas."
 		},
 		Summary = "Investigate End of the Pit"
 	},
@@ -34649,62 +34745,62 @@ QuestInfoList = {
 		Title = "Abandoned Pit",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Shururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> says the abandoned pit is dangerous and seems to require further investigation."
+			"[<NAVI>Surr<INFO>icas_in,27,116,0,101,0</INFO></NAVI>] says the abandoned pit is dangerous and seems to require further investigation."
 		},
-		Summary = "Talk to Shururu"
+		Summary = "Talk to Surr"
 	},
 	[11831] = {
-		Title = "A Place Worth Abandoning",
+		Title = "Abandoned Pit 1F",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Shururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> asked you to defeat ^e5555eabout 40 monsters^000000 in ^e5555eAbandoned Pit 1F^000000 and bring back ^e5555eabout 20^000000 ^e5555eFrozen Meat^000000."
+			"[<NAVI>Surr<INFO>icas_in,27,116,0,101,0</INFO></NAVI>] asked you to defeat ^E5555Eabout 40 monsters^000000 in ^E5555EAbandoned Pit 1F^000000 and bring back ^E5555Eabout 20x ^000000 ^E5555EFrozen Meat^000000."
 		},
-		Summary = "20 Frozen Meat"
+		Summary = "20x Frozen Meat"
 	},
 	[11832] = {
-		Title = "A Place Worth Abandoning (1) - Standby",
+		Title = "[Waiting] Abandoned Pit 1F",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Shururu investigate the pit. Let's give it our best again tomorrow!"
+			"I helped Surr investigate the pit. Let's give it our best again tomorrow!"
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[11833] = {
-		Title = "A Place Worth Abandoning",
+		Title = "Abandoned Pit 2F",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Shururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> asked you to defeat ^e5555eabout 40 monsters^000000 in ^e5555eAbandoned Pit 2F^000000 and bring back ^e5555eabout 20^000000 ^e5555eFrozen Meat^000000."
+			"[<NAVI>Surr<INFO>icas_in,27,116,0,101,0</INFO></NAVI>] asked you to defeat ^E5555Eabout 40 monsters^000000 in ^E5555EAbandoned Pit 2F^000000 and bring back ^E5555Eabout 20x^000000 ^E5555EFrozen Meat^000000."
 		},
 		Summary = "20 Frozen Meat"
 	},
 	[11834] = {
-		Title = "A Place Worth Abandoning (2) - Standby",
+		Title = "[Waiting] Abandoned Pit 2F",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Shururu investigate the pit. Let's give it our best again tomorrow!"
+			"I helped Surr investigate the pit. Let's give it our best again tomorrow!"
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[11835] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Alp apparently left ahead to investigate the abandoned pit. Meet and talk to <NAVI>[Alp]<INFO>jor_ab01,115,14,0,101,0</INFO></NAVI> in the abandoned pit."
+			"Alp apparently left ahead to investigate the abandoned pit. Meet and talk to <NAVI>[Alp]<INFO>jor_ab01,115,14,0,101,0</INFO></NAVI>, inside the abandoned pit."
 		},
 		Summary = "Talk to Alp"
 	},
 	[11836] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Alp asks you to investigate the Ominous Trace. Once the investigation is complete, report to <NAVI>[Shururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>."
+			"Alp asks you to investigate the Ominous Trace. Once the investigation is complete, report to <NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Investigate Ominous Trace"
 	},
 	[11837] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,163,253,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34712,7 +34808,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11838] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,117,141,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34720,7 +34816,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11839] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,222,125,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34728,7 +34824,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11840] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,196,260,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34736,7 +34832,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11841] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,112,62,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34744,7 +34840,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11842] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab01,25,265,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34752,7 +34848,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11843] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,151,272,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34760,7 +34856,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11844] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,139,148,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34768,7 +34864,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11845] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,182,83,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34776,7 +34872,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11846] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,48,27,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34784,7 +34880,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11847] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,208,48,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34792,7 +34888,7 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11848] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Find and investigate the <NAVI>[Ominous Trace]<INFO>jor_ab02,201,184,0,101,0</INFO></NAVI> that Alp mentioned in the abandoned pit."
@@ -34800,18 +34896,18 @@ QuestInfoList = {
 		Summary = "Investigate Ominous Trace"
 	},
 	[11849] = {
-		Title = "Digging Deeper and Deeper",
+		Title = "Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"The ominous traces in the abandoned pit have been investigated. Return to <NAVI>[Shururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> and report the findings."
+			"The ominous traces in the abandoned pit have been investigated. Return to <NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> and report the findings."
 		},
-		Summary = "Talk to Shururu"
+		Summary = "Talk to Surr"
 	},
 	[11850] = {
-		Title = "Digging Deeper and Deeper - Standby",
+		Title = "[Espera] Dig and Dig",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Shururu investigate the pit. Let's give it our best again tomorrow!"
+			"Helped Surr investigate the pit. Let's give it our best again tomorrow!"
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -34820,15 +34916,15 @@ QuestInfoList = {
 		Title = "Need a Refrigerator?",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> at Ice Castle seems very concerned about gathering food."
+			"<NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> at Ice Castle seems very concerned about gathering food."
 		},
-		Summary = "Talk to Tataring"
+		Summary = "Talk to Tamarin"
 	},
 	[11852] = {
 		Title = "Need a Refrigerator?",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Help the sick <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> at Ice Castle by hunting ^e5555eat least 20 monsters^000000 in ^e5555eFrozen Scale Plains^000000 and obtaining ^e5555eat least 10^000000 ^e5555eFrozen Meat^000000."
+			"Help the sick <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> at Ice Castle by hunting ^E5555Eat least 20 monsters^000000 in ^E5555EFrozen Scale Plains^000000 and obtaining ^E5555Eat least 10^000000 ^E5555EFrozen Meat^000000."
 		},
 		Summary = "10 Frozen Meat"
 	},
@@ -34836,7 +34932,7 @@ QuestInfoList = {
 		Title = "Need a Refrigerator? - Standby",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Tataring gather food at Ice Castle. Let's come back tomorrow."
+			"Helped Tamarin gather food at Ice Castle. Let's come back tomorrow."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -34845,7 +34941,7 @@ QuestInfoList = {
 		Title = "Brittle Tools",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,367,36,0,101,0</INFO></NAVI>."
+			"Tamarin at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,367,36,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Check Frozen Trap"
 	},
@@ -34853,7 +34949,7 @@ QuestInfoList = {
 		Title = "Brittle Tools",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,84,88,0,101,0</INFO></NAVI>."
+			"Tamarin at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,84,88,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Check Frozen Trap"
 	},
@@ -34861,7 +34957,7 @@ QuestInfoList = {
 		Title = "Brittle Tools",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,158,320,0,101,0</INFO></NAVI>."
+			"Tamarin at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,158,320,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Check Frozen Trap"
 	},
@@ -34869,7 +34965,7 @@ QuestInfoList = {
 		Title = "Brittle Tools",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,190,184,0,101,0</INFO></NAVI>."
+			"Tamarin at Ice Castle is worried that the hunting traps may break in the cold weather. Let's check the <NAVI>[Frozen Trap]<INFO>jor_back2,190,184,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Check Frozen Trap"
 	},
@@ -34877,15 +34973,15 @@ QuestInfoList = {
 		Title = "Brittle Tools",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Checked the frozen traps. Let's return to <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
+			"Checked the frozen traps. Let's return to <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Talk to Tataring"
+		Summary = "Talk to Tamarin"
 	},
 	[11859] = {
 		Title = "Brittle Tools - Standby",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Helped Tataring repair the hunting traps at Ice Castle. Let's come back tomorrow."
+			"Helped Tamarin repair the hunting traps at Ice Castle. Let's come back tomorrow."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -43163,93 +43259,101 @@ QuestInfoList = {
 		Summary = "Place Holder"
 	},
 	[14849] = {
-		Title = "Make snow flower bouquet",
+		Title = "Making a Snow Flower Bouquet",
 		Description = {
-			"You wanna a make snow flower bouquet? Then, collect 10 magical snow flowers and come back here."
+			"Do you want to make snow flower bouquet? Then, collect 10x Magical Snowflake and come back here."
 		},
-		Summary = "10 magical snow flower"
+		Summary = "Collect 10x Magical Snowflake"
 	},
 	[14850] = {
-		Title = "Make snow flower bouquet",
+		Title = "Making a Snow Flower Bouquet",
 		Description = {
-			"Find the Snow flower illusionist. If you are interested find the place."
+			"If you wish to make your own snow flower bouquet, go find Marin, the Illusionist."
 		},
-		Summary = "To snow flower illusionist"
+		Summary = "To the Illusionist"
 	},
 	[14851] = {
-		Title = "To get through hot winter",
+		Title = "Getting Through a Hot Winter",
 		Description = {
-			"Snow for the region where it does not fall, Cotton clothes for cold region! If you wish to get through the winter find Coti and Ulsi."
+			"Snow for the regions where it does not fall, cotton clothes for the cold regions! If you want to survive winter, find Coti and Ulsi."
 		},
 		Summary = "To Coti"
 	},
 	[14852] = {
-		Title = "Exchange festival card",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"Did you find a special card from your gift box? Then bring it to Twinkle. You will receive a special gift."
+			"Did you find a Card from the Gift Box? Then bring it to Twinkle. You will receive a special gift."
 		},
 		Summary = "To Twinkle"
 	},
 	[14853] = {
 		Title = "Make snow flower bouquet",
 		Description = {
-			"You need 10 magical snow flowers to make a snow flower bouquet. Please don't forget 1 carrot for decorating the snowman. - Marine"
+			"You need 10x Magical Snowflake to make a snow flower bouquet. Please don't forget to bring 1x Carrot for decorating the snowman."
 		},
-		Summary = "10 Snow flower, 1 carrot"
+		Summary = "Collect 10x Magical Snowflake and 1x Carrot."
 	},
 	[14854] = {
-		Title = "Chilly feeling is remained",
+		Title = "The Chilly Air Lingers",
 		Description = {
-			"The magical snow flower effect is still remains. Please comeback after the dawn. - Marine"
+			"The effect of the Magical Snowflake remains. Please come back after dawn."
 		},
 		Summary = "Waiting time"
 	},
 	[14855] = {
-		Title = "Getting through winter",
+		Title = "Surviving the Hot Winter",
 		Description = {
-			"Snow for children! Warm cotton clothes for children in cold region! Donate 10 warm cotton!"
+			"Snow for children in warm regions! Warm cotton clothes for children in cold regions! Donate 10x Warm Cotton."
 		},
-		Summary = "10 Warm cotton"
+		Summary = "Donate 10x Warm Cotton."
 	},
 	[14856] = {
-		Title = "Cotton is being wrapped",
+		Title = "Wrapping Cotton",
 		Description = {
-			"Cotton is being wrapped. The wrapping seems be be finished by dawn so please come back after dawn! - Coti"
+			"Cotton is being wrapped, and it seems it will be finished by dawn, so please come back after this time."
 		},
 		Summary = "Waiting time"
 	},
 	[14857] = {
-		Title = "Exchange festival card",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"The lucky word for you is WINTER!! Please open snow flower envelope from your gift box. In the envelope, you can find these letters W. I. N. T. E. R.. Total of 6 letters. - Twinkle"
+			"Your lucky word is WINTER!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for W, I, N, T, E, and R. Total of 6 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect WINTER card"
+		Summary = "Collect the cards that spell out: WINTER."
 	},
 	[14858] = {
-		Title = "Exchange festival card",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"The lucky word for you is SNOW!! Please open snow flower envelope from your gift box. In the envelope, you can find these letters S. N. O. W. Total of 4 letters. - Twinkle"
+			"Your lucky word is SNOW!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for S, N, O, and W. Total of 4 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect SNOW card"
+		Summary = "Collect the cards that spell out: SNOW."
 	},
 	[14859] = {
-		Title = "Exchange festival card",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"The lucky word for you is FESTIVAL!! Please open snow flower envelope from your gift box. In the envelope, you can find these letters F. E. S. T. I. V. A. L. Total of 8 letters. - Twinkle"
+			"Your lucky word is FESTIVAL!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for F, E, S, T, I, V, A, and L. Total of 8 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect FESTIVAL card"
+		Summary = "Collect the cards that spell out: FESTIVAL."
 	},
 	[14860] = {
-		Title = "Exchange festival card",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"The lucky word for you is FLOWER!! Please open snow flower envelope from your gift box. In the envelope, you can find these letters F. L. O. W. E. R. Total of 6 letter. - Twinkle"
+			"Your lucky word is FLOWER!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for F, L, O, W, E, and R. Total of 6 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect FLOWER card"
+		Summary = "Collect the cards that spell out: FLOWER."
 	},
 	[14861] = {
-		Title = "Card exchange is once a day",
+		Title = "Cards exchange happens once a day",
 		Description = {
-			"Alphabet card exchange is once a day. Okay? So please comeback after dawn! - Twinkle"
+			"Card exchange happens only once a day, okay? So please comeback after dawn!"
 		},
 		Summary = "Waiting time"
 	},
@@ -47757,6 +47861,31 @@ QuestInfoList = {
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
+	[16664] = {
+		Title = "Elena Bolkova, The Great Flame - First Read",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You have begun reading ¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> for the first time. Finish reading it and meet Ink, the Table of Contents Fairy."
+		},
+		Summary = "Fantasy Book First Read Complete"
+	},
+	[16665] = {
+		Title = "Elena Bolkova, The Great Flame - Waiting",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> can only be read once per day. Even if you want to read it again, wait a little longer."
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1
+	},
+	[16666] = {
+		Title = "Elena Bolkova, The Great Flame",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You have begun reading ¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Finish reading it and meet Ink, the Table of Contents Fairy."
+		},
+		Summary = "Fantasy Book Reading Complete"
+	},
 	[17000] = {
 		Title = "Refusal to Talk",
 		IconName = "ico_ep.bmp",
@@ -48902,37 +49031,45 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[17391] = {
-		Title = "Special Word Cards",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"Your lucky word is DECEMBER!! Open the Card Envelope that can be found in your Gift Box. Collect D, E, C, E, M, B, E, and R cards and bring them to me. That will be eight cards. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Your lucky word is DECEMBER!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for D, E, C, E, M, B, E, and R. Total of 8 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect DECEMBER cards"
+		Summary = "Collect the cards that spell out: DECEMBER."
 	},
 	[17392] = {
-		Title = "Special Word Cards",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"Your lucky word is SNOW!! Open the Card Envelope that can be found in your Gift Box. Bring S, N, O, and W cards to me. That will be four cards. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Your lucky word is SNOW!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for S, N, O, and W. Total of 4 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect SNOW Cards"
+		Summary = "Collect the cards that spell out: SNOW."
 	},
 	[17393] = {
-		Title = "Special Word Cards",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"Your lucky word is FESTIVAL!! Open the Card Envelope that can be found in your Gift Box. Bring F, E, S, T, I, V, A, and L cards to me. That will be eight cards. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Your lucky word is FESTIVAL!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for F, E, S, T, I, V, A, and L. Total of 8 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect FESTIVAL Cards"
+		Summary = "Collect the cards that spell out: FESTIVAL."
 	},
 	[17394] = {
-		Title = "Special Word Cards",
+		Title = "Exchange Festival Cards",
 		Description = {
-			"Your lucky word is WHITE!! Open the Card Envelope that can be found in your Gift Box. Collect W, H, I, T, and E cards and bring them to me. There will be five of them. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Your lucky word is WHITE!",
+			"Open the Snow Festival Card Pack obtained from the Gift Box. Please bring me the cards for W, H, I, T, and E. Total of 5 letters.",
+			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Collect WHITE Cards"
+		Summary = "Collect the cards that spell out: WHITE."
 	},
 	[17395] = {
-		Title = "Stand by: Card exchange once a day",
+		Title = "[Waiting] Exchange Festival Cards",
 		Description = {
-			"You can only exchange letter cards once a day. Got it? So come back after dawn! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"You can only exchange cards once a day, got it? So come back after dawn! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
 		Summary = "Reset at 04:00",
 		CoolTimeQuest = 1
@@ -49998,7 +50135,95 @@ QuestInfoList = {
 		},
 		Summary = "Talk to Ahat"
 	},
-	[17605] = {Summary = ""},
+	[17596] = {
+		Title = "Snowman Contest",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"It may be a Snowflake Festival without snow, but it wouldn't be complete without snowmen. Head to the <NAVI>[contest grounds]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>. I wonder what kinds of snowmen everyone has made?"
+		},
+		Summary = "Head to the Contest Grounds"
+	},
+	[17597] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Sally went to the <NAVI>[festival grounds]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> in the center of town, so she should be easy to find."
+		},
+		Summary = "Find Sally"
+	},
+	[17598] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"I think I'll figure it out if I look around a little longer. Please tell <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> I'll be there soon."
+		},
+		Summary = "Talk to Krem"
+	},
+	[17599] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"I'll need 5 clumps of Clean Snow to rebuild the snowman. Could you gather some near <NAVI>[Lutie]<INFO>xmas_fild01,128,123,0,101,0</INFO></NAVI>?"
+		},
+		Summary = "Clean Snow"
+	},
+	[17600] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"I've gathered one clump of Clean Snow. Let's head to the next <NAVI>[spot]<INFO>xmas_fild01,141,166,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Clean Snow"
+	},
+	[17601] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"This snow should be clean enough. Let's look for another <NAVI>[spot]<INFO>xmas_fild01,169,214,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Clean Snow"
+	},
+	[17602] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"All that digging paid off. Let's go find some more <NAVI>[Clean Snow]<INFO>xmas_fild01,59,219,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Clean Snow"
+	},
+	[17603] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Just one more clump to go! Let's find another pile of <NAVI>[Clean Snow]<INFO>xmas_fild01,119,52,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Clean Snow"
+	},
+	[17604] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"I've gathered all the Clean Snow. Now let's return to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> with 10 Magic Snowflakes."
+		},
+		Summary = "Magic Snowflakes"
+	},
+	[17605] = {
+		Title = "Waiting: The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Thanks to you, I was able to build the snowman. I'll need to patch it up, so please come back after dawn! - <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>"
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1
+	},
+	[17606] = {
+		Title = "The Best Snowman",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"I've gathered all the Clean Snow. Now let's return to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> with 10 Magic Snowflakes."
+		},
+		Summary = "Magic Snowflakes"
+	},
 	[17607] = {
 		Title = "Biosphere",
 		IconName = "ico_ev.bmp",
@@ -50440,6 +50665,31 @@ QuestInfoList = {
 		IconName = "ico_dq.bmp",
 		Description = {
 			"The batteries will be depleted after dawn, so come back later here to Ice Castle then and replace them. Get some rest for today. - <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>"
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1
+	},
+	[17663] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Currently experiencing <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly'!"
+		},
+		Summary = "VR Experience"
+	},
+	[17664] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Currently experiencing <NAVI>[Fantasy Book-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly'!"
+		},
+		Summary = "VR Experience"
+	},
+	[17665] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly - Waiting",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly' after dawn. Please come back then."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -51596,6 +51846,518 @@ QuestInfoList = {
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
+	},
+	[18145] = {
+		Title = "A Scientist's Escape Record - In Progress",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You are currently experiencing Fantasy Book \"A Scientist's Escape Record\". To receive guidance, activate the borrowed book. (How to activate: Double-click)"
+		},
+		Summary = ""
+	},
+	[18146] = {
+		Title = "A Scientist's Escape Record - 1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> At the decisive moment, Eisen Werner caused an explosion in the laboratory and escaped amid the chaos. Although the movement restriction effect installed by the Rebellions for their operation made it somewhat difficult to get away from the facility, the moment the item activated, Eisen Werner successfully escaped."
+		},
+		Summary = "Read Chapter 1-1"
+	},
+	[18147] = {
+		Title = "A Scientist's Escape Record - 2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> \"We'll move once the area is secure.\" Eisen Werner calmly ordered Navi. While Navi dealt with the Novus nearby, Eisen Werner would remain safely hidden near a tree."
+		},
+		Summary = "Secure the Area"
+	},
+	[18148] = {
+		Title = "A Scientist's Escape Record - 3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> After using Navi to defeat the nearby Novus, Eisen Werner began moving along the designated route. All Eisen could think about was reaching Hugel as soon as possible and getting some warm rest."
+		},
+		Summary = "Read Chapter 1-2"
+	},
+	[18149] = {
+		Title = "A Scientist's Escape Record - 4",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> \"Find some Fairy Grass around here, and I'll tell you a safe shortcut!\" The cheeky child proposed a deal. Eisen Werner immediately gave Navi an order. \"Navi, find a plant matching that description.\""
+		},
+		Summary = "Find Fairy Grass"
+	},
+	[18150] = {
+		Title = "A Scientist's Escape Record - 5",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Tavern <NAVI>[Chapter 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> Eisen Werner longed for a warm meal. \"I'll rest here, then take the airship. I need to get to Einbroch.\""
+		},
+		Summary = "Read Chapter 1-3"
+	},
+	[18151] = {
+		Title = "A Scientist's Escape Record - 6",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Tavern <NAVI>[Chapter 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> \"I should get moving soon.\" After leisurely finishing his meal and resting, Werner ordered Navi to scout the area in case anything happened."
+		},
+		Summary = "Scout the 1st Floor"
+	},
+	[18152] = {
+		Title = "A Scientist's Escape Record - 7",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Tavern <NAVI>[Chapter 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> A group of Rebellions are eating on the first floor of the tavern. Snatches of conversation can be heard about a scientist on the run, the owner of Werner Laboratory, and his appearance. The faithful assistant Navi moved to report this information to its master."
+		},
+		Summary = "Report the Scouting Results to Eisen"
+	},
+	[18153] = {
+		Title = "A Scientist's Escape Record - 8",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Inn <NAVI>[Chapter 1-4]<INFO>hu_in01,321,20,0,101,0</INFO></NAVI> Eisen Werner sat on the edge of the bed in his inn room, lost in thought. He reviewed the research data stored in Navi, but still couldn't understand how he had ended up in this situation."
+		},
+		Summary = "Read Chapter 1-4"
+	},
+	[18154] = {
+		Title = "A Scientist's Escape Record - 9",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 2-1]<INFO>hu_fild04,64,363,0,101,0</INFO></NAVI> \"It can't be helped. It just can't be helped.\" Eisen Werner muttered as if trying to convince himself while staring at the mountain path ahead. \"Damn Rebellions.\" Cursing those responsible for preventing him from using the airship, he trudged heavily up the mountain trail."
+		},
+		Summary = "Read Chapter 2-1"
+	},
+	[18155] = {
+		Title = "A Scientist's Escape Record - 10",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> A cold wind cuts into his overheated body like a dagger. Rubbing the goosebumps rising on his arms, he looks around at the mountaintop. A breathtaking view! It most certainly was not. Eisen Werner became unusually furious. \"Navi!!!!\""
+		},
+		Summary = "Read Chapter 2-2"
+	},
+	[18156] = {
+		Title = "A Scientist's Escape Record - 11",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Terrain scans or whatever else, Eisen Werner had no energy left to move. He didn't want to, but they were camping. This was absolutely a camping situation. Eisen Werner decided to make his faithful Navi suffer for putting him through all this. Navi had to rush around driving monsters away from the campsite."
+		},
+		Summary = "Defeat the Monsters and Report to Eisen"
+	},
+	[18157] = {
+		Title = "A Scientist's Escape Record - 12",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Chapter 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Once the area was secure, Eisen Werner began going through the research records stored in Navi one by one. Why had he started researching time reversal again? Right... He simply hadn't wanted to watch that child die like that..."
+		},
+		Summary = "Operate the Safe Campfire"
+	},
+	[18158] = {
+		Title = "A Scientist's Escape Record - 13",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Yuno Field <NAVI>[Chapter 2-3]<INFO>yuno_fild06,41,321,0,101,0</INFO></NAVI> The tedious hike and rough terrain continue. Already feeling as though his entire body is battered, Eisen Werner can barely keep walking. All he has left are a few potions and medicinal herbs. For no particular reason, he takes it out on Navi."
+		},
+		Summary = "Read Chapter 2-3"
+	},
+	[18159] = {
+		Title = "A Scientist's Escape Record - 14",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Yuno Field <NAVI>[Chapter 2-4]<INFO>yuno_fild06,308,172,0,101,0</INFO></NAVI> People. There are people here! There's even a proper campsite! Despite being a fugitive who should avoid others, Eisen Werner was delighted to see people for the first time in days."
+		},
+		Summary = "Read Chapter 2-4"
+	},
+	[18160] = {
+		Title = "A Scientist's Escape Record - End",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You have completed the entire experience of A Scientist's Escape Record. Return to Prontera East Library, return the book to the <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> for 'A Scientist's Escape Record', and receive your completion reward from Ink, the Table of Contents Fairy!"
+		},
+		Summary = "Return the Book at the Library",
+		NpcSpr = "4_VR_BOOK_BLUE",
+		NpcNavi = "prt_elib",
+		NpcPosX = 59,
+		NpcPosY = 60
+	},
+	[18161] = {
+		Title = "A Scientist's Escape Record - Waiting",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"A borrowing record remains for Fantasy Book 'A Scientist's Escape Record'. Magical power must be recharged, so if you wish to experience it again, wait until the recharge time has passed, then use the book's <NAVI>[Display Stand]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> at Prontera East Library."
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_VR_BOOK_BLUE",
+		NpcNavi = "prt_elib",
+		NpcPosX = 59,
+		NpcPosY = 60
+	},
+	[18162] = {
+		Title = "A Scientist's Escape Record Completed",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You have completed Fantasy Book 'A Scientist's Escape Record' at least once!"
+		},
+		Summary = ""
+	},
+	[18163] = {
+		Title = "A Scientist's Escape Record - 2-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Checkpoint 2-1]<INFO>hu_fild02,266,151,0,101,0</INFO></NAVI> It seemed that Navi had deceived him. A faint sense of betrayal ran down Eisen Werner's spine, but for now, he had no choice but to trust Navi completely. \"A machine betraying me... That's going too far.\""
+		},
+		Summary = "Reach Checkpoint 2-1"
+	},
+	[18164] = {
+		Title = "A Scientist's Escape Record - 9-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Checkpoint 9-1]<INFO>hu_fild04,59,146,0,101,0</INFO></NAVI> Everyone knows that regular hiking is good for your health. But when you're already exhausted, isn't walking through a forest path while forcing your way past packs of charging Novus just madness?"
+		},
+		Summary = "Reach Checkpoint 9-1"
+	},
+	[18165] = {
+		Title = "A Scientist's Escape Record - 9-2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Checkpoint 9-2]<INFO>hu_fild04,286,159,0,101,0</INFO></NAVI> Eisen Werner scraped his shin after losing his footing and tumbling down a slope. Not wanting to waste a healing potion on such a minor injury, Eisen Werner reluctantly decided to gather medicinal herbs locally. \"Navi, find one Green Herb and one Yellow Herb, somehow.\""
+		},
+		Summary = "Deliver the Herbs at Checkpoint 9-2"
+	},
+	[18166] = {
+		Title = "A Scientist's Escape Record - 9-3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hugel Field <NAVI>[Checkpoint 9-3]<INFO>hu_fild04,170,114,0,101,0</INFO></NAVI> There are many Novus in the fields and mountains surrounding Abyss Lake. Very many. Through Navi's detection range, Eisen Werner can be seen far away, panting heavily as he climbs the mountain on all fours. As a capable AI assistant, Navi decided to clear out the Novus to make its master's journey more comfortable."
+		},
+		Summary = "Reach Checkpoint 9-3 Safely"
+	},
+	[18167] = {
+		Title = "A Scientist's Escape Record - 13-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Yuno Field <NAVI>[Checkpoint 13-1]<INFO>yuno_fild06,126,334,0,101,0</INFO></NAVI> Encouraged by the words that people were just a little farther ahead, he kept walking, but the Sleepers of El Mes Plateau were no easy opponents. Whether it was the sand they kicked up or his exhausted body screaming for rest, Eisen Werner trudged onward with a body that felt heavier by the step, following Navi's guidance."
+		},
+		Summary = "Reach Checkpoint 13-1"
+	},
+	[18168] = {
+		Title = "A Scientist's Escape Record - 13-2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Yuno Field <NAVI>[Checkpoint 13-2]<INFO>yuno_fild06,224,261,0,101,0</INFO></NAVI> His mouth was completely dry, and he had to drag his stiff legs behind him. Another sandstorm blew beyond his blurred vision. Overcome by a sudden surge of anger, Eisen Werner began kicking anything in his path until his strength gave out and he collapsed. \"Master, a Sleeper has appeared ahead.\" At the emotionless report, Eisen Werner let out a silent scream and angrily flung off his shoe."
+		},
+		Summary = "Reach Checkpoint 13-2 Safely"
+	},
+	[18169] = {
+		Title = "A Scientist's Escape Record - 13-3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Yuno Field <NAVI>[Checkpoint 13-3]<INFO>yuno_fild06,301,224,0,101,0</INFO></NAVI> The shoe Eisen Werner had thrown provoked a nearby Sleeper, and while Navi dealt with it, he had to move forward almost on all fours. \"Where exactly are these people supposed to be? Navi! Navi!!!!\""
+		},
+		Summary = "Reach Checkpoint 13-3 Safely"
+	},
+	[18171] = {
+		Title = "Mission 1 - EDDA The Half Moon in the Day (Easy)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge The Half Moon in the Day (Easy), a EDDA Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD EDDA The Half Moon in the Day (80)<INFO>7138</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Luuming"
+	},
+	[18172] = {
+		Title = "Mission 2 - MD Geffen Magic Tournament",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Geffen Magic Tournament, a Heroes' Trail Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Geffen Magic Tournament (90)<INFO>7130</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Geffen Mage Arhi"
+	},
+	[18173] = {
+		Title = "Mission 3 - MD Sarah's Memory",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Sarah's Memory, a Heroes' Trail Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Sarah's Memory (99)<INFO>7131</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Elder Irene"
+	},
+	[18174] = {
+		Title = "Mission 4 - Join the Illusion Research Team",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Join the Illusion Research Team investigating the Illusion phenomenon and help its members around the world. After joining, use the Booster Call to report to Lime.",
+			"<TIPBOX>?Illusion Research Team<INFO>9126</INFO></TIPBOX>"
+		},
+		Summary = "Meet Joel and join the Illusion Research Team."
+	},
+	[18175] = {
+		Title = "Mission 5 - Illusion Research Team: Illusion of Moonlight",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Ziroker]<INFO>pay_d03_i,149,34,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Moonlight. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Moonlight<INFO>9086</INFO></TIPBOX>"
+		},
+		Summary = "Complete Ziroker's mission"
+	},
+	[18176] = {
+		Title = "Mission 6 - Illusion Research Team: Illusion of Frozen",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Elysia]<INFO>ice_dun02,142,18,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Frozen. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Frozen<INFO>9088</INFO></TIPBOX>"
+		},
+		Summary = "Complete Elysia's mission"
+	},
+	[18177] = {
+		Title = "Mission 7 - MD Ghost Palace",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Ghost Palace, a Heroes' Trail Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Ghost Palace (120)<INFO>7132</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Ghost Palace monsters"
+	},
+	[18178] = {
+		Title = "Mission 8 - Old Glast Heim",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Old Glast Heim, a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Old Glast Heim (130)<INFO>7104</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Amdarais"
+	},
+	[18179] = {
+		Title = "Mission 9 - Illusion Research Team: Illusion of Vampire",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Radimir]<INFO>gef_d01_i,122,237,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Vampire. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Vampire<INFO>9087</INFO></TIPBOX>"
+		},
+		Summary = "Complete Radimir's mission"
+	},
+	[18180] = {
+		Title = "Mission 10 - Illusion Research Team: Illusion of Gu Yanggong",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Gu Yanggong. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Gu Yanggong<INFO>9089</INFO></TIPBOX>"
+		},
+		Summary = "Complete Orian's mission"
+	},
+	[18181] = {
+		Title = "Mission 11 - Illusion Research Team: Illusion of Bear",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Machoko]<INFO>ein_d02_i,161,180,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Bear. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Bear<INFO>9090</INFO></TIPBOX>"
+		},
+		Summary = "Complete Machoko's mission"
+	},
+	[18182] = {
+		Title = "Mission 12 - Illusion Research Team: Illusion of Luanda",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Kesis]<INFO>com_d02_i,253,232,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Luanda. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Luanda<INFO>9091</INFO></TIPBOX>"
+		},
+		Summary = "Complete Kesis's mission"
+	},
+	[18183] = {
+		Title = "Mission 13 - Illusion Research Team: Illusion of Twins",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Seshin]<INFO>ant_d02_i,167,184,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Twins. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Twins<INFO>9157</INFO></TIPBOX>"
+		},
+		Summary = "Complete Seshin's mission"
+	},
+	[18184] = {
+		Title = "Mission 14 - Old Glast Heim (Advanced)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Old Glast Heim (Advanced), a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Old Glast Heim (Advanced) (160)<INFO>7105</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Amdarais"
+	},
+	[18185] = {
+		Title = "Mission 15 - Illusion Research Team: Illusion of Labyrinth",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Terian]<INFO>prt_fild01,131,364,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Labyrinth. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Labyrinth<INFO>9092</INFO></TIPBOX>"
+		},
+		Summary = "Complete Terian's mission"
+	},
+	[18186] = {
+		Title = "Mission 16 - EDDA Glast Heim (Normal)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Glast Heim (Normal), a EDDA Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD EDDA Glast Heim (130)<INFO>7139</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Curse-Consumed King"
+	},
+	[18187] = {
+		Title = "Mission 17 - EDDA Bio Laboratory (Exploration)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Bio Laboratory - The Path of the Expedition (Exploration Mode), a EDDA Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD EDDA Bio Laboratory - The Path of the Expedition (170)<INFO>7140</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Nameless Swordsman"
+	},
+	[18188] = {
+		Title = "Mission 18 - Old Glast Heim (Challenge)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Old Glast Heim (Challenge), a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Old Glast Heim (Challenge) (170)<INFO>7106</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Illusion of Amdarais"
+	},
+	[18189] = {
+		Title = "Mission 19 - Illusion Research Team: Illusion of Underwater",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Complete the mission of <NAVI>[Lista]<INFO>iz_d04_i,127,224,0,101,0</INFO></NAVI>, an Illusion Research Team member investigating Illusion of Underwater. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?Illusion of Underwater<INFO>9093</INFO></TIPBOX>"
+		},
+		Summary = "Complete Lista's mission"
+	},
+	[18190] = {
+		Title = "Mission 20 - MD Geffen Night Arena: Round 3",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Geffen Night Arena: Round 3, a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Geffen Night Arena (210)<INFO>5001</INFO></TIPBOX>"
+		},
+		Summary = "Reach round 3 of the Geffen Night Arena"
+	},
+	[18191] = {
+		Title = "Mission 21 - MD Tomb of Remorse",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Tomb of Remorse, a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Tomb of Remorse (220)<INFO>8165</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Sakray"
+	},
+	[18192] = {
+		Title = "Mission 22 - MD Tower of Constellations",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge Tower of Constellations, a Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD Tower of Constellations (240)<INFO>5002</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Betelgeuse"
+	},
+	[18193] = {
+		Title = "EP 17.1 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 130 and claimed the Episode 17.1 standard benefit."
+		},
+		Summary = ""
+	},
+	[18194] = {
+		Title = "EP 17.2 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 160 and claimed the Episode 17.2 standard benefit."
+		},
+		Summary = ""
+	},
+	[18195] = {
+		Title = "EP 18 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 180 and claimed the Episode 18 standard benefit."
+		},
+		Summary = ""
+	},
+	[18196] = {
+		Title = "EP 19 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 210 and claimed the Episode 19 standard benefit."
+		},
+		Summary = ""
+	},
+	[18197] = {
+		Title = "Level 230 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 230 and claimed the standard benefit."
+		},
+		Summary = ""
+	},
+	[18198] = {
+		Title = "Level 250 - Standard Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 250 and claimed the standard benefit."
+		},
+		Summary = ""
+	},
+	[18199] = {
+		Title = "EP 17.1 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 130 and claimed the Episode 17.1 premium benefit."
+		},
+		Summary = ""
+	},
+	[18200] = {
+		Title = "EP 17.2 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 160 and claimed the Episode 17.2 premium benefit."
+		},
+		Summary = ""
+	},
+	[18201] = {
+		Title = "EP 18 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 180 and claimed the Episode 18 premium benefit."
+		},
+		Summary = ""
+	},
+	[18202] = {
+		Title = "EP 19 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 210 and claimed the Episode 19 premium benefit."
+		},
+		Summary = ""
+	},
+	[18203] = {
+		Title = "Level 230 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 230 and claimed the premium benefit."
+		},
+		Summary = ""
+	},
+	[18204] = {
+		Title = "Level 250 - Premium Benefit Claimed",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Reached level 250 and claimed the premium benefit."
+		},
+		Summary = ""
+	},
+	[18205] = {
+		Title = "Mission 1 - EDDA The Half Moon in the Day (Hard)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Challenge The Half Moon in the Day (Hard), a EDDA Memorial Dungeon. Use the Booster Call to report to Lime when finished.",
+			"<TIPBOX>?MD EDDA The Half Moon in the Day (80)<INFO>7138</INFO></TIPBOX>"
+		},
+		Summary = "Defeat Illusion of Cthulhu Naxx"
 	},
 	[18218] = {
 		Title = "Terra Gloria",

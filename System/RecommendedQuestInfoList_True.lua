@@ -124,6 +124,25 @@ RecommendedQuestInfoList = {
 			"^ff0000 Esta página apresenta uma atualização e não é uma missão. Ela não será removida mesmo após a conclusão da missão.^000000"
 		}
 	},
+	[74] = {
+		Title = "Livro de Ilusões",
+		IconName = "ico_vr.bmp",
+		Summary = "Encontre-nos na Biblioteca Leste de Prontera.",
+		BgName = "reco_74.bmp",
+		QuestInfo1 = {
+			"Chegou um novo conceito de livro de histórias que permite interagir com os personagens dentro do livro e vivenciar a história em um espaço virtual!",
+			"E, no momento perfeito, ^3169ceuma grande expansão da Biblioteca Leste de Prontera!^000000",
+			"Visite agora mesmo a <NAVI>[Biblioteca Leste de Prontera]<INFO>prt_elib,18,46,0,101,0</INFO></NAVI>!"
+		},
+		QuestInfo2 = {
+			"Chocante!",
+			"E ainda",
+			"^3275f0uma grande reviravolta!!!!^000000"
+		},
+		QuestInfo3 = {
+			"^ff0000 Esta página é uma apresentação da atualização, e não uma missão. Ela não será removida mesmo após a conclusão das missões.^000000"
+		}
+	},
 	[75] = {
 		Title = "Episódio 19: Terra das Flores Invernais",
 		IconName = "ico_ep.bmp",

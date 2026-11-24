@@ -1,644 +1,537 @@
 {
     "QHdQDA": {
-        "ko-KR": "예언자 K",
         "en-US": "Prophet K",
         "pt-BR": "Profeta K",
         "es-ES": "Profeta K"
     },
     "QXdQDA": {
-        "ko-KR": "소지하고 계시는 아이템의 갯수가 많아 퀘스트를 진행 할 수 없습니다.\n아이템을 정리한 뒤 다시 시도해 주시기 바랍니다.",
         "en-US": "You are carrying too many items and cannot proceed with the quest.\nPlease organize your inventory and try again.",
         "pt-BR": "Você está carregando muitos itens e não pode prosseguir com a missão.\nPor favor, organize seus itens e tente novamente.",
         "es-ES": "No puedes continuar con la misión porque tienes demasiados objetos en tu inventario.\nPor favor, organiza tus objetos e inténtalo de nuevo."
     },
     "QndQDA": {
-        "ko-KR": "[예언자 K]\n돼지의 영혼조각을\n구해오는 것에\n성공한 것 같군!\n훌륭해!!",
         "en-US": "[Prophet K]\nIt seems you have succeeded\nin retrieving the\nPig's Soul Fragment!\nExcellent!!",
-        "pt-BR": "[Profeta K]\nParece que você conseguiu\ntrazer os\nFragmentos de Alma Suínos!\nExcelente!!",
-        "es-ES": "[Profeta K]\n¡Parece que has logrado\nconseguir los\nFragmentos de Alma Porcinos!\n¡¡Excelente!!"
+        "pt-BR": "[Profeta K]\nParece que você conseguiu trazer os Fragmentos de Alma de Porco!\nExcelente!!",
+        "es-ES": "[Profeta K]\n¡Parece que has logrado\nconseguir los\nEspíritus de Cerdo!\n¡¡Excelente!!"
     },
     "Q3dQDA": {
-        "ko-KR": "[예언자 K]\n자 그럼 바로\n돼지의 영혼조각을 이용해\n12지신 중 돼지의 기운을 받은\n영웅의 위치를 찾는 의식을\n시작하도록 하지!",
         "en-US": "[Prophet K]\nWell then, let's begin the ritual\nto use the Pig's Soul Fragment\nand locate the hero\nimbued with the energy of the Pig,\none of the 12 Zodiac Deities,\nright away!",
-        "pt-BR": "[Profeta K]\nCerto, então vamos logo\ncomeçar o ritual para encontrar\no herói que possui a energia\ndo signo do Porco entre os 12 Signos Divinos\nusando os Fragmentos de Alma Suínos!",
-        "es-ES": "[Profeta K]\nBien, entonces ahora mismo\nusaré los Fragmentos de Alma Porcinos\n¡para comenzar el ritual para encontrar\nal héroe que posee la energía\ndel Dios Cerdo entre los 12 Dioses Zodiacales!"
+        "pt-BR": "[Profeta K]\nCerto, então vamos logo começar o ritual para encontrar o herói que possui a energia do signo do Porco entre os 12 Signos Divinos usando os Fragmentos de Alma de Porco!",
+        "es-ES": "[Profeta K]\nBien, entonces ahora mismo\nusaré los Espíritus de Cerdo\n¡para comenzar el ritual para encontrar\nal héroe que posee la energía\ndel Dios Cerdo entre los 12 Dioses Zodiacales!"
     },
     "RHdQDA": {
-        "ko-KR": "[예언자 K]\n찾은 것 같군...\n활발한 사람들..\n움직이는 상권.. 거대한 성..",
         "en-US": "[Prophet K]\nIt seems I've found it...\nLively people...\nA bustling commercial district.. A huge castle..",
-        "pt-BR": "[Profeta K]\nParece que encontramos...\nPessoas animadas..\nComércio movimentado.. Um castelo enorme..",
-        "es-ES": "[Profeta K]\nParece que lo encontré...\nGente activa...\nUn distrito comercial vibrante.. Un castillo enorme.."
+        "pt-BR": "[Profeta K]\nParece que encontramos...\nPessoas animadas... Comércio movimentado... Um castelo enorme...",
+        "es-ES": "[Profeta K]\nParece que lo encontré...\nGente animada...\nUn distrito comercial vibrante... Un castillo enorme..."
     },
     "RXdQDA": {
-        "ko-KR": "[예언자 K]\n그 곳에 있는\n커다란 입구 앞에서\n말끔히 정장을 입은\n한 사내가 보이는군!",
         "en-US": "[Prophet K]\nI can see a well-dressed man\nstanding in front of\nthe large entrance there!",
-        "pt-BR": "[Profeta K]\nLá, em frente a uma\ngrande entrada, consigo ver\num homem vestido\ncom uma roupa impecável!",
+        "pt-BR": "[Profeta K]\nLá, em frente a uma grande entrada, consigo ver um homem vestido com uma roupa impecável!",
         "es-ES": "[Profeta K]\n¡Allí, frente a la\ngran entrada,\npuedo ver a un hombre\nvestido con un traje impecable!"
     },
     "RndQDA": {
-        "ko-KR": "[예언자 K]\n영혼의 부적을 안가져왔나?\n이미 효과가 다했으니, 그냥 자네가 알아서 처리해도 상관없네만.\n하던 이야기를 계속 하지.",
         "en-US": "[Prophet K]\nDid you not bring the Soul Amulet?\nIts effect has already worn off, so you can handle it as you see fit, no problem.\nLet's continue our story.",
         "pt-BR": "[Profeta K]\nVocê não trouxe o Amuleto da Alma?\nJá perdeu o efeito, então você pode lidar com isso como quiser.\nVamos continuar de onde paramos.",
         "es-ES": "[Profeta K]\n¿No trajiste el Amuleto de Almas?\nYa que su efecto se agotó, puedes encargarte de ello como mejor te parezca.\nContinuemos con lo que estábamos hablando."
     },
     "R3dQDA": {
-        "ko-KR": "[예언자 K]\n아마도 지역은\n프론테라로 추정되는데..\n아마 정문 밖에 있을걸세.\n가서 그 사람을 찾아봐주길\n바라네!",
         "en-US": "[Prophet K]\nThe area is presumed to be\naround Prontera...\nProbably outside the main gate.\nI hope you can go\nand find that person!",
-        "pt-BR": "[Profeta K]\nPresumo que a área seja\nProntera..\nProvavelmente estará fora do portão principal.\nPor favor, vá até lá\ne encontre essa pessoa!",
+        "pt-BR": "[Profeta K]\nPresumo que a área seja Prontera...\nProvavelmente estará fora do portão principal.\nPor favor, vá até lá e encontre essa pessoa!",
         "es-ES": "[Profeta K]\nSe presume que el área\nes Prontera...\nProbablemente esté fuera de la puerta principal.\nEspero que vayas\ny encuentres a esa persona!"
     },
     "SHdQDA": {
-        "ko-KR": "[예언자 K]\n그를 찾아서 내가 준\n밀서를 건네주도록 하게.\n그 이후에 판단은\n그가 스스로 하겠지..\n모든 것 은 하늘의 뜻 대로..\n후후..",
         "en-US": "[Prophet K]\nFind him and deliver\nthe secret letter I gave you.\nHe will make his own judgment\nafter that...\nEverything is according to heaven's will..\nHoo hoo..",
-        "pt-BR": "[Profeta K]\nEncontre-o e entregue\na carta secreta que eu lhe dei.\nA partir daí, a decisão\nserá dele...\nTudo segue a vontade do céu...\nHuhu..",
+        "pt-BR": "[Profeta K]\nEncontre-o e entregue a carta secreta que eu lhe dei.\nA partir daí, a decisão será dele...\nTudo segue a vontade do céu...\nHuhu...",
         "es-ES": "[Profeta K]\nBúscalo y entrégale\nla carta secreta que te di.\nDespués de eso, él\ntomará su propia decisión...\nTodo sigue la voluntad del cielo...\nJuju..."
     },
     "SXdQDA": {
-        "ko-KR": "[예언자 K]\n돼지의 영혼조각을\n모아오는 일은\n잘 되고 있는가?",
         "en-US": "[Prophet K]\nIs the task of gathering\nthe Pig's Soul Fragments\ngoing well?",
-        "pt-BR": "[Profeta K]\nComo está indo\na coleta dos\nFragmentos de Alma Suínos?",
-        "es-ES": "[Profeta K]\n¿Va bien la tarea de\nrecolectar los\nFragmentos de Alma Porcinos?"
+        "pt-BR": "[Profeta K]\nComo está indo a coleta dos Fragmentos de Alma de Porco?",
+        "es-ES": "[Profeta K]\n¿Va bien la tarea de\nrecolectar los\nEspíritus de Cerdo?"
     },
     "SndQDA": {
-        "ko-KR": "[예언자 K]\n아직은 조금 부족한 것 같군.\n그래, 나에게 무슨 할 말이라도\n있는가?",
         "en-US": "[Prophet K]\nIt still seems a bit lacking.\nWell, do you have something\nyou want to say to me?",
-        "pt-BR": "[Profeta K]\nAinda parece um pouco insuficiente.\nCerto, você tem algo\npara me dizer?",
+        "pt-BR": "[Profeta K]\nAinda parece um pouco insuficiente.\nCerto, você tem algo para me dizer?",
         "es-ES": "[Profeta K]\nParece que todavía te faltan algunos.\nBueno, ¿hay algo\nque quieras decirme?"
     },
     "S3dQDA": {
-        "ko-KR": "영혼을 얻는 위치를 물어본다.",
         "en-US": "Ask about the location to get soul fragments.",
-        "pt-BR": "Pergunta onde obter as almas.",
-        "es-ES": "Preguntar la ubicación para obtener las almas."
+        "pt-BR": "Perguntar onde obter as almas.",
+        "es-ES": "Preguntar la ubicación para obtener los espíritus."
     },
     "THdQDA": {
-        "ko-KR": "대화를 종료한다",
         "en-US": "End the conversation.",
-        "pt-BR": "Encerra a conversa.",
+        "pt-BR": "Encerrar a conversa.",
         "es-ES": "Terminar la conversación."
     },
     "TXdQDA": {
-        "ko-KR": "[예언자 K]\n아무래도 말이야..\n돼지의 영혼조각이\n더 필요할 것 같은데 말이야..",
         "en-US": "[Prophet K]\nSomehow, I think...\nwe need more\nPig's Soul Fragments...",
-        "pt-BR": "[Profeta K]\nDe qualquer forma...\nAcho que vamos precisar\nde mais Fragmentos de Alma Suínos...",
-        "es-ES": "[Profeta K]\nParece que...\nNecesitamos más\nFragmentos de Alma Porcinos..."
+        "pt-BR": "[Profeta K]\nDe qualquer forma...\nAcho que vamos precisar de mais Fragmentos de Alma de Porco...",
+        "es-ES": "[Profeta K]\nParece que...\nNecesitamos más\nEspíritus de Cerdo..."
     },
     "TndQDA": {
-        "ko-KR": "[예언자 K]\n게펜 근처에 있는\n묘르닐 산맥 남쪽 지역에 가면\n세비지가 서식하고\n있을 것 이네.",
         "en-US": "[Prophet K]\nIf you go to the southern area\nof the Myolnir Mountains near Geffen,\nyou should find Savages\nliving there.",
-        "pt-BR": "[Profeta K]\nSe você for para a área sul\ndo monte Mjolnir, perto de Geffen,\nencontrará Selvagens\nvivendo por lá.",
-        "es-ES": "[Profeta K]\nSi vas al área sur de las Montañas Mjolnir,\ncerca de Geffen,\nencontrarás Savages\nviviendo allí."
+        "pt-BR": "[Profeta K]\nSe você for para a área sul do monte Mjolnir, perto de Geffen, encontrará Selvagens vivendo por lá.",
+        "es-ES": "[Profeta K]\nSi vas al área sur de las Montañas Mjolnir,\ncerca de Geffen,\nencontrarás Salvaje\nviviendo allí."
     },
     "T3dQDA": {
-        "ko-KR": "[예언자 K]\n세비지를\n잡아서 돼지의 영혼 조각\n150개를 구해와 주게.",
         "en-US": "[Prophet K]\nHunt the Savages\nand bring back\n150 Pig's Soul Fragments.",
-        "pt-BR": "[Profeta K]\nDerrote os Selvagens\ne traga para mim\n150 Fragmentos de Alma Suínos.",
-        "es-ES": "[Profeta K]\nPor favor, derrota a los Savages\ny consígueme\n150 Fragmentos de Alma Porcinos."
+        "pt-BR": "[Profeta K]\nDerrote os Selvagens e traga para mim 150 Fragmentos de Alma de Porco.",
+        "es-ES": "[Profeta K]\nPor favor, derrota a los Salvajes\ny consígueme\n150 Espíritus de Cerdo."
     },
     "UHdQDA": {
-        "ko-KR": "[예언자 K]\n그 정도라면 분명히\n돼지의 기운을 받은 사람을\n찾는 의식에 부족함이 없을거야.",
         "en-US": "[Prophet K]\nThat amount should surely be\nsufficient for the ritual to find\nthe person imbued with the Pig's energy.",
-        "pt-BR": "[Profeta K]\nCom essa quantidade, certamente\nserá o suficiente para o ritual\nde encontrar a pessoa com a energia do Porco.",
+        "pt-BR": "[Profeta K]\nCom essa quantidade, certamente será o suficiente para o ritual de encontrar a pessoa com a energia do Porco.",
         "es-ES": "[Profeta K]\nCon esa cantidad, seguramente\nserá suficiente para el ritual\npara encontrar a la persona\nque posee la energía del cerdo."
     },
     "UXdQDA": {
-        "ko-KR": "[예언자 K]\n영혼 조각을 전부 모으고\n나를 다시 찾아와주길 바라네.",
         "en-US": "[Prophet K]\nI hope you gather all the soul fragments\nand come find me again.",
-        "pt-BR": "[Profeta K]\nEspero que você colete todos\nos Fragmentos de Alma\ne me visite novamente.",
-        "es-ES": "[Profeta K]\nEspero que reúnas todos los Fragmentos de Alma\ny vuelvas a buscarme."
+        "pt-BR": "[Profeta K]\nEspero que você colete todos os Fragmentos de Alma e me visite novamente.",
+        "es-ES": "[Profeta K]\nEspero que reúnas todos los Espíritus y vuelvas a buscarme."
     },
     "UndQDA": {
-        "ko-KR": "[예언자 K]\n나는 예언자 K라고 하네,\n12지신을 모시고 있는\n사제이기도 하며,\n주로 예지몽을 이용해\n미래를 예측하고는 하지.",
         "en-US": "[Prophet K]\nI am called Prophet K.\nI am a priest who serves\nthe 12 Zodiac Deities,\nand I mainly predict the future\nusing prophetic dreams.",
-        "pt-BR": "[Profeta K]\nMeu nome é Profeta K,\nsou um sacerdote que serve\nos 12 Signos Divinos,\ne costumo prever o futuro\nusando sonhos proféticos.",
+        "pt-BR": "[Profeta K]\nMeu nome é Profeta K, sou um sacerdote que serve os 12 Signos Divinos e costumo prever o futuro usando sonhos proféticos.",
         "es-ES": "[Profeta K]\nMe llaman el Profeta K.\nSoy un sacerdote que sirve\na los 12 Dioses Zodiacales,\ny principalmente uso sueños proféticos\npara predecir el futuro."
     },
     "U3dQDA": {
-        "ko-KR": "[예언자 K]\n어제 저녁에 드디어\n12지신의 계시를 받아\n잠을 자다가 예지몽을 꿨어..\n이건 정말 중요한\n꿈 인 것 같아, 그래서 내가\n부탁할 사람이 필요한데..",
         "en-US": "[Prophet K]\nLast night, I finally received\na revelation from the 12 Zodiac Deities\nand had a prophetic dream while sleeping..\nThis seems like a very important\ndream, so I need\nsomeone to do me a favor..",
-        "pt-BR": "[Profeta K]\nFinalmente, ontem à noite,\nrecebi uma revelação dos 12 Signos Divinos\ne tive um sonho profético enquanto dormia...\nParece ser um sonho muito importante,\nentão preciso de alguém\npara um favor...",
+        "pt-BR": "[Profeta K]\nFinalmente, ontem à noite, recebi uma revelação dos 12 Signos Divinos e tive um sonho profético enquanto dormia...\nParece ser um sonho muito importante, então preciso de alguém para um favor...",
         "es-ES": "[Profeta K]\nAnoche, finalmente\nrecibí una revelación de los 12 Dioses Zodiacales\ny tuve un sueño profético mientras dormía...\nParece un sueño muy importante,\nasí que necesito\nque alguien me haga un favor..."
     },
     "VHdQDA": {
-        "ko-KR": "^8B4513예지몽^000000에 대해서 듣는다.",
         "en-US": "Listen about the ^8B4513Prophetic Dream^000000.",
-        "pt-BR": "Ouve sobre o ^8B4513sonho profético^000000.",
+        "pt-BR": "Ouvir sobre o ^8B4513sonho profético^000000.",
         "es-ES": "Escuchar sobre el ^8B4513sueño profético^000000."
     },
     "VXdQDA": {
-        "ko-KR": "예언자 K의 ^8B4513부탁^000000을 들어본다",
         "en-US": "Hear Prophet K's ^8B4513Request^000000.",
-        "pt-BR": "Ouve o ^8B4513pedido^000000 do Profeta K.",
+        "pt-BR": "Ouvir o ^8B4513pedido^000000 do Profeta K.",
         "es-ES": "Escuchar la ^8B4513solicitud^000000 del Profeta K."
     },
     "VndQDA": {
-        "ko-KR": "[예언자 K]\n그래 그 꿈 속은..\n풍요롭고 안락한 들판..\n그 곳에서는 뭐든지 다\n이루어질 것 같은 느낌이었어.",
         "en-US": "[Prophet K]\nWell, in that dream...\nIt was a rich and comfortable plain..\nI felt like anything\ncould be achieved there.",
-        "pt-BR": "[Profeta K]\nCerto, o sonho era...\nnuma planície próspera e confortável..\nParecia que qualquer coisa\npoderia se realizar naquele lugar.",
+        "pt-BR": "[Profeta K]\nCerto, o sonho era numa planície próspera e confortável...\nParecia que qualquer coisa poderia se realizar naquele lugar.",
         "es-ES": "[Profeta K]\nBueno, en ese sueño...\nhabía una llanura próspera y cómoda...\nSentía que cualquier cosa\npodría lograrse allí."
     },
     "V3dQDA": {
-        "ko-KR": "[예언자 K]\n천천히 들판을 걷고 있는데\n갑자기 검은 형체가 나타나서\n나를 공격하기 시작했지.\n하지만 그 때! 들판이 울리는\n기함과 함께 검은 형체들은\n도망가 버리고 말았어!",
         "en-US": "[Prophet K]\nI was walking slowly across the plain\nwhen suddenly a dark figure appeared\nand started attacking me.\nBut then! With a war cry that shook the plain,\nthe dark figures\nfled and ran away!",
-        "pt-BR": "[Profeta K]\nEu estava caminhando lentamente pela planície\nquando, de repente, formas negras apareceram\ne começaram a me atacar.\nMas naquele momento! Com um grito de guerra\nque ecoou pela planície, as formas negras\nfugiram correndo!",
+        "pt-BR": "[Profeta K]\nEu estava caminhando lentamente pela planície quando, de repente, formas negras apareceram e começaram a me atacar.\nMas naquele momento! Com um grito de guerra que ecoou pela planície, as formas negras fugiram correndo!",
         "es-ES": "[Profeta K]\nCaminaba lentamente por la llanura\ncuando de repente aparecieron unas sombras negras\ny comenzaron a atacarme.\n¡Pero en ese momento! Con un grito de guerra\nque estremeció la llanura,\n¡las sombras negras huyeron!"
     },
     "WHdQDA": {
-        "ko-KR": "[예언자 K]\n바로 12지신 중\n돼지의 신 이었어!\n돼지의 신의 기함에 검은 형체의\n위협으로부터 안정을 되찾았지만\n언제 또 다시 그런일이\n벌어질지 모른다는 느낌이 들었어.",
         "en-US": "[Prophet K]\nIt was the Pig Deity,\none of the 12 Zodiac Deities!\nThanks to the Pig Deity's cry, stability was restored from the threat of the dark figures,\nbut I felt that such a thing\nmight happen again at any time.",
-        "pt-BR": "[Profeta K]\nEra o Deus Porco\nentre os 12 Signos Divinos!\nGraças ao seu grito de guerra, recuperei a calma\nda ameaça das formas negras,\nmas senti que não sabia\nquando algo assim poderia acontecer novamente.",
+        "pt-BR": "[Profeta K]\nEra o Deus Porco entre os 12 Signos Divinos!\nGraças ao seu grito de guerra, pude me acalmar após a ameaça das formas negras, mas senti que não sabia quando algo assim poderia acontecer novamente.",
         "es-ES": "[Profeta K]\n¡Era el Dios Cerdo\nentre los 12 Dioses Zodiacales!\nGracias al grito de guerra del Dios Cerdo, recuperé la calma de la amenaza de las sombras,\npero sentí que un incidente así\npodría volver a ocurrir en cualquier momento."
     },
     "WXdQDA": {
-        "ko-KR": "[예언자 K]\n그 때 알게 되었지,\n아 이건 예지몽이다!\n큰 환란이 앞으로\n일어날 것이다! 라고",
         "en-US": "[Prophet K]\nThat's when I realized,\nAh, this is a prophetic dream!\nA great calamity\nwill occur in the future!",
-        "pt-BR": "[Profeta K]\nFoi quando eu percebi,\nah, este é um sonho profético!\nUma grande calamidade\nestá por vir!",
+        "pt-BR": "[Profeta K]\nFoi quando eu percebi:\nAh, este é um sonho profético!\nUma grande calamidade está por vir!",
         "es-ES": "[Profeta K]\n¡Entonces me di cuenta!\n¡Ah, esto es un sueño profético!\n¡Significa que una gran calamidad\nocurrirá en el futuro!"
     },
     "WndQDA": {
-        "ko-KR": "[예언자 K]\n그리고는 돼지의 신 께서\n내게 말했어!\n12지신의 기운을 받은\n사람을 찾아야 한다고..\n그래야 이 환란을\n막을 수 있다고..",
         "en-US": "[Prophet K]\nAnd then the Pig Deity\nspoke to me!\nWe must find the people\nimbued with the energy of the 12 Zodiac Deities..\nOnly then can we stop\nthis calamity..",
-        "pt-BR": "[Profeta K]\nE então o Deus Porco\nme disse!\nQue eu preciso encontrar\numa pessoa que possui a energia dos 12 Signos Divinos...\nSó assim podemos\nimpedir esta calamidade..",
+        "pt-BR": "[Profeta K]\nE então o Deus Porco me disse que eu preciso encontrar uma pessoa que possui a energia dos 12 Signos Divinos...\nSó assim podemos impedir esta calamidade...",
         "es-ES": "[Profeta K]\n¡Y entonces el Dios Cerdo\nme habló!\nDijo que debíamos encontrar\na las personas que poseen la energía\nde los 12 Dioses Zodiacales...\nSolo así podremos evitar\nesta calamidad..."
     },
     "W3dQDA": {
-        "ko-KR": "[예언자 K]\n아직 그 사람의 이름도,\n사는 곳도 전혀 모르지만,\n이 예지몽은 나에게\n그 를 찾아야 한다고\n말하고 있어!.",
         "en-US": "[Prophet K]\nI still don't know their names or\nwhere they live at all,\nbut this prophetic dream\nis telling me\nthat I must find them!.",
-        "pt-BR": "[Profeta K]\nAinda não sabemos o nome dela,\nnem onde vive,\nmas este sonho profético\nestá me dizendo\nque devo encontrá-la!",
+        "pt-BR": "[Profeta K]\nAinda não sabemos o nome dela, nem onde vive, mas este sonho profético está me dizendo que devo encontrá-la!",
         "es-ES": "[Profeta K]\nTodavía no sé sus nombres,\nni dónde viven,\npero este sueño profético\n¡me dice que debo encontrarlos!"
     },
     "XHdQDA": {
-        "ko-KR": "[예언자 K]\n역시 이대로는 단서가\n너무 부족해, 그래서\n나의 예언 능력을 발휘하는\n의식을 통해 그 를 찾아야 해",
         "en-US": "[Prophet K]\nAs expected, there are too few clues like this, so\nwe must find them through a ritual\nwhere I exercise my prophetic abilities.",
-        "pt-BR": "[Profeta K]\nCom certeza, assim as pistas são\ninsuficientes. Portanto,\npreciso encontrá-la através de um ritual\nonde posso usar minha habilidade de profecia.",
+        "pt-BR": "[Profeta K]\nCom certeza, assim as pistas são insuficientes. \nPortanto, preciso encontrá-la através de um ritual onde posso usar minha habilidade de profecia.",
         "es-ES": "[Profeta K]\nComo pensé, las pistas son\nmuy insuficientes. Por eso,\ndebemos encontrarlos mediante un ritual\nen el que uso mis habilidades de profecía."
     },
     "XXdQDA": {
-        "ko-KR": "[예언자 K]\n그 의식을 하기 위해서는\n의식에 가장 중요한\n찾고자 하는 대상을\n나타내는 물품, 또는 유사한\n기운, 에너지가 필요하지.",
         "en-US": "[Prophet K]\nTo perform that ritual,\nwe need the most important thing for the ritual:\nan item representing the target we seek,\nor a similar aura, energy.",
-        "pt-BR": "[Profeta K]\nPara realizar este ritual,\npreciso do item mais crucial:\num objeto que represente o alvo\nprocurado, ou uma energia similar,\numa aura.",
+        "pt-BR": "[Profeta K]\nPara realizar este ritual, preciso do item mais crucial:\nUm objeto que represente o alvo procurado, ou uma energia ou aura similar.",
         "es-ES": "[Profeta K]\nPara realizar ese ritual,\nnecesitamos un objeto que represente\nal objetivo que buscamos,\no una energía similar,\nque es lo más importante."
     },
     "XndQDA": {
-        "ko-KR": "[예언자 K]\n그래서 그걸 구하기 위해\n자네의 도움이 필요한거야.",
         "en-US": "[Prophet K]\nSo, to obtain that,\nI need your help.",
-        "pt-BR": "[Profeta K]\nÉ para conseguir isso\nque preciso da sua ajuda.",
+        "pt-BR": "[Profeta K]\nÉ para conseguir isso que preciso da sua ajuda.",
         "es-ES": "[Profeta K]\nY para conseguir eso,\nnecesito tu ayuda."
     },
     "X3dQDA": {
-        "ko-KR": "[예언자 K]\n그래서 이번에 꾼 꿈은\n돼지의 기운을 받은\n사람을 말하는 것\n이라고 생각해.",
         "en-US": "[Prophet K]\nSo, the dream I had this time,\nI believe it refers to\na person imbued with the Pig's energy.",
-        "pt-BR": "[Profeta K]\nEntão, acho que o sonho que tive\nse refere a uma pessoa\nque possui a energia\ndo Porco.",
+        "pt-BR": "[Profeta K]\nEntão, acho que o sonho que tive se refere a uma pessoa que possui a energia do Porco.",
         "es-ES": "[Profeta K]\nAsí que, creo que el sueño que tuve esta vez\nse refiere a la persona\nque posee la energía del cerdo."
     },
     "YHdQDA": {
-        "ko-KR": "[예언자 K]\n그래서 말야\n돼지의 영혼 조각이 필요한데\n나를 도와 영혼 조각을\n찾아 줄 수 있겠는가?",
         "en-US": "[Prophet K]\nSo, you see,\nI need Pig's Soul Fragments.\nCan you help me\nfind the soul fragments?",
-        "pt-BR": "[Profeta K]\nEntão, veja bem,\npreciso de Fragmentos de Alma Suínos.\nVocê poderia me ajudar\na encontrá-los?",
-        "es-ES": "[Profeta K]\nAsí que, verás,\nnecesito Fragmentos de Alma Porcinos.\n¿Podrías ayudarme\na encontrarlos?"
+        "pt-BR": "[Profeta K]\nEntão, veja bem, preciso de Fragmentos de Alma de Porco.\nVocê poderia me ajudar a encontrá-los?",
+        "es-ES": "[Profeta K]\nAsí que, verás,\nnecesito Espíritus de Cerdo.\n¿Podrías ayudarme\na encontrarlos?"
     },
     "YXdQDA": {
-        "ko-KR": "부탁을 들어준다.",
         "en-US": "Agree to the request.",
-        "pt-BR": "Aceita o pedido.",
+        "pt-BR": "Aceitar o pedido.",
         "es-ES": "Aceptar la solicitud."
     },
     "YndQDA": {
-        "ko-KR": "부탁을 거절한다.",
         "en-US": "Refuse the request.",
-        "pt-BR": "Recusa o pedido.",
+        "pt-BR": "Recusar o pedido.",
         "es-ES": "Rechazar la solicitud."
     },
     "Y3dQDA": {
-        "ko-KR": "[예언자 K]\n고맙네.\n여기 영혼의 부적을 주겠네\n이걸 가지고 있는 상태로\n돼지의 영혼을 얻을 수 있는\n몬스터를 사냥해야 하네.",
         "en-US": "[Prophet K]\nThank you.\nI'll give you this Soul Amulet.\nWhile holding this,\nyou must hunt monsters\nfrom which you can obtain Pig's Souls.",
-        "pt-BR": "[Profeta K]\nObrigado.\nAqui, tome este Amuleto da Alma.\nVocê precisa carregá-lo consigo\ne caçar monstros que possam\nfornecer Almas Suínas.",
+        "pt-BR": "[Profeta K]\nObrigado.\nAqui, tome este Amuleto da Alma.\nVocê precisa carregá-lo consigo e caçar monstros que possam fornecer Almas de Porco.",
         "es-ES": "[Profeta K]\nGracias.\nTe daré este Amuleto de Almas.\nDebes llevarlo contigo\ny cazar monstruos\nde los cuales puedas obtener almas porcinas."
     },
     "ZHdQDA": {
-        "ko-KR": "[예언자 K]\n프론테라 근처에 있는,\n묘르닐 산맥 남쪽 산기슭에\n가면 세비지 베베를\n찾을 수 있을 것이네.",
         "en-US": "[Prophet K]\nNear Prontera,\non the southern foothills of the Myolnir Mountains,\nyou should be able to find\nSavage Bebes.",
-        "pt-BR": "[Profeta K]\nPerto de Prontera,\nno sopé sul do Monte Mjolnir,\nvocê poderá encontrar\nos Bebês Selvagens.",
-        "es-ES": "[Profeta K]\nPuedes encontrar Savage Bebes\nen las laderas sur de las Montañas Mjolnir,\ncerca de Prontera."
+        "pt-BR": "[Profeta K]\nPerto de Prontera, no sopé sul do Monte Mjolnir, você poderá encontrar os Bebês Selvagens.",
+        "es-ES": "[Profeta K]\nPuedes encontrar Crías de Salvaje\nen las laderas sur de las Montañas Mjolnir,\ncerca de Prontera."
     },
     "ZXdQDA": {
-        "ko-KR": "[예언자 K]\n세비지 베베를 사냥해\n돼지의 영혼조각 100개를\n모아오게!",
         "en-US": "[Prophet K]\nHunt the Savage Bebes\nand gather\n100 Pig's Soul Fragments!",
-        "pt-BR": "[Profeta K]\nCace os Bebês Selvagens\ne colete 100\nFragmentos de Alma Suínos!",
-        "es-ES": "[Profeta K]\n¡Por favor, caza Savage Bebes\ny reúne 100 Fragmentos de Alma Porcinos!"
+        "pt-BR": "[Profeta K]\nCace os Bebês Selvagens e colete 100 Fragmentos de Alma de Porco!",
+        "es-ES": "[Profeta K]\n¡Por favor, caza Crías de Salvaje\ny reúne 100 Espíritus de Cerdo!"
     },
     "ZndQDA": {
-        "ko-KR": "[예언자 K]\n그 정도라면 충분히\n돼지의 기운을 받은 사람을\n찾는 의식에 부족함이 없을거야.",
         "en-US": "[Prophet K]\nThat amount should be plenty\nfor the ritual to find the person\nimbued with the Pig's energy.",
-        "pt-BR": "[Profeta K]\nCom essa quantidade, será\nsuficiente para o ritual de encontrar\na pessoa com a energia do Porco.",
+        "pt-BR": "[Profeta K]\nCom essa quantidade, será suficiente para o ritual de encontrar a pessoa com a energia do Porco.",
         "es-ES": "[Profeta K]\n¡Con esa cantidad, seguramente\nserá suficiente para el ritual\npara encontrar a la persona\nque posee la energía del cerdo!"
     },
     "Z3dQDA": {
-        "ko-KR": "[예언자 K]\n가방에 소지품이 가득하게\n차 있군. 소지품을 줄여야\n나를 도와줄 수 있다네.\n소지품을 줄이고 다시\n다시 나를 찾아오게",
         "en-US": "[Prophet K]\nYour bag is completely full of items.\nYou must reduce your possessions to be able to help me.\nReduce your possessions and come\nfind me again.",
-        "pt-BR": "[Profeta K]\nSua mochila está cheia de itens.\nVocê precisa reduzir seus itens\npara poder me ajudar.\nReduza seus itens e\nvenha me ver novamente.",
+        "pt-BR": "[Profeta K]\nSua mochila está cheia de itens.\nVocê precisa reduzir seus itens para poder me ajudar.\nReduza seus itens e venha me ver novamente.",
         "es-ES": "[Profeta K]\nTu mochila está llena de objetos.\nDebes reducir tus posesiones\npara poder ayudarme.\nReduce tus posesiones y\nvuelve a buscarme."
     },
     "aHdQDA": {
-        "ko-KR": "[예언자 K]\n어쩔 수 없지\n자네의 생각이 그렇다면..\n나에게 더 궁금한 점이 있나?",
         "en-US": "[Prophet K]\nIt can't be helped\nif that's your decision..\nDo you have any other questions for me?",
         "pt-BR": "[Profeta K]\nNão há outro jeito.\nSe essa é a sua decisão...\nHá algo mais que queira saber?",
         "es-ES": "[Profeta K]\nNo hay remedio...\nSi esa es tu decisión...\n¿Hay algo más que quieras saber?"
     },
     "aXdQDA": {
-        "ko-KR": "[예언자 K]\n세계의 운명이 달린..\n일인데...\n다시 생각 해 보고\n찾아오길 바라네.",
         "en-US": "[Prophet K]\nIt's a matter concerning\nthe fate of the world...\nI hope you think it over\nand come see me again.",
-        "pt-BR": "[Profeta K]\nÉ algo que envolve\no destino do mundo...\nPor favor, reconsidere\ne volte para me ver.",
+        "pt-BR": "[Profeta K]\nÉ algo que envolve o destino do mundo...\nPor favor, reconsidere e volte para me ver.",
         "es-ES": "[Profeta K]\nEs un asunto del que depende\nel destino del mundo...\nEspero que lo reconsideres\ny vuelvas."
     },
     "andQDA": {
-        "ko-KR": "[예언자 K]\n오! 돼지의 기운이 가득하군!\n잘 모아왔어 훌륭해~!",
         "en-US": "[Prophet K]\nOh! It's full of the Pig's energy!\nYou gathered them well, excellent~!",
-        "pt-BR": "[Profeta K]\nOh! A energia suína está forte!\nVocê os coletou bem, excelente~!",
+        "pt-BR": "[Profeta K]\nOh! Tem bastante energia de Porco!\nVocê coletou bastante, excelente!",
         "es-ES": "[Profeta K]\n¡Oh! ¡Estás lleno de la energía del cerdo!\nLos reuniste bien, excelente~."
     },
     "a3dQDA": {
-        "ko-KR": "[예언자 K]\n흠.. 하지만 이걸 어쩐다..\n세비지 베베가 가지고 있는\n돼지의 기운으로는\n12지신 중 돼지의 기운을 받은\n영웅의 위치를 찾는 의식을\n하기 부족한 것 같아..",
         "en-US": "[Prophet K]\nHmm.. But what to do about this..\nThe Pig's energy possessed by the Savage Bebes\nseems insufficient\nfor the ritual to find the hero\nimbued with the energy of the Pig, one of the 12 Zodiac Deities..",
-        "pt-BR": "[Profeta K]\nHm.. Mas o que fazer..\nParece que a energia suína\ndos Bebês Selvagens\né insuficiente para o ritual\nde encontrar o herói que possui\na energia do Porco entre os 12 Signos Divinos...",
-        "es-ES": "[Profeta K]\nHmm... Pero, ¿qué hago con esto?..\nParece que la energía porcina\nque poseen los Savage Bebes\nno es suficiente para el ritual\npara encontrar la ubicación del héroe\nque posee la energía del Dios Cerdo entre los 12 Dioses Zodiacales..."
+        "pt-BR": "[Profeta K]\nHm... Mas o que fazer...\nParece que a energia suína dos Bebês Selvagens é insuficiente para o ritual de encontrar o herói que possui a energia do Porco entre os 12 Signos Divinos...",
+        "es-ES": "[Profeta K]\nHmm... Pero, ¿qué hago con esto?..\nParece que la energía porcina\nque poseen las Crías de Salvaje\nno es suficiente para el ritual\npara encontrar la ubicación del héroe\nque posee la energía del Dios Cerdo entre los 12 Dioses Zodiacales..."
     },
     "bHdQDA": {
-        "ko-KR": "세비지 라니요..",
         "en-US": "Savage, you say..",
-        "pt-BR": "Selvagens, é..",
-        "es-ES": "¿Savages, dice?"
+        "pt-BR": "Selvagens, é...",
+        "es-ES": "¿Salvajes, dice?"
     },
     "bXdQDA": {
-        "ko-KR": "[{0}]\n괴팍한 세비지를\n어떻게 제 손으로\n사냥하라는건지..",
         "en-US": "[{0}]\nHow can you tell me to hunt\nthe fearsome Savage\nwith my own hands..",
-        "pt-BR": "[{0}]\nComo você espera que eu\nderrote os selvagens\nSelvagens com minhas próprias mãos..",
-        "es-ES": "[{0}]\n¿Cómo espera que cace\na los temperamentales Savages\ncon mis propias manos?..."
+        "pt-BR": "[{0}]\nComo você espera que eu derrote Selvagens assustadores com minhas próprias mãos...",
+        "es-ES": "[{0}]\n¿Cómo espera que cace\na los temperamentales Salvajes\ncon mis propias manos?..."
     },
     "bndQDA": {
-        "ko-KR": "[예언자 K]\n어리석은 인간아..\n왜 이리도 겁먹어 하느뇨.\n12지신께서 네 곁에 항상\n함께 하신다는 것을 모르느냐..\n특별히 3000만 제니짜리\n모자를 선물로 주려 했거늘..",
         "en-US": "[Prophet K]\nFoolish human..\nWhy are you so afraid?\nDon't you know that the 12 Zodiac Deities\nare always by your side..\nI was even going to specially give you\na hat worth 30,000,000 Zeny as a gift..",
-        "pt-BR": "[Profeta K]\nSer humano tolo..\nPor que está com tanto medo?\nNão sabe que os 12 Signos Divinos\nestão sempre ao seu lado?..\nEu até ia te dar um chapéu especial\nno valor de 30 milhões de Zenys como presente..",
+        "pt-BR": "[Profeta K]\nSer humano tolo...\nPor que está com tanto medo?\nNão sabe que os 12 Signos Divinos estão sempre ao seu lado?\nEu até ia te dar um chapéu especial no valor de 30 milhões de Zenys como presente...",
         "es-ES": "[Profeta K]\nHumano insensato...\n¿Por qué tanto miedo?\n¿Acaso no sabes que los 12 Dioses Zodiacales\nsiempre están a tu lado?..\nIncluso tenía la intención de regalarte\nun gorro especial de 30 millones de Zenys..."
     },
     "b3dQDA": {
-        "ko-KR": "[{0}]\n하지만 무서운..\n세비지를..어떻게..",
         "en-US": "[{0}]\nBut the scary..\nSavage.. How..",
-        "pt-BR": "[{0}]\nMas.. como.. os assustadores..\nSelvagens..",
-        "es-ES": "[{0}]\nPero esos aterradores...\nSavages... ¿cómo?..."
+        "pt-BR": "[{0}]\nMas... como... os assustadores...\nSelvagens...",
+        "es-ES": "[{0}]\nPero esos aterradores...\nSalvajes... ¿cómo?..."
     },
     "cHdQDA": {
-        "ko-KR": "[예언자 K]\n이번에는 특별히\n돼지의 기운이 가득한\n예쁘고 귀여운!\n그런 모자라네!",
         "en-US": "[Prophet K]\nThis time, specially,\nit's a pretty and cute hat\nfull of the Pig's energy!",
-        "pt-BR": "[Profeta K]\nDesta vez, é um chapéu\nespecial, cheio de\nenergia suína!\nLindo e fofo!",
+        "pt-BR": "[Profeta K]\nDesta vez, é um chapéu especial, cheio de energia de Porco!\nLindo e fofo!",
         "es-ES": "[Profeta K]\nEsta vez, es especialmente\nun gorro lindo y adorable\n¡lleno de la energía del cerdo!"
     },
     "cXdQDA": {
-        "ko-KR": "[{0}]\n흐..흠.! 그..그렇다면..\n꼭.. 구해오곘습니다!",
         "en-US": "[{0}]\nH..hmm.! W..well then..\nI.. I will definitely get it!",
-        "pt-BR": "[{0}]\nHm..! En..tão..\nEu.. vou trazê-los com certeza!",
+        "pt-BR": "[{0}]\nHm...! E-então...\nEu... vou trazê-los com certeza!",
         "es-ES": "[{0}]\n¡E-em...! E-entonces...\n¡L-lo conseguiré sin falta!"
     },
     "cndQDA": {
-        "ko-KR": "[예언자 K]\n오해가 풀려서 다행이야\n후후훗.....\n어서 구해와주길 부탁하네.\n흠흠..",
         "en-US": "[Prophet K]\nI'm glad the misunderstanding is cleared up.\nHoo hoo hoot....\nI ask that you please get it quickly.\nAhem ahem..",
-        "pt-BR": "[Profeta K]\nQue bom que o mal-entendido foi esclarecido.\nHuhuhu.....\nPor favor, traga-os para mim.\nHmhm..",
+        "pt-BR": "[Profeta K]\nQue bom que o mal-entendido foi esclarecido.\nHuhuhu...\nPor favor, traga-os para mim.\nHmhm...",
         "es-ES": "[Profeta K]\nMe alegra que hayas aclarado el malentendido.\nJujuju.....\nTe ruego que los consigas pronto.\nEjém, ejém..."
     },
     "c3dQDA": {
-        "ko-KR": "영혼을 모아오는 걸 포기한다",
         "en-US": "Give up on gathering the souls.",
-        "pt-BR": "Desiste de coletar as almas.",
-        "es-ES": "Renunciar a recolectar las almas."
+        "pt-BR": "Desistir de coletar as almas.",
+        "es-ES": "Renunciar a recolectar los espíritus."
     },
     "dHdQDA": {
-        "ko-KR": "[예언자 K]\n이런... 정말 포기하려 하는가?\n이런... 큰일났군..\n나의 예지몽은 분명히 그들을\n찾아야 하는데...\n정말 포기할텐가?",
         "en-US": "[Prophet K]\nOh my... Are you really giving up?\nOh my... This is a big problem..\nMy prophetic dream clearly said we must find them...\nAre you really going to give up?",
-        "pt-BR": "[Profeta K]\nOh... Você realmente vai desistir?\nOh... Que problema..\nMeu sonho profético disse claramente\nque precisamos encontrá-los...\nVocê realmente vai desistir?",
+        "pt-BR": "[Profeta K]\nOh... Você realmente vai desistir?\nOh... Que problema...\nMeu sonho profético disse claramente que precisamos encontrá-los...\nVocê realmente vai desistir?",
         "es-ES": "[Profeta K]\nVaya... ¿De verdad quieres renunciar?\nEsto es... un gran problema...\nMi sueño profético indicaba claramente\nque debemos encontrarlos...\n¿De verdad vas a renunciar?"
     },
     "dXdQDA": {
-        "ko-KR": "포기한다.",
         "en-US": "Give up.",
-        "pt-BR": "Desiste.",
+        "pt-BR": "Desistir.",
         "es-ES": "Renunciar."
     },
     "dndQDA": {
-        "ko-KR": "포기하지 않는다.",
         "en-US": "Don't give up.",
-        "pt-BR": "Não desiste.",
+        "pt-BR": "Não desistir.",
         "es-ES": "No renunciar."
     },
     "d3dQDA": {
-        "ko-KR": "[예언자 K]\n정 생각이 그렇다면\n어쩔 수 없지.\n생각이 바뀌면\n다시 나를 찾아오도록 하게.",
         "en-US": "[Prophet K]\nIf you really think that way,\nit can't be helped.\nIf you change your mind,\ncome find me again.",
-        "pt-BR": "[Profeta K]\nBem, se essa é a sua decisão,\nnão há o que fazer.\nSe mudar de ideia,\nvenha me visitar novamente.",
+        "pt-BR": "[Profeta K]\nBem, se essa é a sua decisão, não há o que fazer.\nSe mudar de ideia, venha me visitar novamente.",
         "es-ES": "[Profeta K]\nBueno, si esa es tu idea,\nno hay remedio.\nSi cambias de opinión,\nvuelve a buscarme."
     },
     "eHdQDA": {
-        "ko-KR": "[예언자 K]\n그래, 잘 생각했네.\n어서 빨리 영혼 조각을\n찾아오도록 하게!",
         "en-US": "[Prophet K]\nGood, you thought well.\nHurry and bring back\nthe soul fragments quickly!",
-        "pt-BR": "[Profeta K]\nCerto, boa decisão.\nRápido, vá buscar\nos Fragmentos de Alma!",
-        "es-ES": "[Profeta K]\n¡Bien, has pensado bien!\n¡Por favor, apresúrate\ny trae los Fragmentos de Alma!"
+        "pt-BR": "[Profeta K]\nCerto, boa decisão.\nRápido, vá buscar os Fragmentos de Alma!",
+        "es-ES": "[Profeta K]\n¡Bien, has pensado bien!\n¡Por favor, apresúrate\ny trae los Espíritus!"
     },
     "eXdQDA": {
-        "ko-KR": "[예언자 K]\n12지신 중 돼지의 기운을 받은\n영웅의 위치를 아직 찾지\n못 했나 보군",
         "en-US": "[Prophet K]\nIt seems you still haven't found\nthe location of the hero imbued with\nthe energy of the Pig, one of the 12 Zodiac Deities.",
-        "pt-BR": "[Profeta K]\nParece que você ainda não\nencontrou a localização do herói\ncom a energia do Porco entre os 12 Signos Divinos.",
+        "pt-BR": "[Profeta K]\nParece que você ainda não encontrou a localização do herói com a energia do Porco entre os 12 Signos Divinos.",
         "es-ES": "[Profeta K]\nParece que aún no has encontrado\nla ubicación del héroe\nque posee la energía del Dios Cerdo entre los 12 Dioses Zodiacales."
     },
     "endQDA": {
-        "ko-KR": "[예언자 K]\n활발한 사람들..\n움직이는 상권.. 거대한 성..",
         "en-US": "[Prophet K]\nLively people...\nA bustling commercial district.. A huge castle..",
-        "pt-BR": "[Profeta K]\nPessoas animadas..\nComércio movimentado.. Um castelo enorme..",
+        "pt-BR": "[Profeta K]\nPessoas animadas...\nComércio movimentado... Um castelo enorme...",
         "es-ES": "[Profeta K]\nGente activa...\nUn distrito comercial vibrante.. Un castillo enorme.."
     },
     "e3dQDA": {
-        "ko-KR": "[예언자 K]\n내가 준 밀서를 잃어버린건가?\n어쩔 수 없구만.\n다시 주겠네.",
         "en-US": "[Prophet K]\nDid you lose the secret letter I gave you?\nIt can't be helped.\nI'll give it to you again.",
         "pt-BR": "[Profeta K]\nPerdeu a carta secreta que eu lhe dei?\nNão tem jeito.\nVou te dar outra.",
         "es-ES": "[Profeta K]\n¿Perdiste la carta secreta que te di?\nQué se le va a hacer.\nTe la daré de nuevo."
     },
     "fHdQDA": {
-        "ko-KR": "[예언자 K]\n오 돌아왔군!\n돼지의 기운을 받은\n영웅은 잘 찾았나?\n그래, 이야기는 어떻게\n진행됐나?",
         "en-US": "[Prophet K]\nOh, you're back!\nDid you find the hero\nimbued with the Pig's energy?\nWell, how did the story\nprogress?",
-        "pt-BR": "[Profeta K]\nOh, você voltou!\nConseguiu encontrar bem\no herói com a energia do Porco?\nCerto, como foi\na conversa?",
+        "pt-BR": "[Profeta K]\nOh, você voltou!\nConseguiu encontrar bem o herói com a energia do Porco?\nCerto, como foi a conversa?",
         "es-ES": "[Profeta K]\n¡Oh, has vuelto!\n¿Lograste encontrar al héroe\nque posee la energía del cerdo?\nBueno, ¿cómo fue\nla conversación?"
     },
     "fXdQDA": {
-        "ko-KR": "- 그 동안 있었던 일을 -\n- 전부 이야기 했다. -",
         "en-US": "- You told him - \n- about everything that happened. -",
-        "pt-BR": "- Contou tudo -\n- que aconteceu até agora. -",
+        "pt-BR": "- Você conta tudo que aconteceu até agora. -",
         "es-ES": "- Le contó todo lo sucedido -"
     },
     "fndQDA": {
-        "ko-KR": "[예언자 K]\n그래...그런 일이 있었군.\n좋아, 나머지는 내가 직접\n찾아가서 이야기 해 보도록\n하겠어.",
         "en-US": "[Prophet K]\nI see... So that's what happened.\nGood, I will go find him myself\nand talk to him\nfrom here on out.",
-        "pt-BR": "[Profeta K]\nCerto... Então foi isso que aconteceu.\nOk, eu mesmo irei\naté lá para\nconversar com ele.",
+        "pt-BR": "[Profeta K]\nCerto... Então foi isso que aconteceu.\nOk, eu mesmo irei até lá para conversar com ele.",
         "es-ES": "[Profeta K]\nYa veo... Así que eso pasó.\nBien, el resto lo haré yo mismo:\niré y hablaré con él."
     },
     "f3dQDA": {
-        "ko-KR": "[예언자 K]\n그 동안 너무 고마웠네\n그에대한 보답으로\n자네가 구해왔던\n영혼 조각이 조금 남아서\n12지신의 기운을 담아\n모자를 한번 만들어봤네.",
         "en-US": "[Prophet K]\nThank you so much for all your help.\nAs a reward,\nthere were some soul fragments left over from what you gathered,\nso I tried making a hat\nimbued with the energy of the 12 Zodiac Deities.",
-        "pt-BR": "[Profeta K]\nMuito obrigado por tudo\nque você fez.\nComo recompensa por isso,\nhavia alguns Fragmentos de Alma\nsobrando dos que você coletou,\nentão infundi a energia dos 12 Signos\ne fiz um chapéu para você.",
-        "es-ES": "[Profeta K]\nMuchas gracias por todo tu esfuerzo.\nComo recompensa,\ncomo sobraron algunos de los\nFragmentos de Alma que reuniste,\nintenté hacer un gorro\nimbuyéndole la energía de los 12 Dioses Zodiacales."
+        "pt-BR": "[Profeta K]\nMuito obrigado por tudo que você fez.\nComo recompensa por isso, havia alguns Fragmentos de Alma sobrando dos que você coletou, então infundi a energia dos 12 Signos e fiz um chapéu para você.",
+        "es-ES": "[Profeta K]\nMuchas gracias por todo tu esfuerzo.\nComo recompensa,\ncomo sobraron algunos de los\nespíritus que reuniste,\nintenté hacer un gorro\nimbuyéndole la energía de los 12 Dioses Zodiacales."
     },
     "gHdQDA": {
-        "ko-KR": "[예언자 K]\n특별한 12지신의 기운이\n담긴 모자라서 3000만 제니의\n가치가 있지만 자네는 나를\n도와줬으니 특별히 20만제니에\n주도록 하지. 어떤가?",
         "en-US": "[Prophet K]\nIt's a special hat containing the energy of the 12 Zodiac Deities, worth 30,000,000 Zeny,\nbut since you helped me,\nI'll specially give it to you for 200,000 Zeny. How about it?",
-        "pt-BR": "[Profeta K]\nÉ um chapéu especial impregnado\ncom a energia dos 12 Signos Divinos,\nvale 30 milhões de Zenys, mas como você\nme ajudou, vou te dar por um preço especial\nde 200.000 Zenys. O que acha?",
+        "pt-BR": "[Profeta K]\nÉ um chapéu especial impregnado com a energia dos 12 Signos Divinos, vale 30 milhões de Zenys, mas como você me ajudou, vou te dar por um preço especial de 200.000 Zenys. O que acha?",
         "es-ES": "[Profeta K]\nEs un gorro especial imbuido con la energía\nde los 12 Dioses Zodiacales, con un valor de 30 millones de Zenys,\npero como me ayudaste, te lo dejaré\nespecialmente por 200,000 Zenys.\n¿Qué te parece?"
     },
     "gXdQDA": {
-        "ko-KR": "[{0}]\n너무 비싼거 아니에요?..",
         "en-US": "[{0}]\nIsn't that too expensive?..",
-        "pt-BR": "[{0}]\nNão está muito caro?..",
+        "pt-BR": "[{0}]\nNão está muito caro?",
         "es-ES": "[{0}]\n¿No es un poco caro?.."
     },
     "gndQDA": {
-        "ko-KR": "[예언자 K]\n잘 생각 해봐...\n무려 3000만 제니야!",
         "en-US": "[Prophet K]\nThink about it...\nIt's a whopping 30,000,000 Zeny!",
         "pt-BR": "[Profeta K]\nPense bem...\nSão 30 milhões de Zenys!",
         "es-ES": "[Profeta K]\nPiénsalo bien...\n¡Son 30 millones de Zenys!"
     },
     "g3dQDA": {
-        "ko-KR": "[예언자 K]\n선택에 후회는 절대\n없을 것 이네~!",
         "en-US": "[Prophet K]\nYou will absolutely never regret\nthis choice~!",
-        "pt-BR": "[Profeta K]\nVocê definitivamente não\nse arrependerá da escolha~!",
+        "pt-BR": "[Profeta K]\nVocê definitivamente não se arrependerá da escolha!",
         "es-ES": "[Profeta K]\n¡Definitivamente no te arrepentirás\nde tu elección~!"
     },
     "hHdQDA": {
-        "ko-KR": "제니가 부족..",
         "en-US": "Not enough Zeny..",
         "pt-BR": "Estou sem Zenys...",
         "es-ES": "No tengo suficiente Zeny..."
     },
     "hXdQDA": {
-        "ko-KR": "알겠어요, 20만제니에 주세요.",
         "en-US": "Okay, I'll take it for 200,000 Zeny.",
-        "pt-BR": "Entendi, eu levo por 200.000 Zenys.",
+        "pt-BR": "Entendi, eu levarei por 200.000 Zenys.",
         "es-ES": "Está bien, démelo por 200,000 Zenys."
     },
     "hndQDA": {
-        "ko-KR": "[예언자 K]\n흐흠....\n12지신의 기운이 담긴!\n3000만 제니의 가치를 지닌\n신의 영물인데...\n그럴 수는 없네!\n빌려서 라도 오게나~!",
         "en-US": "[Prophet K]\nAhem....\nIt's a divine artifact containing the energy of the 12 Zodiac Deities!\nWorth 30,000,000 Zeny...\nI can't do that!\nCome back even if you have to borrow the money~!",
-        "pt-BR": "[Profeta K]\nHmhm....\nÉ um objeto divino sagrado,\ncom a energia dos 12 Signos Divinos!\nQue vale 30 milhões de Zenys...\nIsso não pode ser!\nVenha mesmo que tenha que pedir emprestado~!",
+        "pt-BR": "[Profeta K]\nHmhm...\nÉ um objeto divino sagrado, com a energia dos 12 Signos Divinos!\nQue vale 30 milhões de Zenys...\nIsso não pode ser! Venha mesmo que tenha que pedir Zeny emprestado!",
         "es-ES": "[Profeta K]\nEjem, ejem....\n¡Es una reliquia divina imbuida con\nla energía de los 12 Dioses Zodiacales!\n¡Con un valor de 30 millones de Zenys!...\n¡Eso no puede ser!\n¡Ven incluso si tienes que pedir prestado~!"
     },
     "h3dQDA": {
-        "ko-KR": "[예언자 K]\n특별히 아주 좋은 옵션을\n넣을 수 있도록 노력했지만..\n아쉽게도 그렇게\n만들지는 못했어.\n어쨋든 마음에 들었으면\n좋겠군.",
         "en-US": "[Prophet K]\nI tried specially to put in very good options...\nBut unfortunately,\nI couldn't make it that way.\nI hope you like it anyway.",
-        "pt-BR": "[Profeta K]\nTentei especialmente colocar\nopções muito boas nele...\nInfelizmente, não consegui\nfazê-lo tão bem.\nDe qualquer forma, espero\nque goste.",
+        "pt-BR": "[Profeta K]\nTentei especialmente colocar opções muito boas nele...\nInfelizmente, não consegui fazê-lo tão bem.\nDe qualquer forma, espero que goste.",
         "es-ES": "[Profeta K]\nIntenté especialmente esforzarme\npara agregarle muy buenas opciones...\nPero lamentablemente,\nno pude hacerlo tan bien.\nDe todos modos, espero que te guste."
     },
     "iHdQDA": {
-        "ko-KR": "[예언자 K]\n하지만,\n아무래도 나의 예지몽은\n아직 끝나지 않은 것 같아.\n분명히 그 이후 12지신의\n기운을 받은 영웅들에 대한\n예지몽이 이어질 것 같네.",
         "en-US": "[Prophet K]\nHowever,\nI feel like my prophetic dream\nis not over yet.\nIt seems the prophetic dreams about the heroes\nimbued with the energy of the other Zodiac Deities\nwill surely continue.",
-        "pt-BR": "[Profeta K]\nNo entanto,\nacho que meu sonho profético\nainda não terminou.\nParece que os sonhos proféticos\nsobre os heróis que possuem a energia\ndos 12 Signos Divinos vão continuar.",
+        "pt-BR": "[Profeta K]\nNo entanto,\nacho que meus sonhos proféticos ainda não terminaram.\nParece que os sonhos proféticos sobre os heróis que possuem a energia dos 12 Signos Divinos vão continuar.",
         "es-ES": "[Profeta K]\nSin embargo,\nparece que mi sueño profético\naún no ha terminado.\nSeguramente continuarán los sueños proféticos\nsobre los héroes que poseen\nla energía de los 12 Dioses Zodiacales."
     },
     "iXdQDA": {
-        "ko-KR": "[예언자 K]\n얼마 후 다시 나를 찾아와주게\n분명히 도와줄 일이 있을거야.",
         "en-US": "[Prophet K]\nPlease come find me again soon.\nThere will surely be something you can help with.",
         "pt-BR": "[Profeta K]\nVolte a me visitar daqui a pouco.\nCertamente terei algo com que você pode ajudar.",
         "es-ES": "[Profeta K]\nBúscame de nuevo en unos días.\nSeguramente tendré algo en lo que ayudarme."
     },
     "indQDA": {
-        "ko-KR": "[예언자 K]\n제니가 부족하군!\n12지신의 기운이 담긴!\n3000만 제니의 가치를 지닌\n신의 영물인데...\n그럴 수는 없네!\n빌려서 라도 오게나~!",
         "en-US": "[Prophet K]\nYou don't have enough Zeny!\nIt's a divine artifact containing the energy of the 12 Zodiac Deities!\nWorth 30,000,000 Zeny...\nI can't do that!\nCome back even if you have to borrow the money~!",
-        "pt-BR": "[Profeta K]\nEstá sem Zenys!\nÉ um objeto divino sagrado,\ncom a energia dos 12 Signos Divinos!\nQue vale 30 milhões de Zenys...\nIsso não pode ser!\nVenha mesmo que tenha que pedir emprestado~!",
+        "pt-BR": "[Profeta K]\nEstá sem Zenys!\nÉ um objeto divino sagrado,\ncom a energia dos 12 Signos Divinos!\nQue vale 30 milhões de Zenys...\nIsso não pode ser! Venha mesmo que tenha que pedir emprestado!",
         "es-ES": "[Profeta K]\n¡Te falta Zeny!\n¡Es una reliquia divina imbuida con\nla energía de los 12 Dioses Zodiacales!\n¡Con un valor de 30 millones de Zenys!...\n¡Eso no puede ser!\n¡Ven incluso si tienes que pedir prestado~!"
     },
     "i3dQDA": {
-        "ko-KR": "[예언자 K]\n가방에 소지품이 가득하게\n차 있군.\n소지품을 줄이고 다시\n다시 나를 찾아오게",
         "en-US": "[Prophet K]\nYour bag is completely full of items.\nReduce your possessions and come\nfind me again.",
-        "pt-BR": "[Profeta K]\nSua mochila está cheia de itens.\nReduza seus itens e\nvenha me ver novamente.",
+        "pt-BR": "[Profeta K]\nSua mochila está cheia de itens.\nReduza seus itens e venha me ver novamente.",
         "es-ES": "[Profeta K]\nTu mochila está llena de objetos.\nReduce tus posesiones y\nvuelve a buscarme."
     },
     "jHdQDA": {
-        "ko-KR": "[예언자 K]\n아무래도 나의 예지몽은\n아직 끝나지 않은 것 같아.\n분명히 그 이후 12지신의\n기운을 받은 영웅들에 대한\n예지몽이 이어질 것 같아.",
         "en-US": "[Prophet K]\nI feel like my prophetic dream\nis not over yet.\nIt seems the prophetic dreams about the heroes\nimbued with the energy of the other Zodiac Deities\nwill surely continue.",
-        "pt-BR": "[Profeta K]\nAcho que meu sonho profético\nainda não terminou.\nParece que os sonhos proféticos\nsobre os heróis que possuem a energia\ndos 12 Signos Divinos vão continuar.",
+        "pt-BR": "[Profeta K]\nAcho que meu sonho profético ainda não terminou.\nParece que os sonhos proféticos sobre os heróis que possuem a energia dos 12 Signos Divinos vão continuar.",
         "es-ES": "[Profeta K]\nParece que mi sueño profético\naún no ha terminado.\nSeguramente continuarán los sueños proféticos\nsobre los héroes que poseen\nla energía de los 12 Dioses Zodiacales."
     },
     "jXdQDA": {
-        "ko-KR": "페이트 준",
         "en-US": "Fate Jun",
         "pt-BR": "Fate Jun",
         "es-ES": "Fate Jun"
     },
     "jndQDA": {
-        "ko-KR": "[페이트 준]\n이제 완전히 겨울인가봐\n눈 내릴 것 같은 날씨야..",
         "en-US": "[Fate Jun]\nIt feels completely like winter now.\nThe weather looks like it might snow..",
-        "pt-BR": "[Fate Jun]\nAcho que o inverno chegou de vez\nParece que vai nevar..",
+        "pt-BR": "[Fate Jun]\nAcho que o inverno chegou de vez.\nParece que vai nevar..",
         "es-ES": "[Fate Jun]\nParece que ya es pleno invierno\nParece que va a nevar.."
     },
     "j3dQDA": {
-        "ko-KR": "-예언자 K가 말한 사람이 맞는 것 같은데 ^4D4DFF예언자 K의 밀서^000000가 없다.-",
         "en-US": "- It seems like the person Prophet K mentioned, but you don't have ^4D4DFFProphet K's Secret Letter^000000. -",
         "pt-BR": "- Parece ser a pessoa de quem o Profeta K falou, mas você não tem a ^4D4DFFCarta Secreta do Profeta K^000000. -",
         "es-ES": "-Parece ser la persona de la que habló el Profeta K, pero no tengo la ^4D4DFFcarta secreta del Profeta K^000000.-"
     },
     "kHdQDA": {
-        "ko-KR": "[페이트 준]\n날씨도 추워지고..\n외롭고...\n쓸쓸 하네....",
         "en-US": "[Fate Jun]\nThe weather is getting colder..\nI feel lonely...\nand desolate....",
-        "pt-BR": "[Fate Jun]\nO tempo está ficando mais frio..\nEstou solitário...\nQue solidão...",
+        "pt-BR": "[Fate Jun]\nO tempo está ficando mais frio...\nEstou solitário... Que solidão...",
         "es-ES": "[Fate Jun]\nEl clima se está enfriando..\nMe siento solo...\nY solitario...."
     },
     "kXdQDA": {
-        "ko-KR": "- 뭐라고 말을 걸어야 할까? -",
         "en-US": "- What should I say to him? -",
         "pt-BR": "- O que devo dizer para ele? -",
         "es-ES": "- ¿Qué debería decirle? -"
     },
     "kndQDA": {
-        "ko-KR": "인상이 참 좋으세요.",
         "en-US": "You have a very good impression.",
         "pt-BR": "Você tem uma boa aparência.",
         "es-ES": "Tiene una impresión muy agradable."
     },
     "k3dQDA": {
-        "ko-KR": "기운이 참 좋으세요",
         "en-US": "You have very good energy.",
         "pt-BR": "Você tem uma energia boa.",
         "es-ES": "Tiene muy buena energía."
     },
     "lHdQDA": {
-        "ko-KR": "얼굴에서 빛이 나시네요",
         "en-US": "Your face seems to glow.",
         "pt-BR": "Seu rosto está brilhando.",
         "es-ES": "Su rostro irradia luz."
     },
     "lXdQDA": {
-        "ko-KR": "조상님이 공덕을 많이 쌓았나봐요",
         "en-US": "Your ancestors must have accumulated a lot of virtue.",
         "pt-BR": "Seus ancestrais devem ter acumulado muitos méritos.",
         "es-ES": "Parece que sus ancestros acumularon muchas buenas acciones."
     },
     "lndQDA": {
-        "ko-KR": "[페이트 준]\n제가 좀 그래보이죠.\n...",
         "en-US": "[Fate Jun]\nI guess I look a bit like that.\n...",
         "pt-BR": "[Fate Jun]\nEu pareço um pouco assim, não é?\n...",
         "es-ES": "[Fate Jun]\nSupongo que sí, ¿verdad?\n..."
     },
     "l3dQDA": {
-        "ko-KR": "[페이트 준]\n용건이나 말씀하시죠\n무슨일로.. 저를?",
         "en-US": "[Fate Jun]\nPlease state your business.\nWhat brings you.. to me?",
         "pt-BR": "[Fate Jun]\nDiga o motivo da sua visita.\nO que... traz você até mim?",
         "es-ES": "[Fate Jun]\nMejor dígame el motivo\n¿A qué debo su visita...?"
     },
     "mHdQDA": {
-        "ko-KR": "예언자 K의 밀서를 건넨다",
         "en-US": "Hand over Prophet K's Secret Letter.",
-        "pt-BR": "Entrega a Carta Secreta do Profeta K.",
+        "pt-BR": "Entregar a Carta Secreta do Profeta K.",
         "es-ES": "Entregar la carta secreta del Profeta K."
     },
     "mXdQDA": {
-        "ko-KR": "- 에언자 K의 밀서를 -\n- 건네고 자초지종을 -\n- 이야기 했다. -",
         "en-US": "- You hand over - \n- Prophet K's Secret Letter and - \n- explain the whole story. -",
-        "pt-BR": "- Entrega a Carta Secreta do Profeta K -\n- e explica toda a situação -\n- para ele. -",
+        "pt-BR": "- Entrega a Carta Secreta do Profeta K e explica toda a situação para ele. -",
         "es-ES": "- Le entregó la carta secreta del Profeta K -\n- y le contó toda la historia con detalles. -"
     },
     "mndQDA": {
-        "ko-KR": "[페이트 준]\n솔직히 당신의 말을\n쉽게 믿을 수는 없어요.\n꼭 사기꾼이 하는\n말 처럼 들려요",
         "en-US": "[Fate Jun]\nFrankly, I can't easily\nbelieve what you're saying.\nIt sounds just like\nwhat a scammer would say.",
-        "pt-BR": "[Fate Jun]\nSinceramente, não posso\nacreditar facilmente na sua palavra.\nSoa como algo que um golpista\ndiria.",
+        "pt-BR": "[Fate Jun]\nSinceramente, não posso acreditar facilmente na sua palavra.\nSoa como algo que um golpista diria.",
         "es-ES": "[Fate Jun]\nSinceramente, no puedo\ncreer sus palabras fácilmente.\nSuenan como las de\nun estafador."
     },
     "m3dQDA": {
-        "ko-KR": "[페이트 준]\n당신의 말을 믿고\n이 밀서를 읽게 하고 싶다면\n당신에 대한 신뢰가 필요해요.",
         "en-US": "[Fate Jun]\nIf you want me to believe you\nand read this secret letter,\nI need to trust you.",
-        "pt-BR": "[Fate Jun]\nSe quer que eu acredite na sua palavra\ne leia esta carta secreta,\npreciso confiar em você.",
+        "pt-BR": "[Fate Jun]\nSe quer que eu acredite na sua palavra e leia esta carta secreta, preciso confiar em você.",
         "es-ES": "[Fate Jun]\nSi quiere que crea en sus palabras\ny lea esta carta secreta,\nnecesito confiar en usted."
     },
     "nHdQDA": {
-        "ko-KR": "제가 어떻게 하면..될까요?",
         "en-US": "What should I do..?",
-        "pt-BR": "O que devo fazer..?",
+        "pt-BR": "O que devo fazer?",
         "es-ES": "¿Qué debo hacer...?"
     },
     "nXdQDA": {
-        "ko-KR": "[페이트 준]\n음... 제가 지금\n꼭 필요한게 있거든요,\n그 걸 가져다 주시면\n그쪽에서 그만큼 의지가\n있는 걸로 판단 할게요",
         "en-US": "[Fate Jun]\nHmm... There's something\nI really need right now.\nIf you bring that to me,\nI'll take it as a sign of your sincerity.",
-        "pt-BR": "[Fate Jun]\nHm... Há algo que eu\nrealmente preciso agora.\nSe você trouxer isso para mim,\nvou considerar que há\ndeterminação da sua parte.",
+        "pt-BR": "[Fate Jun]\nHm... Há algo que eu realmente preciso agora.\nSe você trouxer isso para mim, vou considerar que há determinação da sua parte.",
         "es-ES": "[Fate Jun]\nMmm... En este momento\nhay algo que necesito mucho.\nSi me lo trae,\nlo tomaré como una muestra\nde su determinación."
     },
     "nndQDA": {
-        "ko-KR": "[페이트 준]\n제가 이번에 특제 약을\n개발중이거든요.\n도토리 20개,\n고목나무의 진 20개를\n구해다 주세요",
         "en-US": "[Fate Jun]\nI'm currently developing\na special medicine.\nPlease get me\n20 Acorns,\nand 20 Ancient Tree Sap.",
-        "pt-BR": "[Fate Jun]\nEstou desenvolvendo um\nmedicamento especial no momento.\nPreciso que você me traga\n20 Avelãs,\n20 Resinas.",
-        "es-ES": "[Fate Jun]\nActualmente estoy desarrollando\nuna medicina especial.\nConsígame 20 Bellotas,\ny 20 Savias de Árbol Viejo."
+        "pt-BR": "[Fate Jun]\nEstou desenvolvendo um medicamento especial no momento.\nPreciso que você me traga 20 Avelãs e 20 Resinas.",
+        "es-ES": "[Fate Jun]\nActualmente estoy desarrollando\nuna medicina especial.\nConsígame 20 Bellotas,\ny 20 Resinas."
     },
     "n3dQDA": {
-        "ko-KR": "[페이트 준]\n게펜 근처에 있는\n게펜 필드에 가면 코코를,\n프론테라 근처에 있는\n프론테라 필드에 가면\n엘더 윌로우를 볼 수\n있을거에요.",
         "en-US": "[Fate Jun]\nIf you go to the Geffen Field near Geffen,\nyou'll find Cocos,\nand if you go to the Prontera Field near Prontera,\nyou'll find\nElder Willows.",
-        "pt-BR": "[Fate Jun]\nSe for para o Campo de Geffen,\nperto de Geffen, você encontrará Kokos,\ne se for para o Campo de Prontera,\nperto de Prontera, você\nencontrará Salgueiros Anciões\npor lá.",
-        "es-ES": "[Fate Jun]\nPuede encontrar Coconuts\nen el Campo de Geffen, cerca de Geffen,\ny Elder Willows\nen el Campo de Prontera, cerca de Prontera."
+        "pt-BR": "[Fate Jun]\nSe for para o Campo de Geffen, perto de Geffen, você encontrará Kokos e se for para o Campo de Prontera, perto de Prontera, você encontrará Salgueiros Anciões por lá.",
+        "es-ES": "[Fate Jun]\nPuede encontrar Coco\nen el Campo de Geffen, cerca de Geffen,\ny Sauce Anciano\nen el Campo de Prontera, cerca de Prontera."
     },
     "oHdQDA": {
-        "ko-KR": "[페이트 준]\n코코 에게서\n도토리를\n엘더 윌로우 에게서\n고목나무의 진을\n구해다 주세요.",
         "en-US": "[Fate Jun]\nPlease get the Acorns\nfrom the Cocos,\nand the Ancient Tree Sap\nfrom the Elder Willows.",
-        "pt-BR": "[Fate Jun]\nObtenha dos Kokos\nas Avelãs\ne dos Salgueiros Anciões\nas Resinas.\nTraga-as para mim.",
-        "es-ES": "[Fate Jun]\nPor favor, consígame\nBellotas de los Coconuts\ny Savia de Árbol Viejo\nde los Elder Willows."
+        "pt-BR": "[Fate Jun]\nObtenha dos Kokos as Avelãs e dos Salgueiros Anciões as Resinas.\nTraga-as para mim.",
+        "es-ES": "[Fate Jun]\nPor favor, consígame\nBellotas de los Cocos\ny Resina de los Sauces Ancianos."
     },
     "oXdQDA": {
-        "ko-KR": "[페이트 준]\n그 정도 성의를 보여주시면\n충분히 당신의 이야기와\n이 밀서에 관한 내용에\n신뢰가 갈 것 같아요.\n그래 주실거죠?\n기다리고 있을게요~!",
         "en-US": "[Fate Jun]\nIf you show that much sincerity,\nI should be able to trust\nyour story and the contents\nof this secret letter.\nYou'll do it, right?\nI'll be waiting~!",
-        "pt-BR": "[Fate Jun]\nSe você mostrar essa boa vontade,\nacho que poderei confiar\nsuficientemente na sua história\ne no conteúdo desta carta secreta.\nVocê fará isso, certo?\nEstarei esperando~!",
+        "pt-BR": "[Fate Jun]\nSe você mostrar essa boa vontade, acho que poderei confiar suficientemente na sua história e no conteúdo desta carta secreta.\nVocê fará isso, certo?\nEstarei esperando!",
         "es-ES": "[Fate Jun]\nSi muestra esa sinceridad,\ncreo que podré confiar\nsuficientemente en su historia\ny el contenido de esta carta secreta.\n¿Lo hará, verdad?\n¡Estaré esperando~!"
     },
     "ondQDA": {
-        "ko-KR": "[페이트 준]\n음..? 나한테\n할 말이 있지 않았나?..",
         "en-US": "[Fate Jun]\nHmm..? Didn't you have\nsomething to say to me?..",
-        "pt-BR": "[Fate Jun]\nHm..? Você não tinha\nalgo para me dizer?..",
+        "pt-BR": "[Fate Jun]\nHm? Você não tinha algo para me dizer?",
         "es-ES": "[Fate Jun]\n¿Mm..? ¿No tenías\nalgo que decirme?.."
     },
     "o3dQDA": {
-        "ko-KR": "[페이트 준]\n왠지 나한테 할 이야기가..\n있어 보이는데..",
         "en-US": "[Fate Jun]\nFor some reason, it seems like...\nyou have something to tell me..",
-        "pt-BR": "[Fate Jun]\nParece que você tem algo...\npara me dizer..",
+        "pt-BR": "[Fate Jun]\nParece que você tem algo para me dizer...",
         "es-ES": "[Fate Jun]\nSiento como si tuvieras\nalgo que contarme..."
     },
     "pHdQDA": {
-        "ko-KR": "부탁한 걸 가져왔어요",
         "en-US": "I've brought what you asked for.",
         "pt-BR": "Trouxe o que você pediu.",
         "es-ES": "He traído lo que me pidió."
     },
     "pXdQDA": {
-        "ko-KR": "[페이트 준]\n음? 구해오시다니..\n신뢰를 드릴 수 밖에 없군요.\n이 정도 노력이라면\n12지신님도 감동하실거에요.\n물론 제 신뢰도\n무한히 쌓였습니다~!",
         "en-US": "[Fate Jun]\nHuh? You actually went and got them...\nI have no choice but to trust you.\nWith this much effort,\neven the 12 Zodiac Deities would be moved.\nOf course, my trust in you\nhas built up infinitely~!",
-        "pt-BR": "[Fate Jun]\nHm? Você realmente trouxe..\nNão tenho escolha a não ser confiar em você.\nCom esse esforço,\naté os 12 Signos Divinos ficariam comovidos.\nE, claro, minha confiança\nem você cresceu infinitamente~!",
+        "pt-BR": "[Fate Jun]\nHm? Você realmente trouxe...\nNão tenho escolha a não ser confiar em você.\nCom esse esforço, até os 12 Signos Divinos ficariam comovidos.\nE, claro, minha confiança em você cresceu infinitamente!",
         "es-ES": "[Fate Jun]\n¿Oh? ¿Los consiguió?..\nNo me queda más que confiar en usted.\nCon este nivel de esfuerzo,\nhasta los 12 Dioses Zodiacales se conmoverían.\n¡Por supuesto, mi confianza\nen usted también ha aumentado al máximo~!"
     },
     "pndQDA": {
-        "ko-KR": "[페이트 준]\n구해 오신건\n잘 받도록 하겠습니다.\n그리고 당신이 이야기한\n내용과 이 밀서를 신중하게\n읽어보겠습니다.",
         "en-US": "[Fate Jun]\nI'll accept\nwhat you've brought.\nAnd I will carefully read\nthe story you told me\nand this secret letter.",
-        "pt-BR": "[Fate Jun]\nVou aceitar o que\nvocê trouxe.\nE vou ler com cuidado\na sua história\ne esta carta secreta.",
+        "pt-BR": "[Fate Jun]\nVou aceitar o que você trouxe.\nE vou ler com cuidado a sua história e esta carta secreta.",
         "es-ES": "[Fate Jun]\nAceptaré lo que\nha conseguido.\nY leeré cuidadosamente\nlo que me ha contado\ny esta carta secreta."
     },
     "p3dQDA": {
-        "ko-KR": "[페이트 준]\n그럼 이 밀서를 보내준\n예언자 K라는 분에게도\n잘 이야기해주시길.",
         "en-US": "[Fate Jun]\nWell, please tell the one who sent this letter,\nProphet K, accordingly.",
-        "pt-BR": "[Fate Jun]\nPor favor, diga também\nàquele Profeta K que enviou esta carta\nque tudo está resolvido.",
+        "pt-BR": "[Fate Jun]\nPor favor, diga também àquele Profeta K que enviou esta carta que tudo está resolvido.",
         "es-ES": "[Fate Jun]\nEntonces, por favor,\ninformele también al Profeta K,\nquien le envió esta carta."
     },
     "qHdQDA": {
-        "ko-KR": "[페이트 준]\n음...? 아직 부족해 보이는데요?\n도토리 20개,\n고목나무의 진 20개를\n구해다 주세요",
         "en-US": "[Fate Jun]\nHmm...? It still seems insufficient.\nPlease get me\n20 Acorns,\nand 20 Ancient Tree Sap.",
-        "pt-BR": "[Fate Jun]\nHm...? Ainda parece insuficiente.\nPreciso que você me traga\n20 Avelãs,\n20 Resinas.",
-        "es-ES": "[Fate Jun]\n¿Mm...? Aún parece no ser suficiente.\nNecesito que me consiga\n20 Bellotas,\ny 20 Savias de Árbol Viejo."
+        "pt-BR": "[Fate Jun]\nHm...? Ainda parece insuficiente.\nPreciso que você me traga 20 Avelãs e 20 Resinas.",
+        "es-ES": "[Fate Jun]\n¿Mm...? Aún parece no ser suficiente.\nNecesito que me consiga\n20 Bellotas,\ny 20 Resinas."
     },
     "qXdQDA": {
-        "ko-KR": "[페이트 준]\n그 정도 성의를 보여주시면\n충분히 당신의 이야기와\n이 밀서에 관한 내용에\n신뢰가 갈 것 같아요.\n그래 주실거죠?",
         "en-US": "[Fate Jun]\nIf you show that much sincerity,\nI should be able to trust\nyour story and the contents\nof this secret letter.\nYou'll do it, right?",
-        "pt-BR": "[Fate Jun]\nSe você mostrar essa boa vontade,\nacho que poderei confiar\nsuficientemente na sua história\ne no conteúdo desta carta secreta.\nVocê fará isso, certo?",
+        "pt-BR": "[Fate Jun]\nSe você mostrar essa boa vontade, acho que poderei confiar suficientemente na sua história e no conteúdo desta carta secreta.\nVocê fará isso, certo?",
         "es-ES": "[Fate Jun]\nSi muestra esa sinceridad,\ncreo que podré confiar\nsuficientemente en su historia\ny el contenido de esta carta secreta.\n¿Lo hará, verdad?"
     },
     "qndQDA": {
-        "ko-KR": "[페이트 준]\n바람도 불고\n쌀쌀 하네....",
         "en-US": "[Fate Jun]\nThe wind is blowing\nand it's chilly....",
-        "pt-BR": "[Fate Jun]\nO vento está soprando\ne está frio....",
+        "pt-BR": "[Fate Jun]\nO vento está soprando e está frio...",
         "es-ES": "[Fate Jun]\nEl viento sopla\ny hace frío...."
     }
 }

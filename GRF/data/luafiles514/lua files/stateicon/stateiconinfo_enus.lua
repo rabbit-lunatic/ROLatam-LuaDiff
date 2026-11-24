@@ -8167,6 +8167,131 @@ StateIconList_string = {
 			}
 		}
 	},
+	[EFST_IDs.EFST_VR_SPEED] = {
+		descript = {
+			{
+				"Increases movement speed"
+			},
+			{"%s"},
+			{
+				"Increases movement speed"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_ASPD] = {
+		descript = {
+			{
+				"Increases attack speed"
+			},
+			{"%s"},
+			{
+				"Increases attack speed"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MHP] = {
+		descript = {
+			{
+				"Increases MHP"
+			},
+			{"%s"},
+			{
+				"Increases MHP"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MSP] = {
+		descript = {
+			{
+				"Increases MSP"
+			},
+			{"%s"},
+			{
+				"Increases MSP"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_HIT] = {
+		descript = {
+			{
+				"Increases HIT"
+			},
+			{"%s"},
+			{
+				"Increases HIT"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_DEF] = {
+		descript = {
+			{
+				"Increases DEF"
+			},
+			{"%s"},
+			{
+				"Increases DEF"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MDEF] = {
+		descript = {
+			{
+				"Increases MDEF"
+			},
+			{"%s"},
+			{
+				"Increases MDEF"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK001] = {
+		descript = {
+			{
+				"Protagonist Buff"
+			},
+			{"%s"},
+			{"INT + 5"},
+			{"FLEE + 30"},
+			{
+				"Grants an increased movement speed buff"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK002] = {
+		descript = {
+			{
+				"Protagonist Buff"
+			},
+			{"%s"},
+			{"MHP + 10%"},
+			{"MSP + 5%"},
+			{
+				"Increases Yellow Herb recovery by 500%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK003] = {
+		descript = {
+			{
+				"Protagonist Buff"
+			},
+			{"%s"},
+			{
+				"Increases ranged physical damage by 10%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK004] = {
+		descript = {
+			{
+				"Protagonist Buff"
+			},
+			{"%s"},
+			{
+				"Casting cannot be interrupted."
+			}
+		}
+	},
 	[EFST_IDs.EFST_C_BUFF_1] = {
 		descript = {
 			{

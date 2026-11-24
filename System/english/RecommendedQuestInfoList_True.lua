@@ -128,6 +128,25 @@ And your story awaits.]],
 			"^ff0000 This page introduces an update and is not a quest. Please note that it will not be removed even after you complete the quest.^000000"
 		}
 	},
+	[74] = {
+		Title = "Fantasy Book",
+		IconName = "ico_vr.bmp",
+		Summary = "See you at Prontera East Library.",
+		BgName = "reco_74.bmp",
+		QuestInfo1 = {
+			"A brand-new kind of storybook has arrived, letting you enter a virtual world and experience the story alongside the characters within!",
+			"And right on time, ^3169ceProntera East Library has undergone a major expansion!^000000",
+			"Visit <NAVI>[Prontera East Library]<INFO>prt_elib,18,46,0,101,0</INFO></NAVI> right now!"
+		},
+		QuestInfo2 = {
+			"Shocking!",
+			"And then...",
+			"^3275f0A Huge Twist!!!!^000000"
+		},
+		QuestInfo3 = {
+			"^ff0000 This page is an update notice, not a quest. Please note that it will not be removed even after completing the quest.^000000"
+		}
+	},
 	[75] = {
 		Title = "Episode 19: Land of the Snow Flowers",
 		IconName = "ico_ep.bmp",

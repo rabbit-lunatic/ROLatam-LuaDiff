@@ -8991,6 +8991,139 @@ StateIconList_string = {
 			}
 		}
 	},
+	[EFST_IDs.EFST_VR_SPEED] = {
+		descript = {
+			{
+				"[VR] Rapidez"
+			},
+			{"%s"},
+			{
+				"Acelera o movimento"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_ASPD] = {
+		descript = {
+			{"[VR] Ágil"},
+			{"%s"},
+			{
+				"Aumenta a Vel.Atq"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MHP] = {
+		descript = {
+			{
+				"[VR] Robusto"
+			},
+			{"%s"},
+			{
+				"Aumenta o HP máx."
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MSP] = {
+		descript = {
+			{"[VR] Gênio"},
+			{"%s"},
+			{
+				"Aumenta o SP máx."
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_HIT] = {
+		descript = {
+			{"[VR] Hábil"},
+			{"%s"},
+			{
+				"Aumenta Precisão"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_DEF] = {
+		descript = {
+			{
+				"[VR] Tanque"
+			},
+			{"%s"},
+			{
+				"Aumenta a DEF"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MDEF] = {
+		descript = {
+			{
+				"[VR] Escudo"
+			},
+			{"%s"},
+			{
+				"Aumenta a DEFM"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK001] = {
+		descript = {
+			{
+				"[VR] Protagonista"
+			},
+			{"%s"},
+			{
+				"INT +5. Esquiva +30."
+			},
+			{
+				"Acelera o movimento"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK002] = {
+		descript = {
+			{
+				"[VR] Protagonista"
+			},
+			{"%s"},
+			{
+				"HP máx. +10%"
+			},
+			{
+				"SP máx. +5%"
+			},
+			{
+				"Regen. de HP da"
+			},
+			{
+				"Erva Amarela +500%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK003] = {
+		descript = {
+			{
+				"[VR] Protagonista"
+			},
+			{"%s"},
+			{
+				"Dano físico"
+			},
+			{
+				"à distância +10%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK004] = {
+		descript = {
+			{
+				"[VR] Protagonista"
+			},
+			{"%s"},
+			{
+				"A conjuração não"
+			},
+			{
+				"pode ser interrompida"
+			}
+		}
+	},
 	[EFST_IDs.EFST_C_BUFF_1] = {
 		descript = {
 			{

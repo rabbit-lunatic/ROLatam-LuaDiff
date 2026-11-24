@@ -2732,7 +2732,7 @@
     "wogB": {
         "en-US": "Leaf Cat",
         "pt-BR": "Gato de Folha",
-        "es-ES": "Gato hoja"
+        "es-ES": "Gato Hoja"
     },
     "w4gB": {
         "en-US": "Kraben",
@@ -3232,7 +3232,7 @@
     "JokB": {
         "en-US": "Margaretha Sorin",
         "pt-BR": "Margaretha Sorin",
-        "es-ES": "Margarita Sorin"
+        "es-ES": "Margaretha Sorin"
     },
     "J4kB": {
         "en-US": "Cecil Damon",
@@ -3262,7 +3262,7 @@
     "LIkB": {
         "en-US": "High Priest Margaretha",
         "pt-BR": "Sacerdotisa Margaretha",
-        "es-ES": "Suma sacerdotisa Margarita"
+        "es-ES": "Suma sacerdotisa Margaretha"
     },
     "LYkB": {
         "en-US": "Sniper Cecil",
@@ -3292,7 +3292,7 @@
     "MokB": {
         "en-US": "High Priest Margaretha",
         "pt-BR": "Sumo Margaretha",
-        "es-ES": "Suma sacerdotisa Margarita"
+        "es-ES": "Suma sacerdotisa Margaretha"
     },
     "M4kB": {
         "en-US": "Sniper Cecil",
@@ -4047,7 +4047,7 @@
     "yYkB": {
         "en-US": "Margaretha",
         "pt-BR": "Margaretha",
-        "es-ES": "Margarita"
+        "es-ES": "Margaretha"
     },
     "yokB": {
         "en-US": "Cecil",
@@ -4077,7 +4077,7 @@
     "z4kB": {
         "en-US": "Margaretha",
         "pt-BR": "Margaretha",
-        "es-ES": "Margarita"
+        "es-ES": "Margaretha"
     },
     "0IkB": {
         "en-US": "Cecil",
@@ -6422,7 +6422,7 @@
     "pIsB": {
         "en-US": "Priest Margaretha",
         "pt-BR": "Sacerdotisa",
-        "es-ES": "Sacerdotisa Margarita"
+        "es-ES": "Sacerdotisa Margaretha"
     },
     "pYsB": {
         "en-US": "Crusader Ygnizem",
@@ -6487,7 +6487,7 @@
     "sYsB": {
         "en-US": "Priest Margaretha",
         "pt-BR": "Sacerdotisa Margaretha",
-        "es-ES": "Sacerdotisa Margarita"
+        "es-ES": "Sacerdotisa Margaretha"
     },
     "sosB": {
         "en-US": "Crusader Ygnizem",
@@ -9712,7 +9712,7 @@
     "No4B": {
         "en-US": "Archbishop Margaretha",
         "pt-BR": "Arcebispa Margaretha",
-        "es-ES": "Arzobispo Margarita"
+        "es-ES": "Arzobispo Margaretha"
     },
     "N44B": {
         "en-US": "Ranger Cecil",
@@ -9762,7 +9762,7 @@
     "QI4B": {
         "en-US": "Margaretha Sorin",
         "pt-BR": "Margaretha Sorin",
-        "es-ES": "Margarita Sorin"
+        "es-ES": "Margaretha Sorin"
     },
     "QY4B": {
         "en-US": "Kathryne Cheiron",
@@ -9792,7 +9792,7 @@
     "Ro4B": {
         "en-US": "Archbishop Margaretha",
         "pt-BR": "Cobaia Margaretha",
-        "es-ES": "Arzobispo Margarita"
+        "es-ES": "Arzobispo Margaretha"
     },
     "R44B": {
         "en-US": "Warlock Kathryne",
@@ -11645,14 +11645,14 @@
         "es-ES": "Salvaje Hambriento"
     },
     "uY8B": {
-        "en-US": "Aldebaran Siroma",
+        "en-US": "Santa Siroma",
         "pt-BR": "Siroma Natalino",
-        "es-ES": "Siroma de Aldebaran"
+        "es-ES": "Siroma Navideño"
     },
     "uo8B": {
-        "en-US": "Aldebaran Mystcase",
+        "en-US": "Gift Box",
         "pt-BR": "Caixa de Presente",
-        "es-ES": "Caja de niebla de Aldebaran"
+        "es-ES": "Caja de Regalo"
     },
     "u48B": {
         "en-US": "Red Mushroom",
@@ -13205,14 +13205,14 @@
         "es-ES": "Vigilante del Tiempo"
     },
     "8ZAB": {
-        "en-US": "Snow Boy",
+        "en-US": "Santa Siroma",
         "pt-BR": "Siroma Natalino",
-        "es-ES": "Siroma de Aldebaran"
+        "es-ES": "Siroma Navideño"
     },
     "8pAB": {
         "en-US": "Gift Box",
         "pt-BR": "Caixa de Presente",
-        "es-ES": "Caja de niebla de Aldebaran"
+        "es-ES": "Caja de Regalo"
     },
     "85AB": {
         "en-US": "Purple Ore",
@@ -15290,5 +15290,95 @@
         "en-US": "Angelgolt",
         "pt-BR": "Angelgolt Azul",
         "es-ES": "Angelgolt"
+    },
+    "k5IB": {
+        "en-US": "Table of Contents Fairy",
+        "pt-BR": "Fada do Índice",
+        "es-ES": "Hada del índice"
+    },
+    "lJIB": {
+        "en-US": "Suspicious Person",
+        "pt-BR": "Pessoa Suspeita",
+        "es-ES": "Persona sospechosa"
+    },
+    "lZIB": {
+        "en-US": "Lady",
+        "pt-BR": "Lady",
+        "es-ES": "Lady"
+    },
+    "lpIB": {
+        "en-US": "Royal Guard Knight",
+        "pt-BR": "Cavaleiro da Guarda Real",
+        "es-ES": "Caballero de la Guardia Real"
+    },
+    "l5IB": {
+        "en-US": "Eliumina",
+        "pt-BR": "Elyumina",
+        "es-ES": "Elyumina"
+    },
+    "mJIB": {
+        "en-US": "Rune Knight",
+        "pt-BR": "Cavaleiro Rúnico",
+        "es-ES": "Caballero Rúnico"
+    },
+    "mZIB": {
+        "en-US": "Royal Guard",
+        "pt-BR": "Guardião Real",
+        "es-ES": "Guardia Real"
+    },
+    "mpIB": {
+        "en-US": "Archbishop",
+        "pt-BR": "Arcebispo",
+        "es-ES": "Arzobispo"
+    },
+    "m5IB": {
+        "en-US": "Ranger",
+        "pt-BR": "Sentinela",
+        "es-ES": "Errante"
+    },
+    "nJIB": {
+        "en-US": "Guillotine Cross",
+        "pt-BR": "Sicário",
+        "es-ES": "Cortador de Cruces"
+    },
+    "nZIB": {
+        "en-US": "Shadow Chaser",
+        "pt-BR": "Renegado",
+        "es-ES": "Perseguidor de sombras"
+    },
+    "npIB": {
+        "en-US": "Warlock",
+        "pt-BR": "Arcano",
+        "es-ES": "Brujo"
+    },
+    "n5IB": {
+        "en-US": "Levi",
+        "pt-BR": "Levi",
+        "es-ES": "Levi"
+    },
+    "oJIB": {
+        "en-US": "Levi's Doppelganger",
+        "pt-BR": "Cópia de Levi",
+        "es-ES": "Doble de Levi"
+    },
+    "oZIB": {
+        "en-US": "Agnes",
+        "pt-BR": "Agnes",
+        "es-ES": "Agnes"
+    },
+    "opIB": {
+        "en-US": "Celine Kimi",
+        "pt-BR": "Celine Kimi",
+        "es-ES": "Celine Kimi"
+    },
+    "o5IB": {
+        "en-US": "Malicious Baby Ghost",
+        "pt-BR": "Poltergeist Sangrento",
+        "es-ES": "Bebé Fantasma Malicioso"
+    },
+    "pJIB": {
+        "en-US": "Dancing Marionette",
+        "pt-BR": "Marionete Demoníaca",
+        "es-ES": "Marioneta Bailarina"
     }
 }

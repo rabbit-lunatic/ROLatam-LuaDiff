@@ -9,19 +9,19 @@ tb_cashshop_banner = {
 	},
 	[3] = {
 		"02_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/pt/news/event/103?type=ACTIVE"
+		"https://ro.gnjoyamericas.com/pt/news/event/105?type=ACTIVE"
 	},
 	[4] = {
 		"03_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/pt/news/notice/443"
+		"https://ro.gnjoyamericas.com/pt/news/event/104?type=ACTIVE"
 	},
 	[5] = {
 		"04_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/pt/news/event/100?type=ACTIVE"
+		"https://ro.gnjoyamericas.com/pt/news/event/103?type=ACTIVE"
 	},
 	[6] = {
 		"05_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/pt/news/event/99?type=ACTIVE"
+		"https://ro.gnjoyamericas.com/pt/news/notice/443"
 	},
 	[7] = {
 		"06_Cashshop_Banner.bmp",

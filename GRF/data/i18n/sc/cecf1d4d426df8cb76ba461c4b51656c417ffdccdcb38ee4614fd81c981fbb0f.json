@@ -1,0 +1,92 @@
+{
+    "oDg3Dg": {
+        "en-US": "Reset Service",
+        "pt-BR": "Serviço de Reset",
+        "es-ES": "Servicio de Reinicio"
+    },
+    "oTg3Dg": {
+        "en-US": "<Mega Booster>",
+        "pt-BR": "<Booster Mega>",
+        "es-ES": "<Booster Mega>"
+    },
+    "ojg3Dg": {
+        "en-US": "[Reset Service]\nHello, adventurer.\nDo you need a stat reset?\nAs long as you have a Reset Ticket, you can use this service anytime.",
+        "pt-BR": "[Serviço de Reset]\nOlá, aventureiro.\nPrecisa de um reset de atributos?\nDesde que tenha um Cupom de Reset, você pode usar este serviço a qualquer momento.",
+        "es-ES": "[Servicio de Reinicio]\nHola, aventurero.\n¿Necesitas un reinicio de atributos?\nSiempre que tengas un Cupón de Reinicio, puedes usar este servicio en cualquier momento."
+    },
+    "ozg3Dg": {
+        "en-US": "[Reset Service]\nFor a stable reset process, you must have ^4D4DFFcarried weight of 1500 or less, and no mount, Falcon, or Cart^000000.\nAre you ready?",
+        "pt-BR": "[Serviço de Reset]\nPara um processo de reset estável, você deve ter ^4D4DFFpeso carregado de 1500 ou menos, e sem montaria, Falcão ou Carrinho^000000.\nEstá pronto?",
+        "es-ES": "[Servicio de Reinicio]\nPara un proceso de reinicio estable, debes tener ^4D4DFFpeso cargado de 1500 o menos, y sin montura, Halcón o Carrito^000000.\n¿Estás listo?"
+    },
+    "pDg3Dg": {
+        "en-US": "Status Reset",
+        "pt-BR": "Reset de Status",
+        "es-ES": "Reinicio de Status"
+    },
+    "pTg3Dg": {
+        "en-US": "Skill Reset",
+        "pt-BR": "Reset de Habilidades",
+        "es-ES": "Reinicio de Habilidades"
+    },
+    "pjg3Dg": {
+        "en-US": "I'll go organize first.",
+        "pt-BR": "Vou organizar primeiro.",
+        "es-ES": "Voy a organizarme primero."
+    },
+    "pzg3Dg": {
+        "en-US": "[Reset Service]\nYour carried weight exceeds 1500.\nFor a stable reset process, please leave some items in storage and come back.",
+        "pt-BR": "[Serviço de Reset]\nSeu peso carregado excede 1500.\nPara um processo de reset estável, por favor deixe alguns itens no armazém e volte.",
+        "es-ES": "[Servicio de Reinicio]\nTu peso cargado excede 1500.\nPara un proceso de reinicio estable, por favor deja algunos ítems en el almacén y vuelve."
+    },
+    "qDg3Dg": {
+        "en-US": "[Reset Service]\nYou cannot proceed with the reset while mounted.\nCould you please dismount and speak to me again?",
+        "pt-BR": "[Serviço de Reset]\nVocê não pode prosseguir com o reset enquanto estiver montado.\nPoderia desmontar e falar comigo novamente?",
+        "es-ES": "[Servicio de Reinicio]\nNo puedes continuar con el reinicio mientras estás montado.\n¿Podrías desmontarte y hablar conmigo nuevamente?"
+    },
+    "qTg3Dg": {
+        "en-US": "[Reset Service]\nYou cannot proceed with the reset while mounted, or while a Mado Gear, Cart, or Falcon is summoned or in use.\nPlease clear all of them and come back.",
+        "pt-BR": "[Serviço de Reset]\nVocê não pode prosseguir com o reset enquanto estiver montado, ou enquanto um Mado Gear, Carrinho ou Falcão estiver invocado ou em uso.\nPor favor, limpe todos eles e volte.",
+        "es-ES": "[Servicio de Reinicio]\nNo puedes continuar con el reinicio mientras estás montado, o mientras un Mado Gear, Carrito o Halcón está invocado o en uso.\nPor favor, despeja todos ellos y vuelve."
+    },
+    "qjg3Dg": {
+        "en-US": "[Reset Service]\nYou need a Stat Reset Ticket.\nThe ticket is included in the Booster Package.",
+        "pt-BR": "[Serviço de Reset]\nVocê precisa de um Cupom de Reset de Status.\nO cupom está incluído no Pacote Booster.",
+        "es-ES": "[Servicio de Reinicio]\nNecesitas un Cupón de Reinicio de Status.\nEl cupón está incluido en el Paquete Booster."
+    },
+    "qzg3Dg": {
+        "en-US": "[Reset Service]\nThen I will reset your stats, adventurer.\nYap!",
+        "pt-BR": "[Serviço de Reset]\nEntão vou resetar seus atributos, aventureiro.\nYap!",
+        "es-ES": "[Servicio de Reinicio]\nEntonces voy a reiniciar tus atributos, aventurero.\n¡Yap!"
+    },
+    "rDg3Dg": {
+        "en-US": "[Reset Service]\nThe reset was successful~",
+        "pt-BR": "[Serviço de Reset]\nO reset foi bem-sucedido~",
+        "es-ES": "[Servicio de Reinicio]\n¡El reinicio fue exitoso~"
+    },
+    "rTg3Dg": {
+        "en-US": "[Reset Service]\nYou need a Skill Reset Ticket.\nThe ticket is included in the Booster Package.",
+        "pt-BR": "[Serviço de Reset]\nVocê precisa de um Cupom de Reset de Habilidades.\nO cupom está incluído no Pacote Booster.",
+        "es-ES": "[Servicio de Reinicio]\nNecesitas un Cupón de Reinicio de Habilidades.\nEl cupón está incluido en el Paquete Booster."
+    },
+    "rjg3Dg": {
+        "en-US": "[Reset Service]\nThen I will reset your skills, adventurer.\nYap!",
+        "pt-BR": "[Serviço de Reset]\nEntão vou resetar suas habilidades, aventureiro.\nYap!",
+        "es-ES": "[Servicio de Reinicio]\nEntonces voy a reiniciar tus habilidades, aventurero.\n¡Yap!"
+    },
+    "rzg3Dg": {
+        "en-US": "[Reset Service]\nThe skill reset was successful~",
+        "pt-BR": "[Serviço de Reset]\nO reset de habilidades foi bem-sucedido~",
+        "es-ES": "[Servicio de Reinicio]\n¡El reinicio de habilidades fue exitoso~"
+    },
+    "sDg3Dg": {
+        "en-US": "[Reset Service]\nPlease organize your carried weight, mount, summons, Cart, etc., and then use the service.",
+        "pt-BR": "[Serviço de Reset]\nPor favor, organize seu peso carregado, montaria, invocações, Carrinho, etc., e então use o serviço.",
+        "es-ES": "[Servicio de Reinicio]\nPor favor, organiza tu peso cargado, montura, invocaciones, Carrito, etc., y luego usa el servicio."
+    },
+    "sTg3Dg": {
+        "en-US": "[Reset Service]\nHello, adventurer.\nI provide reset services to adventurers using the Mega Booster.\nUnfortunately, you are not a Mega Booster user.",
+        "pt-BR": "[Serviço de Reset]\nOlá, aventureiro.\nOfereço serviços de reset para aventureiros que usam o Booster Mega.\nInfelizmente, você não é um usuário do Booster Mega.",
+        "es-ES": "[Servicio de Reinicio]\nHola, aventurero.\nOfrezco servicios de reinicio a aventureros que usan el Booster Mega.\nLamentablemente, no eres un usuario del Booster Mega."
+    }
+}

@@ -8286,6 +8286,102 @@ StateIconList_data = {
 				[2] = COLOR_TIME
 			}
 		}
+	},
+	[EFST_IDs.EFST_VR_BOOK001] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK002] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK003] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK004] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_SPEED] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_ASPD] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MHP] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MSP] = {
+		haveTimeLimit = 1,
+		posTimeLimitStr = 2,
+		descript = {
+			[1] = {
+				[2] = COLOR_TITLE_BUFF
+			},
+			[2] = {
+				[2] = COLOR_TIME
+			}
+		}
 	}
 }
 local function MergeTables(dest, src)

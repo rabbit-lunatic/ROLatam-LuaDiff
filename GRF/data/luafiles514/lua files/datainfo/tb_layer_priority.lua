@@ -4,6 +4,7 @@ TB_Layer_Priority = {
 	Default_Bottom = 300,
 	Default_Robe = 400,
 	Items_List = {
+		[ACCESSORY_IDs.ACCESSORY_C_Emperor_Penguin] = {Default = 404, isIgnoreRiding = true},
 		[ACCESSORY_IDs.ACCESSORY_C_Aurelie_Hair] = {
 			Default = 143,
 			Direction = {}

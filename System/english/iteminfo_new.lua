@@ -834,12 +834,21 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Sterilized food that contains the necessary nutrients for pets.",
 			"Also tasty for humans.",
+			"-------------------------",
+			"^0000FFRestores about 50 to 90 HP.^000000",
+			"-------------------------",
+			"Feeds: ^777777Some Pets^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pet Food",
 		identifiedResourceName = "괴물의먹이",
 		identifiedDescriptionName = {
-			"Sterilized food that contains the necessary nutrients for pets. Also tasty for humans.",
+			"Sterilized food that contains the necessary nutrients for pets.",
+			"Also tasty for humans.",
+			"-------------------------",
+			"^0000FFRestores about 50 to 90 HP.^000000",
+			"-------------------------",
+			"Feeds: ^777777Some Pets^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -53240,7 +53249,7 @@ tbl = {
 		costume = false
 	},
 	[4361] = {
-		unidentifiedDisplayName = "Master Blacksmith Card Howard",
+		unidentifiedDisplayName = "Mastersmith Card",
 		unidentifiedResourceName = "이름없는카드",
 		unidentifiedDescriptionName = {
 			"When performing physical attacks:",
@@ -53250,7 +53259,7 @@ tbl = {
 			"Equip on: ^777777Weapon^000000",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Master Blacksmith Card Howard",
+		identifiedDisplayName = "Mastersmith Card",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
 			"When performing physical attacks:",
@@ -53400,24 +53409,18 @@ tbl = {
 		EffectID = 1186
 	},
 	[4367] = {
-		unidentifiedDisplayName = "Cecil Sniper Card",
+		unidentifiedDisplayName = "Sniper Card",
 		unidentifiedResourceName = "이름없는카드",
 		unidentifiedDescriptionName = {
-			"5% chance of",
-			"absorb 20%",
-			"of physical damage",
-			"caused to the enemy",
-			"by the user as HP,",
-			"but also reduces",
-			"HP recovery by 100%.",
-			"Item type: ^777777Card^000000",
+			"^0000FFHP natural recovery -100%.^000000",
+			"^0000FF5% chance to convert 20% of physical damage dealt into HP.^000000",
+			"Item Type: ^777777Card^000000",
 			"Equip on: ^777777Weapon^000000",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Cecil Sniper Card",
+		identifiedDisplayName = "Sniper Card",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
-			"Cecil Sniper Card.",
 			"^0000FFHP natural recovery -100%.^000000",
 			"^0000FF5% chance to convert 20% of physical damage dealt into HP.^000000",
 			"Item Type: ^777777Card^000000",
@@ -78526,15 +78529,17 @@ tbl = {
 		unidentifiedDisplayName = "Flavored Alcohol",
 		unidentifiedResourceName = "향주",
 		unidentifiedDescriptionName = {
-			"A traditional drink that seems to be flavored with flowers. Mao Guai loves to drink it!",
-			"Classes: ^777777Pet Food^000000",
+			"A traditional drink that seems to be flavored with flowers.",
+			"-------------------------",
+			"Feeds: ^777777Mao Guai^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Flavored Alcohol",
 		identifiedResourceName = "향주",
 		identifiedDescriptionName = {
-			"A traditional drink that seems to be flavored with flowers. Mao Guai loves to drink it!",
-			"Classes: ^777777Pet Food^000000",
+			"A traditional drink that seems to be flavored with flowers.",
+			"-------------------------",
+			"Feeds: ^777777Mao Guai^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78545,15 +78550,17 @@ tbl = {
 		unidentifiedDisplayName = "Fish With Blue Back",
 		unidentifiedResourceName = "등푸른생선",
 		unidentifiedDescriptionName = {
-			"A fish with blue scales. If eaten, it's good for your health. The Leaf Cat loves to eat it!",
-			"Classes: ^777777Pet Food^000000",
+			"A fish with blue scales. If eaten, it's good for your health.",
+			"-------------------------",
+			"Feeds: ^777777Leaf Cat^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Fish With Blue Back",
 		identifiedResourceName = "등푸른생선",
 		identifiedDescriptionName = {
-			"A fish with blue scales. If eaten, it's good for your health. The Leaf Cat loves to eat it!",
-			"Classes: ^777777Pet Food^000000",
+			"A fish with blue scales. If eaten, it's good for your health.",
+			"-------------------------",
+			"Feeds: ^777777Leaf Cat^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78564,15 +78571,17 @@ tbl = {
 		unidentifiedDisplayName = "Pumpkin Pie",
 		unidentifiedResourceName = "호박파이",
 		unidentifiedDescriptionName = {
-			"A deliciously hideous pie. Its main ingredient is pumpkin. The Loli Ruri love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A deliciously hideous pie. Its main ingredient is pumpkin.",
+			"-------------------------",
+			"Feeds: ^777777Loli Ruri^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pumpkin Pie",
 		identifiedResourceName = "호박파이",
 		identifiedDescriptionName = {
-			"A deliciously hideous pie. Its main ingredient is pumpkin. The Loli Ruri love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A deliciously hideous pie. Its main ingredient is pumpkin.",
+			"-------------------------",
+			"Feeds: ^777777Loli Ruri^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78583,15 +78592,17 @@ tbl = {
 		unidentifiedDisplayName = "Snow Crystal",
 		unidentifiedResourceName = "눈의결정",
 		unidentifiedDescriptionName = {
-			"A crystal-clear, beautiful snowflake.",
+			"A crystalline snowflake.",
 			"-------------------------",
+			"Feeds: ^777777Marionette^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Small Snow Flower",
 		identifiedResourceName = "눈의결정",
 		identifiedDescriptionName = {
-			"A crystalline snowflake. Puppets love to eat it!",
+			"A crystalline snowflake.",
 			"-------------------------",
+			"Feeds: ^777777Marionette and Eira^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78609,6 +78620,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"The shinobi's favorite food. Essential for those who care for this dark warrior from Amatsu as if he were a pet.",
 			"-------------------------",
+			"Feeds: ^777777Shinobi^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78621,13 +78633,15 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"A strange black smoke.",
 			"-------------------------",
+			"Feeds: ^777777Whisper^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Damp Darkness",
 		identifiedResourceName = "음습한어둠",
 		identifiedDescriptionName = {
-			"A strange black smoke. Whisperers love to eat it!",
+			"A strange black smoke.",
 			"-------------------------",
+			"Feeds: ^777777Whisper^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78696,15 +78710,17 @@ tbl = {
 		unidentifiedDisplayName = "Big Scell",
 		unidentifiedResourceName = "쥬빌레",
 		unidentifiedDescriptionName = {
-			"A giant crystal, obtained from some deep caves. The Goblin Leaders love it!",
+			"A giant crystal, obtained from some deep caves.",
 			"-------------------------",
+			"Feeds: ^777777Goblin Leader and Dieter^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Big Scell",
 		identifiedResourceName = "쥬빌레",
 		identifiedDescriptionName = {
-			"A giant crystal, obtained from some deep caves. Goblin leaders love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A giant crystal, obtained from some deep caves.",
+			"-------------------------",
+			"Feeds: ^777777Goblin Leader and Dieter^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78715,15 +78731,17 @@ tbl = {
 		unidentifiedDisplayName = "Morning Dew",
 		unidentifiedResourceName = "이그드라실이슬",
 		unidentifiedDescriptionName = {
-			"A pure, clear dewdrop. Perverse Nymphs love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A pure, clear dewdrop.",
+			"-------------------------",
+			"Feeds: ^777777Evil Nymph^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Morning Dew",
 		identifiedResourceName = "이그드라실이슬",
 		identifiedDescriptionName = {
-			"A pure, clear dewdrop. Perverse Nymphs love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A pure, clear dewdrop.",
+			"-------------------------",
+			"Feeds: ^777777Evil Nymph^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78734,15 +78752,17 @@ tbl = {
 		unidentifiedDisplayName = "Well-Ripened Berry",
 		unidentifiedResourceName = "딸기",
 		unidentifiedDescriptionName = {
-			"An overripe strawberry. It smells sweet and sour at the same time. Miyabi Ningyo like it a lot!",
-			"Classes: ^777777Pet Food^000000",
+			"An overripe strawberry. It smells sweet and sour at the same time.",
+			"-------------------------",
+			"Feeds: ^777777Miyabi Doll^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Well-Ripened Berry",
 		identifiedResourceName = "딸기",
 		identifiedDescriptionName = {
-			"An overripe strawberry. It smells sweet and sour at the same time. Miyabi Ningyo like it a lot!",
-			"Classes: ^777777Pet Food^000000",
+			"An overripe strawberry. It smells sweet and sour at the same time.",
+			"-------------------------",
+			"Feeds: ^777777Miyabi Doll^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78753,15 +78773,17 @@ tbl = {
 		unidentifiedDisplayName = "Sunset on the Rock",
 		unidentifiedResourceName = "덱요리09",
 		unidentifiedDescriptionName = {
-			"A colorful, ice-cold cocktail! Dullahans love to drink it!",
+			"A colorful, ice-cold cocktail!",
 			"-------------------------",
+			"Feeds: ^777777Dullahan^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Sunset on the Rock",
 		identifiedResourceName = "덱요리09",
 		identifiedDescriptionName = {
-			"A colorful, ice-cold cocktail! Dullahans love to drink it!",
-			"Classes: ^777777Pet Food^000000",
+			"A colorful, ice-cold cocktail!",
+			"-------------------------",
+			"Feeds: ^777777Dullahan^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78772,15 +78794,17 @@ tbl = {
 		unidentifiedDisplayName = "Apple Pudding",
 		unidentifiedResourceName = "구약푸딩",
 		unidentifiedDescriptionName = {
-			"A delicious green apple jelly. Jellyfish love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A delicious green apple jelly.",
+			"-------------------------",
+			"Feeds: ^777777Medusa^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Apple Pudding",
 		identifiedResourceName = "구약푸딩",
 		identifiedDescriptionName = {
-			"A delicious green apple jelly. Jellyfish love it!",
-			"Classes: ^777777Pet Food^000000",
+			"A delicious green apple jelly.",
+			"-------------------------",
+			"Feeds: ^777777Medusa^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78796,7 +78820,9 @@ tbl = {
 		identifiedDisplayName = "Plant Nutrient",
 		identifiedResourceName = "담백한소스",
 		identifiedDescriptionName = {
-			"Multi-vitamin for plants. Complete food for your pet Stone Thrower.",
+			"Multi-vitamin for plants.",
+			"-------------------------",
+			"Feeds: ^777777Stone Shooter^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78809,13 +78835,15 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"A beautiful, vivid flower.",
 			"-------------------------",
+			"Feeds: ^777777Incubus^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Yellow Vital Flower",
 		identifiedResourceName = "자스민",
 		identifiedDescriptionName = {
-			"A beautiful, vivid flower. Incubi love to eat it!",
+			"A beautiful, vivid flower.",
 			"-------------------------",
+			"Feeds: ^777777Incubus^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78833,7 +78861,9 @@ tbl = {
 		identifiedDisplayName = "Mystic Stone",
 		identifiedResourceName = "사이파",
 		identifiedDescriptionName = {
-			"^ff0000Stone with a weak mysterious power. It is the Golens' favorite food.^000000",
+			"Stone with a weak mysterious power.",
+			"-------------------------",
+			"Feeds: ^777777Golem^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78845,13 +78875,16 @@ tbl = {
 		unidentifiedResourceName = "덱요리05",
 		unidentifiedDescriptionName = {
 			"A small fresh plant. It looks appetizing.",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Nightmare Terror^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Fresh Salad",
 		identifiedResourceName = "덱요리05",
 		identifiedDescriptionName = {
-			"^ff0000A plant with a mild aroma. It looks appetizing. It is the favorite food of Dark Nightmares^000000",
+			"A small fresh plant. It looks appetizing.",
+			"-------------------------",
+			"Feeds: ^777777Nightmare Terror^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78863,16 +78896,16 @@ tbl = {
 		unidentifiedResourceName = "환상의꽃",
 		unidentifiedDescriptionName = {
 			"A beautiful flower that whets the Succubus' appetite.",
-			"Bichinho: ^777777Succubus^000000",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Succubus^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Blue Vital Flower",
 		identifiedResourceName = "환상의꽃",
 		identifiedDescriptionName = {
 			"A beautiful flower that whets the Succubus' appetite.",
-			"Bichinho: ^777777Succubus^000000",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Succubus^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78884,16 +78917,16 @@ tbl = {
 		unidentifiedResourceName = "레드젬스톤",
 		unidentifiedDescriptionName = {
 			"A precious gem on fire.",
-			"Pet: ^777777Imp^000000",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Imp^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Flame Gemstone",
 		identifiedResourceName = "레드젬스톤",
 		identifiedDescriptionName = {
 			"A precious gem on fire.",
-			"Pet: ^777777Imp^000000",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Imp^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -78905,15 +78938,15 @@ tbl = {
 		unidentifiedResourceName = "만두",
 		unidentifiedDescriptionName = {
 			"A tasty dumpling, served hot.",
-			"Pet: ^777777Green Maiden^000000",
-			"Type: ^777777Pet Food^000000",
+			"-------------------------",
+			"Feeds: ^777777Eleanor and Green Maiden^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Bun",
 		identifiedResourceName = "만두",
 		identifiedDescriptionName = {
 			"A tasty dumpling, served hot.",
-			"Type: ^777777Food^000000",
+			"-------------------------",
 			"Feeds: ^777777Eleanor and Green Maiden^000000",
 			"Weight: ^7777771^000000"
 		},
@@ -79288,14 +79321,23 @@ tbl = {
 		costume = false
 	},
 	[6138] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Marionette Pet Ticket",
 		unidentifiedResourceName = "쿠폰",
-		unidentifiedDescriptionName = {},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"A ticket that can be exchanged for a Marionette Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		identifiedDisplayName = "Marionette Pet Ticket",
 		identifiedResourceName = "쿠폰",
-		identifiedDescriptionName = {},
+		identifiedDescriptionName = {
+			"A ticket that can be exchanged for a Marionette Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
 		slotCount = 0,
-		ClassNum = 0
+		ClassNum = 0,
+		costume = false
 	},
 	[6139] = {
 		unidentifiedDisplayName = "Leaf Cat Pet Ticket",
@@ -103131,7 +103173,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"A delicious piece of Cheesecake!",
 			"--------------------------",
-			"Feeds: ^777777Chung E^000000",
+			"Feeds: ^777777Green Maiden^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Cheesecake",
@@ -103139,7 +103181,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"A delicious piece of Cheesecake!",
 			"--------------------------",
-			"Feeds: ^777777Chung E^000000",
+			"Feeds: ^777777Green Maiden^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -103494,7 +103536,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Easy-to-carry bottle with a refreshing drink inside.",
 			"-------------------------",
-			"Alimenta: ^777777Andarilho^000000",
+			"Feeds: ^777777Wanderer^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Spirit Liquor",
@@ -103502,7 +103544,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"Easy-to-carry bottle with a refreshing drink inside.",
 			"-------------------------",
-			"Alimenta: ^777777Andarilho^000000",
+			"Feeds: ^777777Wanderer^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -108870,6 +108912,62 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[9178] = {
+		unidentifiedDisplayName = "Dancing Marionette Egg",
+		unidentifiedResourceName = "염속성알",
+		unidentifiedDescriptionName = {
+			"An egg containing a Dancing Marionette pet. Can be hatched using a [Pet Incubator].",
+			"",
+			"When intimacy is Awkward or Shy: Variable Cast Time -1%.",
+			"When intimacy is Neutral: Variable Cast Time -2%.",
+			"When intimacy is Cordial: Variable Cast Time -3%, resistance to Neutral property attacks +1%.",
+			"When intimacy is Loyal: Variable Cast Time -3%, resistance to Neutral property attacks +2%.",
+			"",
+			"Type: ^777777Monster Egg^000000"
+		},
+		identifiedDisplayName = "Dancing Marionette Egg",
+		identifiedResourceName = "염속성알",
+		identifiedDescriptionName = {
+			"An egg containing a Dancing Marionette pet. Can be hatched using a [Pet Incubator].",
+			"",
+			"When intimacy is Awkward or Shy: Variable Cast Time -1%.",
+			"When intimacy is Neutral: Variable Cast Time -2%.",
+			"When intimacy is Cordial: Variable Cast Time -3%, resistance to Neutral property attacks +1%.",
+			"When intimacy is Loyal: Variable Cast Time -3%, resistance to Neutral property attacks +2%.",
+			"",
+			"Type: ^777777Monster Egg^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[9180] = {
+		unidentifiedDisplayName = "Malicious Baby Ghost Egg",
+		unidentifiedResourceName = "염속성알",
+		unidentifiedDescriptionName = {
+			"An egg containing a Malicious Baby Ghost pet. Can be hatched using a [Pet Incubator].",
+			"When intimacy is Awkward or Shy: CRI +3.",
+			"When intimacy is Neutral: CRI +5, melee physical damage +1%.",
+			"When intimacy is Cordial: CRI +7, melee physical damage +2%.",
+			"When intimacy is Loyal: CRI +9, melee physical damage +3%.",
+			"",
+			"Type: ^777777Monster Egg^000000"
+		},
+		identifiedDisplayName = "Malicious Baby Ghost Egg",
+		identifiedResourceName = "염속성알",
+		identifiedDescriptionName = {
+			"An egg containing a Malicious Baby Ghost pet. Can be hatched using a [Pet Incubator].",
+			"When intimacy is Awkward or Shy: CRI +3.",
+			"When intimacy is Neutral: CRI +5, melee physical damage +1%.",
+			"When intimacy is Cordial: CRI +7, melee physical damage +2%.",
+			"When intimacy is Loyal: CRI +9, melee physical damage +3%.",
+			"",
+			"Type: ^777777Monster Egg^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[9187] = {
 		unidentifiedDisplayName = "Skeggiold Egg",
 		unidentifiedResourceName = "성속성알",
@@ -109031,6 +109129,41 @@ tbl = {
 			"--------------------------",
 			"Type: ^777777Monster Egg^000000",
 			"Food: ^777777Luxurious Pet Food^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[9195] = {
+		unidentifiedDisplayName = "Celine Kimi Egg",
+		unidentifiedResourceName = "Xm_Celine_Kimi_Egg",
+		unidentifiedDescriptionName = {
+			"An egg containing a pet Celine Kimi. Must be hatched by using a Pet Incubator."
+		},
+		identifiedDisplayName = "Celine Kimi Egg",
+		identifiedResourceName = "Xm_Celine_Kimi_Egg",
+		identifiedDescriptionName = {
+			"An egg containing a pet Celine Kimi. Must be hatched by using a Pet Incubator.",
+			"--------------------------",
+			"At Awkward or Shy Intimacy:",
+			"^0000FFPhysical and magical damage against opponents of all properties +2%.^000000",
+			"--------------------------",
+			"At Neutral Intimacy:",
+			"^0000FFVariable cast time -1%.^000000",
+			"^0000FFPhysical and magical damage against opponents of all properties +3%.^000000",
+			"--------------------------",
+			"At Cordial Intimacy:",
+			"^0000FFAfter-skill delay -1%.^000000",
+			"^0000FFVariable cast time -2%.^000000",
+			"^0000FFPhysical and magical damage against opponents of all properties +4%.^000000",
+			"--------------------------",
+			"At Loyal Intimacy:",
+			"^0000FFAfter-skill delay -2%.^000000",
+			"^0000FFVariable cast time -3%.^000000",
+			"^0000FFPhysical and magical damage against opponents of all properties +5%.^000000",
+			"--------------------------",
+			"Type: ^777777Pet Egg^000000",
+			"Food: ^777777Luxury food^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -109456,7 +109589,7 @@ tbl = {
 			"[^CD3278Contains^000000]",
 			"20x [Event] Mysterious Water",
 			"20x [Event] Medium Life Potion",
-			"20x [Event] Minor Life Potion",
+			"20x [Event] Small Life Potion",
 			"--------------------------",
 			"Weight:^7777770^000000"
 		},
@@ -109468,7 +109601,7 @@ tbl = {
 			"[^CD3278Contains^000000]",
 			"20x [Event] Mysterious Water",
 			"20x [Event] Medium Life Potion",
-			"20x [Event] Minor Life Potion",
+			"20x [Event] Small Life Potion",
 			"--------------------------",
 			"Weight:^7777770^000000"
 		},
@@ -112955,22 +113088,46 @@ tbl = {
 		ClassNum = 0
 	},
 	[11706] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Steak",
 		unidentifiedResourceName = "힘요리03",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"A juicy, tender steak.",
+			"-------------------------",
+			"^0000FFRestores 700 to 1000 HP.^000000",
+			"-------------------------",
+			"Weight: ^77777720^000000"
+		},
+		identifiedDisplayName = "Steak",
 		identifiedResourceName = "힘요리03",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"A juicy, tender steak.",
+			"-------------------------",
+			"^0000FFRestores 700 to 1000 HP.^000000",
+			"-------------------------",
+			"Weight: ^77777720^000000"
+		},
 		slotCount = 0,
 		ClassNum = 0
 	},
 	[11707] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Roast Beef",
 		unidentifiedResourceName = "럭요리05",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"A tasty dish of roasted beef.",
+			"-------------------------",
+			"^0000FFRestores 100 to 200 SP.^000000",
+			"-------------------------",
+			"Weight: ^77777720^000000"
+		},
+		identifiedDisplayName = "Roast Beef",
 		identifiedResourceName = "럭요리05",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"A tasty dish of roasted beef.",
+			"-------------------------",
+			"^0000FFRestores 100 to 200 SP.^000000",
+			"-------------------------",
+			"Weight: ^77777720^000000"
+		},
 		slotCount = 0,
 		ClassNum = 0
 	},
@@ -121395,7 +121552,7 @@ tbl = {
 		costume = false
 	},
 	[12516] = {
-		unidentifiedDisplayName = "[Event] Minor Life Potion",
+		unidentifiedDisplayName = "[Event] Small Life Potion",
 		unidentifiedResourceName = "굴라만",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -121407,7 +121564,7 @@ tbl = {
 			"Duration: ^77777710 minutes^000000",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "[Event] Minor Life Potion",
+		identifiedDisplayName = "[Event] Small Life Potion",
 		identifiedResourceName = "굴라만",
 		identifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -136339,7 +136496,7 @@ tbl = {
 		unidentifiedDisplayName = "Small Life Potion 50 Box",
 		unidentifiedResourceName = "응급처치상자",
 		unidentifiedDescriptionName = {
-			"Minor Life Potion [50]"
+			"Small Life Potion [50]"
 		},
 		identifiedDisplayName = "Small Life Potion 50 Box",
 		identifiedResourceName = "응급처치상자",
@@ -149592,6 +149749,29 @@ tbl = {
 		ClassNum = 2099,
 		costume = true
 	},
+	[15904] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "햇",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Love Guard",
+		identifiedResourceName = "박애의수호",
+		identifiedDescriptionName = {
+			"A fancy headdress which was worn during important cathedral events. It's a valuable symbol of apprenticeship to those who possess it.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Upper^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 716,
+		costume = true
+	},
 	[15905] = {
 		unidentifiedDisplayName = "Equipment Costume",
 		unidentifiedResourceName = "헬름",
@@ -152512,7 +152692,7 @@ tbl = {
 		ClassNum = 0
 	},
 	[16481] = {
-		unidentifiedDisplayName = "[Event] Small Life Water Box x10",
+		unidentifiedDisplayName = "[Event] Small Life Potion Box (10)",
 		unidentifiedResourceName = "벼락의상자",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -152523,7 +152703,7 @@ tbl = {
 			"Effect ends when the character becomes incapacitated.",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "[Event] Small Life Water Box x10",
+		identifiedDisplayName = "[Event] Small Life Potion Box (10)",
 		identifiedResourceName = "벼락의상자",
 		identifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -172064,12 +172244,12 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Item not identified. Can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Costume: Wondering Wolf Helm",
+		identifiedDisplayName = "Costume: Wandering Wolf Helm",
 		identifiedResourceName = "떠돌이늑대왕투구",
 		identifiedDescriptionName = {
-			"A hat worn by the nobles of the Tonistark family, who came from the north to escape the cold as winter was approaching.",
+			"A hat worn by the nobles of the Tonistark family, who came from the north to escape the cold as winter is coming.",
 			"Type: ^777777Costume^000000",
-			"Equip on: ^777777Upper and Mid^000000",
+			"Equip on: ^777777Upper and Middle^000000",
 			"Weight: ^7777770^000000",
 			"Level required: ^7777771^000000",
 			"Classes: ^777777All ^000000"
@@ -177317,21 +177497,23 @@ tbl = {
 		costume = true
 	},
 	[19990] = {
-		unidentifiedDisplayName = "Equipment Costume",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "햇",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Costume Eclipse Knit Hat",
+		identifiedDisplayName = "[Costume] Eclipse Knit Hat",
 		identifiedResourceName = "눈토끼니트모자",
 		identifiedDescriptionName = {
-			"Why simply stay warm in a wool hat when you can stay warm and look kawaii in this bunny-eared hat? Perfect for those Anime conventions in Alberta!",
-			"Type: ^777777Costume ^000000",
-			"DEF: ^7777770 ^000000",
-			"Equip on: ^777777Upper^000000",
-			"Weight: ^7777770 ^000000",
-			"Level Required: ^7777771 ^000000",
-			"Classes: ^777777All ^000000"
+			"A knitted hat inspired by Eclipse, which can be worn daily due to its simple design. It is really useful for cold weather.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Upper^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
 		ClassNum = 1157,
@@ -180480,23 +180662,25 @@ tbl = {
 		costume = true
 	},
 	[20240] = {
-		unidentifiedDisplayName = "Equipment Costume",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Costume Present of Snow",
+		identifiedDisplayName = "[Costume] Snowflakes",
 		identifiedResourceName = "눈의선물",
 		identifiedDescriptionName = {
-			"When you discovered that you had the power to make it snow around you, for some reason you felt the uncontrollable urge to run up the stairs singing \"Free I am, free I am...\"",
-			"-------------------------",
-			"^008080Displays graphic effect that can be turned off with /effect.^000000",
-			"-------------------------",
-			"Type: ^777777Costume ^000000",
-			"Equip on: ^777777Lower^000000",
+			"Shimmering snow crystals fall upon you, making you look as though you are dressed in diamond dust. For some reason, you feel like singing \"Let it go, let it go...\"",
+			"--------------------------",
+			"^008080Displays a graphic effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Lower^000000",
 			"Weight: ^7777770^000000",
-			"Level required: ^7777771 ^000000",
-			"Classes: ^777777All ^000000"
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -183716,6 +183900,31 @@ tbl = {
 		},
 		slotCount = 0,
 		ClassNum = 12,
+		costume = true
+	},
+	[20503] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Antonio's Bag",
+		identifiedResourceName = "안토니오가방",
+		identifiedDescriptionName = {
+			"Bag stolen from Antonio, the evil Santa Claus. He loves ruining Christmas in Lutie by giving coal to naughty children.",
+			"--------------------------",
+			"^008080Displays the costume on the character's back.^000000",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Garment^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 13,
 		costume = true
 	},
 	[20504] = {
@@ -194656,7 +194865,7 @@ tbl = {
 		costume = false
 	},
 	[22817] = {
-		unidentifiedDisplayName = "Super Minor Life Potion",
+		unidentifiedDisplayName = "True Small Life Potion",
 		unidentifiedResourceName = "G_Small_Life_Potion",
 		unidentifiedDescriptionName = {
 			"A small bottle containing the essence of the Yggdrasil tree. It may be bitter, but it's good for your health.",
@@ -194671,7 +194880,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Super Minor Life Potion",
+		identifiedDisplayName = "True Small Life Potion",
 		identifiedResourceName = "G_Small_Life_Potion",
 		identifiedDescriptionName = {
 			"A small bottle containing the essence of the Yggdrasil tree. It may be bitter, but it's good for your health.",
@@ -202195,25 +202404,25 @@ tbl = {
 		costume = false
 	},
 	[23548] = {
-		unidentifiedDisplayName = "Frozen Candy",
+		unidentifiedDisplayName = "Snow Candy",
 		unidentifiedResourceName = "빙섬석",
 		unidentifiedDescriptionName = {
-			"^ff0000Will be deleted at the end of the event.^000000",
-			"A transparent sweet that contains ice crystals. It will freeze you completely.",
+			"^FF0000Will be deleted at the end of the event.^000000",
+			"A crystal-clear candy. There is an ice crystal inside the candy so it freezes your mouth when you bite into it.",
 			"--------------------------",
-			"^0000ffRestores 5% HP and SP.^000000",
-			"^0000ffChance to suffer Freeze for 3 seconds.^000000",
+			"^0000FFRestores 5% HP and SP.^000000",
+			"^0000FFChance to inflict Freeze for 3 seconds to the user.^000000",
 			"--------------------------",
 			"Weight: ^7777772^000000"
 		},
-		identifiedDisplayName = "Frozen Candy",
+		identifiedDisplayName = "Snow Candy",
 		identifiedResourceName = "빙섬석",
 		identifiedDescriptionName = {
-			"^ff0000Will be deleted at the end of the event.^000000",
-			"A transparent sweet that contains ice crystals. It will freeze you completely.",
+			"^FF0000Will be deleted at the end of the event.^000000",
+			"A crystal-clear candy. There is an ice crystal inside the candy so it freezes your mouth when you bite into it.",
 			"--------------------------",
-			"^0000ffRestores 5% HP and SP.^000000",
-			"^0000ffChance to suffer Freeze for 3 seconds.^000000",
+			"^0000FFRestores 5% HP and SP.^000000",
+			"^0000FFChance to inflict Freeze for 3 seconds to the user.^000000",
 			"--------------------------",
 			"Weight: ^7777772^000000"
 		},
@@ -202357,7 +202566,7 @@ tbl = {
 		costume = false
 	},
 	[23554] = {
-		unidentifiedDisplayName = "Snowflake Card Pack",
+		unidentifiedDisplayName = "Snow Festival Card Pack",
 		unidentifiedResourceName = "Snow_Festa_CardPack",
 		unidentifiedDescriptionName = {
 			"^ff0000Will be deleted at the end of the event.^000000",
@@ -202367,7 +202576,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777775^000000"
 		},
-		identifiedDisplayName = "Snowflake Card Pack",
+		identifiedDisplayName = "Snow Festival Card Pack",
 		identifiedResourceName = "Snow_Festa_CardPack",
 		identifiedDescriptionName = {
 			"^ff0000Will be deleted at the end of the event.^000000",
@@ -204304,12 +204513,12 @@ tbl = {
 		unidentifiedResourceName = "마아모울",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
-			"This cake contains everything anyone needs to stay well fed for a long time.",
+			"This pastry contains everything anyone needs to stay well fed for a long time.",
 			"-------------------------",
 			"^0000FFATK and MATK +30.^000000",
 			"^0000FFAll stats +10.^000000",
 			"-------------------------",
-			"^FF0000Does not stack with attribute bonus consumables.^000000",
+			"^FF0000Does not stack with other stats bonus consumables.^000000",
 			"-------------------------",
 			"Duration: ^77777730 minutes^000000",
 			"Weight: ^7777771^000000"
@@ -204323,7 +204532,7 @@ tbl = {
 			"^0000FFATK and MATK +30.^000000",
 			"^0000FFAll stats +10.^000000",
 			"-------------------------",
-			"^FF0000Does not stack with attribute bonus consumables.^000000",
+			"^FF0000Does not stack with other stats bonus consumables.^000000",
 			"-------------------------",
 			"Duration: ^77777730 minutes^000000",
 			"Weight: ^7777771^000000"
@@ -204776,7 +204985,7 @@ tbl = {
 			"A box to celebrate newly joined adventurer.",
 			"-------------------------",
 			"100x [Event] Yellow Slim Potion",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"10x [Event] Regenerate Potion",
 			"10x Mental Potion",
 			"5x [Event] Ultimate Cuisine",
@@ -204792,7 +205001,7 @@ tbl = {
 			"A box to celebrate newly joined adventurer.",
 			"-------------------------",
 			"100x [Event] Yellow Slim Potion",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"10x [Event] Regenerate Potion",
 			"10x Mental Potion",
 			"5x [Event] Ultimate Cuisine",
@@ -227004,7 +227213,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Unidentified item. To identify it, use a [Magnifier]."
 		},
-		identifiedDisplayName = "Shadow Cooldown Shield",
+		identifiedDisplayName = "Separate Reload Shadow Shield",
 		identifiedResourceName = "쉴드쉐도우3",
 		identifiedDescriptionName = {
 			"Gear born from the shadows.",
@@ -227849,6 +228058,133 @@ tbl = {
 			"Location: ^777777Shield^000000",
 			"Weight: ^7777770^000000 Required Level: ^777777200^000000",
 			"Classes: ^7777774th Classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24816] = {
+		unidentifiedDisplayName = "Shadow Equipment",
+		unidentifiedResourceName = "아머쉐도우",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Master Cardinal Armor",
+		identifiedResourceName = "BK_Armor_Shadow",
+		identifiedDescriptionName = {
+			"Equipment darker than usual.",
+			"--------------------------",
+			"^0000FFMax HP +10 per refine level.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Shield^000000",
+			"^0000FFAll talents +2.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Shield^000000",
+			"^FA4E09Master Cardinal Shoes^000000",
+			"^0000FFP.ATK and S.MATK +1.^000000",
+			"Set's total refine level is 27 or higher:",
+			"^0000FFIgnore 50% of DEF and MDEF of all monster races.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Shield^000000",
+			"^FA4E09Master Shadow Weapon^000000",
+			"^FA4E09Master Cardinal Shoes^000000",
+			"^FA4E09Master Cardinal Earring^000000",
+			"^FA4E09Master Cardinal Pendant^000000",
+			"^0000FFIgnore 20% of RES and MRES of all monster races.^000000",
+			"--------------------------",
+			"Type: ^777777Shadow Equipment^000000",
+			"Equipped on: ^777777Armor^000000",
+			"Weight: ^7777770^000000 Min. Level: ^777777200^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24817] = {
+		unidentifiedDisplayName = "Shadow Equipment",
+		unidentifiedResourceName = "슈즈쉐도우",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Master Cardinal Shoes",
+		identifiedResourceName = "BK_Shoes_Shadow",
+		identifiedDescriptionName = {
+			"Equipment darker than usual.",
+			"--------------------------",
+			"^0000FFMax HP +10 per refine level.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Shield^000000",
+			"^0000FFAll talents +2.^000000",
+			"--------------------------",
+			"Type: ^777777Shadow Equipment^000000",
+			"Equipped on: ^777777Shoes^000000",
+			"Weight: ^7777770^000000 Min. Level: ^777777200^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24818] = {
+		unidentifiedDisplayName = "Shadow Equipment",
+		unidentifiedResourceName = "이어링쉐도우",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Master Cardinal Earring",
+		identifiedResourceName = "BK_Earring_Shadow",
+		identifiedDescriptionName = {
+			"Equipment darker than usual.",
+			"--------------------------",
+			"^0000FFMax HP +10 per refine level.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Weapon^000000",
+			"^0000FFAll talents +2.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Weapon^000000",
+			"^FA4E09Master Cardinal Earring^000000",
+			"^FA4E09Master Cardinal Pendant^000000",
+			"^0000FFP.ATK and S.MATK +1.^000000",
+			"Set's total refine level is 27 or higher:",
+			"^0000FFIgnore 50% of DEF and MDEF of all monster races.^000000",
+			"--------------------------",
+			"Type: ^777777Shadow Equipment^000000",
+			"Equipped on: ^777777Right Accessory^000000",
+			"Weight: ^7777770^000000 Min. Level: ^777777200^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24819] = {
+		unidentifiedDisplayName = "Shadow Equipment",
+		unidentifiedResourceName = "펜던트쉐도우",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Master Cardinal Pendant",
+		identifiedResourceName = "BK_Pendant_Shadow",
+		identifiedDescriptionName = {
+			"Equipment darker than usual.",
+			"--------------------------",
+			"^0000FFMax HP +10 per refine level.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Master Shadow Weapon^000000",
+			"^0000FFAll talents +2.^000000",
+			"--------------------------",
+			"Type: ^777777Shadow Equipment^000000",
+			"Equipped on: ^777777Left Accessory^000000",
+			"Weight: ^7777770^000000 Min. Level: ^777777200^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -231749,7 +232085,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Bottle with mysterious red liquid inside. It has a distinctive foxy smell.",
 			"-------------------------",
-			"Alimenta: ^777777Nove-Caudas^000000",
+			"Feeds: ^777777Nine Tail^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Suspicious bottle",
@@ -231757,7 +232093,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"Bottle with mysterious red liquid inside. It has a distinctive foxy smell.",
 			"-------------------------",
-			"Alimenta: ^777777Nove-Caudas^000000",
+			"Feeds: ^777777Nine Tail^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -231770,7 +232106,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Cheap lubricant used in airplane engines and to attract Gremlins.",
 			"-------------------------",
-			"Alimenta: ^777777Gremlin^000000",
+			"Feeds: ^777777Gremlin^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Engine oil",
@@ -231778,7 +232114,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"Cheap lubricant used in airplane engines and to attract Gremlins.",
 			"-------------------------",
-			"Alimenta: ^777777Gremlin^000000",
+			"Feeds: ^777777Gremlin^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -233511,7 +233847,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Food rich in nutrients and vitamins. It takes a long time to prepare and the ingredients are difficult to find. This makes it extremely expensive.",
 			"-------------------------",
-			"Feeds: ^777777Mascotes MVP^000000",
+			"Feeds: ^777777MVP Mascots^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Luxury food",
@@ -233519,7 +233855,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"Food rich in nutrients and vitamins. It takes a long time to prepare and the ingredients are difficult to find. This makes it extremely expensive.",
 			"-------------------------",
-			"Feeds: ^777777Mascotes MVP^000000",
+			"Feeds: ^777777MVP Mascots^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -243378,7 +243714,7 @@ tbl = {
 			"^0000FFSTR +4.^000000",
 			"^0000FFPhysical damage +4%.^000000",
 			"-------------------------",
-			"^FA4E09Conjunto^000000",
+			"^FA4E09Set^000000",
 			"^FA4E09[Cowraiders Class 1 Card]^000000",
 			"^0000FFSTR +3 additionally.^000000",
 			"^0000FFPhysical damage +3% additionally.^000000",
@@ -243393,7 +243729,7 @@ tbl = {
 			"^0000FFSTR +4.^000000",
 			"^0000FFPhysical damage +4%.^000000",
 			"-------------------------",
-			"^FA4E09Conjunto^000000",
+			"^FA4E09Set^000000",
 			"^FA4E09[Cowraiders Class 1 Card]^000000",
 			"^0000FFSTR +3 additionally.^000000",
 			"^0000FFPhysical damage +3% additionally.^000000",
@@ -263843,19 +264179,22 @@ tbl = {
 		costume = true
 	},
 	[31189] = {
-		unidentifiedDisplayName = "Equipment Costume",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "마스크",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Costume Red Cat Ears Cape",
+		identifiedDisplayName = "[Costume] Red Cat Ears Cape",
 		identifiedResourceName = "Cat_Ears_Cape_Red",
 		identifiedDescriptionName = {
-			"A surplice with a hood with kitten ears, made by wrestler and fashion designer Taocacá, who takes part in the Azulblaz wrestling tournament. This version is inspired by Lutie's fashion and, as usual with the designer's garments, the hood has kitten ears.",
+			"A cute red hood with fluffy cat ears attached. An essential piece for any gothic lolita ensemble.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Type: ^777777Costume^000000",
-			"Team on: ^777777Lower^000000",
+			"Equips on: ^777777Upper^000000",
 			"Weight: ^7777770^000000",
-			"Level required: ^7777771^000000",
+			"Required level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
@@ -264762,6 +265101,29 @@ tbl = {
 		ClassNum = 1232,
 		costume = true
 	},
+	[31309] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "햇",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Phantom Band Hat",
+		identifiedResourceName = "순백의마칭햇",
+		identifiedDescriptionName = {
+			"Part of the uniform of the Phantom Band, a rival to the Sacred Band, Celestial Band and Infernal Band.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Upper^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 1470,
+		costume = true
+	},
 	[31312] = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "헬름",
@@ -265338,16 +265700,16 @@ tbl = {
 		costume = true
 	},
 	[31390] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "캡",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
 		identifiedDisplayName = "[Costume] Let It Snow",
 		identifiedResourceName = "Let_It_Snow",
 		identifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
-			"A hat made from the hopes of people in places where it doesn't snow during the winter. Snow falls like a blizzard.",
+			"A hat made from the hopes of people in places where it doesn't snow during the winter. Snow falls like a Storm Gust.",
 			"-------------------------",
 			"Type: ^777777Costume^000000",
 			"Equip on: ^777777Upper^000000",
@@ -265740,12 +266102,24 @@ tbl = {
 		costume = true
 	},
 	[31433] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Astro Circle",
 		identifiedResourceName = "천체서클",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"The universe on top of your head. You can now even enjoy astronomical observations on cloudy days.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume StoneBox 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Upper^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1073,
 		costume = true
@@ -267025,12 +267399,24 @@ tbl = {
 		costume = true
 	},
 	[31566] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Stole of Dominion",
 		identifiedResourceName = "C_Stall_Of_Dominions",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"This heavenly stole comes with the wings of an angel. Put it on and feel the prestige of the gods themselves!",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Lower^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1784,
 		costume = true
@@ -267317,20 +267703,20 @@ tbl = {
 		costume = true
 	},
 	[31588] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "캡",
 		unidentifiedDescriptionName = {
-			"Item not identified, can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "[Costume] Blizzard Tiara",
+		identifiedDisplayName = "[Costume] Snow Flower Tiara",
 		identifiedResourceName = "SnowFlake_Tiara",
 		identifiedDescriptionName = {
-			"Whoever wears the Blizzard Tiara is immune to the cold and doesn't need to wear heavy coats. This basically makes you invincible on frosty mornings... but takes away the pleasure of hot tea.",
+			"Like snowflakes on your hair. It twinkles like the stars.",
 			"-------------------------",
 			"^008080Displays graphic effect that can be turned off with /effect.^000000",
 			"-------------------------",
 			"Type: ^777777Costume^000000",
-			"Equip on: ^777777Upper^000000",
+			"Equips on: ^777777Upper^000000",
 			"Weight: ^7777770^000000",
 			"Level required: ^7777771^000000",
 			"Classes: ^777777All^000000"
@@ -267649,12 +268035,24 @@ tbl = {
 		costume = true
 	},
 	[31625] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Protective Scarf",
 		identifiedResourceName = "Protect_cloth",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"A warm scarf secured to the neck and shoulders by a decorative shield. The shield seems to be of fine craftsmanship.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Lower^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1761,
 		costume = true
@@ -269530,15 +269928,15 @@ tbl = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Unidentified item. Can be identified with a [Magnifying Glass]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
 		identifiedDisplayName = "[Costume] Snowman Scarf",
 		identifiedResourceName = "c_pure_love_muffler",
 		identifiedDescriptionName = {
-			"Comfortable and warm, this Scarf is the favorite companion of those who arrive from long journeys. A little soup, a fireplace, and this scarf... You couldn't ask for more.",
+			"Comfortable and warm, this scarf is your favorite companion after a long journey. Grab some hot soup, curl up by a fireplace with this scarf—you're all set.",
 			"--------------------------",
 			"Type: ^777777Costume^000000",
-			"Equip in: ^777777Lower^000000",
+			"Equips on: ^777777Lower^000000",
 			"Weight: ^7777770^000000",
 			"Required level: ^7777771^000000",
 			"Classes: ^777777All^000000"
@@ -271126,6 +271524,62 @@ tbl = {
 			"Weight: ^77777710^000000",
 			"Level required: ^777777130^000000",
 			"Classes: ^777777All ^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[32245] = {
+		unidentifiedDisplayName = "Accessory",
+		unidentifiedResourceName = "링",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Thought Ring",
+		identifiedResourceName = "RingOfThought_TW",
+		identifiedDescriptionName = {
+			"A ring formed from the memories of the Forgotten. It seems to resonate, somehow, with a thinking entity.",
+			"--------------------------",
+			"^0000FFEnables [Teleport] Lv.1.^000000",
+			"^0000FFAttack speed +5%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Lord Knight Card]^000000",
+			"^0000FFCRIT +15.^000000",
+			"^0000FFPhysical damage against all sizes +6%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[High Wizard Card]^000000",
+			"^0000FFMDEF +20.^000000",
+			"^0000FFMagical damage against opponents of all properties +6%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[High Priest Card]^000000",
+			"^0000FFDEF +20.^000000",
+			"^0000FFResistance to all properties +6%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Assassin Cross Card]^000000",
+			"^0000FFFlee +20.^000000",
+			"^0000FFEnables [Hiding] Lv.1.^000000",
+			"^0000FFSP cost of [Hiding] ^FF0000+250.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Sniper Card]^000000",
+			"^0000FFHit +20.^000000",
+			"^0000FFRegenerate 1 SP per attack.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Mastersmith Card]^000000",
+			"^0000FFAttack speed +2.^000000",
+			"When performing ranged or melee physical attacks:",
+			"^0000FF1% chance to autocast [Divest Helm] Lv.3.^000000",
+			"--------------------------",
+			"Type: ^777777Left Accessory^000000",
+			"DEF: ^7777770^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777710^000000",
+			"Required Level: ^777777100^000000",
+			"Classes: ^777777All^000000"
 		},
 		slotCount = 1,
 		ClassNum = 0,
@@ -273064,13 +273518,13 @@ tbl = {
 			"[^CD3278Contains^000000]",
 			"50x [Event] Blessing Scroll",
 			"50x [Event] Increase Agility Scroll",
-			"30x [Event] Lesser Life Potion",
+			"30x [Event] Small Life Potion",
 			"30x [Event] Medium Life Potion",
 			"30x [Event] Miracle Water",
-			"20x [Event] Divine Cake",
+			"20x [Event] Almighty",
 			"20x [Event] Unlimited Potion",
 			"20x [Event] Infinite Potion",
-			"20x [Event] Lesser Mana Potion",
+			"20x [Event] Small Mana Potion",
 			"20x Passport",
 			"20x Booster Coin",
 			"--------------------------"
@@ -273084,13 +273538,13 @@ tbl = {
 			"[^CD3278Contains^000000]",
 			"50x [Event] Blessing Scroll",
 			"50x [Event] Increase Agility Scroll",
-			"30x [Event] Lesser Life Potion",
+			"30x [Event] Small Life Potion",
 			"30x [Event] Medium Life Potion",
 			"30x [Event] Miracle Water",
-			"20x [Event] Divine Cake",
+			"20x [Event] Almighty",
 			"20x [Event] Unlimited Potion",
 			"20x [Event] Infinite Potion",
-			"20x [Event] Lesser Mana Potion",
+			"20x [Event] Small Mana Potion",
 			"20x Passport",
 			"20x Booster Coin",
 			"--------------------------",
@@ -278048,8 +278502,8 @@ tbl = {
 			"+9 Huuma Shuriken Clear",
 			"--------------------------",
 			"[^CD3278Result^000000]",
-			"+7 Awakened Humma Clear",
-			"^ff0000You will lose cards and random bonuses.^000000",
+			"+7 Awakened Huuma Clear",
+			"^FF0000You will lose cards and random bonuses.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -278062,8 +278516,8 @@ tbl = {
 			"+9 Huuma Shuriken Clear",
 			"--------------------------",
 			"[^CD3278Result^000000]",
-			"+7 Awakened Humma Clear",
-			"^ff0000You will lose cards and random bonuses.^000000",
+			"+7 Awakened Huuma Clear",
+			"^FF0000You will lose cards and random bonuses.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -278343,7 +278797,7 @@ tbl = {
 			"Awakened Revolver",
 			"Awakened Rifle",
 			"Awakened Saber",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened Punch",
 			"Awakened tome",
 			"Awakened Avenger",
@@ -278391,7 +278845,7 @@ tbl = {
 			"Awakened Revolver",
 			"Awakened Rifle",
 			"Awakened Saber",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened Punch",
 			"Awakened tome",
 			"Awakened Avenger",
@@ -278444,7 +278898,7 @@ tbl = {
 			"Awakened Revolver",
 			"Awakened Rifle",
 			"Awakened Saber",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened Punch",
 			"Awakened tome",
 			"Awakened Avenger",
@@ -278492,7 +278946,7 @@ tbl = {
 			"Awakened Revolver",
 			"Awakened Rifle",
 			"Awakened Saber",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened Punch",
 			"Awakened tome",
 			"Awakened Avenger",
@@ -281678,7 +282132,7 @@ tbl = {
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
 			"Awakened Red Lotus Sword-LT",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Ray Knuckle-LT",
 			"Awakened Exorcist's Bible-LT",
 			"Awakened Light Blade-LT",
@@ -281724,7 +282178,7 @@ tbl = {
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
 			"Awakened Red Lotus Sword-LT",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Ray Knuckle-LT",
 			"Awakened Exorcist's Bible-LT",
 			"Awakened Light Blade-LT",
@@ -281775,7 +282229,7 @@ tbl = {
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
 			"Awakened Red Lotus Sword-LT",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Ray Knuckle-LT",
 			"Awakened Exorcist's Bible-LT",
 			"Awakened Light Blade-LT",
@@ -281822,7 +282276,7 @@ tbl = {
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
 			"Awakened Red Lotus Sword-LT",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Ray Knuckle-LT",
 			"Awakened Exorcist's Bible-LT",
 			"Awakened Light Blade-LT",
@@ -286560,6 +287014,22 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101161] = {
+		unidentifiedDisplayName = "December Reward",
+		unidentifiedResourceName = "냉기입김",
+		unidentifiedDescriptionName = {
+			"Snowflower Reward Box"
+		},
+		identifiedDisplayName = "December Reward",
+		identifiedResourceName = "냉기입김",
+		identifiedDescriptionName = {
+			"Snowflower Reward Box",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101162] = {
 		unidentifiedDisplayName = "Rgan Transformation Scroll",
 		unidentifiedResourceName = "낡은마법진",
@@ -286667,7 +287137,7 @@ tbl = {
 			"^0000FFAdds up to 2 random bonuses.^000000",
 			"-------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Shadow Cooldown Shield",
+			"Separate Reload Shadow Shield",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -286679,7 +287149,7 @@ tbl = {
 			"^0000FFAdds up to 2 random bonuses.^000000",
 			"-------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Shadow Cooldown Shield",
+			"Separate Reload Shadow Shield",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -287047,7 +287517,7 @@ tbl = {
 			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
 			"-------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Kiri no Tsuyu-LT",
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
@@ -287071,7 +287541,7 @@ tbl = {
 			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
 			"-------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Awakened Humma Clear-LT",
+			"Awakened Huuma Clear-LT",
 			"Awakened Kiri no Tsuyu-LT",
 			"Awakened Crimson Rose-LT",
 			"Awakened Master Soul Rifle-LT",
@@ -287099,7 +287569,7 @@ tbl = {
 			"^0000FFAllows reforming Awakened Weapons regardless of refine and material.^000000",
 			"--------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened The Black",
 			"Awakened Crimson Rose",
 			"Awakened Golden Road Launcher",
@@ -287122,7 +287592,7 @@ tbl = {
 			"^0000FFAllows reforming Awakened Weapons regardless of refine and material.^000000",
 			"--------------------------",
 			"[^CD3278Affected Items^000000]",
-			"Awakened Humma Clear",
+			"Awakened Huuma Clear",
 			"Awakened The Black",
 			"Awakened Crimson Rose",
 			"Awakened Golden Road Launcher",
@@ -287539,6 +288009,29 @@ tbl = {
 			"Maximum Mammoth Shadow Earring",
 			"Maximum Mammoth Shadow Pendant",
 			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101271] = {
+		unidentifiedDisplayName = "Costume Stone Chest 26",
+		unidentifiedResourceName = "초록상자",
+		unidentifiedDescriptionName = {
+			"Precious chest from the famous Fashion Shop.",
+			"-------------------------",
+			"^0000ffGrants 1x random Costume Stone.^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Costume Stone Chest 26",
+		identifiedResourceName = "초록상자",
+		identifiedDescriptionName = {
+			"Precious chest from the famous Fashion Shop.",
+			"-------------------------",
+			"^0000ffGrants 1x random Costume Stone.^000000",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -288179,6 +288672,26 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101391] = {
+		unidentifiedDisplayName = "A Scientist's Escape Record",
+		unidentifiedResourceName = "VR_Books001",
+		unidentifiedDescriptionName = {
+			"Fantasy Book: A Scientist's Escape Record.",
+			"A rental copy of Fantasy Book that lets you experience the story at the actual location where the events took place. When you open the book, the Table of Contents Fairy will guide you through the experience. Return it to the library in eastern Prontera.",
+			"^ffffff<NAVI>^4D4DFF[Fantasy Book-002]^000000<INFO>prt_elib,59,61,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "A Scientist's Escape Record",
+		identifiedResourceName = "VR_Books001",
+		identifiedDescriptionName = {
+			"Fantasy Book: A Scientist's Escape Record.",
+			"A rental copy of Fantasy Book that lets you experience the story at the actual location where the events took place. When you open the book, the Table of Contents Fairy will guide you through the experience. Return it to the library in eastern Prontera.",
+			"^ffffff<NAVI>^4D4DFF[Fantasy Book-002]^000000<INFO>prt_elib,59,61,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101399] = {
 		unidentifiedDisplayName = "Enchant Envelope",
 		unidentifiedResourceName = "안부편지",
@@ -288197,6 +288710,79 @@ tbl = {
 			"<NAVI>[Ziki]<INFO>itemmall,31,70,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101404] = {
+		unidentifiedDisplayName = "Fantastic Growth Potion",
+		unidentifiedResourceName = "최하급성장비약",
+		unidentifiedDescriptionName = {
+			"A growth supplement provided by the Fantasy Collection editorial team.",
+			"The experience gained can increase your level only once.",
+			"Its effectiveness is greatly reduced at Lv. 200 or above."
+		},
+		identifiedDisplayName = "Fantastic Growth Potion",
+		identifiedResourceName = "최하급성장비약",
+		identifiedDescriptionName = {
+			"A growth supplement provided by the Fantasy Collection editorial team.",
+			"The experience gained can increase your level only once.",
+			"Its effectiveness is greatly reduced at Lv. 200 or above.",
+			"",
+			"Weight : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101406] = {
+		unidentifiedDisplayName = "Fantastic Job Growth Potion",
+		unidentifiedResourceName = "최하급직업비약",
+		unidentifiedDescriptionName = {
+			"A job growth supplement provided by the Fantasy Collection editorial team.",
+			"The experience gained can increase your level only once.",
+			"Its effectiveness is greatly reduced at Lv. 200 or above."
+		},
+		identifiedDisplayName = "Fantastic Job Growth Potion",
+		identifiedResourceName = "최하급직업비약",
+		identifiedDescriptionName = {
+			"A job growth supplement provided by the Fantasy Collection editorial team.",
+			"The experience gained can increase your level only once.",
+			"Its effectiveness is greatly reduced at Lv. 200 or above.",
+			"Weight : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101407] = {
+		unidentifiedDisplayName = "Teleport Scroll (Convenience)",
+		unidentifiedResourceName = "주문서다발",
+		unidentifiedDescriptionName = {
+			"A collection of useful destinations adventurers often visit, carefully selected by the Fantasy Collection editorial team based on their needs."
+		},
+		identifiedDisplayName = "Teleport Scroll (Convenience)",
+		identifiedResourceName = "주문서다발",
+		identifiedDescriptionName = {
+			"A collection of useful destinations adventurers often visit, carefully selected by the Fantasy Collection editorial team based on their needs.",
+			"Weight : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101408] = {
+		unidentifiedDisplayName = "Teleport Scroll (Dangerous Areas)",
+		unidentifiedResourceName = "주문서다발",
+		unidentifiedDescriptionName = {
+			"A collection of dangerous adventure destinations, carefully selected by the Fantasy Collection editorial team based on adventurers’ warnings."
+		},
+		identifiedDisplayName = "Teleport Scroll (Dangerous Areas)",
+		identifiedResourceName = "주문서다발",
+		identifiedDescriptionName = {
+			"A collection of dangerous adventure destinations, carefully selected by the Fantasy Collection editorial team based on adventurers’ warnings.",
+			"Weight : ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -288253,6 +288839,32 @@ tbl = {
 			"Booster Scarf Type C",
 			"^ffffff_^000000",
 			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101461] = {
+		unidentifiedDisplayName = "Fantasy Collection Greed Scroll Box",
+		unidentifiedResourceName = "빨간상자",
+		unidentifiedDescriptionName = {
+			"A box from the Fantasy Collection editorial team containing 1 Unlimited Greed Scroll, usable for 1 hour.",
+			"",
+			"Rental Item",
+			"",
+			"A scroll that lets you use the Greed skill. Why does simply carrying it make you feel greedier?",
+			"Warning! - Cannot be used in towns."
+		},
+		identifiedDisplayName = "Fantasy Collection Greed Scroll Box",
+		identifiedResourceName = "빨간상자",
+		identifiedDescriptionName = {
+			"A box from the Fantasy Collection editorial team containing 1 Unlimited Greed Scroll, usable for 1 hour.",
+			"",
+			"Rental Item",
+			"",
+			"A scroll that lets you use the Greed skill. Why does simply carrying it make you feel greedier?",
+			"Warning! - Cannot be used in towns.",
+			"Weight : ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -288433,8 +289045,96 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101522] = {
+		unidentifiedDisplayName = "Fantasy Book 001",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 001, \"The Wealthy Heiress Wants a Quiet Life\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 001 Protagonist Buff]^000000",
+			"INT +5, FLEE +30. Increases movement speed."
+		},
+		identifiedDisplayName = "Fantasy Book 001",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 001, \"The Wealthy Heiress Wants a Quiet Life\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 001 Protagonist Buff]^000000",
+			"INT +5, FLEE +30. Increases movement speed.",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101523] = {
+		unidentifiedDisplayName = "Fantasy Book 002",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 002, \"A Scientist's Escape Record\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 002 Protagonist Buff]^000000",
+			"Max HP +10%, Max SP +5%. Increases Yellow Herb healing effectiveness by 500%."
+		},
+		identifiedDisplayName = "Fantasy Book 002",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 002, \"A Scientist's Escape Record\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 002 Protagonist Buff]^000000",
+			"Max HP +10%, Max SP +5%. Increases Yellow Herb healing effectiveness by 500%.",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101524] = {
+		unidentifiedDisplayName = "Fantasy Book 003",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 003, \"Elena Volkova, the Great Flame\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 003 Protagonist Buff]^000000",
+			"Increases ranged physical damage by 5%."
+		},
+		identifiedDisplayName = "Fantasy Book 003",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 003, \"Elena Volkova, the Great Flame\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 003 Protagonist Buff]^000000",
+			"Increases ranged physical damage by 5%.",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101525] = {
+		unidentifiedDisplayName = "Fantasy Book 004",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 004, \"Ornamental Plants Anyone Can Grow (Practical Guide)\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 004 Protagonist Buff]^000000",
+			"Prevents casting from being interrupted."
+		},
+		identifiedDisplayName = "Fantasy Book 004",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Grants the protagonist buff from Fantasy Book 004, \"Ornamental Plants Anyone Can Grow (Practical Guide)\", for 30 minutes.",
+			"Cooldown: 30 minutes. All Fantasy Book buffs share the same cooldown.",
+			"^32CD32[Fantasy Book 004 Protagonist Buff]^000000",
+			"Prevents casting from being interrupted.",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101542] = {
-		unidentifiedDisplayName = "Full Penetration Shadow Selectable",
+		unidentifiedDisplayName = "Full Penetration Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -288447,7 +289147,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Full Penetration Shadow Selectable",
+		identifiedDisplayName = "Full Penetration Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -288557,7 +289257,7 @@ tbl = {
 		costume = false
 	},
 	[101547] = {
-		unidentifiedDisplayName = "Full Tempest Shadow Selectable",
+		unidentifiedDisplayName = "Full Tempest Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment Box with random refinement level between +7 and +10.",
@@ -288570,7 +289270,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Full Tempest Shadow Selectable",
+		identifiedDisplayName = "Full Tempest Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment Box with random refinement level between +7 and +10.",
@@ -288680,25 +289380,25 @@ tbl = {
 		costume = false
 	},
 	[101552] = {
-		unidentifiedDisplayName = "Durable Selectable",
+		unidentifiedDisplayName = "Durable Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"Durable Gauntlet Box",
-			"Durable Shield Box",
+			"Durable Shadow Weapon Box",
+			"Durable Shadow Shield Box",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Durable Selectable",
+		identifiedDisplayName = "Durable Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"Durable Gauntlet Box",
-			"Durable Shield Box",
+			"Durable Shadow Weapon Box",
+			"Durable Shadow Shield Box",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -288707,21 +289407,21 @@ tbl = {
 		costume = false
 	},
 	[101553] = {
-		unidentifiedDisplayName = "Durable Gauntlet Box",
+		unidentifiedDisplayName = "Durable Shadow Weapon Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Durable Shadow Gauntlet with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Durable Shadow Weapon with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Durable Gauntlet Box",
+		identifiedDisplayName = "Durable Shadow Weapon Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Durable Shadow Gauntlet with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Durable Shadow Weapon with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -288730,7 +289430,7 @@ tbl = {
 		costume = false
 	},
 	[101554] = {
-		unidentifiedDisplayName = "Durable Shield Box",
+		unidentifiedDisplayName = "Durable Shadow Shield Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -288739,7 +289439,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Durable Shield Box",
+		identifiedDisplayName = "Durable Shadow Shield Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -288753,25 +289453,25 @@ tbl = {
 		costume = false
 	},
 	[101555] = {
-		unidentifiedDisplayName = "Timely Selectable",
+		unidentifiedDisplayName = "Clever Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"Timely Gauntlet Box",
-			"Timely Shield Box",
+			"Clever Shadow Weapon Box",
+			"Clever Shadow Shield Box",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Timely Selectable",
+		identifiedDisplayName = "Clever Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"Timely Gauntlet Box",
-			"Timely Shield Box",
+			"Clever Shadow Weapon Box",
+			"Clever Shadow Shield Box",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -288780,21 +289480,21 @@ tbl = {
 		costume = false
 	},
 	[101556] = {
-		unidentifiedDisplayName = "Timely Gauntlet Box",
+		unidentifiedDisplayName = "Clever Shadow Weapon Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Timely Shadow Gauntlet with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Clever Shadow Weapon with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Timely Gauntlet Box",
+		identifiedDisplayName = "Clever Shadow Weapon Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Timely Shadow Gauntlet with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Clever Shadow Weapon with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -288803,21 +289503,21 @@ tbl = {
 		costume = false
 	},
 	[101557] = {
-		unidentifiedDisplayName = "Timely Shield Box",
+		unidentifiedDisplayName = "Clever Shadow Shield Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Timely Shadow Shield with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Clever Shadow Shield with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Timely Shield Box",
+		identifiedDisplayName = "Clever Shadow Shield Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000ffProvides 1x Timely Shadow Shield with random refine (between +7 and +10).^000000",
+			"^0000FFProvides 1x Clever Shadow Shield with random refine (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -288969,18 +289669,18 @@ tbl = {
 		costume = false
 	},
 	[101654] = {
-		unidentifiedDisplayName = "Selectable Total",
+		unidentifiedDisplayName = "Total Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"Total Necklace Box",
-			"Total Earring Box",
+			"Total Shadow Necklace Box",
+			"Total Shadow Earring Box",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Total",
+		identifiedDisplayName = "Total Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
@@ -288996,7 +289696,7 @@ tbl = {
 		costume = false
 	},
 	[101655] = {
-		unidentifiedDisplayName = "Total Earring Box",
+		unidentifiedDisplayName = "Total Shadow Earring Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with shadow inscriptions.",
@@ -289005,7 +289705,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Total Earring Box",
+		identifiedDisplayName = "Total Shadow Earring Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with shadow inscriptions.",
@@ -289019,7 +289719,7 @@ tbl = {
 		costume = false
 	},
 	[101656] = {
-		unidentifiedDisplayName = "Total Necklace Box",
+		unidentifiedDisplayName = "Total Shadow Necklace Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with shadow inscriptions.",
@@ -289028,7 +289728,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Total Necklace Box",
+		identifiedDisplayName = "Total Shadow Necklace Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with shadow inscriptions.",
@@ -289042,7 +289742,7 @@ tbl = {
 		costume = false
 	},
 	[101657] = {
-		unidentifiedDisplayName = "Selectable Gemstone",
+		unidentifiedDisplayName = "Gemstone Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
@@ -289055,7 +289755,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Gemstone",
+		identifiedDisplayName = "Gemstone Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
@@ -289158,6 +289858,79 @@ tbl = {
 			"--------------------------",
 			"^0000ffProvides 1x Gemstone Shadow Mail with random refine (between +7 and +10).^000000",
 			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101662] = {
+		unidentifiedDisplayName = "Perfect Size Shadow Selection Box",
+		unidentifiedResourceName = "잠긴실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"This item provides a Shadow Equipment box with random refinement level between +7 to +10.",
+			"-------------------------",
+			"[^CD3278Choose One^000000]",
+			"^0000FFPerfect Size Shadow Armor Box^000000",
+			"^0000FFPerfect Size Shadow Weapon Box^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Perfect Size Shadow Selection Box",
+		identifiedResourceName = "잠긴실버갑옷상자",
+		identifiedDescriptionName = {
+			"This item provides a Shadow Equipment box with random refinement level between +7 to +10.",
+			"-------------------------",
+			"[^CD3278Choose One^000000]",
+			"^0000FFPerfect Size Shadow Armor Box^000000",
+			"^0000FFPerfect Size Shadow Weapon Box^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101663] = {
+		unidentifiedDisplayName = "Perfect Size Shadow Weapon Box",
+		unidentifiedResourceName = "열린실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Box with shadow inscriptions.",
+			"-------------------------",
+			"^0000FFProvides 1x Perfect Size Shadow Weapon with random refinement level (between +7 and +10).^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Perfect Size Shadow Weapon Box",
+		identifiedResourceName = "열린실버갑옷상자",
+		identifiedDescriptionName = {
+			"Box with shadow inscriptions.",
+			"-------------------------",
+			"^0000FFProvides 1x Perfect Size Shadow Weapon with random refinement level (between +7 and +10).^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101664] = {
+		unidentifiedDisplayName = "Perfect Size Shadow Armor Box",
+		unidentifiedResourceName = "열린실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Box with shadow inscriptions.",
+			"-------------------------",
+			"^0000FFProvides 1x Perfect Size Shadow Armor with random refinement level (between +7 and +10).^000000",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Perfect Size Shadow Armor Box",
+		identifiedResourceName = "열린실버갑옷상자",
+		identifiedDescriptionName = {
+			"Box with shadow inscriptions.",
+			"-------------------------",
+			"^0000FFProvides 1x Perfect Size Shadow Armor with random refinement level (between +7 and +10).^000000",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -289582,29 +290355,29 @@ tbl = {
 		costume = false
 	},
 	[101727] = {
-		unidentifiedDisplayName = "Selectable Mastodon",
+		unidentifiedDisplayName = "Maximum Mammoth Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000ffMastodon Earring Box.^000000",
-			"^0000ffMastodon Necklace Box.^000000",
-			"^0000ffMastodon Mail Box.^000000",
-			"^0000ffMastodon Greaves Box.^000000",
+			"^0000FFMaximum Mammoth Earring Box.^000000",
+			"^0000FFMaximum Mammoth Pendant Box.^000000",
+			"^0000FFMaximum Mammoth Armor Box.^000000",
+			"^0000FFMaximum Mammoth Shoes Box.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Mastodon",
+		identifiedDisplayName = "Maximum Mammoth Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000ffMastodon Earring Box.^000000",
-			"^0000ffMastodon Necklace Box.^000000",
-			"^0000ffMastodon Mail Box.^000000",
-			"^0000ffMastodon Greaves Box.^000000",
+			"^0000FFMaximum Mammoth Earring Box.^000000",
+			"^0000FFMaximum Mammoth Pendant Box.^000000",
+			"^0000FFMaximum Mammoth Armor Box.^000000",
+			"^0000FFMaximum Mammoth Shoes Box.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -289613,29 +290386,29 @@ tbl = {
 		costume = false
 	},
 	[101728] = {
-		unidentifiedDisplayName = "Selectable Spell",
+		unidentifiedDisplayName = "Spell Caster Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000ffSpell Earring Box.^000000",
-			"^0000ffSpell Necklace Box.^000000",
-			"^0000ffSpell Mail Box.^000000",
-			"^0000ffSpell Greaves Box.^000000",
+			"^0000FFSpell Caster Shadow Earring Box.^000000",
+			"^0000FFSpell Caster Shadow Pendant Box.^000000",
+			"^0000FFSpell Caster Shadow Armor Box.^000000",
+			"^0000FFSpell Caster Shadow Shoes Box.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Spell",
+		identifiedDisplayName = "Spell Caster Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000ffSpell Earring Box.^000000",
-			"^0000ffSpell Necklace Box.^000000",
-			"^0000ffSpell Mail Box.^000000",
-			"^0000ffSpell Greaves Box.^000000",
+			"^0000FFSpell Caster Shadow Earring Box.^000000",
+			"^0000FFSpell Caster Shadow Pendant Box.^000000",
+			"^0000FFSpell Caster Shadow Armor Box.^000000",
+			"^0000FFSpell Caster Shadow Shoes Box.^000000",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -289644,25 +290417,25 @@ tbl = {
 		costume = false
 	},
 	[101729] = {
-		unidentifiedDisplayName = "Selectable Absorption",
+		unidentifiedDisplayName = "Absorb Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"Absorption Shield Box",
-			"Absorption Glove Box",
+			"Absorb Shadow Shield Box",
+			"Absorb Shadow Weapon Box",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Absorption",
+		identifiedDisplayName = "Absorb Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"Absorption Shield Box",
-			"Absorption Glove Box",
+			"Absorb Shadow Shield Box",
+			"Absorb Shadow Weapon Box",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -289720,29 +290493,29 @@ tbl = {
 		costume = false
 	},
 	[101801] = {
-		unidentifiedDisplayName = "Selectable Bearer",
+		unidentifiedDisplayName = "Lord Bearer's Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"Bearer Earring Box",
-			"Bearer Necklace Box",
-			"Bearer Greave Box",
-			"Bearer Mail Box",
+			"Lord Bearer's Shadow Earring Box",
+			"Lord Bearer's Shadow Pendant Box",
+			"Lord Bearer's Shadow Shoes Box",
+			"Lord Bearer's Shadow Armor Box",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Selectable Bearer",
+		identifiedDisplayName = "Lord Bearer's Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refine between +7 ~ +10.",
 			"--------------------------",
 			"[^CD3278Choose One^000000]",
-			"Bearer Earring Box",
-			"Bearer Necklace Box",
-			"Bearer Greave Box",
-			"Bearer Mail Box",
+			"Lord Bearer's Shadow Earring Box",
+			"Lord Bearer's Shadow Pendant Box",
+			"Lord Bearer's Shadow Shoes Box",
+			"Lord Bearer's Shadow Armor Box",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -289843,7 +290616,7 @@ tbl = {
 		costume = false
 	},
 	[101806] = {
-		unidentifiedDisplayName = "Hasty Shadow Selectable",
+		unidentifiedDisplayName = "Hasty Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -289854,7 +290627,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Hasty Shadow Selectable",
+		identifiedDisplayName = "Hasty Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -289916,21 +290689,21 @@ tbl = {
 		costume = false
 	},
 	[101809] = {
-		unidentifiedDisplayName = "Cooldown Shield Box",
+		unidentifiedDisplayName = "Separate Reload Shadow Shield Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000FFProvides 1x Shadow Cooldown Shield with random refinement (between +7 and +10).^000000",
+			"^0000FFProvides 1x Separate Reload Shadow Shield with random refinement (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Cooldown Shield Box",
+		identifiedDisplayName = "Separate Reload Shadow Shield Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
 			"-------------------------",
-			"^0000FFProvides 1x Shadow Cooldown Shield with random refinement (between +7 and +10).^000000",
+			"^0000FFProvides 1x Separate Reload Shadow Shield with random refinement (between +7 and +10).^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -289939,7 +290712,7 @@ tbl = {
 		costume = false
 	},
 	[101856] = {
-		unidentifiedDisplayName = "Major Auto Spell Selectable",
+		unidentifiedDisplayName = "Major Auto Spell Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
@@ -289952,7 +290725,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Major Auto Spell Selectable",
+		identifiedDisplayName = "Major Auto Spell Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
@@ -290062,7 +290835,7 @@ tbl = {
 		costume = false
 	},
 	[101862] = {
-		unidentifiedDisplayName = "Infinity Shadow Selectable",
+		unidentifiedDisplayName = "Infinity Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -290073,7 +290846,7 @@ tbl = {
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Infinity Shadow Selectable",
+		identifiedDisplayName = "Infinity Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with random refinement level between +7 and +10.",
@@ -290135,25 +290908,25 @@ tbl = {
 		costume = false
 	},
 	[101919] = {
-		unidentifiedDisplayName = "EXP Shadow Selectable",
+		unidentifiedDisplayName = "EXP Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000FFEXP Gauntlet Box^000000",
-			"^0000FFEXP Shield Box^000000",
+			"^0000FFEXP Shadow Weapon Box^000000",
+			"^0000FFEXP Shadow Shield Box^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "EXP Shadow Selectable",
+		identifiedDisplayName = "EXP Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
 			"-------------------------",
 			"[^CD3278Choose One^000000]",
-			"^0000FFEXP Gauntlet Box^000000",
-			"^0000FFEXP Shield Box^000000",
+			"^0000FFEXP Shadow Weapon Box^000000",
+			"^0000FFEXP Shadow Shield Box^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -290162,7 +290935,7 @@ tbl = {
 		costume = false
 	},
 	[101920] = {
-		unidentifiedDisplayName = "Experience Weapon Box",
+		unidentifiedDisplayName = "EXP Shadow Weapon Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -290171,7 +290944,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Experience Weapon Box",
+		identifiedDisplayName = "EXP Shadow Weapon Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -290185,7 +290958,7 @@ tbl = {
 		costume = false
 	},
 	[101921] = {
-		unidentifiedDisplayName = "Experience Shield Box",
+		unidentifiedDisplayName = "EXP Shadow Shield Box",
 		unidentifiedResourceName = "열린실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -290194,7 +290967,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Experience Shield Box",
+		identifiedDisplayName = "EXP Shadow Shield Box",
 		identifiedResourceName = "열린실버갑옷상자",
 		identifiedDescriptionName = {
 			"Box with dark inscriptions.",
@@ -290208,7 +290981,7 @@ tbl = {
 		costume = false
 	},
 	[101922] = {
-		unidentifiedDisplayName = "Mega Blitz Selectable",
+		unidentifiedDisplayName = "Mega Blitz Shadow Selection Box",
 		unidentifiedResourceName = "잠긴실버갑옷상자",
 		unidentifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
@@ -290219,7 +290992,7 @@ tbl = {
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Mega Blitz Selectable",
+		identifiedDisplayName = "Mega Blitz Shadow Selection Box",
 		identifiedResourceName = "잠긴실버갑옷상자",
 		identifiedDescriptionName = {
 			"This item provides a Shadow Equipment box with a random refinement between +7 and +10.",
@@ -290517,6 +291290,92 @@ tbl = {
 			"[^CD3278Affected items^000000]",
 			"Infernal Weapons",
 			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[102075] = {
+		unidentifiedDisplayName = "Refining Hammer of Good and Evil (Crown)",
+		unidentifiedResourceName = "Barmund_Hammer",
+		unidentifiedDescriptionName = {
+			"Hammer created in the war of Angels against Demons.",
+			"-------------------------",
+			"^0000FFAllows adding +1 refinement level to a Crown between +9 and +11.^000000",
+			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
+			"-------------------------",
+			"[^CD3278Affected items^000000]",
+			"Class Good and Evil Crowns",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Refining Hammer of Good and Evil (Crown)",
+		identifiedResourceName = "Barmund_Hammer",
+		identifiedDescriptionName = {
+			"Hammer created in the war of Angels against Demons.",
+			"-------------------------",
+			"^0000FFAllows adding +1 refinement level to a Crown between +9 and +11.^000000",
+			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
+			"-------------------------",
+			"[^CD3278Affected items^000000]",
+			"Class Good and Evil Crowns",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[102123] = {
+		unidentifiedDisplayName = "Random Shadow Box",
+		unidentifiedResourceName = "잠긴실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"A mysterious box that provides a random Shadow Selection Box.",
+			"-------------------------",
+			"[^CD3278Random^000000]",
+			"Separate Reload Shadow Shield Box",
+			"Full Penetration Shadow Selection Box",
+			"Full Tempest Shadow Selection Box",
+			"Durable Shadow Selection Box",
+			"Clever Shadow Selection Box",
+			"Total Shadow Selection Box",
+			"Maximum Mammoth Shadow Selection Box",
+			"Spell Caster Shadow Selection Box",
+			"Absorb Shadow Selection Box",
+			"Lord Bearer's Shadow Selection Box",
+			"Hasty Shadow Selection Box",
+			"Major Auto Spell Shadow Selection Box",
+			"Infinity Shadow Selection Box",
+			"Mega Blitz Shadow Selection Box",
+			"Gemstone Shadow Selection Box",
+			"EXP Shadow Selection Box",
+			"Perfect Size Shadow Selection Box"
+		},
+		identifiedDisplayName = "Random Shadow Box",
+		identifiedResourceName = "잠긴실버갑옷상자",
+		identifiedDescriptionName = {
+			"A mysterious box that provides a random Shadow Selection Box.",
+			"-------------------------",
+			"[^CD3278Random^000000]",
+			"Separate Reload Shadow Shield Box",
+			"Full Penetration Shadow Selection Box",
+			"Full Tempest Shadow Selection Box",
+			"Durable Shadow Selection Box",
+			"Clever Shadow Selection Box",
+			"Total Shadow Selection Box",
+			"Maximum Mammoth Shadow Selection Box",
+			"Spell Caster Shadow Selection Box",
+			"Absorb Shadow Selection Box",
+			"Lord Bearer's Shadow Selection Box",
+			"Hasty Shadow Selection Box",
+			"Major Auto Spell Shadow Selection Box",
+			"Infinity Shadow Selection Box",
+			"Mega Blitz Shadow Selection Box",
+			"Gemstone Shadow Selection Box",
+			"EXP Shadow Selection Box",
+			"Perfect Size Shadow Selection Box",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -291039,6 +291898,35 @@ tbl = {
 			"--------------------------",
 			"^0000FFAdds up to 2 random physical bonuses to the Seal of Loki.^000000",
 			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[102482] = {
+		unidentifiedDisplayName = "Refining Hammer of Good and Evil (Boots)",
+		unidentifiedResourceName = "Special_Hat_Hammer",
+		unidentifiedDescriptionName = {
+			"Hammer created in the war of Angels against Demons.",
+			"-------------------------",
+			"^0000FFAllows adding +1 refinement level to Boots between +9 and +11.^000000",
+			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
+			"-------------------------",
+			"[^CD3278Affected items^000000]",
+			"Class Good and Evil Boots"
+		},
+		identifiedDisplayName = "Refining Hammer of Good and Evil (Boots)",
+		identifiedResourceName = "Special_Hat_Hammer",
+		identifiedDescriptionName = {
+			"Hammer created in the war of Angels against Demons.",
+			"-------------------------",
+			"^0000FFAllows adding +1 refinement level to Boots between +9 and +11.^000000",
+			"^0000FFEach addition costs 14x Blacksmith Blessing.^000000",
+			"-------------------------",
+			"[^CD3278Affected items^000000]",
+			"Class Good and Evil Boots",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -291884,7 +292772,7 @@ tbl = {
 		costume = false
 	},
 	[103667] = {
-		unidentifiedDisplayName = "Box of 50 Small Life Potions [No Trade]",
+		unidentifiedDisplayName = "Small Life Potion (50) [No Trade]",
 		unidentifiedResourceName = "응급처치상자",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -291894,7 +292782,7 @@ tbl = {
 			"Has no effect while in Berserk status.",
 			"Effect ends if the character is incapacitated."
 		},
-		identifiedDisplayName = "Box of 50 Small Life Potions [No Trade]",
+		identifiedDisplayName = "Small Life Potion (50) [No Trade]",
 		identifiedResourceName = "응급처치상자",
 		identifiedDescriptionName = {
 			"^FF0000Account bound.^000000",
@@ -293041,7 +293929,7 @@ tbl = {
 		unidentifiedResourceName = "Re_Costama_Box_2023_2",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound^000000",
-			"We reached 30.000 followers across all our social media platforms!!!",
+			"We reached 30,000 followers across all our social media platforms!!!",
 			"-------------------------",
 			"20x [Event] Small Life Potion",
 			"-------------------------",
@@ -293051,7 +293939,7 @@ tbl = {
 		identifiedResourceName = "Re_Costama_Box_2023_2",
 		identifiedDescriptionName = {
 			"^FF0000Account bound^000000",
-			"We reached 30.000 followers across all our social media platforms!!!",
+			"We reached 30,000 followers across all our social media platforms!!!",
 			"-------------------------",
 			"20x [Event] Small Life Potion",
 			"-------------------------",
@@ -293269,7 +294157,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 5 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"-------------------------"
 		},
 		identifiedDisplayName = "Log-in & Win Box (Day 5)",
@@ -293279,7 +294167,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 5 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"-------------------------",
 			"Weight: ^7777770^000000"
 		},
@@ -293294,7 +294182,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 10 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"10x Passport",
 			"-------------------------"
 		},
@@ -293305,7 +294193,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 10 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"10x Passport",
 			"-------------------------",
 			"Weight: ^7777770^000000"
@@ -293321,7 +294209,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 15 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"2x [Event] Combat Manual",
 			"10x Passport",
 			"-------------------------"
@@ -293333,7 +294221,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 15 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"10x [Event] Minor Life Potion",
+			"10x [Event] Small Life Potion",
 			"2x [Event] Combat Manual",
 			"10x Passport",
 			"-------------------------",
@@ -293350,7 +294238,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 20 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"15x [Event] Minor Life Potion",
+			"15x [Event] Small Life Potion",
 			"3x [Event] Combat Manual",
 			"3x [Event] Chewing Gum",
 			"15x Passport",
@@ -293363,7 +294251,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 20 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"15x [Event] Minor Life Potion",
+			"15x [Event] Small Life Potion",
 			"3x [Event] Combat Manual",
 			"3x [Event] Chewing Gum",
 			"15x Passport",
@@ -293381,7 +294269,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 25 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"20x [Event] Minor Life Potion",
+			"20x [Event] Small Life Potion",
 			"4x [Event] Combat Manual",
 			"4x [Event] Chewing Gum",
 			"10x [Event] Almighty",
@@ -293395,7 +294283,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 25 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"20x [Event] Minor Life Potion",
+			"20x [Event] Small Life Potion",
 			"4x [Event] Combat Manual",
 			"4x [Event] Chewing Gum",
 			"10x [Event] Almighty",
@@ -293414,7 +294302,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 29 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"25x [Event] Minor Life Potion",
+			"25x [Event] Small Life Potion",
 			"5x [Event] Combat Manual",
 			"5x [Event] Chewing Gum",
 			"20x [Event] Almighty",
@@ -293429,7 +294317,7 @@ tbl = {
 			"Award for being present on the GnJoy LATAM website for 29 Days!",
 			"Enjoy your reward on your new adventure.",
 			"-------------------------",
-			"25x [Event] Minor Life Potion",
+			"25x [Event] Small Life Potion",
 			"5x [Event] Combat Manual",
 			"5x [Event] Chewing Gum",
 			"20x [Event] Almighty",
@@ -295241,8 +296129,8 @@ tbl = {
 		identifiedDisplayName = "Malangdo Costumes",
 		identifiedResourceName = "오래된보라상자",
 		identifiedDescriptionName = {
-			"Box containing random costumes. It is opened by an NPC in Malangdo.",
-			"^ff0000Untradeable.^000000",
+			"A box containing random costumes. It is opened by an NPC in Malangdo.",
+			"^ff0000Untransferable.^000000",
 			"Weight: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -299371,14 +300259,15 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package I",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8, and Oval Artifact.",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package I",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8, and Oval Artifact.",
 			"--------------------------",
 			"Weight: ^7777771^000000"
@@ -299391,14 +300280,15 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package II",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Special package containing 288x Nyangvine, 1x Costume Stone Box 8 and 16x Oval Artifacts.",
-			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact."
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package II",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact.",
 			"--------------------------",
 			"Weight: ^7777771^000000"
@@ -299924,17 +300814,18 @@ tbl = {
 		costume = false
 	},
 	[105816] = {
-		unidentifiedDisplayName = "Costume Stone Package I",
+		unidentifiedDisplayName = "Costume Stone Package I-A",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8, and Oval Artifact.",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Costume Stone Package I",
+		identifiedDisplayName = "Costume Stone Package I-A",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8, and Oval Artifact.",
 			"--------------------------",
 			"Weight: ^7777771^000000"
@@ -299944,17 +300835,18 @@ tbl = {
 		costume = false
 	},
 	[105817] = {
-		unidentifiedDisplayName = "Costume Stone Package II",
+		unidentifiedDisplayName = "Costume Stone Package II-A",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Special package containing 288x Nyangvine, 1x Costume Stone Box 8 and 16x Oval Artifacts.",
-			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact."
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Costume Stone Package II",
+		identifiedDisplayName = "Costume Stone Package II-A",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
+			"^FF0000Account Bound.^000000",
 			"Special package containing Nyangvine, Costume Stone Box 8 and Oval Artifact.",
 			"--------------------------",
 			"Weight: ^7777771^000000"
@@ -300163,14 +301055,14 @@ tbl = {
 		identifiedDisplayName = "50,000 Gift",
 		identifiedResourceName = "예술축제선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untransferable.^000000",
+			"^FF0000Untransferable.^000000",
 			"Box given to those who recharged 50,000 JC during the event period.",
 			"--------------------------",
-			"[^0000ffContains^000000]",
+			"[^0000FFContains^000000]",
 			"5x [Limited] Combat Manual",
 			"2x Job Manual (1)",
 			"5x [Limited] Chewing Gum",
-			"20x [Event] Minor Life Potion",
+			"20x [Event] Small Life Potion",
 			"10x [Event] Small Mana Potion",
 			"--------------------------",
 			"Weight: ^7777771^000000"
@@ -300786,6 +301678,31 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[106078] = {
+		unidentifiedDisplayName = "Infernal-Celestial Refining Hammer Selection Box",
+		unidentifiedResourceName = "대관람차과자상자",
+		unidentifiedDescriptionName = {
+			"Box containing refining hammers created in the war of Angels against Demons.",
+			"-------------------------",
+			"[^CD3278Choose One^000000]",
+			"Infernal Refining Hammer",
+			"Celestial Refining Hammer"
+		},
+		identifiedDisplayName = "Infernal-Celestial Refining Hammer Selection Box",
+		identifiedResourceName = "대관람차과자상자",
+		identifiedDescriptionName = {
+			"Box containing refining hammers created in the war of Angels against Demons.",
+			"-------------------------",
+			"[^CD3278Choose One^000000]",
+			"Infernal Refining Hammer",
+			"Celestial Refining Hammer",
+			"-------------------------",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[106088] = {
 		unidentifiedDisplayName = "Western Oval Artifact",
 		unidentifiedResourceName = "용맹한의지",
@@ -300890,14 +301807,17 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package IV",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"This month's Nyangvine package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package IV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"This month's Nyangvine package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -300908,14 +301828,17 @@ tbl = {
 		unidentifiedDisplayName = "Big Costume Stone Package IV",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"This month's Nyangvine package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Big Costume Stone Package IV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"This month's Nyangvine package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -301510,16 +302433,17 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -301530,16 +302454,17 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Package V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Large Costume Stone Package V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -301709,14 +302634,17 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package VI",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package VI",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -301727,14 +302655,17 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Package VI",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Large Costume Stone Package VI",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -302351,14 +303282,17 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package VII",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package VII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -302369,14 +303303,17 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Package VII",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Monthly Nyangvine Package!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Large Costume Stone Package VII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -303619,8 +304556,9 @@ tbl = {
 		identifiedDisplayName = "Costume Stone Package VIII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -303636,8 +304574,9 @@ tbl = {
 		identifiedDisplayName = "Large Costume Stone Package VIII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Monthly Nyangvine Package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -303997,16 +304936,20 @@ tbl = {
 		costume = false
 	},
 	[106623] = {
-		unidentifiedDisplayName = "Costume Stone Pack V",
+		unidentifiedDisplayName = "Costume Stone Package V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"Nyangvine's monthly pack!"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Costume Stone Pack V",
+		identifiedDisplayName = "Costume Stone Package V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Nyangvine's monthly pack!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -304017,13 +304960,14 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Pack V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"Nyangvine's monthly pack!"
+			"Monthly Nyangvine Package!"
 		},
 		identifiedDisplayName = "Large Costume Stone Pack V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Nyangvine's monthly pack!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -304536,17 +305480,20 @@ tbl = {
 		costume = false
 	},
 	[106915] = {
-		unidentifiedDisplayName = "Box of 1,000% IV",
+		unidentifiedDisplayName = "1,000% Box IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 1,000% bonus with this pack!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Box of 1,000% IV",
+		identifiedDisplayName = "1,000% Box IV",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 1,000% bonus with this pack!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -304554,17 +305501,20 @@ tbl = {
 		costume = false
 	},
 	[106916] = {
-		unidentifiedDisplayName = "Box of 500% IV",
+		unidentifiedDisplayName = "500% Box IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 500% bonus with this pack!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Box of 500% IV",
+		identifiedDisplayName = "500% Box IV",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 500% bonus with this pack!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -304572,17 +305522,20 @@ tbl = {
 		costume = false
 	},
 	[106917] = {
-		unidentifiedDisplayName = "Box of 250% IV",
+		unidentifiedDisplayName = "250% Box IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 250% bonus with this pack!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Box of 250% IV",
+		identifiedDisplayName = "250% Box IV",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^FF0000Non-transferable.^000000",
-			"The boss has gone crazy! Enjoy a 250% bonus with this pack!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -305766,15 +306719,15 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package X",
 		unidentifiedResourceName = "추석선물상자",
 		unidentifiedDescriptionName = {
-			"Month's Nyangvine Package!"
+			"Monthly Nyangvine Package!"
 		},
 		identifiedDisplayName = "Costume Stone Package X",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradable.^000000",
-			"Month's Nyangvine Package!",
-			"-------------------------",
-			"Weight ^7777771^000000"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -305784,15 +306737,15 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Package X",
 		unidentifiedResourceName = "추석선물상자",
 		unidentifiedDescriptionName = {
-			"Month's Nyangvine Package!"
+			"Monthly Nyangvine Package!"
 		},
 		identifiedDisplayName = "Large Costume Stone Package X",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradable.^000000",
-			"Month's Nyangvine Package!",
-			"-------------------------",
-			"Weight ^7777771^000000"
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -306458,13 +307411,13 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Pack XI",
 		unidentifiedResourceName = "추석선물상자",
 		unidentifiedDescriptionName = {
-			"Nyangvine pack of the month!"
+			"Monthly Nyangvine Package!"
 		},
 		identifiedDisplayName = "Costume Stone Pack XI",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Nyangvine pack of the month!",
+			"Monthly Nyangvine package!",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -306476,13 +307429,13 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Pack XI",
 		unidentifiedResourceName = "추석선물상자",
 		unidentifiedDescriptionName = {
-			"Nyangvine pack of the month!"
+			"Monthly Nyangvine Package!"
 		},
 		identifiedDisplayName = "Large Costume Stone Pack XI",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Nyangvine pack of the month!",
+			"Monthly Nyangvine package!",
 			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -306755,19 +307708,20 @@ tbl = {
 		costume = false
 	},
 	[107344] = {
-		unidentifiedDisplayName = "1.000% V Box",
+		unidentifiedDisplayName = "1.000% Box V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 1.000% bonus with this package!!!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "1.000% V Box",
+		identifiedDisplayName = "1.000% Box V",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 1.000% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -306775,19 +307729,20 @@ tbl = {
 		costume = false
 	},
 	[107345] = {
-		unidentifiedDisplayName = "500% V Box",
+		unidentifiedDisplayName = "500% Box V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 500% bonus with this package!!!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "500% V Box",
+		identifiedDisplayName = "500% Box V",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 500% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -306795,19 +307750,20 @@ tbl = {
 		costume = false
 	},
 	[107346] = {
-		unidentifiedDisplayName = "250% V Box",
+		unidentifiedDisplayName = "250% Box V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 250% bonus with this package!!!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "250% V Box",
+		identifiedDisplayName = "250% Box V",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Non-Transferable.^000000",
-			"",
-			"The boss went crazy! Get 250% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307722,15 +308678,17 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package XII",
 		unidentifiedResourceName = "LT_AnivPack_US",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Cats' favorite fruit package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package XII",
 		identifiedResourceName = "LT_AnivPack_US",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Cats' favorite fruit package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307741,15 +308699,17 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Package XII",
 		unidentifiedResourceName = "LT_AnivPack_CN",
 		unidentifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Cats' favorite fruit package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Large Costume Stone Package XII",
 		identifiedResourceName = "LT_AnivPack_CN",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Cats' favorite fruit package!",
+			"^FF0000Account Bound.^000000",
+			"Monthly Nyangvine package!",
+			"--------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -309929,17 +310889,20 @@ tbl = {
 		costume = false
 	},
 	[108233] = {
-		unidentifiedDisplayName = "250% Box (7)",
+		unidentifiedDisplayName = "250% Box VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 250% bonus with this package!!!"
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "250% Box (7)",
+		identifiedDisplayName = "250% Box VII",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 250% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -309947,18 +310910,20 @@ tbl = {
 		costume = false
 	},
 	[108234] = {
-		unidentifiedDisplayName = "500% Box (7)",
+		unidentifiedDisplayName = "500% Box VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 500% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "500% Box (7)",
+		identifiedDisplayName = "500% Box VII",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 500% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -309966,18 +310931,20 @@ tbl = {
 		costume = false
 	},
 	[108235] = {
-		unidentifiedDisplayName = "1,000% Box (7)",
+		unidentifiedDisplayName = "1,000% Box VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 1,000% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "1,000% Box (7)",
+		identifiedDisplayName = "1,000% Box VII",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy 1,000% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -310247,7 +311214,7 @@ tbl = {
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -310257,7 +311224,7 @@ tbl = {
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -310272,7 +311239,7 @@ tbl = {
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -310282,7 +311249,7 @@ tbl = {
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -310991,8 +311958,8 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Pack XVII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311001,8 +311968,8 @@ tbl = {
 		identifiedDisplayName = "Costume Stone Pack XVII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311016,8 +311983,8 @@ tbl = {
 		unidentifiedDisplayName = "Large Costume Stone Pack XVII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311026,8 +311993,8 @@ tbl = {
 		identifiedDisplayName = "Large Costume Stone Pack XVII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311038,21 +312005,21 @@ tbl = {
 		costume = false
 	},
 	[108445] = {
-		unidentifiedDisplayName = "Mega Costume Stone Pack I",
+		unidentifiedDisplayName = "Mega Costume Stone Package I",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Mega Costume Stone Pack I",
+		identifiedDisplayName = "Mega Costume Stone Package I",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Account bound.^000000",
-			"Special pack containing Nyangvine Fruit, Costume Stone Box and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311208,16 +312175,16 @@ tbl = {
 		unidentifiedDisplayName = "250% Box VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 250% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "250% Box VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 250% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 250% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -311229,16 +312196,16 @@ tbl = {
 		unidentifiedDisplayName = "500% Box VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 500% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "500% Box VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 500% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 500% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -311250,16 +312217,16 @@ tbl = {
 		unidentifiedDisplayName = "1,000% Box VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 1,000% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "1,000% Box VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"The boss went crazy! Enjoy a 1,000% bonus with this package!!!",
+			"^FF0000Account Bound.^000000",
+			"The boss went crazy! Enjoy a 1,000% bonus with this package!",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
@@ -311349,21 +312316,21 @@ tbl = {
 		costume = false
 	},
 	[108548] = {
-		unidentifiedDisplayName = "Costume Stone Package 19",
+		unidentifiedDisplayName = "Costume Stone Package XVIII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Costume Stone Package 19",
+		identifiedDisplayName = "Costume Stone Package XVIII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311374,21 +312341,21 @@ tbl = {
 		costume = false
 	},
 	[108549] = {
-		unidentifiedDisplayName = "Large Costume Stone Package 20",
+		unidentifiedDisplayName = "Large Costume Stone Package XVIII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Large Costume Stone Package 20",
+		identifiedDisplayName = "Large Costume Stone Package XVIII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311399,21 +312366,21 @@ tbl = {
 		costume = false
 	},
 	[108550] = {
-		unidentifiedDisplayName = "Mega Costume Stone Package 21",
+		unidentifiedDisplayName = "Mega Costume Stone Package II",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
-		identifiedDisplayName = "Mega Costume Stone Package 21",
+		identifiedDisplayName = "Mega Costume Stone Package II",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^FF0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest and Oval Artifact.",
+			"Special pack containing Nyangvine, Costume Stone Box and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -311554,6 +312521,554 @@ tbl = {
 			"Cast lv.10 Mystical Amplification when used.",
 			"-------------------------",
 			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108599] = {
+		unidentifiedDisplayName = "ROStars 2026: 1st Place (Team)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the winning team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 1st Place (Team)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the winning team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108600] = {
+		unidentifiedDisplayName = "ROStars 2026: 1st Place (Leader)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the winning team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 1st Place (Leader)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the winning team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108601] = {
+		unidentifiedDisplayName = "ROStars 2026: 2nd Place (Team)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the runner-up team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 2nd Place (Team)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the runner-up team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108602] = {
+		unidentifiedDisplayName = "ROStars 2026: 2nd Place (Leader)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the runner-up team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 2nd Place (Leader)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the runner-up team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108603] = {
+		unidentifiedDisplayName = "ROStars 2026: 3rd Place (Team)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the third-place team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 3rd Place (Team)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given to all participants of the third-place team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108604] = {
+		unidentifiedDisplayName = "ROStars 2026: 3rd Place (Leader)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the third-place team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 3rd Place (Leader)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"Box given only to the leader of the third-place team of ROStars Latam 2026.",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108642] = {
+		unidentifiedDisplayName = "Snow Flower Oval Artifact",
+		unidentifiedResourceName = "Costama_Egg106",
+		unidentifiedDescriptionName = {
+			"Special egg to celebrate Episode 19: Issgard.",
+			"--------------------------",
+			"<URL>[Grants 1 random item]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Snow Flower Oval Artifact",
+		identifiedResourceName = "Costama_Egg106",
+		identifiedDescriptionName = {
+			"Special egg to celebrate Episode 19: Issgard.",
+			"--------------------------",
+			"<URL>[Grants 1 random item]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108643] = {
+		unidentifiedDisplayName = "[Event] Snow Flower Oval Artifact",
+		unidentifiedResourceName = "Costama_Egg106",
+		unidentifiedDescriptionName = {
+			"Special egg to celebrate Episode 19: Issgard.",
+			"--------------------------",
+			"<URL>[Grants 1 random item]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Event] Snow Flower Oval Artifact",
+		identifiedResourceName = "Costama_Egg106",
+		identifiedDescriptionName = {
+			"Special egg to celebrate Episode 19: Issgard.",
+			"--------------------------",
+			"<URL>[Grants 1 random item]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108644] = {
+		unidentifiedDisplayName = "Snow Flower Artifact Bag",
+		unidentifiedResourceName = "평범한주머니",
+		unidentifiedDescriptionName = {
+			"^ff0000Account bound.^000000",
+			"A pouch containing 1x Oval Artifact.",
+			"Weight: ^7777770^000000"
+		},
+		identifiedDisplayName = "Snow Flower Artifact Bag",
+		identifiedResourceName = "평범한주머니",
+		identifiedDescriptionName = {
+			"^ff0000Account bound.^000000",
+			"A pouch containing 1x Oval Artifact.",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108651] = {
+		unidentifiedDisplayName = "[Dec] Small Egg Box",
+		unidentifiedResourceName = "Re_Costama_Box_2023_4",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 11x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dec] Small Egg Box",
+		identifiedResourceName = "Re_Costama_Box_2023_4",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 11x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108652] = {
+		unidentifiedDisplayName = "[Dec] Medium Egg Box",
+		unidentifiedResourceName = "Re_Costama_Box_2023_3",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 40x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dec] Medium Egg Box",
+		identifiedResourceName = "Re_Costama_Box_2023_3",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 40x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108653] = {
+		unidentifiedDisplayName = "[Dec] Large Egg Box",
+		unidentifiedResourceName = "Re_Costama_Box_2023_1",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 85x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dec] Large Egg Box",
+		identifiedResourceName = "Re_Costama_Box_2023_1",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 85x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108654] = {
+		unidentifiedDisplayName = "[Dec] Giant Egg Box",
+		unidentifiedResourceName = "Re_Costama_Box_2023_2",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 127x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dec] Giant Egg Box",
+		identifiedResourceName = "Re_Costama_Box_2023_2",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"A box containing 127x Oval Artifact.",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108655] = {
+		unidentifiedDisplayName = "[Dec] Combat Box",
+		unidentifiedResourceName = "최하급직업박스",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"Try this box filled with Manuals and some Oval Artifacts!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dec] Combat Box",
+		identifiedResourceName = "최하급직업박스",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"Try this box filled with Manuals and some Oval Artifacts!",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108656] = {
+		unidentifiedDisplayName = "Nyang Costume Combo 12",
+		unidentifiedResourceName = "NewServer_Package",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"How about trying a new look? Take the items from this box to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Nyang Costume Combo 12",
+		identifiedResourceName = "NewServer_Package",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"How about trying a new look? Take the items from this box to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108657] = {
+		unidentifiedDisplayName = "Nyang Costume Combo 13",
+		unidentifiedResourceName = "NewServer_Package",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"How about trying a new look? Take the items from this box to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		identifiedDisplayName = "Nyang Costume Combo 13",
+		identifiedResourceName = "NewServer_Package",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"How about trying a new look? Take the items from this box to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108660] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 1",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 1 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 1",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 1 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108661] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 2",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 2 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 2",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 2 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108662] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 3",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 3 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 3",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 3 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108663] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 4",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 4 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 4",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 4 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108664] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 5",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 5 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 5",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 5 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108665] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 6",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 6 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 6",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Account Bound.^000000",
+			"",
+			"Reward number 6 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108666] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 7",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 7 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 7",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 7 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108667] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 8",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 8 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 8",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 8 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108668] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 9",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 9 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 9",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 9 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108669] = {
+		unidentifiedDisplayName = "[Roulette] December Prize 10",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 10 from the December 2026 Roulette."
+		},
+		identifiedDisplayName = "[Roulette] December Prize 10",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Account Bound.^000000",
+			"",
+			"Reward number 10 from the December 2026 Roulette.",
+			"",
+			"Weight: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -313071,7 +314586,7 @@ tbl = {
 		costume = false
 	},
 	[200678] = {
-		unidentifiedDisplayName = "Box of 1.000%",
+		unidentifiedDisplayName = "1,000% Box",
 		unidentifiedResourceName = "금보물상자",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313079,7 +314594,7 @@ tbl = {
 			"-------------------------",
 			"^FF0000Once opened, it cannot be returned.^000000"
 		},
-		identifiedDisplayName = "Box of 1.000%",
+		identifiedDisplayName = "1,000% Box",
 		identifiedResourceName = "금보물상자",
 		identifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313094,7 +314609,7 @@ tbl = {
 		costume = false
 	},
 	[200679] = {
-		unidentifiedDisplayName = "Box of 500%",
+		unidentifiedDisplayName = "500% Box",
 		unidentifiedResourceName = "은보물상자",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313102,7 +314617,7 @@ tbl = {
 			"-------------------------",
 			"^FF0000Once opened, it cannot be returned.^000000"
 		},
-		identifiedDisplayName = "Box of 500%",
+		identifiedDisplayName = "500% Box",
 		identifiedResourceName = "은보물상자",
 		identifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313117,7 +314632,7 @@ tbl = {
 		costume = false
 	},
 	[200680] = {
-		unidentifiedDisplayName = "Box of 250%",
+		unidentifiedDisplayName = "250% Box",
 		unidentifiedResourceName = "철보물상자",
 		unidentifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313125,7 +314640,7 @@ tbl = {
 			"-------------------------",
 			"^FF0000Once opened, it cannot be returned.^000000"
 		},
-		identifiedDisplayName = "Box of 250%",
+		identifiedDisplayName = "250% Box",
 		identifiedResourceName = "철보물상자",
 		identifiedDescriptionName = {
 			"^FF0000Account bound^000000",
@@ -313544,15 +315059,21 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package III",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Account bound.^000000",
-			"",
-			"Special package for december"
+			"^FF0000Account bound.^000000",
+			"December special package.",
+			"--------------------------",
+			"[^CD3278Contains^000000]",
+			"144x Nyangvine",
+			"8x Oval Artifact",
+			"2x Costume Stone Box 12",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Costume Stone Package III",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Account bound.^000000",
-			"Special package for december",
+			"^FF0000Account bound.^000000",
+			"December special package.",
 			"--------------------------",
 			"[^CD3278Contains^000000]",
 			"144x Nyangvine",
@@ -313569,15 +315090,21 @@ tbl = {
 		unidentifiedDisplayName = "Big Costume Stone Package III",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Account bound.^000000",
-			"",
-			"Special package for december"
+			"^FF0000Account bound.^000000",
+			"December special package.",
+			"--------------------------",
+			"[^CD3278Contains^000000]",
+			"288x Nyangvine",
+			"16x Oval Artifact",
+			"2x Costume Stone Box 12",
+			"--------------------------",
+			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Big Costume Stone Package III",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Account bound.^000000",
-			"Special package for december",
+			"^FF0000Account bound.^000000",
+			"December special package.",
 			"--------------------------",
 			"[^CD3278Contains^000000]",
 			"288x Nyangvine",
@@ -314224,16 +315751,19 @@ tbl = {
 		costume = false
 	},
 	[200976] = {
-		unidentifiedDisplayName = "Costume Stone Pack XIII",
+		unidentifiedDisplayName = "Costume Stone Package XIII",
 		unidentifiedResourceName = "LT_AnivPack_UY",
 		unidentifiedDescriptionName = {
-			"Month's Nyangvine Pack!"
+			"Monthly Nyangvine Package!"
 		},
-		identifiedDisplayName = "Costume Stone Pack XIII",
+		identifiedDisplayName = "Costume Stone Package XIII",
 		identifiedResourceName = "LT_AnivPack_UY",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"Month's Nyangvine Pack!",
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box, and Oval Artifact.",
+			"-------------------------",
+			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -314241,16 +315771,19 @@ tbl = {
 		costume = false
 	},
 	[200977] = {
-		unidentifiedDisplayName = "Large Costume Stone Pack XIII",
+		unidentifiedDisplayName = "Large Costume Stone Package XIII",
 		unidentifiedResourceName = "LT_AnivPack_MX",
 		unidentifiedDescriptionName = {
-			"Month's Nyangvine Pack!"
+			"Monthly Nyangvine Package!"
 		},
-		identifiedDisplayName = "Large Costume Stone Pack XIII",
+		identifiedDisplayName = "Large Costume Stone Package XIII",
 		identifiedResourceName = "LT_AnivPack_MX",
 		identifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"Month's Nyangvine Pack!",
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box, and Oval Artifact.",
+			"-------------------------",
+			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -314432,8 +315965,11 @@ tbl = {
 		identifiedDisplayName = "Costume Stone Package XIV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Special package containing MiauMiau, Costume Stone Box, and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box, and Oval Artifact.",
+			"-------------------------",
+			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -314449,8 +315985,11 @@ tbl = {
 		identifiedDisplayName = "Large Costume Stone Package XIV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Untradeable.^000000",
-			"Special package containing MiauMiau, Costume Stone Box, and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box, and Oval Artifact.",
+			"-------------------------",
+			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -315092,8 +316631,8 @@ tbl = {
 		unidentifiedDisplayName = "Costume Stone Package XV",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^ff0000Account Bound.^000000",
-			"Special package containing Nyangvine, Costume Stone Chest, and Oval Artifact.",
+			"^FF0000Account Bound.^000000",
+			"Special package containing Nyangvine, Costume Stone Box, and Oval Artifact.",
 			"-------------------------",
 			"<NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
 			"-------------------------",
@@ -321616,7 +323155,7 @@ tbl = {
 			"^0000FFMax HP ^FF0000-10%.^000000",
 			"^0000FFMax SP +10%.^000000",
 			"--------------------------",
-			"^FA4E09Conjunto^000000",
+			"^FA4E09Set^000000",
 			"^FA4E09[Hallucigenia Baby Card]^000000",
 			"^0000FFPhysical and magical damage against Insect race +9%.^000000",
 			"^0000FFPhysical and magical damage against Small sizes +9%.^000000",
@@ -321633,7 +323172,7 @@ tbl = {
 			"^0000FFMax HP ^FF0000-10%.^000000",
 			"^0000FFMax SP +10%.^000000",
 			"--------------------------",
-			"^FA4E09Conjunto^000000",
+			"^FA4E09Set^000000",
 			"^FA4E09[Hallucigenia Baby Card]^000000",
 			"^0000FFPhysical and magical damage against Insect race +9%.^000000",
 			"^0000FFPhysical and magical damage against Small sizes +9%.^000000",
@@ -321795,7 +323334,7 @@ tbl = {
 			"^0000FFTENA and MTENA +50.^000000",
 			"--------------------------",
 			"Type: ^777777Card^000000",
-			"Equips on: ^777777Armor^000000",
+			"Equips on: ^777777Shield^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Enhanced Superior Rgan Card",
@@ -321810,7 +323349,7 @@ tbl = {
 			"^0000FFTENA and MTENA +50.^000000",
 			"--------------------------",
 			"Type: ^777777Card^000000",
-			"Equips on: ^777777Armor^000000",
+			"Equips on: ^777777Shield^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -330763,6 +332302,29 @@ tbl = {
 			"^fa4e09Set^000000",
 			"^fa4e09Fixed -0.3^000000",
 			"^000000Additional Fixed Cast -0.3 seconds.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[310659] = {
+		unidentifiedDisplayName = "Reduce Variable Casting (Dual)",
+		unidentifiedResourceName = "하늘색보석",
+		unidentifiedDescriptionName = {
+			"^0000FFVariable casting -5%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Reduce Variable Casting (Garment)^000000",
+			"^0000FFFixed casting -0,5 seconds.^000000"
+		},
+		identifiedDisplayName = "Reduce Variable Casting (Dual)",
+		identifiedResourceName = "하늘색보석",
+		identifiedDescriptionName = {
+			"^0000FFVariable casting -5%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Reduce Variable Casting (Garment)^000000",
+			"^0000FFFixed casting -0,5 seconds.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -344304,6 +345866,337 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[311354] = {
+		unidentifiedDisplayName = "CRIT +10 (Dual)",
+		unidentifiedResourceName = "하얀묘안석",
+		unidentifiedDescriptionName = {
+			"^0000ffCRIT +10.^000000",
+			"^0000ffCritical damage +10%.^000000"
+		},
+		identifiedDisplayName = "CRIT +10 (Dual)",
+		identifiedResourceName = "하얀묘안석",
+		identifiedDescriptionName = {
+			"^0000ffCRIT +10.^000000",
+			"^0000ffCritical damage +10%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311355] = {
+		unidentifiedDisplayName = "CON +5 (Dual)",
+		unidentifiedResourceName = "Barmund_Con",
+		unidentifiedDescriptionName = {
+			"^0000ffCON +5.^000000"
+		},
+		identifiedDisplayName = "CON +5 (Dual)",
+		identifiedResourceName = "Barmund_Con",
+		identifiedDescriptionName = {
+			"^0000ffCON +5.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311356] = {
+		unidentifiedDisplayName = "Archbishop (Top)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Clementia]:",
+			"^0000ffAfter-cast delay -3%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ffMagic damage of all properties +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ffMagic damage against all sizes +15%.^000000"
+		},
+		identifiedDisplayName = "Archbishop (Top)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Clementia]:",
+			"^0000ffAfter-cast delay -3%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ffMagic damage of all properties +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ffMagic damage against all sizes +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311357] = {
+		unidentifiedDisplayName = "Archbishop (Middle)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Lauda Agnus]:",
+			"^0000ffVariable cast time -3%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ff[Adoramus] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ff[Judex] damage +15%.^000000"
+		},
+		identifiedDisplayName = "Archbishop (Middle)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Lauda Agnus]:",
+			"^0000ffVariable cast time -3%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ff[Adoramus] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ff[Judex] damage +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311358] = {
+		unidentifiedDisplayName = "Archbishop (Bottom)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Expiatio]:",
+			"^0000ffFixed cast time -0.1 second.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ffMagic damage against all monster races +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ffMagic damage of all properties +15%.^000000"
+		},
+		identifiedDisplayName = "Archbishop (Bottom)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Expiatio]:",
+			"^0000ffFixed cast time -0.1 second.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop (Cape)^000000",
+			"^0000ffMagic damage against all monster races +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Archbishop II (Cape)^000000",
+			"^0000ffMagic damage of all properties +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311359] = {
+		unidentifiedDisplayName = "Ranger (Top)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"Per 2 levels of [Survival Tactics]:",
+			"^0000ffAfter-cast delay -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff[Unlimit] cooldown -45 seconds.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ff[Aimed Shot] damage +15%.^000000"
+		},
+		identifiedDisplayName = "Ranger (Top)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"Per 2 levels of [Survival Tactics]:",
+			"^0000ffAfter-cast delay -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff[Unlimit] cooldown -45 seconds.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ff[Aimed Shot] damage +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311360] = {
+		unidentifiedDisplayName = "Ranger (Middle)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Trap Mastery]:",
+			"^0000ffVariable cast time -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff[Arrow Storm] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ff[True Shot] damage +15%.^000000"
+		},
+		identifiedDisplayName = "Ranger (Middle)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Trap Mastery]:",
+			"^0000ffVariable cast time -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff[Arrow Storm] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ff[True Shot] damage +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311361] = {
+		unidentifiedDisplayName = "Ranger (Bottom)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Wild Shot]:",
+			"^0000ffRanged physical damage +2%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff2% chance to convert 1% of physical damage dealt into SP.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ffPhysical damage against all sizes +15%.^000000"
+		},
+		identifiedDisplayName = "Ranger (Bottom)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Wild Shot]:",
+			"^0000ffRanged physical damage +2%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger (Cape)^000000",
+			"^0000ff2% chance to convert 1% of physical damage dealt into SP.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Ranger II (Cape)^000000",
+			"^0000ffPhysical damage against all sizes +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311362] = {
+		unidentifiedDisplayName = "Shadow Chaser (Top)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Divest]:",
+			"^0000ffAttack speed +2%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ff[Feint Bomb] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ff1% chance to convert 1% of physical damage dealt into SP.^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser (Top)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Divest]:",
+			"^0000ffAttack speed +2%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ff[Feint Bomb] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ff1% chance to convert 1% of physical damage dealt into SP.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311363] = {
+		unidentifiedDisplayName = "Shadow Chaser (Middle)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Shadow Bind]:",
+			"^0000ffAfter-cast delay -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ff[Triangle Shot] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ff[Fatal Menace] damage +15%.^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser (Middle)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Shadow Bind]:",
+			"^0000ffAfter-cast delay -1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ff[Triangle Shot] damage +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ff[Fatal Menace] damage +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311364] = {
+		unidentifiedDisplayName = "Shadow Chaser (Bottom)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"Per level of [Mimicry]:",
+			"^0000ffRanged physical damage +1%.^000000",
+			"^0000ffMelee physical damage +1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ffPhysical damage against opponents of all properties +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ffPhysical damage against all sizes +15%.^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser (Bottom)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"Per level of [Mimicry]:",
+			"^0000ffRanged physical damage +1%.^000000",
+			"^0000ffMelee physical damage +1%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser (Cape)^000000",
+			"^0000ffPhysical damage against opponents of all properties +15%.^000000",
+			"--------------------------",
+			"^fa4e09Set^000000",
+			"^fa4e09Shadow Chaser II (Cape)^000000",
+			"^0000ffPhysical damage against all sizes +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[311367] = {
 		unidentifiedDisplayName = "Gray Magic (Warrior) Lv. 1",
 		unidentifiedResourceName = "Wolf_Orb_luk_3",
@@ -346184,13 +348077,13 @@ tbl = {
 		costume = false
 	},
 	[312196] = {
-		unidentifiedDisplayName = "Casting Soul\n",
+		unidentifiedDisplayName = "Casting Soul",
 		unidentifiedResourceName = "Wolf_Orb_E_Archer_1",
 		unidentifiedDescriptionName = {
 			"Every 2 refines:",
 			"^0000FFVariable cast time -1%.^000000"
 		},
-		identifiedDisplayName = "Casting Soul\n",
+		identifiedDisplayName = "Casting Soul",
 		identifiedResourceName = "Wolf_Orb_E_Archer_1",
 		identifiedDescriptionName = {
 			"Every 2 refines:",
@@ -346246,6 +348139,63 @@ tbl = {
 		identifiedDescriptionName = {
 			"Every 3 refines:",
 			"^0000ffMax HP and SP +1%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312217] = {
+		unidentifiedDisplayName = "CD Soul (Arbitrium)",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FF[Arbitrium] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Arbitrium] damage +1%.^000000"
+		},
+		identifiedDisplayName = "CD Soul (Arbitrium)",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FF[Arbitrium] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Arbitrium] damage +1%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312218] = {
+		unidentifiedDisplayName = "CD Soul (Flamen)",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FF[Flamen] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Flamen] damage +1%.^000000"
+		},
+		identifiedDisplayName = "CD Soul (Flamen)",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FF[Flamen] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Flamen] damage +1%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312219] = {
+		unidentifiedDisplayName = "CD Soul (Petitio)",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FF[Petitio] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Petitio] damage +1%.^000000"
+		},
+		identifiedDisplayName = "CD Soul (Petitio)",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FF[Petitio] damage +2%.^000000",
+			"Every 2 refines:",
+			"^0000FFAdditional [Petitio] damage +1%.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -347114,6 +349064,56 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[312422] = {
+		unidentifiedDisplayName = "Good Vigor (Cardinal)",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFAfter-skill delay -5%.^000000",
+			"^0000FF[Flamen] damage +20%.^000000",
+			"^0000FF[Arbitrium] damage +40%.^000000",
+			"^0000FFMagical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Good Vigor (Cardinal)",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFAfter-skill delay -5%.^000000",
+			"^0000FF[Flamen] damage +20%.^000000",
+			"^0000FF[Arbitrium] damage +40%.^000000",
+			"^0000FFMagical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312425] = {
+		unidentifiedDisplayName = "Evil Vigor (Cardinal)",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFCRIT +5.^000000",
+			"^0000FFCritical damage +20%.^000000",
+			"^0000FF[Petitio] damage +30%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Evil Vigor (Cardinal)",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFCRIT +5.^000000",
+			"^0000FFCritical damage +20%.^000000",
+			"^0000FF[Petitio] damage +30%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[312649] = {
 		unidentifiedDisplayName = "Good Vigor (Meister)",
 		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
@@ -347139,6 +349139,31 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[312651] = {
+		unidentifiedDisplayName = "Good Vigor (Shinkiro & Shiranui)",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"^0000FF[Huuma Shuriken - Construct] damage +20%.^000000",
+			"^0000FF[Huuma Shuriken - Grasp] damage +40%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Good Vigor (Shinkiro & Shiranui)",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"^0000FF[Huuma Shuriken - Construct] damage +20%.^000000",
+			"^0000FF[Huuma Shuriken - Grasp] damage +40%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[312652] = {
 		unidentifiedDisplayName = "Evil Vigor (Meister)",
 		unidentifiedResourceName = "C_160LV_Warlock_Violet",
@@ -347158,6 +349183,81 @@ tbl = {
 			"^0000FFCRIT +5.^000000",
 			"^0000FFCritical damage +20%.^000000",
 			"^0000FF[Triple Laser] damage +30%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312654] = {
+		unidentifiedDisplayName = "Evil Vigor (Shinkiro & Shiranui)",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"^0000FF[Darkening Cannon] damage +20%.^000000",
+			"^0000FF[Red Flame Cannon] damage +40%.^000000",
+			"^0000FFMagical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Evil Vigor (Shinkiro & Shiranui)",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"^0000FF[Darkening Cannon] damage +20%.^000000",
+			"^0000FF[Red Flame Cannon] damage +40%.^000000",
+			"^0000FFMagical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312685] = {
+		unidentifiedDisplayName = "Good Vigor (Abyss Chaser)",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFAttack speed +5%.^000000",
+			"^0000FF[Deft Stab] damage +40%.^000000",
+			"^0000FF[Abyss Dagger] damage +20%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Good Vigor (Abyss Chaser)",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Good Spell^000000",
+			"^0000FFAttack speed +5%.^000000",
+			"^0000FF[Deft Stab] damage +40%.^000000",
+			"^0000FF[Abyss Dagger] damage +20%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312686] = {
+		unidentifiedDisplayName = "Evil Vigor (Abyss Chaser)",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFCRIT +5.^000000",
+			"^0000FF[Frenzy Shot] damage +40%.^000000",
+			"^0000FF[Chain Reaction Shot] damage +20%.^000000",
+			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
+		},
+		identifiedDisplayName = "Evil Vigor (Abyss Chaser)",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^FA4E09Set^000000",
+			"^FA4E09Evil Spell^000000",
+			"^0000FFCRIT +5.^000000",
+			"^0000FF[Frenzy Shot] damage +40%.^000000",
+			"^0000FF[Chain Reaction Shot] damage +20%.^000000",
 			"^0000FFPhysical damage against opponents of all properties +20%.^000000"
 		},
 		slotCount = 0,
@@ -347678,6 +349778,21 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[314066] = {
+		unidentifiedDisplayName = "Footprint: ROStars",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Displays ROStars footprints when the character moves."
+		},
+		identifiedDisplayName = "Footprint: ROStars",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Displays ROStars footprints when the character moves."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[314094] = {
 		unidentifiedDisplayName = "Graphic: Spirit of Leadership",
 		unidentifiedResourceName = "ROS_BlueSpirit_Effect",
@@ -347798,6 +349913,25 @@ tbl = {
 			"Displays Operation Firebird when the character moves.",
 			"--------------------------",
 			"^008080Displays a graphical effect that can be turned off with /effect.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[314846] = {
+		unidentifiedDisplayName = "Footprint: Blue Star",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Displays Blue Stars when the character moves.",
+			"--------------------------",
+			"^008080Displays a graphic effect that can be turned off with /effect.^000000"
+		},
+		identifiedDisplayName = "Footprint: Blue Star",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Displays Blue Stars when the character moves.",
+			"--------------------------",
+			"^008080Displays a graphic effect that can be turned off with /effect.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -352891,6 +355025,29 @@ tbl = {
 		ClassNum = 2209,
 		costume = false
 	},
+	[400232] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "캡",
+		unidentifiedDescriptionName = {
+			"Unidentified item. Can be identified by using a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Snowman",
+		identifiedResourceName = "Crushed_Snow_Man",
+		identifiedDescriptionName = {
+			"A snowman that was crushed by someone.",
+			"During the event period, MaxHP +250 per 2 Base Levels.",
+			"Increases the recovery amount of Ice Cream by 50%.",
+			"Physical damage to enemies of all grades +2%, MATK +2% per 30 Base Levels.",
+			"^ff0000(This item's options will be deleted when the event ends.)^000000",
+			"Class: ^777777Costume^000000 Defense: ^7777770^000000",
+			"Location: ^777777Upper^000000 Weight: ^7777770^000000",
+			"Required Level: ^7777771^000000",
+			"Jobs: ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2204,
+		costume = true
+	},
 	[400233] = {
 		unidentifiedDisplayName = "Headgear",
 		unidentifiedResourceName = "캡",
@@ -354252,6 +356409,30 @@ tbl = {
 		ClassNum = 2252,
 		costume = true
 	},
+	[400280] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume AI Nabi Mini-Me",
+		identifiedResourceName = "C_AI_Nabi",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: A Scientist’s Escape Log",
+			"Nabi",
+			"\"Meow! Searching for a route.\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Upper^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2259,
+		costume = true
+	},
 	[400287] = {
 		unidentifiedDisplayName = "",
 		unidentifiedResourceName = "리본",
@@ -354336,17 +356517,18 @@ tbl = {
 		costume = true
 	},
 	[400325] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "떠돌이늑대왕투구",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "[Costume]Wondering Wolf Helm",
+		identifiedDisplayName = "[Costume] Wandering Wolf Hat",
 		identifiedResourceName = "떠돌이늑대왕투구",
 		identifiedDescriptionName = {
-			"A hat worn by the nobles of the Tonistark family, who came from the north to escape the cold as winter was approaching.",
+			"It is made of Wolf King's fur, and when worn, you will feel the dignified force of the Northern Wolf Tribe.",
+			"-------------------------",
 			"Type: ^777777Costume^000000",
-			"Equip on: ^777777Upper and Mid^000000",
+			"Equips on: ^777777Upper^000000",
 			"Weight: ^7777770^000000",
 			"Level required: ^7777771^000000",
 			"Classes: ^777777All ^000000"
@@ -354355,10 +356537,10 @@ tbl = {
 		ClassNum = 490
 	},
 	[400327] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
 		identifiedDisplayName = "Pink Stylish Wig",
 		identifiedResourceName = "C_RA_Hair_PK",
@@ -354378,7 +356560,7 @@ tbl = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "캡",
 		unidentifiedDescriptionName = {
-			"Unidentified. Can be identified by using a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
 		identifiedDisplayName = "[Costume] Fox Bamboo Hat",
 		identifiedResourceName = "C_Fox_Bamboo_Hat",
@@ -354630,6 +356812,72 @@ tbl = {
 		ClassNum = 2332,
 		costume = false
 	},
+	[400378] = {
+		unidentifiedDisplayName = "Headgear",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Crown of Good and Evil (Cardinal)",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Crown used by Angels and Demons to spread goodness and evil.",
+			"--------------------------",
+			"Every 3 refines:",
+			"^0000FFPhysical and magical damage against all races +5%.^000000",
+			"Every 4 refines:",
+			"^0000FFMelee physical damage +7%.^000000",
+			"^0000FFHoly property magical damage +7%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFTENA +50.^000000",
+			"Refine +9 or more:",
+			"^0000FFCRIT +5.^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"Refine +11 or more:",
+			"^0000FFPhysical and magical damage +5%.^000000",
+			"^0000FFFixed cast time -0.3 seconds.^000000",
+			"--------------------------",
+			"^CC3D3DGrade D or higher:^000000",
+			"^0000FFMax HP +5%.^000000",
+			"^CC3D3DGrade C or higher:^000000",
+			"^0000FFP.ATK and S.MATK +3.^000000",
+			"^CC3D3DGrade B or higher:^000000",
+			"^0000FFPOW and SPL +2.^000000",
+			"^0000FFAdditional P.ATK and S.MATK +2.^000000",
+			"^CC3D3DGrade A or higher:^000000",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Refine +12 or more:",
+			"^0000FFFixed cast time -0.2 seconds additional.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Sealed Bible^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FFCritical damage +10%.^000000",
+			"^0000FF[Petitio] damage +4%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Petitio] damage +10%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Saint Bringe^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FF[Flamen] damage +4%.^000000",
+			"^0000FF[Arbitrium] damage +5%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Flamen] damage +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Headgear^000000",
+			"Equipped on: ^777777Upper^000000",
+			"DEF: ^77777710^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777710^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
 	[400380] = {
 		unidentifiedDisplayName = "Headgear",
 		unidentifiedResourceName = "헬름",
@@ -354691,6 +356939,138 @@ tbl = {
 			"Equip Level: ^7777772^000000",
 			"Required Level: ^777777215^000000",
 			"Classes: ^777777Meister and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
+	[400383] = {
+		unidentifiedDisplayName = "Headgear",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Crown of Good and Evil (Abyss Chaser)",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Crown used by Angels and Demons to spread goodness and evil.",
+			"--------------------------",
+			"Every 3 refines:",
+			"^0000FFPhysical damage against all races +5%.^000000",
+			"Every 4 refines:",
+			"^0000FFRanged physical damage +7%.^000000",
+			"^0000FFMelee physical damage +7%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFTENA +50.^000000",
+			"Refine +9 or more:",
+			"^0000FFCRIT +5.^000000",
+			"^0000FFAttack speed +5%.^000000",
+			"Refine +11 or more:",
+			"^0000FFPhysical damage +5%.^000000",
+			"^0000FFFixed cast time -0.3 seconds.^000000",
+			"--------------------------",
+			"^CC3D3DGrade D or higher:^000000",
+			"^0000FFMax HP +5%.^000000",
+			"^CC3D3DGrade C or higher:^000000",
+			"^0000FFP.ATK and S.MATK +3.^000000",
+			"^CC3D3DGrade B or higher:^000000",
+			"^0000FFCON and SPL +2.^000000",
+			"^0000FFAdditional P.ATK and S.MATK +2.^000000",
+			"^CC3D3DGrade A or higher:^000000",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Refine +12 or more:",
+			"^0000FFAdditional fixed cast time -0.2 seconds.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Dark Angel Ray Bow^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FF[Chain Reaction Shot] damage +4%.^000000",
+			"^0000FF[Frenzy Shot] damage +5%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Chain Reaction Shot] damage +10%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Holy Light Dagger^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FF[Abyss Dagger] damage +4%.^000000",
+			"^0000FF[Deft Stab] damage +5%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Abyss Dagger] damage +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Headgear^000000",
+			"Equipped on: ^777777Upper^000000",
+			"DEF: ^77777710^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777710^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Abyss Chaser and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
+	[400386] = {
+		unidentifiedDisplayName = "Headgear",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Crown of Good and Evil (Shinkiro & Shiranui)",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Crown used by Angels and Demons to spread goodness and evil.",
+			"--------------------------",
+			"Every 3 refines:",
+			"^0000FFPhysical and magical damage against all races +5%.^000000",
+			"Every 4 refines:",
+			"^0000FFRanged physical damage +7%.^000000",
+			"^0000FFMagical damage of all properties +7%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFTENA +50.^000000",
+			"Refine +9 or more:",
+			"^0000FFAfter-skill delay -5%.^000000",
+			"^0000FFVariable cast time -5%.^000000",
+			"Refine +11 or more:",
+			"^0000FFPhysical and magical damage +5%.^000000",
+			"^0000FFFixed cast time -0.3 seconds.^000000",
+			"--------------------------",
+			"^CC3D3DGrade D or higher:^000000",
+			"^0000FFMax HP +5%.^000000",
+			"^CC3D3DGrade C or higher:^000000",
+			"^0000FFP.ATK and S.MATK +3.^000000",
+			"^CC3D3DGrade B or higher:^000000",
+			"^0000FFPOW and SPL +2.^000000",
+			"^0000FFAdditional P.ATK and S.MATK +2.^000000",
+			"^CC3D3DGrade A or higher:^000000",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Refine +12 or more:",
+			"^0000FFFixed cast time -0.2 seconds additional.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Devil Claw^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FF[Darkening Cannon] damage +4%.^000000",
+			"^0000FF[Red Flame Cannon] damage +5%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Darkening Cannon] damage +10%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09Huuma Shuriken Brilliance^000000",
+			"Every 3 refines of the weapon:",
+			"^0000FF[Huuma Shuriken - Construct] damage +4%.^000000",
+			"^0000FF[Huuma Shuriken - Grasp] damage +5%.^000000",
+			"Weapon Grade B or higher:",
+			"^0000FF[Huuma Shuriken - Construct] damage +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Headgear^000000",
+			"Equipped on: ^777777Top^000000",
+			"DEF: ^77777710^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777710^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Shinkiro, Shiranui and evolutions^000000"
 		},
 		slotCount = 1,
 		ClassNum = 2332,
@@ -355290,6 +357670,29 @@ tbl = {
 		},
 		slotCount = 0,
 		ClassNum = 417,
+		costume = true
+	},
+	[400633] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Chic Peony",
+		identifiedResourceName = "Chic_Peony",
+		identifiedDescriptionName = {
+			"A stylish hat with a bold silhouette that exudes maturity. Its graceful and elegant design is simply enchanting.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Upper^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2380,
 		costume = true
 	},
 	[400656] = {
@@ -356155,10 +358558,10 @@ tbl = {
 			"A legendary celestial dragon, guardian of the waters and ancient winged creatures. Each breath it takes is imbued with the power of the heavens; show reverence and walk with caution, should you ever meet its piercing gaze.",
 			"--------------------------",
 			"[^CD3278During the Event^000000]",
-			"^0000ffDROP Rate +5%.^000000",
-			"^0000ffAll stats +5.^000000",
-			"^0000ffAttack Speed +5%.^000000",
-			"^0000ffEXP gained from defeating monsters +5%.^000000",
+			"^0000FFDROP Rate +10%.^000000",
+			"^0000FFAll stats +5.^000000",
+			"^0000FFAttack Speed +5%.^000000",
+			"^0000FFEXP gained from defeating monsters +5%.^000000",
 			"--------------------------",
 			"Type: ^777777Costume^000000",
 			"Equip on: ^777777Top^000000",
@@ -357133,23 +359536,24 @@ tbl = {
 		costume = true
 	},
 	[410051] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "햇",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Mini Frost",
+		identifiedDisplayName = "[Costume] Falling Snow",
 		identifiedResourceName = "C_Falling_Snow",
 		identifiedDescriptionName = {
-			"Not everyone can play in the snow, and in some Midgard cities it doesn't even snow.",
-			"That's why a great Archmage called Else has created this incredible Costume that makes the weather very frosty around you!",
-			"-------------------------",
+			"Snowflakes that make your eyes sparkle when equipped. A great High Wizard named Else created this costume so that everyone can enjoy falling snowflakes, even in sunny places!",
+			"--------------------------",
 			"^008080Displays a graphic effect that can be turned off with /effect.^000000",
-			"-------------------------",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Type: ^777777Costume^000000",
-			"Equip on: ^777777Mid^000000",
+			"Equips on: ^777777Middle^000000",
 			"Weight: ^7777770^000000",
-			"Level required: ^7777771^000000",
+			"Required level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
@@ -357965,6 +360369,126 @@ tbl = {
 		ClassNum = 2251,
 		costume = true
 	},
+	[410145] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume Agnes Mini-Me",
+		identifiedResourceName = "C_Agnes_Mini",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: The Wealthy Heiress Wants a Quiet Life.",
+			"Agnes Lugenburg",
+			"\"Doesn’t something seem suspicious?\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Middle^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2254,
+		costume = true
+	},
+	[410146] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume Debris Mini-Me",
+		identifiedResourceName = "C_Debris_Mini",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: Ornamental Plants Anyone Can Grow (Practical Guide)",
+			"Debris",
+			"\"Popo, that’s not how you water it.\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Middle^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2255,
+		costume = true
+	},
+	[410147] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume Elena Mini-Me",
+		identifiedResourceName = "C_ElenaVolkova_Mini",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: Elena Volkova, the Great Flame",
+			"Elena Volkova",
+			"\"I’m counting on you, troops!\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Middle^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2256,
+		costume = true
+	},
+	[410148] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume Elumina Mini-Me",
+		identifiedResourceName = "C_Elumina_Mini",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: Elena Volkova, the Great Flame",
+			"Elumina",
+			"\"You’re pretty good at magic, though you’re even better with machines!\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Middle^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2257,
+		costume = true
+	},
+	[410149] = {
+		unidentifiedDisplayName = "Ribbon",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified. Use a [Magnifier] to identify it."
+		},
+		identifiedDisplayName = "Costume Eisen Mini-Me",
+		identifiedResourceName = "C_Berner_Mini",
+		identifiedDescriptionName = {
+			"An item from the automaton series by the Fantasy Collection editorial team.",
+			"VR Book: A Scientist’s Escape Log",
+			"Eisen Werner",
+			"\"Nabi, begin recording\"",
+			"",
+			"This item is available through exchange only.",
+			"Type : ^777777Costume Equipment^000000 DEF : ^7777770^000000",
+			"Position : ^777777Middle^000000 Weight : ^7777770^000000",
+			"Required Level : ^7777771^000000",
+			"Equippable Jobs : ^777777All Jobs^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2258,
+		costume = true
+	},
 	[410156] = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "리본",
@@ -358584,17 +361108,20 @@ tbl = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Page boy candlestick",
+		identifiedDisplayName = "[Costume] Birdcage Candle Holder",
 		identifiedResourceName = "C_Bird_Cage_Candle_Hold",
 		identifiedDescriptionName = {
-			"Colonel Mustard, in the library with the Pajem Candlestick, just lighting up the room. Or did you think it would be something else?",
-			"-------------------------",
+			"A costume candle holder in the shape of a birdcage.",
+			"It has a stylish design with a nice antique feel.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Type: ^777777Costume^000000",
-			"Equip on: ^777777Mid^000000",
+			"Equips on: ^777777Middle^000000",
 			"Weight: ^7777770^000000",
-			"Level required: ^7777771^000000",
+			"Required level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
@@ -359210,6 +361737,30 @@ tbl = {
 		ClassNum = 2748,
 		costume = true
 	},
+	[410556] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Emperor Penguin",
+		identifiedResourceName = "C_Emperor_Penguin",
+		identifiedDescriptionName = {
+			"An Emperor Penguin doll crafted so meticulously that it could easily be mistaken for the real thing.",
+			"It features the large body characteristic of the biggest species of penguin.",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Middle^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2790,
+		costume = true
+	},
 	[410574] = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "리본",
@@ -359489,7 +362040,7 @@ tbl = {
 			"Type: ^777777Headgear^000000",
 			"Equipped on: ^777777Middle^000000",
 			"DEF: ^7777770^000000 MDEF: ^7777770^000000",
-			"Weight: ^7777770^000000",
+			"Weight: ^77777710^000000",
 			"Required Level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
@@ -372531,6 +375082,51 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[470207] = {
+		unidentifiedDisplayName = "Shoes",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Boots of Good and Evil (Cardinal)",
+		identifiedResourceName = "FateSin_Boots_CD",
+		identifiedDescriptionName = {
+			"Boots used in the battle of Angels against Demons.",
+			"--------------------------",
+			"^0000FFMax HP +500.^000000",
+			"^0000FFMax SP +100.^000000",
+			"--------------------------",
+			"Every 2 refines:",
+			"^0000FFMax HP and SP +1%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFPhysical damage +7%.^000000",
+			"Refine +9 or more:",
+			"^0000FFMelee physical damage +10%.^000000",
+			"^0000FFMagical damage of all properties +10%.^000000",
+			"Refine +11 or more:",
+			"^0000FFFixed cast time -0.5 seconds.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Grade C or higher:",
+			"^0000FFPhysical and magical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFP.ATK and S.MATK +7.^000000",
+			"Grade A or higher:",
+			"^0000FFAdditional fixed cast time -0.5 seconds.^000000",
+			"--------------------------",
+			"Type: ^777777Shoes^000000",
+			"DEF: ^77777720^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777760^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777210^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
 	[470221] = {
 		unidentifiedDisplayName = "Footwear",
 		unidentifiedResourceName = "슈즈",
@@ -372571,6 +375167,96 @@ tbl = {
 			"Equip Level: ^7777772^000000",
 			"Required Level: ^777777210^000000",
 			"Classes: ^777777Meister and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[470223] = {
+		unidentifiedDisplayName = "Shoes",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Boots of Good and Evil (Shiranui/Shinkiro)",
+		identifiedResourceName = "FateSin_Boots_SS",
+		identifiedDescriptionName = {
+			"Boots used in the battle of Angels against Demons.",
+			"--------------------------",
+			"^0000FFMax HP +500.^000000",
+			"^0000FFMax SP +100.^000000",
+			"--------------------------",
+			"Every 2 refines:",
+			"^0000FFMax HP and SP +1%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFPhysical damage +7%.^000000",
+			"Refine +9 or more:",
+			"^0000FFMelee physical damage +10%.^000000",
+			"^0000FFMagical damage of all properties +10%.^000000",
+			"Refine +11 or more:",
+			"^0000FFFixed cast time -0.5 seconds.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Grade C or higher:",
+			"^0000FFPhysical and magical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFP.ATK and S.MATK +7.^000000",
+			"Grade A or higher:",
+			"^0000FFAdditional fixed cast time -0.5 seconds.^000000",
+			"--------------------------",
+			"Type: ^777777Shoes^000000",
+			"DEF: ^77777720^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777760^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777210^000000",
+			"Classes: ^777777Shinkiro, Shiranui and evolutions^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[470224] = {
+		unidentifiedDisplayName = "Shoes",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Boots of Good and Evil (Abyss Chaser)",
+		identifiedResourceName = "FateSin_Boots_ABC",
+		identifiedDescriptionName = {
+			"Boots used in the battle of Angels against Demons.",
+			"--------------------------",
+			"^0000FFMax HP +500.^000000",
+			"^0000FFMax SP +100.^000000",
+			"--------------------------",
+			"Every 2 refines:",
+			"^0000FFMax HP and SP +1%.^000000",
+			"--------------------------",
+			"Refine +7 or more:",
+			"^0000FFPhysical damage +7%.^000000",
+			"Refine +9 or more:",
+			"^0000FFRanged physical damage +10%.^000000",
+			"^0000FFMelee physical damage +10%.^000000",
+			"Refine +11 or more:",
+			"^0000FFFixed cast time -0.5 seconds.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFTENA and MTENA +50.^000000",
+			"Grade C or higher:",
+			"^0000FFPhysical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFP.ATK and S.MATK +7.^000000",
+			"Grade A or higher:",
+			"^0000FFFixed cast time -0.5 seconds additional.^000000",
+			"--------------------------",
+			"Type: ^777777Shoes^000000",
+			"DEF: ^77777720^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777760^000000",
+			"Equip Level: ^7777772^000000",
+			"Required Level: ^777777210^000000",
+			"Classes: ^777777Abyss Chaser and evolutions^000000"
 		},
 		slotCount = 1,
 		ClassNum = 0,
@@ -373629,24 +376315,23 @@ tbl = {
 		costume = false
 	},
 	[480055] = {
-		unidentifiedDisplayName = "Equipment Costume",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "후드",
 		unidentifiedDescriptionName = {
-			"Item not identified. You can identify it using a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier].."
 		},
-		identifiedDisplayName = "Rudra's Enchanted Wings",
+		identifiedDisplayName = "[Costume] Celestial Red Angel Wings",
 		identifiedResourceName = "루드라의날개",
 		identifiedDescriptionName = {
-			"Wings blessed by Rudra, The Ancestral God. The flaming petals that escape from this wing are the sign of the power and determination of its God.",
-			"-------------------------",
+			"The red wings of an angel fluttering in the sky.",
+			"The flaming feathers make it look like the wings are alive.",
+			"--------------------------",
 			"^008080Displays the look on the character's back.^000000",
-			"-------------------------",
-			"^ff0000Please note! This item cannot be traded, dropped on the ground or placed in the cart, but it can be transferred to the warehouse.^000000",
-			"-------------------------",
-			"Type: ^777777Costume ^000000",
-			"Equip on: ^777777Garment^000000",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Garment^000000",
 			"Weight: ^7777770^000000",
-			"Level required: ^7777771^000000",
+			"Required Level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
 		slotCount = 0,
@@ -375708,12 +378393,26 @@ tbl = {
 		costume = true
 	},
 	[480204] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "후드",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "[Costume] Blue Back Ribbon Bell",
 		identifiedResourceName = "C_Back_Ribbon_Bell_BU",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"A shiny blue ribbon with a silver bell.",
+			"--------------------------",
+			"^008080Displays the costume on the character's back.^000000",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Garment^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
 		slotCount = 0,
 		ClassNum = 135,
 		costume = true
@@ -375920,17 +378619,19 @@ tbl = {
 		unidentifiedDisplayName = "Costume",
 		unidentifiedResourceName = "후드",
 		unidentifiedDescriptionName = {
-			"Item not identified. Can be identified with a [Magnifier]."
+			"Unidentified item. It can be identified with a [Magnifier]."
 		},
 		identifiedDisplayName = "[Costume] Giant Angeling",
 		identifiedResourceName = "C_Giant_Angeling",
 		identifiedDescriptionName = {
-			"In addition to being extremely cute, this backpack can be used as a pillow during long journeys!",
-			"-------------------------",
-			"^008080Displays the character's back appearance.^000000",
-			"-------------------------",
+			"A very large, stuffed Angeling toy. You will be healed by the happy atmosphere that drifts from the whole Angeling.",
+			"--------------------------",
+			"^008080Displays the costume on the character's back.^000000",
+			"--------------------------",
+			"^0000FFExchangeable for Costume Stone Box 26 at^000000 <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Type: ^777777Costume^000000",
-			"Location: ^777777Garment^000000",
+			"Equips on: ^777777Garment^000000",
 			"Weight: ^7777770^000000",
 			"Required level: ^7777771^000000",
 			"Classes: ^777777All^000000"
@@ -376714,7 +379415,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Item not identified. Can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Glow of the waning moon",
+		identifiedDisplayName = "[Costume] Blue Moon Loli Ruri",
 		identifiedResourceName = "C_Loli_Ruri_Moon_B",
 		identifiedDescriptionName = {
 			"Legend has it that a Loli Ruri, stronger than the rest, decided to make an offering during the Blue Moon. As a reward, her powers increased, but the young woman was never seen again in Nifflheim...",
@@ -377931,6 +380632,29 @@ tbl = {
 		ClassNum = 2828,
 		costume = true
 	},
+	[480810] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Unknown item. To identify it, use a [Magnifying Glass]."
+		},
+		identifiedDisplayName = "[Costume] Magnus Dominus",
+		identifiedResourceName = "Magnus_Dominus",
+		identifiedDescriptionName = {
+			"Representation of the manifestation of the God of all gods.",
+			"--------------------------",
+			"^008080Displays the appearance on the character's back.^000000",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equips on: ^777777Cape^000000",
+			"Weight: ^7777770^000000",
+			"Required level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 307,
+		costume = true
+	},
 	[480812] = {
 		unidentifiedDisplayName = "Garment",
 		unidentifiedResourceName = "후드",
@@ -378334,6 +381058,75 @@ tbl = {
 		ClassNum = 314,
 		costume = true
 	},
+	[480866] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Unknown item. To identify it, use a [Magnifying Glass]."
+		},
+		identifiedDisplayName = "[Costume] Golden Magic Circle",
+		identifiedResourceName = "C_Qualifier26_1st",
+		identifiedDescriptionName = {
+			"A mysterious magical pentacle that radiates stars. It is said to be granted to special individuals who achieved an honorable victory in battle.",
+			"--------------------------",
+			"^008080Displays a graphical effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equip on: ^777777Garment^000000",
+			"Weight: ^7777770^000000",
+			"Required Level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[480867] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Unknown item. To identify it, use a [Magnifying Glass]."
+		},
+		identifiedDisplayName = "[Costume] Scarlet Magic Circle",
+		identifiedResourceName = "C_Qualifier26_2nd",
+		identifiedDescriptionName = {
+			"A mysterious magical pentacle that radiates stars. It is said to be granted to special individuals who had honorable fights.",
+			"--------------------------",
+			"^008080Displays a graphical effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equip on: ^777777Garment^000000",
+			"Weight: ^7777770^000000",
+			"Required Level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[480868] = {
+		unidentifiedDisplayName = "Costume",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Unknown item. To identify it, use a [Magnifying Glass]."
+		},
+		identifiedDisplayName = "[Costume] Bronze Magic Circle",
+		identifiedResourceName = "C_Qualifier26_3rd",
+		identifiedDescriptionName = {
+			"A mysterious magical pentacle that radiates stars. It is said to be granted to special individuals who participated in honorable fights.",
+			"--------------------------",
+			"^008080Displays a graphical effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"Type: ^777777Costume^000000",
+			"Equip on: ^777777Garment^000000",
+			"Weight: ^7777770^000000",
+			"Required Level: ^7777771^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
 	[480926] = {
 		unidentifiedDisplayName = "Cape",
 		unidentifiedResourceName = "후드",
@@ -378599,7 +381392,7 @@ tbl = {
 			"--------------------------",
 			"Type: ^777777Garment^000000",
 			"DEF: ^7777770^000000 MDEF: ^7777770^000000",
-			"Weight: ^7777770^000000",
+			"Weight: ^77777750^000000",
 			"Required Level: ^7777771^000000",
 			"Classes: ^777777All^000000"
 		},
@@ -382242,6 +385035,56 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[490208] = {
+		unidentifiedDisplayName = "Accessory",
+		unidentifiedResourceName = "링",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Palace Ring",
+		identifiedResourceName = "Shield_Ring",
+		identifiedDescriptionName = {
+			"Ring used by Royal Guards who protect the Royal Palace of Prontera.",
+			"--------------------------",
+			"^0000FFMax HP +10%.^000000",
+			"^0000FFPhysical and magical damage against all races +10%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Lindy Hop]^000000",
+			"^0000FF[Ignition Break] cooldown -1.5 seconds.^000000",
+			"For every 2 refine levels of the weapon:",
+			"^0000FFMelee physical damage +3%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Sunflower Boy]^000000",
+			"^0000FF[Tetra Vortex] damage +30%.^000000",
+			"For every 2 refine levels of the weapon:",
+			"^0000FFMagical damage against opponents of all properties +4%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Juliette D Rachel]^000000",
+			"^0000FF[Dark Claw] cooldown -8 seconds.^000000",
+			"For every 2 refine levels of the weapon:",
+			"^0000FFMelee physical damage +3%.^000000",
+			"--------------------------",
+			"^FA4E09Set^000000",
+			"^FA4E09[Stephen Jack Ernest Wolf Card]^000000",
+			"^0000FFPhysical and magical damage against Normal and Boss monsters +10%.^000000",
+			"When performing physical attacks:",
+			"^0000FF3% chance to activate [ATK +200] for 10 seconds.^000000",
+			"When performing magical attacks:",
+			"^0000FF3% chance to activate [MATK +200] for 10 seconds.^000000",
+			"--------------------------",
+			"Type: ^777777Accessory^000000",
+			"DEF: ^7777770^000000 MDEF: ^7777770^000000",
+			"Weight: ^77777710^000000",
+			"Required Level: ^777777100^000000",
+			"Classes: ^777777All^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
 	[490220] = {
 		unidentifiedDisplayName = "Accessory",
 		unidentifiedResourceName = "클립",
@@ -382875,7 +385718,7 @@ tbl = {
 			"^0000FFPhysical and magical damage against Normal and Boss monsters +6%.^000000",
 			"--------------------------",
 			"^FA4E09Set^000000",
-			"^FA4E09[Awakened Humma Clear]^000000",
+			"^FA4E09[Awakened Huuma Clear]^000000",
 			"^0000FFPhysical damage against all races +8%.^000000",
 			"Weapon refine +11 or higher:",
 			"^0000FFFor every 12 total base STR and DEX:^000000",
@@ -389895,6 +392738,54 @@ tbl = {
 		ClassNum = 15,
 		costume = false
 	},
+	[540060] = {
+		unidentifiedDisplayName = "Book",
+		unidentifiedResourceName = "북",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Blessed Bible",
+		identifiedResourceName = "Fate_MagicBook",
+		identifiedDescriptionName = {
+			"Weapon created by an angel of light. It seems to instigate the user to do a good deed.",
+			"--------------------------",
+			"^0000FFSPL +2.^000000",
+			"^0000FFMagical damage +5%.^000000",
+			"^0000FF[Diamond Storm] damage +5%.^000000",
+			"--------------------------",
+			"Refine +5 or more:",
+			"^0000FFAdditional [Diamond Storm] damage +10%.^000000",
+			"Refine +7 or more:",
+			"^0000FFWater and Earth property magic damage +5%.^000000",
+			"Refine +9 or more:",
+			"^0000FFAdditional [Diamond Storm] damage +10%.^000000",
+			"Refine +10 or more:",
+			"^0000FFVariable cast time -10%.^000000",
+			"Refine +11 or more:",
+			"^0000FF[Terra Drive] damage +15%.^000000",
+			"^0000FFAdditional [Diamond Storm] damage +5%.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFAdditional Water and Earth property magical damage +10%.^000000",
+			"Grade C or higher:",
+			"^0000FFMagical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFMagical damage against all races +10%.^000000",
+			"Grade A or higher:",
+			"^0000FFMagical damage against all properties +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Book^000000",
+			"ATK: ^77777760^000000 MATK: ^777777220^000000",
+			"Note: ^777777Indestructible in battle^000000",
+			"Weight: ^77777780^000000",
+			"Weapon Level: ^7777775^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Elemental Master and evolutions^000000"
+		},
+		slotCount = 2,
+		ClassNum = 15,
+		costume = false
+	},
 	[540099] = {
 		unidentifiedDisplayName = "Book",
 		unidentifiedResourceName = "북",
@@ -392380,6 +395271,54 @@ tbl = {
 			"Weapon Level: ^7777775^000000",
 			"Required Level: ^777777190^000000",
 			"Classes: ^777777Super Novice and evolutions^000000"
+		},
+		slotCount = 2,
+		ClassNum = 69,
+		costume = false
+	},
+	[550088] = {
+		unidentifiedDisplayName = "Staff",
+		unidentifiedResourceName = "롯드",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Saint Bringer",
+		identifiedResourceName = "Fate_HolyStick",
+		identifiedDescriptionName = {
+			"Weapon created by an angel of light. It seems to instigate the user to do a good deed.",
+			"--------------------------",
+			"^0000FFSPL +2.^000000",
+			"^0000FFMagical damage +5%.^000000",
+			"^0000FF[Flamen] damage +5%.^000000",
+			"--------------------------",
+			"Refine +5 or more:",
+			"^0000FFAdditional [Flamen] damage +10%.^000000",
+			"Refine +7 or more:",
+			"^0000FFHoly property magical damage +5%.^000000",
+			"Refine +9 or more:",
+			"^0000FFAdditional [Flamen] damage +10%.^000000",
+			"Refine +10 or more:",
+			"^0000FFAfter-skill delay -10%.^000000",
+			"Refine +11 or more:",
+			"^0000FF[Arbitrium] damage +15%.^000000",
+			"^0000FFAdditional [Flamen] damage +5%.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFAdditional Holy property magic damage +10%.^000000",
+			"Grade C or higher:",
+			"^0000FFMagical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFMagical damage against all races +10%.^000000",
+			"Grade A or higher:",
+			"^0000FFMagical damage against all properties +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Staff^000000",
+			"ATK: ^77777760^000000 MATK: ^777777220^000000",
+			"Note: ^777777Indestructible in battle^000000",
+			"Weight: ^777777100^000000",
+			"Weapon Level: ^7777775^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Cardinal and evolutions^000000"
 		},
 		slotCount = 2,
 		ClassNum = 69,
@@ -400480,7 +403419,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Unidentified Item. Use a [Magnifier] to identify."
 		},
-		identifiedDisplayName = "Awakened Humma Clear",
+		identifiedDisplayName = "Awakened Huuma Clear",
 		identifiedResourceName = "Up_Humma_Clear",
 		identifiedDescriptionName = {
 			"Weapon purified from ancestral powers and now emanates youthful energy.",
@@ -400891,7 +403830,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Unidentified item. It can be identified with a [Magnifier]."
 		},
-		identifiedDisplayName = "Awakened Humma Clear-LT",
+		identifiedDisplayName = "Awakened Huuma Clear-LT",
 		identifiedResourceName = "Humma_Clear_LT",
 		identifiedDescriptionName = {
 			"Weapon from an ancient hero that was reformed.",
@@ -400988,6 +403927,54 @@ tbl = {
 		slotCount = 1,
 		ClassNum = 22,
 		EffectID = 1869,
+		costume = false
+	},
+	[650033] = {
+		unidentifiedDisplayName = "Huuma Shuriken",
+		unidentifiedResourceName = "풍마_편익",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Devil Claw",
+		identifiedResourceName = "Sins_Huuma",
+		identifiedDescriptionName = {
+			"Weapon created by a fallen angel. It seems to instigate the user to commit a sin.",
+			"--------------------------",
+			"^0000FFSPL +2.^000000",
+			"^0000FFMagical damage +5%.^000000",
+			"^0000FF[Darkening Cannon] damage +5%.^000000",
+			"--------------------------",
+			"Refine +5 or more:",
+			"^0000FFAdditional [Darkening Cannon] damage +10%.^000000",
+			"Refine +7 or more:",
+			"^0000FFFire and Shadow property magical damage +5%.^000000",
+			"Refine +9 or more:",
+			"^0000FFAdditional [Darkening Cannon] damage +10%.^000000",
+			"Refine +10 or more:",
+			"^0000FFVariable cast time -10%.^000000",
+			"Refine +11 or more:",
+			"^0000FF[Red Flame Cannon] damage +15%.^000000",
+			"^0000FFAdditional [Darkening Cannon] damage +5%.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFAdditional Fire and Shadow property magical damage +10%.^000000",
+			"Grade C or higher:",
+			"^0000FFMagical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFMagical damage against all races +10%.^000000",
+			"Grade A or higher:",
+			"^0000FFMagical damage against all properties +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Huuma Shuriken^000000",
+			"ATK: ^777777100^000000 MATK: ^777777330^000000",
+			"Note: ^777777Indestructible in battle^000000",
+			"Weight: ^777777200^000000",
+			"Weapon Level: ^7777775^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Shinkiro, Shiranui and evolutions^000000"
+		},
+		slotCount = 2,
+		ClassNum = 22,
 		costume = false
 	},
 	[650034] = {
@@ -403233,6 +406220,53 @@ tbl = {
 		slotCount = 1,
 		ClassNum = 17,
 		EffectID = 1869,
+		costume = false
+	},
+	[800026] = {
+		unidentifiedDisplayName = "Pistol",
+		unidentifiedResourceName = "식스슈터",
+		unidentifiedDescriptionName = {
+			"Unidentified item. It can be identified with a [Magnifier]."
+		},
+		identifiedDisplayName = "Devil's Bullet",
+		identifiedResourceName = "Sins_Revolver",
+		identifiedDescriptionName = {
+			"Weapon created by a fallen angel. It seems to instigate the user to commit a sin.",
+			"--------------------------",
+			"^0000FFCON +2.^000000",
+			"^0000FFPhysical damage +5%.^000000",
+			"^0000FF[Only One Bullet] damage +5%.^000000",
+			"--------------------------",
+			"Refine +5 or more:",
+			"^0000FFAdditional [Only One Bullet] damage +10%.^000000",
+			"Refine +7 or more:",
+			"^0000FFRanged physical damage +5%.^000000",
+			"Refine +9 or more:",
+			"^0000FFAdditional [Only One Bullet] damage +10%.^000000",
+			"Refine +10 or more:",
+			"^0000FFAttack speed +10%.^000000",
+			"Refine +11 or more:",
+			"^0000FFAdditional [Only One Bullet] damage +5%.^000000",
+			"^0000FFAdditional ranged physical damage +15%.^000000",
+			"--------------------------",
+			"Grade D or higher:",
+			"^0000FFAdditional ranged physical damage +10%.^000000",
+			"Grade C or higher:",
+			"^0000FFPhysical damage against all sizes +10%.^000000",
+			"Grade B or higher:",
+			"^0000FFPhysical damage against all races +10%.^000000",
+			"Grade A or higher:",
+			"^0000FFPhysical damage against all properties +10%.^000000",
+			"--------------------------",
+			"Type: ^777777Pistol^000000",
+			"ATK: ^777777250^000000 MATK: ^7777770^000000",
+			"Weight: ^777777200^000000",
+			"Weapon Level: ^7777775^000000",
+			"Required Level: ^777777215^000000",
+			"Classes: ^777777Night Watch and evolutions^000000"
+		},
+		slotCount = 2,
+		ClassNum = 17,
 		costume = false
 	},
 	[810000] = {
@@ -410059,7 +413093,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"High quality cotton tuft.",
 			"--------------------------",
-			"Feeds: ^777777Mini Beta^000000",
+			"Feeds: ^777777Little Master Beta^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Cotton Cloud",
@@ -410067,7 +413101,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"High quality cotton tuft.",
 			"--------------------------",
-			"Feeds: ^777777Mini Beta^000000",
+			"Feeds: ^777777Little Master Beta^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -414860,7 +417894,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"An ancient holy water that has been desecrated by some accursed being.",
 			"-------------------------",
-			"Feeds: ^777777Cursed Priest^000000",
+			"Feeds: ^777777Dark Priest^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Desecrated Water",
@@ -414868,7 +417902,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"An ancient holy water that has been desecrated by some accursed being.",
 			"-------------------------",
-			"Feeds: ^777777Cursed Priest^000000",
+			"Feeds: ^777777Dark Priest^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -416616,6 +419650,26 @@ tbl = {
 			"Used as food by the Windcy.",
 			"Can it even be cooked?",
 			"-------------------------",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000709] = {
+		unidentifiedDisplayName = "White Snow",
+		unidentifiedResourceName = "냉기입김",
+		unidentifiedDescriptionName = {
+			"A clump of freshly fallen snow collected together.",
+			"Be careful not to let it melt.",
+			"^ff0000(This item will be deleted when the event ends.)^000000"
+		},
+		identifiedDisplayName = "White Snow",
+		identifiedResourceName = "냉기입김",
+		identifiedDescriptionName = {
+			"A clump of freshly fallen snow collected together.",
+			"Be careful not to let it melt.",
+			"^ff0000(This item will be deleted when the event ends.)^000000",
 			"Weight: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -421818,10 +424872,10 @@ tbl = {
 		costume = false
 	},
 	[1000855] = {
-		unidentifiedDisplayName = "Critical Stone (Dual)",
+		unidentifiedDisplayName = "CRIT +10 Stone (Dual)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
-			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
 			"^0000ffCRIT +10.^000000",
@@ -421829,10 +424883,10 @@ tbl = {
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
-		identifiedDisplayName = "Critical Stone (Dual)",
+		identifiedDisplayName = "CRIT +10 Stone (Dual)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
-			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
 			"^0000ffCRIT +10.^000000",
@@ -421845,23 +424899,412 @@ tbl = {
 		costume = false
 	},
 	[1000856] = {
-		unidentifiedDisplayName = "CON Stone (Dual)",
+		unidentifiedDisplayName = "CON +5 Stone (Dual)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
-			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
 			"^0000ffCON +5.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
-		identifiedDisplayName = "CON Stone (Dual)",
+		identifiedDisplayName = "CON +5 Stone (Dual)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
-			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
 			"^0000ffCON +5.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000857] = {
+		unidentifiedDisplayName = "Archbishop Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Clementia]:",
+			"^0000FFAfter-skill delay -3%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FFMagical damage of all properties +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FFMagical damage against all sizes +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Archbishop Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Clementia]:",
+			"^0000FFAfter-skill delay -3%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FFMagical damage of all properties +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FFMagical damage against all sizes +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000858] = {
+		unidentifiedDisplayName = "Archbishop Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Lauda Agnus]:",
+			"^0000FFVariable cast time -3%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FF[Adoramus] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FF[Judex] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Archbishop Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Lauda Agnus]:",
+			"^0000FFVariable cast time -3%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FF[Adoramus] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FF[Judex] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000859] = {
+		unidentifiedDisplayName = "Archbishop Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Expiatio]:",
+			"^0000FFFixed cast time -0.1 second.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FFMagical damage against all monster races +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FFMagical damage of all properties +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Archbishop Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Expiatio]:",
+			"^0000FFFixed cast time -0.1 second.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop (Garment)^000000",
+			"^0000FFMagical damage against all monster races +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Archbishop II (Garment)^000000",
+			"^0000FFMagical damage of all properties +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000860] = {
+		unidentifiedDisplayName = "Ranger Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per 2 levels of [Main Ranger]:",
+			"^0000FFAfter-skill delay -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF[No Limits] cooldown -45 seconds.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FF[Focused Arrow Strike] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Ranger Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per 2 levels of [Main Ranger]:",
+			"^0000FFAfter-skill delay -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF[No Limits] cooldown -45 seconds.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FF[Focused Arrow Strike] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000861] = {
+		unidentifiedDisplayName = "Ranger Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Trap Research]:",
+			"^0000FFVariable cast time -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF[Arrow Storm] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FF[Aimed Bolt] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Ranger Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Trap Research]:",
+			"^0000FFVariable cast time -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF[Arrow Storm] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FF[Aimed Bolt] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000862] = {
+		unidentifiedDisplayName = "Ranger Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Fear Breeze]:",
+			"^0000FFRanged physical damage +2%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF2% chance to convert 1% of physical damage dealt into SP.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FFPhysical damage against all sizes +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Ranger Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Fear Breeze]:",
+			"^0000FFRanged physical damage +2%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger (Garment)^000000",
+			"^0000FF2% chance to convert 1% of physical damage dealt into SP.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Ranger II (Garment)^000000",
+			"^0000FFPhysical damage against all sizes +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000863] = {
+		unidentifiedDisplayName = "Shadow Chaser Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Urgent Escape]:",
+			"^0000FFAttack speed +2%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FF[Feint Bomb] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FF1% chance to convert 1% of physical damage dealt into SP.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Urgent Escape]:",
+			"^0000FFAttack speed +2%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FF[Feint Bomb] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FF1% chance to convert 1% of physical damage dealt into SP.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000864] = {
+		unidentifiedDisplayName = "Shadow Chaser Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Shadow Formation]:",
+			"^0000FFAfter-skill delay -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FF[Triangle Shot] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FF[Fatal Menace] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Shadow Formation]:",
+			"^0000FFAfter-skill delay -1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FF[Triangle Shot] damage +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FF[Fatal Menace] damage +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000865] = {
+		unidentifiedDisplayName = "Shadow Chaser Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Reproduce]:",
+			"^0000FFRanged physical damage +1%.^000000",
+			"^0000FFMelee physical damage +1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FFPhysical damage against opponents of all properties +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FFPhysical damage against all sizes +15%.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shadow Chaser Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Per level of [Reproduce]:",
+			"^0000FFRanged physical damage +1%.^000000",
+			"^0000FFMelee physical damage +1%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser (Garment)^000000",
+			"^0000FFPhysical damage against opponents of all properties +15%.^000000",
+			"-",
+			"^FA4E09Set^000000",
+			"^FA4E09Shadow Chaser II (Garment)^000000",
+			"^0000FFPhysical damage against all sizes +15%.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
@@ -421944,16 +425387,16 @@ tbl = {
 		unidentifiedResourceName = "Mixed_Fruits_Juice",
 		unidentifiedDescriptionName = {
 			"Fresh fruit juice made by grinding various fruits with high sugar content.",
-			"Familier loves it.",
-			"^ffffff_^000000",
+			"-------------------------",
+			"Feeds: ^777777Familiar^000000",
 			"Weight: ^7777771^000000"
 		},
 		identifiedDisplayName = "Compound Fruit Juice",
 		identifiedResourceName = "Mixed_Fruits_Juice",
 		identifiedDescriptionName = {
 			"Fresh fruit juice made by grinding various fruits with high sugar content.",
-			"Familier loves it.",
-			"^ffffff_^000000",
+			"-------------------------",
+			"Feeds: ^777777Familiar^000000",
 			"Weight: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -421992,7 +425435,7 @@ tbl = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffFEI +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
@@ -422002,7 +425445,32 @@ tbl = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffFEI +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000922] = {
+		unidentifiedDisplayName = "Property Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Property Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
@@ -422011,41 +425479,494 @@ tbl = {
 		costume = false
 	},
 	[1000924] = {
-		unidentifiedDisplayName = "Fantastic bookmark",
+		unidentifiedDisplayName = "Fantasy Book Bookmark",
 		unidentifiedResourceName = "VR_Bookmark",
 		unidentifiedDescriptionName = {
-			"A magical bookmark. It brings back memories of those moments you had reading Fantastic Books. You can use it in the <NAVI>^4D4DFF[Library]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> of Prontera.",
-			"^FF0000Account bound.^000000",
-			"-------------------------",
-			"Weight: ^7777770^000000"
+			"A bookmark exclusively for Fantasy Book. Every time you look at the bookmark, it seems to bring back memories of your experiences in Fantasy Book. Once you've finished reading Fantasy Book, you can use the bookmark on the Table of Contents Fairy to jump to a specific page.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
 		},
-		identifiedDisplayName = "Fantastic bookmark",
+		identifiedDisplayName = "Fantasy Book Bookmark",
 		identifiedResourceName = "VR_Bookmark",
 		identifiedDescriptionName = {
-			"A magical bookmark. It brings back memories of those moments you had reading Fantastic Books. You can use it in the <NAVI>^4D4DFF[Library]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> of Prontera.",
-			"^FF0000Account bound.^000000",
-			"-------------------------",
-			"Weight: ^7777770^000000"
+			"A bookmark exclusively for Fantasy Book. Every time you look at the bookmark, it seems to bring back memories of your experiences in Fantasy Book. Once you've finished reading Fantasy Book, you can use the bookmark on the Table of Contents Fairy to jump to a specific page.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[1000925] = {
-		unidentifiedDisplayName = "Fantastic card",
+		unidentifiedDisplayName = "Fantasy Book Completion Card",
 		unidentifiedResourceName = "VR_Reading_Card",
 		unidentifiedDescriptionName = {
-			"A commemorative card given in thanks to the readers of Fantastic Books! Keep up your literary efforts to collect lots of these. You can use it in the <NAVI>^4D4DFF[Library]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> of Prontera.",
-			"^FF0000Account bound.^000000",
-			"-------------------------",
-			"Weight: ^7777770^000000"
+			"A commemorative card given as a token of appreciation to readers who have finished reading Fantasy Book. Collect plenty of them and show off how much you've read!",
+			"^ffffff<NAVI>^4D4DFF[Souvenir Exchange]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"^ffffff<NAVI>^4D4DFF[Card Exchange]^000000<INFO>prt_elib,22,50,0,100,0,0</INFO></NAVI>^000000"
 		},
-		identifiedDisplayName = "Fantastic card",
+		identifiedDisplayName = "Fantasy Book Completion Card",
 		identifiedResourceName = "VR_Reading_Card",
 		identifiedDescriptionName = {
-			"A commemorative card given in thanks to the readers of Fantastic Books! Keep up your literary efforts to collect lots of these. You can use it in the <NAVI>^4D4DFF[Library]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> of Prontera.",
-			"^FF0000Account bound.^000000",
-			"-------------------------",
+			"A commemorative card given as a token of appreciation to readers who have finished reading Fantasy Book. Collect plenty of them and show off how much you've read!",
+			"^ffffff<NAVI>^4D4DFF[Souvenir Exchange]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"^ffffff<NAVI>^4D4DFF[Card Exchange]^000000<INFO>prt_elib,22,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000926] = {
+		unidentifiedDisplayName = "Butterfly Sticker",
+		unidentifiedResourceName = "VR_Navi_Sticker",
+		unidentifiedDescriptionName = {
+			"A decorative kit featuring Navi, the AI assistant of Eisen Werner. It has the same shape as the face of Navi, the AI assistant. It sticks well to almost anything.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Butterfly Sticker",
+		identifiedResourceName = "VR_Navi_Sticker",
+		identifiedDescriptionName = {
+			"A decorative kit featuring Navi, the AI assistant of Eisen Werner. It has the same shape as the face of Navi, the AI assistant. It sticks well to almost anything.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000927] = {
+		unidentifiedDisplayName = "Reading Record",
+		unidentifiedResourceName = "VR_Book_Tracker",
+		unidentifiedDescriptionName = {
+			"\"...Want a sheet so we can fill it out together?\" A reading record that appears to be in use at Elena's suggestion. The two have already filled out more than half of it.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Reading Record",
+		identifiedResourceName = "VR_Book_Tracker",
+		identifiedDescriptionName = {
+			"\"...Want a sheet so we can fill it out together?\" A reading record that appears to be in use at Elena's suggestion. The two have already filled out more than half of it.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000928] = {
+		unidentifiedDisplayName = "Wrist Guard",
+		unidentifiedResourceName = "VR_Wristband",
+		unidentifiedDescriptionName = {
+			"\"It just feels strange without it.\" Elena's Wrist Guard for combat. She can fight just fine without it now, but she still wears it out of habit.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Wrist Guard",
+		identifiedResourceName = "VR_Wristband",
+		identifiedDescriptionName = {
+			"\"It just feels strange without it.\" Elena's Wrist Guard for combat. She can fight just fine without it now, but she still wears it out of habit.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000929] = {
+		unidentifiedDisplayName = "Metal Cube",
+		unidentifiedResourceName = "VR_Metal_Cube",
+		unidentifiedDescriptionName = {
+			"\"I won't forgive you if you break it!\" A delicate three-dimensional cube puzzle made of metal. Used to inspire creative ideas.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Metal Cube",
+		identifiedResourceName = "VR_Metal_Cube",
+		identifiedDescriptionName = {
+			"\"I won't forgive you if you break it!\" A delicate three-dimensional cube puzzle made of metal. Used to inspire creative ideas.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000930] = {
+		unidentifiedDisplayName = "Heart Cookie",
+		unidentifiedResourceName = "VR_Heart_Cookie",
+		unidentifiedDescriptionName = {
+			"The signature product of a newly established pastry shop opened by Debris. Modeled after a Flame Heart, this cookie tastes like banana despite its appearance.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Heart Cookie",
+		identifiedResourceName = "VR_Heart_Cookie",
+		identifiedDescriptionName = {
+			"The signature product of a newly established pastry shop opened by Debris. Modeled after a Flame Heart, this cookie tastes like banana despite its appearance.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000931] = {
+		unidentifiedDisplayName = "Mini Cannon Kit",
+		unidentifiedResourceName = "VR_Mini_Cannon_Kit",
+		unidentifiedDescriptionName = {
+			"An assembly kit for building a scale model of the Mini Mini Cannon developed by the talented Genetic Demmi Calverin. You can assemble a spring-powered toy.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Mini Cannon Kit",
+		identifiedResourceName = "VR_Mini_Cannon_Kit",
+		identifiedDescriptionName = {
+			"An assembly kit for building a scale model of the Mini Mini Cannon developed by the talented Genetic Demmi Calverin. You can assemble a spring-powered toy.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000932] = {
+		unidentifiedDisplayName = "Four-Leaf Clover Bookmark",
+		unidentifiedResourceName = "VR_4leaf_Bookmark",
+		unidentifiedDescriptionName = {
+			"A bookmark that Spica found in the spring and kept ever since.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Four-Leaf Clover Bookmark",
+		identifiedResourceName = "VR_4leaf_Bookmark",
+		identifiedDescriptionName = {
+			"A bookmark that Spica found in the spring and kept ever since.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000933] = {
+		unidentifiedDisplayName = "Small Notebook and Fountain Pen",
+		unidentifiedResourceName = "VR_Note_Pen",
+		unidentifiedDescriptionName = {
+			"A small notebook and a golden fountain pen. Useful for organizing your thoughts.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Small Notebook and Fountain Pen",
+		identifiedResourceName = "VR_Note_Pen",
+		identifiedDescriptionName = {
+			"A small notebook and a golden fountain pen. Useful for organizing your thoughts.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000934] = {
+		unidentifiedDisplayName = "Knight's Emblem",
+		unidentifiedResourceName = "VR_Knights_Badge",
+		unidentifiedDescriptionName = {
+			"An emblem awarded to a knight of exceptional skill. It has been well maintained and shines brightly.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Knight's Emblem",
+		identifiedResourceName = "VR_Knights_Badge",
+		identifiedDescriptionName = {
+			"An emblem awarded to a knight of exceptional skill. It has been well maintained and shines brightly.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000935] = {
+		unidentifiedDisplayName = "Orange Chocolate",
+		unidentifiedResourceName = "VR_Orange_Chocolate",
+		unidentifiedDescriptionName = {
+			"Orange-flavored chocolate. A secret weapon to offer when the person you serve is in a bad mood.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Orange Chocolate",
+		identifiedResourceName = "VR_Orange_Chocolate",
+		identifiedDescriptionName = {
+			"Orange-flavored chocolate. A secret weapon to offer when the person you serve is in a bad mood.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000936] = {
+		unidentifiedDisplayName = "Teapot and Teacup Set",
+		unidentifiedResourceName = "VR_Tea_Set",
+		unidentifiedDescriptionName = {
+			"A set for taking short breaks. A Teapot and Teacup Set used when dealing with troublesome affairs of state.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Teapot and Teacup Set",
+		identifiedResourceName = "VR_Tea_Set",
+		identifiedDescriptionName = {
+			"A set for taking short breaks. A Teapot and Teacup Set used when dealing with troublesome affairs of state.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000967] = {
+		unidentifiedDisplayName = "Reset Ticket (Stats)",
+		unidentifiedResourceName = "상인영수증",
+		unidentifiedDescriptionName = {
+			"Use this ticket to reset your stats."
+		},
+		identifiedDisplayName = "Reset Ticket (Stats)",
+		identifiedResourceName = "상인영수증",
+		identifiedDescriptionName = {
+			"Use this ticket to reset your stats.",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000968] = {
+		unidentifiedDisplayName = "Sura Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Sura Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000969] = {
+		unidentifiedDisplayName = "Sura Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Sura Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000970] = {
+		unidentifiedDisplayName = "Sura Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Sura Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000971] = {
+		unidentifiedDisplayName = "Mechanic Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Mechanic Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000972] = {
+		unidentifiedDisplayName = "Mechanic Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Mechanic Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000973] = {
+		unidentifiedDisplayName = "Mechanic Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Mechanic Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000974] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000975] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000976] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000983] = {
+		unidentifiedDisplayName = "Reset Ticket (Skills)",
+		unidentifiedResourceName = "상인영수증",
+		unidentifiedDescriptionName = {
+			"Use this ticket to reset your skills."
+		},
+		identifiedDisplayName = "Reset Ticket (Skills)",
+		identifiedResourceName = "상인영수증",
+		identifiedDescriptionName = {
+			"Use this ticket to reset your skills.",
+			"--------------------------",
 			"Weight: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -422078,6 +425999,24 @@ tbl = {
 			"2. The Pass works regardless of whether you have started the quest or not.",
 			"--------------------------",
 			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000998] = {
+		unidentifiedDisplayName = "White Handkerchief",
+		unidentifiedResourceName = "추억의수건",
+		unidentifiedDescriptionName = {
+			"A freshly laundered handkerchief that every great scientist is said to carry.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "White Handkerchief",
+		identifiedResourceName = "추억의수건",
+		identifiedDescriptionName = {
+			"A freshly laundered handkerchief that every great scientist is said to carry.",
+			"^ffffff<NAVI>^4D4DFF[Special Souvenir Exchange Agent]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Weight : ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -422327,24 +426266,299 @@ tbl = {
 		EffectID = 1871,
 		costume = false
 	},
-	[1001055] = {
-		unidentifiedDisplayName = "POD Stone (Dual)",
+	[1001044] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Star Emperor Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001045] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Star Emperor Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001046] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Star Emperor Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001047] = {
+		unidentifiedDisplayName = "Rebellion Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Rebellion Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001048] = {
+		unidentifiedDisplayName = "Rebellion Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Rebellion Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001049] = {
+		unidentifiedDisplayName = "Rebellion Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Rebellion Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001050] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001051] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001052] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001053] = {
+		unidentifiedDisplayName = "Body Stone (Garment)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffPOD +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
-		identifiedDisplayName = "POD Stone (Dual)",
+		identifiedDisplayName = "Body Stone (Garment)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffPOD +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001054] = {
+		unidentifiedDisplayName = "Range Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Range Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001055] = {
+		unidentifiedDisplayName = "POW Stone (Dual)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "POW Stone (Dual)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
@@ -422746,24 +426960,349 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
-	[1001172] = {
-		unidentifiedDisplayName = "Sabsta Stone (Dual)",
+	[1001159] = {
+		unidentifiedDisplayName = "Kagerou Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Kagerou Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001160] = {
+		unidentifiedDisplayName = "Kagerou Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Kagerou Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001161] = {
+		unidentifiedDisplayName = "Kagerou Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Kagerou Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001162] = {
+		unidentifiedDisplayName = "Oboro Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Oboro Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001163] = {
+		unidentifiedDisplayName = "Oboro Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Oboro Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001164] = {
+		unidentifiedDisplayName = "Oboro Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Oboro Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001165] = {
+		unidentifiedDisplayName = "Summoner Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Summoner Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001166] = {
+		unidentifiedDisplayName = "Summoner Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Summoner Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001167] = {
+		unidentifiedDisplayName = "Summoner Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Summoner Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001168] = {
+		unidentifiedDisplayName = "Defense Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Defense Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001169] = {
+		unidentifiedDisplayName = "Defense Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Defense Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001170] = {
+		unidentifiedDisplayName = "Defense Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Defense Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001171] = {
+		unidentifiedDisplayName = "Resistance Stone (Garment)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffSAB and STA +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
-		identifiedDisplayName = "Sabsta Stone (Dual)",
+		identifiedDisplayName = "Resistance Stone (Garment)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
 			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Effect^000000]",
-			"^0000ffSAB and STA +5.^000000",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001172] = {
+		unidentifiedDisplayName = "Tank Stone (Dual)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Tank Stone (Dual)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
@@ -423028,6 +427567,206 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[1001322] = {
+		unidentifiedDisplayName = "Shinkiro Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shinkiro Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001323] = {
+		unidentifiedDisplayName = "Shiranui Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shiranui Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001324] = {
+		unidentifiedDisplayName = "Shadow Cross Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Shadow Cross Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001325] = {
+		unidentifiedDisplayName = "Cardinal Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Cardinal Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001326] = {
+		unidentifiedDisplayName = "Super Novice Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Super Novice Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001327] = {
+		unidentifiedDisplayName = "Super Novice Stone (Upper)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Super Novice Stone (Upper)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001328] = {
+		unidentifiedDisplayName = "Super Novice Stone (Middle)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Super Novice Stone (Middle)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001329] = {
+		unidentifiedDisplayName = "Super Novice Stone (Lower)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Super Novice Stone (Lower)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1001350] = {
 		unidentifiedDisplayName = "Baphomet Egg Ticket",
 		unidentifiedResourceName = "쿠폰",
@@ -423044,6 +427783,81 @@ tbl = {
 			"A ticket that can be exchanged for a Baphomet Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001419] = {
+		unidentifiedDisplayName = "Sky Emperor Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Sky Emperor Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001420] = {
+		unidentifiedDisplayName = "Elemental Master Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Elemental Master Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001421] = {
+		unidentifiedDisplayName = "Meister Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Meister Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -423067,6 +427881,81 @@ tbl = {
 			"^FF0000Account bound.^000000",
 			"-------------------------",
 			"Weight: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001487] = {
+		unidentifiedDisplayName = "Abyss Chaser Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Abyss Chaser Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001488] = {
+		unidentifiedDisplayName = "Diva & Maestro Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Diva & Maestro Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001489] = {
+		unidentifiedDisplayName = "Hyper Novice Stone (Garment)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Hyper Novice Stone (Garment)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffWait for the release of this content.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -423910,6 +428799,44 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[1002235] = {
+		unidentifiedDisplayName = "Malicious Baby Ghost Pet Ticket",
+		unidentifiedResourceName = "쿠폰",
+		unidentifiedDescriptionName = {
+			"A ticket that can be exchanged for a Malicious Baby Ghost Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		identifiedDisplayName = "Malicious Baby Ghost Pet Ticket",
+		identifiedResourceName = "쿠폰",
+		identifiedDescriptionName = {
+			"A ticket that can be exchanged for a Malicious Baby Ghost Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002237] = {
+		unidentifiedDisplayName = "Celine Kimi Pet Ticket",
+		unidentifiedResourceName = "쿠폰",
+		unidentifiedDescriptionName = {
+			"A ticket that can be exchanged for a Celine Kimi Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		identifiedDisplayName = "Celine Kimi Pet Ticket",
+		identifiedResourceName = "쿠폰",
+		identifiedDescriptionName = {
+			"A ticket that can be exchanged for a Celine Kimi Egg with the <NAVI>[Pet Manager]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1002239] = {
 		unidentifiedDisplayName = "Footprint (2D)",
 		unidentifiedResourceName = "발자국이펙트",
@@ -423954,6 +428881,31 @@ tbl = {
 			"^ff0000Footprint (3D)^000000",
 			"^ffffff<NAVI>^4D4DFF[Race La Zad]^000000<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>^000000",
 			"-------------------------",
+			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002286] = {
+		unidentifiedDisplayName = "Footprint Stone: ROStars (Garment)",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffDisplays ROStars footprints when the character moves.^000000",
+			"--------------------------",
+			"Weight: ^77777710^000000"
+		},
+		identifiedDisplayName = "Footprint Stone: ROStars (Garment)",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"^0000ffDisplays ROStars footprints when the character moves.^000000",
+			"--------------------------",
 			"Weight: ^77777710^000000"
 		},
 		slotCount = 0,
@@ -424085,6 +429037,33 @@ tbl = {
 			"^008080Displays a graphic effect that can be turned off with /effect.^000000",
 			"--------------------------",
 			"Weight: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002623] = {
+		unidentifiedDisplayName = "Footprint Stone: Blue Star (Garment)",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,24,121,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Displays Blue Stars when the character moves.",
+			"^008080Displays a graphical effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"Weight: ^7777770^000000"
+		},
+		identifiedDisplayName = "Footprint Stone: Blue Star (Garment)",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Take this stone to the <NAVI>[Fashion Shop]<INFO>mal_in01,24,121,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Effect^000000]",
+			"Displays Blue Stars when the character moves.",
+			"^008080Displays a graphical effect that can be turned off with /effect.^000000",
+			"--------------------------",
+			"Weight: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -424427,7 +429406,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"A type of dried food made by freeze-drying Ice Gangu. It is cold and crunchy like ice, and is a nutritious delicacy favored by the Windcy.",
 			"-------------------------",
-			"^777777Restores approximately 1925 HP^000000.",
+			"^0000FFRestores approximately 1925 HP^000000.",
 			"-------------------------",
 			"Required Level: ^777777200^000000",
 			"Weight: ^7777770.5^000000"
@@ -424652,6 +429631,943 @@ tbl = {
 			"Category : ^777777Throwing Weapon^000000",
 			"Attack : ^77777730^000000",
 			"Weight : ^7777770.1^000000      Attribute : ^777777Holy^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311425] = {
+		unidentifiedDisplayName = "Spell Stone (Dual)",
+		unidentifiedResourceName = "Barmund_Spl",
+		unidentifiedDescriptionName = {"SPL + 5."},
+		identifiedDisplayName = "Spell Stone (Dual)",
+		identifiedResourceName = "Barmund_Spl",
+		identifiedDescriptionName = {"SPL + 5."},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311426] = {
+		unidentifiedDisplayName = "Spell Magic Attack Stone (Garment)",
+		unidentifiedResourceName = "Barmund_Spl",
+		unidentifiedDescriptionName = {
+			"S.Matk + 3.",
+			"When equipped with Magic Power Stone (Top), S.Matk + 1, SPL + 1.",
+			"When equipped with Magic Power Stone (Middle), S.Matk + 1, SPL + 1.",
+			"When equipped with Magic Power Stone (Lower), S.Matk + 1, SPL + 1.",
+			"When equipped with Spell Stone (Dual), S.Matk + 5, SPL + 3."
+		},
+		identifiedDisplayName = "Spell Magic Attack Stone (Garment)",
+		identifiedResourceName = "Barmund_Spl",
+		identifiedDescriptionName = {
+			"S.Matk + 3.",
+			"When equipped with Magic Power Stone (Top), S.Matk + 1, SPL + 1.",
+			"When equipped with Magic Power Stone (Middle), S.Matk + 1, SPL + 1.",
+			"When equipped with Magic Power Stone (Lower), S.Matk + 1, SPL + 1.",
+			"When equipped with Spell Stone (Dual), S.Matk + 5, SPL + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311427] = {
+		unidentifiedDisplayName = "Sura Stone (Top)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Fixed casting -0.1 sec per 2 levels of Rising Dragon.",
+			"When equipped with Sura Stone (Garment), Lightning Ride damage +20%.",
+			"When equipped with Sura Stone II (Garment), Sura's Divine Fist damage +15%."
+		},
+		identifiedDisplayName = "Sura Stone (Top)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Fixed casting -0.1 sec per 2 levels of Rising Dragon.",
+			"When equipped with Sura Stone (Garment), Lightning Ride damage +20%.",
+			"When equipped with Sura Stone II (Garment), Sura's Divine Fist damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311428] = {
+		unidentifiedDisplayName = "Sura Stone (Middle)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Melee physical damage +2% per level of Pressure Point - Activate.",
+			"When equipped with Sura Stone (Garment), Lightning Ride damage +20%.",
+			"When equipped with Sura Stone II (Garment), Fallen Empire damage +15%."
+		},
+		identifiedDisplayName = "Sura Stone (Middle)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Melee physical damage +2% per level of Pressure Point - Activate.",
+			"When equipped with Sura Stone (Garment), Lightning Ride damage +20%.",
+			"When equipped with Sura Stone II (Garment), Fallen Empire damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311429] = {
+		unidentifiedDisplayName = "Sura Stone (Lower)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Pressure Point - Release.",
+			"When equipped with Sura Stone (Garment), Tiger Cannon damage +15%.",
+			"When equipped with Sura Stone II (Garment), Sura's Divine Fist damage +15%."
+		},
+		identifiedDisplayName = "Sura Stone (Lower)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Pressure Point - Release.",
+			"When equipped with Sura Stone (Garment), Tiger Cannon damage +15%.",
+			"When equipped with Sura Stone II (Garment), Sura's Divine Fist damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311430] = {
+		unidentifiedDisplayName = "Mechanic Stone (Top)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Variable casting -1% per level of Fire and Earth Research.",
+			"When equipped with Mechanic Stone (Garment), Axe Tornado damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Boost Knuckle damage +15%."
+		},
+		identifiedDisplayName = "Mechanic Stone (Top)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Variable casting -1% per level of Fire and Earth Research.",
+			"When equipped with Mechanic Stone (Garment), Axe Tornado damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Boost Knuckle damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311431] = {
+		unidentifiedDisplayName = "Mechanic Stone (Middle)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Melee/ranged physical damage +1% each per level of Madogear License.",
+			"When equipped with Mechanic Stone (Garment), Axe Boomerang damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Arms Cannon damage +15%."
+		},
+		identifiedDisplayName = "Mechanic Stone (Middle)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Melee/ranged physical damage +1% each per level of Madogear License.",
+			"When equipped with Mechanic Stone (Garment), Axe Boomerang damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Arms Cannon damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311432] = {
+		unidentifiedDisplayName = "Mechanic Stone (Lower)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Global cooldown -1% per 2 levels of Axe Mastery.",
+			"When equipped with Mechanic Stone (Garment), Power Swing damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Vulcan Arm damage +15%."
+		},
+		identifiedDisplayName = "Mechanic Stone (Lower)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Global cooldown -1% per 2 levels of Axe Mastery.",
+			"When equipped with Mechanic Stone (Garment), Power Swing damage +15%.",
+			"When equipped with Mechanic Stone II (Garment), Vulcan Arm damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311433] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Top)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Global cooldown -1% per 2 levels of New Poison Research.",
+			"When equipped with Guillotine Cross Stone (Garment), Cross Ripper Slasher damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), Counter Slash damage +15%."
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Top)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Global cooldown -1% per 2 levels of New Poison Research.",
+			"When equipped with Guillotine Cross Stone (Garment), Cross Ripper Slasher damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), Counter Slash damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311434] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Middle)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Melee physical damage +2% per level of Dark Illusion.",
+			"When equipped with Guillotine Cross Stone (Garment), Rolling Cutter damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), Cross Impact damage +15%."
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Middle)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Melee physical damage +2% per level of Dark Illusion.",
+			"When equipped with Guillotine Cross Stone (Garment), Rolling Cutter damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), Cross Impact damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311435] = {
+		unidentifiedDisplayName = "Guillotine Cross Stone (Lower)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Cross Ripper Slasher.",
+			"When equipped with Guillotine Cross Stone (Garment), Cross Ripper Slasher damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), physical damage to all race monsters +15% (excluding players)."
+		},
+		identifiedDisplayName = "Guillotine Cross Stone (Lower)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Cross Ripper Slasher.",
+			"When equipped with Guillotine Cross Stone (Garment), Cross Ripper Slasher damage +15%.",
+			"When equipped with Guillotine Cross Stone II (Garment), physical damage to all race monsters +15% (excluding players)."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311460] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Top)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Full Moon Kick damage +3% per level of Blessing of Moon.",
+			"When equipped with Star Emperor Stone (Garment), New Moon Kick damage +15%."
+		},
+		identifiedDisplayName = "Star Emperor Stone (Top)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Full Moon Kick damage +3% per level of Blessing of Moon.",
+			"When equipped with Star Emperor Stone (Garment), New Moon Kick damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311461] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Middle)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Melee physical damage +2% per level of Blessing of Sun.",
+			"When equipped with Star Emperor Stone (Garment), Solar Explosion damage +15%."
+		},
+		identifiedDisplayName = "Star Emperor Stone (Middle)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Melee physical damage +2% per level of Blessing of Sun.",
+			"When equipped with Star Emperor Stone (Garment), Solar Explosion damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311462] = {
+		unidentifiedDisplayName = "Star Emperor Stone (Lower)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Meteor Fall damage +4% per level of Blessing of Star.",
+			"When equipped with Star Emperor Stone (Garment), on physical attack, 2% chance to absorb 1% of damage as SP."
+		},
+		identifiedDisplayName = "Star Emperor Stone (Lower)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Meteor Fall damage +4% per level of Blessing of Star.",
+			"When equipped with Star Emperor Stone (Garment), on physical attack, 2% chance to absorb 1% of damage as SP."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311463] = {
+		unidentifiedDisplayName = "Rebellion Stone (Top)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Physical damage to all size enemies +2% per level of Platinum Alter, Dragon Tail damage +4%.",
+			"When equipped with Rebellion Stone (Garment), Vanishing Buster damage +15%."
+		},
+		identifiedDisplayName = "Rebellion Stone (Top)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Physical damage to all size enemies +2% per level of Platinum Alter, Dragon Tail damage +4%.",
+			"When equipped with Rebellion Stone (Garment), Vanishing Buster damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311464] = {
+		unidentifiedDisplayName = "Rebellion Stone (Middle)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Fire Rain.",
+			"When equipped with Rebellion Stone (Garment), Round Trip damage +15%."
+		},
+		identifiedDisplayName = "Rebellion Stone (Middle)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Fire Rain.",
+			"When equipped with Rebellion Stone (Garment), Round Trip damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311465] = {
+		unidentifiedDisplayName = "Rebellion Stone (Lower)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Fire Dance and Hammer of God damage +4% per level of Hit Barrel.",
+			"When equipped with Rebellion Stone (Garment), fixed casting -0.5 sec."
+		},
+		identifiedDisplayName = "Rebellion Stone (Lower)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Fire Dance and Hammer of God damage +4% per level of Hit Barrel.",
+			"When equipped with Rebellion Stone (Garment), fixed casting -0.5 sec."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311466] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Top)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"All property magic damage +1% per level of Espa.",
+			"When equipped with Soul Reaper Stone (Garment), Espa SP consumption -15%."
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Top)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"All property magic damage +1% per level of Espa.",
+			"When equipped with Soul Reaper Stone (Garment), Espa SP consumption -15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311467] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Middle)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"Magic damage to all size enemies +1% per level of Eshu.",
+			"When equipped with Soul Reaper Stone (Garment), Eshu damage +15%."
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Middle)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"Magic damage to all size enemies +1% per level of Eshu.",
+			"When equipped with Soul Reaper Stone (Garment), Eshu damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311468] = {
+		unidentifiedDisplayName = "Soul Reaper Stone (Lower)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"Soul Explosion cooldown -0.1 sec per level of Curse of Evil Spirit.",
+			"When equipped with Soul Reaper Stone (Garment), fixed casting -0.5 sec."
+		},
+		identifiedDisplayName = "Soul Reaper Stone (Lower)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"Soul Explosion cooldown -0.1 sec per level of Curse of Evil Spirit.",
+			"When equipped with Soul Reaper Stone (Garment), fixed casting -0.5 sec."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311469] = {
+		unidentifiedDisplayName = "Melee Physical Attack Stone (Garment)",
+		unidentifiedResourceName = "Barmund_Pow",
+		unidentifiedDescriptionName = {
+			"P.ATK + 3",
+			"When equipped with Melee Stone (Top), P.ATK + 1, POW + 1.",
+			"When equipped with Melee Stone (Middle), P.ATK + 1, POW + 1.",
+			"When equipped with Melee Stone (Lower), P.ATK + 1, POW + 1.",
+			"When equipped with Power Stone (Dual), P.ATK + 5, POW + 3."
+		},
+		identifiedDisplayName = "Melee Physical Attack Stone (Garment)",
+		identifiedResourceName = "Barmund_Pow",
+		identifiedDescriptionName = {
+			"P.ATK + 3",
+			"When equipped with Melee Stone (Top), P.ATK + 1, POW + 1.",
+			"When equipped with Melee Stone (Middle), P.ATK + 1, POW + 1.",
+			"When equipped with Melee Stone (Lower), P.ATK + 1, POW + 1.",
+			"When equipped with Power Stone (Dual), P.ATK + 5, POW + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311470] = {
+		unidentifiedDisplayName = "Ranged Physical Attack Stone (Garment)",
+		unidentifiedResourceName = "Barmund_Con",
+		unidentifiedDescriptionName = {
+			"P.ATK + 3",
+			"When equipped with Ranged Stone (Top), P.ATK + 1, CON + 1.",
+			"When equipped with Ranged Stone (Middle), P.ATK + 1, CON + 1.",
+			"When equipped with Ranged Stone (Lower), P.ATK + 1, CON + 1.",
+			"When equipped with Concentration Stone (Dual), P.ATK + 5, CON + 3."
+		},
+		identifiedDisplayName = "Ranged Physical Attack Stone (Garment)",
+		identifiedResourceName = "Barmund_Con",
+		identifiedDescriptionName = {
+			"P.ATK + 3",
+			"When equipped with Ranged Stone (Top), P.ATK + 1, CON + 1.",
+			"When equipped with Ranged Stone (Middle), P.ATK + 1, CON + 1.",
+			"When equipped with Ranged Stone (Lower), P.ATK + 1, CON + 1.",
+			"When equipped with Concentration Stone (Dual), P.ATK + 5, CON + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311471] = {
+		unidentifiedDisplayName = "Power Stone (Dual)",
+		unidentifiedResourceName = "Barmund_Pow",
+		unidentifiedDescriptionName = {"POW + 5."},
+		identifiedDisplayName = "Power Stone (Dual)",
+		identifiedResourceName = "Barmund_Pow",
+		identifiedDescriptionName = {"POW + 5."},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311912] = {
+		unidentifiedDisplayName = "Kagerou Stone (Top)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Physical damage to all size enemies +2% per level of Kagerou & Oboro's Right Hand Mastery.",
+			"When equipped with Kagerou Stone (Garment), Wind Demon Shuriken: Wild Bloom damage +25%."
+		},
+		identifiedDisplayName = "Kagerou Stone (Top)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Physical damage to all size enemies +2% per level of Kagerou & Oboro's Right Hand Mastery.",
+			"When equipped with Kagerou Stone (Garment), Wind Demon Shuriken: Wild Bloom damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311913] = {
+		unidentifiedDisplayName = "Kagerou Stone (Middle)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Sixteenth Night.",
+			"When equipped with Kagerou Stone (Garment), Cross Slash damage +25%."
+		},
+		identifiedDisplayName = "Kagerou Stone (Middle)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Sixteenth Night.",
+			"When equipped with Kagerou Stone (Garment), Cross Slash damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311914] = {
+		unidentifiedDisplayName = "Kagerou Stone (Lower)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Eight Directions Kunai damage +5% per level of Clear Mind.",
+			"When equipped with Kagerou Stone (Garment), Eight Directions Kunai damage +25%."
+		},
+		identifiedDisplayName = "Kagerou Stone (Lower)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Eight Directions Kunai damage +5% per level of Clear Mind.",
+			"When equipped with Kagerou Stone (Garment), Eight Directions Kunai damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311915] = {
+		unidentifiedDisplayName = "Oboro Stone (Top)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Magic damage to all size enemies +2% per level of Kagerou & Oboro's Right Hand Mastery.",
+			"When equipped with Oboro Stone (Garment), Ice Spear and Wind Blade damage +25%."
+		},
+		identifiedDisplayName = "Oboro Stone (Top)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Magic damage to all size enemies +2% per level of Kagerou & Oboro's Right Hand Mastery.",
+			"When equipped with Oboro Stone (Garment), Ice Spear and Wind Blade damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311916] = {
+		unidentifiedDisplayName = "Oboro Stone (Middle)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"MSP +3% per level of Clear Mind.",
+			"When equipped with Oboro Stone (Garment), Flame Dragon, Ice Fall, and Cutting Wind damage +30%."
+		},
+		identifiedDisplayName = "Oboro Stone (Middle)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"MSP +3% per level of Clear Mind.",
+			"When equipped with Oboro Stone (Garment), Flame Dragon, Ice Fall, and Cutting Wind damage +30%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311917] = {
+		unidentifiedDisplayName = "Oboro Stone (Lower)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Red Flame Flower, Ice Spear, and Wind Blade damage +4% per level of Sixteenth Night.",
+			"When equipped with Oboro Stone (Garment), variable casting -15%."
+		},
+		identifiedDisplayName = "Oboro Stone (Lower)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Red Flame Flower, Ice Spear, and Wind Blade damage +4% per level of Sixteenth Night.",
+			"When equipped with Oboro Stone (Garment), variable casting -15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311918] = {
+		unidentifiedDisplayName = "Summoner Stone (Top)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Lunatic Carrot Beat damage +5% per level of Picky Peck.",
+			"Catnip Meteor damage +5% per level of Silvervine Stem Spear.",
+			"When equipped with Doram Stone (Garment), fixed casting -0.5 sec."
+		},
+		identifiedDisplayName = "Summoner Stone (Top)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Lunatic Carrot Beat damage +5% per level of Picky Peck.",
+			"Catnip Meteor damage +5% per level of Silvervine Stem Spear.",
+			"When equipped with Doram Stone (Garment), fixed casting -0.5 sec."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311919] = {
+		unidentifiedDisplayName = "Summoner Stone (Middle)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Variable casting -2% per level of Fresh Shrimp.",
+			"When equipped with Doram Stone (Garment), Catnip Meteor damage +25%."
+		},
+		identifiedDisplayName = "Summoner Stone (Middle)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Variable casting -2% per level of Fresh Shrimp.",
+			"When equipped with Doram Stone (Garment), Catnip Meteor damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311920] = {
+		unidentifiedDisplayName = "Summoner Stone (Lower)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Arclouse Dash.",
+			"When equipped with Doram Stone (Garment), Lunatic Carrot Beat damage +25%."
+		},
+		identifiedDisplayName = "Summoner Stone (Lower)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Arclouse Dash.",
+			"When equipped with Doram Stone (Garment), Lunatic Carrot Beat damage +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311921] = {
+		unidentifiedDisplayName = "Defense Stone (Top)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4.",
+			"When equipped with Defense Stone (Middle) and Defense Stone (Lower), DEF + 100, MDEF + 25, RES + 5, MRES + 5."
+		},
+		identifiedDisplayName = "Defense Stone (Top)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4.",
+			"When equipped with Defense Stone (Middle) and Defense Stone (Lower), DEF + 100, MDEF + 25, RES + 5, MRES + 5."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311922] = {
+		unidentifiedDisplayName = "Defense Stone (Middle)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		identifiedDisplayName = "Defense Stone (Middle)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311923] = {
+		unidentifiedDisplayName = "Defense Stone (Lower)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		identifiedDisplayName = "Defense Stone (Lower)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311924] = {
+		unidentifiedDisplayName = "Resist Defense Stone (Garment)",
+		unidentifiedResourceName = "투명한보석",
+		unidentifiedDescriptionName = {
+			"DEF + 100, MDEF + 25, RES + 20, MRES + 20.",
+			"When equipped with Defense Stone (Top), Defense Stone (Middle), and Defense Stone (Lower), RES + 10, MRES + 10.",
+			"When equipped with Stamina Wisdom Stone (Dual), RES + 15, MRES + 15."
+		},
+		identifiedDisplayName = "Resist Defense Stone (Garment)",
+		identifiedResourceName = "투명한보석",
+		identifiedDescriptionName = {
+			"DEF + 100, MDEF + 25, RES + 20, MRES + 20.",
+			"When equipped with Defense Stone (Top), Defense Stone (Middle), and Defense Stone (Lower), RES + 10, MRES + 10.",
+			"When equipped with Stamina Wisdom Stone (Dual), RES + 15, MRES + 15."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311925] = {
+		unidentifiedDisplayName = "Stamina Wisdom Stone (Dual)",
+		unidentifiedResourceName = "초록색보석",
+		unidentifiedDescriptionName = {
+			"STA + 5, WIS + 5."
+		},
+		identifiedDisplayName = "Stamina Wisdom Stone (Dual)",
+		identifiedResourceName = "초록색보석",
+		identifiedDescriptionName = {
+			"STA + 5, WIS + 5."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312398] = {
+		unidentifiedDisplayName = "Shinkiro Stone (Garment)",
+		unidentifiedResourceName = "Kagerou_Figure",
+		unidentifiedDescriptionName = {
+			"Kunai - Distortion damage +5%.",
+			"When equipped with Kagerou Stone (Top), Kunai - Distortion damage +10%.",
+			"When equipped with Kagerou Stone (Middle), Wind Demon Shuriken - Construction damage +10%.",
+			"When equipped with Kagerou Stone (Lower), ranged physical damage +3% per level of Permeation."
+		},
+		identifiedDisplayName = "Shinkiro Stone (Garment)",
+		identifiedResourceName = "Kagerou_Figure",
+		identifiedDescriptionName = {
+			"Kunai - Distortion damage +5%.",
+			"When equipped with Kagerou Stone (Top), Kunai - Distortion damage +10%.",
+			"When equipped with Kagerou Stone (Middle), Wind Demon Shuriken - Construction damage +10%.",
+			"When equipped with Kagerou Stone (Lower), ranged physical damage +3% per level of Permeation."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312399] = {
+		unidentifiedDisplayName = "Shiranui Stone (Garment)",
+		unidentifiedResourceName = "Oboro_Figure",
+		unidentifiedDescriptionName = {
+			"Dark Strike damage +10%.",
+			"When equipped with Oboro Stone (Top), Red Flame Cannon damage +10%.",
+			"When equipped with Oboro Stone (Middle), variable casting -3% per level of Melting.",
+			"When equipped with Oboro Stone (Lower), Lightning Cannon damage +10%."
+		},
+		identifiedDisplayName = "Shiranui Stone (Garment)",
+		identifiedResourceName = "Oboro_Figure",
+		identifiedDescriptionName = {
+			"Dark Strike damage +10%.",
+			"When equipped with Oboro Stone (Top), Red Flame Cannon damage +10%.",
+			"When equipped with Oboro Stone (Middle), variable casting -3% per level of Melting.",
+			"When equipped with Oboro Stone (Lower), Lightning Cannon damage +10%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312400] = {
+		unidentifiedDisplayName = "Shadow Cross Stone (Garment)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Critical damage +4% per 2 levels of Shadow Sense.",
+			"When equipped with Guillotine Cross Stone (Top), Impact Crater damage +10%.",
+			"When equipped with Guillotine Cross Stone (Middle), Eternal Slash damage +10%.",
+			"When equipped with Guillotine Cross Stone (Lower), C.RATE + 1 per level of Shadow Sense."
+		},
+		identifiedDisplayName = "Shadow Cross Stone (Garment)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Critical damage +4% per 2 levels of Shadow Sense.",
+			"When equipped with Guillotine Cross Stone (Top), Impact Crater damage +10%.",
+			"When equipped with Guillotine Cross Stone (Middle), Eternal Slash damage +10%.",
+			"When equipped with Guillotine Cross Stone (Lower), C.RATE + 1 per level of Shadow Sense."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312401] = {
+		unidentifiedDisplayName = "Cardinal Stone (Garment)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"Flamen damage +5%.",
+			"When equipped with Arch Bishop Stone (Top), Flamen damage +10%.",
+			"When equipped with Arch Bishop Stone (Middle), holy property magic damage +3% per 2 levels of Fidus Animus.",
+			"When equipped with Arch Bishop Stone (Lower), Arbitrium damage +10%."
+		},
+		identifiedDisplayName = "Cardinal Stone (Garment)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"Flamen damage +5%.",
+			"When equipped with Arch Bishop Stone (Top), Flamen damage +10%.",
+			"When equipped with Arch Bishop Stone (Middle), holy property magic damage +3% per 2 levels of Fidus Animus.",
+			"When equipped with Arch Bishop Stone (Lower), Arbitrium damage +10%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312402] = {
+		unidentifiedDisplayName = "Super Novice Stone (Garment)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"When Break Through is learned to level 5, Wind Cutter can be used at level 5.",
+			"When Transcendence is learned to level 5, Judex can be used at level 10.",
+			"When equipped with Paladin Stone (Top), DEF + 120, MDEF + 15.",
+			"When equipped with High Wizard Stone (Middle), Judex damage +3% per level of Transcendence.",
+			"When equipped with Stalker Stone (Lower), Wind Cutter damage +3% per level of Break Through."
+		},
+		identifiedDisplayName = "Super Novice Stone (Garment)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"When Break Through is learned to level 5, Wind Cutter can be used at level 5.",
+			"When Transcendence is learned to level 5, Judex can be used at level 10.",
+			"When equipped with Paladin Stone (Top), DEF + 120, MDEF + 15.",
+			"When equipped with High Wizard Stone (Middle), Judex damage +3% per level of Transcendence.",
+			"When equipped with Stalker Stone (Lower), Wind Cutter damage +3% per level of Break Through."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312403] = {
+		unidentifiedDisplayName = "Super Novice Stone (Top)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Variable casting -3% per level of Transcendence.",
+			"When equipped with Super Novice Stone (Garment), Judex damage +3% per level of Transcendence."
+		},
+		identifiedDisplayName = "Super Novice Stone (Top)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Variable casting -3% per level of Transcendence.",
+			"When equipped with Super Novice Stone (Garment), Judex damage +3% per level of Transcendence."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312404] = {
+		unidentifiedDisplayName = "Super Novice Stone (Middle)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Melee physical damage +2% per level of Break Through.",
+			"When equipped with Super Novice Stone (Garment), Wind Cutter damage +3% per level of Break Through."
+		},
+		identifiedDisplayName = "Super Novice Stone (Middle)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Melee physical damage +2% per level of Break Through.",
+			"When equipped with Super Novice Stone (Garment), Wind Cutter damage +3% per level of Break Through."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312405] = {
+		unidentifiedDisplayName = "Super Novice Stone (Lower)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"When Angel, Help Me! is used, all property magic damage +15% for 300 seconds.",
+			"When equipped with Super Novice Stone (Garment), MHP + 15%."
+		},
+		identifiedDisplayName = "Super Novice Stone (Lower)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"When Angel, Help Me! is used, all property magic damage +15% for 300 seconds.",
+			"When equipped with Super Novice Stone (Garment), MHP + 15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312476] = {
+		unidentifiedDisplayName = "Sky Emperor Stone (Garment)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"CRI + 10, physical damage to all race monsters +1% per 2 levels of Heavenly Skill (excluding players).",
+			"When equipped with Star Emperor Stone (Top), CRI + 1, C.RATE + 1 per 2 levels of Tactics Mastery.",
+			"When equipped with Star Emperor Stone (Middle), Taecheon Ilyang damage +10%.",
+			"When equipped with Star Emperor Stone (Lower), Cheonyang damage +15%."
+		},
+		identifiedDisplayName = "Sky Emperor Stone (Garment)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"CRI + 10, physical damage to all race monsters +1% per 2 levels of Heavenly Skill (excluding players).",
+			"When equipped with Star Emperor Stone (Top), CRI + 1, C.RATE + 1 per 2 levels of Tactics Mastery.",
+			"When equipped with Star Emperor Stone (Middle), Taecheon Ilyang damage +10%.",
+			"When equipped with Star Emperor Stone (Lower), Cheonyang damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312477] = {
+		unidentifiedDisplayName = "Elemental Master Stone (Garment)",
+		unidentifiedResourceName = "Professor_Figure",
+		unidentifiedDescriptionName = {
+			"Fire property and poison property magic damage +2% each per level of Increasing Activity.",
+			"When equipped with Sorcerer Stone (Top), Conflagration and Terra Drive damage +10%.",
+			"When equipped with Sorcerer Stone (Middle), Venom Swamp damage +10%.",
+			"When equipped with Sorcerer Stone (Lower), magic damage to all property enemies +3% per level of Spell Enchanting."
+		},
+		identifiedDisplayName = "Elemental Master Stone (Garment)",
+		identifiedResourceName = "Professor_Figure",
+		identifiedDescriptionName = {
+			"Fire property and poison property magic damage +2% each per level of Increasing Activity.",
+			"When equipped with Sorcerer Stone (Top), Conflagration and Terra Drive damage +10%.",
+			"When equipped with Sorcerer Stone (Middle), Venom Swamp damage +10%.",
+			"When equipped with Sorcerer Stone (Lower), magic damage to all property enemies +3% per level of Spell Enchanting."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312478] = {
+		unidentifiedDisplayName = "Meister Stone (Garment)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Device Creation.",
+			"When equipped with Mechanic Stone (Top), Triple Laser damage +10%.",
+			"When equipped with Mechanic Stone (Middle), physical damage to all size enemies +3% per 2 levels of Two Axe Defending.",
+			"When equipped with Mechanic Stone (Lower), Spark Blaster damage +15%."
+		},
+		identifiedDisplayName = "Meister Stone (Garment)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Device Creation.",
+			"When equipped with Mechanic Stone (Top), Triple Laser damage +10%.",
+			"When equipped with Mechanic Stone (Middle), physical damage to all size enemies +3% per 2 levels of Two Axe Defending.",
+			"When equipped with Mechanic Stone (Lower), Spark Blaster damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312692] = {
+		unidentifiedDisplayName = "Abyss Chaser Stone (Garment)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"Physical damage to all race monsters +1% per 2 levels of Frenzy Shot (excluding players).",
+			"When equipped with Shadow Chaser Stone (Top), physical damage to all size enemies +3% per 2 levels of Dagger & Bow Mastery.",
+			"When equipped with Shadow Chaser Stone (Middle), CRI + 10, Frenzy Shot damage +10%.",
+			"When equipped with Shadow Chaser Stone (Lower), Chain Reaction Shot damage +15%."
+		},
+		identifiedDisplayName = "Abyss Chaser Stone (Garment)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"Physical damage to all race monsters +1% per 2 levels of Frenzy Shot (excluding players).",
+			"When equipped with Shadow Chaser Stone (Top), physical damage to all size enemies +3% per 2 levels of Dagger & Bow Mastery.",
+			"When equipped with Shadow Chaser Stone (Middle), CRI + 10, Frenzy Shot damage +10%.",
+			"When equipped with Shadow Chaser Stone (Lower), Chain Reaction Shot damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312693] = {
+		unidentifiedDisplayName = "Troubadour & Trouvere Stone (Garment)",
+		unidentifiedResourceName = "ClownGypsy_Figure",
+		unidentifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Rhythm Shooting.",
+			"When equipped with Wanderer & Minstrel Stone (Top), physical damage to all property enemies +3% per level of Stage Manner.",
+			"When equipped with Wanderer & Minstrel Stone (Middle), Rose Blossom damage +10%.",
+			"When equipped with Wanderer & Minstrel Stone (Lower), P.ATK + 3, Rhythm Shooting damage +15%."
+		},
+		identifiedDisplayName = "Troubadour & Trouvere Stone (Garment)",
+		identifiedResourceName = "ClownGypsy_Figure",
+		identifiedDescriptionName = {
+			"Ranged physical damage +2% per level of Rhythm Shooting.",
+			"When equipped with Wanderer & Minstrel Stone (Top), physical damage to all property enemies +3% per level of Stage Manner.",
+			"When equipped with Wanderer & Minstrel Stone (Middle), Rose Blossom damage +10%.",
+			"When equipped with Wanderer & Minstrel Stone (Lower), P.ATK + 3, Rhythm Shooting damage +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312694] = {
+		unidentifiedDisplayName = "Hyper Novice Stone (Garment)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Napalm Vulcan Strike damage +10%.",
+			"Water, wind, and fire property magic damage +1% each per level of Self-Study - Magic.",
+			"When equipped with Super Novice Stone (Top), magic damage to all property enemies +3% per 2 levels of Jack Frost Nova.",
+			"When equipped with Super Novice Stone (Middle), S.MATK + 5, Jupiter Thunder Storm damage +10%.",
+			"When equipped with Super Novice Stone (Lower), Jack Frost Nova damage +10%."
+		},
+		identifiedDisplayName = "Hyper Novice Stone (Garment)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Napalm Vulcan Strike damage +10%.",
+			"Water, wind, and fire property magic damage +1% each per level of Self-Study - Magic.",
+			"When equipped with Super Novice Stone (Top), magic damage to all property enemies +3% per 2 levels of Jack Frost Nova.",
+			"When equipped with Super Novice Stone (Middle), S.MATK + 5, Jupiter Thunder Storm damage +10%.",
+			"When equipped with Super Novice Stone (Lower), Jack Frost Nova damage +10%."
 		},
 		slotCount = 0,
 		ClassNum = 0,

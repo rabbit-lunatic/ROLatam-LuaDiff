@@ -251,8 +251,8 @@
     },
     "sgDmDA": {
         "en-US": "[Phase]\nLet's see... a guest.\nI like people who know what they want.\nCheck the modifiable items in <TIPBOX>[List]<INFO>9163</INFO></TIPBOX>.\nFor anything else, just tell me what you want.",
-        "pt-BR": "[Fase]\nVamos ver... um visitante.\nGosto de pessoas decididas.\nVeja os itens modificáveis em <TIPBOX>[Lista]<INFO>9163</INFO></TIPBOX>.\nCaso contrário, diga o que deseja.",
-        "es-ES": "[Fase]\nVeamos... un visitante.\nMe gustan las personas decididas.\nConsulta los objetos en <TIPBOX>[Lista]<INFO>9163</INFO></TIPBOX>.\nSi no, dime qué necesitas."
+        "pt-BR": "[Fase]\nVamos ver... um visitante.\nGosto de pessoas decididas.\nVeja os itens modificáveis em <TIPBOX>[Rista]<INFO>9163</INFO></TIPBOX>.\nCaso contrário, diga o que deseja.",
+        "es-ES": "[Fase]\nVeamos... un visitante.\nMe gustan las personas decididas.\nConsulta los objetos en <TIPBOX>[Rista]<INFO>9163</INFO></TIPBOX>.\nSi no, dime qué necesitas."
     },
     "swDmDA": {
         "en-US": "Thanatos Weapons",
@@ -376,8 +376,8 @@
     },
     "ywDmDA": {
         "en-US": "[Daesu]\nOh my, welcome. Welcome.\nThis is Team Presa.\nWhat would you like to modify?\nCheck the modifiable items in <TIPBOX>[List]<INFO>9164</INFO></TIPBOX>.",
-        "pt-BR": "[Daesu]\nOh, bem-vindo(a). Seja bem-vindo(a).\nAqui é a Equipe Presa.\nO que você gostaria de reformar?\nVerifique os itens reformáveis em <TIPBOX>[Lista]<INFO>9164</INFO></TIPBOX>.",
-        "es-ES": "[Daesu]\nOh, bienvenido(a). Sea bienvenido(a).\nAquí está el Equipo Presa.\n¿Qué te gustaría reformar?\nConsulta los objetos reformables en <TIPBOX>[Lista]<INFO>9164</INFO></TIPBOX>."
+        "pt-BR": "[Daesu]\nOh, bem-vindo(a). Seja bem-vindo(a).\nAqui é a Equipe Presa.\nO que você gostaria de reformar?\nVerifique os itens reformáveis em <TIPBOX>[Rista]<INFO>9164</INFO></TIPBOX>.",
+        "es-ES": "[Daesu]\nOh, bienvenido(a). Sea bienvenido(a).\nAquí está el Equipo Presa.\n¿Qué te gustaría reformar?\nConsulta los objetos reformables en <TIPBOX>[Rista]<INFO>9164</INFO></TIPBOX>."
     },
     "zADmDA": {
         "en-US": "Armor",
@@ -457,7 +457,7 @@
     "2wDmDA": {
         "en-US": "[Stack]\nWould you like to see Team Licht's achievements?\nWe are truly the pride of this laboratory.\nWhat would you like to modify?\nModifiable items are listed in <TIPBOX>[List]<INFO>9166</INFO></TIPBOX>.",
         "pt-BR": "[Stack]\nGostaria de ver os resultados da Equipe Licht?\nNós somos verdadeiramente o orgulho deste laboratório.\nO que você gostaria de reformar?\nOs itens reformáveis estão listados em <TIPBOX>[Lista]<INFO>9166</INFO></TIPBOX>.",
-        "es-ES": "[Stack]\n¿Te gustaría ver los resultados del Equipo Licht?\nSomos verdaderamente el orgullo de este laboratorio.\n¿Qué te gustaría reformar?\nLos objetos reformables están listados en <TIPBOX>[Lista]<INFO>9166</INFO></TIPBOX>."
+        "es-ES": "[Stack]\n¿Te gustaría ver los resultados del Equipo Licht?\nSomos verdaderamente el orgullo de este laboratorio.\n¿Qué te gustaría reformar?\nLos objetos reformables están listados en <TIPBOX>[Rista]<INFO>9166</INFO></TIPBOX>."
     },
     "3ADmDA": {
         "en-US": "Special Equipment Armor",

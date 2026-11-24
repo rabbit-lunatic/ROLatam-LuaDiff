@@ -2323,5 +2323,60 @@
         "en-US": "Sorcerer Stone({0}left)",
         "pt-BR": "Pedra de Feiticeiro (Baixo) ({0} un)",
         "es-ES": "Piedra de Brujo (Inferior) ({0} un)"
+    },
+    "kWXDCQ": {
+        "en-US": "Arch Bishop Stone({0}left)",
+        "pt-BR": "Pedra de Arcebispo (Topo) ({0}un)",
+        "es-ES": "Piedra de Arzobispo (Superior) ({0}un)"
+    },
+    "kmXDCQ": {
+        "en-US": "Ranger Stone({0}left)",
+        "pt-BR": "Pedra de Sentinela (Topo) ({0}un)",
+        "es-ES": "Piedra de Guardabosques (Superior) ({0}un)"
+    },
+    "k2XDCQ": {
+        "en-US": "Shadow Chaser Stone({0}left)",
+        "pt-BR": "Pedra de Desordeiro (Topo) ({0}un)",
+        "es-ES": "Piedra de Cazador de Sombras (Superior) ({0}un)"
+    },
+    "lGXDCQ": {
+        "en-US": "Arch Bishop Stone({0}left)",
+        "pt-BR": "Pedra de Arcebispo (Meio) ({0}un)",
+        "es-ES": "Piedra de Arzobispo (Medio) ({0}un)"
+    },
+    "lWXDCQ": {
+        "en-US": "Ranger Stone({0}left)",
+        "pt-BR": "Pedra de Sentinela (Meio) ({0}un)",
+        "es-ES": "Piedra de Guardabosques (Medio) ({0}un)"
+    },
+    "lmXDCQ": {
+        "en-US": "Shadow Chaser Stone({0}left)",
+        "pt-BR": "Pedra de Desordeiro (Meio) ({0}un)",
+        "es-ES": "Piedra de Cazador de Sombras (Medio) ({0}un)"
+    },
+    "l2XDCQ": {
+        "en-US": "Arch Bishop Stone({0}left)",
+        "pt-BR": "Pedra de Arcebispo (Baixo) ({0}un)",
+        "es-ES": "Piedra de Arzobispo (Inferior) ({0}un)"
+    },
+    "mGXDCQ": {
+        "en-US": "Ranger Stone({0}left)",
+        "pt-BR": "Pedra de Sentinela (Baixo) ({0}un)",
+        "es-ES": "Piedra de Guardabosques (Inferior) ({0}un)"
+    },
+    "mWXDCQ": {
+        "en-US": "Shadow Chaser Stone({0}left)",
+        "pt-BR": "Pedra de Desordeiro (Baixo) ({0}un)",
+        "es-ES": "Piedra de Cazador de Sombras (Inferior) ({0}un)"
+    },
+    "mmXDCQ": {
+        "en-US": "ROStars Footprints ({0} left)",
+        "pt-BR": "Pedra de Pegadas ROStars (Capa) ({0}un)",
+        "es-ES": "Piedra de Huellas ROStars (Capa) ({0}un)"
+    },
+    "m2XDCQ": {
+        "en-US": "Blue Star Footprints ({0} left)",
+        "pt-BR": "Pedra de Pegadas da Estrela Azul (Capa) ({0}un)",
+        "es-ES": "Piedra de Huellas de la Estrella Azul (Capa) ({0}un)"
     }
 }

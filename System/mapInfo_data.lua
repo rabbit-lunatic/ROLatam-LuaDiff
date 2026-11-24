@@ -957,7 +957,11 @@ mapTbl_data = {
 	["1@iwp.rsw"] = {backgroundBmp = "field2_s2", notifyEnter = true},
 	["1@jorchs.rsw"] = {backgroundBmp = "noname_s2", notifyEnter = true},
 	["1@jorlab.rsw"] = {backgroundBmp = "noname_s2", notifyEnter = true},
-	["1@whl.rsw"] = {backgroundBmp = "noname", notifyEnter = true}
+	["1@whl.rsw"] = {backgroundBmp = "noname", notifyEnter = true},
+	["prt_elib.rsw"] = {backgroundBmp = "village_s1", notifyEnter = true},
+	["1@vrcas.rsw"] = {backgroundBmp = "village", notifyEnter = true},
+	["1@vrev.rsw"] = {backgroundBmp = "dungeon", notifyEnter = true},
+	["1@vrgen.rsw"] = {backgroundBmp = "noname", notifyEnter = true}
 }
 function main()
 	for name, info in pairs(mapTbl) do

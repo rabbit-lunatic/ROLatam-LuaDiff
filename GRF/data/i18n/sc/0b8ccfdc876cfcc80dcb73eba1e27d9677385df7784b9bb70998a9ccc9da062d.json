@@ -2,7 +2,7 @@
     "4OKaCw": {
         "en-US": "Pet Manager",
         "pt-BR": "Gerente de Mascotes",
-        "es-ES": "Gerente de Mascota"
+        "es-ES": "Gerente de Mascotas"
     },
     "4eKaCw": {
         "en-US": "[Wheel Prize]",
@@ -47,7 +47,7 @@
     "6eKaCw": {
         "en-US": "[Pet Manager]\nHello.\nI'm here to exchange the pet tickets you received from the roulette event.",
         "pt-BR": "[Gerente de Mascotes]\nOlá.\nEstou aqui para trocar os tickets de mascote que você recebeu no evento da roleta.",
-        "es-ES": "[Gerente de Mascota]\nHola.\nEstoy aquí para cambiar los Tickets de la mascota que recibiste en el evento de la ruleta."
+        "es-ES": "[Gerente de Mascotas]\nHola.\nEstoy aquí para cambiar los Tickets de la mascota que recibiste en el evento de la ruleta."
     },
     "6uKaCw": {
         "en-US": "Exchange Tickets",
@@ -62,7 +62,7 @@
     "7OKaCw": {
         "en-US": "[Pet Manager]\nWhich pet do you want to exchange?",
         "pt-BR": "[Gerente de Mascotes]\nQual mascote você deseja trocar?",
-        "es-ES": "[Gerente de Mascota]\n¿Qué mascota quieres intercambiar?"
+        "es-ES": "[Gerente de Mascotas]\n¿Qué mascota quieres intercambiar?"
     },
     "7eKaCw": {
         "en-US": "Never mind...",
@@ -72,7 +72,7 @@
     "7uKaCw": {
         "en-US": "[Pet Manager]\nWould you like to purchase a Phreeoni Egg using your <ITEM>[Phreeoni Ticket]<INFO>1000867</INFO></ITEM>?",
         "pt-BR": "[Gerente de Mascotes]\nGostaria de adquirir um Ovo de Freeoni usando o seu <ITEM>[Ticket do Freeoni]<INFO>1000867</INFO></ITEM>?",
-        "es-ES": "[Gerente de Mascota]\n¿Te gustaría comprar un Huevo Freeoni usando tu <ITEM>[Boleto de Mascota Freeoni]<INFO>1000867</INFO></ITEM>?"
+        "es-ES": "[Gerente de Mascotas]\n¿Te gustaría comprar un Huevo Freeoni usando tu <ITEM>[Boleto de Mascota Freeoni]<INFO>1000867</INFO></ITEM>?"
     },
     "7+KaCw": {
         "en-US": "Acquire Egg",
@@ -82,42 +82,42 @@
     "8OKaCw": {
         "en-US": "[Pet Manager]\nThink carefully.",
         "pt-BR": "[Gerente de Mascotes]\nPense com carinho.",
-        "es-ES": "[Gerente de Mascota]\nPiénsalo con cuidado."
+        "es-ES": "[Gerente de Mascotas]\nPiénsalo con cuidado."
     },
     "8eKaCw": {
         "en-US": "[Pet Manager]\nSorry, but you don't have <ITEM>[Phreeoni Ticket]<INFO>1000867</INFO></ITEM>.",
         "pt-BR": "[Gerente de Mascotes]\nPerdão, mas você não tem <ITEM>[Ticket do Freeoni]<INFO>1000867</INFO></ITEM>.",
-        "es-ES": "[Gerente de Mascota]\nLo sentimos, pero no tienes <ITEM>[Boleto de Mascota Freeoni]<INFO>1000867</INFO></ITEM>."
+        "es-ES": "[Gerente de Mascotas]\nLo sentimos, pero no tienes <ITEM>[Boleto de Mascota Freeoni]<INFO>1000867</INFO></ITEM>."
     },
     "8uKaCw": {
         "en-US": "[Pet Manager]\nHere you go.\nRaise this pet as if it were part of your family.",
         "pt-BR": "[Gerente de Mascotes]\nAqui está.\nCrie esse bichinho de estimação como se fosse parte da sua família.",
-        "es-ES": "[Gerente de Mascota]\nAquí lo tienes.\nCría a esta mascota como si fuera parte de tu familia."
+        "es-ES": "[Gerente de Mascotas]\nAquí lo tienes.\nCría a esta mascota como si fuera parte de tu familia."
     },
     "8+KaCw": {
         "en-US": "[Pet Manager]\nWould you like to purchase a Gloom Under Night Egg using your <ITEM>[Gloom Under Night Ticket]<INFO>1000867</INFO></ITEM>?",
         "pt-BR": "[Gerente de Mascotes]\nGostaria de adquirir um Ovo de Pesar Noturno usando o seu <ITEM>[Ticket do Pesar Noturno]<INFO>1001060</INFO></ITEM>?",
-        "es-ES": "[Gerente de Mascota]\n¿Te gustaría comprar un Huevo de Oscuridad Bajo la Noche usando tu <ITEM>[Boleto de Mascota Oscuridad Bajo la Noche]<INFO>1001060</INFO></ITEM>?"
+        "es-ES": "[Gerente de Mascotas]\n¿Te gustaría comprar un Huevo de Oscuridad Bajo la Noche usando tu <ITEM>[Boleto de Mascota Oscuridad Bajo la Noche]<INFO>1001060</INFO></ITEM>?"
     },
     "9OKaCw": {
         "en-US": "[Pet Manager]\nSorry, but you don't have <ITEM>[Gloom Under Night Ticket]<INFO>1000867</INFO></ITEM>.",
         "pt-BR": "[Gerente de Mascotes]\nPerdão, mas você não tem <ITEM>[Ticket do Pesar Noturno]<INFO>1001060</INFO></ITEM>.",
-        "es-ES": "[Gerente de Mascota]\nLo siento, pero no tienes <ITEM>[Boleto de Mascota Oscuridad Bajo la Noche]<INFO>1001060</INFO></ITEM>."
+        "es-ES": "[Gerente de Mascotas]\nLo siento, pero no tienes <ITEM>[Boleto de Mascota Oscuridad Bajo la Noche]<INFO>1001060</INFO></ITEM>."
     },
     "9eKaCw": {
         "en-US": "[Pet Manager]\nWould you like to purchase a Kiel-D-01 Egg using your <ITEM>[Kiel-D-01 Ticket]<INFO>1000867</INFO></ITEM>?",
         "pt-BR": "[Gerente de Mascotes]\nGostaria de adquirir um Ovo de Kiel-D-01 usando o seu <ITEM>[Ticket do Kiel-D-01]<INFO>1000631</INFO></ITEM>?",
-        "es-ES": "[Gerente de Mascota]\n¿Quieres comprar un Huevo Kiel-D-01 usando tu <ITEM>[Boleto de Mascota Kiel-D-01]<INFO>1000631</INFO></ITEM>?"
+        "es-ES": "[Gerente de Mascotas]\n¿Quieres comprar un Huevo Kiel-D-01 usando tu <ITEM>[Boleto de Mascota Kiel-D-01]<INFO>1000631</INFO></ITEM>?"
     },
     "9uKaCw": {
         "en-US": "[Pet Manager]\nSorry, but you don't have <ITEM>[Kiel-D-01 Ticket]<INFO>1000867</INFO></ITEM>.",
         "pt-BR": "[Gerente de Mascotes]\nPerdão, mas você não tem <ITEM>[Ticket do Kiel-D-01]<INFO>1000631</INFO></ITEM>.",
-        "es-ES": "[Gerente de Mascota]\nLo sentimos, pero no tienes <ITEM>[Boleto de Mascota Kiel-D-01]<INFO>1000631</INFO></ITEM>."
+        "es-ES": "[Gerente de Mascotas]\nLo sentimos, pero no tienes <ITEM>[Boleto de Mascota Kiel-D-01]<INFO>1000631</INFO></ITEM>."
     },
     "9+KaCw": {
         "en-US": "[Pet Manager]\nUntil the next event~",
         "pt-BR": "[Gerente de Mascotes]\nAté o próximo evento~",
-        "es-ES": "[Gerente de Mascota]\nHasta el próximo evento~"
+        "es-ES": "[Gerente de Mascotas]\nHasta el próximo evento~"
     },
     "+OKaCw": {
         "en-US": "Moonlight Flower Egg",
@@ -167,12 +167,12 @@
     "AeOaCw": {
         "en-US": "[Pet Manager]\nWould you like to purchase a Pet Egg using your {0}?",
         "pt-BR": "[Gerente de Mascotes]\nGostaria de adquirir um Ovo de Mascote usando o seu {0}?",
-        "es-ES": "[Gerente de Mascota]\n¿Te gustaría comprar un Huevo de Mascota usando tu {0}?"
+        "es-ES": "[Gerente de Mascotas]\n¿Te gustaría comprar un Huevo de Mascota usando tu {0}?"
     },
     "AuOaCw": {
         "en-US": "[Pet Manager]\nSorry, but you don't have {0}.",
         "pt-BR": "[Gerente de Mascotes]\nPerdão, mas você não tem {0}.",
-        "es-ES": "[Gerente de Mascota]\nLo sentimos, pero no tienes {0}."
+        "es-ES": "[Gerente de Mascotas]\nLo sentimos, pero no tienes {0}."
     },
     "A+OaCw": {
         "en-US": "Mistress Egg",
@@ -187,7 +187,7 @@
     "BeOaCw": {
         "en-US": "[Pet Manager]\nHello.\nI'm here to exchange the pet tickets you received from the roulette event.",
         "pt-BR": "[Gerente de Mascotes]\nOlá.\nEstou aqui para trocar os tickets de mascote que você recebeu no evento da roleta.",
-        "es-ES": "[Gerente de Mascota]\nHola.\nEstoy aquí para cambiar los Tickets de la mascota que recibiste en el evento de la ruleta."
+        "es-ES": "[Gerente de Mascotas]\nHola.\nEstoy aquí para cambiar los Tickets de la mascota que recibiste en el evento de la ruleta."
     },
     "BuOaCw": {
         "en-US": "<ITEM>[Mistress Egg Ticket]<INFO>1001578</INFO></ITEM>",
@@ -963,5 +963,50 @@
         "en-US": "<ITEM>[Clock Pet Ticket]<INFO>1001784</INFO></ITEM>",
         "pt-BR": "<ITEM>[Ticket de Mascote Relógio]<INFO>1001784</INFO></ITEM>",
         "es-ES": "<ITEM>[Ticket de Mascota Reloj]<INFO>1001784</INFO></ITEM>"
+    },
+    "oeOaCw": {
+        "en-US": "Celine Kimi Pet Ticket",
+        "pt-BR": "Ticket de Mascote Celine Kimi",
+        "es-ES": "Boleto de Mascota Celine Kimi"
+    },
+    "ouOaCw": {
+        "en-US": "Bloody Poltergeist Pet Ticket",
+        "pt-BR": "Ticket de Mascote Poltergeist Sangrento",
+        "es-ES": "Boleto de Mascota Poltergeist Sangriento"
+    },
+    "o+OaCw": {
+        "en-US": "Marionette Pet Ticket",
+        "pt-BR": "Ticket de Mascote Marionete",
+        "es-ES": "Boleto de Mascota Marioneta"
+    },
+    "pOOaCw": {
+        "en-US": "<ITEM>[Celine Kimi Pet Ticket]<INFO>1002237</INFO></ITEM>",
+        "pt-BR": "<ITEM>[Ticket de Mascote Celine Kimi]<INFO>1002237</INFO></ITEM>",
+        "es-ES": "<ITEM>[Boleto de Mascota Celine Kimi]<INFO>1002237</INFO></ITEM>"
+    },
+    "peOaCw": {
+        "en-US": "<ITEM>[Bloody Poltergeist Pet Ticket]<INFO>1002235</INFO></ITEM>",
+        "pt-BR": "<ITEM>[Ticket de Mascote Poltergeist Sangrento]<INFO>1002235</INFO></ITEM>",
+        "es-ES": "<ITEM>[Boleto de Mascota Poltergeist Sangriento]<INFO>1002235</INFO></ITEM>"
+    },
+    "puOaCw": {
+        "en-US": "<ITEM>[Marionette Pet Ticket]<INFO>6138</INFO></ITEM>",
+        "pt-BR": "<ITEM>[Ticket de Mascote Marionete]<INFO>6138</INFO></ITEM>",
+        "es-ES": "<ITEM>[Boleto de Mascota Marioneta]<INFO>6138</INFO></ITEM>"
+    },
+    "p+OaCw": {
+        "en-US": "Bloody Poltergeist Pet Ticket",
+        "pt-BR": "Ticket de Mascote Poltergeist Sangrento",
+        "es-ES": "Boleto de Mascota Poltergeist Sangriento"
+    },
+    "qOOaCw": {
+        "en-US": "Marionette Pet Ticket",
+        "pt-BR": "Ticket de Mascote Marionete",
+        "es-ES": "Boleto de Mascota Marioneta"
+    },
+    "qeOaCw": {
+        "en-US": "<ITEM>[Marionette Pet Ticket]<INFO>6138</INFO></ITEM>",
+        "pt-BR": "<ITEM>[Ticket de Mascote Marionete]<INFO>6138</INFO></ITEM>",
+        "es-ES": "<ITEM>[Boleto de Mascota Marioneta]<INFO>6138</INFO></ITEM>"
     }
 }

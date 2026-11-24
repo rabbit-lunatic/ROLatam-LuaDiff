@@ -601,6 +601,27 @@ mapTbl_string = {
 		displayName = "Sala Final",
 		signName = {mainTitle = "Sala Final"}
 	},
+	["1@vrcas.rsw"] = {
+		displayName = "Livro de Ilusões - Palácio Lilium",
+		signName = {
+			mainTitle = "Palácio Lilium",
+			subTitle = "Livro de Ilusões - 001"
+		}
+	},
+	["1@vrev.rsw"] = {
+		displayName = "Livro de Ilusões - Laboratório Secreto de Amicitia",
+		signName = {
+			mainTitle = "Laboratório Secreto de Amicitia",
+			subTitle = "Livro de Ilusões - 003"
+		}
+	},
+	["1@vrgen.rsw"] = {
+		displayName = "Livro de Ilusões - Laboratório de Genetic",
+		signName = {
+			mainTitle = "Laboratório de Genetic",
+			subTitle = "Livro de Ilusões - 004"
+		}
+	},
 	["1@vrsn.rsw"] = {
 		displayName = "Base Secreta do Dr. Eggman",
 		signName = {

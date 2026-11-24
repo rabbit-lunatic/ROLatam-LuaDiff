@@ -1,172 +1,172 @@
 {
     "4LJDBg": {
         "en-US": "Jiroker",
-        "pt-BR": "Jiroker",
+        "pt-BR": "Zeroker",
         "es-ES": "Giroker"
     },
     "4bJDBg": {
         "en-US": "[Jiroker]\nOh no, you don't have enough experience yet.",
-        "pt-BR": "[Jiroker]\nPuxa, parece que você ainda não tem experiência suficiente.",
+        "pt-BR": "[Zeroker]\nOps... Você parece ter pouca experiência.",
         "es-ES": "[Giroker]\nVaya, parece que todavía te falta experiencia."
     },
     "4rJDBg": {
         "en-US": "[Jiroker]\nPlease come back after gaining a little more experience.",
-        "pt-BR": "[Jiroker]\nPor favor, ganhe um pouco mais de experiência e volte.",
+        "pt-BR": "[Zeroker]\nMelhor voltar quando for mais forte.",
         "es-ES": "[Giroker]\nPor favor, regresa cuando hayas adquirido un poco más de experiencia."
     },
     "47JDBg": {
         "en-US": "^4D4DFF== This quest requires Level 100 or higher. ==^000000",
-        "pt-BR": "^4D4DFF== Esta missão é para personagens de nível 100 ou superior. ==^000000",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 100 ou maior.  ==^000000",
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 100 o superior. ==^000000"
     },
     "5LJDBg": {
         "en-US": "[Jiroker]\nHello!!",
-        "pt-BR": "[Jiroker]\nOlá!!",
+        "pt-BR": "[Zeroker]\nOlá!!",
         "es-ES": "[Giroker]\n¡¡Hola!!"
     },
     "5bJDBg": {
         "en-US": "[Jiroker]\nI'm Jiroker, a member of the Phantom Investigation Team.",
-        "pt-BR": "[Jiroker]\nSou Jiroker, membro da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Zeroker]\nEu me chamo Zeroker, detetive da Agência de Investigação Ilusional.",
         "es-ES": "[Giroker]\nSoy Giroker, miembro de la Expedición de Investigación de Ilusiones."
     },
     "5rJDBg": {
         "en-US": "[Jiroker]\nUgh... I can't believe I actually ended up in a place like this... I wish you could help me, Adventurer...",
-        "pt-BR": "[Jiroker]\nUuuh... Não acredito que acabei vindo parar num lugar desses... Seria ótimo se você pudesse me ajudar, aventureiro...",
+        "pt-BR": "[Zeroker]\nArgh... Esse lugar me dá calafrios... Queria a ajuda de aventureiros como você...",
         "es-ES": "[Giroker]\nUf... No puedo creer que haya terminado viniendo a un lugar como este... Ojalá pudieras ayudarme, aventurero..."
     },
     "57JDBg": {
         "en-US": "[Jiroker]\nIt looks like you haven't joined the investigation team yet.",
-        "pt-BR": "[Jiroker]\nParece que você ainda não se juntou à equipe de investigação.",
+        "pt-BR": "[Zeroker]\nVocê deveria fazer parte da nossa equipe.",
         "es-ES": "[Giroker]\nVeo que todavía no te has unido a la expedición."
     },
     "6LJDBg": {
         "en-US": "[Jiroker]\nWould you like to investigate the monsters here with me? I'm sure it'll be worthwhile!!",
-        "pt-BR": "[Jiroker]\nQue tal investigar os monstros daqui comigo? Tenho certeza de que será um trabalho muito importante!!",
+        "pt-BR": "[Zeroker]\nSeria muito significativo se você juntasse à mim na investigação desse lugar!!",
         "es-ES": "[Giroker]\n¿Te gustaría investigar a los monstruos de este lugar conmigo? ¡¡Seguro que será una tarea muy valiosa!!"
     },
     "6bJDBg": {
         "en-US": "[Jiroker]\nPlease go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join!!",
-        "pt-BR": "[Jiroker]\nPor favor, vá até Prontera e solicite sua inscrição ao líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!",
+        "pt-BR": "[Zeroker]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera!!",
         "es-ES": "[Giroker]\n¡¡Ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!"
     },
     "6rJDBg": {
         "en-US": "[Jiroker]\nUgh... I can't believe I actually ended up in a place like this...",
-        "pt-BR": "[Jiroker]\nUuuh... Não acredito que acabei vindo parar num lugar desses...",
+        "pt-BR": "[Zeroker]\nOlá!!",
         "es-ES": "[Giroker]\nUf... No puedo creer que haya terminado viniendo a un lugar como este..."
     },
     "67JDBg": {
         "en-US": "[Jiroker]\nI've always pretended to be brave. I guess I was trying to impress Elysia, a fellow team member I have a crush on.",
-        "pt-BR": "[Jiroker]\nEu sempre fingia ser muito corajoso. Acho que era porque queria impressionar Elysia, uma integrante da equipe por quem tenho uma paixão secreta.",
+        "pt-BR": "[Zeroker]\nEu me chamo Zeroker, detetive da Agência de Investigação Ilusional.",
         "es-ES": "[Giroker]\nSiempre fingía ser muy valiente. Supongo que quería impresionar a Elysia, una integrante de la expedición de la que estoy enamorado en secreto."
     },
     "7LJDBg": {
         "en-US": "[Jiroker]\nThe truth is, I'm more easily frightened than anyone else... *Sob*",
-        "pt-BR": "[Jiroker]\nMas, na verdade, sou a pessoa mais medrosa de todas... Buáá...",
+        "pt-BR": "[Zeroker]\nArgh... Esse lugar me dá calafrios...",
         "es-ES": "[Giroker]\nPero la verdad es que soy más miedoso que nadie... Buaaa..."
     },
     "7bJDBg": {
         "en-US": "[Jiroker]\nAnyway... I've been assigned to investigate this place.",
-        "pt-BR": "[Jiroker]\nEnfim... Fiquei responsável pela investigação deste lugar.",
+        "pt-BR": "[Zeroker]\nNormalmente, eu sou corajoso só na frente da Eliane... Ah~! Eliane~.",
         "es-ES": "[Giroker]\nEn fin... Me han encargado investigar este lugar."
     },
     "7rJDBg": {
         "en-US": "[Jiroker]\nYou've already heard about the investigation from Leader Joel, right? You need to defeat 100 monsters entirely on your own.",
-        "pt-BR": "[Jiroker]\nVocê já ouviu as instruções sobre a investigação do líder Joel, certo? Você precisa derrotar 100 monstros por conta própria.",
+        "pt-BR": "[Zeroker]\nMas a verdade é que... eu morro de medo de lugares como esse...",
         "es-ES": "[Giroker]\nEl líder Joel ya te explicó los detalles de la investigación, ¿verdad? Debes derrotar 100 monstruos por tu cuenta."
     },
     "77JDBg": {
         "en-US": "[Jiroker]\nWould you like to participate in the phantom investigation here?",
-        "pt-BR": "[Jiroker]\nDeseja participar da investigação das ilusões deste lugar?",
+        "pt-BR": "[Zeroker]\nEnfim... Eu estou encarregado da investigação nesse lugar.",
         "es-ES": "[Giroker]\n¿Quieres participar en la investigación de las ilusiones de este lugar?"
     },
     "8LJDBg": {
         "en-US": "Participate.",
-        "pt-BR": "Participar.",
+        "pt-BR": "[Zeroker] Se você ouviu o que Joel falou, você precisa caçar 100 monstros daqui.",
         "es-ES": "Participar."
     },
     "8bJDBg": {
         "en-US": "Do not participate.",
-        "pt-BR": "Não participar.",
+        "pt-BR": "[Zeroker] Deseja iniciar a investigação?",
         "es-ES": "No participar."
     },
     "8rJDBg": {
         "en-US": "[Jiroker]\nGreat~!!",
-        "pt-BR": "[Jiroker]\nÓtimo~!!",
+        "pt-BR": "[Zeroker]\nPerfeito~!!",
         "es-ES": "[Giroker]\n¡¡Perfecto!!"
     },
     "87JDBg": {
         "en-US": "[Jiroker]\nAll you need to do is defeat 100 monsters here, regardless of their type.",
-        "pt-BR": "[Jiroker]\nBasta derrotar 100 monstros deste lugar, independentemente do tipo.",
+        "pt-BR": "[Zeroker]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Giroker]\nSolo tienes que derrotar 100 monstruos de este lugar, sin importar su tipo."
     },
     "9LJDBg": {
         "en-US": "[Jiroker]\nBe careful out there~!",
-        "pt-BR": "[Jiroker]\nEntão, tome cuidado~!",
+        "pt-BR": "[Zeroker]\nBoa investigação~!",
         "es-ES": "[Giroker]\n¡Ten mucho cuidado!"
     },
     "9bJDBg": {
         "en-US": "[Jiroker]\nI guess I'll have to ask another adventurer, then...",
-        "pt-BR": "[Jiroker]\nNesse caso, acho que vou ter que pedir ajuda a outro aventureiro...",
+        "pt-BR": "[Zeroker]\nEntão, vou precisar de outro viajante...",
         "es-ES": "[Giroker]\nEntonces... ¿Tendré que pedírselo a otro aventurero?"
     },
     "9rJDBg": {
         "en-US": "[Jiroker]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Jiroker]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Zeroker]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Giroker]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "97JDBg": {
         "en-US": "[Jiroker]\nYou made it back safely!",
-        "pt-BR": "[Jiroker]\nVocê voltou são e salvo!",
+        "pt-BR": "[Zeroker]\nVocê retornou com vida!",
         "es-ES": "[Giroker]\n¡Has regresado sano y salvo!"
     },
     "+LJDBg": {
         "en-US": "[Jiroker]\nNow then... Hmm... I suppose I'll need to monitor how frequently the monsters appear for a while.",
-        "pt-BR": "[Jiroker]\nBem... Nesse caso, hum... Acho que vou precisar observar por um tempo a frequência com que os monstros aparecem.",
+        "pt-BR": "[Zeroker]\nBom... agora... vamos aguardar se o controle populacional deu certo.",
         "es-ES": "[Giroker]\nBien... Entonces, mmm... Tendré que observar durante un tiempo la frecuencia con la que aparecen los monstruos."
     },
     "+bJDBg": {
         "en-US": "[Jiroker]\nLeave the rest to me!! Thank you!!",
-        "pt-BR": "[Jiroker]\nDeixe o resto do trabalho comigo!! Muito obrigado!!",
+        "pt-BR": "[Zeroker]\nDeixe o resto do trabalho comigo, agradeço sua ajuda!!",
         "es-ES": "[Giroker]\n¡¡Déjame el resto del trabajo a mí!! ¡¡Muchas gracias!!"
     },
     "+rJDBg": {
         "en-US": "[Jiroker]\nAh, we've gathered enough data for today's investigation.",
-        "pt-BR": "[Jiroker]\nAh, a investigação de hoje já foi suficiente.",
+        "pt-BR": "[Zeroker]\nAh, por hoje já basta de investigação.",
         "es-ES": "[Giroker]\nAh, con esto es suficiente para la investigación de hoy."
     },
     "+7JDBg": {
         "en-US": "[Jiroker]\nThe monsters will return to their original state tomorrow, so I'd appreciate it if you could come back and help with the investigation again when you have time!!",
-        "pt-BR": "[Jiroker]\nAmanhã tudo voltará ao normal, então, se tiver tempo, agradeceria muito se pudesse voltar para ajudar na investigação!!",
+        "pt-BR": "[Zeroker]\nEu vou revisar a pesquisa só amanhã, então, se você tiver um tempinho e quiser rever também, passa aqui mais tarde!!",
         "es-ES": "[Giroker]\nMañana todo volverá a su estado original, así que, si tienes tiempo, ¡¡te agradecería que regresaras a ayudarnos con la investigación!!"
     },
     "/LJDBg": {
         "en-US": "[Jiroker]\nHello! Are you here to help with the investigation again today?",
-        "pt-BR": "[Jiroker]\nOlá! Veio ajudar na investigação novamente hoje?",
+        "pt-BR": "[Zeroker]\nOlá, veio ajudar na investigação de hoje?",
         "es-ES": "[Giroker]\nHola, ¿has venido a ayudarnos con la investigación de hoy también?"
     },
     "/bJDBg": {
         "en-US": "[Jiroker]\nThe assignment is the same as last time.",
-        "pt-BR": "[Jiroker]\nAs instruções são as mesmas da última vez.",
+        "pt-BR": "[Zeroker]\nO objeto da pesquisa é o mesmo de sempre.",
         "es-ES": "[Giroker]\nLa tarea es la misma que la vez anterior."
     },
     "/rJDBg": {
         "en-US": "[Jiroker]\nAll you need to do is defeat 100 monsters, regardless of their type. Would you like to participate?",
-        "pt-BR": "[Jiroker]\nBasta derrotar 100 monstros, independentemente do tipo. Deseja participar?",
+        "pt-BR": "[Zeroker]\nVocê poderia eliminar 100 monstros quaisquer dessa área?",
         "es-ES": "[Giroker]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo. ¿Quieres participar?"
     },
     "/7JDBg": {
         "en-US": "[Jiroker]\nI hope you'll help me again today...",
-        "pt-BR": "[Jiroker]\nSeria ótimo se você pudesse ajudar hoje também...",
+        "pt-BR": "[Zeroker]\nSeria ótimo se você pudesse ajudar hoje também...",
         "es-ES": "[Giroker]\nOjalá pudieras ayudarnos hoy también..."
     },
     "ALNDBg": {
         "en-US": "[Jiroker]\nOnce you enter, please defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Jiroker]\nDepois de entrar, basta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Zeroker]\nDepois de entrar, basta derrotar 100 monstros, independentemente do tipo.",
         "es-ES": "[Giroker]\nUna vez que entres, tendrás que derrotar 100 monstruos, sin importar su tipo."
     },
     "AbNDBg": {
         "en-US": "[Jiroker]\nNow then... Hmm... I suppose I'll need to monitor how frequently the monsters appear for a while.",
-        "pt-BR": "[Jiroker]\nBem... Nesse caso, hum... Acho que vou precisar observar por um tempo a frequência com que os monstros aparecem.",
+        "pt-BR": "[Zeroker]\nBem... Nesse caso, hum... Acho que vou precisar observar por um tempo a frequência com que os monstros aparecem.",
         "es-ES": "[Giroker]\nBien... Entonces, mmm... Tendré que observar durante un tiempo la frecuencia con la que aparecen los monstruos."
     },
     "ArNDBg": {
@@ -226,12 +226,12 @@
     },
     "DbNDBg": {
         "en-US": "[Elysia]\nI never thought I'd be sent to such a dangerous place alone... I wanted to come with Jiroker...",
-        "pt-BR": "[Elysia]\nNunca imaginei que seria enviada sozinha a um lugar tão perigoso... Eu queria ter vindo com Jiroker...",
+        "pt-BR": "[Elysia]\nNunca imaginei que seria enviada sozinha a um lugar tão perigoso... Eu queria ter vindo com Zeroker...",
         "es-ES": "[Elysia]\nNunca imaginé que me enviarían sola a un lugar tan peligroso... Quería venir con Giroker..."
     },
     "DrNDBg": {
         "en-US": "[Elysia]\nWell, even if Jiroker were here, he's such a scaredy-cat that I'd probably end up protecting him...",
-        "pt-BR": "[Elysia]\nBem, mesmo que Jiroker estivesse aqui, ele é tão medroso que eu acabaria tendo que protegê-lo...",
+        "pt-BR": "[Elysia]\nBem, mesmo que Zeroker estivesse aqui, ele é tão medroso que eu acabaria tendo que protegê-lo...",
         "es-ES": "[Elysia]\nBueno, aunque Giroker hubiera venido conmigo, es tan miedoso que habría terminado protegiéndolo yo..."
     },
     "D7NDBg": {
@@ -241,12 +241,12 @@
     },
     "ELNDBg": {
         "en-US": "[Elysia]\nI wonder if Jiroker is doing okay with his investigation in the Abandoned Village. I'm worried about him.",
-        "pt-BR": "[Elysia]\nSerá que Jiroker está conseguindo realizar a investigação em segurança na Vila Abandonada? Estou preocupada.",
+        "pt-BR": "[Elysia]\nSerá que Zeroker está conseguindo realizar a investigação em segurança na Vila Abandonada? Estou preocupada.",
         "es-ES": "[Elysia]\n¿Estará Giroker realizando la investigación sin problemas en la aldea abandonada? Me preocupa."
     },
     "EbNDBg": {
         "en-US": "[Elysia]\nHmm... Actually, now isn't the time to worry about Jiroker. Adventurer, could you help me?",
-        "pt-BR": "[Elysia]\nHmm... Na verdade, agora não é hora de me preocupar com Jiroker. Aventureiro, você poderia me ajudar?",
+        "pt-BR": "[Elysia]\nHmm... Na verdade, agora não é hora de me preocupar com Zeroker. Aventureiro, você poderia me ajudar?",
         "es-ES": "[Elysia]\nMmm... En realidad, ahora no es momento de preocuparme por Giroker. Aventurero, ¿podrías ayudarme?"
     },
     "ErNDBg": {
@@ -351,332 +351,332 @@
     },
     "JrNDBg": {
         "en-US": "Radimir",
-        "pt-BR": "Radimir",
+        "pt-BR": "Radmir",
         "es-ES": "Radimir"
     },
     "J7NDBg": {
         "en-US": "[Radimir]\nYou're not quite ready to participate in the investigation here yet.",
-        "pt-BR": "[Radimir]\nAinda não está preparado para participar da investigação neste lugar.",
+        "pt-BR": "[Radmir]\nOps... Você parece ter pouca experiência.",
         "es-ES": "[Radimir]\nTodavía no cumples los requisitos para participar en la investigación de este lugar."
     },
     "KLNDBg": {
         "en-US": "[Radimir]\nPlease come back once you meet the requirements.",
-        "pt-BR": "[Radimir]\nVolte quando atender aos requisitos.",
+        "pt-BR": "[Radmir]\nMelhor voltar quando for mais forte.",
         "es-ES": "[Radimir]\nRegresa cuando cumplas los requisitos."
     },
     "KbNDBg": {
         "en-US": "^4D4DFF== This quest requires Level 130 or higher. ==^000000",
-        "pt-BR": "^4D4DFF== Esta missão é para personagens de nível 130 ou superior. ==^000000",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 130 ou maior.  ==^000000",
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 130 o superior. ==^000000"
     },
     "KrNDBg": {
         "en-US": "[Radimir]\nHello, Adventurer.",
-        "pt-BR": "[Radimir]\nOlá, aventureiro.",
+        "pt-BR": "[Radmir]\nOlá, viajante.",
         "es-ES": "[Radimir]\nHola, aventurero."
     },
     "K7NDBg": {
         "en-US": "[Radimir]\nI'm Radimir, a member of the Phantom Investigation Team.",
-        "pt-BR": "[Radimir]\nSou Radimir, membro da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Radmir]\nFaço parte da Agência de Investigação Ilusional, Radmir é o meu nome.",
         "es-ES": "[Radimir]\nSoy Radimir, miembro de la Expedición de Investigación de Ilusiones."
     },
     "LLNDBg": {
         "en-US": "[Radimir]\nI've been assigned to this eerie place, and frankly, I'm quite frightened.",
-        "pt-BR": "[Radimir]\nFui enviado a este lugar sombrio e, para ser sincero, estou com muito medo.",
+        "pt-BR": "[Radmir]\nFui enviada para um local tão sombrio que me dá arrepios, sendo bem sincera.",
         "es-ES": "[Radimir]\nMe han enviado a un lugar tan siniestro como este y, para ser sincero, tengo mucho miedo."
     },
     "LbNDBg": {
         "en-US": "[Radimir]\nI'd like you to help me with the investigation, but... Hmm... It seems you haven't joined the investigation team yet.",
-        "pt-BR": "[Radimir]\nGostaria que você me ajudasse na investigação, mas... Hmm... Parece que ainda não se juntou à equipe de investigação.",
+        "pt-BR": "[Radmir]\nEu gostaria de lhe conduzir para uma investigação, mas... você nem é membro da nossa equipe.",
         "es-ES": "[Radimir]\nMe gustaría que me ayudaras con la investigación, pero... Mmm... Veo que todavía no te has unido a la expedición."
     },
     "LrNDBg": {
         "en-US": "[Radimir]\nWould you like to join me in doing something meaningful?",
-        "pt-BR": "[Radimir]\nQue tal realizar um trabalho importante comigo?",
+        "pt-BR": "[Radmir]\nPor que não se junta à nós?",
         "es-ES": "[Radimir]\n¿Te gustaría colaborar conmigo en una tarea tan importante?"
     },
     "L7NDBg": {
         "en-US": "[Radimir]\nIf you're interested, please meet the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, in Prontera, join the team, and come back.",
-        "pt-BR": "[Radimir]\nSe tiver interesse, procure o líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, em Prontera, junte-se à equipe e depois volte aqui.",
+        "pt-BR": "[Radmir]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera.",
         "es-ES": "[Radimir]\nSi te interesa, ve a Prontera y habla con el líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, para unirte. Después, regresa aquí."
     },
     "MLNDBg": {
         "en-US": "[Radimir]\nHowever, I've always been fascinated by the Illusion phenomenon, so when this investigation team was formed, I eagerly applied to join.",
-        "pt-BR": "[Radimir]\nMas sempre tive muito interesse no fenômeno das ilusões e, quando a equipe de investigação foi formada, fiz questão de me candidatar.",
+        "pt-BR": "[Radmir]\nEntretanto, sempre fui interessada em explorar as cavernas ilusionais e seus mistérios.",
         "es-ES": "[Radimir]\nSin embargo, siempre me han interesado los fenómenos de ilusión y, cuando se fundó esta expedición, solicité unirme de inmediato."
     },
     "MbNDBg": {
         "en-US": "[Radimir]\nAfter all, no one has managed to unravel the mystery behind this phenomenon yet.",
-        "pt-BR": "[Radimir]\nAfinal, até agora ninguém conseguiu desvendar esse fenômeno.",
+        "pt-BR": "[Radmir]\nAté hoje ninguém descobriu nada relacionado à esse fenômeno que vem aparecendo.",
         "es-ES": "[Radimir]\nDespués de todo, hasta ahora nadie ha logrado explicar estos fenómenos."
     },
     "MrNDBg": {
         "en-US": "[Radimir]\nWe're still only at the beginning of our investigation, but I'm certain this will be a great first step.",
-        "pt-BR": "[Radimir]\nA investigação ainda está apenas começando, mas tenho certeza de que este será um grande primeiro passo.",
+        "pt-BR": "[Radmir]\nNós ainda estamos no início de tudo, mas já demos o primeiro passo, que é o mais importante.",
         "es-ES": "[Radimir]\nAunque esta investigación apenas está comenzando, estoy seguro de que será un gran primer paso."
     },
     "M7NDBg": {
         "en-US": "[Radimir]\nThat's why I believe I can overcome my fear through sheer determination.",
-        "pt-BR": "[Radimir]\nÉ por isso que posso superar o medo com força de vontade.",
+        "pt-BR": "[Radmir]\nEsperamos que assim, o medo do desconhecido dê espaço ao conhecimento científico.",
         "es-ES": "[Radimir]\nPor eso, estoy convencido de que puedo superar el miedo con suficiente fuerza de voluntad."
     },
     "NLNDBg": {
         "en-US": "[Radimir]\nI've finished all the preparations for the investigation. I was just waiting for someone to help regulate the monster population.",
-        "pt-BR": "[Radimir]\nJá concluí todos os preparativos para a investigação. Só estava esperando alguém que pudesse ajudar a controlar a população de monstros.",
+        "pt-BR": "[Radmir]\nEstou pronta para iniciar a investigação com alguém capaz de realizar o controle populacional da área.",
         "es-ES": "[Radimir]\nYa terminé todos los preparativos de la investigación. Solo estaba esperando a alguien que pudiera ayudarme a controlar la cantidad de monstruos."
     },
     "NbNDBg": {
         "en-US": "[Radimir]\nWhat do you say? Would you like to participate in the investigation? That's why you joined the team, isn't it?",
-        "pt-BR": "[Radimir]\nEntão, que tal participar da investigação? Afinal, foi para isso que você se juntou à equipe, não foi?",
+        "pt-BR": "[Radmir]\nGostaria de participar? Não foi para isso que você veio?",
         "es-ES": "[Radimir]\n¿Qué te parece? ¿Te gustaría participar en la investigación? Para eso te uniste a la expedición, ¿verdad?"
     },
     "NrNDBg": {
         "en-US": "[Radimir]\nVery well.",
-        "pt-BR": "[Radimir]\nMuito bem.",
+        "pt-BR": "[Radmir]\nÓtimo.",
         "es-ES": "[Radimir]\nMuy bien."
     },
     "N7NDBg": {
         "en-US": "[Radimir]\nPlease defeat 100 monsters here, regardless of their type.",
-        "pt-BR": "[Radimir]\nBasta derrotar 100 monstros deste lugar, independentemente do tipo.",
+        "pt-BR": "[Radmir]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Radimir]\nSolo tienes que derrotar 100 monstruos de este lugar, sin importar su tipo."
     },
     "OLNDBg": {
         "en-US": "[Radimir]\nThe sooner, the better.",
-        "pt-BR": "[Radimir]\nQuanto mais rápido, melhor.",
+        "pt-BR": "[Radmir]\nQuanto mais rápido, melhor.",
         "es-ES": "[Radimir]\nCuanto antes lo hagas, mejor."
     },
     "ObNDBg": {
         "en-US": "[Radimir]\nI'll be waiting for you.",
-        "pt-BR": "[Radimir]\nEntão, estarei esperando.",
+        "pt-BR": "[Radmir]\nFicarei aqui aguardando você.",
         "es-ES": "[Radimir]\nEntonces, esperaré aquí."
     },
     "OrNDBg": {
         "en-US": "[Radimir]\nThat was a pointless thing to do. I'm disappointed.",
-        "pt-BR": "[Radimir]\nSuas ações foram inúteis. Estou decepcionado.",
+        "pt-BR": "[Radmir]\nSua recusa me deixa decepcionada.",
         "es-ES": "[Radimir]\nLo que hiciste no sirvió de nada. Me has decepcionado."
     },
     "O7NDBg": {
         "en-US": "[Radimir]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Radimir]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Radmir]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Radimir]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "PLNDBg": {
         "en-US": "[Radimir]\nYou finished quickly. Thank you.",
-        "pt-BR": "[Radimir]\nVocê terminou rapidamente. Obrigado.",
+        "pt-BR": "[Radmir]\nVocê terminou rapidinho, obrigada.",
         "es-ES": "[Radimir]\nTerminaste bastante rápido. Gracias."
     },
     "PbNDBg": {
         "en-US": "[Radimir]\nThanks to you, it'll be much easier to gather data on the monster population.",
-        "pt-BR": "[Radimir]\nGraças a você, ficou mais fácil analisar os dados.",
+        "pt-BR": "[Radmir]\nSó tornou meu trabalho mais fácil.",
         "es-ES": "[Radimir]\nGracias a eso, ahora será más fácil analizar las cifras."
     },
     "PrNDBg": {
         "en-US": "[Radimir]\nI'll finish the remaining work shortly and report to the investigation team. Thank you for your hard work.",
-        "pt-BR": "[Radimir]\nVou concluir o restante do trabalho rapidamente e enviar um relatório à equipe de investigação. Muito obrigado pelo seu esforço.",
+        "pt-BR": "[Radmir]\nEu costumo levar um dia para finalizar meu relatório. Vejo você amanhã.",
         "es-ES": "[Radimir]\nTerminaré pronto el resto del trabajo y presentaré el informe a la expedición. Muchas gracias por tu esfuerzo."
     },
     "P7NDBg": {
         "en-US": "[Radimir]\nLet's call it a day.",
-        "pt-BR": "[Radimir]\nVamos encerrar por hoje.",
+        "pt-BR": "[Radmir]\nIsso é tudo por hoje.",
         "es-ES": "[Radimir]\nDemos por terminada la investigación de hoy."
     },
     "QLNDBg": {
         "en-US": "[Radimir]\nAt this rate, we should be able to resume the investigation in about a day. Please come back then.",
-        "pt-BR": "[Radimir]\nPelo ritmo atual, parece que poderemos retomar a investigação daqui a um dia. Volte nessa ocasião.",
+        "pt-BR": "[Radmir]\nEu preciso de um dia para concluir o relatório. Vejo você amanhã, se quiser.",
         "es-ES": "[Radimir]\nSi la situación continúa así, podremos reanudar la investigación dentro de un día aproximadamente. Regresa entonces."
     },
     "QbNDBg": {
         "en-US": "[Radimir]\nHello. Are you here to help with the investigation again today?",
-        "pt-BR": "[Radimir]\nOlá, veio ajudar na investigação novamente hoje?",
+        "pt-BR": "[Radmir]\nOlá, veio ajudar na investigação de hoje?",
         "es-ES": "[Radimir]\nHola, ¿has venido a ayudarnos con la investigación de hoy también?"
     },
     "QrNDBg": {
         "en-US": "[Radimir]\nPlease carry out the same assignment as last time.",
-        "pt-BR": "[Radimir]\nBasta realizar o mesmo trabalho da última vez.",
+        "pt-BR": "[Radmir]\nO objeto da pesquisa é o mesmo.",
         "es-ES": "[Radimir]\nSolo tienes que realizar la misma tarea que la vez anterior."
     },
     "Q7NDBg": {
         "en-US": "[Radimir]\nWould you like to participate in the task of defeating 100 monsters, regardless of their type?",
-        "pt-BR": "[Radimir]\nDeseja participar da tarefa de derrotar 100 monstros, independentemente do tipo?",
+        "pt-BR": "[Radmir]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Radimir]\n¿Quieres participar en la tarea de derrotar 100 monstruos, sin importar su tipo?"
     },
     "RLNDBg": {
         "en-US": "[Radimir]\nThank you.",
-        "pt-BR": "[Radimir]\nObrigado.",
+        "pt-BR": "[Radmir]\nGratidão.",
         "es-ES": "[Radimir]\nGracias."
     },
     "RbNDBg": {
         "en-US": "[Radimir]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Radimir]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Radmir]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Radimir]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "RrNDBg": {
         "en-US": "[Radimir]\nI'll be staying here.",
-        "pt-BR": "[Radimir]\nVou continuar aqui.",
+        "pt-BR": "[Radmir]\nFicarei aqui aguardando você.",
         "es-ES": "[Radimir]\nSeguiré aquí."
     },
     "R7NDBg": {
         "en-US": "Machoko",
-        "pt-BR": "Machoko",
+        "pt-BR": "Mahoco",
         "es-ES": "Machoko"
     },
     "SLNDBg": {
         "en-US": "[Machoko]\nNo, no! You shouldn't be here yet.",
-        "pt-BR": "[Machoko]\nNão, não! Você ainda não deveria estar aqui.",
+        "pt-BR": "[Mahoco]\nOps... Você parece ter pouca experiência.",
         "es-ES": "[Machoko]\nNo, no. ¡Todavía no deberías estar aquí!"
     },
     "SbNDBg": {
         "en-US": "[Machoko]\nCome back when you've gotten a little stronger!!",
-        "pt-BR": "[Machoko]\nVolte quando estiver mais forte!!",
+        "pt-BR": "[Mahoco]\nMelhor voltar quando for mais forte!!",
         "es-ES": "[Machoko]\n¡¡Regresa cuando te hayas vuelto un poco más fuerte!!"
     },
     "SrNDBg": {
         "en-US": "^4D4DFF== This quest requires Level 150 or higher. ==^000000",
-        "pt-BR": "^4D4DFF== Esta missão é para personagens de nível 150 ou superior. ==^000000",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 150 ou maior.  ==^000000",
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 150 o superior. ==^000000"
     },
     "S7NDBg": {
         "en-US": "[Machoko]\nHey there~~!!!",
-        "pt-BR": "[Machoko]\nOi~~!!!",
+        "pt-BR": "[Mahoco]\nOi~~!!!",
         "es-ES": "[Machoko]\n¡¡¡Holaaa!!!"
     },
     "TLNDBg": {
         "en-US": "[Machoko]\nI'm Phantom Investigation Team member Machoko~",
-        "pt-BR": "[Machoko]\nSou Machoko, da Equipe de Investigação de Ilusões~",
+        "pt-BR": "[Mahoco]\nSou da Agência de Investigação Ilusional, meu nome é Mahoco~",
         "es-ES": "[Machoko]\n¡Soy Machoko, de la Expedición de Investigación de Ilusiones!"
     },
     "TbNDBg": {
         "en-US": "[Machoko]\nI really wanted to be assigned here, and lucky me, I got my wish~",
-        "pt-BR": "[Machoko]\nEu queria muito ser enviado para cá, e a sorte acabou sorrindo para mim~",
+        "pt-BR": "[Mahoco]\nEu queria muito ir embora daqui, mas não tive sorte~",
         "es-ES": "[Machoko]\n¡Tenía muchísimas ganas de que me enviaran aquí y, por suerte, lo conseguí!"
     },
     "TrNDBg": {
         "en-US": "[Machoko]\nThose damn teddy bears~~ Those teddy beaaars...",
-        "pt-BR": "[Machoko]\nEsses malditos ursinhos~~ Esses ursinhooos...",
+        "pt-BR": "[Mahoco]\nEsses ursinhos malditos~~ Essas pelúcias...",
         "es-ES": "[Machoko]\n¡¡Esos malditos ositos!! ¡¡Esos ositooos...!!"
     },
     "T7NDBg": {
         "en-US": "[Machoko]\nBut they're too much for me... I'm not strong enough... And you haven't even joined the investigation team yet...",
-        "pt-BR": "[Machoko]\nMas não dou conta deles... Não tenho força suficiente... E você ainda nem se juntou à equipe de investigação...",
+        "pt-BR": "[Mahoco]\nTá sendo horrível para mim... Eu não tenho forças... E você não pode me ajudar porque nem faz parte da nossa Agência...",
         "es-ES": "[Machoko]\nPero no puedo con ellos... No tengo suficiente fuerza... Y resulta que tú ni siquiera te has unido a la expedición..."
     },
     "ULNDBg": {
         "en-US": "[Machoko]\nYou can join by talking to the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, in Prontera. Go sign up and come back~",
-        "pt-BR": "[Machoko]\nVocê pode se juntar à equipe falando com o líder da investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, em Prontera. Vá se inscrever e depois volte aqui~",
+        "pt-BR": "[Mahoco]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera.",
         "es-ES": "[Machoko]\nPuedes unirte hablando con el líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, en Prontera. ¡Ve a inscribirte y regresa!"
     },
     "UbNDBg": {
         "en-US": "[Machoko]\nBut they're too much for me... I'm not strong enough... They look like pushovers, but they're ridiculously strong...",
-        "pt-BR": "[Machoko]\nMas não dou conta deles... Não tenho força suficiente... Parecem inofensivos, mas são fortes pra caramba...",
+        "pt-BR": "[Mahoco]\nTá sendo horrível para mim... Eu não tenho forças... Eles são bizarramente mais fortes... Parecem de outro mundo...",
         "es-ES": "[Machoko]\nPero no puedo con ellos... No tengo suficiente fuerza... Parecen inofensivos, pero son increíblemente fuertes..."
     },
     "UrNDBg": {
         "en-US": "[Machoko]\nI thought I could handle them all by myself... I seriously underestimated them... *Sigh*...",
-        "pt-BR": "[Machoko]\nAchei que conseguiria cuidar de todos sozinho... Subestimei demais aqueles bichos... Ufa...",
+        "pt-BR": "[Mahoco]\nEu acreditava que conseguiria fazer tudo sozinha... hahah a burra...",
         "es-ES": "[Machoko]\nPensé que podría encargarme de todos por mi cuenta... Los subestimé demasiado... Uf..."
     },
     "U7NDBg": {
         "en-US": "[Machoko]\nI charged right in without knowing what I was getting into, and they beat me to a pulp... I almost died...",
-        "pt-BR": "[Machoko]\nAtaquei com tudo, sem saber onde estava me metendo, e acabei levando uma surra daquelas... Quase morri...",
+        "pt-BR": "[Mahoco]\nEu não sabia que ia tomar cada surra...",
         "es-ES": "[Machoko]\nMe lancé contra ellos con todas mis fuerzas sin saber en qué me metía y terminé recibiendo una paliza tremenda... ¡Casi me matan!"
     },
     "VLNDBg": {
         "en-US": "[Machoko]\nI've barely managed to recover... I think I can at least handle the investigation. But hey, you look pretty strong!",
-        "pt-BR": "[Machoko]\nMal consegui me recuperar... Acho que pelo menos consigo realizar a investigação. Mas você parece ser bem forte, hein?",
+        "pt-BR": "[Mahoco]\nEu mal me recuperei, mas ainda preciso continuar a investigação, você poderia me dar uma mãozinha?",
         "es-ES": "[Machoko]\nApenas logré recuperarme... Creo que al menos puedo encargarme de la investigación. Pero tú pareces bastante fuerte, ¿eh?"
     },
     "VbNDBg": {
         "en-US": "[Machoko]\nSo help me out... I need someone who can put those vicious teddy bears in their place...",
-        "pt-BR": "[Machoko]\nEntão, me ajuda... Preciso de alguém que dê uma lição naqueles ursinhos malvados...",
+        "pt-BR": "[Mahoco]\nEu preciso de ajuda... e você parece ser bem forte...",
         "es-ES": "[Machoko]\nEntonces, ayúdame... Necesito a alguien que pueda poner en su lugar a esos ositos malvados..."
     },
     "VrNDBg": {
         "en-US": "[Machoko]\nWhat do you say? Wanna help with the investigation??",
-        "pt-BR": "[Machoko]\nE aí? Quer participar da investigação??",
+        "pt-BR": "[Mahoco]\nDeseja iniciar a investigação por mim??",
         "es-ES": "[Machoko]\n¿Qué dices? ¿¿Quieres participar en la investigación??"
     },
     "V7NDBg": {
         "en-US": "[Machoko]\nAwesome, awesome!! Let's go!!",
-        "pt-BR": "[Machoko]\nBoa, boa!! Vamos nessa!!",
+        "pt-BR": "[Mahoco]\nBoa!! Boa!!",
         "es-ES": "[Machoko]\n¡¡Perfecto, perfecto!! ¡¡Vamos!!"
     },
     "WLNDBg": {
         "en-US": "[Machoko]\nGo beat up about 100 monsters! Doesn't matter what kind. Just knock out every monster you see!!",
-        "pt-BR": "[Machoko]\nVá lá e dê uma surra em uns 100 monstros! Não importa o tipo, acabe com todos que encontrar!!",
+        "pt-BR": "[Mahoco]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza!!",
         "es-ES": "[Machoko]\n¡Ve y dales una buena paliza a unos 100 monstruos! ¡¡No importa de qué tipo sean, acaba con todos los que veas!!"
     },
     "WbNDBg": {
         "en-US": "[Machoko]\nI... don't even have the strength to move... I'll be... waiting... here...",
-        "pt-BR": "[Machoko]\nEu... não tenho nem forças para me mexer... Vou ficar aqui... esperando...",
+        "pt-BR": "[Mahoco]\nEu... não tenho forças para... me mover... ficarei aqui...",
         "es-ES": "[Machoko]\nYo... ni siquiera tengo fuerzas para moverme... Te estaré... esperando... aquí..."
     },
     "WrNDBg": {
         "en-US": "[Machoko]\nFine... I'll just stay here until I collapse... You really have no heart...",
-        "pt-BR": "[Machoko]\nTá bom... Vou ficar aqui até desmaiar... Você não tem coração mesmo...",
+        "pt-BR": "[Mahoco]\nTá bom... eu vou continuar aqui... morrendo... por sua causa...",
         "es-ES": "[Machoko]\nEstá bien... Me quedaré aquí hasta que me desmaye... Qué persona tan despiadada eres..."
     },
     "W7NDBg": {
         "en-US": "[Machoko]\nI've been waiting for you... Hurry up and get it done already...",
-        "pt-BR": "[Machoko]\nEstava esperando por você... Eu disse para terminar logo e voltar...",
+        "pt-BR": "[Mahoco]\nAh... você foi mais ágil que um Arclouse...",
         "es-ES": "[Machoko]\n¡Te estaba esperando...! ¡¡Te dije que terminaras rápido!!"
     },
     "XLNDBg": {
         "en-US": "[Machoko]\nHmm... Well, I guess this is good enough... Hmm... Yeah!! Great!!",
-        "pt-BR": "[Machoko]\nHmm... Mas acho que isso já é suficiente... Hmm... É!! Ótimo!!",
+        "pt-BR": "[Mahoco]\nBom... você conseguiu... fez o meu trabalho!!",
         "es-ES": "[Machoko]\nMmm... Bueno, con esto debería bastar... Mmm... ¡¡Sí!! ¡¡Perfecto!!"
     },
     "XbNDBg": {
         "en-US": "[Machoko]\nLeave the rest to me!! I'll report the results to the investigation team. You go get some rest.",
-        "pt-BR": "[Machoko]\nDeixe o resto comigo!! Vou informar os resultados à equipe de investigação. Agora vá descansar.",
+        "pt-BR": "[Mahoco]\nDeixe o resto comigo, vou escrever um relatório para a agência enquanto você descansa.",
         "es-ES": "[Machoko]\n¡¡Déjame el resto a mí!! Informaré los resultados a la expedición. Tú ve a descansar."
     },
     "XrNDBg": {
         "en-US": "[Machoko]\nThanks~~",
-        "pt-BR": "[Machoko]\nValeu~~",
+        "pt-BR": "[Mahoco]\nObrigada~~",
         "es-ES": "[Machoko]\n¡¡Graciaaas!!"
     },
     "X7NDBg": {
         "en-US": "[Machoko]\nHmm, we can't do any more today.",
-        "pt-BR": "[Machoko]\nHmm, não dá para continuar hoje.",
+        "pt-BR": "[Mahoco]\nBom, eu não tenho trabalho para hoje.",
         "es-ES": "[Machoko]\nMmm, hoy ya no podemos hacer más."
     },
     "YLNDBg": {
         "en-US": "[Machoko]\nCome back tomorrow!!",
-        "pt-BR": "[Machoko]\nVolte amanhã!!",
+        "pt-BR": "[Mahoco]\nVolte amanhã!!",
         "es-ES": "[Machoko]\n¡¡Regresa mañana!!"
     },
     "YbNDBg": {
         "en-US": "[Machoko]\nHey, good to see you! You're back!",
-        "pt-BR": "[Machoko]\nOpa, que bom te ver! Você voltou!",
+        "pt-BR": "[Mahoco]\nAh, bom te ver!",
         "es-ES": "[Machoko]\n¡Eh, qué gusto verte! ¡Has vuelto!"
     },
     "YrNDBg": {
         "en-US": "[Machoko]\nGuess you've been itching for another fight.",
-        "pt-BR": "[Machoko]\nParece que estava doido para entrar em ação de novo.",
+        "pt-BR": "[Mahoco]\nTava se coçando para vir aqui, né?",
         "es-ES": "[Machoko]\nParece que tenías muchas ganas de entrar en acción."
     },
     "Y7NDBg": {
         "en-US": "[Machoko]\nWanna help with the phantom investigation here again today??",
-        "pt-BR": "[Machoko]\nQuer participar da investigação das ilusões daqui hoje também??",
+        "pt-BR": "[Mahoco]\nVocê vai participar da pesquisa de caça hoje??",
         "es-ES": "[Machoko]\n¿¿Quieres participar también hoy en la investigación de las ilusiones de este lugar??"
     },
     "ZLNDBg": {
         "en-US": "[Machoko]\nOf course! That's the spirit.",
-        "pt-BR": "[Machoko]\nClaro, é assim que se fala.",
+        "pt-BR": "[Mahoco]\nSim, você deveria.",
         "es-ES": "[Machoko]\n¡Claro, así me gusta!"
     },
     "ZbNDBg": {
         "en-US": "[Machoko]\nJust go beat up 100 monsters, regardless of their type.",
-        "pt-BR": "[Machoko]\nBasta ir lá e dar uma surra em 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Mahoco]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Machoko]\nSolo tienes que ir a darles una buena paliza a 100 monstruos, sin importar su tipo."
     },
     "ZrNDBg": {
         "en-US": "[Machoko]\nI'll be waiting, so hurry back!!",
-        "pt-BR": "[Machoko]\nVou ficar esperando, então vá logo e volte rápido!!",
+        "pt-BR": "[Mahoco]\nFicarei no seu aguardo!!",
         "es-ES": "[Machoko]\n¡¡Te estaré esperando, así que ve y regresa rápido!!"
     },
     "Z7NDBg": {
         "en-US": "[Machoko]\nWhat... Then why'd you even come here??",
-        "pt-BR": "[Machoko]\nO quê... Então por que veio aqui??",
+        "pt-BR": "[Mahoco]\nHã...? Então porque veio aqui??",
         "es-ES": "[Machoko]\n¿Qué...? ¿¿Entonces para qué viniste??"
     },
     "aLNDBg": {
@@ -686,177 +686,177 @@
     },
     "abNDBg": {
         "en-US": "[Orian]\nOh~ I'm afraid you shouldn't be here just yet.",
-        "pt-BR": "[Orian]\nAh~ Ainda não é uma boa ideia você vir aqui.",
+        "pt-BR": "[Orian]\nOps... Você parece ter pouca experiência.",
         "es-ES": "[Orian]\nAh... Por ahora no deberías estar aquí."
     },
     "arNDBg": {
         "en-US": "[Orian]\nPlease come back when you're stronger.",
-        "pt-BR": "[Orian]\nPor favor, volte quando estiver mais forte.",
+        "pt-BR": "[Orian]\nMelhor voltar quando for mais forte.",
         "es-ES": "[Orian]\nPor favor, regresa cuando seas más fuerte."
     },
     "a7NDBg": {
         "en-US": "[Orian]\nHello!",
-        "pt-BR": "[Orian]\nOlá!",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 150 ou maior.  ==^000000",
         "es-ES": "[Orian]\n¡Hola!"
     },
     "bLNDBg": {
         "en-US": "[Orian]\nI'm Orian, a temporary employee of the Phantom Investigation Team.",
-        "pt-BR": "[Orian]\nSou Orian, contratado temporariamente pela Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Orian]\nEu me chamo Orian, da Agência de Investigação Ilusional.",
         "es-ES": "[Orian]\nSoy Orian y trabajo por contrato para la Expedición de Investigación de Ilusiones."
     },
     "bbNDBg": {
         "en-US": "[Orian]\nTo be honest, this isn't exactly the kind of work I want to do... But I need the money...",
-        "pt-BR": "[Orian]\nPara falar a verdade, não é um trabalho que eu queira fazer... Mas preciso de dinheiro...",
+        "pt-BR": "[Orian]\nNão sou detetive de verdade... mas preciso do dinheiro...",
         "es-ES": "[Orian]\nLa verdad, no es un trabajo que me entusiasme... Pero necesito dinero..."
     },
     "brNDBg": {
         "en-US": "[Orian]\nI'd really appreciate some help... Do you think you could lend me a hand?",
-        "pt-BR": "[Orian]\nSeria ótimo se você pudesse me ajudar... Será que pode?",
+        "pt-BR": "[Orian]\nSerá que você pode me dar uma força...? É possível?",
         "es-ES": "[Orian]\nMe vendría muy bien tu ayuda... ¿Podrías ayudarme?"
     },
     "b7NDBg": {
         "en-US": "[Orian]\nOh, but it looks like you haven't joined the investigation team yet.",
-        "pt-BR": "[Orian]\nAh, mas parece que você ainda não se juntou à equipe de investigação.",
+        "pt-BR": "[Orian]\nAh, agora que vi. Você deveria fazer parte da nossa equipe.",
         "es-ES": "[Orian]\nAh, pero veo que todavía no te has unido a la expedición."
     },
     "cLNDBg": {
         "en-US": "[Orian]\nPlease go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join!!",
-        "pt-BR": "[Orian]\nPor favor, vá até Prontera e solicite sua inscrição ao líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!",
+        "pt-BR": "[Orian]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera!!",
         "es-ES": "[Orian]\n¡¡Ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!"
     },
     "cbNDBg": {
         "en-US": "[Orian]\nThe Phantom Investigation Team was only recently formed, so I guess they're a little short-staffed. I saw a job posting for temporary part-time workers.",
-        "pt-BR": "[Orian]\nParece que a Equipe de Investigação de Ilusões está com falta de pessoal por ter sido criada há pouco tempo. Vi um anúncio oferecendo trabalho temporário.",
+        "pt-BR": "[Orian]\nEu vi o anúncio deles numa placa e vi que eles estavam pagando muito bem por um trabalho de meio período.",
         "es-ES": "[Orian]\nParece que a la Expedición de Investigación de Ilusiones le falta personal porque acaba de formarse. Vi un anuncio en el que ofrecían trabajo temporal por contrato."
     },
     "crNDBg": {
         "en-US": "[Orian]\nHonestly, I'm not interested in the Illusion phenomenon... I'm too busy trying to make ends meet.",
-        "pt-BR": "[Orian]\nNa verdade, não tenho interesse no fenômeno das ilusões... Já tenho muito trabalho para conseguir sobreviver.",
+        "pt-BR": "[Orian]\nEu nem tenho interesse no fenômeno das ilusões... prefiro ganhar a vida fazendo bicos por aí.",
         "es-ES": "[Orian]\nLa verdad es que no me interesan los fenómenos de ilusión... Tengo que preocuparme por ganarme la vida."
     },
     "c7NDBg": {
         "en-US": "[Orian]\n*Sigh*... It's all about the money. Once I get paid, I'm planning to buy myself a new outfit.",
-        "pt-BR": "[Orian]\nUfa... Tudo isso por causa do dinheiro. Quando receber o pagamento, pretendo comprar umas roupas novas.",
+        "pt-BR": "[Orian]\nHeh... é sobre dinheiro, grana, bufunfa, dindin, entende? Preciso sobreviver.",
         "es-ES": "[Orian]\nUf... Todo esto es por dinero. Cuando reciba mi paga, pienso comprarme ropa nueva."
     },
     "dLNDBg": {
         "en-US": "[Orian]\nBut even that's proving difficult... I don't think I can handle this alone, so I've been waiting for a fellow investigation team member like you to show up.",
-        "pt-BR": "[Orian]\nMas nem isso está sendo fácil... Acho que vai ser muito difícil fazer tudo sozinho, então estava esperando a chegada de alguém da equipe de investigação como você.",
+        "pt-BR": "[Orian]\nO problema é que os monstros daqui não são nada fáceis. Então, estou aguardando alguém da Agência vir me ajudar.",
         "es-ES": "[Orian]\nPero ni siquiera eso está siendo fácil... Creo que sería demasiado difícil hacerlo todo por mi cuenta, así que estaba esperando a que llegara otro integrante de la expedición como tú."
     },
     "dbNDBg": {
         "en-US": "[Orian]\nWould you be willing to participate in the phantom investigation here?",
-        "pt-BR": "[Orian]\nVocê poderia participar da investigação das ilusões deste lugar?",
+        "pt-BR": "[Orian]\nSerá que você pode me dar uma força...? É possível?",
         "es-ES": "[Orian]\n¿Te gustaría participar en la investigación de las ilusiones de este lugar?"
     },
     "drNDBg": {
         "en-US": "[Orian]\nOh, thank you so much.",
-        "pt-BR": "[Orian]\nAh, muito obrigado.",
+        "pt-BR": "[Orian]\nPô, véi, brigadão.",
         "es-ES": "[Orian]\nAy, muchas gracias."
     },
     "d7NDBg": {
         "en-US": "[Orian]\nPlease go up one floor from here and head to the Eerie Turtle Palace.",
-        "pt-BR": "[Orian]\nPor favor, suba um andar e siga para o Palácio de Luoyang Sombrio.",
+        "pt-BR": "[Orian]\nPor favor, vá até o Palácio Tartaruga, que fica ao sul daqui.",
         "es-ES": "[Orian]\nSube un piso desde aquí y dirígete al Palacio de las Tortugas Sombrío."
     },
     "eLNDBg": {
         "en-US": "[Orian]\nThen please defeat 100 monsters there, regardless of their type.",
-        "pt-BR": "[Orian]\nDepois, derrote 100 monstros de lá, independentemente do tipo.",
+        "pt-BR": "[Orian]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Orian]\nDespués, por favor, derrota 100 monstruos de ese lugar, sin importar su tipo."
     },
     "ebNDBg": {
         "en-US": "[Orian]\nI'll be waiting here. Please be careful out there!!",
-        "pt-BR": "[Orian]\nVou esperar aqui. Tome cuidado e volte em segurança!!",
+        "pt-BR": "[Orian]\nVou te esperar aqui, hein? Boa sorte!!",
         "es-ES": "[Orian]\nTe esperaré aquí. ¡¡Regresa sano y salvo!!"
     },
     "erNDBg": {
         "en-US": "[Orian]\nOh... I finally found a fellow investigation team member... *Sigh*... I really want to get paid...",
-        "pt-BR": "[Orian]\nAh... Finalmente encontrei alguém da equipe de investigação... Ah... Quero receber meu pagamento...",
+        "pt-BR": "[Orian]\nPô... Achei que você fosse da Agência... Tem um trocado aí pra mim, não?...",
         "es-ES": "[Orian]\nAh... Por fin encontré a alguien de la expedición... Ah... Quiero que me paguen..."
     },
     "e7NDBg": {
         "en-US": "[Orian]\nPlease defeat 100 monsters in the Eerie Turtle Palace, regardless of their type.",
-        "pt-BR": "[Orian]\nBasta derrotar 100 monstros no Palácio de Luoyang Sombrio, independentemente do tipo.",
+        "pt-BR": "[Orian]\nLá no Palácio Tartaruga, sua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Orian]\nSolo tienes que derrotar 100 monstruos en el Palacio de las Tortugas Sombrío, sin importar su tipo."
     },
     "fLNDBg": {
         "en-US": "[Orian]\nYou made it back safely.",
-        "pt-BR": "[Orian]\nVocê voltou em segurança.",
+        "pt-BR": "[Orian]\nVocê voltou com todos os membros do corpo.",
         "es-ES": "[Orian]\nHas regresado sano y salvo."
     },
     "fbNDBg": {
         "en-US": "[Orian]\nOh... You defeated them much faster than I expected... You're... actually quite skilled, aren't you??",
-        "pt-BR": "[Orian]\nAh... Você derrotou os monstros muito mais rápido do que eu esperava... Então você é realmente muito habilidoso??",
+        "pt-BR": "[Orian]\nCaraca... nunca vi tanta rapidez... cê é loko, mano??",
         "es-ES": "[Orian]\nVaya... Los derrotaste mucho más rápido de lo que esperaba... ¿¿Así que eres alguien con mucha habilidad??"
     },
     "frNDBg": {
         "en-US": "[Orian]\nThanks to you, the remaining work should be much easier.",
-        "pt-BR": "[Orian]\nGraças a você, acho que será mais fácil concluir o trabalho restante.",
+        "pt-BR": "[Orian]\nAcho que agora eu só preciso preencher uma papelada.",
         "es-ES": "[Orian]\nGracias a ti, creo que será más fácil terminar el trabajo restante."
     },
     "f7NDBg": {
         "en-US": "[Orian]\nThank you~ I really appreciate your hard work!!",
-        "pt-BR": "[Orian]\nObrigado~ Você trabalhou muito!!",
+        "pt-BR": "[Orian]\nValeu~ Cê é dez!!",
         "es-ES": "[Orian]\n¡Muchas gracias por tu esfuerzo!"
     },
     "gLNDBg": {
         "en-US": "[Orian]\nNow isn't a good time to conduct the investigation.",
-        "pt-BR": "[Orian]\nAgora não é um bom momento para realizar a investigação.",
+        "pt-BR": "[Orian]\nEu não estou trampando para a Agência ainda, parceiro.",
         "es-ES": "[Orian]\nAhora no es un buen momento para realizar la investigación."
     },
     "gbNDBg": {
         "en-US": "[Orian]\nThings should be fine by tomorrow. Could you come back tomorrow or later?",
-        "pt-BR": "[Orian]\nAcho que amanhã já será possível. Poderia voltar amanhã ou depois?",
+        "pt-BR": "[Orian]\nAcho que amanhã eu recomeço, cê me daria uma força de novo?",
         "es-ES": "[Orian]\nCreo que mañana las condiciones serán adecuadas. ¿Podrías regresar mañana o después?"
     },
     "grNDBg": {
         "en-US": "[Orian]\nHello. I knew you were the only one I could count on to help me...",
-        "pt-BR": "[Orian]\nOlá! Como eu imaginava, você é a única pessoa que pode me ajudar...",
+        "pt-BR": "[Orian]\nOlá, só você pode me ajudar...",
         "es-ES": "[Orian]\nHola. Como imaginaba, no hay nadie más que pueda ayudarme como tú..."
     },
     "g7NDBg": {
         "en-US": "[Orian]\nThe assignment is the same as last time...",
-        "pt-BR": "[Orian]\nO trabalho é o mesmo da última vez...",
+        "pt-BR": "[Orian]\nEu vou ter que fazer o mesmo de antes...",
         "es-ES": "[Orian]\nLa tarea es la misma que la vez anterior..."
     },
     "hLNDBg": {
         "en-US": "[Orian]\nWould you help me with the Illusion investigation again this time?",
-        "pt-BR": "[Orian]\nVocê vai me ajudar novamente e participar da investigação das ilusões?",
+        "pt-BR": "[Orian]\nCê tá afim de me ajudar no trampo da Agência?",
         "es-ES": "[Orian]\n¿Participarás otra vez en la investigación de las ilusiones para ayudarme?"
     },
     "hbNDBg": {
         "en-US": "[Orian]\nOh, thank you so much...",
-        "pt-BR": "[Orian]\nAh... Muito obrigado...",
+        "pt-BR": "[Orian]\nPô, mano... Valeus...",
         "es-ES": "[Orian]\nAy... Muchas gracias..."
     },
     "hrNDBg": {
         "en-US": "[Orian]\nPlease head to the Eerie Turtle Palace and defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Orian]\nVá até o Palácio de Luoyang Sombrio e derrote 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Orian]\nLá no Palácio Tartaruga, sua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Orian]\nDirígete al Palacio de las Tortugas Sombrío y derrota 100 monstruos, sin importar su tipo."
     },
     "h7NDBg": {
         "en-US": "[Orian]\nWell then, be careful...",
-        "pt-BR": "[Orian]\nEntão, tome cuidado...",
+        "pt-BR": "[Orian]\nVou te esperar, hein...",
         "es-ES": "[Orian]\nEntonces, ten cuidado..."
     },
     "iLNDBg": {
         "en-US": "[Orian]\nOh, dear...",
-        "pt-BR": "[Orian]\nAi, ai...",
+        "pt-BR": "[Orian]\nAh....",
         "es-ES": "[Orian]\nAy, no..."
     },
     "ibNDBg": {
         "en-US": "[Orian]\n*Sob*...",
-        "pt-BR": "[Orian]\nBuáá.....",
+        "pt-BR": "[Orian]\nPutz.....",
         "es-ES": "[Orian]\nBuaaa..."
     },
     "irNDBg": {
         "en-US": "[Orian]\nYou defeated them quickly again, just as I expected...",
-        "pt-BR": "[Orian]\nComo sempre, você derrotou os monstros rapidamente...",
+        "pt-BR": "[Orian]\nCaraca... nunca vi tanta rapidez... cê é loko, mano??",
         "es-ES": "[Orian]\nComo siempre, los derrotaste muy rápido..."
     },
     "i7NDBg": {
         "en-US": "[Orian]\nPlease leave the remaining work to me.",
-        "pt-BR": "[Orian]\nDeixe o restante do trabalho comigo.",
+        "pt-BR": "[Orian]\nAcho que agora eu só preciso preencher uma papelada.",
         "es-ES": "[Orian]\nDéjame el resto del trabajo a mí."
     },
     "jLNDBg": {
@@ -866,17 +866,17 @@
     },
     "jbNDBg": {
         "en-US": "[Kesis]\nOh, there's nothing I can do to help you right now.",
-        "pt-BR": "[Kesis]\nAh, no momento não há nada que eu possa fazer por você.",
+        "pt-BR": "[Kesis]\nOps... Você parece ter pouca experiência.",
         "es-ES": "[Kesis]\nAh, por ahora no hay nada en lo que pueda ayudarte."
     },
     "jrNDBg": {
         "en-US": "[Kesis]\nCould you come back once you've grown a little stronger?",
-        "pt-BR": "[Kesis]\nPoderia voltar quando estiver um pouco mais forte?",
+        "pt-BR": "[Kesis]\nMelhor voltar quando for mais forte.",
         "es-ES": "[Kesis]\n¿Podrías regresar cuando hayas adquirido un poco más de experiencia?"
     },
     "j7NDBg": {
         "en-US": "^4D4DFF== This quest requires Level 160 or higher. ==^000000",
-        "pt-BR": "^4D4DFF== Esta missão é para personagens de nível 160 ou superior. ==^000000",
+        "pt-BR": "^4D4DFF== Missão disponível para nível 160 ou superior. ==^000000",
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 160 o superior. ==^000000"
     },
     "kLNDBg": {
@@ -886,312 +886,312 @@
     },
     "kbNDBg": {
         "en-US": "[Kesis]\nI'm Kesis from the Phantom Investigation Team.",
-        "pt-BR": "[Kesis]\nSou Equipe de Investigação de Ilusões?",
+        "pt-BR": "[Kesis]\nEu sou Kesis, detetive da Agência de Investigação Ilusional.",
         "es-ES": "[Kesis]\nSoy Kesis, de la Expedición de Investigación de Ilusiones."
     },
     "krNDBg": {
         "en-US": "[Kesis]\nThis place may be crawling with monsters, but I actually feel at ease here.",
-        "pt-BR": "[Kesis]\nHá muitos monstros por aqui, mas, mesmo assim, me sinto à vontade neste lugar.",
+        "pt-BR": "[Kesis]\nApesar desse lugar ser muito abafado, eu estou confortável aqui.",
         "es-ES": "[Kesis]\nAunque este lugar está repleto de monstruos, me siento a gusto aquí."
     },
     "k7NDBg": {
         "en-US": "[Kesis]\nI heard a fellow investigation team member was coming to help... Would that be you?",
-        "pt-BR": "[Kesis]\nOuvi dizer que alguém da equipe de investigação viria me ajudar... É você?",
+        "pt-BR": "[Kesis]\nFiquei sabendo que a Agência mandaria um viajante experiente para me ajudar... seria você?",
         "es-ES": "[Kesis]\nMe dijeron que vendría alguien de la expedición a ayudarme... ¿Eres tú?"
     },
     "lLNDBg": {
         "en-US": "[Kesis]\nOh, I guess not. You're not a member of the investigation team... Hmm.",
-        "pt-BR": "[Kesis]\nAh, parece que não. Você não é da equipe de investigação... Hmm.",
+        "pt-BR": "[Kesis]\nAh... perdão, você nem faz parte da nossa Agência.",
         "es-ES": "[Kesis]\nAh, parece que no. No eres miembro de la expedición... Mmm."
     },
     "lbNDBg": {
         "en-US": "[Kesis]\nWould you like to join the Phantom Investigation Team? Aren't you interested in investigating strange phenomena?",
-        "pt-BR": "[Kesis]\nQue tal se juntar à Equipe de Investigação de Ilusões? Não gostaria de investigar fenômenos misteriosos?",
+        "pt-BR": "[Kesis]\nEntretanto, você não tem interesse em participar da nossa pesquisa?",
         "es-ES": "[Kesis]\n¿No te gustaría unirte a la Expedición de Investigación de Ilusiones? ¿No te interesa investigar fenómenos misteriosos?"
     },
     "lrNDBg": {
         "en-US": "[Kesis]\nIf you're interested, please go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join!",
-        "pt-BR": "[Kesis]\nSe tiver interesse, vá até Prontera e solicite sua inscrição ao líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!",
+        "pt-BR": "[Kesis]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera!",
         "es-ES": "[Kesis]\nSi te interesa, ¡ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!"
     },
     "l7NDBg": {
         "en-US": "[Kesis]\nI'm not particularly fond of dealing with people. Before joining the investigation team, I used to run a shop in Prontera...",
-        "pt-BR": "[Kesis]\nNão gosto muito de lidar com pessoas. Antes de entrar para a equipe de investigação, eu tinha uma loja em Prontera...",
+        "pt-BR": "[Kesis]\nEu era um simples dono de uma loja lá em Prontera, mas trabalhar com o público é horrível...",
         "es-ES": "[Kesis]\nNo me gusta mucho relacionarme con otras personas. Antes de unirme a la expedición, tenía una tienda en Prontera..."
     },
     "mLNDBg": {
         "en-US": "[Kesis]\nBut I couldn't stand how crowded it was... I guess interacting with so many people was stressful for someone like me.",
-        "pt-BR": "[Kesis]\nMas não suportava a agitação das multidões... Acho que lidar com tantas pessoas era muito estressante para mim.",
+        "pt-BR": "[Kesis]\nNão gosto de muita gente perto de mim, me sinto sufocado...",
         "es-ES": "[Kesis]\nPero no soportaba estar rodeado de tanta gente... Parece que tratar con muchas personas me resultaba estresante."
     },
     "mbNDBg": {
         "en-US": "[Kesis]\nThis place may be crawling with monsters, but I actually feel more at ease here. At least the monsters don't try to talk to me.",
-        "pt-BR": "[Kesis]\nPor outro lado, embora este lugar esteja cheio de monstros, me sinto à vontade aqui. Pelo menos os monstros não ficam puxando conversa comigo.",
+        "pt-BR": "[Kesis]\nA vantagem desse lugar é que os monstros não falam comigo, então me sinto melhor que em Prontera.",
         "es-ES": "[Kesis]\nEn cambio, aunque este lugar está repleto de monstruos, me siento a gusto aquí. Al menos los monstruos no intentan hablar conmigo."
     },
     "mrNDBg": {
         "en-US": "[Kesis]\nHmm, anyway, I heard a fellow investigation team member was coming to help... I take it that's you?",
-        "pt-BR": "[Kesis]\nHmm, mudando de assunto, ouvi dizer que alguém da equipe de investigação viria me ajudar... Parece que é você, não é?",
+        "pt-BR": "[Kesis]\nFiquei sabendo que a Agência mandaria um viajante experiente para me ajudar... seria você?",
         "es-ES": "[Kesis]\nMmm, en fin, me dijeron que vendría alguien de la expedición a ayudarme... Supongo que eres tú, ¿verdad?"
     },
     "m7NDBg": {
         "en-US": "[Kesis]\nYou've already heard the general details from Leader Joel, right? All you need to do is fight with everything you've got!!",
-        "pt-BR": "[Kesis]\nVocê já recebeu as instruções gerais do líder Joel, certo? Basta mostrar toda a sua força em combate!!",
+        "pt-BR": "[Kesis]\nJoel te explicou direitinho sobre tudo, certo? Espero que você seja realmente forte!!",
         "es-ES": "[Kesis]\nEl líder Joel ya te explicó los detalles generales, ¿verdad? ¡¡Solo tienes que demostrar todo tu poder de combate!!"
     },
     "nLNDBg": {
         "en-US": "[Kesis]\nWould you like to participate in the phantom investigation here?",
-        "pt-BR": "[Kesis]\nDeseja participar da investigação das ilusões deste lugar?",
+        "pt-BR": "[Kesis]\nDeseja iniciar a investigação?",
         "es-ES": "[Kesis]\n¿Quieres participar en la investigación de las ilusiones de este lugar?"
     },
     "nbNDBg": {
         "en-US": "[Kesis]\nGood, thank you.",
-        "pt-BR": "[Kesis]\nÓtimo, obrigado.",
+        "pt-BR": "[Kesis]\nMuito obrigado.",
         "es-ES": "[Kesis]\nPerfecto, gracias."
     },
     "nrNDBg": {
         "en-US": "[Kesis]\nPlease defeat 100 monsters here, regardless of their type.",
-        "pt-BR": "[Kesis]\nBasta derrotar 100 monstros deste lugar, independentemente do tipo.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nSolo tienes que derrotar 100 monstruos de este lugar, sin importar su tipo."
     },
     "n7NDBg": {
         "en-US": "[Kesis]\nWell then, good luck.",
-        "pt-BR": "[Kesis]\nEntão, boa sorte.",
+        "pt-BR": "[Kesis]\nBoa sorte.",
         "es-ES": "[Kesis]\nEntonces, te deseo buena suerte."
     },
     "oLNDBg": {
         "en-US": "[Kesis]\nOh, then who exactly is the investigation team member that's supposed to be coming...?",
-        "pt-BR": "[Kesis]\nAh, então quem será a pessoa da equipe de investigação que disseram que viria...?",
+        "pt-BR": "[Kesis]\nEntão, quem diabos é esse viajante que a Agência ia mandar...?",
         "es-ES": "[Kesis]\nEh, entonces, ¿quién será el integrante de la expedición que iba a venir...?"
     },
     "obNDBg": {
         "en-US": "[Kesis]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Kesis]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "orNDBg": {
         "en-US": "[Kesis]\nWelcome back! You've finished!!",
-        "pt-BR": "[Kesis]\nBem-vindo de volta! Já terminou!!",
+        "pt-BR": "[Kesis]\nVocê concluiu a pesquisa!!",
         "es-ES": "[Kesis]\n¡Bienvenido! ¡¡Ya terminaste!!"
     },
     "o7NDBg": {
         "en-US": "[Kesis]\nThank you for all your hard work. Are you hurt anywhere?",
-        "pt-BR": "[Kesis]\nMuito obrigado pelo seu esforço. Você não se machucou, não é?",
+        "pt-BR": "[Kesis]\nObrigado pelo serviço. Você não se machucou, né?",
         "es-ES": "[Kesis]\nMuchas gracias por tu esfuerzo. ¿No sufriste ninguna herida?"
     },
     "pLNDBg": {
         "en-US": "[Kesis]\nLeave the remaining work to me. Thank you.",
-        "pt-BR": "[Kesis]\nDeixe o restante do trabalho comigo. Obrigado.",
+        "pt-BR": "[Kesis]\nDeixe o resto comigo. Obrigado",
         "es-ES": "[Kesis]\nDéjame el resto del trabajo a mí. Gracias."
     },
     "pbNDBg": {
         "en-US": "[Kesis]\nWe've completed today's investigation.",
-        "pt-BR": "[Kesis]\nA investigação de hoje está concluída.",
+        "pt-BR": "[Kesis]\nEu passei o dia escrevendo o relatório.",
         "es-ES": "[Kesis]\nHemos terminado toda la investigación de hoy."
     },
     "prNDBg": {
         "en-US": "[Kesis]\nIt would be great if you could come back tomorrow... Please stop by if you have time.",
-        "pt-BR": "[Kesis]\nSeria ótimo se você voltasse amanhã também... Se tiver tempo, não deixe de passar por aqui.",
+        "pt-BR": "[Kesis]\nPreciso descansar por hoje... seria legal da sua parte aparecer aqui amanhã.",
         "es-ES": "[Kesis]\nMe gustaría que regresaras mañana también... Si tienes tiempo, no dejes de visitarme."
     },
     "p7NDBg": {
         "en-US": "[Kesis]\nHello. I thought you'd come back.",
-        "pt-BR": "[Kesis]\nOlá, você veio mesmo.",
+        "pt-BR": "[Kesis]\nOlá, você voltou.",
         "es-ES": "[Kesis]\nHola, sabía que regresarías."
     },
     "qLNDBg": {
         "en-US": "[Kesis]\nI think we could get even better results if we continued the investigation today...",
-        "pt-BR": "[Kesis]\nAcho que poderemos obter resultados melhores se continuarmos a investigação hoje também...",
+        "pt-BR": "[Kesis]\nAcredito que se refizermos a pesquisa, teremos melhores resultados...",
         "es-ES": "[Kesis]\nCreo que podríamos obtener mejores resultados si continuamos con la investigación hoy también..."
     },
     "qbNDBg": {
         "en-US": "[Kesis]\nWould you like to participate in the Illusion investigation again?",
-        "pt-BR": "[Kesis]\nDeseja participar novamente da investigação das ilusões?",
+        "pt-BR": "[Kesis]\nDeseja iniciar a pesquisa de caça de hoje?",
         "es-ES": "[Kesis]\n¿Quieres participar otra vez en la investigación de las ilusiones?"
     },
     "qrNDBg": {
         "en-US": "[Kesis]\nThat's great. Thank you.",
-        "pt-BR": "[Kesis]\nIsso mesmo, obrigado.",
+        "pt-BR": "[Kesis]\nSim? Ótimo.",
         "es-ES": "[Kesis]\nAsí me gusta, gracias."
     },
     "q7NDBg": {
         "en-US": "[Kesis]\nPlease defeat 100 monsters here, regardless of their type.",
-        "pt-BR": "[Kesis]\nBasta derrotar 100 monstros deste lugar, independentemente do tipo.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nSolo tienes que derrotar 100 monstruos de este lugar, sin importar su tipo."
     },
     "rLNDBg": {
         "en-US": "[Kesis]\nBe careful out there~!",
-        "pt-BR": "[Kesis]\nEntão, tome cuidado~!",
+        "pt-BR": "[Kesis]\nBoa investigação~!",
         "es-ES": "[Kesis]\n¡Ten mucho cuidado!"
     },
     "rbNDBg": {
         "en-US": "[Kesis]\nI hope you'll help me again today...",
-        "pt-BR": "[Kesis]\nSeria ótimo se você pudesse ajudar hoje também...",
+        "pt-BR": "[Kesis]\nSeria legal se você puder me ajudar hoje também...",
         "es-ES": "[Kesis]\nOjalá pudieras ayudarnos hoy también..."
     },
     "rrNDBg": {
         "en-US": "[Kesis]\nHello. Are you here to help with the investigation again today?",
-        "pt-BR": "[Kesis]\nOlá, veio ajudar na investigação novamente hoje?",
+        "pt-BR": "[Kesis]\nOlá, veio ajudar na investigação de hoje?",
         "es-ES": "[Kesis]\nHola, ¿has venido a ayudarnos con la investigación de hoy también?"
     },
     "r7NDBg": {
         "en-US": "[Kesis]\nThe assignment is the same as last time.",
-        "pt-BR": "[Kesis]\nAs instruções são as mesmas da última vez.",
+        "pt-BR": "[Kesis]\nO objeto da pesquisa é o mesmo de sempre.",
         "es-ES": "[Kesis]\nLa tarea es la misma que la vez anterior."
     },
     "sLNDBg": {
         "en-US": "[Kesis]\nAll you need to do is defeat 100 monsters, regardless of their type. Would you like to participate?",
-        "pt-BR": "[Kesis]\nBasta derrotar 100 monstros, independentemente do tipo. Deseja participar?",
+        "pt-BR": "[Kesis]\nVocê poderia eliminar 100 monstros quaisquer dessa área",
         "es-ES": "[Kesis]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo. ¿Quieres participar?"
     },
     "sbNDBg": {
         "en-US": "[Kesis]\nGreat~!!",
-        "pt-BR": "[Kesis]\nÓtimo~!!",
+        "pt-BR": "[Kesis]\nPerfeito~!!",
         "es-ES": "[Kesis]\n¡¡Perfecto!!"
     },
     "srNDBg": {
         "en-US": "[Kesis]\nOnce you enter, please defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Kesis]\nDepois de entrar, basta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nUna vez que entres, tendrás que derrotar 100 monstruos, sin importar su tipo."
     },
     "s7NDBg": {
         "en-US": "[Kesis]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Kesis]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "tLNDBg": {
         "en-US": "[Kesis]\nYou made it back safely!",
-        "pt-BR": "[Kesis]\nVocê voltou em segurança!",
+        "pt-BR": "[Kesis]\nVocê retornou com vida!",
         "es-ES": "[Kesis]\n¡Has regresado sano y salvo!"
     },
     "tbNDBg": {
         "en-US": "[Kesis]\nThanks to your quick hunting, I think we can improve the accuracy of the investigation.",
-        "pt-BR": "[Kesis]\nGraças à rapidez da sua caça, acho que poderemos aumentar a precisão da investigação.",
+        "pt-BR": "[Kesis]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Kesis]\nGracias a la rapidez con la que derrotaste a los monstruos, creo que podremos mejorar la precisión de la investigación."
     },
     "trNDBg": {
         "en-US": "[Kesis]\nLeave the rest to me and go get some rest. Thank you!!",
-        "pt-BR": "[Kesis]\nDeixe o restante comigo e vá descansar. Muito obrigado!!",
+        "pt-BR": "[Kesis]\nVocê retornou com vida!",
         "es-ES": "[Kesis]\nDéjame el resto a mí y ve a descansar. ¡¡Muchas gracias!!"
     },
     "t7NDBg": {
         "en-US": "Terian",
-        "pt-BR": "Terian",
+        "pt-BR": "Terrian",
         "es-ES": "Terian"
     },
     "uLNDBg": {
         "en-US": "[Terian]\nWhat lovely weather.",
-        "pt-BR": "[Terian]\nQue dia bonito.",
+        "pt-BR": "[Terrian]\nQue clima agradável.",
         "es-ES": "[Terian]\nHace buen tiempo."
     },
     "ubNDBg": {
         "en-US": "[Terian]\nThe weather is nice, but your Base Lv is low.",
-        "pt-BR": "[Terian]\nO tempo está bom, mas seu Nv. De Base está baixo.",
+        "pt-BR": "[Terrian]\nO clima está tranquilo, mas o seu nível não está favorável.",
         "es-ES": "[Terian]\nHace buen tiempo, pero tu Nv. base es bajo."
     },
     "urNDBg": {
         "en-US": "^4D4DFF== This quest requires Level 170 or higher. ==^000000",
-        "pt-BR": "^4D4DFF== Esta missão é para personagens de nível 170 ou superior. ==^000000",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 170 ou maior. ==^000000",
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 170 o superior. ==^000000"
     },
     "u7NDBg": {
         "en-US": "[Terian]\nThe weather is lovely.",
-        "pt-BR": "[Terian]\nO tempo está bom.",
+        "pt-BR": "[Terrian]\nQue clima agradável.",
         "es-ES": "[Terian]\nHace buen tiempo."
     },
     "vLNDBg": {
         "en-US": "[Terian]\nI'm Terian, sent here by the Phantom Investigation Team.",
-        "pt-BR": "[Terian]\nSou Terian, enviado pela Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Terrian]\nDeixe-me apresentar. Sou Terrian, da Agência de Investigação Ilusional.",
         "es-ES": "[Terian]\nSoy Terian y me ha enviado la Expedición de Investigación de Ilusiones."
     },
     "vbNDBg": {
         "en-US": "[Terian]\nAdventurer, what do you think about the theory of reincarnation?",
-        "pt-BR": "[Terian]\nAventureiro, o que você acha da teoria da reencarnação?",
+        "pt-BR": "[Terrian]\nO que acha desse lugar?",
         "es-ES": "[Terian]\nAventurero, ¿qué opinas de la teoría de la reencarnación?"
     },
     "vrNDBg": {
         "en-US": "[Terian]\nIt seems that a phenomenon very similar to the reincarnation I believe in is occurring in Illusion areas.",
-        "pt-BR": "[Terian]\nParece que um fenômeno muito próximo da teoria da reencarnação em que acredito está ocorrendo nas ilusões.",
+        "pt-BR": "[Terrian]\nEu sou adepto da Teoria da Reencarnação que explica a aparição das ilusões.",
         "es-ES": "[Terian]\nParece que en las ilusiones se está produciendo un fenómeno muy similar a lo que plantea la teoría de la reencarnación en la que creo."
     },
     "v7NDBg": {
         "en-US": "[Terian]\nI joined the Phantom Investigation Team to investigate this phenomenon.",
-        "pt-BR": "[Terian]\nFoi para investigar esse fenômeno que me tornei membro da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Terrian]\nPara confirmar essa teoria, decidi me alistar na Agência.",
         "es-ES": "[Terian]\nPara investigar ese fenómeno, me uní a la Expedición de Investigación de Ilusiones."
     },
     "wLNDBg": {
         "en-US": "[Terian]\nWould you like to join me, Adventurer? Oh... But you're not a member of the Phantom Investigation Team yet.",
-        "pt-BR": "[Terian]\nAventureiro, gostaria de se juntar a mim? Ah... Mas parece que você ainda não faz parte da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Terrian]\nEu gostaria de uma ajuda sua, mas não acho que devo aceitar de pessoas não credenciadas.",
         "es-ES": "[Terian]\n¿Te gustaría acompañarme en esta investigación? Ah... Pero todavía no eres miembro de la Expedición de Investigación de Ilusiones."
     },
     "wbNDBg": {
         "en-US": "[Terian]\nIf you're interested, please go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join.",
-        "pt-BR": "[Terian]\nSe tiver interesse, vá até Prontera e solicite sua inscrição ao líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>.",
+        "pt-BR": "[Terrian]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera.",
         "es-ES": "[Terian]\nSi te interesa, ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>."
     },
     "wrNDBg": {
         "en-US": "[Terian]\nWhen flowers wither and fall in winter, they bloom again when spring returns. They always bloom in the very same places where the previous flowers withered and fell.",
-        "pt-BR": "[Terian]\nQuando o inverno chega, as flores murcham e caem, mas voltam a florescer na primavera. Elas sempre florescem exatamente no mesmo lugar onde murcharam e caíram.",
+        "pt-BR": "[Terrian]\nAs flores do labirinto devem florescer no mesmo lugar que murcharam.",
         "es-ES": "[Terian]\nCuando llega el invierno, las flores se marchitan y caen, pero vuelven a florecer en primavera. Siempre florecen exactamente en el mismo lugar donde se marchitaron y cayeron."
     },
     "w7NDBg": {
         "en-US": "[Terian]\nThe same is true of animals. Although their appearances vary tremendously, it has been observed that animals with completely identical appearances continue to exist across hundreds of years.",
-        "pt-BR": "[Terian]\nO mesmo acontece com os animais. Embora existam inúmeras variações de aparência, descobriu-se que, ao longo de centenas de anos, sempre surgem indivíduos com aparência completamente idêntica.",
+        "pt-BR": "[Terrian]\nA mesma teoria deve se aplicar aos animais, a morte de um animal significa o alimento de outro, perpetuando a vida.",
         "es-ES": "[Terian]\nLo mismo ocurre con los animales. Aunque sus apariencias son muy diversas, se ha descubierto que, a lo largo de cientos de años, siempre aparecen individuos con una apariencia completamente idéntica."
     },
     "xLNDBg": {
         "en-US": "[Terian]\nThis is the central idea behind the theory of reincarnation, and observing and investigating it requires a very long time.",
-        "pt-BR": "[Terian]\nEssa é a essência da teoria da reencarnação, e observá-la e investigá-la exige muito tempo.",
+        "pt-BR": "[Terrian]\nEsse é o centro da Teoria da Reencarnação e leva um longo tempo por conta da observação e investigação.",
         "es-ES": "[Terian]\nEsta es la idea central de la teoría de la reencarnación, y observarla e investigarla requiere muchísimo tiempo."
     },
     "xbNDBg": {
         "en-US": "[Terian]\nHowever, in places like Illusion areas, monsters are said to multiply at an abnormally rapid rate.",
-        "pt-BR": "[Terian]\nPorém, dizem que em lugares como as ilusões, os monstros se multiplicam a uma velocidade anormal.",
+        "pt-BR": "[Terrian]\nTodavia, lugares como as Cavernas Ilusionais, a fauna e a flora têm crescido de maneira anormal.",
         "es-ES": "[Terian]\nSin embargo, dicen que en lugares como las ilusiones, los monstruos se multiplican a una velocidad anormal."
     },
     "xrNDBg": {
         "en-US": "[Terian]\nNo, to be precise, when the number of monsters in an Illusion area decreases, their population recovers extremely quickly.",
-        "pt-BR": "[Terian]\nNão, para ser mais preciso, quando a quantidade de monstros presentes em uma ilusão diminui, sua população se recupera muito rapidamente.",
+        "pt-BR": "[Terrian]\nPara ser mais exato, quando um monstro morre, outro nasce em seu lugar quase que instantaneamente.",
         "es-ES": "[Terian]\nNo, para ser más preciso, cuando disminuye la cantidad de monstruos que habitan en una ilusión, su población se recupera a una velocidad extraordinaria."
     },
     "x7NDBg": {
         "en-US": "[Terian]\nBecause the monster population recovers so quickly, this is a great opportunity for me to investigate both the \"Population Ground\" required by the Phantom Investigation Team and whether reincarnation is involved.",
-        "pt-BR": "[Terian]\nComo a população de monstros se recupera muito rapidamente, esta é uma ótima oportunidade para mim, pois posso verificar tanto a Terra dos indivíduos, exigida pela Equipe de Investigação de Ilusões, quanto a ocorrência da reencarnação.",
+        "pt-BR": "[Terrian]\nPara mim, é uma ótima oportunidade para treinar meu olho observador e verificar como os monstros se regeneram tão rapidamente.",
         "es-ES": "[Terian]\nComo la población de monstruos se recupera muy rápido, puedo comprobar tanto la 'Tierra de los individuos' que investiga la Expedición de Investigación de Ilusiones como la posibilidad de que exista la reencarnación. Es una gran oportunidad para mí."
     },
     "yLNDBg": {
         "en-US": "[Terian]\nWould you like to take part in this meaningful investigation?",
-        "pt-BR": "[Terian]\nGostaria de participar desta investigação tão significativa?",
+        "pt-BR": "[Terrian]\nVocê não quer vir comigo provar essa teoria?",
         "es-ES": "[Terian]\n¿Te gustaría participar en una investigación tan significativa?"
     },
     "ybNDBg": {
         "en-US": "[Terian]\nThank you.",
-        "pt-BR": "[Terian]\nObrigado.",
+        "pt-BR": "[Terrian]\nObrigado.",
         "es-ES": "[Terian]\nGracias."
     },
     "yrNDBg": {
         "en-US": "[Terian]\nTo determine how quickly the population recovers, we need to eliminate as many monsters as possible in the shortest time.",
-        "pt-BR": "[Terian]\nPara determinar a velocidade de recuperação da população, precisamos reduzir a quantidade de monstros o mais rápido possível.",
+        "pt-BR": "[Terrian]\nPara analisar a velocidade de regeneração dos animais, é preciso eliminá-los.",
         "es-ES": "[Terian]\nPara determinar la velocidad de recuperación de la población, necesitamos reducir la cantidad de monstruos lo más rápido posible."
     },
     "y7NDBg": {
         "en-US": "[Terian]\nPlease enter the Twisted Labyrinth Forest dungeon through the entrance ahead, defeat 100 monsters regardless of their type, and return here.",
-        "pt-BR": "[Terian]\nEntre na Floresta do Labirinto Distorcido pela entrada à frente, derrote 100 monstros, independentemente do tipo, e volte aqui.",
+        "pt-BR": "[Terrian]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Terian]\nEntra en la Mazmorra del Bosque Laberíntico Distorsionado por la entrada que tienes delante, derrota 100 monstruos, sin importar su tipo, y regresa."
     },
     "zLNDBg": {
         "en-US": "[Terian]\nI'll be waiting for you.",
-        "pt-BR": "[Terian]\nEntão, estarei esperando.",
+        "pt-BR": "[Terrian]\nFicarei aqui aguardando você.",
         "es-ES": "[Terian]\nEntonces, te esperaré aquí."
     },
     "zbNDBg": {
         "en-US": "[Terian]\nI suppose I'll have to wait for another investigation team member to arrive...",
-        "pt-BR": "[Terian]\nNão tenho escolha a não ser esperar a chegada de outro membro da equipe de investigação...",
+        "pt-BR": "[Terrian]\nEntão, eu vou aguardar mais aventureiros da Agência de Investigação Ilusional...",
         "es-ES": "[Terian]\nNo me queda más remedio que esperar a que llegue otro integrante de la expedición..."
     },
     "zrNDBg": {
         "en-US": "[Terian]\nAre you having any trouble completing your mission?\nIf you'd like to leave the Twisted Labyrinth, I can show you the way out.",
-        "pt-BR": "[Terian]\nEstá tendo alguma dificuldade para cumprir a missão?\nSe quiser sair do Labirinto Distorcido, posso mostrar o caminho.",
+        "pt-BR": "[Terrian]\nEstá tendo alguma dificuldade para cumprir a missão?\nSe quiser sair do Labirinto, posso mostrar o caminho.",
         "es-ES": "[Terian]\n¿Tienes alguna dificultad para cumplir la misión?\nSi quieres salir del Laberinto Distorsionado, puedo indicarte el camino."
     },
     "z7NDBg": {
@@ -1206,88 +1206,88 @@
     },
     "0bNDBg": {
         "en-US": "[Terian]\nUnderstood.\nThen let's discuss the investigation.",
-        "pt-BR": "[Terian]\nEntendido.\nEntão, vamos conversar sobre a investigação.",
+        "pt-BR": "[Terrian]\nEntendido.\nEntão, vamos conversar sobre a investigação.",
         "es-ES": "[Terian]\nEntendido.\nEntonces, hablemos de la investigación."
     },
     "0rNDBg": {
         "en-US": "[Terian]\nI'll guide you back to where the entrance to the Twisted Labyrinth was.",
-        "pt-BR": "[Terian]\nVou levar você até o local onde fica a entrada do Labirinto Distorcido.",
+        "pt-BR": "[Terrian]\nVou levar você até o local onde fica a entrada do Labirinto Distorcido.",
         "es-ES": "[Terian]\nTe guiaré hasta el lugar donde estaba la entrada del Laberinto Distorsionado."
     },
     "07NDBg": {
         "en-US": "[Terian]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Terian]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Terrian]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Terian]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "1LNDBg": {
         "en-US": "[Terian]\nThank you for returning so quickly.",
-        "pt-BR": "[Terian]\nObrigado por voltar tão rápido.",
+        "pt-BR": "[Terrian]\nFico surpreso em como você se saiu muito bem.",
         "es-ES": "[Terian]\nGracias por regresar tan rápido."
     },
     "1bNDBg": {
         "en-US": "[Terian]\nThanks to your efforts, we can now collect data more easily.",
-        "pt-BR": "[Terian]\nGraças ao seu trabalho, conseguimos coletar os dados com facilidade.",
+        "pt-BR": "[Terrian]\nSeu trabalho me permitiu coletar dados mais rapidamente.",
         "es-ES": "[Terian]\nGracias a tu trabajo, hemos podido recopilar los datos con mayor facilidad."
     },
     "1rNDBg": {
         "en-US": "[Terian]\nI'll send the investigation results to the team shortly. Thank you!!",
-        "pt-BR": "[Terian]\nEm breve, enviarei os resultados da investigação à equipe. Muito obrigado!!",
+        "pt-BR": "[Terrian]\nAgora vou enviar os relatórios para a Agência, muito obrigado!!",
         "es-ES": "[Terian]\nPronto enviaré los resultados de la investigación a la expedición. ¡¡Muchas gracias!!"
     },
     "17NDBg": {
         "en-US": "[Terian]\nWe've gathered enough data for today's investigation.",
-        "pt-BR": "[Terian]\nA investigação de hoje já foi suficiente.",
+        "pt-BR": "[Terrian]\nA investigação de hoje já foi suficiente.",
         "es-ES": "[Terian]\nCon esto es suficiente para la investigación de hoy."
     },
     "2LNDBg": {
         "en-US": "[Terian]\nThe monster population will fully recover tomorrow, so I'd appreciate it if you could come back and help with the investigation again when you have time.",
-        "pt-BR": "[Terian]\nAmanhã, a população de monstros estará completamente recuperada. Se tiver tempo, agradeceria muito se pudesse voltar para ajudar na investigação.",
+        "pt-BR": "[Terrian]\nAmanhã, a população de monstros estará completamente recuperada. Se tiver tempo, agradeceria muito se pudesse voltar para ajudar na investigação.",
         "es-ES": "[Terian]\nMañana la población de monstruos se habrá recuperado por completo, así que te agradecería que regresaras a ayudarnos con la investigación si tienes tiempo."
     },
     "2bNDBg": {
         "en-US": "[Terian]\nHello. Are you here to help with the investigation again today?",
-        "pt-BR": "[Terian]\nOlá, veio ajudar na investigação novamente hoje?",
+        "pt-BR": "[Terrian]\nO objeto da pesquisa é o mesmo de sempre.",
         "es-ES": "[Terian]\nHola, ¿has venido a ayudarnos con la investigación de hoy también?"
     },
     "2rNDBg": {
         "en-US": "[Terian]\nThe assignment is the same as last time.",
-        "pt-BR": "[Terian]\nO trabalho é o mesmo da última vez.",
+        "pt-BR": "[Terrian]\nTopa começar uma caça aos animais do labirinto??",
         "es-ES": "[Terian]\nLa tarea es la misma que la vez anterior."
     },
     "27NDBg": {
         "en-US": "[Terian]\nAll you need to do is defeat 100 monsters, regardless of their type. Would you like to participate??",
-        "pt-BR": "[Terian]\nBasta derrotar 100 monstros, independentemente do tipo. Deseja participar??",
+        "pt-BR": "[Terrian]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Terian]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo. ¿¿Quieres participar??"
     },
     "3LNDBg": {
         "en-US": "[Terian]\nThat's unfortunate. I suppose I'll have to ask someone else for help...",
-        "pt-BR": "[Terian]\nQue pena. Será que devo pedir ajuda a outra pessoa...?",
+        "pt-BR": "[Terrian]\nSem problemas, volte quando mudar de ideia...",
         "es-ES": "[Terian]\nQué lástima. Tendré que pedirle ayuda a alguien más..."
     },
     "3bNDBg": {
         "en-US": "[Terian]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Terian]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Terrian]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
         "es-ES": "[Terian]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "3rNDBg": {
-        "en-US": "Lista",
+        "en-US": "Rista",
         "pt-BR": "Rista",
-        "es-ES": "Lista"
+        "es-ES": "Rista"
     },
     "37NDBg": {
-        "en-US": "[Lista]\nHello.",
+        "en-US": "[Rista]\nHello.",
         "pt-BR": "[Rista]\nOlá.",
-        "es-ES": "[Lista]\nHola."
+        "es-ES": "[Rista]\nHola."
     },
     "4LNDBg": {
-        "en-US": "[Lista]\nI need help with the investigation, so I'm looking for someone suitable for the task.",
-        "pt-BR": "[Rista]\nPreciso de ajuda na investigação e estou procurando alguém qualificado.",
-        "es-ES": "[Lista]\nNecesito ayuda con la investigación, así que estoy buscando a alguien adecuado para colaborar."
+        "en-US": "[Rista]\nI need help with the investigation, so I'm looking for someone suitable for the task.",
+        "pt-BR": "[Rista]\nOps... Você parece ter pouca experiência.",
+        "es-ES": "[Rista]\nNecesito ayuda con la investigación, así que estoy buscando a alguien adecuado para colaborar."
     },
     "4bNDBg": {
-        "en-US": "[Lista]\nYou're not quite qualified yet. That's unfortunate.",
-        "pt-BR": "[Rista]\nInfelizmente, você ainda não atende aos requisitos. Que pena.",
-        "es-ES": "[Lista]\nTodavía no cumples los requisitos para ayudarme. Es una lástima."
+        "en-US": "[Rista]\nYou're not quite qualified yet. That's unfortunate.",
+        "pt-BR": "[Rista]\nMelhor voltar quando for mais forte.",
+        "es-ES": "[Rista]\nTodavía no cumples los requisitos para ayudarme. Es una lástima."
     },
     "4rNDBg": {
         "en-US": "^4D4DFF== This quest requires Level 180 or higher. ==^000000",
@@ -1295,139 +1295,139 @@
         "es-ES": "^4D4DFF== Esta misión es para personajes de nivel 180 o superior. ==^000000"
     },
     "47NDBg": {
-        "en-US": "[Lista]\nHello~",
-        "pt-BR": "[Rista]\nOlá~",
-        "es-ES": "[Lista]\n¡Hola!"
+        "en-US": "[Rista]\nHello~",
+        "pt-BR": "[Rista]\nOlá.",
+        "es-ES": "[Rista]\n¡Hola!"
     },
     "5LNDBg": {
-        "en-US": "[Lista]\nI'm Lista, a member of the Phantom Investigation Team.",
-        "pt-BR": "[Rista]\nSou Rista, membro da Equipe de Investigação de Ilusões.",
-        "es-ES": "[Lista]\nSoy Expedición de Investigación de Ilusiones..."
+        "en-US": "[Rista]\nI'm Lista, a member of the Phantom Investigation Team.",
+        "pt-BR": "[Rista]\nMeu nome é Rista, detetive da Agência de Investigação Ilusional.",
+        "es-ES": "[Rista]\nSoy Expedición de Investigación de Ilusiones..."
     },
     "5bNDBg": {
-        "en-US": "[Lista]\nIt's been quite some time since I followed my master down into the deep sea.",
-        "pt-BR": "[Rista]\nJá faz bastante tempo que desci às profundezas do mar seguindo meu mestre.",
-        "es-ES": "[Lista]\nYa ha pasado bastante tiempo desde que bajé a las profundidades del mar siguiendo a mi maestro."
+        "en-US": "[Rista]\nIt's been quite some time since I followed my master down into the deep sea.",
+        "pt-BR": "[Rista]\nJá faz um tempo em que mergulhei no Túnel Submarino com meu Professor.",
+        "es-ES": "[Rista]\nYa ha pasado bastante tiempo desde que bajé a las profundidades del mar siguiendo a mi maestro."
     },
     "5rNDBg": {
-        "en-US": "[Lista]\nI always work hard, but I don't think my master has acknowledged my efforts yet.",
-        "pt-BR": "[Rista]\nEu sempre me esforço muito, mas parece que meu mestre ainda não reconhece meu valor.",
-        "es-ES": "[Lista]\nSiempre me esfuerzo mucho, pero parece que mi maestro todavía no reconoce mis capacidades."
+        "en-US": "[Rista]\nI always work hard, but I don't think my master has acknowledged my efforts yet.",
+        "pt-BR": "[Rista]\nEu trabalho pesado, mas acho que meu professor não reconhece isso.",
+        "es-ES": "[Rista]\nSiempre me esfuerzo mucho, pero parece que mi maestro todavía no reconoce mis capacidades."
     },
     "57NDBg": {
-        "en-US": "[Lista]\nWhen I heard that the Phantom Investigation Team needed someone to investigate the deep sea, I immediately volunteered.",
-        "pt-BR": "[Rista]\nPor sorte, a Equipe de Investigação de Ilusões precisava de alguém para investigar as profundezas do mar, então me candidatei imediatamente.",
-        "es-ES": "[Lista]\nJusto cuando la Expedición de Investigación de Ilusiones anunció que necesitaba realizar una investigación en las profundidades del mar, me ofrecí como voluntaria de inmediato."
+        "en-US": "[Rista]\nWhen I heard that the Phantom Investigation Team needed someone to investigate the deep sea, I immediately volunteered.",
+        "pt-BR": "[Rista]\nFiquei sabendo que a Agência estava procurando mergulhadores para investigar o fenômeno das ilusões, então eu prontamente aceitei o emprego.",
+        "es-ES": "[Rista]\nJusto cuando la Expedición de Investigación de Ilusiones anunció que necesitaba realizar una investigación en las profundidades del mar, me ofrecí como voluntaria de inmediato."
     },
     "6LNDBg": {
-        "en-US": "[Lista]\nI'm sure my master will be pleased if I can gather even a little more information about the deep sea through my work with the investigation team!!!",
-        "pt-BR": "[Rista]\nTenho certeza de que meu mestre ficará feliz se eu conseguir obter mais informações sobre as profundezas do mar trabalhando na equipe de investigação!!!",
-        "es-ES": "[Lista]\n¡¡¡Estoy segura de que mi maestro estará encantado si logro obtener más información sobre las profundidades del mar trabajando para la expedición!!!"
+        "en-US": "[Rista]\nI'm sure my master will be pleased if I can gather even a little more information about the deep sea through my work with the investigation team!!!",
+        "pt-BR": "[Rista]\nPenso que se obtiver melhores informações dessa área meu professor vai gostar!!!",
+        "es-ES": "[Rista]\n¡¡¡Estoy segura de que mi maestro estará encantado si logro obtener más información sobre las profundidades del mar trabajando para la expedición!!!"
     },
     "6bNDBg": {
-        "en-US": "[Lista]\nWould you like to join me??",
-        "pt-BR": "[Rista]\nGostaria de trabalhar comigo??",
-        "es-ES": "[Lista]\n¿¿Te gustaría trabajar conmigo??"
+        "en-US": "[Rista]\nWould you like to join me??",
+        "pt-BR": "[Rista]\nQuer se juntar à mim??",
+        "es-ES": "[Rista]\n¿¿Te gustaría trabajar conmigo??"
     },
     "6rNDBg": {
-        "en-US": "[Lista]\nOh, but it looks like you haven't joined the investigation team yet.",
-        "pt-BR": "[Rista]\nAh, mas parece que você ainda não se juntou à equipe de investigação.",
-        "es-ES": "[Lista]\nAh, pero veo que todavía no te has unido a la expedición."
+        "en-US": "[Rista]\nOh, but it looks like you haven't joined the investigation team yet.",
+        "pt-BR": "[Rista]\nAh, agora que vi. Você não faz parte da nossa equipe.",
+        "es-ES": "[Rista]\nAh, pero veo que todavía no te has unido a la expedición."
     },
     "67NDBg": {
-        "en-US": "[Lista]\nPlease go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join!!",
-        "pt-BR": "[Rista]\nPor favor, vá até Prontera e solicite sua inscrição ao líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!",
-        "es-ES": "[Lista]\n¡¡Ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!"
+        "en-US": "[Rista]\nPlease go to Prontera and ask the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, to let you join!!",
+        "pt-BR": "[Rista]\nPor favor, fale com [Joel]prt_in,136,34, no prédio da Agência lá em Prontera!!",
+        "es-ES": "[Rista]\n¡¡Ve a Prontera y solicita tu inscripción al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>!!"
     },
     "7LNDBg": {
-        "en-US": "[Lista]\nI've been eagerly waiting for a team member to help with the investigation. This is wonderful~",
-        "pt-BR": "[Rista]\nEu estava esperando ansiosamente por alguém da equipe que pudesse me ajudar na investigação. Que bom que você chegou~",
-        "es-ES": "[Lista]\n¡Estaba esperando con muchas ganas a que llegara alguien de la expedición para ayudarme con la investigación! ¡Qué buena suerte!"
+        "en-US": "[Rista]\nI've been eagerly waiting for a team member to help with the investigation. This is wonderful~",
+        "pt-BR": "[Rista]\nEstava aguardando ansiosamente que a Agência enviasse alguém para me ajudar, acho que é você!",
+        "es-ES": "[Rista]\n¡Estaba esperando con muchas ganas a que llegara alguien de la expedición para ayudarme con la investigación! ¡Qué buena suerte!"
     },
     "7bNDBg": {
-        "en-US": "[Lista]\nWould you like to participate in the deep-sea investigation?",
-        "pt-BR": "[Rista]\nDeseja participar da investigação das profundezas do mar?",
-        "es-ES": "[Lista]\n¿Te gustaría participar en la investigación de las profundidades del mar?"
+        "en-US": "[Rista]\nWould you like to participate in the deep-sea investigation?",
+        "pt-BR": "[Rista]\nVocê vai mergulhar comigo nessa investigação?",
+        "es-ES": "[Rista]\n¿Te gustaría participar en la investigación de las profundidades del mar?"
     },
     "7rNDBg": {
-        "en-US": "[Lista]\nOh! Thank you so much!",
-        "pt-BR": "[Rista]\nUau! Muito obrigada.",
-        "es-ES": "[Lista]\n¡Oh! Muchas gracias."
+        "en-US": "[Rista]\nOh! Thank you so much!",
+        "pt-BR": "[Rista]\nMuito obrigada.",
+        "es-ES": "[Rista]\n¡Oh! Muchas gracias."
     },
     "77NDBg": {
-        "en-US": "[Lista]\nPlease head down to the Lower Abyssal Undersea Cave dungeon and defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Rista]\nDesça até o nível inferior da Caverna Submarina Abissal e derrote 100 monstros, independentemente do tipo.",
-        "es-ES": "[Lista]\nBaja a la Mazmorra del Nivel Inferior de la Cueva Submarina Abisal y derrota 100 monstruos, sin importar su tipo."
+        "en-US": "[Rista]\nPlease head down to the Lower Abyssal Undersea Cave dungeon and defeat 100 monsters, regardless of their type.",
+        "pt-BR": "[Rista]\nVá até o último andar do Túnel Submarino. Sua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
+        "es-ES": "[Rista]\nBaja a la Mazmorra del Nivel Inferior de la Cueva Submarina Abisal y derrota 100 monstruos, sin importar su tipo."
     },
     "8LNDBg": {
-        "en-US": "[Lista]\nBe careful out there~!",
-        "pt-BR": "[Rista]\nEntão, tome cuidado~!",
-        "es-ES": "[Lista]\n¡Ten mucho cuidado!"
+        "en-US": "[Rista]\nBe careful out there~!",
+        "pt-BR": "[Rista]\nBoa investigação~!",
+        "es-ES": "[Rista]\n¡Ten mucho cuidado!"
     },
     "8bNDBg": {
-        "en-US": "[Lista]\nHere I am, left all alone... I'll never earn my master's recognition at this rate...",
-        "pt-BR": "[Rista]\nAqui estou eu, abandonada à própria sorte... Nunca vou conseguir o reconhecimento do meu mestre...",
-        "es-ES": "[Lista]\nAquí estoy, abandonada a mi suerte... Ya no lograré que mi maestro reconozca mis capacidades..."
+        "en-US": "[Rista]\nHere I am, left all alone... I'll never earn my master's recognition at this rate...",
+        "pt-BR": "[Rista]\nPoxa... ser abandonada assim só faz me lembrar do meu professor...",
+        "es-ES": "[Rista]\nAquí estoy, abandonada a mi suerte... Ya no lograré que mi maestro reconozca mis capacidades..."
     },
     "8rNDBg": {
-        "en-US": "[Lista]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Rista]\nBasta derrotar 100 monstros, independentemente do tipo.",
-        "es-ES": "[Lista]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
+        "en-US": "[Rista]\nPlease defeat 100 monsters, regardless of their type.",
+        "pt-BR": "[Rista]\nSua missão é eliminar 100 monstros desse lugar, não importa a espécie, qualquer monstro já contabiliza.",
+        "es-ES": "[Rista]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo."
     },
     "87NDBg": {
-        "en-US": "[Lista]\nHow was it? The monsters on the lower level are really powerful, aren't they??",
-        "pt-BR": "[Rista]\nComo foi? Os monstros do nível inferior são realmente poderosos, não são??",
-        "es-ES": "[Lista]\n¿Cómo te fue? Los monstruos del nivel inferior son muy fuertes, ¿verdad?"
+        "en-US": "[Rista]\nHow was it? The monsters on the lower level are really powerful, aren't they??",
+        "pt-BR": "[Rista]\nComo foi o mergulho? Não falei que os monstros eram fortes??",
+        "es-ES": "[Rista]\n¿Cómo te fue? Los monstruos del nivel inferior son muy fuertes, ¿verdad?"
     },
     "9LNDBg": {
-        "en-US": "[Lista]\nYou worked hard... Well then, I suppose I'd better head down there carefully myself.",
-        "pt-BR": "[Rista]\nVocê se esforçou bastante... Então, acho melhor eu descer com muito cuidado.",
-        "es-ES": "[Lista]\nTe has esforzado mucho... Entonces, tendré que bajar con mucho cuidado."
+        "en-US": "[Rista]\nYou worked hard... Well then, I suppose I'd better head down there carefully myself.",
+        "pt-BR": "[Rista]\nVocê batalhou muito... Acho que merece um descanso.",
+        "es-ES": "[Rista]\nTe has esforzado mucho... Entonces, tendré que bajar con mucho cuidado."
     },
     "9bNDBg": {
-        "en-US": "[Lista]\nI'll take care of the remaining work. Thank you so much!!",
-        "pt-BR": "[Rista]\nVou cuidar do restante do trabalho. Muito obrigada mesmo!!",
-        "es-ES": "[Lista]\nYo me encargaré del resto del trabajo. ¡¡Muchas gracias!!"
+        "en-US": "[Rista]\nI'll take care of the remaining work. Thank you so much!!",
+        "pt-BR": "[Rista]\nDeixe o resto do trabalho comigo, vá relaxar!!",
+        "es-ES": "[Rista]\nYo me encargaré del resto del trabajo. ¡¡Muchas gracias!!"
     },
     "9rNDBg": {
-        "en-US": "[Lista]\nLet's call it a day.",
-        "pt-BR": "[Rista]\nVamos encerrar por hoje.",
-        "es-ES": "[Lista]\nDejémoslo aquí por hoy."
+        "en-US": "[Rista]\nLet's call it a day.",
+        "pt-BR": "[Rista]\nVamos parar por hoje.",
+        "es-ES": "[Rista]\nDejémoslo aquí por hoy."
     },
     "97NDBg": {
-        "en-US": "[Lista]\nWe should be able to resume the investigation tomorrow. Could you come talk to me again then??",
-        "pt-BR": "[Rista]\nAmanhã poderemos retomar a investigação. Poderia falar comigo novamente nessa ocasião??",
-        "es-ES": "[Lista]\nMañana podremos reanudar la investigación. ¿¿Podrías volver a hablar conmigo entonces??"
+        "en-US": "[Rista]\nWe should be able to resume the investigation tomorrow. Could you come talk to me again then??",
+        "pt-BR": "[Rista]\nMas você voltaria amanhã para repetir a missão, certo??",
+        "es-ES": "[Rista]\nMañana podremos reanudar la investigación. ¿¿Podrías volver a hablar conmigo entonces??"
     },
     "+LNDBg": {
-        "en-US": "[Lista]\nHello! Would you like to help me with the investigation again today??",
-        "pt-BR": "[Rista]\nOlá! Gostaria de realizar a investigação comigo hoje também??",
-        "es-ES": "[Lista]\nHola, ¿¿te gustaría continuar la investigación conmigo hoy también??"
+        "en-US": "[Rista]\nHello! Would you like to help me with the investigation again today??",
+        "pt-BR": "[Rista]\nOlá, você vai mergulhar comigo hoje??",
+        "es-ES": "[Rista]\nHola, ¿¿te gustaría continuar la investigación conmigo hoy también??"
     },
     "+bNDBg": {
-        "en-US": "[Lista]\nJust do the same thing you did last time!",
-        "pt-BR": "[Rista]\nBasta fazer o mesmo que da última vez!",
-        "es-ES": "[Lista]\n¡Solo tienes que hacer lo mismo que la vez anterior!"
+        "en-US": "[Rista]\nJust do the same thing you did last time!",
+        "pt-BR": "[Rista]\nDo jeito que você fez anteriormente!",
+        "es-ES": "[Rista]\n¡Solo tienes que hacer lo mismo que la vez anterior!"
     },
     "+rNDBg": {
-        "en-US": "[Lista]\nAll you need to do is defeat 100 monsters, regardless of their type. Would you like to participate?",
+        "en-US": "[Rista]\nAll you need to do is defeat 100 monsters, regardless of their type. Would you like to participate?",
         "pt-BR": "[Rista]\nBasta derrotar 100 monstros, independentemente do tipo. Deseja participar?",
-        "es-ES": "[Lista]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo. ¿Quieres participar?"
+        "es-ES": "[Rista]\nSolo tienes que derrotar 100 monstruos, sin importar su tipo. ¿Quieres participar?"
     },
     "+7NDBg": {
-        "en-US": "[Lista]\nGood! Got it.",
+        "en-US": "[Rista]\nGood! Got it.",
         "pt-BR": "[Rista]\nÓtimo! Entendido.",
-        "es-ES": "[Lista]\n¡Perfecto! Entendido."
+        "es-ES": "[Rista]\n¡Perfecto! Entendido."
     },
     "/LNDBg": {
-        "en-US": "[Lista]\nPlease head down to the Lower Abyssal Undersea Cave and defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Rista]\nDesça até o nível inferior da Caverna Submarina Abissal e derrote 100 monstros, independentemente do tipo.",
-        "es-ES": "[Lista]\nBaja al Nivel Inferior de la Cueva Submarina Abisal y derrota 100 monstruos, sin importar su tipo."
+        "en-US": "[Rista]\nPlease head down to the Lower Abyssal Undersea Cave and defeat 100 monsters, regardless of their type.",
+        "pt-BR": "[Rista]\nDesça até o nível inferior do Túnel Submarino e derrote 100 monstros, independentemente do tipo.",
+        "es-ES": "[Rista]\nBaja al Nivel Inferior de la Cueva Submarina Abisal y derrota 100 monstruos, sin importar su tipo."
     },
     "/bNDBg": {
-        "en-US": "[Lista]\nOnce again today... I'm... a useless... apprentice...",
+        "en-US": "[Rista]\nOnce again today... I'm... a useless... apprentice...",
         "pt-BR": "[Rista]\nHoje também... continuo sendo... uma aprendiz... incompetente...",
-        "es-ES": "[Lista]\nHoy también... sigo siendo... una discípula... incompetente..."
+        "es-ES": "[Rista]\nHoy también... sigo siendo... una discípula... incompetente..."
     },
     "/rNDBg": {
         "en-US": "Sesin",
@@ -1436,87 +1436,87 @@
     },
     "/7NDBg": {
         "en-US": "[Sesin]\nAt your current level, it would be difficult for you to operate in this area.",
-        "pt-BR": "[Seshin]\nCom seu nível atual, será difícil atuar neste lugar.",
+        "pt-BR": "[Seshin]\nÉ complicado se aventurar por aí com esse nível tão baixo.",
         "es-ES": "[Sesin]\nCon tu nivel actual, te resultará difícil realizar actividades en este lugar."
     },
     "ALRDBg": {
         "en-US": "[Sesin]\nPlease come back once you meet the requirements.",
-        "pt-BR": "[Seshin]\nVolte quando atender aos requisitos.",
+        "pt-BR": "[Seshin]\nPor favor, volte assim que se tornar mais forte.",
         "es-ES": "[Sesin]\nRegresa cuando cumplas los requisitos necesarios."
     },
     "AbRDBg": {
         "en-US": "[Sesin]\nIt's a pleasure to meet you.",
-        "pt-BR": "[Seshin]\nÉ um prazer conhecer você.",
+        "pt-BR": "[Seshin]\nPrazer em te conhecer.",
         "es-ES": "[Sesin]\nEs un placer conocerte."
     },
     "ArRDBg": {
         "en-US": "[Sesin]\nI'm Sesin, a member of the Phantom Investigation Team.",
-        "pt-BR": "[Seshin]\nSou Seshin, membro da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Seshin]\nSou Seshin, detetive da Agência de Investigação Ilusional.",
         "es-ES": "[Sesin]\nSoy Sesin, miembro de la Expedición de Investigación de Ilusiones."
     },
     "A7RDBg": {
         "en-US": "[Sesin]\nI thought my combat abilities would be more than enough to investigate this place... But it seems I misjudged the situation.",
-        "pt-BR": "[Seshin]\nAchei que minha força em combate seria suficiente para investigar este lugar... Mas parece que me enganei.",
+        "pt-BR": "[Seshin]\nAchei que eu seria forte o suficiente para investigar aqui... mas acho que julguei mal.",
         "es-ES": "[Sesin]\nPensé que mi capacidad de combate sería suficiente para investigar este lugar... Pero parece que me equivoqué."
     },
     "BLRDBg": {
         "en-US": "[Sesin]\nThe monsters here are far more powerful than I expected.",
-        "pt-BR": "[Seshin]\nOs monstros daqui são muito mais poderosos do que eu esperava.",
+        "pt-BR": "[Seshin]\nOs monstros aqui são muito mais fortes do que eu esperava.",
         "es-ES": "[Sesin]\nLos monstruos de este lugar resultaron ser mucho más fuertes de lo que esperaba."
     },
     "BbRDBg": {
         "en-US": "[Sesin]\nAh... It really hurts my pride to admit this... But I need help... Hmm...",
-        "pt-BR": "[Seshin]\nAh... Isso realmente fere meu orgulho... Mas preciso de ajuda... Hmm...",
+        "pt-BR": "[Seshin]\nAh... estou ferindo meu orgulho... mas preciso de ajuda... hmm...",
         "es-ES": "[Sesin]\nAh... Me duele mucho el orgullo admitirlo... Pero necesito ayuda... Mmm..."
     },
     "BrRDBg": {
         "en-US": "[Sesin]\nAdventurer, it seems you haven't joined the Phantom Investigation Team yet.",
-        "pt-BR": "[Seshin]\nAventureiro, parece que você ainda não se juntou à Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Seshin]\nViajante, você ainda não se juntou à Agência de Investigação Ilusional.",
         "es-ES": "[Sesin]\nAventurero, veo que todavía no te has unido a la Expedición de Investigación de Ilusiones."
     },
     "B7RDBg": {
         "en-US": "[Sesin]\nWould you like to join the Phantom Investigation Team? Isn't exploring unknown phenomena exciting?",
-        "pt-BR": "[Seshin]\nQue tal se juntar à Equipe de Investigação de Ilusões? Investigar fenômenos desconhecidos não é algo empolgante?",
+        "pt-BR": "[Seshin]\nVocê gostaria de se juntar à Agência de Investigação Ilusional? Não seria emocionante explorar fenômenos desconhecidos?",
         "es-ES": "[Sesin]\n¿No te gustaría unirte a la Expedición de Investigación de Ilusiones? Investigar fenómenos desconocidos es algo emocionante, ¿no crees?"
     },
     "CLRDBg": {
         "en-US": "[Sesin]\nIf you'd like to join, please visit the investigation team leader, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, in Prontera.",
-        "pt-BR": "[Seshin]\nSe quiser se inscrever, procure o líder da equipe de investigação, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, em Prontera.",
+        "pt-BR": "[Seshin]\nSe você quiser participar, fale com o líder [Joel]prt_in,136,34, em Prontera.",
         "es-ES": "[Sesin]\nSi deseas unirte, te recomiendo buscar al líder de la expedición, <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, en Prontera."
     },
     "CbRDBg": {
         "en-US": "[Sesin]\nI used to serve in the Continental Guard. Back then, I was tasked with exploring the dimensional rift created by the power of Demon King Morroc.",
-        "pt-BR": "[Seshin]\nAntigamente, eu fazia parte da Guarda Continental. Naquela época, minha função era explorar a Fenda Dimensional criada pelo poder do Rei Demônio Morroc.",
+        "pt-BR": "[Seshin]\nNo passado, trabalhei como membro da Guarda Continental. Naquela época, estive envolvido na exploração da fenda dimensional criada pelo poder do Rei Demônio Morroc.",
         "es-ES": "[Sesin]\nEn el pasado fui miembro de la Guardia Continental. En aquel entonces, me encargaba de explorar las grietas dimensionales creadas por el poder del Rey Demonio Morroc."
     },
     "CrRDBg": {
         "en-US": "[Sesin]\nI had already suspected to some extent that the appearance of Illusion areas in various places was related to the power emanating from the dimensional rift.",
-        "pt-BR": "[Seshin]\nEu já suspeitava, até certo ponto, que o surgimento de ilusões em vários lugares estivesse relacionado ao poder emanado pela Fenda Dimensional.",
+        "pt-BR": "[Seshin]\nEu estava supondo, até certo ponto, que a razão pela qual as ilusões estavam aparecendo em todos os lugares estava relacionada ao poder emitido pela fenda dimensional.",
         "es-ES": "[Sesin]\nYa sospechaba que la aparición de ilusiones en distintos lugares podía estar relacionada con la energía que emanaba de las grietas dimensionales."
     },
     "C7RDBg": {
         "en-US": "[Sesin]\nLeader Joel officially announced on behalf of the Phantom Investigation Team that the Illusion phenomenon is indeed caused by the dimensional rift.",
-        "pt-BR": "[Seshin]\nO líder Joel anunciou oficialmente, em nome da Equipe de Investigação de Ilusões, que o fenômeno das ilusões é realmente causado pela Fenda Dimensional.",
+        "pt-BR": "[Seshin]\nO líder Joel anunciou oficialmente através da Agência de Investigação Ilusional que o fenômeno da ilusão é causado por uma fenda dimensional.",
         "es-ES": "[Sesin]\nEl líder Joel anunció oficialmente, en nombre de la Expedición de Investigación de Ilusiones, que se había confirmado que los fenómenos de ilusión eran causados por las grietas dimensionales."
     },
     "DLRDBg": {
         "en-US": "[Sesin]\nAnd not long after that, a new Illusion was discovered. Yes... right here, in fact.",
-        "pt-BR": "[Seshin]\nE não muito tempo depois, uma nova Ilusão foi descoberta, sim... Bem aqui, para ser exato.",
+        "pt-BR": "[Seshin]\nE logo uma nova ilusão foi descoberta, sim... bem aqui.",
         "es-ES": "[Sesin]\nY poco después, se descubrió una nueva Ilusión, sí... justo aquí."
     },
     "DbRDBg": {
         "en-US": "[Sesin]\nI wanted to see it with my own eyes, so I joined the Phantom Investigation Team and came here.",
-        "pt-BR": "[Seshin]\nEu queria conferir com meus próprios olhos, então entrei para a Equipe de Investigação de Ilusões e agora estou aqui.",
+        "pt-BR": "[Seshin]\nEu queria ver com meus próprios olhos, então entrei para a Agência de Investigação Ilusional e estou aqui agora.",
         "es-ES": "[Sesin]\nQuería verla con mis propios ojos, así que me uní a la Expedición de Investigación de Ilusiones y por eso estoy aquí."
     },
     "DrRDBg": {
         "en-US": "[Sesin]\nBut I've run into a bit of a problem...",
-        "pt-BR": "[Seshin]\nMas surgiu um pequeno problema...",
+        "pt-BR": "[Seshin]\nMas há um pequeno problema...",
         "es-ES": "[Sesin]\nPero surgió un pequeño problema..."
     },
     "D7RDBg": {
         "en-US": "[Sesin]\nAh... It really hurts my pride to admit this... but I need help...",
-        "pt-BR": "[Seshin]\nAh... Isso realmente fere meu orgulho, mas... estou precisando de ajuda...",
+        "pt-BR": "[Seshin]\nAchei que eu seria forte o suficiente para investigar aqui... mas acho que julguei mal.",
         "es-ES": "[Sesin]\nAh... Me duele mucho el orgullo admitirlo, pero... necesito ayuda..."
     },
     "ELRDBg": {
@@ -1526,12 +1526,12 @@
     },
     "EbRDBg": {
         "en-US": "[Sesin]\nI can sense that you're much more powerful than I am.",
-        "pt-BR": "[Seshin]\nConsigo sentir que você possui um poder muito maior que o meu.",
+        "pt-BR": "[Seshin]\nEu sinto que você tem muito mais força do que eu.",
         "es-ES": "[Sesin]\nPuedo sentir que posee un poder mucho mayor que el mío."
     },
     "ErRDBg": {
         "en-US": "[Sesin]\nWould you help me investigate the Illusion in this area?",
-        "pt-BR": "[Seshin]\nVocê gostaria de me ajudar a investigar a Ilusão desta área?",
+        "pt-BR": "[Seshin]\nVocê gostaria de me ajudar a investigar ilusões nesta área?",
         "es-ES": "[Sesin]\n¿Le gustaría ayudarme y participar en la investigación de las ilusiones de esta zona?"
     },
     "E7RDBg": {
@@ -1541,67 +1541,67 @@
     },
     "FLRDBg": {
         "en-US": "[Sesin]\nPlease defeat 100 monsters in the area ahead, regardless of their type.",
-        "pt-BR": "[Seshin]\nPreciso que você derrote 100 monstros lá dentro, independentemente do tipo.",
+        "pt-BR": "[Seshin]\nVocê só precisa matar 100 monstros aqui dentro, independentemente da espécie.",
         "es-ES": "[Sesin]\nSolo tiene que derrotar a 100 monstruos que se encuentran más adentro, sin importar su tipo."
     },
     "FbRDBg": {
         "en-US": "[Sesin]\nBe careful out there, and try not to get hurt.",
-        "pt-BR": "[Seshin]\nEntão, tome cuidado e procure não se machucar.",
+        "pt-BR": "[Seshin]\nEntão, espero que você não se machuque e vá com segurança.",
         "es-ES": "[Sesin]\nEntonces, tenga cuidado y procure no salir lastimado."
     },
     "FrRDBg": {
         "en-US": "[Sesin]\nThis would be a good opportunity for you, too...",
-        "pt-BR": "[Seshin]\nSeria uma boa oportunidade para você também, aventureiro...",
+        "pt-BR": "[Seshin]\nSeria uma boa oportunidade para você.",
         "es-ES": "[Sesin]\nTambién sería una buena oportunidad para usted, aventurero..."
     },
     "F7RDBg": {
         "en-US": "[Sesin]\nJust defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Seshin]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Seshin]\nVocê só precisa matar 100 monstros de qualquer espécie.",
         "es-ES": "[Sesin]\nSolo tiene que derrotar a 100 monstruos, sin importar su tipo."
     },
     "GLRDBg": {
         "en-US": "[Sesin]\nI see... As expected, you've returned after completing the task so quickly.",
-        "pt-BR": "[Seshin]\nEntendo... Como esperado, você concluiu a tarefa e voltou rapidamente.",
+        "pt-BR": "[Seshin]\nComo esperado... você terminou o trabalho rapidamente e voltou.",
         "es-ES": "[Sesin]\nYa veo... Tal como esperaba, terminó rápido y regresó."
     },
     "GbRDBg": {
         "en-US": "[Sesin]\nI'll need to investigate further to see whether the phenomena here are also being affected by the dimensional rift.",
-        "pt-BR": "[Seshin]\nPreciso investigar um pouco mais para descobrir se os fenômenos daqui também estão sendo afetados pela Fenda Dimensional.",
+        "pt-BR": "[Seshin]\nPreciso investigar um pouco mais para ver se o fenômeno aqui também é afetado pela fenda dimensional.",
         "es-ES": "[Sesin]\nTendré que investigar un poco más para saber si los fenómenos de este lugar también están siendo afectados por la grieta dimensional."
     },
     "GrRDBg": {
         "en-US": "[Sesin]\nI'll take care of the rest from here.",
-        "pt-BR": "[Seshin]\nA partir de agora, vou cuidar do restante do trabalho.",
+        "pt-BR": "[Seshin]\nDe agora em diante, terminarei o trabalho.",
         "es-ES": "[Sesin]\nA partir de ahora, yo me encargaré del resto del trabajo."
     },
     "G7RDBg": {
         "en-US": "[Sesin]\nThank you so much for your help.",
-        "pt-BR": "[Seshin]\nMuito obrigado pela ajuda.",
+        "pt-BR": "[Seshin]\nMuito obrigado pela sua ajuda.",
         "es-ES": "[Sesin]\nMuchas gracias por su ayuda."
     },
     "HLRDBg": {
         "en-US": "[Sesin]\nYou don't need to do any more investigating today.",
-        "pt-BR": "[Seshin]\nVocê não precisa investigar mais nada hoje.",
+        "pt-BR": "[Seshin]\nVocê não precisa investigar hoje.",
         "es-ES": "[Sesin]\nYa no necesita seguir investigando por hoy."
     },
     "HbRDBg": {
         "en-US": "[Sesin]\nWould you come back tomorrow if you'd like to help again?",
-        "pt-BR": "[Seshin]\nSe quiser, poderia voltar amanhã?",
+        "pt-BR": "[Seshin]\nVocê poderia voltar amanhã?",
         "es-ES": "[Sesin]\nSi lo desea, ¿podría volver mañana?"
     },
     "HrRDBg": {
         "en-US": "[Sesin]\nWelcome back! You're here to help investigate the Illusion, right?",
-        "pt-BR": "[Seshin]\nBoas-vindas! Você veio ajudar na investigação da Ilusão, certo?",
+        "pt-BR": "[Seshin]\nOlá, você está aqui para ajudar na Agência de Investigação Ilusional, certo?",
         "es-ES": "[Sesin]\n¡Bienvenido! Viene a ayudar con la investigación de las ilusiones, ¿verdad?"
     },
     "H7RDBg": {
         "en-US": "[Sesin]\nI'd like you to do the same task as last time.",
-        "pt-BR": "[Seshin]\nBasta realizar a mesma tarefa da última vez.",
+        "pt-BR": "[Seshin]\nPor favor, faça a mesma coisa da última vez.",
         "es-ES": "[Sesin]\nSolo tiene que realizar la misma tarea que la vez anterior."
     },
     "ILRDBg": {
         "en-US": "[Sesin]\nYou'll need to defeat 100 monsters, regardless of their type. Would you like to participate?",
-        "pt-BR": "[Seshin]\nVocê só precisa derrotar 100 monstros, independentemente do tipo. Gostaria de participar?",
+        "pt-BR": "[Seshin]\nVocê tem que matar 100 monstros de qualquer espécie. Gostaria de participar?",
         "es-ES": "[Sesin]\nTendrá que derrotar a 100 monstruos, sin importar su tipo. ¿Le gustaría participar?"
     },
     "IbRDBg": {
@@ -1611,7 +1611,7 @@
     },
     "IrRDBg": {
         "en-US": "[Sesin]\nPlease defeat 100 monsters, regardless of their type.",
-        "pt-BR": "[Seshin]\nBasta derrotar 100 monstros, independentemente do tipo.",
+        "pt-BR": "[Seshin]\nVocê tem que matar 100 monstros de qualquer espécie.",
         "es-ES": "[Sesin]\nSolo tiene que derrotar a 100 monstruos, sin importar su tipo."
     },
     "I7RDBg": {
@@ -1621,67 +1621,67 @@
     },
     "JLRDBg": {
         "en-US": "[Captain Joel]\nHello. What brings you here?",
-        "pt-BR": "[Líder Joel]\nOlá, em que posso ajudar?",
+        "pt-BR": "[Líder Joel]\nPois não?",
         "es-ES": "[Líder Joel]\nHola, ¿en qué puedo ayudarle?"
     },
     "JbRDBg": {
         "en-US": "[Captain Joel]\nIf you're here to join the Phantom Investigation Team, I'm afraid you're not skilled enough yet.",
-        "pt-BR": "[Líder Joel]\nSe você veio para entrar na Equipe de Investigação de Ilusões, parece que ainda não tem experiência suficiente.",
+        "pt-BR": "[Líder Joel]\nFazemos parte da Agência de Investigação das Cavernas Ilusionais.",
         "es-ES": "[Líder Joel]\nSi viene para unirse a la Expedición de Investigación de Ilusiones, me temo que todavía no tiene la experiencia suficiente."
     },
     "JrRDBg": {
         "en-US": "[Captain Joel]\nPlease come back once you've reached a higher level.",
-        "pt-BR": "[Líder Joel]\nPor favor, volte quando tiver alcançado um nível adequado.",
+        "pt-BR": "[Líder Joel]\nTodas elas são áreas com monstros muito fortes para sua inexperiência.",
         "es-ES": "[Líder Joel]\nPor favor, regrese cuando haya alcanzado un nivel adecuado."
     },
     "J7RDBg": {
         "en-US": "^4D4DFF== You must be at least level 100 to join. ==^000000",
-        "pt-BR": "^4D4DFF== É necessário atingir o nível 100 ou superior para entrar. ==^000000",
+        "pt-BR": "^4D4DFF== Precisa ter nível base 100 ou maior. ==^000000",
         "es-ES": "^4D4DFF== Debes alcanzar el nivel 100 o superior para poder unirte. ==^000000"
     },
     "KLRDBg": {
         "en-US": "[Captain Joel]\nHello, I'm Joel, captain of the Phantom Investigation Team.",
-        "pt-BR": "[Líder Joel]\nOlá, sou Joel, líder da Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Líder Joel]\nOlá. Me chamo Joel, líder da Agência de Investigação Ilusional.",
         "es-ES": "[Líder Joel]\nHola, soy Joel, el líder de la Expedición de Investigación de Ilusiones."
     },
     "KbRDBg": {
         "en-US": "[Captain Joel]\nYou've heard of Illusions or experienced one yourself, haven't you?",
-        "pt-BR": "[Líder Joel]\nVocê já ouviu falar das Ilusões ou teve alguma experiência com elas, certo?",
+        "pt-BR": "[Líder Joel]\nVocê já testemunhou a aparição de uma ilusão?",
         "es-ES": "[Líder Joel]\nSeguramente ha oído hablar de las ilusiones o incluso ha experimentado alguna, ¿verdad?"
     },
     "KrRDBg": {
         "en-US": "[Captain Joel]\nIllusion phenomena have been discovered all over the world, and they're now fairly well known to the public.",
-        "pt-BR": "[Líder Joel]\nAté agora, fenômenos de Ilusão foram descobertos em várias partes do mundo e já são relativamente conhecidos pelo público.",
+        "pt-BR": "[Líder Joel]\nAté agora, as Cavernas Ilusionais têm sido descobertas pelo público.",
         "es-ES": "[Líder Joel]\nHasta ahora, se han descubierto fenómenos de Ilusión en distintas partes del mundo y ya son relativamente conocidos entre el público."
     },
     "K7RDBg": {
         "en-US": "[Captain Joel]\nSince they're good places to obtain rare materials, many adventurers use them as hunting grounds.",
-        "pt-BR": "[Líder Joel]\nComo são ótimos lugares para obter materiais raros, muitos aventureiros também os utilizam como áreas de caça.",
+        "pt-BR": "[Líder Joel]\nAlém de ser um ótimo lugar para treinamento, essas cavernas possuem atmosferas peculiares.",
         "es-ES": "[Líder Joel]\nComo son lugares ideales para obtener materiales raros, muchos aventureros también los utilizan como zonas de caza."
     },
     "LLRDBg": {
         "en-US": "[Captain Joel]\nThe monsters found in Illusions are entirely new species that have never been seen before, and they're multiplying at an abnormal rate.",
-        "pt-BR": "[Líder Joel]\nAlém disso, os monstros que habitam as Ilusões são criaturas novas, nunca encontradas antes, e se reproduzem de maneira anormal.",
+        "pt-BR": "[Líder Joel]\nOs monstros que surgem nesses lugares parecem se multiplicar de maneira anormal.",
         "es-ES": "[Líder Joel]\nAdemás, los monstruos que habitan en las Ilusiones son especies nuevas que nunca se habían descubierto antes y se reproducen de manera anormal."
     },
     "LbRDBg": {
         "en-US": "[Captain Joel]\nEven though many adventurers hunt these monsters for materials, their populations recover remarkably quickly. We haven't been able to determine why.",
-        "pt-BR": "[Líder Joel]\nMesmo com tantos aventureiros caçando os monstros das Ilusões para obter materiais, suas populações voltam ao número original muito rapidamente. Ainda não conseguimos descobrir o motivo disso.",
+        "pt-BR": "[Líder Joel]\nMesmo com a constante caçada, a população de monstros não diminui.",
         "es-ES": "[Líder Joel]\nAunque muchos aventureros cazan a los monstruos de las Ilusiones para conseguir materiales, todavía no habíamos logrado descubrir por qué su población se recupera tan rápidamente."
     },
     "LrRDBg": {
         "en-US": "[Captain Joel]\nOur Phantom Investigation Team was formed to uncover the mysteries of Illusions, and we decided to begin by studying the ecology of the monsters within them.",
-        "pt-BR": "[Líder Joel]\nNossa Equipe de Investigação de Ilusões foi criada para desvendar os mistérios das Ilusões. Como primeiro passo, decidimos investigar a ecologia dos monstros que vivem nelas.",
+        "pt-BR": "[Líder Joel]\nNossa Agência foi criada com o objetivo de investigar esse ecossistema misterioso.",
         "es-ES": "[Líder Joel]\nNuestra Expedición de Investigación de Ilusiones se formó para desentrañar los misterios de las Ilusiones, y decidimos comenzar investigando la ecología de los monstruos que habitan en ellas."
     },
     "L7RDBg": {
         "en-US": "[Captain Joel]\nThrough our investigation, we discovered that all Illusions are affected by dimensional rifts.",
-        "pt-BR": "[Líder Joel]\nCom isso, descobrimos que todas as Ilusões são afetadas pelas Fendas Dimensionais.",
+        "pt-BR": "[Líder Joel]\nAtualmente, temos apenas um membro da equipe em cada caverna ilusional.",
         "es-ES": "[Líder Joel]\nGracias a esta investigación, descubrimos que todas las Ilusiones están bajo la influencia de las grietas dimensionales."
     },
     "MLRDBg": {
         "en-US": "[Captain Joel]\nWe had long suspected a connection to dimensional rifts, but the results of this investigation have finally confirmed it.",
-        "pt-BR": "[Líder Joel]\nHá muito tempo suspeitávamos de uma relação com as Fendas Dimensionais, mas os resultados desta investigação finalmente confirmaram essa hipótese.",
+        "pt-BR": "[Líder Joel]\nE estamos recrutando aventureiros com habilidades exepcionais para controle populacional e segurança dos nossos membros.",
         "es-ES": "[Líder Joel]\nDesde hace tiempo sospechábamos que podían estar relacionadas con las grietas dimensionales, pero los resultados de esta investigación lo han confirmado."
     },
     "MbRDBg": {
@@ -1701,22 +1701,22 @@
     },
     "NLRDBg": {
         "en-US": "[Captain Joel]\nWe're also recruiting members who are capable of controlling the monster populations within Illusions.",
-        "pt-BR": "[Líder Joel]\nTambém estamos recrutando integrantes capazes de controlar a população de monstros dentro das Ilusões.",
+        "pt-BR": "[Líder Joel]\nPrecisamos de viajantes com muita força de vontade e de batalha.",
         "es-ES": "[Líder Joel]\nTambién estamos reclutando miembros capaces de controlar la población de monstruos dentro de las Ilusiones."
     },
     "NbRDBg": {
         "en-US": "[Captain Joel]\nAnd you seem more than strong enough for the job, adventurer...",
-        "pt-BR": "[Líder Joel]\nE você, aventureiro, parece ter força suficiente para desempenhar essa função...",
+        "pt-BR": "[Líder Joel]\nE você parece ser ideal para se juntar à nós...",
         "es-ES": "[Líder Joel]\nY usted, aventurero, parece tener la fuerza necesaria para cumplir esa función..."
     },
     "NrRDBg": {
         "en-US": "[Captain Joel]\nWould you like to join the Phantom Investigation Team and help us investigate Illusions?",
-        "pt-BR": "[Líder Joel]\nGostaria de entrar para a Equipe de Investigação de Ilusões e participar das investigações das Ilusões conosco?",
+        "pt-BR": "[Líder Joel]\nGostaria de se juntar ao time de investigação das Cavernas Ilusionais?",
         "es-ES": "[Líder Joel]\n¿Le gustaría unirse a la Expedición de Investigación de Ilusiones y participar con nosotros en la investigación de las Ilusiones?"
     },
     "N7RDBg": {
         "en-US": "I'd like to join.",
-        "pt-BR": "Quero entrar.",
+        "pt-BR": "Quero, sim.",
         "es-ES": "Me uniré."
     },
     "OLRDBg": {
@@ -1726,17 +1726,17 @@
     },
     "ObRDBg": {
         "en-US": "[Captain Joel]\nExcellent! We sincerely welcome you!!",
-        "pt-BR": "[Líder Joel]\nÓtimo! Seja muito bem-vindo!!",
+        "pt-BR": "[Líder Joel]\nÓtimo!!",
         "es-ES": "[Líder Joel]\n¡Excelente! ¡¡Le damos la bienvenida de todo corazón!!"
     },
     "OrRDBg": {
         "en-US": "[Captain Joel]\nThe process is simple. First, please fill out this pledge form...",
-        "pt-BR": "[Líder Joel]\nO procedimento é simples. Primeiro, preencha este termo de compromisso...",
+        "pt-BR": "[Líder Joel]\nO procedimento é simples, preencha esse formulário...",
         "es-ES": "[Líder Joel]\nEl procedimiento es sencillo. Bien, complete este formulario de compromiso..."
     },
     "O7RDBg": {
         "en-US": "[Captain Joel]\nNow, please sign here...",
-        "pt-BR": "[Líder Joel]\nAgora, assine aqui...",
+        "pt-BR": "[Líder Joel]\nAgora, aqui... e assine seu nome bem aqui.",
         "es-ES": "[Líder Joel]\nY ahora... firme aquí, por favor."
     },
     "PLRDBg": {
@@ -1756,57 +1756,57 @@
     },
     "P7RDBg": {
         "en-US": "[Captain Joel]\nThere! You're now a member of the Phantom Investigation Team. Once again, welcome!",
-        "pt-BR": "[Líder Joel]\nPronto, agora você faz parte da Equipe de Investigação de Ilusões. Mais uma vez, seja muito bem-vindo!",
+        "pt-BR": "[Líder Joel]\nParabéns! Agora você faz parte da nossa equipe!",
         "es-ES": "[Líder Joel]\n¡Muy bien! Con esto, ya forma parte de la Expedición de Investigación de Ilusiones. ¡Una vez más, le damos la bienvenida!"
     },
     "QLRDBg": {
         "en-US": "[Captain Joel]\nWhenever you have some free time during your adventures, I hope you'll visit the Illusions scattered throughout the world and help with our investigations.",
-        "pt-BR": "[Líder Joel]\nSempre que tiver um tempo livre durante suas aventuras, espero que visite as Ilusões espalhadas pelo mundo e nos ajude com as investigações.",
+        "pt-BR": "[Líder Joel]\nQuando você tiver tempo para explorar essas Cavernas Ilusionais, não deixe de se apresentar aos nossos agentes.",
         "es-ES": "[Líder Joel]\nCuando tenga algo de tiempo durante sus aventuras, le agradeceríamos que visitara las Ilusiones de distintas regiones y nos ayudara con las investigaciones."
     },
     "QbRDBg": {
         "en-US": "[Captain Joel]\nThe investigators stationed there will guide you.",
-        "pt-BR": "[Líder Joel]\nOs integrantes da equipe designados para cada local vão orientar você.",
+        "pt-BR": "[Líder Joel]\nEles deverão orientar você sobre as investigações.",
         "es-ES": "[Líder Joel]\nLos miembros de la expedición asignados a cada lugar le darán las indicaciones necesarias."
     },
     "QrRDBg": {
         "en-US": "[Captain Joel]\nWell then, have a wonderful day.",
-        "pt-BR": "[Líder Joel]\nEntão, tenha um ótimo dia.",
+        "pt-BR": "[Líder Joel]\nTenha um ótimo dia!",
         "es-ES": "[Líder Joel]\nEntonces, ¡que tenga un buen día!"
     },
     "Q7RDBg": {
         "en-US": "[Captain Joel]\nIt's a very meaningful undertaking.",
-        "pt-BR": "[Líder Joel]\nÉ um trabalho muito significativo.",
+        "pt-BR": "[Líder Joel]\nIsso é muito significativo.",
         "es-ES": "[Líder Joel]\nEs una labor muy significativa."
     },
     "RLRDBg": {
         "en-US": "[Captain Joel]\nPlease give it some thought before making your decision.",
-        "pt-BR": "[Líder Joel]\nPense com calma e me avise quando tomar sua decisão.",
+        "pt-BR": "[Líder Joel]\nPor favor, pense bem antes de se comprometer.",
         "es-ES": "[Líder Joel]\nPiénselo con calma y avíseme cuando haya tomado una decisión."
     },
     "RbRDBg": {
         "en-US": "[Captain Joel]\nI believe your help will make our investigations much easier.",
-        "pt-BR": "[Líder Joel]\nAcredito que sua ajuda facilitará bastante nosso trabalho de investigação, aventureiro.",
+        "pt-BR": "[Líder Joel]\nAcredito que as investigações serão mais fáceis com os aventureiros ao nosso lado.",
         "es-ES": "[Líder Joel]\nCreo que su ayuda hará que nuestras investigaciones sean mucho más sencillas."
     },
     "RrRDBg": {
         "en-US": "[Captain Joel]\nMore Illusions are bound to appear.",
-        "pt-BR": "[Líder Joel]\nOutras Ilusões ainda vão surgir.",
+        "pt-BR": "[Líder Joel]\nAs ilusões deverão aparecer com mais frequência.",
         "es-ES": "[Líder Joel]\nSeguirán apareciendo nuevas Ilusiones."
     },
     "R7RDBg": {
         "en-US": "[Captain Joel]\nEvery time a new one was discovered, it took us a great deal of time to adapt to it.",
-        "pt-BR": "[Líder Joel]\nSempre que uma nova Ilusão era descoberta, precisávamos de muito tempo para nos adaptar a ela.",
+        "pt-BR": "[Líder Joel]\nCada nova descoberta faz a gente debruçar sobre as pistas por um bom tempo.",
         "es-ES": "[Líder Joel]\nCada vez que descubríamos una nueva, nos llevaba mucho tiempo adaptarnos a ella."
     },
     "SLRDBg": {
         "en-US": "[Captain Joel]\nAt the very least, this investigation will help us reduce the time it takes to adapt.",
-        "pt-BR": "[Líder Joel]\nEsta investigação contribuirá, pelo menos, para reduzir esse tempo.",
+        "pt-BR": "[Líder Joel]\nCom sua ajuda, esse tempo pode ser menor.",
         "es-ES": "[Líder Joel]\nEsta investigación contribuirá, al menos, a reducir el tiempo que necesitamos para adaptarnos."
     },
     "SbRDBg": {
         "en-US": "[Captain Joel]\nThank you, and I look forward to your continued contributions.",
-        "pt-BR": "[Líder Joel]\nAgradeço pela ajuda e espero continuar contando com sua participação.",
+        "pt-BR": "[Líder Joel]\nObrigado e aguarde novas informações.",
         "es-ES": "[Líder Joel]\nLe agradezco su ayuda y espero que siga participando activamente en nuestras investigaciones."
     },
     "SrRDBg": {
@@ -1816,47 +1816,47 @@
     },
     "S7RDBg": {
         "en-US": "[Member Yeonseo]\nNice to meet you! This is the Phantom Investigation Team.",
-        "pt-BR": "[Integrante Yeonseo]\nPrazer em conhecer você! Esta é a Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Agente Yeonseo]\nQue prazer conhecer você! Somos a Agência Ilusional.",
         "es-ES": "[Miembro Yeonseo]\n¡Mucho gusto! Esta es la Expedición de Investigación de Ilusiones."
     },
     "TLRDBg": {
         "en-US": "[Member Yeonseo]\nInvestigating the monster ecosystem within Illusions...",
-        "pt-BR": "[Integrante Yeonseo]\nA investigação do ecossistema dos monstros nas Ilusões...",
+        "pt-BR": "[Agente Yeonseo]\nO nosso grande objetivo...",
         "es-ES": "[Miembro Yeonseo]\nLa investigación del ecosistema de los monstruos dentro de las Ilusiones..."
     },
     "TbRDBg": {
         "en-US": "[Member Yeonseo]\nJust as I thought... I suspected it had something to do with dimensional rifts.",
-        "pt-BR": "[Integrante Yeonseo]\nComo eu imaginava... Sempre achei que tivesse alguma relação com as Fendas Dimensionais.",
+        "pt-BR": "[Agente Yeonseo]\nInvestigar o ecossistema das Cavernas Ilusionais.",
         "es-ES": "[Miembro Yeonseo]\nTal como pensaba... Siempre sospeché que estaba relacionado con las grietas dimensionales."
     },
     "TrRDBg": {
         "en-US": "[Member Yeonseo]\nI hope everyone working hard out there right now returns safely without any accidents.",
-        "pt-BR": "[Integrante Yeonseo]\nEspero que todos que estão se esforçando neste exato momento voltem em segurança, sem nenhum incidente.",
+        "pt-BR": "[Agente Yeonseo]\nEspero que nossos membros retornem em segurança...",
         "es-ES": "[Miembro Yeonseo]\nEspero que todos los que están esforzándose en este momento regresen sanos y salvos, sin sufrir ningún percance."
     },
     "T7RDBg": {
         "en-US": "Member Zenian",
-        "pt-BR": "Integrante Jenian",
+        "pt-BR": "Agente Jenny",
         "es-ES": "Miembro Zenian"
     },
     "ULRDBg": {
         "en-US": "[Member Zenian]\nHello! I'm Zenian, a new member who recently joined the team.",
-        "pt-BR": "[Integrante Jenian]\nOlá! Sou Jenian, integrante que acabou de entrar para a equipe.",
+        "pt-BR": "[Agente Jenny]\nOlá! Sou Jenny, integrante que acabou de entrar para a equipe.",
         "es-ES": "[Miembro Zenian]\n¡Hola! Soy Zenian y acabo de unirme a la expedición."
     },
     "UbRDBg": {
         "en-US": "[Member Zenian]\nI've been keeping a close eye on dimensional rift phenomena for quite some time. Despite so many monsters being defeated, they just kept appearing endlessly.",
-        "pt-BR": "[Integrante Jenian]\nHá muito tempo venho observando o fenômeno das Fendas Dimensionais. Afinal, mesmo com tantos monstros sendo exterminados, eles continuavam aparecendo sem parar.",
+        "pt-BR": "[Agente Jenny]\nHá muito tempo venho observando o fenômeno das Fendas Dimensionais. Afinal, mesmo com tantos monstros sendo exterminados, eles continuavam aparecendo sem parar.",
         "es-ES": "[Miembro Zenian]\nDesde hace tiempo me interesaba el fenómeno de las grietas dimensionales. Aunque se eliminaban grandes cantidades de monstruos, seguían apareciendo sin cesar."
     },
     "UrRDBg": {
         "en-US": "[Member Zenian]\nOnce it was confirmed that the same phenomenon was occurring in Illusions, I decided to join the Phantom Investigation Team.",
-        "pt-BR": "[Integrante Jenian]\nFoi comprovado que esse fenômeno também ocorre nas Ilusões e, por isso, decidi entrar para a Equipe de Investigação de Ilusões.",
+        "pt-BR": "[Agente Jenny]\nFoi comprovado que esse fenômeno também ocorre nas Ilusões e, por isso, decidi entrar para a Agência Ilusional.",
         "es-ES": "[Miembro Zenian]\nCuando se confirmó que ese mismo fenómeno también ocurría en las Ilusiones, decidí unirme a la Expedición de Investigación de Ilusiones."
     },
     "U7RDBg": {
         "en-US": "[Member Zenian]\nI look forward to working with you!!",
-        "pt-BR": "[Integrante Jenian]\nEspero que possamos trabalhar bem juntos daqui para a frente!!",
+        "pt-BR": "[Agente Jenny]\nEspero que possamos trabalhar bem juntos daqui para a frente!!",
         "es-ES": "[Miembro Zenian]\n¡Espero que nos llevemos muy bien y podamos trabajar juntos!"
     }
 }

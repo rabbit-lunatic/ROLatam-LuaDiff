@@ -7531,7 +7531,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3448] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de luz de Luna",
+		Title = "[Espera] Estudio - Ilusión de luz de Luna",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Ziroker]<INFO>pay_d03_i,149,34,0,101,0</INFO></NAVI> para retomarla."
@@ -7554,7 +7554,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3451] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de helada",
+		Title = "[Espera] Estudio - Ilusión de helada",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Elysia]<INFO>ice_dun02,142,18,0,101,0</INFO></NAVI> para retomarla."
@@ -7577,7 +7577,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3454] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de vampiro",
+		Title = "[Espera] Estudio - Ilusión de vampiro",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Ridimir]<INFO>gef_d01_i,122,237,0,101,0</INFO></NAVI> para retomarla."
@@ -7600,7 +7600,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3457] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión del osito de peluche",
+		Title = "[Espera] Estudio - Ilusión del osito de peluche",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Machoco]<INFO>ein_d02_i,161,180,0,101,0</INFO></NAVI> para retomarla."
@@ -7623,10 +7623,10 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3460] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de isla Tortuga del abismo",
+		Title = "[Espera] Estudio - Ilusión de isla Tortuga del abismo",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Orian]<INFO>tur_d03_i,125,86,0,101,0</INFO></NAVI> para retomarla."
+			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI> para retomarla."
 		},
 		Summary = "Se reinicia a las 4:00."
 	},
@@ -7646,7 +7646,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3463] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de Luanda",
+		Title = "[Espera] Estudio - Ilusión de Luanda",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Kesis]<INFO>com_d02_i,253,232,0,101,0</INFO></NAVI> para retomarla."
@@ -7669,7 +7669,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3466] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de laberinto",
+		Title = "[Espera] Estudio - Ilusión de laberinto",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Therian]<INFO>prt_fild01,131,364,0,101,0</INFO></NAVI> para retomarla."
@@ -7692,7 +7692,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3469] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión submarina",
+		Title = "[Espera] Estudio - Ilusión submarina",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Lista]<INFO>iz_d04_i,127,224,0,101,0</INFO></NAVI> para retomarla."
@@ -7967,7 +7967,7 @@ QuestInfoList = {
 		Summary = "¡Derrota a 100 monstruos!"
 	},
 	[3509] = {
-		Title = "[Tiempo de espera] Estudio - Ilusión de gemelos",
+		Title = "[Espera] Estudio - Ilusión de gemelos",
 		IconName = "ico_dq.bmp",
 		Description = {
 			"Esta misión diaria se puede repetir cuando se acabe el tiempo de espera. Habla con <NAVI>[Seshin]<INFO>ant_d02_i,167,184,0,101,0</INFO></NAVI> para retomarla."
@@ -25331,6 +25331,102 @@ QuestInfoList = {
 		IconName = "ico_ep.bmp",
 		Summary = ""
 	},
+	[8806] = {
+		Title = "Cultivé una planta",
+		Description = {
+			"De alguna manera, logré completar un ciclo de cultivo. Se marca al completar 1 vez la práctica de cultivo de plantas del Libro de Ilusiones."
+		},
+		Summary = ""
+	},
+	[8807] = {
+		Title = "Libro de Ilusiones: Práctica de cultivo de plantas - Espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Esta es una misión diaria. Cuando termine el tiempo de espera, podrás volver a leer <NAVI>[el libro correspondiente]<INFO>prt_elib,59,53,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Reinicio a las 04:00",
+		CoolTimeQuest = 1
+	},
+	[8808] = {
+		Title = "Para preparar fertilizante",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Debris dice que hay un libro que resume de forma sencilla las explicaciones demasiado largas y recomienda leerlo."
+		},
+		Summary = "Leer Cómo preparar fertilizante para principiantes"
+	},
+	[8809] = {
+		Title = "Preparemos fertilizante (1)",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Combina los ingredientes del fertilizante en la mesa de laboratorio preparada, siguiendo las instrucciones de Debris."
+		},
+		Summary = "Trabajar en la mesa de laboratorio"
+	},
+	[8810] = {
+		Title = "Preparemos fertilizante (2)",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Muéstrale el vaso de precipitados a Debris. Es curioso ver cómo las cosas cotidianas pueden utilizarse para fines tan diferentes."
+		},
+		Summary = "Hablar con Debris"
+	},
+	[8811] = {
+		Title = "Apliquemos el fertilizante",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Mezcla el fertilizante con el sustrato preparado en el centro del laboratorio de Debris. Tocar la tierra parece más agradable de lo que esperaba."
+		},
+		Summary = "Aplicar fertilizante al sustrato"
+	},
+	[8812] = {
+		Title = "¡Creció un brote!",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"¡La semilla que acabamos de plantar brotó en un instante! Cuidémosla bien hasta que termine de crecer. Hay que preparar una solución nutritiva en la mesa de laboratorio."
+		},
+		Summary = "Trabajar en la mesa de laboratorio"
+	},
+	[8813] = {
+		Title = "Aplicar la solución nutritiva",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Hay que aplicar la solución nutritiva a la planta o al hongo que haya brotado. Para prepararla, recolectemos las plantas del laboratorio."
+		},
+		Summary = "Aplicar la solución nutritiva al sustrato"
+	},
+	[8814] = {
+		Title = "¡Cultivo exitoso!",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"¡Logramos cultivar una planta magnífica! Pidámosle a Debris que evalúe nuestro trabajo."
+		},
+		Summary = "Hablar con Debris"
+	},
+	[8815] = {
+		Title = "Regalo de Ink",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Recibe la recompensa por completar la misión de Ink. Puedes recibir la experiencia directamente o convertirla en una <ITEM>[poción]<INFO>101404</INFO></ITEM>, aunque perderás parte de su eficiencia."
+		},
+		Summary = "Hablar con Ink"
+	},
+	[8816] = {
+		Title = "La alquimia más fácil del mundo",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Si la alquimia fuera tan fácil, ¿no sería cualquiera alquimista? Pero hoy, un alquimista experimentado se encarga de todo, excepto de tomar las decisiones. Y... como el libro también parece decir que es fácil... ¿Ven qué fácil es?"
+		},
+		Summary = "Leer La alquimia más fácil del mundo"
+	},
+	[8817] = {
+		Title = "Elegir una planta",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"De todos modos, hay que elegir una planta. Consultemos el libro, que no resultó nada fácil de entender, pero contiene información detallada sobre las plantas."
+		},
+		Summary = "Elegir una planta según el contenido del libro"
+	},
 	[8859] = {
 		Title = "Recuperó 5 cosas atrapadas",
 		IconName = "ico_dq.bmp",
@@ -34281,15 +34377,15 @@ QuestInfoList = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"En la habitación de Friederike en Castillo de Hielo, Friederike purificó a Tataring, a quien había llevado Syururu. Preguntemos a <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>, que ya despertó, qué ocurrió."
+			"En la habitación de Friederike en Castillo de Hielo, Friederike purificó a Tamarin, a quien había llevado Surr. Preguntemos a <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>, que ya despertó, qué ocurrió."
 		},
-		Summary = "Habla con Tataring"
+		Summary = "Habla con Tamarin"
 	},
 	[11816] = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Tataring dice que hay que investigar el foso en el que cayó. Antes de investigar el foso, examinemos las <NAVI>[Trampa de caza]<INFO>jor_back1,300,272,0,101,0</INFO></NAVI> cercanas en Colina de Escamas Congeladas para comprobar si hay algo extraño."
+			"Tamarin dice que hay que investigar el foso en el que cayó. Antes de investigar el foso, examinemos las <NAVI>[Trampa de caza]<INFO>jor_back1,300,272,0,101,0</INFO></NAVI> cercanas en Colina de Escamas Congeladas para comprobar si hay algo extraño."
 		},
 		Summary = "Investiga Trampa de caza"
 	},
@@ -34313,15 +34409,15 @@ QuestInfoList = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Se encontraron rastros que parecen de corrupción en Trampa de caza. Informemos sobre Trampa de caza a <NAVI>[Syururu]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI>, cerca del foso en Llanura de Escamas Congeladas."
+			"Se encontraron rastros que parecen de corrupción en Trampa de caza. Informemos sobre Trampa de caza a <NAVI>[Surr]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI>, cerca del foso en Llanura de Escamas Congeladas."
 		},
-		Summary = "Habla con Syururu"
+		Summary = "Habla con Surr"
 	},
 	[11820] = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Al parecer, el foso en el que cayó Tataring tenía una toxicidad tan fuerte que ni siquiera se podía entrar con un traje de buceo. Regresemos con <NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI> en su habitación de Castillo de Hielo y pidámosle ayuda."
+			"Al parecer, el foso en el que cayó Tamarin tenía una toxicidad tan fuerte que ni siquiera se podía entrar con un traje de buceo. Regresemos con <NAVI>[Friederike]<INFO>icas_in,32,120,0,101,0</INFO></NAVI> en su habitación de Castillo de Hielo y pidámosle ayuda."
 		},
 		Summary = "Habla con Friederike"
 	},
@@ -34337,7 +34433,7 @@ QuestInfoList = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Purificamos el foso. Syururu, con un traje de buceo puesto por si surge algún peligro, dice que investigará primero. Mientras Syururu investiga el foso, derrota 10 monstruos de los alrededores de Llanura de Escamas Congeladas y reúne 3 Carne congelada. Luego habla con <NAVI>[Syururu]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI> cuando termine la investigación."
+			"Purificamos el foso. Surr, con un traje de buceo puesto por si surge algún peligro, dice que investigará primero. Mientras Surr investiga el foso, derrota 10 monstruos de los alrededores de Llanura de Escamas Congeladas y reúne 3x Carne congelada. Luego habla con <NAVI>[Surr]<INFO>jor_back2,255,312,0,101,0</INFO></NAVI> cuando termine la investigación."
 		},
 		Summary = "3 Carne congelada"
 	},
@@ -34345,7 +34441,7 @@ QuestInfoList = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Syururu, en Llanura de Escamas Congeladas, cuenta lo que descubrió al investigar el <NAVI>[foso]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI> y propone bajar juntos."
+			"Surr, en Llanura de Escamas Congeladas, cuenta lo que descubrió al investigar el <NAVI>[foso]<INFO>jor_back2,258,314,0,101,0</INFO></NAVI> y propone bajar juntos."
 		},
 		Summary = "Ve al foso"
 	},
@@ -34385,7 +34481,7 @@ QuestInfoList = {
 		Title = "Mar congelado",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Llegamos a Foso Abandonado, Piso 2. Derrota 10 monstruos de Foso Abandonado, Piso 2, reúne 2 Carne congelada y luego <NAVI>[comprueba]<INFO>jor_ab02,28,253,0,101,0</INFO></NAVI> si hay algún otro lugar conectado."
+			"Llegamos a Foso Abandonado, Piso 2. Derrota 10 monstruos de Foso Abandonado, Piso 2, reúne 2x Carne congelada y luego <NAVI>[comprueba]<INFO>jor_ab02,28,253,0,101,0</INFO></NAVI> si hay algún otro lugar conectado."
 		},
 		Summary = "Investiga Final del foso"
 	},
@@ -34401,40 +34497,40 @@ QuestInfoList = {
 		Title = "Foso abandonado",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Syururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> habla sobre los peligros del foso abandonado y dice que parece necesario investigarlo más."
+			"<NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> habla sobre los peligros del foso abandonado y dice que parece necesario investigarlo más."
 		},
-		Summary = "Habla con Syururu"
+		Summary = "Habla con Surr"
 	},
 	[11831] = {
-		Title = "Un lugar digno de ser abandonado",
+		Title = "Foso Abandonado, Piso 1",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Syururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> te pidió que derrotes unos ^e5555e40 monstruos^000000 en ^e5555eFoso Abandonado, Piso 1^000000 y que le lleves unas ^e5555e20 unidades^000000 de ^e5555eCarne congelada^000000."
+			"<NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> te pidió que derrotes unos ^E5555E40 monstruos^000000 en ^E5555EFoso Abandonado, Piso 1^000000 y que le lleves unas ^E5555E20 unidades^000000 de ^E5555ECarne congelada^000000."
 		},
 		Summary = "20 Carne congelada"
 	},
 	[11832] = {
-		Title = "Un lugar digno de ser abandonado (1) - Espera",
+		Title = "[Espera] Foso Abandonado, Piso 1",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayudaste a Syururu con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
+			"Ayudaste a Surr con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[11833] = {
-		Title = "Un lugar digno de ser abandonado",
+		Title = "Foso Abandonado, Piso 2",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"<NAVI>[Syururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> te pidió que derrotes unos ^e5555e40 monstruos^000000 en ^e5555eFoso Abandonado, Piso 2^000000 y que le lleves unas ^e5555e20 unidades^000000 de ^e5555eCarne congelada^000000."
+			"<NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> te pidió que derrotes unos ^E5555E40 monstruos^000000 en ^E5555EFoso Abandonado, Piso 2^000000 y que le lleves unas ^E5555E20 unidades^000000 de ^E5555ECarne congelada^000000."
 		},
 		Summary = "20 Carne congelada"
 	},
 	[11834] = {
-		Title = "Un lugar digno de ser abandonado (2) - Espera",
+		Title = "[Espera] Foso Abandonado, Piso 2",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayudaste a Syururu con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
+			"Ayudaste a Surr con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
@@ -34451,7 +34547,7 @@ QuestInfoList = {
 		Title = "Cavar y seguir cavando",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Alp pide que investigues Rastro siniestro. Cuando termines toda la investigación, informa a <NAVI>[Syururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>."
+			"Alp pide que investigues Rastro siniestro. Cuando termines toda la investigación, informa a <NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Investiga Rastro siniestro"
 	},
@@ -34555,15 +34651,15 @@ QuestInfoList = {
 		Title = "Cavar y seguir cavando",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Investigaste los rastros siniestros del foso abandonado. Regresa con <NAVI>[Syururu]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> e informa de los resultados."
+			"Investigaste los rastros siniestros del foso abandonado. Regresa con <NAVI>[Surr]<INFO>icas_in,27,116,0,101,0</INFO></NAVI> e informa de los resultados."
 		},
-		Summary = "Habla con Syururu"
+		Summary = "Habla con Surr"
 	},
 	[11850] = {
 		Title = "Cavar y seguir cavando - Espera",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayudaste a Syururu con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
+			"Ayudaste a Surr con la investigación del foso. ¡Mañana, a darlo todo otra vez!"
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
@@ -34572,15 +34668,15 @@ QuestInfoList = {
 		Title = "¿Hace falta un refrigerador?",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Parece que <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> en Castillo de Hielo está muy preocupado por la recolección de alimentos."
+			"Parece que <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> en Castillo de Hielo está muy preocupado por la recolección de alimentos."
 		},
-		Summary = "Habla con Tataring"
+		Summary = "Habla con Tamarin"
 	},
 	[11852] = {
 		Title = "¿Hace falta un refrigerador?",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayuda al enfermo <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> de Castillo de Hielo: caza ^e5555eal menos 20 monstruos^000000 en ^e5555eLlanura de Escamas Congeladas^000000 y consigue ^e5555eal menos 10 unidades^000000 de ^e5555eCarne congelada^000000."
+			"Ayuda al enfermo <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI> de Castillo de Hielo: caza ^E5555Eal menos 20 monstruos^000000 en ^E5555ELlanura de Escamas Congeladas^000000 y consigue ^E5555Eal menos 10 unidades^000000 de ^E5555ECarne congelada^000000."
 		},
 		Summary = "10 Carne congelada"
 	},
@@ -34588,7 +34684,7 @@ QuestInfoList = {
 		Title = "¿Hace falta un refrigerador? - Espera",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayudaste a Tataring a recolectar alimentos en Castillo de Hielo. Regresa mañana."
+			"Ayudaste a Tamarin a recolectar alimentos en Castillo de Hielo. Regresa mañana."
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
@@ -34597,7 +34693,7 @@ QuestInfoList = {
 		Title = "Herramientas quebradizas",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,367,36,0,101,0</INFO></NAVI>."
+			"Tamarin de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,367,36,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Revisa Trampa congelada"
 	},
@@ -34605,7 +34701,7 @@ QuestInfoList = {
 		Title = "Herramientas quebradizas",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,84,88,0,101,0</INFO></NAVI>."
+			"Tamarin de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,84,88,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Revisa Trampa congelada"
 	},
@@ -34613,7 +34709,7 @@ QuestInfoList = {
 		Title = "Herramientas quebradizas",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,158,320,0,101,0</INFO></NAVI>."
+			"Tamarin de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,158,320,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Revisa Trampa congelada"
 	},
@@ -34621,7 +34717,7 @@ QuestInfoList = {
 		Title = "Herramientas quebradizas",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Tataring de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,190,184,0,101,0</INFO></NAVI>."
+			"Tamarin de Castillo de Hielo teme que las trampas de caza se dañen por el frío. Revisemos <NAVI>[Trampa congelada]<INFO>jor_back2,190,184,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Revisa Trampa congelada"
 	},
@@ -34629,15 +34725,15 @@ QuestInfoList = {
 		Title = "Herramientas quebradizas",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Revisamos las trampas congeladas. Regresemos con <NAVI>[Tataring]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
+			"Revisamos las trampas congeladas. Regresemos con <NAVI>[Tamarin]<INFO>icas_in,28,119,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Habla con Tataring"
+		Summary = "Habla con Tamarin"
 	},
 	[11859] = {
 		Title = "Herramientas quebradizas - Espera",
 		IconName = "ico_dq.bmp",
 		Description = {
-			"Ayudaste a Tataring a reparar las trampas de caza en Castillo de Hielo. Regresa mañana."
+			"Ayudaste a Tamarin a reparar las trampas de caza en Castillo de Hielo. Regresa mañana."
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
@@ -42924,110 +43020,110 @@ QuestInfoList = {
 	[14849] = {
 		Title = "Creación del Ramo de Flores de Nieve ",
 		Description = {
-			"¿Quieres hacer un Ramo de flores de nieve?",
-			"Entonces, recolecta 10 Flores mágicas de nieve y regresa."
+			"¿Quieres hacer un Ramo de Flores de Nieve?",
+			"Entonces, recolecta 10x Copo de Nieve Mágico y regresa."
 		},
-		Summary = "10 Flores mágicas de nieve."
+		Summary = "Recolecta 10x Copo de Nieve Mágico"
 	},
 	[14850] = {
 		Title = "Creación del Ramo de Flores de Nieve ",
 		Description = {
-			"Encuentra al ilusionista de la Flor de nieve. Si te interesa, busca el lugar."
+			"Si tienes interés en armar tu propio ramo de flores de nieve, busca al Ilusionista Marine."
 		},
-		Summary = "Con el ilusionista de la Flor de nieve."
+		Summary = "Con el ilusionista"
 	},
 	[14851] = {
-		Title = "Para Superar el Caluroso Invierno",
+		Title = "Para superar el caluroso invierno",
 		Description = {
 			"¡Nieve para la región donde no cae y ropa de algodón para las regiones frías!",
-			"Si quieres sobrellevar el invierno, busca a Koti y a Ulsi."
+			"Si quieres sobrellevar el invierno, busca a Coti y a Ulsi."
 		},
-		Summary = "Con Coti."
+		Summary = "Con Coti"
 	},
 	[14852] = {
-		Title = "Canje de la carta del Festival",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¿Encontraste una carta especial en tu Caja de regalo?",
+			"¿Encontraste una tarjeta especial en tu Caja de Regalo?",
 			"Entonces, llévasela a Twinkle.",
 			"Recibirás un regalo especial."
 		},
-		Summary = "Con Twinkle."
+		Summary = "Con Twinkle"
 	},
 	[14853] = {
 		Title = "Hacer un Ramo de Flores de Nieve",
 		Description = {
-			"Para hacer un Ramo de flores de nieve, necesitas 10 Flores mágicas de nieve.",
-			"Y no te olvides de traer 1 Zanahoria para decorar al hombre de nieve. - Marine"
+			"Para hacer un Ramo de Flores de Nieve, necesitas 10x Copo de Nieve Mágico.",
+			"Y no te olvides de traer 1x Zanahoria para decorar al muñeco de nieve."
 		},
-		Summary = "10 Flores de nieve, 1 Zanahoria."
+		Summary = "Recolecta 10x Copo de Nieve Mágico y 1x Zanahoria"
 	},
 	[14854] = {
 		Title = "La sensación de frío persiste",
 		Description = {
-			"El efecto de las Flores mágicas de nieve continúa.",
-			"Regresa después del amanecer. - Marine."
+			"El efecto del Copo Mágico de Nieve continúa.",
+			"Regresa después del amanecer."
 		},
-		Summary = "En espera."
+		Summary = "En espera"
 	},
 	[14855] = {
 		Title = "Sobrellevar el invierno",
 		Description = {
-			"¡Nieve para los niños!",
+			"¡Adornos de nieve para niños de regiones cálidas! ¡Ropa abrigada de algodón para niños de regiones frías! Dona 10x Algodón Calientito.",
 			"¡Ropa de Algodón cálido para los niños en la región fría! Dona 10 unidades de Algodón cálido."
 		},
-		Summary = "10 unidades de Algodón cálido."
+		Summary = "Dona 10x Algodón Calientito"
 	},
 	[14856] = {
 		Title = "Están envolviendo el algodón",
 		Description = {
 			"Están envolviendo el algodón.",
-			"Parece que terminarán de envolverlo al amanecer, así que vuelve luego. - Coti"
+			"Parece que terminarán de envolverlo al amanecer, así que vuelve luego."
 		},
-		Summary = "En espera."
+		Summary = "En espera"
 	},
 	[14857] = {
-		Title = "Canje de la carta del Festival",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte NEVADO!!",
-			"Abre el sobre de la Flor de nieve de tu Caja de regalo.",
-			"En el sobre, puedes encontrar estas letras: N. E. V. A. D. O. 6 letras en total. - Twinkle"
+			"¡Tu palabra de la suerte es WINTER!",
+			"Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas W, I, N, T, E y R. Son seis tarjetas en total. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta la Carta NEVADO."
+		Summary = "Reúne las tarjetas que forman: WINTER."
 	},
 	[14858] = {
-		Title = "Canje de la carta del Festival",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es FRÍO!!",
-			"Abre el sobre de la Flor de nieve de tu Caja de regalo.",
-			"En el sobre, puedes encontrar estas letras: F. R. Í. O. 4 letras en total. - Twinkle."
+			"¡Tu palabra de la suerte es SNOW!",
+			"Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas S, N, O, y W. Son cuatro tarjetas en total. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta la Carta FRÍO."
+		Summary = "Reúne las tarjetas que forman: SNOW."
 	},
 	[14859] = {
-		Title = "Canje de la carta del Festival",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es FESTIVAL!!",
-			"Abre el sobre de la Flor de nieve de tu Caja de regalo.",
-			"En el sobre, puedes encontrar estas letras: F. E. S. T. I. V. A. L. 8 letras en total. - Twinkle."
+			"¡Tu palabra de la suerte es FESTIVAL!",
+			"Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas F, E, S, T, I, V y A. L. Son 8 tarjetas en total. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta la Carta FESTIVAL."
+		Summary = "Reúne las tarjetas que forman: FESTIVAL."
 	},
 	[14860] = {
-		Title = "Canje de la carta del Festival",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es FLORES!!",
-			"Abre el sobre de la Flor de nieve de tu Caja de regalo.",
+			"Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas F, L, O, W, E y R. Son seis letras en total. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>",
 			"En el sobre, puedes encontrar estas letras: F. L. O. R. E. S. 6 letras en total. - Twinkle."
 		},
-		Summary = "Recolecta la Carta FLORES."
+		Summary = "Reúne las tarjetas que forman: FLOWER"
 	},
 	[14861] = {
-		Title = "El canje de cartas se hace una vez al día",
+		Title = "El canje de tarjetas se hace una vez al día",
 		Description = {
-			"El canje de cartas del alfabeto se hace una vez al día.",
-			"¿Está bien? Así que regresa después del amanecer. - Twinkle."
+			"El canje de tarjetas del alfabeto se hace una vez al día.",
+			"¿Está bien? Así que regresa después del amanecer."
 		},
-		Summary = "En espera."
+		Summary = "En espera"
 	},
 	[14958] = {
 		Title = "El portero de la cueva de Nyail",
@@ -44266,63 +44362,63 @@ QuestInfoList = {
 		Summary = ""
 	},
 	[16096] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Mientras hablabas con Aylvar, llegaste a un lugar desconocido. Habla con la chica que tienes delante."
 		},
 		Summary = "Habla con la Chica"
 	},
 	[16097] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"La chica señaló algunos lugares. Busquemos las huellas del arqueólogo Leiphen en la aldea de las Tortugas Buenas."
 		},
 		Summary = "El Hombre impaciente"
 	},
 	[16098] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"La chica señaló algunos lugares. Busquemos las huellas del arqueólogo Leiphen en la aldea de las tortugas buenas."
 		},
 		Summary = "Soldado Susceptible"
 	},
 	[16099] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"La chica señaló algunos lugares. Busquemos los restos del arqueólogo Leiphen en el Palacio de la Tortuga."
 		},
 		Summary = "La Mujer Frágil "
 	},
 	[16100] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Hay un lugar más donde buscar. Busquemos los restos del arqueólogo Leiphen en el Palacio de la Tortuga."
 		},
 		Summary = "Encuentra Leiphen"
 	},
 	[16101] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Elimina 10 de cada tortuga: Batidores Ominosos y Solidificadores y entrega 10 Carnes podridas a Leiphen."
 		},
 		Summary = "10 Carnes podridas"
 	},
 	[16102] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Elimina 10 de cada tortuga: Calentadores y Congeladores siniestros para Leiphen."
 		},
 		Summary = "Regresa a Leiphen"
 	},
 	[16103] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Hablemos con los aldeanos aquí, como lo solicitó Leiphen."
 		},
 		Summary = "La Mujer Frágil "
 	},
 	[16104] = {
-		Title = "Ilusión de abismo (Isla de la tortuga)",
+		Title = "Ilusión de abismo (Isla Tortuga)",
 		Description = {
 			"Corramos hacia la chica que está en la entrada de la Aldea de la Buena Tortuga."
 		},
@@ -47533,6 +47629,31 @@ QuestInfoList = {
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
+	[16664] = {
+		Title = "Elena Bolkova, la Gran Llama - Primera lectura",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer por primera vez ?Elena Bolkova, la Gran Llama?. Termina de leerlo y ve a ver a Ink, el hada del índice."
+		},
+		Summary = "Primera lectura de Libro de Ilusiones completada"
+	},
+	[16665] = {
+		Title = "Elena Bolkova, la Gran Llama - Espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> ?Elena Bolkova, la Gran Llama? solo puede leerse una vez al día. Aunque quieras volver a leerlo, tendrás que esperar un poco más."
+		},
+		Summary = "Se reinicia a las 04:00",
+		CoolTimeQuest = 1
+	},
+	[16666] = {
+		Title = "Elena Bolkova, la Gran Llama",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer ?Elena Bolkova, la Gran Llama?. Termina de leerlo y ve a ver a Ink, el hada del índice."
+		},
+		Summary = "Lectura de Libro de Ilusiones completada"
+	},
 	[17000] = {
 		Title = "Crisis en Rekenber",
 		IconName = "ico_ep.bmp",
@@ -48680,41 +48801,41 @@ QuestInfoList = {
 		CoolTimeQuest = 1
 	},
 	[17391] = {
-		Title = "Canje de cartas Festa",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es DECEMBER!! Abre el paquete especial de cartas Festa de Nieve Azul que encontrarás en tu Caja de regalo.",
-			"Recolecta las cartas D, E, C, E, M, B, E y R y tráemelas. Son ocho cartas. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas D, E, C, E, M, B, E y R. Son ocho letras. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta las cartas que forman DECEMBER ."
+		Summary = "Reúne las tarjetas que forman: DECEMBER."
 	},
 	[17392] = {
-		Title = "Canje de cartas Festa",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es SNOW!! Abre el paquete especial de cartas Festa de Nieve Azul que encontrarás en tu Caja de regalo.",
-			"Tráeme las cartas S, N, O y W. Son cuatro cartas. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"¡Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas S, N, O y W. Son cuatro letras. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta las cartas que forman SNOW."
+		Summary = "Reúne las tarjetas que forman: SNOW."
 	},
 	[17393] = {
-		Title = "Canje de cartas Festa",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es FESTIVAL!! Abre el paquete especial de cartas Festa de Nieve Azul que encontrarás en tu Caja de regalo.",
-			"Tráeme las cartas F, E, S, T, I, V, A y L. Son ocho cartas. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"¡Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas F, E, S, T, I, V, A y L. Son ocho letras. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta las cartas que forman FESTIVAL."
+		Summary = "Reúne las tarjetas que forman: FESTIVAL."
 	},
 	[17394] = {
-		Title = "Canje de cartas Festa",
+		Title = "Canje de Tarjetas del Festival",
 		Description = {
-			"¡¡Tu palabra de la suerte es WHITE!! Abre el paquete especial de cartas Festa de Nieve Azul que encontrarás en tu Caja de regalo.",
-			"Tráeme las cartas W, H, I, T y E y tráemelas. Habrá cinco. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"¡Abre el Sobre de Tarjetas del Festival de la Nieve que está en tu Caja de Regalo.",
+			"Tráeme las tarjetas W, H, I, T y E. Son cinco letras. - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Recolecta cartas que forman WHITE."
+		Summary = "Reúne las tarjetas que forman: WHITE."
 	},
 	[17395] = {
-		Title = "[En espera] Canje de cartas una vez al día",
+		Title = "[En espera] Canje de Tarjetas del Festival",
 		Description = {
-			"Solo puedes canjear cartas una vez al día, ¿de acuerdo? ¡Así que vuelve después del amanecer! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
+			"Solo puedes canjear tarjetas una vez al día, ¿de acuerdo? ¡Así que vuelve después del amanecer! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
 		Summary = "Se reinicia a las 4:00.",
 		CoolTimeQuest = 1
@@ -49782,7 +49903,95 @@ QuestInfoList = {
 		},
 		Summary = "Habla con Ahat"
 	},
-	[17605] = {Summary = ""},
+	[17596] = {
+		Title = "Concurso de Muñecos de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Puede que sea un Festival de Copos de Nieve sin nieve, pero no estaría completo sin muñecos de nieve. Ve al <NAVI>[recinto del concurso]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>. ¿Qué clase de muñecos habrán hecho los demás?"
+		},
+		Summary = "Ve al Recinto del Concurso"
+	},
+	[17597] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Sally fue al <NAVI>[recinto del festival]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> en el centro de la ciudad, así que será fácil encontrarla."
+		},
+		Summary = "Busca a Sally"
+	},
+	[17598] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Creo que descubriré cómo hacerlo si observo un poco más. Por favor, dile a <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> que iré pronto."
+		},
+		Summary = "Habla con Krem"
+	},
+	[17599] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Necesitaré 5 montones de Nieve Limpia para reconstruir el muñeco de nieve. ¿Podrías recogerlos cerca de <NAVI>[Lutie]<INFO>xmas_fild01,128,123,0,101,0</INFO></NAVI>?"
+		},
+		Summary = "Nieve Limpia"
+	},
+	[17600] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Ya conseguí un montón de Nieve Limpia. Vamos al siguiente <NAVI>[lugar]<INFO>xmas_fild01,141,166,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Nieve Limpia"
+	},
+	[17601] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Esta nieve parece lo bastante limpia. Busquemos en otro <NAVI>[lugar]<INFO>xmas_fild01,169,214,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Nieve Limpia"
+	},
+	[17602] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Valió la pena cavar tanto. Vamos a buscar más <NAVI>[Nieve Limpia]<INFO>xmas_fild01,59,219,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Nieve Limpia"
+	},
+	[17603] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"¡Solo falta un montón más! Busquemos otro lugar donde se haya acumulado <NAVI>[Nieve Limpia]<INFO>xmas_fild01,119,52,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Nieve Limpia"
+	},
+	[17604] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Ya conseguí toda la Nieve Limpia. Ahora volvamos con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> y llevémosle 10 Copos de Nieve Mágicos."
+		},
+		Summary = "Copos de Nieve Mágicos"
+	},
+	[17605] = {
+		Title = "En Espera: El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Gracias a ti, pude construir el muñeco de nieve. Tendré que repararlo, ¡así que agradecería que volvieras después del amanecer! - <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>"
+		},
+		Summary = "Se reinicia a las 04:00",
+		CoolTimeQuest = 1
+	},
+	[17606] = {
+		Title = "El Mejor Muñeco de Nieve",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Ya conseguí toda la Nieve Limpia. Ahora volvamos con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> y llevémosle 10 Copos de Nieve Mágicos."
+		},
+		Summary = "Copos de Nieve Mágicos"
+	},
 	[17607] = {
 		Title = "Ecosfera",
 		IconName = "ico_ev.bmp",
@@ -50226,6 +50435,31 @@ QuestInfoList = {
 			"Cuando pase el amanecer, las baterías también se agotarán. Entonces vuelve aquí, al Castillo de Hielo, para reemplazarlas. Por hoy, descansa. - <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>"
 		},
 		Summary = "Reinicio a las 04:00",
+		CoolTimeQuest = 1
+	},
+	[17663] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> ¡Experimentando 'La joven noble de cuna privilegiada quiere vivir en paz'!"
+		},
+		Summary = "Experiencia de RV"
+	},
+	[17664] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,54,61,0,101,0</INFO></NAVI> ¡Experimentando 'La joven noble de cuna privilegiada quiere vivir en paz'!"
+		},
+		Summary = "Experiencia de RV"
+	},
+	[17665] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz - Espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Después del amanecer, podrás volver a leer <NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'La joven noble de cuna privilegiada quiere vivir en paz'. Regresa entonces."
+		},
+		Summary = "Se reinicia a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[17849] = {
@@ -51380,6 +51614,518 @@ QuestInfoList = {
 		},
 		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
+	},
+	[18145] = {
+		Title = "Registro de escape de cierto científico - En curso",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Estás experimentando Libro de Ilusiones \"Registro de escape de cierto científico\". Para recibir indicaciones, activa el libro que tomaste prestado. (Cómo activarlo: doble clic)"
+		},
+		Summary = ""
+	},
+	[18146] = {
+		Title = "Registro de escape de cierto científico-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> En el momento decisivo, Eisen Werner provocó una explosión en el laboratorio y aprovechó el caos para escapar. Aunque tuvo algunos problemas para alejarse de las instalaciones debido al efecto que los Rebelde habían instalado para impedir el desplazamiento durante la operación, en cuanto el objeto se activó, Eisen Werner logró escapar con éxito."
+		},
+		Summary = "Leer Capítulo 1-1"
+	},
+	[18147] = {
+		Title = "Registro de escape de cierto científico-2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 1-1]<INFO>hu_fild02,270,273,0,101,0</INFO></NAVI> \"Nos moveremos cuando la zona sea segura.\" Eisen Werner se lo ordenó con indiferencia a Navi. Mientras Navi se ocupaba de los Novus cercanos, Eisen Werner permanecería oculto y a salvo cerca de un árbol."
+		},
+		Summary = "Asegurar la zona"
+	},
+	[18148] = {
+		Title = "Registro de escape de cierto científico-3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> Tras utilizar a Navi para derrotar a los Novus de los alrededores, Eisen Werner comenzó a avanzar por la ruta establecida. En la mente de Eisen solo había un pensamiento: llegar cuanto antes a Hugel y disfrutar de un cálido descanso."
+		},
+		Summary = "Leer Capítulo 1-2"
+	},
+	[18149] = {
+		Title = "Registro de escape de cierto científico-4",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 1-2]<INFO>hu_fild04,307,379,0,101,0</INFO></NAVI> \"¡Si me encuentras hierba feérica por aquí, te mostraré un atajo seguro!\" Un niño descarado le propuso un trato. Eisen Werner dio una orden a Navi sin dudarlo. \"Navi, encuentra una planta que coincida con la descripción.\""
+		},
+		Summary = "Buscar hierba feérica"
+	},
+	[18150] = {
+		Title = "Registro de escape de cierto científico-5",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> Eisen Werner añoraba una comida caliente. \"Descansaré aquí y luego tomaré la aeronave. Tengo que llegar hasta Einbroch.\""
+		},
+		Summary = "Leer Capítulo 1-3"
+	},
+	[18151] = {
+		Title = "Registro de escape de cierto científico-6",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> \"Ya es hora de ponerse en marcha.\" Tras terminar tranquilamente su comida y descansar, Werner ordenó a Navi explorar los alrededores por si acaso."
+		},
+		Summary = "Explorar el primer piso"
+	},
+	[18152] = {
+		Title = "Registro de escape de cierto científico-7",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Taberna de Hugel <NAVI>[Capítulo 1-3]<INFO>hu_in01,352,168,0,101,0</INFO></NAVI> En el primer piso de la taberna, un grupo de Rebelde está comiendo. De vez en cuando se oyen comentarios sobre un científico fugitivo, el dueño del Laboratorio Werner, y descripciones de su apariencia. Navi, su fiel asistente, se puso en marcha para informar de todo esto a su amo."
+		},
+		Summary = "Informar a Eisen del resultado de la exploración"
+	},
+	[18153] = {
+		Title = "Registro de escape de cierto científico-8",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Posada de Hugel <NAVI>[Capítulo 1-4]<INFO>hu_in01,321,20,0,101,0</INFO></NAVI> Eisen Werner estaba sentado en el borde de la cama de la habitación, sumido en sus pensamientos. Revisó los datos de investigación almacenados en Navi, pero seguía sin entender cómo había terminado en aquella situación."
+		},
+		Summary = "Leer Capítulo 1-4"
+	},
+	[18154] = {
+		Title = "Registro de escape de cierto científico-9",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 2-1]<INFO>hu_fild04,64,363,0,101,0</INFO></NAVI> \"No hay otra opción. No hay otra opción.\" Eisen Werner murmuró como si tratara de convencerse a sí mismo mientras contemplaba el sendero montañoso que tenía delante. \"Malditos Rebelde.\" Maldiciendo a los responsables de que no pudiera usar la aeronave, avanzó pesadamente montaña arriba."
+		},
+		Summary = "Leer Capítulo 2-1"
+	},
+	[18155] = {
+		Title = "Registro de escape de cierto científico-10",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> El viento frío volaba como una daga y se clavaba en su cuerpo acalorado. Mientras se frotaba los brazos para aliviar el escalofrío y observaba la cima de la montaña, se encontró con una vista espectacular... ¡o eso habría querido! Eisen Werner se enfureció, algo poco habitual en él. \"¡¡¡¡Navi!!!!\""
+		},
+		Summary = "Leer Capítulo 2-2"
+	},
+	[18156] = {
+		Title = "Registro de escape de cierto científico-11",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Escaneo del terreno ni qué nada: Eisen Werner ya no tenía fuerzas para seguir avanzando. No quería hacerlo, pero tendría que acampar. No había otra opción. Eisen Werner decidió hacer trabajar a su fiel Navi, que tanto lo había hecho sufrir. Navi tuvo que moverse sin descanso para ahuyentar a los monstruos de los alrededores del campamento."
+		},
+		Summary = "Derrotar a los monstruos e informar a Eisen"
+	},
+	[18157] = {
+		Title = "Registro de escape de cierto científico-12",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Capítulo 2-2]<INFO>hu_fild04,267,205,0,101,0</INFO></NAVI> Una vez asegurada la zona, Eisen Werner comenzó a revisar uno por uno los registros de investigación almacenados en Navi. ¿Por qué había empezado a investigar la regresión temporal? Bueno... simplemente no quería ver morir así a aquella niña..."
+		},
+		Summary = "Manipular la fogata segura"
+	},
+	[18158] = {
+		Title = "Registro de escape de cierto científico-13",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Juno <NAVI>[Capítulo 2-3]<INFO>yuno_fild06,41,321,0,101,0</INFO></NAVI> La aburrida caminata por la montaña y el terreno accidentado parecían no tener fin. Con el cuerpo ya hecho pedazos, Eisen Werner apenas lograba avanzar arrastrando los pies. Solo le quedaban algunas pociones y hierbas. Sin motivo alguno, terminó descargando su frustración con Navi."
+		},
+		Summary = "Leer Capítulo 2-3"
+	},
+	[18159] = {
+		Title = "Registro de escape de cierto científico-14",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Juno <NAVI>[Capítulo 2-4]<INFO>yuno_fild06,308,172,0,101,0</INFO></NAVI> Hay gente. ¡Hay gente! ¡Y hasta hay un excelente campamento! A pesar de ser un fugitivo que debía evitar a los demás, Eisen Werner se alegró de ver personas por primera vez en varios días."
+		},
+		Summary = "Leer Capítulo 2-4"
+	},
+	[18160] = {
+		Title = "Registro de escape de cierto científico-end",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Has terminado de experimentar Registro de escape de cierto científico. Regresa a la Biblioteca Este de Prontera, devuelve el libro en el <NAVI>[soporte]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> de 'Registro de escape de cierto científico' y recibe de Ink, el hada del índice, la recompensa por completar la lectura."
+		},
+		Summary = "Devolver el libro en la biblioteca",
+		NpcSpr = "4_VR_BOOK_BLUE",
+		NpcNavi = "prt_elib",
+		NpcPosX = 59,
+		NpcPosY = 60
+	},
+	[18161] = {
+		Title = "Registro de escape de cierto científico-Espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Aún queda un registro de préstamo de Libro de Ilusiones 'Registro de escape de cierto científico'. Como necesita recargarse con poder mágico, si quieres volver a experimentarlo, espera a que termine el tiempo de recarga y usa el <NAVI>[soporte]<INFO>prt_elib,59,60,0,101,0</INFO></NAVI> correspondiente en la Biblioteca Este de Prontera."
+		},
+		Summary = "Se reinicia a las 04:00",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_VR_BOOK_BLUE",
+		NpcNavi = "prt_elib",
+		NpcPosX = 59,
+		NpcPosY = 60
+	},
+	[18162] = {
+		Title = "Registro de escape de cierto científico completado",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"¡Has completado Libro de Ilusiones 'Registro de escape de cierto científico' al menos una vez!"
+		},
+		Summary = ""
+	},
+	[18163] = {
+		Title = "Registro de escape de cierto científico-2-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Punto de control 2-1]<INFO>hu_fild02,266,151,0,101,0</INFO></NAVI> Parece que Navi lo engañó. Una leve sensación de traición recorrió la espalda de Eisen Werner, pero en ese momento no tenía más opción que confiar completamente en Navi. \"Que una máquina me traicione... estoy pensando demasiado.\""
+		},
+		Summary = "Llegar al punto de control 2-1"
+	},
+	[18164] = {
+		Title = "Registro de escape de cierto científico-9-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Punto de control 9-1]<INFO>hu_fild04,59,146,0,101,0</INFO></NAVI> Todo el mundo sabe que hacer senderismo con regularidad es bueno para la salud. Pero abrirse paso por un sendero del bosque entre una jauría de Novus que se abalanza sobre ti cuando ya estás agotado... ¿no es una locura?"
+		},
+		Summary = "Llegar al punto de control 9-1"
+	},
+	[18165] = {
+		Title = "Registro de escape de cierto científico-9-2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Punto de control 9-2]<INFO>hu_fild04,286,159,0,101,0</INFO></NAVI> Eisen Werner tropezó en una pendiente, rodó por el suelo y se raspó la espinilla. Como no quería gastar una poción curativa en una herida tan insignificante, decidió conseguir hierbas de la zona. \"Navi, consígueme como sea una Hierba Verde y una Hierba Amarilla.\""
+		},
+		Summary = "Entregar las hierbas en el punto de control 9-2"
+	},
+	[18166] = {
+		Title = "Registro de escape de cierto científico-9-3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Hugel <NAVI>[Punto de control 9-3]<INFO>hu_fild04,170,114,0,101,0</INFO></NAVI> Hay muchos Novus en los campos y montañas que rodean el Lago del Abismo. Muchísimos. En el campo de detección de Navi puede verse a lo lejos a Eisen Werner, jadeando mientras sube la montaña a cuatro patas. Como una inteligente asistente de IA, Navi decidió despejar a los Novus para que su amo pudiera disfrutar de un viaje más cómodo."
+		},
+		Summary = "Llegar a salvo al punto de control 9-3"
+	},
+	[18167] = {
+		Title = "Registro de escape de cierto científico-13-1",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Juno <NAVI>[Punto de control 13-1]<INFO>yuno_fild06,126,334,0,101,0</INFO></NAVI> Saber que encontraría gente un poco más adelante le dio fuerzas para seguir caminando, pero los Sleeper de El Mes Plateau no eran enemigos fáciles. No sabía si era por el polvo de arena de los Sleeper o porque su cuerpo agotado clamaba por descanso, pero Eisen Werner avanzó pesadamente siguiendo las indicaciones de Navi."
+		},
+		Summary = "Llegar al punto de control 13-1"
+	},
+	[18168] = {
+		Title = "Registro de escape de cierto científico-13-2",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Juno <NAVI>[Punto de control 13-2]<INFO>yuno_fild06,224,261,0,101,0</INFO></NAVI> Tenía la boca completamente seca y debía arrastrar las piernas entumecidas. Más allá de su visión borrosa volvía a soplar una tormenta de arena. Preso de una repentina frustración, Eisen Werner comenzó a patear todo lo que encontraba hasta quedarse sin fuerzas y caer al suelo. \"Amo, hay un Sleeper delante.\" Ante aquel informe inexpresivo, Eisen Werner soltó un grito silencioso y, lleno de rabia, se quitó el zapato y lo lanzó."
+		},
+		Summary = "Llegar a salvo al punto de control 13-2"
+	},
+	[18169] = {
+		Title = "Registro de escape de cierto científico-13-3",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Campo de Juno <NAVI>[Punto de control 13-3]<INFO>yuno_fild06,301,224,0,101,0</INFO></NAVI> El zapato que lanzó Eisen Werner provocó a un Sleeper cercano, y mientras Navi se ocupaba de él, Werner tuvo que avanzar prácticamente a rastras. \"¿Dónde demonios está ese lugar donde se supone que hay gente? ¡Navi! ¡¡¡¡Navi!!!!\""
+		},
+		Summary = "Llegar a salvo al punto de control 13-3"
+	},
+	[18171] = {
+		Title = "Misión 1 - EDDA La Media Luna Diurna (Fácil)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía La Media Luna Diurna (Fácil), una Mazmorra Memorial EDDA. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD EDDA La Media Luna Diurna (80)<INFO>7138</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Luuming"
+	},
+	[18172] = {
+		Title = "Misión 2 - MD Torneo de Magia de Geffen",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Torneo de Magia de Geffen, una Mazmorra Memorial Huellas del Héroe. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Torneo de Magia de Geffen (90)<INFO>7130</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Mago de Geffen Arhi"
+	},
+	[18173] = {
+		Title = "Misión 3 - MD Recuerdos de Sarah",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Recuerdos de Sarah, una Mazmorra Memorial Huellas del Héroe. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Recuerdos de Sarah (99)<INFO>7131</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Anciana Irene"
+	},
+	[18174] = {
+		Title = "Misión 4 - Unirse al Equipo de Investigación de Ilusiones",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Únete al Equipo de Investigación de Ilusiones y ayuda a sus miembros repartidos por el mundo. Tras unirte, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Equipo de Investigación de Ilusiones<INFO>9126</INFO></TIPBOX>"
+		},
+		Summary = "Conoce a Joel y únete al Equipo de Investigación de Ilusiones."
+	},
+	[18175] = {
+		Title = "Misión 5 - Equipo de Investigación de Ilusiones: Ilusión de Luz de Luna",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Ziroker]<INFO>pay_d03_i,149,34,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión de Luz de Luna. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión de Luz de Luna<INFO>9086</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Ziroker"
+	},
+	[18176] = {
+		Title = "Misión 6 - Equipo de Investigación de Ilusiones: Ilusión Congelada",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Elysia]<INFO>ice_dun02,142,18,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión Congelada. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión Congelada<INFO>9088</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Elysia"
+	},
+	[18177] = {
+		Title = "Misión 7 - MD Palacio de los Lamentos",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Palacio de los Lamentos, una Mazmorra Memorial Huellas del Héroe. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Palacio de los Lamentos (120)<INFO>7132</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a monstruos del Palacio de los Lamentos"
+	},
+	[18178] = {
+		Title = "Misión 8 - Antiguo Glast Heim",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Antiguo Glast Heim, una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Antiguo Glast Heim (130)<INFO>7104</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Amdarais"
+	},
+	[18179] = {
+		Title = "Misión 9 - Equipo de Investigación de Ilusiones: Ilusión del Vampiro",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Radimir]<INFO>gef_d01_i,122,237,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión del Vampiro. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión del Vampiro<INFO>9087</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Radimir"
+	},
+	[18180] = {
+		Title = "Misión 10 - Equipo de Investigación de Ilusiones: Ilusión de Gu Yanggong",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Orian]<INFO>tur_d03_i,125,186,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión de Gu Yanggong. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión de Gu Yanggong<INFO>9089</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Orian"
+	},
+	[18181] = {
+		Title = "Misión 11 - Equipo de Investigación de Ilusiones: Ilusión de los Ositos",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Machoko]<INFO>ein_d02_i,161,180,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión de los Ositos. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión de los Ositos<INFO>9090</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Machoko"
+	},
+	[18182] = {
+		Title = "Misión 12 - Equipo de Investigación de Ilusiones: Ilusión de Luanda",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Kesis]<INFO>com_d02_i,253,232,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión de Luanda. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión de Luanda<INFO>9091</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Kesis"
+	},
+	[18183] = {
+		Title = "Misión 13 - Equipo de Investigación de Ilusiones: Ilusión de los Gemelos",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Seshin]<INFO>ant_d02_i,167,184,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión de los Gemelos. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Seshin"
+	},
+	[18184] = {
+		Title = "Misión 14 - Antiguo Glast Heim (Avanzado)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Antiguo Glast Heim (Avanzado), una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Antiguo Glast Heim (Avanzado) (160)<INFO>7105</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Amdarais"
+	},
+	[18185] = {
+		Title = "Misión 15 - Equipo de Investigación de Ilusiones: Ilusión del Laberinto",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Terian]<INFO>prt_fild01,131,364,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión del Laberinto. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión del Laberinto<INFO>9092</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Terian"
+	},
+	[18186] = {
+		Title = "Misión 16 - EDDA Glast Heim (Normal)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Glast Heim (Normal), una Mazmorra Memorial EDDA. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD EDDA Glast Heim (130)<INFO>7139</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Rey Consumido por la Maldición"
+	},
+	[18187] = {
+		Title = "Misión 17 - EDDA Laboratorio Biológico (Exploración)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Laboratorio Biológico - Camino de la Expedición (Modo Exploración), una Mazmorra Memorial EDDA. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD EDDA Laboratorio Biológico - Camino de la Expedición (170)<INFO>7140</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Espadachín Sin Nombre"
+	},
+	[18188] = {
+		Title = "Misión 18 - Antiguo Glast Heim (Desafío)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Antiguo Glast Heim (Desafío), una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Antiguo Glast Heim (Desafío) (170)<INFO>7106</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Ilusión de Amdarais"
+	},
+	[18189] = {
+		Title = "Misión 19 - Equipo de Investigación de Ilusiones: Ilusión Submarina",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Completa la misión de <NAVI>[Lista]<INFO>iz_d04_i,127,224,0,101,0</INFO></NAVI>, miembro del Equipo de Investigación de Ilusiones que investiga Ilusión Submarina. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»Ilusión Submarina<INFO>9093</INFO></TIPBOX>"
+		},
+		Summary = "Completar la misión de Lista"
+	},
+	[18190] = {
+		Title = "Misión 20 - MD Arena Nocturna de Geffen: Ronda 3",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Arena Nocturna de Geffen: Ronda 3, una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Arena Nocturna de Geffen (210)<INFO>5001</INFO></TIPBOX>"
+		},
+		Summary = "Alcanzar la ronda 3 de la Arena Nocturna de Geffen"
+	},
+	[18191] = {
+		Title = "Misión 21 - MD Tumba del Remordimiento",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Tumba del Remordimiento, una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Tumba del Remordimiento (220)<INFO>8165</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Sakray"
+	},
+	[18192] = {
+		Title = "Misión 22 - MD Torre de las Constelaciones",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía Torre de las Constelaciones, una Mazmorra Memorial. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD Torre de las Constelaciones (240)<INFO>5002</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Betelgeuse"
+	},
+	[18193] = {
+		Title = "EP 17.1 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 130 alcanzado. Se recibió el beneficio estándar del Episodio 17.1."
+		},
+		Summary = ""
+	},
+	[18194] = {
+		Title = "EP 17.2 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 160 alcanzado. Se recibió el beneficio estándar del Episodio 17.2."
+		},
+		Summary = ""
+	},
+	[18195] = {
+		Title = "EP 18 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 180 alcanzado. Se recibió el beneficio estándar del Episodio 18."
+		},
+		Summary = ""
+	},
+	[18196] = {
+		Title = "EP 19 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 210 alcanzado. Se recibió el beneficio estándar del Episodio 19."
+		},
+		Summary = ""
+	},
+	[18197] = {
+		Title = "Nivel 230 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 230 alcanzado. Se recibió el beneficio estándar."
+		},
+		Summary = ""
+	},
+	[18198] = {
+		Title = "Nivel 250 - Beneficio Estándar Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 250 alcanzado. Se recibió el beneficio estándar."
+		},
+		Summary = ""
+	},
+	[18199] = {
+		Title = "EP 17.1 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 130 alcanzado. Se recibió el beneficio premium del Episodio 17.1."
+		},
+		Summary = ""
+	},
+	[18200] = {
+		Title = "EP 17.2 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 160 alcanzado. Se recibió el beneficio premium del Episodio 17.2."
+		},
+		Summary = ""
+	},
+	[18201] = {
+		Title = "EP 18 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 180 alcanzado. Se recibió el beneficio premium del Episodio 18."
+		},
+		Summary = ""
+	},
+	[18202] = {
+		Title = "EP 19 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 210 alcanzado. Se recibió el beneficio premium del Episodio 19."
+		},
+		Summary = ""
+	},
+	[18203] = {
+		Title = "Nivel 230 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 230 alcanzado. Se recibió el beneficio premium."
+		},
+		Summary = ""
+	},
+	[18204] = {
+		Title = "Nivel 250 - Beneficio Premium Recibido",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Nivel 250 alcanzado. Se recibió el beneficio premium."
+		},
+		Summary = ""
+	},
+	[18205] = {
+		Title = "Misión 1 - EDDA La Media Luna Diurna (Difícil)",
+		IconName = "ico_nq.bmp",
+		Description = {
+			"Desafía La Media Luna Diurna (Difícil), una Mazmorra Memorial EDDA. Al terminar, usa la Llamada Booster para informar a Lime.",
+			"<TIPBOX>»MD EDDA La Media Luna Diurna (80)<INFO>7138</INFO></TIPBOX>"
+		},
+		Summary = "Derrota a Ilusión de Cthulhu Naxx"
 	},
 	[18218] = {
 		Title = "Terra Gloria",

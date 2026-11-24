@@ -1,0 +1,2462 @@
+{
+    "wHIXBg": {
+        "en-US": "Festival Manager",
+        "pt-BR": "Produtora do Festival",
+        "es-ES": "Productora del Festival"
+    },
+    "wXIXBg": {
+        "en-US": "<Snow Festival>",
+        "pt-BR": "<Festival da Neve>",
+        "es-ES": "<Festival de la Nieve>"
+    },
+    "wnIXBg": {
+        "en-US": "Romantic winter, create snowmen with beautiful snowflakes and build winter memories~",
+        "pt-BR": "Construa memórias de natal~",
+        "es-ES": "Invierno romántico, crea un ramo con hermosos copos de nieve y construye recuerdos invernales~"
+    },
+    "w3IXBg": {
+        "en-US": "[Festival Manager]\nYou don't seem ready to appreciate the beauty of snowflowers yet. Since this is a festival where you must battle the cold, please return after training enough to withstand the chill.",
+        "pt-BR": "[Produtora do Festival]\nVocê ainda não parece pronto para apreciar a beleza das flores de neve. Como este é um festival onde você deve batalhar contra o frio, por favor, retorne após treinar o suficiente para suportar o frio.",
+        "es-ES": "[Productora del Festival]\nParece que aún no estás listo para apreciar la belleza de las flores de nieve. Como este es un festival en el que debes luchar contra el frío, regresa después de entrenar lo suficiente para soportar el frío."
+    },
+    "xHIXBg": {
+        "en-US": "^0000CDThe Snow Festival event is available to characters Lv. 50 and above.^000000",
+        "pt-BR": "^0000CDO evento Festival da Neve está disponível para personagens de Nível 50 ou superior.^000000",
+        "es-ES": "^0000CDEl evento del Festival de la Nieve está disponible para personajes de Nivel 50 o superior.^000000"
+    },
+    "xXIXBg": {
+        "en-US": "You are carrying too many items to continue this conversation.\nPlease organize your inventory and try again.",
+        "pt-BR": "Você está carregando muitos itens para continuar esta conversa.\nPor favor, organize seu inventário e tente novamente.",
+        "es-ES": "Llevas demasiados objetos para continuar esta conversación.\nPor favor, organiza tu inventario e inténtalo de nuevo."
+    },
+    "xnIXBg": {
+        "en-US": "[Festival Manager]\nHello! Welcome to the Snow Festival!",
+        "pt-BR": "[Produtora do Festival]\nOlá! Bem-vindo ao Festival da Neve!",
+        "es-ES": "[Productora del Festival]\n¡Hola! ¡Bienvenido al Festival de la Nieve!"
+    },
+    "x3IXBg": {
+        "en-US": "[Festival Manager]\nThe weather is cold, but winter somehow feels romantic, doesn't it? The softly falling snow, the crackling firewood in the fireplace, the gifts exchanged between people, the crimson lights...",
+        "pt-BR": "[Produtora do Festival]\nO clima está frio, mas o inverno de alguma forma parece romântico, não é? A neve caindo suavemente, a lenha crepitando na lareira, os presentes trocados entre as pessoas, as luzes carmesim...",
+        "es-ES": "[Productora del Festival]\nEl clima es frío, pero el invierno de alguna manera se siente romántico, ¿no? La nieve cayendo suavemente, la leña crepitando en la chimenea, los regalos intercambiados entre las personas, las luces carmesí..."
+    },
+    "yHIXBg": {
+        "en-US": "[Festival Manager]\nIt's really cold today, just like winter should be. It would be wonderful if it would snow on a day like this. But in Al De Baran, it has never snowed once since records began.",
+        "pt-BR": "[Produtora do Festival]\nEstá realmente frio hoje, como o inverno deve ser. Seria maravilhoso se nevasse em um dia como este. Mas em Al De Baran, nunca nevou uma única vez desde que os registros começaram.",
+        "es-ES": "[Productora del Festival]\nHoy hace mucho frío, como debe ser en invierno. Sería maravilloso si nevara en un día como este. Pero en Al De Baran, nunca ha nevado ni una sola vez desde que comenzaron los registros."
+    },
+    "yXIXBg": {
+        "en-US": "So, about the Snow Festival?",
+        "pt-BR": "Então, sobre o Festival da Neve?",
+        "es-ES": "Entonces, ¿sobre el Festival de la Nieve?"
+    },
+    "ynIXBg": {
+        "en-US": "[Festival Manager]\nThat's right! A snowless Snow Festival! Al De Baran's Snow Festival is famous for being a snowless Snow Festival. We continue the festival every year with a longing for snow and gratitude toward nameless heroes.",
+        "pt-BR": "[Produtora do Festival]\nIsso mesmo! Um Festival da Neve sem neve! O Festival da Neve de Al De Baran é famoso por ser um festival sem neve. Continuamos o festival todos os anos com um anseio por neve e gratidão pelos heróis anônimos.",
+        "es-ES": "[Productora del Festival]\n¡Así es! ¡Un Festival de la Nieve sin nieve! El Festival de la Nieve de Al De Baran es famoso por ser un festival sin nieve. Continuamos el festival cada año con un anhelo de nieve y gratitud hacia héroes sin nombre."
+    },
+    "y3IXBg": {
+        "en-US": "[Festival Manager]\nMany people found the snowless Snow Festival strange at first, but it has now established itself as the continent's premier winter festival.",
+        "pt-BR": "[Produtora do Festival]\nMuitas pessoas acharam o Festival da Neve sem neve estranho no início, mas agora ele se estabeleceu como o principal festival de inverno do continente.",
+        "es-ES": "[Productora del Festival]\nMuchas personas encontraron extraño el Festival de la Nieve sin nieve al principio, pero ahora se ha establecido como el principal festival de invierno del continente."
+    },
+    "zHIXBg": {
+        "en-US": "[Festival Manager]\nEvents you can enjoy at the festival include ^0000CDBouquet Making^000000, where you weave snowflowers like the one standing here.",
+        "pt-BR": "[Produtora do Festival]\nOs eventos que você pode aproveitar no festival incluem a ^0000CDConfecção de Buquês^000000, onde você tece flores de neve como a que está aqui.",
+        "es-ES": "[Productora del Festival]\nLos eventos que puedes disfrutar en el festival incluyen la ^0000CDCreación de Ramos^000000, donde tejes flores de nieve como la que está aquí."
+    },
+    "zXIXBg": {
+        "en-US": "Hehe- I made it!",
+        "pt-BR": "Hihihi! Eu que fiz!",
+        "es-ES": "Jeje- ¡Yo lo hice!"
+    },
+    "znIXBg": {
+        "en-US": "[Festival Manager]\nThere is also an event where you gather ^0000CDwarm white cotton^000000 with a heart waiting for snow, and an event where you find ^0000CDword cards^000000 inside gift boxes we've prepared.",
+        "pt-BR": "[Produtora do Festival]\nHá também um evento onde você coleta ^0000CDalgodão branco quentinho^000000 com um coração à espera da neve, e um evento onde você encontra ^0000CDcartões de palavras^000000 dentro das caixas de presente que preparamos.",
+        "es-ES": "[Productora del Festival]\nTambién hay un evento donde recolectas ^0000CDalgodón blanco cálido^000000 con un corazón que espera la nieve, y un evento donde encuentras ^0000CDtarjetas de palabras^000000 dentro de las cajas de regalo que preparamos."
+    },
+    "z3IXBg": {
+        "en-US": "[Festival Manager]\nOr you could meet the ^0000CDpeople who prepared the events^000000 and hear the stories behind them.",
+        "pt-BR": "[Produtora do Festival]\nOu você pode conhecer as ^0000CDpessoas que prepararam os eventos^000000 e ouvir as histórias por trás deles.",
+        "es-ES": "[Productora del Festival]\nO puedes conocer a las ^0000CDpersonas que prepararon los eventos^000000 y escuchar las historias detrás de ellos."
+    },
+    "0HIXBg": {
+        "en-US": "[Festival Manager]\nHow about it? Would you like to enjoy winter with the Snow Festival? Will you participate in the Al De Baran Snow Festival?",
+        "pt-BR": "[Produtora do Festival]\nO que me diz? Gostaria de aproveitar o inverno com o Festival da Neve? Você participará do Festival da Neve de Al De Baran?",
+        "es-ES": "[Productora del Festival]\n¿Qué te parece? ¿Te gustaría disfrutar el invierno con el Festival de la Nieve? ¿Participarás en el Festival de la Nieve de Al De Baran?"
+    },
+    "0XIXBg": {
+        "en-US": "I'd like to participate in the Snow Festival.",
+        "pt-BR": "Eu gostaria de participar do Festival da Neve.",
+        "es-ES": "Me gustaría participar en el Festival de la Nieve."
+    },
+    "0nIXBg": {
+        "en-US": "I'm curious about the Snow Festival.",
+        "pt-BR": "Estou curioso sobre o Festival da Neve.",
+        "es-ES": "Tengo curiosidad sobre el Festival de la Nieve."
+    },
+    "03IXBg": {
+        "en-US": "Ah, maybe next time...",
+        "pt-BR": "Ah, talvez na próxima...",
+        "es-ES": "Ah, tal vez en otra ocasión..."
+    },
+    "1HIXBg": {
+        "en-US": "[Festival Manager]\nThen I recommend trying the signature event, the ^0000CDSnowflower Bouquet^000000, first. Making a Snowflower Bouquet is the most fitting event to honor the meaning of the Snow Festival.",
+        "pt-BR": "[Produtora do Festival]\nEntão eu recomendo tentar o evento principal, o ^0000CDBuquê de Flores de Neve^000000, primeiro. Fazer um Buquê de Flores de Neve é o evento mais adequado para honrar o significado do Festival da Neve.",
+        "es-ES": "[Productora del Festival]\nEntonces te recomiendo probar primero el evento principal, el ^0000CDRamo de Flor de Nieve^000000. Hacer un Ramo de Flor de Nieve es el evento más adecuado para honrar el significado del Festival de la Nieve."
+    },
+    "1XIXBg": {
+        "en-US": "Snowflower Bouquet?",
+        "pt-BR": "Buquê de Flores de Neve?",
+        "es-ES": "¿Ramo de Flor de Nieve?"
+    },
+    "1nIXBg": {
+        "en-US": "[Festival Manager]\nThe magical Siroma leave behind white crystals called snowflowers when they disappear. Because of this, people in the past who longed for snow began breeding magical Siroma.",
+        "pt-BR": "[Produtora do Festival]\nOs Siromas mágicos deixam para trás cristais brancos chamados flores de neve quando desaparecem. Por causa disso, as pessoas no passado que ansiavam por neve começaram a criar Siromas mágicos.",
+        "es-ES": "[Productora del Festival]\nLos Siromas mágicos dejan atrás cristales blancos llamados flores de nieve cuando desaparecen. Por eso, las personas del pasado que anhelaban la nieve comenzaron a criar Siromas mágicos."
+    },
+    "13IXBg": {
+        "en-US": "[Festival Manager]\nBut they lacked understanding of these unfamiliar creatures. The breeding failed. As a result, the number of magical Siroma increased exponentially.",
+        "pt-BR": "[Produtora do Festival]\nMas eles não tinham compreensão dessas criaturas desconhecidas. A criação falhou. Como resultado, o número de Siromas mágicos aumentou exponencialmente.",
+        "es-ES": "[Productora del Festival]\nPero carecían de comprensión sobre estas criaturas desconocidas. La crianza fracasó. Como resultado, el número de Siromas mágicos aumentó exponencialmente."
+    },
+    "2HIXBg": {
+        "en-US": "[Festival Manager]\nThat's when heroes appeared and defeated the Siroma in a single night. On the morning streets where the Siroma that had covered Al De Baran disappeared, snowflowers piled up thickly, sparkling like real snow.",
+        "pt-BR": "[Produtora do Festival]\nFoi quando heróis apareceram e derrotaram os Siromas em uma única noite. Nas ruas da manhã onde os Siromas que cobriam Al De Baran desapareceram, flores de neve se acumularam espessamente, brilhando como neve real.",
+        "es-ES": "[Productora del Festival]\nFue entonces cuando aparecieron héroes y derrotaron a los Siromas en una sola noche. En las calles de la mañana donde los Siromas que cubrían Al De Baran desaparecieron, las flores de nieve se acumularon espesamente, brillando como nieve real."
+    },
+    "2XIXBg": {
+        "en-US": "[Festival Manager]\nUnlike the past when we were inexperienced with magic control and breeding magical creatures, we have now achieved incredibly brilliant progress through painstaking research.",
+        "pt-BR": "[Produtora do Festival]\nDiferente do passado, quando éramos inexperientes no controle de magia e na criação de criaturas mágicas, agora alcançamos um progresso incrivelmente brilhante através de pesquisas árduas.",
+        "es-ES": "[Productora del Festival]\nA diferencia del pasado, cuando éramos inexpertos en el control de magia y la cría de criaturas mágicas, ahora hemos logrado un progreso increíblemente brillante a través de una investigación ardua."
+    },
+    "2nIXBg": {
+        "en-US": "[Festival Manager]\nEnough that we can release Santa Siroma—also known as Snowmen—across the continent during the festival period.",
+        "pt-BR": "[Produtora do Festival]\nO suficiente para que possamos liberar Siromas Natalinos, também chamados de Bonecos de Neve por aqui, por todo o continente durante o período do festival.",
+        "es-ES": "[Productora del Festival]\nLo suficiente como para que podamos liberar Siromas Navideños —los Muñecos de Nieve— por todo el continente durante el período del festival."
+    },
+    "23IXBg": {
+        "en-US": "[Festival Manager]\nPlease gather the Magical Snowflakes left behind by the Snowmen. If you bring them, we will weave them into a bouquet.",
+        "pt-BR": "[Produtora do Festival]\nPor favor, colete os Flocos Mágicos de Neve deixadas pelos Bonecos de Neve. Se você as trouxer, nós as teceremos em um buquê.",
+        "es-ES": "[Productora del Festival]\nPor favor, recolecta los Copos de Nieve Mágicos que dejan los Muñecos de Nieve. Si las traes, las tejeremos en un ramo."
+    },
+    "3HIXBg": {
+        "en-US": "I'm the bouquet!",
+        "pt-BR": "Eu sou o buquê!",
+        "es-ES": "¡Yo soy el ramo!"
+    },
+    "3XIXBg": {
+        "en-US": "We're the bouquet~~",
+        "pt-BR": "Nós somos o buquê~~",
+        "es-ES": "¡Nosotros somos el ramo~~!"
+    },
+    "3nIXBg": {
+        "en-US": "That bouquet is me!",
+        "pt-BR": "Esse buquê sou eu!",
+        "es-ES": "¡Ese ramo soy yo!"
+    },
+    "33IXBg": {
+        "en-US": "We're the bouquet~",
+        "pt-BR": "Nós somos o buquê~",
+        "es-ES": "¡Nosotros somos el ramo~!"
+    },
+    "4HIXBg": {
+        "en-US": "Bouquet? Isn't it just a regular snowman?",
+        "pt-BR": "Buquê? Não é apenas um boneco de neve normal?",
+        "es-ES": "¿Ramo? ¿No es solo un muñeco de nieve normal?"
+    },
+    "4XIXBg": {
+        "en-US": "[Festival Manager]\nWe made it by packing snowflowers together, so it's a snowflower bouquet. It's just wordplay, but isn't it more fun?",
+        "pt-BR": "[Produtora do Festival]\nFizemos empacotando flores de neve juntas, então é um buquê de flores de neve. É apenas um jogo de palavras, mas não é mais divertido?",
+        "es-ES": "[Productora del Festival]\nLo hicimos empaquetando flores de nieve juntas, así que es un ramo de flor de nieve. Es solo un juego de palabras, pero ¿no es más divertido?"
+    },
+    "4nIXBg": {
+        "en-US": "[Festival Manager]\nTo honor the nameless heroes who defeated the magical Siroma that once covered Al De Baran in a single night, we make snowmen in their likeness every year.",
+        "pt-BR": "[Produtora do Festival]\nPara homenagear os heróis sem nome que derrotaram os Siromas mágicos que outrora cobriram Al De Baran em uma única noite, fazemos bonecos de neve à sua semelhança todos os anos.",
+        "es-ES": "[Productora del Festival]\nPara honrar a los héroes sin nombre que derrotaron a los Siromas mágicos que alguna vez cubrieron Al De Baran en una sola noche, hacemos muñecos de nieve a su semejanza cada año."
+    },
+    "43IXBg": {
+        "en-US": "[Festival Manager]\nDefeat ^0000CDSnowmen^000000 and gather <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CD10^000000.",
+        "pt-BR": "[Produtora do Festival]\nDerrote ^0000CDBonecos de Neve^000000 e colete <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000.",
+        "es-ES": "[Productora del Festival]\nDerrota a los ^0000CDMuñecos de Nieve^000000 y recolecta <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM> ^0000CD10^000000."
+    },
+    "5HIXBg": {
+        "en-US": "[Festival Manager]\nThis Illusionist here will weave the Magical Snowflakes you've gathered, add the power of the Snowflower Bouquet, and liven up the festival.",
+        "pt-BR": "[Produtora do Festival]\nEste Ilusionista aqui vai tecer os Flocos Mágicos de Neve que você coletou, adicionar o poder do Buquê de Flores de Neve e animar o festival.",
+        "es-ES": "[Productora del Festival]\nEste Ilusionista aquí tejerá los Copos de Nieve Mágicos que recolectaste, agregará el poder del Ramo de Flor de Nieve y animará el festival."
+    },
+    "5XIXBg": {
+        "en-US": "[Festival Manager]\nSo you're curious about the Al De Baran Snow Festival.",
+        "pt-BR": "[Produtora do Festival]\nEntão você está curioso sobre o Festival da Neve de Al De Baran.",
+        "es-ES": "[Productora del Festival]\nAsí que tienes curiosidad sobre el Festival de la Nieve de Al De Baran."
+    },
+    "5nIXBg": {
+        "en-US": "[Festival Manager]\nThe Al De Baran Snow Festival, now established as the continent's premier winter festival, began with a longing for snow.",
+        "pt-BR": "[Produtora do Festival]\nO Festival da Neve de Al De Baran, agora estabelecido como o principal festival de inverno do continente, começou com um anseio por neve.",
+        "es-ES": "[Productora del Festival]\nEl Festival de la Nieve de Al De Baran, ahora establecido como el principal festival de invierno del continente, comenzó con un anhelo de nieve."
+    },
+    "53IXBg": {
+        "en-US": "[Festival Manager]\nUnlike neighboring Lutie, where snow falls year-round, the residents of Al De Baran, where no snow falls even in winter, tried many ways to obtain snow artificially.",
+        "pt-BR": "[Produtora do Festival]\nDiferente da vizinha Lutie, onde a neve cai o ano todo, os residentes de Al De Baran, onde nenhuma neve cai nem no inverno, tentaram muitas maneiras de obter neve artificialmente.",
+        "es-ES": "[Productora del Festival]\nA diferencia de la vecina Lutie, donde la nieve cae todo el año, los residentes de Al De Baran, donde no cae nieve ni en invierno, intentaron muchas formas de obtener nieve artificialmente."
+    },
+    "6HIXBg": {
+        "en-US": "[Festival Manager]\nThey ground large blocks of ice and scattered the shavings, or mobilized mages to cast snow-related magic, but all caused side effects or were temporary measures, so they were soon discontinued.",
+        "pt-BR": "[Produtora do Festival]\nEles trituraram grandes blocos de gelo e espalharam as lascas, ou mobilizaram magos para lançar magias relacionadas à neve, mas todas causaram efeitos colaterais ou eram medidas temporárias, então foram logo descontinuadas.",
+        "es-ES": "[Productora del Festival]\nTrituraron grandes bloques de hielo y esparcieron las virutas, o movilizaron magos para lanzar magias relacionadas con la nieve, pero todas causaron efectos secundarios o eran medidas temporales, por lo que pronto se discontinuaron."
+    },
+    "6XIXBg": {
+        "en-US": "[Festival Manager]\nBut the longing for snow didn't stop, and eventually they imported Siroma resembling snowflowers, leading to improving and breeding them.",
+        "pt-BR": "[Produtora do Festival]\nMas o anseio por neve não parou, e eventualmente eles importaram Siromas parecidos com flores de neve, levando ao aprimoramento e criação deles.",
+        "es-ES": "[Productora del Festival]\nPero el anhelo de nieve no se detuvo, y eventualmente importaron Siromas parecidos a las flores de nieve, lo que llevó a mejorarlos y criarlos."
+    },
+    "6nIXBg": {
+        "en-US": "[Festival Manager]\nHowever, the Siroma, who had lived in caves of bitter cold and came to the relatively mild climate of Al De Baran, found a stable environment and multiplied exponentially.",
+        "pt-BR": "[Produtora do Festival]\nNo entanto, os Siromas, que viviam em cavernas de frio amargo e vieram para o clima relativamente ameno de Al De Baran, encontraram um ambiente estável e se multiplicaram exponencialmente.",
+        "es-ES": "[Productora del Festival]\nSin embargo, los Siromas, que vivían en cuevas de frío amargo y llegaron al clima relativamente templado de Al De Baran, encontraron un ambiente estable y se multiplicaron exponencialmente."
+    },
+    "63IXBg": {
+        "en-US": "[Festival Manager]\nWhen their numbers grew beyond what the breeding facility could hold, the Siroma escaped and began devouring everything in sight.",
+        "pt-BR": "[Produtora do Festival]\nQuando seu número cresceu além do que a instalação de criação podia conter, os Siromas escaparam e começaram a devorar tudo o que viam.",
+        "es-ES": "[Productora del Festival]\nCuando su número creció más allá de lo que la instalación de cría podía contener, los Siromas escaparon y comenzaron a devorar todo lo que veían."
+    },
+    "7HIXBg": {
+        "en-US": "[Festival Manager]\nThe residents of Al De Baran trembled in fear. Terrified by the white terror brought by the white furry creatures, the residents decided to abandon the village and began packing their belongings.",
+        "pt-BR": "[Produtora do Festival]\nOs residentes de Al De Baran tremeram de medo. Aterrorizados pelo terror branco trazido pelas criaturas brancas e peludas, os residentes decidiram abandonar a vila e começaram a fazer as malas.",
+        "es-ES": "[Productora del Festival]\nLos residentes de Al De Baran temblaron de miedo. Aterrorizados por el terror blanco traído por las criaturas blancas y peludas, los residentes decidieron abandonar la aldea y comenzaron a hacer las maletas."
+    },
+    "7XIXBg": {
+        "en-US": "[Festival Manager]\nThe night before leaving the village... the villagers fell into a deep, sorrowful sleep. And the next day... everyone who stepped outside with their packed belongings was shocked.",
+        "pt-BR": "[Produtora do Festival]\nNa noite anterior à partida da vila... os aldeões caíram em um sono profundo e triste. E no dia seguinte... todos que saíram com suas malas preparadas ficaram chocados.",
+        "es-ES": "[Productora del Festival]\nLa noche antes de partir de la aldea... los aldeanos cayeron en un sueño profundo y triste. Y al día siguiente... todos los que salieron con sus maletas preparadas quedaron impactados."
+    },
+    "7nIXBg": {
+        "en-US": "[Festival Manager]\nAll the Siroma had disappeared overnight. They searched every corner of the village, but no Siroma could be found—only white powder scattered along the roads.",
+        "pt-BR": "[Produtora do Festival]\nTodos os Siromas haviam desaparecido durante a noite. Eles procuraram em cada canto da vila, mas nenhum Siroma foi encontrado — apenas um pó branco espalhado pelas estradas.",
+        "es-ES": "[Productora del Festival]\nTodos los Siromas habían desaparecido durante la noche. Buscaron en cada rincón de la aldea, pero no se encontró ningún Siroma, solo un polvo blanco esparcido por los caminos."
+    },
+    "73IXBg": {
+        "en-US": "[Festival Manager]\nThe people couldn't understand. How could all the Siroma disappear in a single night? The whole secret was uncovered by a group of children.",
+        "pt-BR": "[Produtora do Festival]\nAs pessoas não conseguiam entender. Como todos os Siromas puderam desaparecer em uma única noite? Todo o segredo foi desvendado por um grupo de crianças.",
+        "es-ES": "[Productora del Festival]\nLa gente no podía entenderlo. ¿Cómo pudieron todos los Siromas desaparecer en una sola noche? Todo el secreto fue descubierto por un grupo de niños."
+    },
+    "8HIXBg": {
+        "en-US": "[Festival Manager]\nThe children, sad to leave the village they'd grown attached to and to part from their friends, had gathered in an old warehouse to spend their last night together, talking through the night.",
+        "pt-BR": "[Produtora do Festival]\nAs crianças, tristes por deixar a vila à qual se apegaram e por se separarem de seus amigos, haviam se reunido em um armazém velho para passar a última noite juntos, conversando a noite toda.",
+        "es-ES": "[Productora del Festival]\nLos niños, tristes por dejar la aldea a la que se habían encariñado y por separarse de sus amigos, se habían reunido en un almacén viejo para pasar la última noche juntos, conversando toda la noche."
+    },
+    "8XIXBg": {
+        "en-US": "[Festival Manager]\nAs the night deepened, there was a commotion outside, and the sounds of Siroma gradually diminished. The children looked outside through windows and door cracks.",
+        "pt-BR": "[Produtora do Festival]\nÀ medida que a noite se aprofundava, houve uma comoção lá fora, e os sons dos Siromas diminuíram gradualmente. As crianças olharam para fora através das janelas e frestas das portas.",
+        "es-ES": "[Productora del Festival]\nA medida que la noche se hacía más profunda, hubo un alboroto afuera, y los sonidos de los Siromas disminuyeron gradualmente. Los niños miraron afuera a través de las ventanas y las rendijas de las puertas."
+    },
+    "8nIXBg": {
+        "en-US": "[Festival Manager]\nOutside, four people who had appeared out of nowhere were swinging their arms and defeating the Siroma. Where the Siroma disappeared, white snowflowers remained, making the streets sparkle pure white.",
+        "pt-BR": "[Produtora do Festival]\nLá fora, quatro pessoas que haviam aparecido do nada estavam balançando os braços e derrotando os Siromas. Onde os Siromas desapareceram, flores de neve brancas permaneceram, fazendo as ruas brilharem em um branco puro.",
+        "es-ES": "[Productora del Festival]\nAfuera, cuatro personas que habían aparecido de la nada estaban agitando los brazos y derrotando a los Siromas. Donde los Siromas desaparecieron, quedaron flores de nieve blancas, haciendo que las calles brillaran en un blanco puro."
+    },
+    "83IXBg": {
+        "en-US": "[Festival Manager]\nAccording to the children's account, the four were siblings. They all wore the same clothes and had similar faces.",
+        "pt-BR": "[Produtora do Festival]\nDe acordo com o relato das crianças, os quatro eram irmãos. Todos usavam as mesmas roupas e tinham rostos parecidos.",
+        "es-ES": "[Productora del Festival]\nSegún el relato de los niños, los cuatro eran hermanos. Todos vestían la misma ropa y tenían rostros parecidos."
+    },
+    "9HIXBg": {
+        "en-US": "[Festival Manager]\nThe four siblings finished off all the Siroma in the village and vanished as suddenly as they had appeared.",
+        "pt-BR": "[Produtora do Festival]\nOs quatro irmãos terminaram com todos os Siromas da vila e desapareceram tão repentinamente quanto haviam aparecido.",
+        "es-ES": "[Productora del Festival]\nLos cuatro hermanos acabaron con todos los Siromas de la aldea y desaparecieron tan repentinamente como habían aparecido."
+    },
+    "9XIXBg": {
+        "en-US": "[Festival Manager]\nHearing the whole story, the villagers gathered the Magical Snowflakes—the remains of the Siroma scattered everywhere—packed them together, and made snowmen. It was the snow they had wished for so desperately.",
+        "pt-BR": "[Produtora do Festival]\nOuvindo toda a história, os aldeões coletaram os Flocos Mágicos de Neve — os restos dos Siromas espalhados por toda parte —, empacotaram-nas juntas e fizeram bonecos de neve. Era a neve que eles tanto desejavam.",
+        "es-ES": "[Productora del Festival]\nAl escuchar toda la historia, los aldeanos recolectaron los Copos de Nieve Mágicos —los restos de los Siromas esparcidos por todas partes—, las empaquetaron juntas e hicieron muñecos de nieve. Era la nieve que tanto deseaban."
+    },
+    "9nIXBg": {
+        "en-US": "[Festival Manager]\nAnd every year when the same season comes, to commemorate the four siblings who saved the village, they make snowmen in the likeness of the nameless siblings from the Magical Snowflakes and pray for the village's peace and safety.",
+        "pt-BR": "[Produtora do Festival]\nE todos os anos, quando a mesma estação chega, para comemorar os quatro irmãos que salvaram a vila, eles fazem bonecos de neve à semelhança dos irmãos sem nome a partir dos Flocos Mágicos de Neve e rezam pela paz e segurança da vila.",
+        "es-ES": "[Productora del Festival]\nY cada año, cuando llega la misma estación, para conmemorar a los cuatro hermanos que salvaron la aldea, hacen muñecos de nieve a semejanza de los hermanos sin nombre con los Copos de Nieve Mágicos y rezan por la paz y seguridad de la aldea."
+    },
+    "93IXBg": {
+        "en-US": "[Festival Manager]\nThis is the origin of the Al De Baran Snow Festival.",
+        "pt-BR": "[Produtora do Festival]\nEsta é a origem do Festival da Neve de Al De Baran.",
+        "es-ES": "[Productora del Festival]\nEste es el origen del Festival de la Nieve de Al De Baran."
+    },
+    "+HIXBg": {
+        "en-US": "[Festival Manager]\nUnderstood. Stay healthy through the cold winter, and the festival runs until the end of this month, so come by anytime if you'd like to participate!",
+        "pt-BR": "[Produtora do Festival]\nEntendido. Mantenha-se saudável durante o inverno rigoroso, e o festival vai até o final deste mês, então apareça a qualquer momento se quiser participar!",
+        "es-ES": "[Productora del Festival]\nEntendido. Mantente saludable durante el invierno frío, y el festival dura hasta finales de este mes, ¡así que ven cuando quieras si deseas participar!"
+    },
+    "+XIXBg": {
+        "en-US": "[Festival Manager]\nHave you gathered the Magical Snowflakes?",
+        "pt-BR": "[Produtora do Festival]\nVocê coletou os Flocos Mágicos de Neve?",
+        "es-ES": "[Productora del Festival]\n¿Has recolectado los Copos de Nieve Mágicos?"
+    },
+    "+nIXBg": {
+        "en-US": "[Festival Manager]\nYou've gathered just the right amount!",
+        "pt-BR": "[Produtora do Festival]\nVocê coletou exatamente a quantidade certa!",
+        "es-ES": "[Productora del Festival]\n¡Has recolectado exactamente la cantidad correcta!"
+    },
+    "+3IXBg": {
+        "en-US": "[Marin, the Illusionist]\nThen it's my turn? Give me those Magical Snowflakes. I'll weave them to make the Snowflower Bouquet bigger and add the magic of snowflowers so it won't melt.",
+        "pt-BR": "[Ilusionista Marine]\nEntão agora é a minha vez? Me dê esses Flocos Mágicos de Neve. Vou tecê-las para tornar o Buquê de Flores de Neve maior e adicionar a magia das flores de neve para que não derreta.",
+        "es-ES": "[Ilusionista Marine]\nEntonces ahora es mi turno? Dame esos Copos de Nieve Mágicos. Las tejeré para hacer el Ramo de Flor de Nieve más grande y agregaré la magia de las flores de nieve para que no se derrita."
+    },
+    "/HIXBg": {
+        "en-US": "Getting stronger!",
+        "pt-BR": "Ficando mais forte!",
+        "es-ES": "¡Haciéndose más fuerte!"
+    },
+    "/XIXBg": {
+        "en-US": "The unmelting snowman!",
+        "pt-BR": "O boneco de neve que não derrete!",
+        "es-ES": "¡El muñeco de nieve que no se derrite!"
+    },
+    "/nIXBg": {
+        "en-US": "New power surges forth!",
+        "pt-BR": "Um novo poder surge!",
+        "es-ES": "¡Un nuevo poder surge!"
+    },
+    "/3IXBg": {
+        "en-US": "Yay~~ How exciting~~",
+        "pt-BR": "Uhuu~~ Que emoção~~",
+        "es-ES": "¡Uy~~ Qué emoción~~"
+    },
+    "AHMXBg": {
+        "en-US": "[Festival Manager]\nThe power of the Snowflower Bouquet has been strengthened by the Magical Snowflakes. I'd like to share that power with you—whose power would you like to receive? All four are different, so choose carefully.",
+        "pt-BR": "[Produtora do Festival]\nO poder do Buquê de Flores de Neve foi fortalecido pelos Flocos Mágicos de Neve. Eu gostaria de compartilhar esse poder com você — de quem você gostaria de receber o poder? Todos os quatro são diferentes, então escolha com cuidado.",
+        "es-ES": "[Productora del Festival]\nEl poder del Ramo de Flor de Nieve se ha fortalecido con los Copos de Nieve Mágicos. Me gustaría compartir ese poder contigo: ¿de quién te gustaría recibir el poder? Los cuatro son diferentes, así que elige con cuidado."
+    },
+    "AXMXBg": {
+        "en-US": "[Festival Manager]\n^0000CDSnow^000000\nRecover 5% HP, HIT +30 for 10 minutes\n^EE0000Warning!! Cannot be used with items that have the same effect.",
+        "pt-BR": "[Produtora do Festival]\n^0000CDSnow^000000\nRecupera 5% de HP, Precisão +30 por 10 minutos\n^EE0000Aviso!! Não pode ser usado com itens que tenham o mesmo efeito.",
+        "es-ES": "[Productora del Festival]\n^0000CDSnow^000000\nRecupera 5% de HP, Precisión +30 por 10 minutos\n^EE0000¡Aviso! No se puede usar con objetos que tengan el mismo efecto."
+    },
+    "AnMXBg": {
+        "en-US": "^0000CDWinter^000000\nRecover 5% HP, ATK +10% for 10 minutes",
+        "pt-BR": "^0000CDWinter^000000\nRecupera 5% de HP, ATQ +10% por 10 minutos",
+        "es-ES": "^0000CDWinter^000000\nRecupera 5% de HP, ATQ +10% por 10 minutos"
+    },
+    "A3MXBg": {
+        "en-US": "^0000CDFesti^000000\nRecover 5% HP, Attack Speed increased for 10 minutes\n(After Attack Delay -10%)",
+        "pt-BR": "^0000CDFesti^000000\nRecupera 5% de HP, Velocidade de Ataque aumentada por 10 minutos\n(Atraso Pós-Ataque -10%)",
+        "es-ES": "^0000CDFesti^000000\nRecupera 5% de HP, Velocidad de Ataque aumentada por 10 minutos\n(Retraso Posterior al Ataque -10%)"
+    },
+    "BHMXBg": {
+        "en-US": "^0000CDFlora^000000\nRecover 5% HP, MATK +10% for 10 minutes",
+        "pt-BR": "^0000CDFlora^000000\nRecupera 5% de HP, ATQM +10% por 10 minutos",
+        "es-ES": "^0000CDFlora^000000\nRecupera 5% de HP, ATQM +10% por 10 minutos"
+    },
+    "BXMXBg": {
+        "en-US": "I'm Snow!",
+        "pt-BR": "Eu sou o Snow!",
+        "es-ES": "¡Yo soy Snow!"
+    },
+    "BnMXBg": {
+        "en-US": "Me! Me! Winter!!",
+        "pt-BR": "Eu! Eu! Winter!!",
+        "es-ES": "¡Yo! ¡Yo! ¡Winter!"
+    },
+    "B3MXBg": {
+        "en-US": "Festie will share power with me.",
+        "pt-BR": "Festie vai compartilhar o poder comigo.",
+        "es-ES": "Festie compartirá su poder conmigo."
+    },
+    "CHMXBg": {
+        "en-US": "I'm Flora! Flora!",
+        "pt-BR": "Eu sou a Flora! Flora!",
+        "es-ES": "¡Yo soy Flora! ¡Flora!"
+    },
+    "CXMXBg": {
+        "en-US": "To Snow",
+        "pt-BR": "Para Snow",
+        "es-ES": "Para Snow"
+    },
+    "CnMXBg": {
+        "en-US": "To Winter",
+        "pt-BR": "Para Winter",
+        "es-ES": "Para Winter"
+    },
+    "C3MXBg": {
+        "en-US": "To Festie",
+        "pt-BR": "Para Festie",
+        "es-ES": "Para Festie"
+    },
+    "DHMXBg": {
+        "en-US": "To Flora",
+        "pt-BR": "Para Flora",
+        "es-ES": "Para Flora"
+    },
+    "DXMXBg": {
+        "en-US": "[Festival Manager]\nOkay. Snow, please.",
+        "pt-BR": "[Produtora do Festival]\nCerto. Snow, por favor.",
+        "es-ES": "[Productora del Festival]\nBien. Snow, por favor."
+    },
+    "DnMXBg": {
+        "en-US": "[Snow]\nSnow, okayyy.",
+        "pt-BR": "[Snow]\nSnow, tá bom demais.",
+        "es-ES": "[Snow]\nSnow, está bien."
+    },
+    "D3MXBg": {
+        "en-US": "Snow, okayyy.",
+        "pt-BR": "Snow, tá bom demais.",
+        "es-ES": "Snow, está bien."
+    },
+    "EHMXBg": {
+        "en-US": "[Festival Manager]\nOkay. Winter, please.",
+        "pt-BR": "[Produtora do Festival]\nCerto. Winter, por favor.",
+        "es-ES": "[Productora del Festival]\nBien. Winter, por favor."
+    },
+    "EXMXBg": {
+        "en-US": "[Winter]\nWinter likes anything the Festival Manager says.",
+        "pt-BR": "[Winter]\nWinter gosta de tudo o que Produtora do Festival diz.",
+        "es-ES": "[Winter]\nA Winter le gusta todo lo que dice la Productora del Festival."
+    },
+    "EnMXBg": {
+        "en-US": "Winter likes anything the Festival Manager says.",
+        "pt-BR": "Winter gosta de tudo o que Produtora do Festival diz.",
+        "es-ES": "A Winter le gusta todo lo que dice la Productora del Festival."
+    },
+    "E3MXBg": {
+        "en-US": "[Festival Manager]\nOkay. Festie, please.",
+        "pt-BR": "[Produtora do Festival]\nCerto. Festie, por favor.",
+        "es-ES": "[Productora del Festival]\nBien. Festie, por favor."
+    },
+    "FHMXBg": {
+        "en-US": "[Festie]\nThe highlight of the festival! Festie, go!",
+        "pt-BR": "[Festie]\nO destaque do festival! Festie, lá vou eu!",
+        "es-ES": "[Festie]\n¡El punto culminante del festival! ¡Festie, allá voy!"
+    },
+    "FXMXBg": {
+        "en-US": "The highlight of the festival! Festie, go!",
+        "pt-BR": "O destaque do festival! Festie, lá vou eu!",
+        "es-ES": "¡El punto culminante del festival! ¡Festie, allá voy!"
+    },
+    "FnMXBg": {
+        "en-US": "[Festival Manager]\nOkay. Flora, please.",
+        "pt-BR": "[Produtora do Festival]\nCerto. Flora, por favor.",
+        "es-ES": "[Productora del Festival]\nBien. Flora, por favor."
+    },
+    "F3MXBg": {
+        "en-US": "[Flora]\nI love snowflowers, snowflowers are pretty!",
+        "pt-BR": "[Flora]\nAmo flores de neve, flores de neve são lindas!",
+        "es-ES": "[Flora]\n¡Amo las flores de nieve, las flores de nieve son hermosas!"
+    },
+    "GHMXBg": {
+        "en-US": "I love snowflowers, snowflowers are pretty!",
+        "pt-BR": "Amo flores de neve, flores de neve são lindas!",
+        "es-ES": "¡Amo las flores de nieve, las flores de nieve son hermosas!"
+    },
+    "GXMXBg": {
+        "en-US": "[Festival Manager]\nAnd this is a festival souvenir we've prepared. Now enjoy the Snow Festival to your heart's content! There are other events too, so take a look!",
+        "pt-BR": "[Produtora do Festival]\nE esta é uma lembrança do festival que preparamos. Agora aproveite o Festival da Neve à vontade! Há outros eventos também, dê uma olhada!",
+        "es-ES": "[Productora del Festival]\nY este es un recuerdo del festival que preparamos. ¡Ahora disfruta el Festival de la Nieve a tu antojo! ¡También hay otros eventos, échales un vistazo!"
+    },
+    "GnMXBg": {
+        "en-US": "[Festival Manager]\nI was going to give you a souvenir... but your bag is full. Empty it and come back.",
+        "pt-BR": "[Produtora do Festival]\nEu ia te dar uma lembrança... mas sua mochila está cheia. Esvazie-a e volte.",
+        "es-ES": "[Productora del Festival]\nIba a darte un recuerdo... pero tu mochila está llena. Vacíala y vuelve."
+    },
+    "G3MXBg": {
+        "en-US": "[Festival Manager]\nHmm... This isn't enough. You need at least <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CD10^000000 so the snowmen can stay strong and not melt during the festival.",
+        "pt-BR": "[Produtora do Festival]\nHmm... Isso não é suficiente. Você precisa de pelo menos <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000 para que os bonecos de neve fiquem fortes e não derretam durante o festival.",
+        "es-ES": "[Productora del Festival]\nHmm... Esto no es suficiente. Necesitas al menos <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM> ^0000CD10^000000 para que los muñecos de nieve se mantengan fuertes y no se derritan durante el festival."
+    },
+    "HHMXBg": {
+        "en-US": "[Festival Manager]\nBring ^0000CD10 Magical Snowflakes from the Snowmen^000000.",
+        "pt-BR": "[Produtora do Festival]\nTraga ^0000CD10 Flores de Neve Mágicas dos Bonecos de Neve^000000.",
+        "es-ES": "[Productora del Festival]\nTrae ^0000CD10 Copos de Nieve Mágicos de los Muñecos de Nieve^000000."
+    },
+    "HXMXBg": {
+        "en-US": "[Festival Manager]\nThere are many other events prepared, so why not take a look at each one?",
+        "pt-BR": "[Produtora do Festival]\nHá muitos outros eventos preparados, que tal dar uma olhada em cada um?",
+        "es-ES": "[Productora del Festival]\nHay muchos otros eventos preparados, ¿qué tal si echas un vistazo a cada uno?"
+    },
+    "HnMXBg": {
+        "en-US": "[Festival Manager]\nSnow doesn't fall in Al De Baran, but there's a Snow Festival that's even more exciting! After the festival ends, the snowmen are moved to Lutie, so don't worry about them melting.",
+        "pt-BR": "[Produtora do Festival]\nA neve não cai em Al De Baran, mas há um Festival da Neve ainda mais emocionante! Após o término do festival, os bonecos de neve são levados para Lutie, então não se preocupe se eles derreterem.",
+        "es-ES": "[Productora del Festival]\n¡La nieve no cae en Al De Baran, pero hay un Festival de la Nieve aún más emocionante! Después de que termine el festival, los muñecos de nieve se trasladan a Lutie, así que no te preocupes si se derriten."
+    },
+    "H3MXBg": {
+        "en-US": "[Festival Manager]\nSnow doesn't fall in Al De Baran, but there's a Snow Festival that's even more exciting!",
+        "pt-BR": "[Produtora do Festival]\nA neve não cai em Al De Baran, mas há um Festival da Neve ainda mais emocionante!",
+        "es-ES": "[Productora del Festival]\n¡La nieve no cae en Al De Baran, pero hay un Festival de la Nieve aún más emocionante!"
+    },
+    "IHMXBg": {
+        "en-US": "Snow",
+        "pt-BR": "Snow",
+        "es-ES": "Snow"
+    },
+    "IXMXBg": {
+        "en-US": "Snow, Snow~",
+        "pt-BR": "Snow, Snow~",
+        "es-ES": "Snow, Snow~"
+    },
+    "InMXBg": {
+        "en-US": "Winter",
+        "pt-BR": "Winter",
+        "es-ES": "Winter"
+    },
+    "I3MXBg": {
+        "en-US": "Do you like the cold? I really love it!",
+        "pt-BR": "Você gosta do frio? Eu amo!",
+        "es-ES": "¿Te gusta el frío? ¡A mí me encanta!"
+    },
+    "JHMXBg": {
+        "en-US": "Festie",
+        "pt-BR": "Festie",
+        "es-ES": "Festie"
+    },
+    "JXMXBg": {
+        "en-US": "Exciting winter~ Nice to meet you!",
+        "pt-BR": "Inverno emocionante~ Prazer em conhecer você!",
+        "es-ES": "¡Invierno emocionante~ Encantado de conocerte!"
+    },
+    "JnMXBg": {
+        "en-US": "Flora",
+        "pt-BR": "Flora",
+        "es-ES": "Flora"
+    },
+    "J3MXBg": {
+        "en-US": "I really love snow. Though I've never seen it.",
+        "pt-BR": "Eu realmente amo a neve. Embora nunca a tenha visto.",
+        "es-ES": "Realmente amo la nieve. Aunque nunca la haya visto."
+    },
+    "KHMXBg": {
+        "en-US": "Marin, the Illusionist",
+        "pt-BR": "Ilusionista Marine",
+        "es-ES": "Ilusionista Marine"
+    },
+    "KXMXBg": {
+        "en-US": "Bring me Magical Snowflakes and I'll share their magical power and gifts with you.",
+        "pt-BR": "Traga-me Flores de Neve Mágicas e eu compartilharei seu poder mágico e presentes com você.",
+        "es-ES": "Tráeme Copos de Nieve Mágicos y compartiré su poder mágico y regalos contigo."
+    },
+    "KnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nHello! Snow doesn't fall in Al De Baran, but real snow isn't the only thing that gives a winter feeling. There are many ways to enjoy winter!",
+        "pt-BR": "[Ilusionista Marine]\nOlá! A neve não cai em Al De Baran, mas a neve real não é a única coisa que dá a sensação de inverno. Há muitas maneiras de aproveitar o inverno!",
+        "es-ES": "[Ilusionista Marine]\n¡Hola! La nieve no cae en Al De Baran, pero la nieve real no es lo único que da la sensación de invierno. ¡Hay muchas maneras de disfrutar el invierno!"
+    },
+    "K3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nIf I do say so myself, I'm a Fantastical Snowflower Shaman from Al De Baran who has studied snow magic for 300 years! A Fantastical Snowflower Shaman who can make even fake snow look like real snow! My name is Marin.",
+        "pt-BR": "[Ilusionista Marine]\nSe me permite dizer, sou uma Xamã Fantástica das Flores de Neve de Al De Baran que estudou magia da neve por 300 anos! Uma Xamã Fantástica das Flores de Neve que pode fazer até neve falsa parecer neve real! Meu nome é Marin.",
+        "es-ES": "[Ilusionista Marine]\nSi me permites decirlo, soy una Chamán Fantástica de la Flor de Nieve de Al De Baran que ha estudiado magia de nieve durante 300 años. ¡Una Chamán Fantástica de la Flor de Nieve que puede hacer que incluso la nieve falsa parezca real! Mi nombre es Marin."
+    },
+    "LHMXBg": {
+        "en-US": "Are you really 300 years old?",
+        "pt-BR": "Você tem mesmo 300 anos?",
+        "es-ES": "¿De verdad tienes 300 años?"
+    },
+    "LXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nAh, I mean it feels like it. Anyway, I make snowmen every year at Al De Baran's winter Snow Festival. Snowmen modeled after the legendary four siblings.",
+        "pt-BR": "[Ilusionista Marine]\nAh, quero dizer que parece. De qualquer forma, eu faço bonecos de neve todos os anos no Festival da Neve de inverno de Al De Baran. Bonecos de neve inspirados nos lendários quatro irmãos.",
+        "es-ES": "[Ilusionista Marine]\nAh, quiero decir que lo parece. De todos modos, hago muñecos de nieve cada año en el Festival de la Nieve de invierno de Al De Baran. Muñecos de nieve inspirados en los legendarios cuatro hermanos."
+    },
+    "LnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nEvery year I make these snowmen from Magical Snowflakes and add magic from the snowflowers participants gather so they won't melt during the festival.",
+        "pt-BR": "[Ilusionista Marine]\nTodos os anos eu faço esses bonecos de neve com Flocos Mágicoss de Neve e adiciono magia das flores de neve que os participantes coletam para que não derretam durante o festival.",
+        "es-ES": "[Ilusionista Marine]\nCada año hago estos muñecos de nieve con Copos de Nieve Mágicos y agrego la magia de las flores de nieve que recolectan los participantes para que no se derritan durante el festival."
+    },
+    "L3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nWould you like to participate in gathering Magical Snowflakes too?",
+        "pt-BR": "[Ilusionista Marine]\nVocê gostaria de participar da coleta de Flocos Mágicos de Neve também?",
+        "es-ES": "[Ilusionista Marine]\n¿A ti también te gustaría participar en la recolección de Copos de Nieve Mágicos?"
+    },
+    "MHMXBg": {
+        "en-US": "I'd like to participate.",
+        "pt-BR": "Eu gostaria de participar.",
+        "es-ES": "Me gustaría participar."
+    },
+    "MXMXBg": {
+        "en-US": "Maybe next time...",
+        "pt-BR": "Talvez na próxima...",
+        "es-ES": "Tal vez en otra ocasión..."
+    },
+    "MnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nTo celebrate the winter Snow Festival, bring 10 Magical Snowflakes from the Snowmen we've released across the continent.",
+        "pt-BR": "[Ilusionista Marine]\nPara celebrar o Festival da Neve de inverno, traga 10 Flocos Mágicos de Neve dos Bonecos de Neve que liberamos por todo o continente.",
+        "es-ES": "[Ilusionista Marine]\nPara celebrar el Festival de la Nieve de invierno, trae 10 Copos de Nieve Mágicos de los Muñecos de Nieve que liberamos por todo el continente."
+    },
+    "M3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nI'll weave those Magical Snowflakes to add their magic to the Snowflower Bouquet here so it won't melt.",
+        "pt-BR": "[Ilusionista Marine]\nVou tecer esses Flocos Mágicos de Neve para adicionar sua magia ao Buquê de Flores de Neve aqui para que não derreta.",
+        "es-ES": "[Ilusionista Marine]\nTejeré esos Copos de Nieve Mágicos para agregar su magia al Ramo de Flor de Nieve aquí para que no se derrita."
+    },
+    "NHMXBg": {
+        "en-US": "Hey, Marin! We need carrots too.",
+        "pt-BR": "Ei, Marine! Também precisamos de cenouras.",
+        "es-ES": "¡Oye, Marine! También necesitamos zanahorias."
+    },
+    "NXMXBg": {
+        "en-US": "Right! The carrots wilt.",
+        "pt-BR": "Isso mesmo! As cenouras murcham.",
+        "es-ES": "¡Es cierto! Las zanahorias se marchitan."
+    },
+    "NnMXBg": {
+        "en-US": "The carrots freeze.",
+        "pt-BR": "As cenouras congelam.",
+        "es-ES": "Las zanahorias se congelan."
+    },
+    "N3MXBg": {
+        "en-US": "We need fresh carrots every day!",
+        "pt-BR": "Precisamos de cenouras frescas todos os dias!",
+        "es-ES": "¡Necesitamos zanahorias frescas todos los días!"
+    },
+    "OHMXBg": {
+        "en-US": "[Marin, the Illusionist]\nAh... you heard that? The snowmen say they need carrots too.",
+        "pt-BR": "[Ilusionista Marine]\nAh... ouviu isso? Os bonecos de neve dizem que também precisam de cenouras.",
+        "es-ES": "[Ilusionista Marine]\nAh... ¿lo oíste? Los muñecos de nieve dicen que también necesitan zanahorias."
+    },
+    "OXMXBg": {
+        "en-US": "[Marin, the Illusionist] \nPlease bring <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CDx10^000000 and <ITEM>[Carrot]<INFO>515</INFO></ITEM> ^0000CDx1^000000. You can get them by hunting snowman.",
+        "pt-BR": "[Ilusionista Marine]\nTraga <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000 e <ITEM>[Cenoura]<INFO>515</INFO></ITEM> ^0000CD1^000000 dos ^0000CDBonecos de Neve^000000.",
+        "es-ES": "[Ilusionista Marine]\nTrae <ITEM>[Flor de Nieve Mágica]<INFO>25425</INFO></ITEM> ^0000CD10^000000 y <ITEM>[Zanahoria]<INFO>515</INFO></ITEM> ^0000CD1^000000 de los ^0000CDMuñecos de Nieve^000000."
+    },
+    "OnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nAh, are you busy right now? That's fine. Everyone's busy in winter!",
+        "pt-BR": "[Ilusionista Marine]\nAh, você está ocupado agora? Tudo bem. Todo mundo fica ocupado no inverno!",
+        "es-ES": "[Ilusionista Marine]\nAh, ¿estás ocupado ahora? Está bien. ¡Todos están ocupados en invierno!"
+    },
+    "O3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nYou're here? Did you bring the Magical Snowflakes and carrots?",
+        "pt-BR": "[Ilusionista Marine]\nVocê veio? Trouxe os Flocos Mágicos de Neve e as cenouras?",
+        "es-ES": "[Ilusionista Marine]\n¿Has venido? ¿Trajiste los Copos de Nieve Mágicos y las zanahorias?"
+    },
+    "PHMXBg": {
+        "en-US": "[Marin, the Illusionist]\nWow... look at this sparkling light... Isn't it beautiful like real snow?",
+        "pt-BR": "[Ilusionista Marine]\nUau... olha essa luz cintilante... Não é linda como neve de verdade?",
+        "es-ES": "[Ilusionista Marine]\nGuau... mira esta luz centelleante... ¿No es hermosa como la nieve real?"
+    },
+    "PXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nThen I'll weave these to make the Snowflower Bouquet bigger and add the magic of snowflowers so it won't melt.",
+        "pt-BR": "[Ilusionista Marine]\nEntão vou tecê-las para tornar o Buquê de Flores de Neve maior e adicionar a magia das flores de neve para que não derreta.",
+        "es-ES": "[Ilusionista Marine]\nEntonces las tejeré para hacer el Ramo de Flor de Nieve más grande y agregaré la magia de las flores de nieve para que no se derrita."
+    },
+    "PnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nTa-da~~~ A snowman infused with magical power~~ Aka Snowflower Bouquet!!",
+        "pt-BR": "[Ilusionista Marine]\nTa-da~~~ Um boneco de neve infundido com poder mágico~~ Também conhecido como Buquê de Flores de Neve!!",
+        "es-ES": "[Ilusionista Marine]\n¡¡Ta-da~~~ Un muñeco de nieve infundido con poder mágico~~ También conocido como Ramo de Flor de Nieve!!"
+    },
+    "P3MXBg": {
+        "en-US": "I like this carrot.",
+        "pt-BR": "Eu gostei dessa cenoura.",
+        "es-ES": "Me gustó esta zanahoria."
+    },
+    "QHMXBg": {
+        "en-US": "This snowflower is prettier.",
+        "pt-BR": "Essa flor de neve está mais bonita.",
+        "es-ES": "Esta flor de nieve es más bonita."
+    },
+    "QXMXBg": {
+        "en-US": "I like carrots. I like snowflowers.",
+        "pt-BR": "Gosto de cenoura. Gosto de flores de neve.",
+        "es-ES": "Me gustan las zanahorias. Me gustan las flores de nieve."
+    },
+    "QnMXBg": {
+        "en-US": "I think I've gotten bigger.",
+        "pt-BR": "Acho que fiquei maior.",
+        "es-ES": "Creo que me hice más grande."
+    },
+    "Q3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nThe power of the Snowflower Bouquet has been strengthened by the Magical Snowflakes. I'd like to share that power with you—which power would you like to receive?",
+        "pt-BR": "[Ilusionista Marine]\nO poder do Buquê de Flores de Neve foi fortalecido pelos Flocos Mágicos de Neve. Eu gostaria de compartilhar esse poder com você — qual poder você gostaria de receber?",
+        "es-ES": "[Ilusionista Marine]\nEl poder del Ramo de Flor de Nieve se ha fortalecido con los Copos de Nieve Mágicos. Me gustaría compartir ese poder contigo: ¿qué poder te gustaría recibir?"
+    },
+    "RHMXBg": {
+        "en-US": "[Marin, the Illusionist]\n^0000CDSnow^000000\nRecover 5% HP, HIT +30 for 10 minutes\n^EE0000Warning!! Cannot be used with items that have the same effect.",
+        "pt-BR": "[Ilusionista Marine]\n^0000CDSnow^000000\nRecupera 5% de HP, Precisão +30 por 10 minutos\n^EE0000Aviso!! Não pode ser usado com itens que tenham o mesmo efeito.",
+        "es-ES": "[Ilusionista Marine]\n^0000CDSnow^000000\nRecupera 5% de HP, Precisión +30 por 10 minutos\n^EE0000¡Aviso! No se puede usar con objetos que tengan el mismo efecto."
+    },
+    "RXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nYou heard that, right, Snow?",
+        "pt-BR": "[Ilusionista Marine]\nVocê ouviu isso, certo, Snow?",
+        "es-ES": "[Ilusionista Marine]\nLo oíste, ¿verdad, Snow?"
+    },
+    "RnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nWinter, you heard that, right?",
+        "pt-BR": "[Ilusionista Marine]\nWinter, você ouviu isso, certo?",
+        "es-ES": "[Ilusionista Marine]\nWinter, lo oíste, ¿verdad?"
+    },
+    "R3MXBg": {
+        "en-US": "[Winter]\nWinter uses power. Hnngh!",
+        "pt-BR": "[Winter]\nWinter usa o poder. Hnngh!",
+        "es-ES": "[Winter]\nWinter usa el poder. ¡Hnngh!"
+    },
+    "SHMXBg": {
+        "en-US": "Winter uses power. Hnngh!",
+        "pt-BR": "Winter usa o poder. Hnngh!",
+        "es-ES": "Winter usa el poder. ¡Hnngh!"
+    },
+    "SXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nFestie, you heard that, right?",
+        "pt-BR": "[Ilusionista Marine]\nFestie, você ouviu isso, certo?",
+        "es-ES": "[Ilusionista Marine]\nFestie, lo oíste, ¿verdad?"
+    },
+    "SnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nFlora, you heard that, right?",
+        "pt-BR": "[Ilusionista Marine]\nFlora, você ouviu isso, certo?",
+        "es-ES": "[Ilusionista Marine]\nFlora, lo oíste, ¿verdad?"
+    },
+    "S3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nAnd this is a festival souvenir. Take it. The festival runs until the end of this month, so come make a Snowflower Bouquet every day! If you want to make another one, come anytime!",
+        "pt-BR": "[Ilusionista Marine]\nE esta é uma lembrança do festival. Leve-a. O festival vai até o final deste mês, então venha fazer um Buquê de Flores de Neve todos os dias! Se quiser fazer outro, venha a qualquer momento!",
+        "es-ES": "[Ilusionista Marine]\nY este es un recuerdo del festival. Llévatelo. El festival dura hasta finales de este mes, ¡así que ven a hacer un Ramo de Flor de Nieve todos los días! Si quieres hacer otro, ¡ven cuando quieras!"
+    },
+    "THMXBg": {
+        "en-US": "[Marin, the Illusionist]\nYour bag is so full the souvenir won't fit. Could you empty it a bit and come back?",
+        "pt-BR": "[Ilusionista Marine]\nSua mochila está tão cheia que a lembrança não cabe. Você poderia esvaziá-la um pouco e voltar?",
+        "es-ES": "[Ilusionista Marine]\nTu mochila está tan llena que el recuerdo no cabe. ¿Podrías vaciarla un poco y volver?"
+    },
+    "TXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nHmm... This isn't enough. You need at least 10 Magical Snowflakes so the snowmen can stay strong and not melt during the festival.",
+        "pt-BR": "[Ilusionista Marine]\nHmm... Isso não é suficiente. Você precisa de pelo menos 10 Flocos Mágicos de Neve para que os bonecos de neve fiquem fortes e não derretam durante o festival.",
+        "es-ES": "[Ilusionista Marine]\nHmm... Esto no es suficiente. Necesitas al menos 10 Copos de Nieve Mágicos para que los muñecos de nieve se mantengan fuertes y no se derritan durante el festival."
+    },
+    "TnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nBring <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CD10^000000 and <ITEM>[Carrot]<INFO>515</INFO></ITEM> ^0000CD1^000000. You can get them by defeating Snowmen.",
+        "pt-BR": "[Ilusionista Marine]\nTraga <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000 e <ITEM>[Cenoura]<INFO>515</INFO></ITEM> ^0000CD1^000000. Você pode obtê-los derrotando os Bonecos de Neve.",
+        "es-ES": "[Ilusionista Marine]\nTrae <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM> ^0000CD10^000000 y <ITEM>[Zanahoria]<INFO>515</INFO></ITEM> ^0000CD1^000000. Puedes obtenerlos derrotando a los Muñecos de Nieve."
+    },
+    "T3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nYou'll gather Magical Snowflakes again today, right?",
+        "pt-BR": "[Ilusionista Marine]\nVocê vai coletar Flocos Mágicos de Neve novamente hoje, certo?",
+        "es-ES": "[Ilusionista Marine]\n¿Vas a recolectar Copos de Nieve Mágicos nuevamente hoy, verdad?"
+    },
+    "UHMXBg": {
+        "en-US": "I'll gather them!",
+        "pt-BR": "Vou coletar!",
+        "es-ES": "¡Voy a recolectar!"
+    },
+    "UXMXBg": {
+        "en-US": "I want to rest today.",
+        "pt-BR": "Quero descansar hoje.",
+        "es-ES": "Quiero descansar hoy."
+    },
+    "UnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nTo celebrate the winter Snow Festival, defeat the Snowmen we've released across the continent.",
+        "pt-BR": "[Ilusionista Marine]\nPara celebrar o Festival da Neve de inverno, derrote os Bonecos de Neve que liberamos por todo o continente.",
+        "es-ES": "[Ilusionista Marine]\nPara celebrar el Festival de la Nieve de invierno, derrota a los Muñecos de Nieve que liberamos por todo el continente."
+    },
+    "U3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nJust bring <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CD10^000000 from the ^0000CDSnowmen^000000. Oh, and don't forget <ITEM>[Carrot]<INFO>515</INFO></ITEM> ^0000CD1^000000!",
+        "pt-BR": "[Ilusionista Marine]\nBasta trazer <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000 dos ^0000CDBonecos de Neve^000000. Ah, e não se esqueça da <ITEM>[Cenoura]<INFO>515</INFO></ITEM> ^0000CD1^000000!",
+        "es-ES": "[Ilusionista Marine]\nSolo trae <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM> ^0000CD10^000000 de los ^0000CDMuñecos de Nieve^000000. ¡Ah, y no olvides la <ITEM>[Zanahoria]<INFO>515</INFO></ITEM> ^0000CD1^000000!"
+    },
+    "VHMXBg": {
+        "en-US": "[Marin, the Illusionist]\nThe chill of the snowmen hasn't faded yet. But if you have <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>, you can compress the chill.",
+        "pt-BR": "[Ilusionista Marine]\nO frio dos bonecos de neve ainda não passou. Mas se você tiver <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>, pode comprimir o frio.",
+        "es-ES": "[Ilusionista Marine]\nEl frío de los muñecos de nieve aún no ha desaparecido. Pero si tienes <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>, puedes comprimir el frío."
+    },
+    "VXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nWould you like to compress the chill with <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM> and gather snowflowers again?",
+        "pt-BR": "[Ilusionista Marine]\nVocê gostaria de comprimir o frio com <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM> e coletar flores de neve novamente?",
+        "es-ES": "[Ilusionista Marine]\n¿Te gustaría comprimir el frío con <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM> y recolectar flores de nieve nuevamente?"
+    },
+    "VnMXBg": {
+        "en-US": "^EE0000Use 1 <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM> to remove the daily quest cooldown.^000000\n^EE0000The exchanged item above is not eligible for withdrawal, and re-exchange with <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM> is also impossible. Would you like to continue?^000000",
+        "pt-BR": "^EE0000Use 1 <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM> para remover o tempo de espera da missão diária.^000000\n^EE0000O item trocado acima não é elegível para arrependimento, e a troca de volta com <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM> também é impossível. Gostaria de continuar?^000000",
+        "es-ES": "^EE0000Usa 1 <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM> para eliminar el tiempo de espera de la misión diaria.^000000\n^EE0000El objeto intercambiado anterior no es elegible para desistimiento, y el intercambio de vuelta con <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM> también es imposible. ¿Deseas continuar?^000000"
+    },
+    "V3MXBg": {
+        "en-US": "I'll give you a Nyangvine.",
+        "pt-BR": "Vou te dar MiauMiau.",
+        "es-ES": "Te daré un Miaufruto."
+    },
+    "WHMXBg": {
+        "en-US": "^AAAAAAI'll give you a Nyangvine. - Insufficient quantity^000000",
+        "pt-BR": "^AAAAAAVou te dar MiauMiau. - Quantidade insuficiente^000000",
+        "es-ES": "^AAAAAATe daré un Miaufruto. - Cantidad insuficiente^000000"
+    },
+    "WXMXBg": {
+        "en-US": "I'll come after dawn.",
+        "pt-BR": "Voltarei depois do amanhecer.",
+        "es-ES": "Volveré después del amanecer."
+    },
+    "WnMXBg": {
+        "en-US": "[Marin, the Illusionist]\nYes, the chill is still there! Come back after dawn!",
+        "pt-BR": "[Ilusionista Marine]\nSim, o frio ainda está lá! Volte depois do amanhecer!",
+        "es-ES": "[Ilusionista Marine]\n¡Sí, el frío todavía está ahí! ¡Vuelve después del amanecer!"
+    },
+    "W3MXBg": {
+        "en-US": "[Marin, the Illusionist]\nYou will? Then compress the chill and...",
+        "pt-BR": "[Ilusionista Marine]\nVocê vai? Então comprima o frio e...",
+        "es-ES": "[Ilusionista Marine]\n¿Lo harás? Entonces comprime el frío y..."
+    },
+    "XHMXBg": {
+        "en-US": "[Marin, the Illusionist]\nJust bring <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM> ^0000CD10^000000 from the ^0000CDSnowmen^000000. Oh, and don't forget <ITEM>[Carrot]<INFO>515</INFO></ITEM> ^0000CD1^000000!",
+        "pt-BR": "[Ilusionista Marine]\nBasta trazer <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM> ^0000CD10^000000 dos ^0000CDBonecos de Neve^000000. Ah, e não se esqueça da <ITEM>[Cenoura]<INFO>515</INFO></ITEM> ^0000CD1^000000!",
+        "es-ES": "[Ilusionista Marine]\nSolo trae <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM> ^0000CD10^000000 de los ^0000CDMuñecos de Nieve^000000. ¡Ah, y no olvides la <ITEM>[Zanahoria]<INFO>515</INFO></ITEM> ^0000CD1^000000!"
+    },
+    "XXMXBg": {
+        "en-US": "[Marin, the Illusionist]\nI don't see the <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>? Could you check again?",
+        "pt-BR": "[Ilusionista Marine]\nNão estou vendo <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>? Poderia verificar novamente?",
+        "es-ES": "[Ilusionista Marine]\nNo veo <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>, ¿podrías revisar tu mochila nuevamente?"
+    },
+    "XnMXBg": {
+        "en-US": "[Marin, the Illusionist]\n300 years of snow magic research, Marin, the Illusionist! I'm so fantastical!",
+        "pt-BR": "[Ilusionista Marine]\n300 anos de pesquisa em magia da neve, o Ilusionista Marine! Sou tão fantástico!",
+        "es-ES": "[Ilusionista Marine]\n300 años de investigación en magia de nieve, ¡el Ilusionista Marine! ¡Soy tan fantástica!"
+    },
+    "X3MXBg": {
+        "en-US": "Coti",
+        "pt-BR": "Coti",
+        "es-ES": "Coti"
+    },
+    "YHMXBg": {
+        "en-US": "Beautiful snow for the children of snowless lands~",
+        "pt-BR": "Neve bonita para as crianças de terras sem neve~",
+        "es-ES": "Nieve hermosa para los niños de tierras sin nieve~"
+    },
+    "YXMXBg": {
+        "en-US": "Warm cotton clothes for the children of cold lands~",
+        "pt-BR": "Roupas de Algodão Quentinhos para as crianças de terras frias~",
+        "es-ES": "Ropa de algodón cálida para los niños de tierras frías~"
+    },
+    "YnMXBg": {
+        "en-US": "[Coti]\nHello! We are!",
+        "pt-BR": "[Coti]\nOlá! Nós somos!",
+        "es-ES": "[Coti]\n¡Hola! ¡Nosotros somos!"
+    },
+    "Y3MXBg": {
+        "en-US": "[Ulsi]\nSnowflower Children!",
+        "pt-BR": "[Ulsi]\nCrianças das Flores de Neve!",
+        "es-ES": "[Ulsi]\n¡Niños de la Flor de Nieve!"
+    },
+    "ZHMXBg": {
+        "en-US": "[Coti]\nI'm Al De Baran Snowflower Child Coti!",
+        "pt-BR": "[Coti]\nEu sou a Criança das Flores de Neve de Al De Baran, Coti!",
+        "es-ES": "[Coti]\n¡Soy la Niña de la Flor de Nieve de Al De Baran, Coti!"
+    },
+    "ZXMXBg": {
+        "en-US": "[Ulsi]\nI'm Al De Baran Snowflower Child Ulsi!",
+        "pt-BR": "[Ulsi]\nEu sou a Criança das Flores de Neve de Al De Baran, Ulsi!",
+        "es-ES": "[Ulsi]\n¡Soy el Niño de la Flor de Nieve de Al De Baran, Ulsi!"
+    },
+    "ZnMXBg": {
+        "en-US": "[Coti]\nWe are gathering ^0000CDwarm cotton^000000! Please donate warm cotton!",
+        "pt-BR": "[Coti]\nEstamos coletando ^0000CDAlgodão Quentinho^000000! Por favor, doe Algodão Quentinho!",
+        "es-ES": "[Coti]\n¡Estamos recolectando ^0000CDAlgodón Calientito^000000! ¡Por favor, dona Algodón Calientito!"
+    },
+    "Z3MXBg": {
+        "en-US": "[Ulsi]\nThe cotton we gather is sent to snowless regions to decorate snow, or to cold regions to make warm cotton clothes!",
+        "pt-BR": "[Ulsi]\nO algodão que coletamos é enviado para regiões sem neve para decorar a neve, ou para regiões frias para fazer roupas de Algodão Quentinhos!",
+        "es-ES": "[Ulsi]\n¡El algodón que recolectamos se envía a regiones sin nieve para decorar la nieve, o a regiones frías para hacer ropa de algodón cálida!"
+    },
+    "aHMXBg": {
+        "en-US": "[Coti]\nPlease gather everyone's warmth! Participants receive event souvenirs too!",
+        "pt-BR": "[Coti]\nPor favor, reúna o calor de todos! Os participantes também recebem lembranças do evento!",
+        "es-ES": "[Coti]\n¡Por favor, reúnan el calor de todos! ¡Los participantes también reciben recuerdos del evento!"
+    },
+    "aXMXBg": {
+        "en-US": "What cute kids.",
+        "pt-BR": "Que crianças fofas.",
+        "es-ES": "Qué niños tan lindos."
+    },
+    "anMXBg": {
+        "en-US": "[Coti]\nHello! Adventurer! Would you like to donate warm cotton? We give out event souvenirs too.",
+        "pt-BR": "[Coti]\nOlá! Aventureiro! Gostaria de doar Algodão Quentinho? Também distribuímos lembranças do evento.",
+        "es-ES": "[Coti]\n¡Hola! ¡Trotamundos! ¿Te gustaría donar Algodón Calientito? También repartimos recuerdos del evento."
+    },
+    "a3MXBg": {
+        "en-US": "Maybe?",
+        "pt-BR": "Talvez?",
+        "es-ES": "¿Tal vez?"
+    },
+    "bHMXBg": {
+        "en-US": "Just looking around.",
+        "pt-BR": "Só estou dando uma olhada.",
+        "es-ES": "Solo estoy mirando."
+    },
+    "bXMXBg": {
+        "en-US": "[Coti]\nThank you~ Just bring <ITEM>[Warm Cotton]<INFO>25426</INFO></ITEM> ^0000CD10^000000! Then I'll give you a souvenir!",
+        "pt-BR": "[Coti]\nObrigado~ Basta trazer <ITEM>[Algodão Quentinho]<INFO>25426</INFO></ITEM> ^0000CD10^000000! Então eu te darei uma lembrança!",
+        "es-ES": "[Coti]\n¡Gracias~ Solo trae <ITEM>[Algodón Calientito]<INFO>25426</INFO></ITEM> ^0000CD10^000000. ¡Entonces te daré un recuerdo!"
+    },
+    "bnMXBg": {
+        "en-US": "[Ulsi]\nHey- you have to tell them how to get warm cotton!",
+        "pt-BR": "[Ulsi]\nEi- você tem que dizer a eles como conseguir Algodão Quentinho!",
+        "es-ES": "[Ulsi]\n¡Oye- tienes que decirles cómo conseguir Algodón Calientito!"
+    },
+    "b3MXBg": {
+        "en-US": "[Coti]\nOh, right! I forgot again.",
+        "pt-BR": "[Coti]\nAh, é mesmo! Esqueci de novo.",
+        "es-ES": "[Coti]\n¡Ah, es cierto! Lo olvidé de nuevo."
+    },
+    "cHMXBg": {
+        "en-US": "[Ulsi]\nWarm cotton can be obtained by defeating white monsters or furry monsters.",
+        "pt-BR": "[Ulsi]\nAlgodão Quentinho pode ser obtido derrotando monstros brancos ou monstros peludos.",
+        "es-ES": "[Ulsi]\nEl Algodón Calientito se puede obtener derrotando monstruos blancos o monstruos peludos."
+    },
+    "cXMXBg": {
+        "en-US": "[Coti]\n^0000CDSasquatch, Marin, Lunatic, Ragler, Skeleton^000000!",
+        "pt-BR": "[Coti]\n^0000CDSasquatch, Marin, Lunático, Ragler, Esqueleto^000000!",
+        "es-ES": "[Coti]\n¡^0000CDSasquatch, Marin, Lunático, Ragler, Esqueleto^000000!"
+    },
+    "cnMXBg": {
+        "en-US": "[Ulsi]\nYou can get warm cotton from these 5 monster types!",
+        "pt-BR": "[Ulsi]\nVocê pode obter Algodão Quentinho desses 5 tipos de monstros!",
+        "es-ES": "[Ulsi]\n¡Puedes obtener Algodón Calientito de estos 5 tipos de monstruos!"
+    },
+    "c3MXBg": {
+        "en-US": "[Coti]\nAny of them is fine. They all give warm cotton!",
+        "pt-BR": "[Coti]\nQualquer um deles serve. Todos dão Algodão Quentinho!",
+        "es-ES": "[Coti]\nCualquiera de ellos sirve. ¡Todos dan Algodón Calientito!"
+    },
+    "dHMXBg": {
+        "en-US": "[Ulsi]\nJust bring ^0000CD10^000000.",
+        "pt-BR": "[Ulsi]\nBasta trazer ^0000CD10^000000.",
+        "es-ES": "[Ulsi]\nSolo trae ^0000CD10^000000."
+    },
+    "dXMXBg": {
+        "en-US": "[Coti]\nUnderstood! Don't forget us, and bring warm cotton when you get some. We'll give you event souvenirs too.",
+        "pt-BR": "[Coti]\nEntendido! Não se esqueça de nós, e traga Algodão Quentinho quando conseguir. Também daremos lembranças do evento.",
+        "es-ES": "[Coti]\n¡Entendido! No nos olvides y trae Algodón Calientito cuando lo tengas. También te daremos recuerdos del evento."
+    },
+    "dnMXBg": {
+        "en-US": "[Ulsi]\nPlease share warm cotton with the children.",
+        "pt-BR": "[Ulsi]\nPor favor, compartilhe Algodão Quentinho com as crianças.",
+        "es-ES": "[Ulsi]\nPor favor, comparte Algodón Calientito con los niños."
+    },
+    "d3MXBg": {
+        "en-US": "[Coti]\nWe are gathering warm cotton! Please donate warm cotton!",
+        "pt-BR": "[Coti]\nEstamos coletando Algodão Quentinho! Por favor, doe Algodão Quentinho!",
+        "es-ES": "[Coti]\n¡Estamos recolectando Algodón Calientito! ¡Por favor, dona Algodón Calientito!"
+    },
+    "eHMXBg": {
+        "en-US": "[Coti]\nHuh? Adventurer? Did you gather warm cotton?",
+        "pt-BR": "[Coti]\nHã? Aventureiro? Você coletou Algodão Quentinho?",
+        "es-ES": "[Coti]\n¿Eh? ¿Trotamundos? ¿Recolectaste Algodón Calientito?"
+    },
+    "eXMXBg": {
+        "en-US": "[Ulsi]\nLet's check!",
+        "pt-BR": "[Ulsi]\nVamos verificar!",
+        "es-ES": "[Ulsi]\n¡Vamos a verificar!"
+    },
+    "enMXBg": {
+        "en-US": "[Ulsi]\nLook! You gathered 10.",
+        "pt-BR": "[Ulsi]\nOlha! Você coletou 10.",
+        "es-ES": "[Ulsi]\n¡Mira! Has recolectado 10."
+    },
+    "e3MXBg": {
+        "en-US": "[Coti]\nYou'll donate, right? Then we'll give you souvenirs we prepared.",
+        "pt-BR": "[Coti]\nVocê vai doar, certo? Então nós te daremos as lembranças que preparamos.",
+        "es-ES": "[Coti]\nVas a donar, ¿verdad? Entonces te daremos los recuerdos que preparamos."
+    },
+    "fHMXBg": {
+        "en-US": "[Coti]\nThanks to you, children in snowless places can decorate snow.",
+        "pt-BR": "[Coti]\nGraças a você, as crianças em lugares sem neve podem decorar a neve.",
+        "es-ES": "[Coti]\nGracias a ti, los niños en lugares sin nieve pueden decorar la nieve."
+    },
+    "fXMXBg": {
+        "en-US": "[Ulsi]\nAnd children in cold regions can wear warm cotton clothes.",
+        "pt-BR": "[Ulsi]\nE as crianças em regiões frias podem vestir roupas de Algodão Quentinhos.",
+        "es-ES": "[Ulsi]\nY los niños en regiones frías pueden usar ropa de algodón cálida."
+    },
+    "fnMXBg": {
+        "en-US": "[Coti]\nHere's your souvenir! We accept donations every day until the end of this month, so please come again tomorrow! Of course, if you want to donate more cotton, come anytime!",
+        "pt-BR": "[Coti]\nAqui está sua lembrança! Aceitamos doações todos os dias até o final deste mês, então por favor, volte amanhã também! Claro, se quiser doar mais algodão, venha a qualquer momento!",
+        "es-ES": "[Coti]\n¡Aquí está tu recuerdo! ¡Aceptamos donaciones todos los días hasta finales de este mes, así que por favor vuelve mañana también! ¡Claro, si quieres donar más algodón, ven cuando quieras!"
+    },
+    "f3MXBg": {
+        "en-US": "[Coti]\nYour bag is too full. The souvenir won't fit.",
+        "pt-BR": "[Coti]\nSua mochila está muito cheia. A lembrança não cabe.",
+        "es-ES": "[Coti]\nTu mochila está demasiado llena. El recuerdo no cabe."
+    },
+    "gHMXBg": {
+        "en-US": "[Ulsi]\nEmpty your bag and come back!",
+        "pt-BR": "[Ulsi]\nEsvazie sua mochila e volte!",
+        "es-ES": "[Ulsi]\n¡Vacía tu mochila y vuelve!"
+    },
+    "gXMXBg": {
+        "en-US": "[Ulsi]\n<ITEM>[Warm Cotton]<INFO>25426</INFO></ITEM> is a bit short. Donations are ^0000CD10^000000 minimum.",
+        "pt-BR": "[Ulsi]\n<ITEM>[Algodão Quentinho]<INFO>25426</INFO></ITEM> está um pouco em falta. As doações são de no mínimo ^0000CD10^000000.",
+        "es-ES": "[Ulsi]\n<ITEM>[Algodón Calientito]<INFO>25426</INFO></ITEM> está un poco escaso. Las donaciones son de mínimo ^0000CD10^000000."
+    },
+    "gnMXBg": {
+        "en-US": "[Ulsi]\nAdventurer? Did you come to donate <ITEM>[Warm Cotton]<INFO>25426</INFO></ITEM> again today?",
+        "pt-BR": "[Ulsi]\nAventureiro? Você veio doar <ITEM>[Algodão Quentinho]<INFO>25426</INFO></ITEM> novamente hoje?",
+        "es-ES": "[Ulsi]\n¿Aventurero? ¿Viniste a donar <ITEM>[Algodón Calientito]<INFO>25426</INFO></ITEM> nuevamente hoy?"
+    },
+    "g3MXBg": {
+        "en-US": "Yes. That's right.",
+        "pt-BR": "Sim. Isso mesmo.",
+        "es-ES": "Sí. Así es."
+    },
+    "hHMXBg": {
+        "en-US": "Not today.",
+        "pt-BR": "Hoje não.",
+        "es-ES": "Hoy no."
+    },
+    "hXMXBg": {
+        "en-US": "[Coti]\nYou came to enjoy the festival today!",
+        "pt-BR": "[Coti]\nVocê veio aproveitar o festival hoje!",
+        "es-ES": "[Coti]\n¡Viniste a disfrutar del festival hoy!"
+    },
+    "hnMXBg": {
+        "en-US": "[Ulsi]\nEnjoy the festival!",
+        "pt-BR": "[Ulsi]\nAproveite o festival!",
+        "es-ES": "[Ulsi]\n¡Disfruta el festival!"
+    },
+    "h3MXBg": {
+        "en-US": "[Coti]\nHello, Adventurer?",
+        "pt-BR": "[Coti]\nOlá, Aventureiro?",
+        "es-ES": "[Coti]\n¿Hola, Aventurero?"
+    },
+    "iHMXBg": {
+        "en-US": "[Ulsi]\nDid you come to donate cotton?",
+        "pt-BR": "[Ulsi]\nVocê veio doar algodão?",
+        "es-ES": "[Ulsi]\n¿Viniste a donar algodón?"
+    },
+    "iXMXBg": {
+        "en-US": "[Coti]\nBut you're too early. The warm cotton adventurers gave us is being sorted and packed right now. We're also short on space to store it.",
+        "pt-BR": "[Coti]\nMas você chegou cedo demais. O Algodão Quentinho que os aventureiros nos deram está sendo classificado e embalado agora. Também estamos com pouco espaço para armazená-lo.",
+        "es-ES": "[Coti]\nPero llegaste demasiado temprano. El Algodón Calientito que los aventureros nos dieron está siendo clasificado y empaquetado ahora. También tenemos poco espacio para almacenarlo."
+    },
+    "inMXBg": {
+        "en-US": "[Ulsi]\nBut if you want to donate, you can give <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM> and we can pack it quickly and send it. Shall we?",
+        "pt-BR": "[Ulsi]\nMas se você quiser doar, pode nos dar <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM> e nós o embalamos rapidamente e enviamos. Vamos?",
+        "es-ES": "[Ulsi]\nPero si quieres donar, puedes darnos <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM> y lo empaquetamos rápidamente y lo enviamos. ¿Vamos?"
+    },
+    "i3MXBg": {
+        "en-US": "I'll give you a Nyangvine.",
+        "pt-BR": "Vou te dar MiauMiau.",
+        "es-ES": "Te daré un Miaufruto."
+    },
+    "jHMXBg": {
+        "en-US": "^AAAAAAI'll give you a Nyangvine - Insufficient quantity^000000",
+        "pt-BR": "^AAAAAAVou te dar MiauMiau - Quantidade insuficiente^000000",
+        "es-ES": "^AAAAAATe daré un Miaufruto - Cantidad insuficiente^000000"
+    },
+    "jXMXBg": {
+        "en-US": "I'll just come back later.",
+        "pt-BR": "Vou voltar mais tarde.",
+        "es-ES": "Volveré más tarde."
+    },
+    "jnMXBg": {
+        "en-US": "[Coti]\nYou will?",
+        "pt-BR": "[Coti]\nVocê vai?",
+        "es-ES": "[Coti]\n¿Lo harás?"
+    },
+    "j3MXBg": {
+        "en-US": "[Ulsi]\nThen come back after dawn!",
+        "pt-BR": "[Ulsi]\nEntão volte depois do amanhecer!",
+        "es-ES": "[Ulsi]\n¡Entonces vuelve después del amanecer!"
+    },
+    "kHMXBg": {
+        "en-US": "[Ulsi]\nThen~ Please bring <ITEM>[Warm Cotton]<INFO>25426</INFO></ITEM> ^0000CD10^000000.",
+        "pt-BR": "[Ulsi]\nEntão~ Por favor, traga <ITEM>[Algodão Quentinho]<INFO>25426</INFO></ITEM> ^0000CD10^000000.",
+        "es-ES": "[Ulsi]\nEntonces~ Por favor, trae <ITEM>[Algodón Calientito]<INFO>25426</INFO></ITEM> ^0000CD10^000000."
+    },
+    "kXMXBg": {
+        "en-US": "[Coti]\nBut you don't have <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>!",
+        "pt-BR": "[Coti]\nMas você não tem <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>!",
+        "es-ES": "[Coti]\n¡Pero no tienes <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>!"
+    },
+    "knMXBg": {
+        "en-US": "[Ulsi]\nIs there a hole in your bag?",
+        "pt-BR": "[Ulsi]\nTem um buraco na sua mochila?",
+        "es-ES": "[Ulsi]\n¿Hay un agujero en tu mochila?"
+    },
+    "k3MXBg": {
+        "en-US": "[Coti]\nBeautiful snow for the children of snowless lands~",
+        "pt-BR": "[Coti]\nNeve bonita para as crianças de terras sem neve~",
+        "es-ES": "[Coti]\nNieve hermosa para los niños de tierras sin nieve~"
+    },
+    "lHMXBg": {
+        "en-US": "Ulsi",
+        "pt-BR": "Ulsi",
+        "es-ES": "Ulsi"
+    },
+    "lXMXBg": {
+        "en-US": "[Ulsi]\nWarm cotton clothes for the children of cold lands~",
+        "pt-BR": "[Ulsi]\nRoupas de Algodão Quentinhos para as crianças de terras frias~",
+        "es-ES": "[Ulsi]\nRopa de algodón cálida para los niños de tierras frías~"
+    },
+    "lnMXBg": {
+        "en-US": "Twinkle",
+        "pt-BR": "Twinkle",
+        "es-ES": "Twinkle"
+    },
+    "l3MXBg": {
+        "en-US": "We're looking for someone more agile and patient than anyone!",
+        "pt-BR": "Estamos procurando alguém mais ágil e paciente do que qualquer um!",
+        "es-ES": "¡Estamos buscando a alguien más ágil y paciente que cualquier otro!"
+    },
+    "mHMXBg": {
+        "en-US": "[Twinkle]\nHello! We are!",
+        "pt-BR": "[Twinkle]\nOlá! Nós somos!",
+        "es-ES": "[Twinkle]\n¡Hola! ¡Nosotros somos!"
+    },
+    "mXMXBg": {
+        "en-US": "[Bling]\nSnowflower Children!",
+        "pt-BR": "[Bling]\nCrianças das Flores de Neve!",
+        "es-ES": "[Bling]\n¡Niños de la Flor de Nieve!"
+    },
+    "mnMXBg": {
+        "en-US": "[Twinkle]\nI'm Al De Baran Snowflower Child Twinkle!",
+        "pt-BR": "[Twinkle]\nEu sou a Criança das Flores de Neve de Al De Baran, Twinkle!",
+        "es-ES": "[Twinkle]\n¡Soy la Niña de la Flor de Nieve de Al De Baran, Twinkle!"
+    },
+    "m3MXBg": {
+        "en-US": "[Bling]\nI'm Al De Baran Snowflower Child Bling!",
+        "pt-BR": "[Bling]\nEu sou a Criança das Flores de Neve de Al De Baran, Bling!",
+        "es-ES": "[Bling]\n¡Soy el Niño de la Flor de Nieve de Al De Baran, Bling!"
+    },
+    "nHMXBg": {
+        "en-US": "[Twinkle]\nIf you gather ^0000CDSnow Festival Cards^000000 commemorating the festival, we'll give you a special gift we prepared—AACK!!",
+        "pt-BR": "[Twinkle]\nSe você coletar ^0000CDCartões do Festival da Neve^000000 comemorativos do festival, nós te daremos um presente especial que preparamos—AAAI!!",
+        "es-ES": "[Twinkle]\nSi recolectas ^0000CDTarjetas del Festival de la Nieve^000000 conmemorativas del festival, te daremos un regalo especial que preparamos—¡¡AAAH!!"
+    },
+    "nXMXBg": {
+        "en-US": "Don't scream so loud...",
+        "pt-BR": "Não grite tão alto...",
+        "es-ES": "No grites tan fuerte..."
+    },
+    "nnMXBg": {
+        "en-US": "Snow Festival Cards?",
+        "pt-BR": "Cartões do Festival da Neve?",
+        "es-ES": "¿Tarjetas del Festival de la Nieve?"
+    },
+    "n3MXBg": {
+        "en-US": "[Bling]\nCurious about word cards? Twinkle, explain.",
+        "pt-BR": "[Bling]\nCurioso sobre os cartões de palavras? Twinkle, explique.",
+        "es-ES": "[Bling]\n¿Curioso sobre las tarjetas de palabras? Twinkle, explica."
+    },
+    "oHMXBg": {
+        "en-US": "[Twinkle]\nAgain? Okay. The people of Al De Baran, who once faced a crisis due to the magical Siroma, entered a second era thanks to the heroes' efforts.",
+        "pt-BR": "[Twinkle]\nDe novo? Tá bom. O povo de Al De Baran, que já enfrentou uma crise devido aos Siromas mágicos, entrou em uma segunda era graças aos esforços dos heróis.",
+        "es-ES": "[Twinkle]\n¿Otra vez? Está bien. La gente de Al De Baran, que una vez enfrentó una crisis debido a los Siromas mágicos, entró en una segunda era gracias a los esfuerzos de los héroes."
+    },
+    "oXMXBg": {
+        "en-US": "[Twinkle]\nTo express gratitude for the Siroma's disappearance and commemorate the new beginning, every Snow Festival we scatter magical gift boxes specially brought from Lutie across the continent as gifts.",
+        "pt-BR": "[Twinkle]\nPara expressar gratidão pelo desaparecimento dos Siromas e comemorar o novo começo, a cada Festival da Neve espalhamos caixas de presente mágicas especialmente trazidas de Lutie por todo o continente como presentes.",
+        "es-ES": "[Twinkle]\nPara expresar gratitud por la desaparición de los Siromas y conmemorar el nuevo comienzo, cada Festival de la Nieve esparcimos cajas de regalo mágicas especialmente traídas de Lutie por todo el continente como regalos."
+    },
+    "onMXBg": {
+        "en-US": "[Bling]\nHoping our gratitude reaches the four siblings who saved Al De Baran.",
+        "pt-BR": "[Bling]\nEsperando que nossa gratidão alcance os quatro irmãos que salvaram Al De Baran.",
+        "es-ES": "[Bling]\nEsperando que nuestra gratitud llegue a los cuatro hermanos que salvaron Al De Baran."
+    },
+    "o3MXBg": {
+        "en-US": "[Twinkle]\nIf you find your gift box while adventuring, open it. It'll be full of presents.",
+        "pt-BR": "[Twinkle]\nSe você encontrar sua caixa de presente enquanto aventura, abra-a. Estará cheia de presentes.",
+        "es-ES": "[Twinkle]\nSi encuentras tu caja de regalo mientras aventuras, ábrela. Estará llena de regalos."
+    },
+    "pHMXBg": {
+        "en-US": "[Bling]\nAnd one more thing! Sometimes the box contains a <ITEM>[Snow Festival Card Pack]<INFO>23554</INFO></ITEM>, and opening that envelope gives you various word cards.",
+        "pt-BR": "[Bling]\nE mais uma coisa! Às vezes a caixa contém um <ITEM>[Envelope de Cartões]<INFO>23554</INFO></ITEM>, e abrir esse envelope lhe dará vários cartões de palavras.",
+        "es-ES": "[Bling]\n¡Y una cosa más! A veces la caja contiene un <ITEM>[Sobre de Tarjetas]<INFO>23554</INFO></ITEM>, y al abrir ese sobre obtendrás varias tarjetas de palabras."
+    },
+    "pXMXBg": {
+        "en-US": "[Twinkle]\nIf you gather cards matching the lucky word we give you, we'll give you a special gift.",
+        "pt-BR": "[Twinkle]\nSe você coletar cartões que correspondam à palavra da sorte que lhe dermos, nós te daremos um presente especial.",
+        "es-ES": "[Twinkle]\nSi recolectas tarjetas que coincidan con la palabra de la suerte que te demos, te daremos un regalo especial."
+    },
+    "pnMXBg": {
+        "en-US": "[Twinkle]\nWould you like to participate?",
+        "pt-BR": "[Twinkle]\nGostaria de participar?",
+        "es-ES": "[Twinkle]\n¿Te gustaría participar?"
+    },
+    "p3MXBg": {
+        "en-US": "Sounds fun.",
+        "pt-BR": "Parece divertido.",
+        "es-ES": "Suena divertido."
+    },
+    "qHMXBg": {
+        "en-US": "I'll look around first.",
+        "pt-BR": "Vou dar uma olhada primeiro.",
+        "es-ES": "Voy a echar un vistazo primero."
+    },
+    "qXMXBg": {
+        "en-US": "[Twinkle]\nThen I'll tell you your lucky word! Let's see~ What word will it be~~~",
+        "pt-BR": "[Twinkle]\nEntão eu vou te dizer sua palavra da sorte! Vejamos~ Que palavra será~~~",
+        "es-ES": "[Twinkle]\n¡Entonces te diré tu palabra de la suerte! Veamos~ Qué palabra será~~~"
+    },
+    "qnMXBg": {
+        "en-US": "[Twinkle]\n^0000CDDECEMBER^000000!! It's the season when the Snow Festival is held.",
+        "pt-BR": "[Twinkle]\n^0000CDDECEMBER^000000!! É a estação em que o Festival da Neve é realizado.",
+        "es-ES": "[Twinkle]\n¡¡^0000CDDECEMBER^000000!! Es la estación en la que se celebra el Festival de la Nieve."
+    },
+    "q3MXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDD. E. C. E. M. B. E. R, 8 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDD. E. C. E. M. B. E. R, 8 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDD. E. C. E. M. B. E. R, 8 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "rHMXBg": {
+        "en-US": "[Twinkle]\n^0000CDSNOW^000000!! Everyone in Al De Baran loves snow.",
+        "pt-BR": "[Twinkle]\n^0000CDSNOW^000000!! Todos em Al De Baran amam a neve.",
+        "es-ES": "[Twinkle]\n¡¡^0000CDSNOW^000000!! Todos en Al De Baran aman la nieve."
+    },
+    "rXMXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDS. N. O. W, 4 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDS. N. O. W, 4 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDS. N. O. W, 4 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "rnMXBg": {
+        "en-US": "[Twinkle]\n^0000CDFESTIVAL^000000!! I love festivals! So exciting!",
+        "pt-BR": "[Twinkle]\n^0000CDFESTIVAL^000000!! Eu amo festivais! Que emoção!",
+        "es-ES": "[Twinkle]\n¡¡^0000CDFESTIVAL^000000!! ¡Amo los festivales! ¡Qué emoción!"
+    },
+    "r3MXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDF. E. S. T. I. V. A. L, 8 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDF. E. S. T. I. V. A. L, 8 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDF. E. S. T. I. V. A. L, 8 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "sHMXBg": {
+        "en-US": "[Twinkle]\n^0000CDWHITE^000000!! Dazzling pure white! The color of snow!",
+        "pt-BR": "[Twinkle]\n^0000CDWHITE^000000!! Branco puro deslumbrante! A cor da neve!",
+        "es-ES": "[Twinkle]\n¡¡^0000CDWHITE^000000!! ¡Blanco puro deslumbrante! ¡El color de la nieve!"
+    },
+    "sXMXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDW. H. I. T. E, 5 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDW. H. I. T. E, 5 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDW. H. I. T. E, 5 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "snMXBg": {
+        "en-US": "[Twinkle]\nYes, go ahead. Don't forget to open your gift box!",
+        "pt-BR": "[Twinkle]\nSim, vá em frente. Não se esqueça de abrir sua caixa de presente!",
+        "es-ES": "[Twinkle]\nSí, adelante. ¡No olvides abrir tu caja de regalo!"
+    },
+    "s3MXBg": {
+        "en-US": "[Bling]\nWhen you see the cards, come find us! Got it?",
+        "pt-BR": "[Bling]\nQuando vir os cartões, venha nos encontrar! Entendeu?",
+        "es-ES": "[Bling]\n¡Cuando veas las tarjetas, ven a buscarnos! ¿Entendido?"
+    },
+    "tHMXBg": {
+        "en-US": "[Twinkle]\nIf you gather Snow Festival Cards commemorating the festival, we'll give you a special gift—AACK!!",
+        "pt-BR": "[Twinkle]\nSe você coletar os Cartões do Festival da Neve comemorativos do festival, nós te daremos um presente especial—AAAI!!",
+        "es-ES": "[Twinkle]\nSi recolectas las Tarjetas del Festival de la Nieve conmemorativas del festival, te daremos un regalo especial—¡¡AAAH!!"
+    },
+    "tXMXBg": {
+        "en-US": "[Bling]\nLooks like the Adventurer gathered all the cards!!!",
+        "pt-BR": "[Bling]\nParece que o Aventureiro coletou todos os cartões!!!",
+        "es-ES": "[Bling]\n¡¡Parece que el Aventurero recolectó todas las tarjetas!!!"
+    },
+    "tnMXBg": {
+        "en-US": "[Twinkle]\nLet me check your word cards!",
+        "pt-BR": "[Twinkle]\nDeixe-me verificar seus cartões de palavras!",
+        "es-ES": "[Twinkle]\n¡Déjame verificar tus tarjetas de palabras!"
+    },
+    "t3MXBg": {
+        "en-US": "[Twinkle]\nThe lucky word is ^0000CDDECEMBER^000000. Right?",
+        "pt-BR": "[Twinkle]\nA palavra da sorte é ^0000CDDECEMBER^000000. Certo?",
+        "es-ES": "[Twinkle]\nLa palabra de la suerte es ^0000CDDECEMBER^000000. ¿Correcto?"
+    },
+    "uHMXBg": {
+        "en-US": "[Bling]\nYou brought them perfectly! Then we'll give you the gift we prepared.",
+        "pt-BR": "[Bling]\nVocê os trouxe perfeitamente! Então nós te daremos o presente que preparamos.",
+        "es-ES": "[Bling]\n¡Las trajiste perfectamente! Entonces te daremos el regalo que preparamos."
+    },
+    "uXMXBg": {
+        "en-US": "[Twinkle]\nEnjoy the winter Snow Festival, and come back tomorrow to hear another lucky word and find word cards. Got it? Promise! Of course, you can come earlier too!",
+        "pt-BR": "[Twinkle]\nAproveite o Festival da Neve de inverno, e volte amanhã para ouvir outra palavra da sorte e encontrar cartões de palavras. Entendeu? Promete! Claro, você pode vir mais cedo também!",
+        "es-ES": "[Twinkle]\nDisfruta el Festival de la Nieve de invierno, y vuelve mañana para escuchar otra palabra de la suerte y encontrar tarjetas de palabras. ¿Entendido? ¡Prometido! ¡Claro, también puedes venir antes!"
+    },
+    "unMXBg": {
+        "en-US": "[Twinkle]\nHere's your souvenir, uh... your bag is full?",
+        "pt-BR": "[Twinkle]\nAqui está sua lembrança, uh... sua mochila está cheia?",
+        "es-ES": "[Twinkle]\nAquí está tu recuerdo, uh... ¿tu mochila está llena?"
+    },
+    "u3MXBg": {
+        "en-US": "[Bling]\nEmpty your bag and come back.",
+        "pt-BR": "[Bling]\nEsvazie sua mochila e volte.",
+        "es-ES": "[Bling]\nVacía tu mochila y vuelve."
+    },
+    "vHMXBg": {
+        "en-US": "[Twinkle]\nUm... you're a bit short on word cards...? The lucky word can't be completed like this.",
+        "pt-BR": "[Twinkle]\nHum... você está um pouco sem cartões de palavras...? A palavra da sorte não pode ser completada assim.",
+        "es-ES": "[Twinkle]\nUm... te faltan algunas tarjetas de palabras...? La palabra de la suerte no se puede completar así."
+    },
+    "vXMXBg": {
+        "en-US": "[Bling]\nYour lucky word is ^0000CDDECEMBER! The word cards are D. E. C. E. M. B. E. R, 8 cards total^000000.",
+        "pt-BR": "[Bling]\nSua palavra da sorte é ^0000CDDECEMBER! Os cartões de palavras são D. E. C. E. M. B. E. R, 8 cartões no total^000000.",
+        "es-ES": "[Bling]\nTu palabra de la suerte es ^0000CDDECEMBER! Las tarjetas de palabras son D. E. C. E. M. B. E. R, 8 tarjetas en total^000000."
+    },
+    "vnMXBg": {
+        "en-US": "[Twinkle]\nThe Snow Festival word cards are inside the <ITEM>[Snow Festival Card Pack]<INFO>23554</INFO></ITEM> in your gift box!",
+        "pt-BR": "[Twinkle]\nOs cartões de palavras do Festival da Neve estão dentro do <ITEM>[Envelope de Cartões]<INFO>23554</INFO></ITEM> na sua caixa de presente!",
+        "es-ES": "[Twinkle]\n¡Las tarjetas de palabras del Festival de la Nieve están dentro del <ITEM>[Sobre de Tarjetas]<INFO>23554</INFO></ITEM> en tu caja de regalo!"
+    },
+    "v3MXBg": {
+        "en-US": "[Twinkle]\nThe lucky word is ^0000CDSNOW^000000. Right?",
+        "pt-BR": "[Twinkle]\nA palavra da sorte é ^0000CDSNOW^000000. Certo?",
+        "es-ES": "[Twinkle]\nLa palabra de la suerte es ^0000CDSNOW^000000. ¿Correcto?"
+    },
+    "wHMXBg": {
+        "en-US": "[Bling]\nYour lucky word is ^0000CDSNOW!! The word cards are S. N. O. W, 4 cards total^000000.",
+        "pt-BR": "[Bling]\nSua palavra da sorte é ^0000CDSNOW!! Os cartões de palavras são S. N. O. W, 4 cartões no total^000000.",
+        "es-ES": "[Bling]\nTu palabra de la suerte es ^0000CDSNOW!! Las tarjetas de palabras son S. N. O. W, 4 tarjetas en total^000000."
+    },
+    "wXMXBg": {
+        "en-US": "[Twinkle]\nThe lucky word is ^0000CDFESTIVAL^000000. Right?",
+        "pt-BR": "[Twinkle]\nA palavra da sorte é ^0000CDFESTIVAL^000000. Certo?",
+        "es-ES": "[Twinkle]\nLa palabra de la suerte es ^0000CDFESTIVAL^000000. ¿Correcto?"
+    },
+    "wnMXBg": {
+        "en-US": "[Bling]\nYour lucky word is ^0000CDFESTIVAL!! The word cards are F. E. S. T. I. V. A. L, 8 cards total^000000.",
+        "pt-BR": "[Bling]\nSua palavra da sorte é ^0000CDFESTIVAL!! Os cartões de palavras são F. E. S. T. I. V. A. L, 8 cartões no total^000000.",
+        "es-ES": "[Bling]\nTu palabra de la suerte es ^0000CDFESTIVAL!! Las tarjetas de palabras son F. E. S. T. I. V. A. L, 8 tarjetas en total^000000."
+    },
+    "w3MXBg": {
+        "en-US": "[Twinkle]\nThe lucky word is ^0000CDWHITE^000000. Right?",
+        "pt-BR": "[Twinkle]\nA palavra da sorte é ^0000CDWHITE^000000. Certo?",
+        "es-ES": "[Twinkle]\nLa palabra de la suerte es ^0000CDWHITE^000000. ¿Correcto?"
+    },
+    "xHMXBg": {
+        "en-US": "[Bling]\nYour lucky word is ^0000CDWHITE! The word cards are W. H. I. T. E, 5 cards total^000000.",
+        "pt-BR": "[Bling]\nSua palavra da sorte é ^0000CDWHITE! Os cartões de palavras são W. H. I. T. E, 5 cartões no total^000000.",
+        "es-ES": "[Bling]\nTu palabra de la suerte es ^0000CDWHITE! Las tarjetas de palabras son W. H. I. T. E, 5 tarjetas en total^000000."
+    },
+    "xXMXBg": {
+        "en-US": "[Twinkle]\nHello, Adventurer! Will you find the lucky Snow Festival word cards again today?",
+        "pt-BR": "[Twinkle]\nOlá, Aventureiro! Você vai encontrar os cartões de palavras da sorte do Festival da Neve novamente hoje?",
+        "es-ES": "[Twinkle]\n¡Hola, Aventurero! ¿Encontrarás las tarjetas de palabras de la suerte del Festival de la Nieve nuevamente hoy?"
+    },
+    "xnMXBg": {
+        "en-US": "[Bling]\nThat's why you came!!!",
+        "pt-BR": "[Bling]\nFoi por isso que você veio!!!",
+        "es-ES": "[Bling]\n¡¡¡Por eso viniste!!!"
+    },
+    "x3MXBg": {
+        "en-US": "I'll find them!",
+        "pt-BR": "Vou encontrá-los!",
+        "es-ES": "¡Las encontraré!"
+    },
+    "yHMXBg": {
+        "en-US": "No?",
+        "pt-BR": "Não?",
+        "es-ES": "¿No?"
+    },
+    "yXMXBg": {
+        "en-US": "[Twinkle]\nToday your lucky word is~~~",
+        "pt-BR": "[Twinkle]\nHoje sua palavra da sorte é~~~",
+        "es-ES": "[Twinkle]\nHoy tu palabra de la suerte es~~~"
+    },
+    "ynMXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDD. E. C. E. M. B. E. R, 8 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDD. E. C. E. M. B. E. R, 8 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDD. E. C. E. M. B. E. R, 8 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "y3MXBg": {
+        "en-US": "[Bling]\nThe word cards are ^0000CDW. H. I. T. E, 5 cards total^000000. Don't forget even one!",
+        "pt-BR": "[Bling]\nOs cartões de palavras são ^0000CDW. H. I. T. E, 5 cartões no total^000000. Não se esqueça de nenhum!",
+        "es-ES": "[Bling]\nLas tarjetas de palabras son ^0000CDW. H. I. T. E, 5 tarjetas en total^000000. ¡No olvides ni una!"
+    },
+    "zHMXBg": {
+        "en-US": "[Bling]\nStrange? Didn't you come to find cards? Strange...?",
+        "pt-BR": "[Bling]\nEstranho? Você não veio para encontrar cartões? Estranho...?",
+        "es-ES": "[Bling]\n¿Extraño? ¿No viniste a buscar tarjetas? Extraño...?"
+    },
+    "zXMXBg": {
+        "en-US": "[Twinkle]\nYou must have come to look around the festival! Then be sure to come back next time!",
+        "pt-BR": "[Twinkle]\nVocê deve ter vindo para dar uma olhada no festival! Então não deixe de voltar na próxima vez!",
+        "es-ES": "[Twinkle]\n¡Debes haber venido a echar un vistazo al festival! ¡Entonces asegúrate de volver la próxima vez!"
+    },
+    "znMXBg": {
+        "en-US": "[Twinkle]\nAdventurer, you're back already?",
+        "pt-BR": "[Twinkle]\nAventureiro, você já voltou?",
+        "es-ES": "[Twinkle]\nAventurero, ¿ya volviste?"
+    },
+    "z3MXBg": {
+        "en-US": "[Bling]\nAdventurer, you can only hear the lucky word once a day.",
+        "pt-BR": "[Bling]\nAventureiro, você só pode ouvir a palavra da sorte uma vez por dia.",
+        "es-ES": "[Bling]\nAventurero, solo puedes escuchar la palabra de la suerte una vez al día."
+    },
+    "0HMXBg": {
+        "en-US": "[Twinkle]\nBut if you have <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>, you can hear it one more time.",
+        "pt-BR": "[Twinkle]\nMas se você tiver <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>, pode ouvir mais uma vez.",
+        "es-ES": "[Twinkle]\nPero si tienes <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>, puedes escucharla una vez más."
+    },
+    "0XMXBg": {
+        "en-US": "[Bling]\nRight, that's how it was! Want to hear it one more time with <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>?",
+        "pt-BR": "[Bling]\nCerto, era assim mesmo! Quer ouvir mais uma vez com <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>?",
+        "es-ES": "[Bling]\n¡Cierto, así era! ¿Quieres escucharla una vez más con <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>?"
+    },
+    "0nMXBg": {
+        "en-US": "I'll come next time.",
+        "pt-BR": "Voltarei na próxima.",
+        "es-ES": "Volveré la próxima."
+    },
+    "03MXBg": {
+        "en-US": "[Twinkle]\nOkay~ Curious what word will come next time?",
+        "pt-BR": "[Twinkle]\nTá bom~ Curioso para saber que palavra virá da próxima vez?",
+        "es-ES": "[Twinkle]\nEstá bien~ ¿Curioso por saber qué palabra vendrá la próxima vez?"
+    },
+    "1HMXBg": {
+        "en-US": "[Bling]\nSee you after dawn!!",
+        "pt-BR": "[Bling]\nAté depois do amanhecer!!",
+        "es-ES": "[Bling]\n¡¡Hasta después del amanecer!!"
+    },
+    "1XMXBg": {
+        "en-US": "[Bling]\nThen let's draw today's word!!!",
+        "pt-BR": "[Bling]\nEntão vamos sortear a palavra de hoje!!!",
+        "es-ES": "[Bling]\n¡¡¡Entonces sorteemos la palabra de hoy!!!"
+    },
+    "1nMXBg": {
+        "en-US": "[Coti]\nBut you don't have <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>!",
+        "pt-BR": "[Coti]\nMas você não tem <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>!",
+        "es-ES": "[Coti]\n¡Pero no tienes <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>!"
+    },
+    "13MXBg": {
+        "en-US": "[Twinkle]\nWinter in Al De Baran doesn't envy Lutie. Because we have the Snow Festival here!",
+        "pt-BR": "[Twinkle]\nO inverno em Al De Baran não inveja Lutie. Porque temos o Festival da Neve aqui!",
+        "es-ES": "[Twinkle]\nEl invierno en Al De Baran no envidia a Lutie. ¡Porque tenemos el Festival de la Nieve aquí!"
+    },
+    "2HMXBg": {
+        "en-US": "Bling",
+        "pt-BR": "Bling",
+        "es-ES": "Bling"
+    },
+    "2XMXBg": {
+        "en-US": "[Bling]\nChildren in cold regions don't cry. Because they have to receive gifts.",
+        "pt-BR": "[Bling]\nCrianças em regiões frias não choram. Porque elas precisam receber presentes.",
+        "es-ES": "[Bling]\nLos niños en regiones frías no lloran. Porque tienen que recibir regalos."
+    },
+    "2nMXBg": {
+        "en-US": "Krem",
+        "pt-BR": "Krem",
+        "es-ES": "Krem"
+    },
+    "23MXBg": {
+        "en-US": "How does everyone make such big, wonderful snowmen so easily?",
+        "pt-BR": "Como todo mundo consegue fazer bonecos de neve tão grandes e maravilhosos com tanta facilidade?",
+        "es-ES": "¿Cómo hacen todos para hacer muñecos de nieve tan grandes y maravillosos con tanta facilidad?"
+    },
+    "3HMXBg": {
+        "en-US": "[Krem]\nUgh... Ugh, what kind of hands were other people born with that they can make such big, wonderful snowmen so easily?",
+        "pt-BR": "[Krem]\nUgh... Ugh, com que tipo de mãos as outras pessoas nasceram para conseguir fazer bonecos de neve tão grandes e maravilhosos com tanta facilidade?",
+        "es-ES": "[Krem]\nUf... Uf, ¿con qué tipo de manos nacieron las otras personas para poder hacer muñecos de nieve tan grandes y maravillosos con tanta facilidad?"
+    },
+    "3XMXBg": {
+        "en-US": "[Krem]\nBut I'm someone who researches snowflowers, aren't I? I'm more knowledgeable about theory than anyone, so does it make sense that I can't make a single snowman?",
+        "pt-BR": "[Krem]\nMas eu sou alguém que pesquisa flores de neve, não sou? Sou mais conhecedor da teoria do que qualquer um, então faz sentido que eu não consiga fazer um único boneco de neve?",
+        "es-ES": "[Krem]\nPero yo soy alguien que investiga las flores de nieve, ¿no? Soy más conocedor de la teoría que cualquiera, entonces ¿tiene sentido que no pueda hacer ni un solo muñeco de nieve?"
+    },
+    "3nMXBg": {
+        "en-US": "[Krem]\n...The realm of art is different from the realm of science, but really, there's no need to be born with such a rare, century-worst clumsiness.",
+        "pt-BR": "[Krem]\n...O reino da arte é diferente do reino da ciência, mas realmente não há necessidade de nascer com uma falta de jeito tão rara e terrível.",
+        "es-ES": "[Krem]\n...El reino del arte es diferente del reino de la ciencia, pero realmente no hay necesidad de nacer con una torpeza tan rara y terrible."
+    },
+    "33MXBg": {
+        "en-US": "[Krem]\nSigh... I guess I have to try again. Where did Sally go? Sally, Sally? Where did Sally go again? I need to make a snowman...",
+        "pt-BR": "[Krem]\nSuspiro... Acho que tenho que tentar de novo. Onde foi que Sally foi? Sally, Sally? Onde foi que Sally foi de novo? Preciso fazer um boneco de neve...",
+        "es-ES": "[Krem]\nSuspiro... Supongo que tengo que intentarlo de nuevo. ¿Dónde fue Sally? Sally, ¿Sally? ¿Dónde fue Sally otra vez? Tengo que hacer un muñeco de nieve..."
+    },
+    "4HMXBg": {
+        "en-US": "[Krem]\nExcuse me, have you seen someone around here wearing the same clothes as me? Just a different color. Red.",
+        "pt-BR": "[Krem]\nCom licença, você viu alguém por aqui usando as mesmas roupas que eu? Só de uma cor diferente. Vermelho.",
+        "es-ES": "[Krem]\nDisculpa, ¿has visto a alguien por aquí usando la misma ropa que yo? Solo de un color diferente. Rojo."
+    },
+    "4XMXBg": {
+        "en-US": "Not those people over there?",
+        "pt-BR": "Não aquelas pessoas ali?",
+        "es-ES": "¿No aquellas personas de allá?"
+    },
+    "4nMXBg": {
+        "en-US": "Pretend not to hear.",
+        "pt-BR": "Fingir não ouvir.",
+        "es-ES": "Fingir no oír."
+    },
+    "43MXBg": {
+        "en-US": "[Krem]\nHmm... Sally's not here. Where did she go? This isn't the time to worry about snowmen! Sally!! Sally!!!",
+        "pt-BR": "[Krem]\nHmm... Sally não está aqui. Onde ela foi? Não é hora de me preocupar com bonecos de neve! Sally!! Sally!!!",
+        "es-ES": "[Krem]\nHmm... Sally no está aquí. ¿Dónde fue? ¡No es momento de preocuparme por los muñecos de nieve! ¡¡Sally!! ¡¡Sally!!!"
+    },
+    "5HMXBg": {
+        "en-US": "[Participant]\nOh, you're looking for the person who was making snowmen with you? She went toward the event area earlier. She said you seemed busy and told us to let you know.",
+        "pt-BR": "[Participante]\nAh, você está procurando a pessoa que estava fazendo bonecos de neve com você? Ela foi em direção à área do evento mais cedo. Ela disse que você parecia ocupado e nos pediu para avisar.",
+        "es-ES": "[Participante]\nAh, ¿estás buscando a la persona que estaba haciendo muñecos de nieve contigo? Ella fue hacia el área del evento más temprano. Dijo que parecías ocupado y nos pidió que te avisáramos."
+    },
+    "5XMXBg": {
+        "en-US": "[Participant]\nWhat's the use. Can't even make a snowman.",
+        "pt-BR": "[Participante]\nQual é a utilidade. Nem consegue fazer um boneco de neve.",
+        "es-ES": "[Participante]\n¿De qué sirve? Ni siquiera puede hacer un muñeco de nieve."
+    },
+    "5nMXBg": {
+        "en-US": "[Participant]\nDon't say mean things.",
+        "pt-BR": "[Participante]\nNão diga coisas más.",
+        "es-ES": "[Participante]\nNo digas cosas malas."
+    },
+    "53MXBg": {
+        "en-US": "[Participant]\nWhoa? The melted snow water from over there is flowing this way!!",
+        "pt-BR": "[Participante]\nUau? A água da neve derretida daquele lado está fluindo para cá!!",
+        "es-ES": "[Participante]\n¿Eh? ¡El agua de la nieve derretida de allá está fluyendo hacia acá!"
+    },
+    "6HMXBg": {
+        "en-US": "[Krem]\nAh! You're right! I'm sorry! I'll take care of it right away!",
+        "pt-BR": "[Krem]\nAh! É verdade! Desculpe! Vou cuidar disso imediatamente!",
+        "es-ES": "[Krem]\n¡Ah! ¡Es cierto! ¡Lo siento! ¡Me encargaré de inmediato!"
+    },
+    "6XMXBg": {
+        "en-US": "If you're in a hurry, should I look for her?",
+        "pt-BR": "Se estiver com pressa, posso procurá-la?",
+        "es-ES": "Si tienes prisa, ¿puedo buscarla?"
+    },
+    "6nMXBg": {
+        "en-US": "[Krem]\nAh, I can't put a stranger to such trouble. Now that I know where she went, it's fine. She'll come back in time. She probably went to cool off because she was upset.",
+        "pt-BR": "[Krem]\nAh, não posso dar esse trabalho a um estranho. Agora que sei para onde ela foi, está tudo bem. Ela voltará a tempo. Ela provavelmente foi se acalmar porque estava chateada.",
+        "es-ES": "[Krem]\nAh, no puedo darle esa molestia a un extraño. Ahora que sé a dónde fue, está bien. Volverá a tiempo. Probablemente fue a despejarse porque estaba molesta."
+    },
+    "63MXBg": {
+        "en-US": "[Participant]\nThe time limit is almost up.",
+        "pt-BR": "[Participante]\nO tempo está quase acabando.",
+        "es-ES": "[Participante]\nEl tiempo límite casi se acaba."
+    },
+    "7HMXBg": {
+        "en-US": "[Krem]\nAh, that's true too. Then let me ask a favor. Sally wears the same clothes as me, ah, I already told you. My name is Krem. Please tell her I was looking for her.",
+        "pt-BR": "[Krem]\nAh, é verdade também. Então vou pedir um favor. Sally usa as mesmas roupas que eu, ah, eu já disse. Meu nome é Krem. Por favor, diga a ela que eu estava procurando por ela.",
+        "es-ES": "[Krem]\nAh, eso también es cierto. Entonces te pediré un favor. Sally usa la misma ropa que yo, ah, ya te lo dije. Mi nombre es Krem. Por favor, dile que la estaba buscando."
+    },
+    "7XMXBg": {
+        "en-US": "[Krem]\nSally wears the same clothes as me, just a different color. She'll be at the central event area.",
+        "pt-BR": "[Krem]\nSally usa as mesmas roupas que eu, só de uma cor diferente. Ela estará na área central do evento.",
+        "es-ES": "[Krem]\nSally usa la misma ropa que yo, solo de un color diferente. Estará en el área central del evento."
+    },
+    "7nMXBg": {
+        "en-US": "[Krem]\nI joined to gather interest in snowflower research, but I gathered attention in a different way. This isn't what I planned!",
+        "pt-BR": "[Krem]\nEu entrei para atrair interesse na pesquisa de flores de neve, mas atraí atenção de uma maneira diferente. Isso não é o que eu planejei!",
+        "es-ES": "[Krem]\nMe uní para atraer interés en la investigación de las flores de nieve, pero atraje atención de una manera diferente. ¡Esto no es lo que planeé!"
+    },
+    "73MXBg": {
+        "en-US": "[Krem]\nHello, this is the Collapsing Snowman Restaurant. Yes! We’re frowning all the time here because everything is collapsing! Hahahaha!",
+        "pt-BR": "[Krem]\nOlá, este é o Restaurante Homem de Neve Desmoronante. Sim! Nós somos os Homens de Neve Desmoronantes! Hahahaha!",
+        "es-ES": "[Krem]\nHola, este es el Restaurante Muñeco de Nieve Desmoronadizo. ¡Sí! ¡Nosotros somos el lugar de los Muñecos de Nieve Desmoronadizos! ¡Jajajaja!"
+    },
+    "8HMXBg": {
+        "en-US": "[Krem]\nEveryone, are you happy enjoying the Snow Festival? Are you having fun looking at snowmen? Hahahaha!! Everyone except me is happy, don’t mind myself frowning like that, everything is collapsing! Hahahaha!",
+        "pt-BR": "[Krem]\nTodos, vocês estão felizes aproveitando o Festival da Neve? Estão se divertindo olhando para os bonecos de neve? Hahahaha!! Todos, exceto eu, estão felizes, e todos, exceto eu, estão se divertindo? Hahahaha!",
+        "es-ES": "[Krem]\nTodos, ¿están felices disfrutando el Festival de la Nieve? ¿Se están divirtiendo mirando los muñecos de nieve? ¡Jajajaja! ¿Todos excepto yo están felices, y todos excepto yo se están divirtiendo? ¡Jajajaja!"
+    },
+    "8XMXBg": {
+        "en-US": "[Participant]\nTsk tsk... The snowman keeps breaking, and now he's about to lose his mind.",
+        "pt-BR": "[Participante]\nTsc tsc... O boneco de neve continua quebrando, e agora ele está prestes a perder a cabeça.",
+        "es-ES": "[Participante]\nTsk tsk... El muñeco de nieve sigue rompiéndose, y ahora está a punto de perder la cabeza."
+    },
+    "8nMXBg": {
+        "en-US": "[Participant]\nAre we going to break our snowman too...?",
+        "pt-BR": "[Participante]\nSerá que vamos quebrar nosso boneco de neve também...?",
+        "es-ES": "[Participante]\n¿También vamos a romper nuestro muñeco de nieve...?"
+    },
+    "83MXBg": {
+        "en-US": "Calm down, Sally will be back soon.",
+        "pt-BR": "Calma, a Sally vai voltar logo.",
+        "es-ES": "Cálmate, Sally volverá pronto."
+    },
+    "9HMXBg": {
+        "en-US": "[Krem]\nOh, really? That's a relief.",
+        "pt-BR": "[Krem]\nAh, é mesmo? Que alívio.",
+        "es-ES": "[Krem]\nAh, ¿en serio? Qué alivio."
+    },
+    "9XMXBg": {
+        "en-US": "[Participant]\nWhoa! He suddenly calmed down when told to calm down!!!",
+        "pt-BR": "[Participante]\nUau! Ele de repente se acalmou quando mandaram ele se acalmar!!!",
+        "es-ES": "[Participante]\n¡Uah! ¡De repente se calmó cuando le dijeron que se calmara!!!"
+    },
+    "9nMXBg": {
+        "en-US": "[Krem]\nThere's nothing I can do until Sally comes back. Maybe I should pack up in advance.",
+        "pt-BR": "[Krem]\nNão há nada que eu possa fazer até Sally voltar. Talvez eu deva arrumar as coisas com antecedência.",
+        "es-ES": "[Krem]\nNo hay nada que pueda hacer hasta que Sally vuelva. Tal vez debería empacar las cosas con anticipación."
+    },
+    "93MXBg": {
+        "en-US": "[Krem]\nWhen we go back to the lab, I can say I made a bigger and more wonderful snowman than anyone and came back faster than everyone else, right? Will no one believe me...?",
+        "pt-BR": "[Krem]\nQuando voltarmos ao laboratório, posso dizer que fiz um boneco de neve maior e mais maravilhoso do que qualquer um e voltei mais rápido do que todos, certo? Será que ninguém vai acreditar em mim...?",
+        "es-ES": "[Krem]\nCuando volvamos al laboratorio, puedo decir que hice un muñeco de nieve más grande y maravilloso que cualquiera y volví más rápido que todos, ¿verdad? ¿Nadie me creerá...?"
+    },
+    "+HMXBg": {
+        "en-US": "[Sally]\nI'm here!!!",
+        "pt-BR": "[Sally]\nCheguei!!!",
+        "es-ES": "[Sally]\n¡¡¡Llegué!!!"
+    },
+    "+XMXBg": {
+        "en-US": "[Krem]\nSally!!! Look at this. I've cleaned up everything and packed all our things. We just need to go back now.",
+        "pt-BR": "[Krem]\nSally!!! Olha isso. Eu limpei tudo e arrumei todas as nossas coisas. Só precisamos voltar agora.",
+        "es-ES": "[Krem]\n¡¡Sally!!! Mira esto. Limpié todo y empacé todas nuestras cosas. Solo tenemos que volver ahora."
+    },
+    "+nMXBg": {
+        "en-US": "[Sally]\nWhy go back? We're going to make snowmen now. Big, wonderful snowmen!",
+        "pt-BR": "[Sally]\nPor que voltar? Vamos fazer bonecos de neve agora. Bonecos de neve grandes e maravilhosos!",
+        "es-ES": "[Sally]\n¿Por qué volver? Vamos a hacer muñecos de nieve ahora. ¡Muñecos de nieve grandes y maravillosos!"
+    },
+    "+3MXBg": {
+        "en-US": "[Krem]\nSnowmen? How? What if it breaks for the sixth time? We just do what we've always done—clean up, take our packed bags, and go home. Hahaha!",
+        "pt-BR": "[Krem]\nBonecos de neve? Como? E se quebrar pela sexta vez? A gente faz o que sempre fizemos—limpa tudo, pega as nossas malas e vai para casa. Hahaha!",
+        "es-ES": "[Krem]\n¿Muñecos de nieve? ¿Cómo? ¿Y si se rompe por sexta vez? Hacemos lo que siempre hemos hecho: limpiar todo, tomar las maletas empacadas e irnos a casa. ¡Jajaja!"
+    },
+    "/HMXBg": {
+        "en-US": "[Sally]\nListen carefully, we've been making snowmen wrong all this time. From the beginning, we packed the Magical Snowflakes together and layered snow on top.",
+        "pt-BR": "[Sally]\nOuça com atenção, estivemos fazendo bonecos de neve do jeito errado esse tempo todo. Desde o início, nós juntamos todos os Flocos Mágicos de Neve e colocamos neve por cima.",
+        "es-ES": "[Sally]\nEscucha con atención, hemos estado haciendo los muñecos de nieve mal todo este tiempo. Desde el principio, empaquetamos los Copos de Nieve Mágicos juntas y pusimos nieve encima."
+    },
+    "/XMXBg": {
+        "en-US": "[Sally]\nThe Magical Snowflakes don't pack together. That's why it kept collapsing from the weak center. You pack the snow first, roll it big, then add the Magical Snowflakes last.",
+        "pt-BR": "[Sally]\nOs Flocos Mágicos de Neve não se compactam. É por isso que continuava desmoronando por causa do centro fraco. Você junta a neve primeiro, faz uma bola bem grande, e depois adiciona os Flocos Mágicos de Neve por último.",
+        "es-ES": "[Sally]\nLos Copos de Nieve Mágicos no se compactan. Por eso seguía desmoronándose por el centro débil. Empacas la nieve primero, la ruedas bien grande, y luego agregas los Copos de Nieve Mágicos al final."
+    },
+    "/nMXBg": {
+        "en-US": "[Participant]\nI guess they just figured that out!",
+        "pt-BR": "[Participante]\nAcho que eles acabaram de descobrir isso!",
+        "es-ES": "[Participante]\n¡Creo que acaban de darse cuenta!"
+    },
+    "/3MXBg": {
+        "en-US": "[Participant]\nShh! Quiet! It's not nice to gossip about people.",
+        "pt-BR": "[Participante]\nShh! Quieto! Não é legal fofocar sobre as pessoas.",
+        "es-ES": "[Participante]\n¡Shh! ¡Silencio! No es agradable hablar de la gente."
+    },
+    "AHQXBg": {
+        "en-US": "[Krem]\nI thought keeping the Magical Snowflakes in the middle and packing snow would make it harder because of the chill.",
+        "pt-BR": "[Krem]\nEu pensei que manter os Flocos Mágicos de Neve no meio e colocar a neve por cima as tornaria mais duras por causa do frio.",
+        "es-ES": "[Krem]\nPensé que mantener los Copos de Nieve Mágicos en el medio y empacar la nieve las haría más duras por el frío."
+    },
+    "AXQXBg": {
+        "en-US": "[Sally]\nWe only researched snowflowers, did you ever think to make a snowman with them?",
+        "pt-BR": "[Sally]\nNós só pesquisamos flores de neve, você já pensou em fazer um boneco de neve com elas?",
+        "es-ES": "[Sally]\nSolo investigamos las flores de nieve, ¿alguna vez pensaste en hacer un muñeco de nieve con ellas?"
+    },
+    "AnQXBg": {
+        "en-US": "Making a snowman for the first time?",
+        "pt-BR": "Fazendo um boneco de neve pela primeira vez?",
+        "es-ES": "¿Haciendo un muñeco de nieve por primera vez?"
+    },
+    "A3QXBg": {
+        "en-US": "[Sally]\nWhy? Have you ever seen someone making a snowman for the first time? It's possible. How many places in Midgard do you think it snows?",
+        "pt-BR": "[Sally]\nPor quê? Você já viu alguém fazendo um boneco de neve pela primeira vez? É possível. Em quantos lugares de Midgard você acha que neva?",
+        "es-ES": "[Sally]\n¿Por qué? ¿Alguna vez has visto a alguien haciendo un muñeco de nieve por primera vez? Es posible. ¿En cuántos lugares de Midgard crees que nieva?"
+    },
+    "BHQXBg": {
+        "en-US": "[Krem]\nThat's why we made artificial snow imbued with magic! The Let It Snow we were giving out—we provided the technology for that!",
+        "pt-BR": "[Krem]\nÉ por isso que fizemos neve artificial imbuída de magia! Como o Chapéu da Nevasca que estávamos distribuindo—nós fornecemos a tecnologia para isso!",
+        "es-ES": "[Krem]\n¡Es por eso que hicimos nieve artificial imbuida de magia! El Que Caiga Nieve que estábamos distribuyendo, ¡nosotros proporcionamos la tecnología para eso!"
+    },
+    "BXQXBg": {
+        "en-US": "[Participant]\nI thought they were fools who couldn't even make a snowman, but they were amazing people?",
+        "pt-BR": "[Participante]\nEu pensei que eles eram idiotas que nem conseguiam fazer um boneco de neve, mas eram pessoas incríveis?",
+        "es-ES": "[Participante]\nPensé que eran tontos que ni siquiera podían hacer un muñeco de nieve, ¿pero eran personas increíbles?"
+    },
+    "BnQXBg": {
+        "en-US": "[Sally]\nAnyway, let's make it quickly. Where's the snow?",
+        "pt-BR": "[Sally]\nDe qualquer forma, vamos fazer logo. Onde está a neve?",
+        "es-ES": "[Sally]\nDe todos modos, hagámoslo rápido. ¿Dónde está la nieve?"
+    },
+    "B3QXBg": {
+        "en-US": "[Krem]\nWell, it all melted so we cleaned it up. The Magical Snowflakes too... Did I do something wrong?",
+        "pt-BR": "[Krem]\nBem, derreteu tudo, então limpamos. Os Flocos Mágicos de Neve também... Fiz algo errado?",
+        "es-ES": "[Krem]\nBueno, se derritió todo, así que lo limpiamos. Los Copos de Nieve Mágicos también... ¿Hice algo mal?"
+    },
+    "CHQXBg": {
+        "en-US": "[Sally]\nNo, no. It's not your fault the snow melted. What to do. Can we get more snow?",
+        "pt-BR": "[Sally]\nNão, não. Não é sua culpa a neve ter derretido. O que fazer. Podemos conseguir mais neve?",
+        "es-ES": "[Sally]\nNo, no. No es tu culpa que la nieve se derritiera. Qué hacer. ¿Podemos conseguir más nieve?"
+    },
+    "CXQXBg": {
+        "en-US": "[Krem]\nThey said that was the last batch. We were the only ones who took it four times... They said all the prepared snow is used up. What do we do?",
+        "pt-BR": "[Krem]\nEles disseram que foi o último lote. Fomos os únicos que pegamos quatro vezes... Eles disseram que toda a neve preparada acabou. O que fazemos?",
+        "es-ES": "[Krem]\nDijeron que fue el último lote. Fuimos los únicos que lo tomamos cuatro veces... Dijeron que toda la nieve preparada se acabó. ¿Qué hacemos?"
+    },
+    "CnQXBg": {
+        "en-US": "[Sally]\nWhat do you mean what do we do. We just take our packed bags and go back.",
+        "pt-BR": "[Sally]\nO que quer dizer o que fazemos. A gente pega as malas arrumadas e volta.",
+        "es-ES": "[Sally]\nQué va a ser qué hacer. Tomamos las maletas empacadas y volvemos."
+    },
+    "C3QXBg": {
+        "en-US": "[Krem]\nI guess that's what we have to do? I have something I was thinking of saying, listen. It's something to say when we get back.",
+        "pt-BR": "[Krem]\nAcho que é o que temos que fazer? Eu tenho algo que estava pensando em dizer, ouça. É algo para dizer quando voltarmos.",
+        "es-ES": "[Krem]\nSupongo que eso es lo que tenemos que hacer. Tengo algo que estaba pensando decir, escucha. Es algo para decir cuando volvamos."
+    },
+    "DHQXBg": {
+        "en-US": "[Sally]\nWait, Adventurer. Do you do other things besides finding people? For example... scooping clean snow or bringing Magical Snowflakes...",
+        "pt-BR": "[Sally]\nEspere, Aventureiro. Você faz outras coisas além de encontrar pessoas? Por exemplo... pegar Neve Branca ou trazer Flocos Mágicos de Neve...",
+        "es-ES": "[Sally]\nEspera, Aventurero. ¿Haces otras cosas además de encontrar personas? Por ejemplo... recoger nieve limpia o traer Copos de Nieve Mágicos..."
+    },
+    "DXQXBg": {
+        "en-US": "[Krem]\nWhy are you like this to the Adventurer...",
+        "pt-BR": "[Krem]\nPor que você está assim com o Aventureiro...",
+        "es-ES": "[Krem]\nPor qué eres así con el Aventurero..."
+    },
+    "DnQXBg": {
+        "en-US": "[Sally]\nYou're the one who asked the Adventurer for help first! Of course we'll pay you. I promise. We're in a hurry. I'm ashamed to ask, but please. How much would be enough?",
+        "pt-BR": "[Sally]\nVocê foi quem pediu ajuda ao Aventureiro primeiro! Claro que vamos te pagar. Eu prometo. Estamos com pressa. Tenho vergonha de pedir, mas por favor. Quanto seria o suficiente?",
+        "es-ES": "[Sally]\n¡Tú fuiste quien le pidió ayuda al Aventurero primero! Claro que te pagaremos. Lo prometo. Tenemos prisa. Me da vergüenza pedir, pero por favor. ¿Cuánto sería suficiente?"
+    },
+    "D3QXBg": {
+        "en-US": "[Krem]\nWell... about 5 lumps of clean snow and 10 Magical Snowflakes? Clean snow can be obtained in Lutie. You should be able to scoop it from places with lots of snow.",
+        "pt-BR": "[Krem]\nBem... cerca de 5 pedaços de Neve Branca e 10 Flocos Mágicos de Neve? Neve Branca pode ser obtida em Lutie. Você deve conseguir pegá-la em lugares com muita neve.",
+        "es-ES": "[Krem]\nBueno... ¿unos 5 trozos de nieve limpia y 10 Copos de Nieve Mágicos? La nieve limpia se puede obtener en Lutie. Deberías poder recogerla en lugares con mucha nieve."
+    },
+    "EHQXBg": {
+        "en-US": "[Krem]\nMagical Snowflakes can be obtained from Snowmen.",
+        "pt-BR": "[Krem]\nFlocos Mágicos de Neve podem ser obtidas dos Bonecos de Neve.",
+        "es-ES": "[Krem]\nLos Copos de Nieve Mágicos se pueden obtener de los Muñecos de Nieve."
+    },
+    "EXQXBg": {
+        "en-US": "[Sally]\nThat's what they say. Please. We'll prepare to make the snowman in the meantime.",
+        "pt-BR": "[Sally]\nÉ o que eles dizem. Por favor. Vamos nos preparar para fazer o boneco de neve enquanto isso.",
+        "es-ES": "[Sally]\nEso es lo que dicen. Por favor. Nosotros nos prepararemos para hacer el muñeco de nieve mientras tanto."
+    },
+    "EnQXBg": {
+        "en-US": "[Krem]\nSnowman, snowman!!",
+        "pt-BR": "[Krem]\nBoneco de neve, boneco de neve!!",
+        "es-ES": "[Krem]\n¡Muñeco de nieve, muñeco de nieve!"
+    },
+    "E3QXBg": {
+        "en-US": "[Sally]\nBut we can't see anything...?",
+        "pt-BR": "[Sally]\nMas não conseguimos ver nada...?",
+        "es-ES": "[Sally]\nPero no podemos ver nada...?"
+    },
+    "FHQXBg": {
+        "en-US": "[Krem]\nRight? Please bring 5 lumps of clean snow and 10 Magical Snowflakes.",
+        "pt-BR": "[Krem]\nÉ mesmo? Por favor, traga 5 pedaços de Neve Branca e 10 Flocos Mágicos de Neve.",
+        "es-ES": "[Krem]\n¿Es cierto? Por favor, trae 5 trozos de nieve limpia y 10 Copos de Nieve Mágicos."
+    },
+    "FXQXBg": {
+        "en-US": "[Krem]\nI think I've completed it!!! It's so perfect I don't want to open my eyes.",
+        "pt-BR": "[Krem]\nAcho que completei!!! É tão perfeito que não quero abrir os olhos.",
+        "es-ES": "[Krem]\n¡Creo que lo completé! Es tan perfecto que no quiero abrir los ojos."
+    },
+    "FnQXBg": {
+        "en-US": "[Sally]\nGood job. Now, continue image training. Pack the snow. First, fist-sized.",
+        "pt-BR": "[Sally]\nBom trabalho. Agora, continue o treinamento visual. Empacote a neve. Primeiro, do tamanho de um punho.",
+        "es-ES": "[Sally]\nBuen trabajo. Ahora, continúa el entrenamiento de imagen. Empaca la nieve. Primero, del tamaño de un puño."
+    },
+    "F3QXBg": {
+        "en-US": "[Krem]\nYeah yeah, packed.",
+        "pt-BR": "[Krem]\nSim sim, empacotado.",
+        "es-ES": "[Krem]\nSí, sí, empacado."
+    },
+    "GHQXBg": {
+        "en-US": "[Sally]\nPat it more with your bare hands to make it harder. It gets harder when it melts a bit.",
+        "pt-BR": "[Sally]\nBata mais com as mãos para ficar mais duro. Fica mais duro quando derrete um pouco.",
+        "es-ES": "[Sally]\nGolpéala más con las manos para que se endurezca. Se endurece cuando se derrite un poco."
+    },
+    "GXQXBg": {
+        "en-US": "[Krem]\nOuch, my hands are cold. Now I roll it?",
+        "pt-BR": "[Krem]\nAi, minhas mãos estão frias. Agora eu rolo?",
+        "es-ES": "[Krem]\nAy, mis manos están frías. ¿Ahora la ruedo?"
+    },
+    "GnQXBg": {
+        "en-US": "[Sally]\nYeah, that's right. Roll and roll. But it's cramped here, so just spin in place.",
+        "pt-BR": "[Sally]\nSim, isso mesmo. Role e role. Mas está apertado aqui, então apenas gire no lugar.",
+        "es-ES": "[Sally]\nSí, eso es. Rueda y rueda. Pero está apretado aquí, así que solo gira en el lugar."
+    },
+    "G3QXBg": {
+        "en-US": "[Participant]\nThose people are so funny. What are they doing with their eyes closed.",
+        "pt-BR": "[Participante]\nAquelas pessoas são tão engraçadas. O que eles estão fazendo com os olhos fechados.",
+        "es-ES": "[Participante]\nEsas personas son muy graciosas. Qué están haciendo con los ojos cerrados."
+    },
+    "HHQXBg": {
+        "en-US": "[Participant]\nIt's a method of training like real combat with your eyes closed. It's quite effective, you know?",
+        "pt-BR": "[Participante]\nÉ um método de treinar como em combate real com os olhos fechados. É bem eficaz, sabia?",
+        "es-ES": "[Participante]\nEs un método de entrenar como en combate real con los ojos cerrados. Es bastante efectivo, ¿sabes?"
+    },
+    "HXQXBg": {
+        "en-US": "[Participant]\nOh, really?? Then I'll do that too!",
+        "pt-BR": "[Participante]\nAh, sério?? Então eu também vou fazer isso!",
+        "es-ES": "[Participante]\n¿Ah, en serio? ¡Entonces yo también lo haré!"
+    },
+    "HnQXBg": {
+        "en-US": "What are you doing?",
+        "pt-BR": "O que vocês estão fazendo?",
+        "es-ES": "¿Qué están haciendo?"
+    },
+    "H3QXBg": {
+        "en-US": "[Krem]\nAh, don't interrupt! We're making a snowman...? Adventurer?",
+        "pt-BR": "[Krem]\nAh, não interrompa! Estamos fazendo um boneco de neve...? Aventureiro?",
+        "es-ES": "[Krem]\n¡Ah, no interrumpas! Estamos haciendo un muñeco de nieve... ¿Aventurero?"
+    },
+    "IHQXBg": {
+        "en-US": "[Sally]\nYou brought snow!! Thank you! Let's make it quickly. As we trained!",
+        "pt-BR": "[Sally]\nVocê trouxe neve!! Obrigado! Vamos fazer rápido. Como treinamos!",
+        "es-ES": "[Sally]\n¡Trajiste nieve! ¡Gracias! Hagámoslo rápido. ¡Como entrenamos!"
+    },
+    "IXQXBg": {
+        "en-US": "[Krem]\nWow!! Finally complete!!! It looks a bit rough somewhere, but it won't break anymore!",
+        "pt-BR": "[Krem]\nUau!! Finalmente completo!!! Parece um pouco áspero em algum lugar, mas não vai quebrar mais!",
+        "es-ES": "[Krem]\n¡Guau! ¡¡Por fin completo!! Parece un poco tosco en algunos lugares, pero ya no se romperá."
+    },
+    "InQXBg": {
+        "en-US": "I'm the best!",
+        "pt-BR": "Eu sou o melhor!",
+        "es-ES": "¡Soy el mejor!"
+    },
+    "I3QXBg": {
+        "en-US": "[Participant]\nThey tried so hard and finally did it. Congratulations.",
+        "pt-BR": "[Participante]\nEles tentaram tanto e finalmente conseguiram. Parabéns.",
+        "es-ES": "[Participante]\nSe esforzaron tanto y finalmente lo lograron. Felicidades."
+    },
+    "JHQXBg": {
+        "en-US": "[Participant]\nWow! Finally! Snowman~",
+        "pt-BR": "[Participante]\nUau! Finalmente! Boneco de neve~",
+        "es-ES": "[Participante]\n¡Guau! ¡Por fin! Muñeco de nieve~"
+    },
+    "JXQXBg": {
+        "en-US": "[Participant]\nHonestly I thought they'd give up and go back, but their persistence is amazing.",
+        "pt-BR": "[Participante]\nSinceramente, pensei que eles desistiriam e voltariam, mas a persistência deles é incrível.",
+        "es-ES": "[Participante]\nSinceramente, pensé que se rendirían y volverían, pero su persistencia es increíble."
+    },
+    "JnQXBg": {
+        "en-US": "[Krem]\nHey, Sally. I'm going to learn sculpting from now on. Then I can make something even better next year!",
+        "pt-BR": "[Krem]\nEi, Sally. Vou aprender escultura a partir de agora. Então poderei fazer algo ainda melhor no ano que vem!",
+        "es-ES": "[Krem]\nOye, Sally. Voy a aprender escultura a partir de ahora. ¡Entonces podré hacer algo aún mejor el próximo año!"
+    },
+    "J3QXBg": {
+        "en-US": "[Sally]\nI'm going to become an adventurer after the Snow Festival ends. Finding people, fetching things. It seems more fun than researching snow in the lab while getting frostbite!",
+        "pt-BR": "[Sally]\nVou me tornar uma aventureira depois que o Festival da Neve terminar. Encontrar pessoas, buscar coisas. Parece mais divertido do que pesquisar neve no laboratório enquanto congelo!",
+        "es-ES": "[Sally]\nVoy a convertirme en aventurera después de que termine el Festival de la Nieve. Encontrar personas, buscar cosas. ¡Parece más divertido que investigar la nieve en el laboratorio mientras me congelo!"
+    },
+    "KHQXBg": {
+        "en-US": "[Sally]\nI'll get better at making snowmen too!",
+        "pt-BR": "[Sally]\nVou melhorar em fazer bonecos de neve também!",
+        "es-ES": "[Sally]\n¡También mejoraré haciendo muñecos de nieve!"
+    },
+    "KXQXBg": {
+        "en-US": "[Krem]\nYou're really serious? Okay, let's make the most wonderful snowman next year.",
+        "pt-BR": "[Krem]\nVocê está realmente falando sério? Ok, vamos fazer o boneco de neve mais maravilhoso no ano que vem.",
+        "es-ES": "[Krem]\n¿De verdad lo dices en serio? Está bien, hagamos el muñeco de nieve más maravilloso el próximo año."
+    },
+    "KnQXBg": {
+        "en-US": "[Sally]\nAdventurer! Take this! I made it in my spare time whenever I organized my thoughts after the snowman broke, and I added various effects. It should be quite useful.",
+        "pt-BR": "[Sally]\nAventureiro! Leve isto! Eu fiz nas minhas horas vagas sempre que organizava meus pensamentos depois que o boneco de neve quebrava, e adicionei vários efeitos. Deve ser bastante útil.",
+        "es-ES": "[Sally]\n¡Aventurero! ¡Toma esto! Lo hice en mi tiempo libre cada vez que organizaba mis pensamientos después de que el muñeco de nieve se rompía, y agregué varios efectos. Debería ser bastante útil."
+    },
+    "K3QXBg": {
+        "en-US": "[Krem]\nAh, Adventurer, if you have time, could you come back tomorrow? I think we need daily maintenance. We need you. Hehe.",
+        "pt-BR": "[Krem]\nAh, Aventureiro, se tiver tempo, poderia voltar amanhã? Acho que precisamos de manutenção diária. Precisamos de você. Hehe.",
+        "es-ES": "[Krem]\nAh, Aventurero, si tienes tiempo, ¿podrías volver mañana? Creo que necesitamos mantenimiento diario. Te necesitamos. Jeje."
+    },
+    "LHQXBg": {
+        "en-US": "[Krem]\nUh... I was going to give you something but your bag is full.",
+        "pt-BR": "[Krem]\nUh... eu ia te dar algo, mas sua mochila está cheia.",
+        "es-ES": "[Krem]\nEh... iba a darte algo, pero tu mochila está llena."
+    },
+    "LXQXBg": {
+        "en-US": "[Sally]\nYou never know when or where you'll get something, so always keep your bag spacious!",
+        "pt-BR": "[Sally]\nVocê nunca sabe quando ou onde vai conseguir algo, então sempre mantenha sua mochila espaçosa!",
+        "es-ES": "[Sally]\n¡Nunca sabes cuándo ni dónde conseguirás algo, así que siempre mantén tu mochila espaciosa!"
+    },
+    "LnQXBg": {
+        "en-US": "[Krem]\nHello! You're back already? The snowman is still sturdy.",
+        "pt-BR": "[Krem]\nOlá! Você já voltou? O boneco de neve ainda está firme.",
+        "es-ES": "[Krem]\n¡Hola! ¿Ya volviste? El muñeco de nieve sigue firme."
+    },
+    "L3QXBg": {
+        "en-US": "[Sally]\nBut making it sturdier would be good! However, at this rate the shape might get distorted, so we should compress the chill with <ITEM>[Nyangvine]<INFO>6909</INFO></ITEM>.",
+        "pt-BR": "[Sally]\nMas torná-lo mais firme seria bom! No entanto, desse jeito a forma pode ficar distorcida, então devemos comprimir o frio com <ITEM>[MiauMiau]<INFO>6909</INFO></ITEM>.",
+        "es-ES": "[Sally]\n¡Pero hacerlo más firme sería bueno! Sin embargo, así la forma podría distorsionarse, así que deberíamos comprimir el frío con <ITEM>[Miaufruto]<INFO>6909</INFO></ITEM>."
+    },
+    "MHQXBg": {
+        "en-US": "I have a Nyangvine!",
+        "pt-BR": "Eu tenho MiauMiau!",
+        "es-ES": "¡Tengo un Miaufruto!"
+    },
+    "MXQXBg": {
+        "en-US": "^AAAAAAI have a Nyangvine! - Insufficient quantity^000000",
+        "pt-BR": "^AAAAAAEu tenho MiauMiau! - Quantidade insuficiente^000000",
+        "es-ES": "^AAAAAA¡Tengo un Miaufruto! - Cantidad insuficiente^000000"
+    },
+    "MnQXBg": {
+        "en-US": "I'll come when time passes.",
+        "pt-BR": "Voltarei quando o tempo passar.",
+        "es-ES": "Volveré cuando pase el tiempo."
+    },
+    "M3QXBg": {
+        "en-US": "[Krem]\nYou will? It's still sturdy. Then come back when time passes!",
+        "pt-BR": "[Krem]\nVocê vai? Ainda está firme. Então volte quando o tempo passar!",
+        "es-ES": "[Krem]\n¿Lo harás? Todavía está firme. ¡Entonces vuelve cuando pase el tiempo!"
+    },
+    "NHQXBg": {
+        "en-US": "[Krem]\nWow! You're helping us this much!!",
+        "pt-BR": "[Krem]\nUau! Você está nos ajudando tanto!!",
+        "es-ES": "[Krem]\n¡Guau! ¡¡Nos estás ayudando tanto!!"
+    },
+    "NXQXBg": {
+        "en-US": "[Sally]\nJust 5 lumps of clean snow from Lutie, please. We need ^0000CD10^000000 <ITEM>[Magical Snowflake]<INFO>25425</INFO></ITEM>.",
+        "pt-BR": "[Sally]\nApenas 5 pedaços de Neve Branca de Lutie, por favor. Precisamos de ^0000CD10^000000 <ITEM>[Floco Mágico de Neve]<INFO>25425</INFO></ITEM>.",
+        "es-ES": "[Sally]\nSolo 5 trozos de nieve limpia de Lutie, por favor. Necesitamos ^0000CD10^000000 <ITEM>[Copo de Nieve Mágico]<INFO>25425</INFO></ITEM>."
+    },
+    "NnQXBg": {
+        "en-US": "[Krem]\nBut... I don't see the Nyangvine? Could you check your bag?",
+        "pt-BR": "[Krem]\nMas... não estou vendo MiauMiau? Poderia verificar sua mochila?",
+        "es-ES": "[Krem]\nPero... no veo Miaufruto, ¿podrías revisar tu mochila?"
+    },
+    "N3QXBg": {
+        "en-US": "[Krem]\nHello! Today seems like a good day too! The snowman was safe overnight. Haha!",
+        "pt-BR": "[Krem]\nOlá! Hoje também parece um bom dia! O boneco de neve estava seguro durante a noite. Haha!",
+        "es-ES": "[Krem]\n¡Hola! ¡Hoy también parece un buen día! El muñeco de nieve estuvo seguro durante la noche. ¡Jaja!"
+    },
+    "OHQXBg": {
+        "en-US": "[Sally]\nI hope you can help us today too. We won't ask empty-handed!",
+        "pt-BR": "[Sally]\nEspero que você possa nos ajudar hoje também. Não pediremos de mãos vazias!",
+        "es-ES": "[Sally]\nEspero que también puedas ayudarnos hoy. ¡No pediremos con las manos vacías!"
+    },
+    "OXQXBg": {
+        "en-US": "I'll help.",
+        "pt-BR": "Eu ajudo.",
+        "es-ES": "Te ayudaré."
+    },
+    "OnQXBg": {
+        "en-US": "It's hard today.",
+        "pt-BR": "Hoje está difícil.",
+        "es-ES": "Hoy es difícil."
+    },
+    "O3QXBg": {
+        "en-US": "[Krem]\nPlease bring 5 lumps of clean snow and 10 Magical Snowflakes.",
+        "pt-BR": "[Krem]\nPor favor, traga 5 pedaços de Neve Branca e 10 Flocos Mágicos de Neve.",
+        "es-ES": "[Krem]\nPor favor, trae 5 trozos de nieve limpia y 10 Copos de Nieve Mágicos."
+    },
+    "PHQXBg": {
+        "en-US": "[Krem]\nAh, you must have other plans today. Can't be helped. Then see you next time!",
+        "pt-BR": "[Krem]\nAh, você deve ter outros planos hoje. Não há o que fazer. Então até a próxima!",
+        "es-ES": "[Krem]\nAh, debes tener otros planes hoy. No hay nada que hacer. ¡Entonces hasta la próxima!"
+    },
+    "PXQXBg": {
+        "en-US": "[Krem]\nToday too, clean white snow! The Magical Snowflakes are really cold too!",
+        "pt-BR": "[Krem]\nHoje também, neve branca e limpa! Os Flocos Mágicos de Neve são realmente frias também!",
+        "es-ES": "[Krem]\n¡Hoy también, nieve blanca y limpia! ¡Los Copos de Nieve Mágicos también son realmente frías!"
+    },
+    "PnQXBg": {
+        "en-US": "[Sally]\nNow, if we repair the snowman with this!",
+        "pt-BR": "[Sally]\nAgora, se repararmos o boneco de neve com isto!",
+        "es-ES": "[Sally]\nAhora, si reparamos el muñeco de nieve con esto."
+    },
+    "P3QXBg": {
+        "en-US": "[Sally]\nTa-da! It's become an even sturdier snowman!",
+        "pt-BR": "[Sally]\nTa-da! Tornou-se um boneco de neve ainda mais firme!",
+        "es-ES": "[Sally]\n¡Ta-da! ¡Se ha convertido en un muñeco de nieve aún más firme!"
+    },
+    "QHQXBg": {
+        "en-US": "White and clean snow today too!",
+        "pt-BR": "Neve branca e limpa hoje também!",
+        "es-ES": "¡Nieve blanca y limpia hoy también!"
+    },
+    "QXQXBg": {
+        "en-US": "[Krem]\nWith this we can last until the end of the festival! Exciting. Hehe.",
+        "pt-BR": "[Krem]\nCom isto podemos durar até o final do festival! Que emoção. Hehe.",
+        "es-ES": "[Krem]\n¡Con esto podemos durar hasta el final del festival! Qué emoción. Jeje."
+    },
+    "QnQXBg": {
+        "en-US": "[Krem]\nThank you so much for bringing snow. Thanks to you, the Snow Festival is more enjoyable. Hehe. Then see you after dawn!",
+        "pt-BR": "[Krem]\nMuito obrigado por trazer a neve. Graças a você, o Festival da Neve está mais divertido. Hehe. Então até depois do amanhecer!",
+        "es-ES": "[Krem]\nMuchas gracias por traer la nieve. Gracias a ti, el Festival de la Nieve es más divertido. Jeje. ¡Entonces hasta después del amanecer!"
+    },
+    "Q3QXBg": {
+        "en-US": "[Krem]\nAh, you must have other plans today too. Can't be helped. Then see you next time!",
+        "pt-BR": "[Krem]\nAh, você deve ter outros planos hoje também. Não há o que fazer. Então até a próxima!",
+        "es-ES": "[Krem]\nAh, debes tener otros planes hoy también. No hay nada que hacer. ¡Entonces hasta la próxima!"
+    },
+    "RHQXBg": {
+        "en-US": "Sally",
+        "pt-BR": "Sally",
+        "es-ES": "Sally"
+    },
+    "RXQXBg": {
+        "en-US": "Who knew making a snowman was this hard?",
+        "pt-BR": "Quem diria que fazer um boneco de neve era tão difícil?",
+        "es-ES": "¿Quién diría que hacer un muñeco de nieve era tan difícil?"
+    },
+    "RnQXBg": {
+        "en-US": "[Sally]\nHow is this so sturdy? Why doesn't it get squished? Why is the chill stronger?",
+        "pt-BR": "[Sally]\nComo isso está tão firme? Por que não fica amassado? Por que o frio é mais forte?",
+        "es-ES": "[Sally]\n¿Cómo está tan firme? ¿Por qué no se aplasta? ¿Por qué el frío es más fuerte?"
+    },
+    "R3QXBg": {
+        "en-US": "Hey, I'm a little concerned.",
+        "pt-BR": "Ei, estou um pouco preocupado.",
+        "es-ES": "Oye, estoy un poco preocupado."
+    },
+    "SHQXBg": {
+        "en-US": "I can feel body heat!",
+        "pt-BR": "Consigo sentir o calor do corpo!",
+        "es-ES": "¡Puedo sentir el calor del cuerpo!"
+    },
+    "SXQXBg": {
+        "en-US": "Why are they doing this to us?",
+        "pt-BR": "Por que eles estão fazendo isso com a gente?",
+        "es-ES": "¿Por qué nos están haciendo esto?"
+    },
+    "SnQXBg": {
+        "en-US": "Want to take a picture?",
+        "pt-BR": "Quer tirar uma foto?",
+        "es-ES": "¿Quieres tomar una foto?"
+    },
+    "S3QXBg": {
+        "en-US": "Ms. Sally?",
+        "pt-BR": "Srta. Sally?",
+        "es-ES": "¿Srta. Sally?"
+    },
+    "THQXBg": {
+        "en-US": "[Sally]\nThe snowman knows my name too?",
+        "pt-BR": "[Sally]\nO boneco de neve sabe meu nome também?",
+        "es-ES": "[Sally]\n¿El muñeco de nieve también sabe mi nombre?"
+    },
+    "TXQXBg": {
+        "en-US": "It's not us.",
+        "pt-BR": "Não somos nós.",
+        "es-ES": "No somos nosotros."
+    },
+    "TnQXBg": {
+        "en-US": "Mr. Krem is looking for you.",
+        "pt-BR": "O Sr. Krem está procurando por você.",
+        "es-ES": "El Sr. Krem te está buscando."
+    },
+    "T3QXBg": {
+        "en-US": "[Sally]\nAh, since when were you standing there? I didn't notice at all. But Krem is looking for me? Why? I said I'd talk to him.",
+        "pt-BR": "[Sally]\nAh, desde quando você estava aí? Nem percebi. Mas o Krem está me procurando? Por quê? Eu disse que falaria com ele.",
+        "es-ES": "[Sally]\nAh, ¿desde cuándo estabas ahí? No me di cuenta. Pero ¿Krem me está buscando? ¿Por qué? Dije que hablaría con él."
+    },
+    "UHQXBg": {
+        "en-US": "The time limit is almost up.",
+        "pt-BR": "O tempo está quase acabando.",
+        "es-ES": "El tiempo límite casi se acaba."
+    },
+    "UXQXBg": {
+        "en-US": "[Sally]\nAh, right. Geez... When did time become like this?",
+        "pt-BR": "[Sally]\nAh, é mesmo. Caramba... Quando o tempo ficou assim?",
+        "es-ES": "[Sally]\nAh, es cierto. Caramba... ¿Cuándo se puso así el tiempo?"
+    },
+    "UnQXBg": {
+        "en-US": "[Sally]\nBut even if I go now, if we don't find a method, the snowman we made will collapse again.",
+        "pt-BR": "[Sally]\nMas mesmo se eu for agora, se não encontrarmos um método, o boneco de neve que fizemos vai desmoronar de novo.",
+        "es-ES": "[Sally]\nPero incluso si voy ahora, si no encontramos un método, el muñeco de nieve que hicimos se derrumbará de nuevo."
+    },
+    "U3QXBg": {
+        "en-US": "Again?",
+        "pt-BR": "De novo?",
+        "es-ES": "¿Otra vez?"
+    },
+    "VHQXBg": {
+        "en-US": "[Sally]\nDidn't you hear? Aren't you acquainted with Krem? Ah, maybe you're a new member?",
+        "pt-BR": "[Sally]\nVocê não ouviu? Você não é conhecido do Krem? Ah, talvez você seja um novo membro?",
+        "es-ES": "[Sally]\n¿No lo oíste? ¿No eres conocido de Krem? Ah, ¿tal vez eres un nuevo miembro?"
+    },
+    "VXQXBg": {
+        "en-US": "Just passing by...",
+        "pt-BR": "Só de passagem...",
+        "es-ES": "Solo de paso..."
+    },
+    "VnQXBg": {
+        "en-US": "[Sally]\nA passing adventurer? Then you're helping a stranger out of goodwill? Are all adventurers like this? Wow, cool.",
+        "pt-BR": "[Sally]\nUm aventureiro de passagem? Então você está ajudando um estranho por boa vontade? Todos os aventureiros são assim? Uau, legal.",
+        "es-ES": "[Sally]\n¿Un aventurero de paso? ¿Entonces estás ayudando a un extraño por buena voluntad? ¿Todos los aventureros son así? Guau, qué genial."
+    },
+    "V3QXBg": {
+        "en-US": "[Sally]\nAnyway, we tried making a snowman five times, but all failed. We're researchers of snowflowers, but we failed because we relied only on that.",
+        "pt-BR": "[Sally]\nDe qualquer forma, tentamos fazer um boneco de neve cinco vezes, mas todas falharam. Somos pesquisadores de flores de neve, mas falhamos porque confiamos apenas nisso.",
+        "es-ES": "[Sally]\nDe todos modos, intentamos hacer un muñeco de nieve cinco veces, pero todas fallaron. Somos investigadores de flores de nieve, pero fallamos porque confiamos solo en eso."
+    },
+    "WHQXBg": {
+        "en-US": "[Sally]\nBut I don't know why we failed. Why?",
+        "pt-BR": "[Sally]\nMas eu não sei por que falhamos. Por quê?",
+        "es-ES": "[Sally]\nPero no sé por qué fallamos. ¿Por qué?"
+    },
+    "WXQXBg": {
+        "en-US": "[Sally]\nLooking at these snowmen, there's nothing special? Gather snow, add chill with Magical Snowflakes? That's all?",
+        "pt-BR": "[Sally]\nOlhando para esses bonecos de neve, não há nada de especial? Coletar neve, adicionar frio com Flocos Mágicos de Neve? É só isso?",
+        "es-ES": "[Sally]\nMirando estos muñecos de nieve, ¿no hay nada especial? Recolectar nieve, agregar frío con Copos de Nieve Mágicos? ¿Eso es todo?"
+    },
+    "WnQXBg": {
+        "en-US": "[Sally]\nAnyway, five failures are enough, and I don't want to face any more frustration, so I will definitely find the method. Please tell Krem that.",
+        "pt-BR": "[Sally]\nDe qualquer forma, cinco falhas são suficientes, e não quero enfrentar mais frustração, então vou definitivamente encontrar o método. Por favor, diga isso ao Krem.",
+        "es-ES": "[Sally]\nDe todos modos, cinco fallos son suficientes, y no quiero enfrentar más frustración, así que definitivamente encontraré el método. Por favor, dile eso a Krem."
+    },
+    "W3QXBg": {
+        "en-US": "[Sally]\nI feel like I'll figure it out if I look a little more, so tell him I'll be there soon. It won't take long.",
+        "pt-BR": "[Sally]\nSinto que vou descobrir se olhar um pouco mais, então diga a ele que estarei lá em breve. Não vai demorar.",
+        "es-ES": "[Sally]\nSiento que lo descubriré si miro un poco más, así que dile que estaré allí pronto. No tardará mucho."
+    },
+    "XHQXBg": {
+        "en-US": "[Sally]\nI found the method! I'll be right there!!!",
+        "pt-BR": "[Sally]\nEncontrei o método! Já vou indo!!!",
+        "es-ES": "[Sally]\n¡Encontré el método! ¡¡¡Ya voy!!!"
+    },
+    "XXQXBg": {
+        "en-US": "Best Snowman",
+        "pt-BR": "Melhor Boneco de Neve",
+        "es-ES": "Mejor Muñeco de Nieve"
+    },
+    "XnQXBg": {
+        "en-US": "I'm Al De Baran's best snowman!",
+        "pt-BR": "Eu sou o melhor boneco de neve de Al De Baran!",
+        "es-ES": "¡Soy el mejor muñeco de nieve de Al De Baran!"
+    },
+    "X3QXBg": {
+        "en-US": "Participant",
+        "pt-BR": "Participante",
+        "es-ES": "Participante"
+    },
+    "YHQXBg": {
+        "en-US": "Our snowman is probably the best.",
+        "pt-BR": "Nosso boneco de neve provavelmente é o melhor.",
+        "es-ES": "Nuestro muñeco de nieve es probablemente el mejor."
+    },
+    "YXQXBg": {
+        "en-US": "Look at my snowman. Isn't it really wonderful?",
+        "pt-BR": "Olhe para o meu boneco de neve. Não é realmente maravilhoso?",
+        "es-ES": "Mira mi muñeco de nieve. ¿No es realmente maravilloso?"
+    },
+    "YnQXBg": {
+        "en-US": "Snowman",
+        "pt-BR": "Boneco de Neve",
+        "es-ES": "Muñeco de Nieve"
+    },
+    "Y3QXBg": {
+        "en-US": "The wind feels great today-",
+        "pt-BR": "O vento está ótimo hoje-",
+        "es-ES": "El viento está genial hoy-"
+    },
+    "ZHQXBg": {
+        "en-US": "Look at this snowman sparkling in the sunlight.",
+        "pt-BR": "Olhe para este boneco de neve brilhando na luz do sol.",
+        "es-ES": "Mira este muñeco de nieve brillando bajo la luz del sol."
+    },
+    "ZXQXBg": {
+        "en-US": "I worked hard making it round. Isn't it the best?",
+        "pt-BR": "Trabalhei duro para deixá-lo redondo. Não é o melhor?",
+        "es-ES": "Me esforcé mucho para hacerlo redondo. ¿No es el mejor?"
+    },
+    "ZnQXBg": {
+        "en-US": "I like that there are so many people.",
+        "pt-BR": "Gosto que há muitas pessoas.",
+        "es-ES": "Me gusta que haya mucha gente."
+    },
+    "Z3QXBg": {
+        "en-US": "We're a fantastical team! Look at our fantastical snowman.",
+        "pt-BR": "Somos uma equipe fantástica! Olhe para o nosso boneco de neve fantástico.",
+        "es-ES": "¡Somos un equipo fantástico! Mira nuestro muñeco de nieve fantástico."
+    },
+    "aHQXBg": {
+        "en-US": "Hurry and say my snowman is the best.",
+        "pt-BR": "Apresse-se e diga que meu boneco de neve é o melhor.",
+        "es-ES": "Apresúrate y di que mi muñeco de nieve es el mejor."
+    },
+    "aXQXBg": {
+        "en-US": "I think the carrot is crooked?",
+        "pt-BR": "Acho que a cenoura está torta?",
+        "es-ES": "¿Creo que la zanahoria está torcida?"
+    },
+    "anQXBg": {
+        "en-US": "Snowpile",
+        "pt-BR": "Monte de Neve",
+        "es-ES": "Montón de Nieve"
+    },
+    "a3QXBg": {
+        "en-US": "[{0}]\nIt's really clean!! Other places must be this clean too?",
+        "pt-BR": "[{0}]\nEstá realmente limpo!! Outros lugares devem estar igualmente limpos, certo?",
+        "es-ES": "[{0}]\n¡¡Está realmente limpio!! Otros lugares también deben estar igual de limpios, ¿verdad?"
+    },
+    "bHQXBg": {
+        "en-US": "Should I dig a little more? The inner snow should be clean, right?",
+        "pt-BR": "Devo cavar um pouco mais? A neve interna deve estar limpa, certo?",
+        "es-ES": "¿Debería cavar un poco más? La nieve interna debe estar limpia, ¿verdad?"
+    },
+    "bXQXBg": {
+        "en-US": "[{0}]\nThis should be clean enough? Let's go somewhere else now.",
+        "pt-BR": "[{0}]\nIsso deve estar limpo o suficiente? Vamos para outro lugar agora.",
+        "es-ES": "[{0}]\n¿Esto debería ser suficientemente limpio? Vamos a otro lugar ahora."
+    },
+    "bnQXBg": {
+        "en-US": "A bit dirty. Is the inner snow cleaner?",
+        "pt-BR": "Um pouco sujo. A neve interna está mais limpa?",
+        "es-ES": "Un poco sucio. ¿La nieve interna está más limpia?"
+    },
+    "b3QXBg": {
+        "en-US": "[{0}]\nIt's really pure white snow! Now to the next place!!!",
+        "pt-BR": "[{0}]\nÉ neve realmente branca! Agora para o próximo lugar!!!",
+        "es-ES": "[{0}]\n¡Es nieve realmente blanca! ¡¡¡Ahora al siguiente lugar!!!"
+    },
+    "cHQXBg": {
+        "en-US": "What's this? Why is it so dirty? Let me dig a little more.",
+        "pt-BR": "O que é isso? Por que está tão sujo? Deixe-me cavar um pouco mais.",
+        "es-ES": "¿Qué es esto? ¿Por qué está tan sucio? Déjame cavar un poco más."
+    },
+    "cXQXBg": {
+        "en-US": "[{0}]\nI found clean snow! Let's look for more places.",
+        "pt-BR": "[{0}]\nEncontrei Neve Branca! Vamos procurar mais lugares.",
+        "es-ES": "[{0}]\n¡Encontré nieve limpia! Busquemos más lugares."
+    },
+    "cnQXBg": {
+        "en-US": "The snow is a bit dirty. I should dig deeper.",
+        "pt-BR": "A neve está um pouco suja. Devo cavar mais fundo.",
+        "es-ES": "La nieve está un poco sucia. Debería cavar más profundo."
+    },
+    "c3QXBg": {
+        "en-US": "[{0}]\nI found clean snow! Krem said to bring 10 Magical Snowflakes too, right?",
+        "pt-BR": "[{0}]\nEncontrei Neve Branca! Krem disse para trazer 10 Flocos Mágicos de Neve também, certo?",
+        "es-ES": "[{0}]\n¡Encontré nieve limpia! Krem dijo que trajera 10 Copos de Nieve Mágicos también, ¿verdad?"
+    },
+    "dHQXBg": {
+        "en-US": "Why is the snow yellow? Let me dig a little more.",
+        "pt-BR": "Por que a neve está amarela? Deixe-me cavar um pouco mais.",
+        "es-ES": "¿Por qué la nieve está amarilla? Déjame cavar un poco más."
+    },
+    "dXQXBg": {
+        "en-US": "Snow Festival Promoter",
+        "pt-BR": "Anunciante do Festival da Neve",
+        "es-ES": "Promotor del Festival de la Nieve"
+    },
+    "dnQXBg": {
+        "en-US": "Are you aware of the miracle born from a longing for snow? See it now at the Al De Baran Snow Festival!",
+        "pt-BR": "Você tem consciência do milagre nascido de um anseio por neve? Veja agora no Festival da Neve de Al De Baran!",
+        "es-ES": "¿Conoces el milagro nacido de un anhelo de nieve? ¡Compruébalo ahora en el Festival de la Nieve de Al De Baran!"
+    },
+    "d3QXBg": {
+        "en-US": "[Snow Festival Promoter]\nThe Snow Festival grounds are very cold. Only those with enough experience to withstand the cold can participate. How unfortunate...",
+        "pt-BR": "[Anunciante do Festival da Neve]\nO recinto do Festival da Neve é muito frio. Apenas aqueles com experiência suficiente para suportar o frio podem participar. Que pena...",
+        "es-ES": "[Promotor del Festival de la Nieve]\nEl recinto del Festival de la Nieve es muy frío. Solo aquellos con suficiente experiencia para soportar el frío pueden participar. Qué pena..."
+    },
+    "eHQXBg": {
+        "en-US": "[Snow Festival Promoter]\nHello! How are you spending the long winter? Winter is cold but romantic.",
+        "pt-BR": "[Anunciante do Festival da Neve]\nOlá! Como você está passando o longo inverno? O inverno é frio, mas romântico.",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¡Hola! ¿Cómo estás pasando el largo invierno? El invierno es frío pero romántico."
+    },
+    "eXQXBg": {
+        "en-US": "[Snow Festival Promoter]\nAre you waiting for snow? Just watching the softly falling snow makes you feel happy!",
+        "pt-BR": "[Anunciante do Festival da Neve]\nVocê está esperando a neve? Apenas observar a neve caindo suavemente já faz você se sentir feliz!",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¿Estás esperando la nieve? ¡Solo observar la nieve cayendo suavemente ya te hace sentir feliz!"
+    },
+    "enQXBg": {
+        "en-US": "[Snow Festival Promoter]\nHave you heard of Al De Baran's Snow Festival? The miraculous story born from a longing for snow?",
+        "pt-BR": "[Anunciante do Festival da Neve]\nVocê já ouviu falar do Festival da Neve de Al De Baran? A história milagrosa nascida de um anseio por neve?",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¿Has oído hablar del Festival de la Nieve de Al De Baran? ¿La historia milagrosa nacida de un anhelo de nieve?"
+    },
+    "e3QXBg": {
+        "en-US": "[Snow Festival Promoter]\nThe Snow Festival is in full swing in Al De Baran right now.",
+        "pt-BR": "[Anunciante do Festival da Neve]\nO Festival da Neve está a todo vapor em Al De Baran agora.",
+        "es-ES": "[Promotor del Festival de la Nieve]\nEl Festival de la Nieve está en pleno apogeo en Al De Baran ahora."
+    },
+    "fHQXBg": {
+        "en-US": "[Snow Festival Promoter]\nHow about enjoying a romantic winter in Al De Baran? We can send you there right now!",
+        "pt-BR": "[Anunciante do Festival da Neve]\nQue tal aproveitar um inverno romântico em Al De Baran? Podemos te levar lá agora mesmo!",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¿Qué tal disfrutar un invierno romántico en Al De Baran? ¡Podemos llevarte allí ahora mismo!"
+    },
+    "fXQXBg": {
+        "en-US": "I want to go right now!",
+        "pt-BR": "Quero ir agora mesmo!",
+        "es-ES": "¡Quiero ir ahora mismo!"
+    },
+    "fnQXBg": {
+        "en-US": "Not interested.",
+        "pt-BR": "Não estou interessado.",
+        "es-ES": "No estoy interesado."
+    },
+    "f3QXBg": {
+        "en-US": "[Snow Festival Promoter]\nThen enjoy the festival in Al De Baran and have a happy winter!",
+        "pt-BR": "[Anunciante do Festival da Neve]\nEntão aproveite o festival em Al De Baran e tenha um inverno feliz!",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¡Entonces disfruta el festival en Al De Baran y ten un invierno feliz!"
+    },
+    "gHQXBg": {
+        "en-US": "[Snow Festival Promoter]\nUnderstood! When the long winter gets boring, always remember. The Al De Baran Snow Festival!",
+        "pt-BR": "[Anunciante do Festival da Neve]\nEntendido! Quando o longo inverno ficar entediante, lembre-se sempre. Do Festival da Neve de Al De Baran!",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¡Entendido! Cuando el largo invierno se vuelva aburrido, recuerda siempre. ¡El Festival de la Nieve de Al De Baran!"
+    },
+    "gXQXBg": {
+        "en-US": "[Snow Festival Promoter]\nAre you aware of the miracle born from a longing for snow? See it now at the Al De Baran Snow Festival!",
+        "pt-BR": "[Anunciante do Festival da Neve]\nVocê tem consciência do milagre nascido de um anseio por neve? Veja agora no Festival da Neve de Al De Baran!",
+        "es-ES": "[Promotor del Festival de la Nieve]\n¿Conoces el milagro nacido de un anhelo de nieve? ¡Compruébalo ahora en el Festival de la Nieve de Al De Baran!"
+    },
+    "gnQXBg": {
+        "en-US": "Al De Baran Resident",
+        "pt-BR": "Residente de Al De Baran",
+        "es-ES": "Residente de Al De Baran"
+    },
+    "g3QXBg": {
+        "en-US": "Candy please. Ice candy. Candy... candy please.",
+        "pt-BR": "Doce, por favor. Doce de gelo. Doce... doce, por favor.",
+        "es-ES": "Dulce, por favor. Dulce de hielo. Dulce... dulce, por favor."
+    },
+    "hHQXBg": {
+        "en-US": "Snowflower, come out, yap!!!",
+        "pt-BR": "Flor de neve, saia, yap!!!",
+        "es-ES": "Flor de nieve, sal, ¡yap!"
+    },
+    "hXQXBg": {
+        "en-US": "Oops! Not that!!!",
+        "pt-BR": "Ops! Não é isso!!!",
+        "es-ES": "¡¡¡Ay! ¡No es eso!!!"
+    },
+    "hnQXBg": {
+        "en-US": "Tourist",
+        "pt-BR": "Turista",
+        "es-ES": "Turista"
+    },
+    "h3QXBg": {
+        "en-US": "Doesn't looking at snowmen make you feel good? Round and round... cute.",
+        "pt-BR": "Olhar para bonecos de neve não faz você se sentir bem? Redondos e redondos... fofos.",
+        "es-ES": "¿Mirar muñecos de nieve no te hace sentir bien? Redondos y redondos... lindos."
+    },
+    "iHQXBg": {
+        "en-US": "The Snowflower Children this year are really good.",
+        "pt-BR": "As Crianças das Flores de Neve deste ano são realmente boas.",
+        "es-ES": "Los Niños de la Flor de Nieve de este año son realmente buenos."
+    },
+    "iXQXBg": {
+        "en-US": "Everyone practiced to become Snowflower Children.",
+        "pt-BR": "Todo mundo praticou para se tornar uma Criança das Flores de Neve.",
+        "es-ES": "Todos practicaron para convertirse en Niños de la Flor de Nieve."
+    },
+    "inQXBg": {
+        "en-US": "No snow this year either.",
+        "pt-BR": "Nem este ano nevou.",
+        "es-ES": "Este año tampoco nevó."
+    },
+    "i3QXBg": {
+        "en-US": "Still going on about snow? If you want to see snow, go to Lutie.",
+        "pt-BR": "Ainda falando de neve? Se você quer ver neve, vá para Lutie.",
+        "es-ES": "¿Todavía hablando de nieve? Si quieres ver nieve, ve a Lutie."
+    },
+    "jHQXBg": {
+        "en-US": "It's too cold there! The snow is so cold I thought I'd freeze to death!",
+        "pt-BR": "É muito frio lá! A neve é tão fria que pensei que fosse morrer congelado!",
+        "es-ES": "¡Hace mucho frío allí! ¡La nieve es tan fría que pensé que me moriría congelado!"
+    },
+    "jXQXBg": {
+        "en-US": "Snow is cold, did you think it was warm?",
+        "pt-BR": "A neve é fria, você achou que fosse quente?",
+        "es-ES": "La nieve es fría, ¿creíste que era cálida?"
+    },
+    "jnQXBg": {
+        "en-US": "Albert",
+        "pt-BR": "Albert",
+        "es-ES": "Albert"
+    },
+    "j3QXBg": {
+        "en-US": "Aren't you hot? You'll be hot wearing that.",
+        "pt-BR": "Você não está com calor? Vai ficar com calor usando isso.",
+        "es-ES": "¿No tienes calor? Tendrás calor usando eso."
+    },
+    "kHQXBg": {
+        "en-US": "You don't know what snowmen mean to the people of Al De Baran.",
+        "pt-BR": "Você não sabe o que os bonecos de neve significam para o povo de Al De Baran.",
+        "es-ES": "No sabes lo que los muñecos de nieve significan para la gente de Al De Baran."
+    },
+    "kXQXBg": {
+        "en-US": "Robert",
+        "pt-BR": "Robert",
+        "es-ES": "Robert"
+    },
+    "knQXBg": {
+        "en-US": "Let's go catch Snowmen later. Gather Magical Snowflakes~",
+        "pt-BR": "Vamos caçar Bonecos de Neve mais tarde. Coletar Flocos Mágicos de Neve~",
+        "es-ES": "Vamos a cazar Muñecos de Nieve más tarde. Recolectar Copos de Nieve Mágicos~"
+    },
+    "k3QXBg": {
+        "en-US": "This hat is enough for me.",
+        "pt-BR": "Este chapéu é o suficiente para mim.",
+        "es-ES": "Este sombrero es suficiente para mí."
+    },
+    "lHQXBg": {
+        "en-US": "Cotton Courier",
+        "pt-BR": "Entregador de Algodão",
+        "es-ES": "Repartidor de Algodón"
+    },
+    "lXQXBg": {
+        "en-US": "I need to rest now to pack cotton later. Where's the ice candy...",
+        "pt-BR": "Preciso descansar agora para embalar o algodão mais tarde. Onde está o doce de gelo...",
+        "es-ES": "Necesito descansar ahora para empacar el algodón más tarde. Dónde está el dulce de hielo..."
+    },
+    "lnQXBg": {
+        "en-US": "The quality of warm cotton is really good this year? Everyone must have eaten well and grown fluffy fur.",
+        "pt-BR": "A qualidade do Algodão Quentinho está muito boa este ano? Todos devem ter comido bem e crescido pelos fofos.",
+        "es-ES": "¿La calidad del Algodón Calientito es muy buena este año? Todos deben haber comido bien y tener el pelaje esponjoso."
+    },
+    "l3QXBg": {
+        "en-US": "Skinny Sheep",
+        "pt-BR": "Ovelha Magra",
+        "es-ES": "Oveja Flaca"
+    },
+    "mHQXBg": {
+        "en-US": "Baaah~~~",
+        "pt-BR": "Béééé~~~",
+        "es-ES": "¡¡¡Beee~~~!!!"
+    },
+    "mXQXBg": {
+        "en-US": "Don't touch our cutie's fur! This one is family!!!",
+        "pt-BR": "Não toque no pelo do nosso fofinho! Este aqui é da família!!!",
+        "es-ES": "¡No toques el pelaje de nuestra cosita linda! ¡Este es de la familia!"
+    },
+    "mnQXBg": {
+        "en-US": "Tourist from Far Away",
+        "pt-BR": "Turista de Terras Distantes",
+        "es-ES": "Turista de Tierras Lejanas"
+    },
+    "m3QXBg": {
+        "en-US": "Let's try becoming Snowflower Children next year too.",
+        "pt-BR": "Vamos tentar nos tornar Crianças das Flores de Neve no ano que vem também.",
+        "es-ES": "Intentemos convertirnos en Niños de la Flor de Nieve el próximo año también."
+    },
+    "nHQXBg": {
+        "en-US": "We're not children!",
+        "pt-BR": "Não somos crianças!",
+        "es-ES": "¡No somos niños!"
+    },
+    "nXQXBg": {
+        "en-US": "This hat is really warm and pretty, isn't it? Want to try selling it?",
+        "pt-BR": "Este chapéu é realmente quente e bonito, não é? Quer tentar vendê-lo?",
+        "es-ES": "Este sombrero es realmente cálido y bonito, ¿no? ¿Quieres intentar venderlo?"
+    },
+    "nnQXBg": {
+        "en-US": "This is an event gift. How can we sell it?",
+        "pt-BR": "Este é um presente do evento. Como podemos vender?",
+        "es-ES": "Este es un regalo del evento. ¿Cómo podemos venderlo?"
+    },
+    "n3QXBg": {
+        "en-US": "Lutie Courier",
+        "pt-BR": "Entregador de Lutie",
+        "es-ES": "Repartidor de Lutie"
+    },
+    "oHQXBg": {
+        "en-US": "I think we'll need more gift boxes.",
+        "pt-BR": "Acho que precisaremos de mais caixas de presente.",
+        "es-ES": "Creo que necesitaremos más cajas de regalo."
+    },
+    "oXQXBg": {
+        "en-US": "How many more gift boxes should we prepare?",
+        "pt-BR": "Quantas caixas de presente a mais devemos preparar?",
+        "es-ES": "¿Cuántas cajas de regalo más deberíamos preparar?"
+    },
+    "onQXBg": {
+        "en-US": "Gift Box",
+        "pt-BR": "Caixa de Presente",
+        "es-ES": "Caja de Regalo"
+    },
+    "o3QXBg": {
+        "en-US": "Sorbet",
+        "pt-BR": "Sorbet",
+        "es-ES": "Sorbet"
+    },
+    "pHQXBg": {
+        "en-US": "Anyone to exchange X card and A card~~",
+        "pt-BR": "Alguém para trocar o cartão X e o cartão A~~",
+        "es-ES": "Alguien para intercambiar la tarjeta X y la tarjeta A~~"
+    },
+    "pXQXBg": {
+        "en-US": "Carver",
+        "pt-BR": "Carver",
+        "es-ES": "Carver"
+    },
+    "pnQXBg": {
+        "en-US": "I have W card... I card, T card... Aack!!! I don't have R card! Looking for R card!",
+        "pt-BR": "Tenho o cartão W... o cartão I, o cartão T... Aaai!!! Não tenho o cartão R! Procurando o cartão R!",
+        "es-ES": "Tengo la tarjeta W... la tarjeta I, la tarjeta T... ¡Aaah! ¡No tengo la tarjeta R! ¡Busco la tarjeta R!"
+    },
+    "p3QXBg": {
+        "en-US": "Southern",
+        "pt-BR": "Southern",
+        "es-ES": "Southern"
+    },
+    "qHQXBg": {
+        "en-US": "Don't I look really cool? So pretty...",
+        "pt-BR": "Eu não pareço muito legal? Tão bonito...",
+        "es-ES": "¿No me veo muy genial? Tan hermoso..."
+    },
+    "qXQXBg": {
+        "en-US": "I'm jealous. I want to hurry too...",
+        "pt-BR": "Que inveja. Eu também quero me apressar...",
+        "es-ES": "Qué envidia. Yo también quiero apresurarme..."
+    },
+    "qnQXBg": {
+        "en-US": "Urhai",
+        "pt-BR": "Urhai",
+        "es-ES": "Urhai"
+    },
+    "q3QXBg": {
+        "en-US": "Looking for spare cards... Cards please...",
+        "pt-BR": "Procurando cartões extras... Cartões, por favor...",
+        "es-ES": "Buscando tarjetas extra... Tarjetas, por favor..."
+    }
+}

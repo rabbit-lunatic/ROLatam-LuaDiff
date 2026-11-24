@@ -6660,5 +6660,365 @@ ReformInfo_string = {
 			"3) Card and enchant : Maintained",
 			"4) Grade : Maintained"
 		}
+	},
+	[876] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[877] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[878] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[879] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[880] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[881] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[882] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[883] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[884] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[885] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[886] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[887] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[888] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[889] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[890] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[891] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[892] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[893] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[894] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[895] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[896] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[897] = {
+		InformationString = {
+			"<B>Combination Results</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Options : Preserved",
+			"3) Cards and Enchantments : Preserved",
+			"4) Grade : Preserved"
+		}
+	},
+	[1039] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1040] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1041] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1042] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1043] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1044] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1045] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1046] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1047] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1142] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1143] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1144] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1145] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1146] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1147] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1138] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1139] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
+	},
+	[1140] = {
+		InformationString = {
+			"<B>Reform Result Info</B>",
+			"1) Refine Level : ^4D4DFF+1^000000",
+			"2) Random Option : Maintained",
+			"3) Card and enchant : Maintained",
+			"4) Grade : Maintained"
+		}
 	}
 }

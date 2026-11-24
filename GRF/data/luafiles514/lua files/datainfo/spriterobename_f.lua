@@ -32,3 +32,37 @@ function IsTopLayer(RobeID)
 	end
 	return false
 end
+function IsSideLayer(RobeID)
+	if nil == RobeSideLayer then
+		return false
+	end
+	for i, v in ipairs(RobeSideLayer) do
+		if v == RobeID then
+			return true
+		end
+	end
+	return false
+end
+function ReqRobActName(index)
+	if RobeActNameTable[index] == nil then
+		return nil
+	end
+	local NameMsg = RobeActNameTable[index]
+	if NameMsg ~= nil then
+		return NameMsg
+	else
+		return nil
+	end
+end
+function ReqRobSprTopId()
+	local TopId = 0
+	for i, v in pairs(SPRITE_ROBE_IDs) do
+		if v > TopId then
+			TopId = v
+		end
+	end
+	return TopId
+end
+function SaveRobeTopLayer(index)
+	return Save_RobeTopLayer[index]
+end

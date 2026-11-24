@@ -1,0 +1,282 @@
+{
+    "QL84Dg": {
+        "en-US": "Booster Exchanger",
+        "pt-BR": "Trocador do Booster",
+        "es-ES": "Intercambiador del Booster"
+    },
+    "Qb84Dg": {
+        "en-US": "<Mega Booster>",
+        "pt-BR": "<Booster Mega>",
+        "es-ES": "<Booster Mega>"
+    },
+    "Qr84Dg": {
+        "en-US": "You cannot proceed with the conversation because you are carrying too many items.\nPlease organize your items and try again.",
+        "pt-BR": "Você não pode prosseguir com a conversa porque está carregando muitos itens.\nPor favor, organize seus itens e tente novamente.",
+        "es-ES": "No puedes continuar con la conversación porque estás llevando demasiados ítems.\nPor favor, organiza tus ítems e intenta de nuevo."
+    },
+    "Q784Dg": {
+        "en-US": "[Booster Exchanger]\nHello.\nI am introducing various products to adventurers who possess a Booster Call or Premium Booster Call.\nAnyone who is a Booster Call user can use this, but you are not a Booster Call user.\nIf there are any around you, please let them know~!",
+        "pt-BR": "[Trocador do Booster]\nOlá.\nEstou apresentando vários produtos para aventureiros que possuem um Chamado do Booster ou Chamado do Booster Premium.\nQualquer pessoa que seja usuária do Chamado do Booster pode usar isto, mas você não é um usuário do Chamado do Booster.\nSe houver alguém por perto, por favor avise~!",
+        "es-ES": "[Intercambiador del Booster]\nHola.\nEstoy presentando varios productos a aventureros que poseen un Llamado del Booster o Llamado del Booster Premium.\nCualquier persona que sea usuario del Llamado del Booster puede usar esto, pero tú no eres un usuario del Llamado del Booster.\nSi hay alguien cerca de ti, ¡por favor avísale~!"
+    },
+    "RL84Dg": {
+        "en-US": "[Booster Exchanger]\nHello!!\nI have prepared wonderful equipment for you, adventurer.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nOlá!!\nPreparei equipamentos maravilhosos para você, aventureiro.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\n¡¡Hola!!\nHe preparado equipos maravillosos para ti, aventurero.\n¡Tómate tu tiempo y explora!!"
+    },
+    "Rb84Dg": {
+        "en-US": "[Booster Exchanger]\nWhat would you like me to show you??",
+        "pt-BR": "[Trocador do Booster]\nO que você gostaria que eu mostrasse??",
+        "es-ES": "[Intercambiador del Booster]\n¿Qué te gustaría que te mostrara??"
+    },
+    "Rr84Dg": {
+        "en-US": "Booster Weapon",
+        "pt-BR": "Arma do Booster",
+        "es-ES": "Arma del Booster"
+    },
+    "R784Dg": {
+        "en-US": "Shadow Equipment",
+        "pt-BR": "Equipamento Shadow",
+        "es-ES": "Equipo Shadow"
+    },
+    "SL84Dg": {
+        "en-US": "Illusion Bound Equipment",
+        "pt-BR": "Equipamento Illusion Vinculado",
+        "es-ES": "Equipo Illusion Vinculado"
+    },
+    "Sb84Dg": {
+        "en-US": "Automatic Bound Equipment",
+        "pt-BR": "Equipamento Automatic Vinculado",
+        "es-ES": "Equipo Automatic Vinculado"
+    },
+    "Sr84Dg": {
+        "en-US": "Cancel",
+        "pt-BR": "Cancelar",
+        "es-ES": "Cancelar"
+    },
+    "S784Dg": {
+        "en-US": "[Booster Exchanger]\nShall I show you the ^FF0066Booster Weapons^000000??\nExchange requires a <ITEM>[Booster Weapon Exchange Ticket]<INFO>1000253</INFO></ITEM>!",
+        "pt-BR": "[Trocador do Booster]\nDevo mostrar as ^FF0066Armas do Booster^000000??\nA troca requer um <ITEM>[Cupom de Troca de Arma do Booster]<INFO>1000253</INFO></ITEM>!",
+        "es-ES": "[Intercambiador del Booster]\n¿Te muestro las ^FF0066Armas del Booster^000000??\n¡El intercambio requiere un <ITEM>[Cupón de Intercambio de Arma del Booster]<INFO>1000253</INFO></ITEM>!"
+    },
+    "TL84Dg": {
+        "en-US": "[Booster Exchanger]\nCould you tell me which job class weapon you would like??",
+        "pt-BR": "[Trocador do Booster]\nPoderia me dizer de qual classe de trabalho você gostaria da arma??",
+        "es-ES": "[Intercambiador del Booster]\n¿Podrías decirme de qué clase de trabajo te gustaría el arma??"
+    },
+    "Tb84Dg": {
+        "en-US": "Swordsman class",
+        "pt-BR": "Classe Swordsman",
+        "es-ES": "Clase Swordsman"
+    },
+    "Tr84Dg": {
+        "en-US": "Merchant class",
+        "pt-BR": "Classe Merchant",
+        "es-ES": "Clase Merchant"
+    },
+    "T784Dg": {
+        "en-US": "Thief class",
+        "pt-BR": "Classe Thief",
+        "es-ES": "Clase Thief"
+    },
+    "UL84Dg": {
+        "en-US": "Magician class",
+        "pt-BR": "Classe Magician",
+        "es-ES": "Clase Magician"
+    },
+    "Ub84Dg": {
+        "en-US": "Acolyte class",
+        "pt-BR": "Classe Acolyte",
+        "es-ES": "Clase Acolyte"
+    },
+    "Ur84Dg": {
+        "en-US": "Archer class",
+        "pt-BR": "Classe Archer",
+        "es-ES": "Clase Archer"
+    },
+    "U784Dg": {
+        "en-US": "Star Gladiator/Soul Linker class",
+        "pt-BR": "Classe Star Gladiator/Soul Linker",
+        "es-ES": "Clase Star Gladiator/Soul Linker"
+    },
+    "VL84Dg": {
+        "en-US": "Summoner/Ninja class",
+        "pt-BR": "Classe Summoner/Ninja",
+        "es-ES": "Clase Summoner/Ninja"
+    },
+    "Vb84Dg": {
+        "en-US": "Novice/Gunner class",
+        "pt-BR": "Classe Novice/Gunner",
+        "es-ES": "Clase Novice/Gunner"
+    },
+    "Vr84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Swordsman class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Swordsman.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Swordsman.\n¡Tómate tu tiempo y explora!!"
+    },
+    "V784Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Merchant class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Merchant.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Merchant.\n¡Tómate tu tiempo y explora!!"
+    },
+    "WL84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Thief class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Thief.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Thief.\n¡Tómate tu tiempo y explora!!"
+    },
+    "Wb84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Magician class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Magician.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Magician.\n¡Tómate tu tiempo y explora!!"
+    },
+    "Wr84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Acolyte class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Acolyte.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Acolyte.\n¡Tómate tu tiempo y explora!!"
+    },
+    "W784Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Archer class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos da classe Archer.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de la clase Archer.\n¡Tómate tu tiempo y explora!!"
+    },
+    "XL84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Star Gladiator and Soul Linker class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos das classes Star Gladiator e Soul Linker.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de las clases Star Gladiator y Soul Linker.\n¡Tómate tu tiempo y explora!!"
+    },
+    "Xb84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Summoner/Ninja class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos das classes Summoner/Ninja.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de las clases Summoner/Ninja.\n¡Tómate tu tiempo y explora!!"
+    },
+    "Xr84Dg": {
+        "en-US": "[Booster Exchanger]\nHere are the Novice/Gunner class equipment.\nTake your time and browse!!",
+        "pt-BR": "[Trocador do Booster]\nAqui estão os equipamentos das classes Novice/Gunner.\nFique à vontade para navegar!!",
+        "es-ES": "[Intercambiador del Booster]\nAquí están los equipos de las clases Novice/Gunner.\n¡Tómate tu tiempo y explora!!"
+    },
+    "X784Dg": {
+        "en-US": "[Booster Exchanger]\nPlease stop by again~!!",
+        "pt-BR": "[Trocador do Booster]\nPor favor, passe por aqui novamente~!!",
+        "es-ES": "[Intercambiador del Booster]\n¡¡Por favor, pasa por aquí nuevamente~!!"
+    },
+    "YL84Dg": {
+        "en-US": "[Booster Exchanger]\nShall I show you the ^FF0066Shadow Equipment^000000??\nExchange requires a <ITEM>[Booster Coin]<INFO>1000254</INFO></ITEM>!",
+        "pt-BR": "[Trocador do Booster]\nDevo mostrar o ^FF0066Equipamento Shadow^000000??\nA troca requer uma <ITEM>[Moeda do Booster]<INFO>1000254</INFO></ITEM>!",
+        "es-ES": "[Intercambiador del Booster]\n¿Te muestro el ^FF0066Equipo Shadow^000000??\n¡El intercambio requiere una <ITEM>[Moneda del Booster]<INFO>1000254</INFO></ITEM>!"
+    },
+    "Yb84Dg": {
+        "en-US": "[Booster Exchanger]\nShall I show you the ^FF0066Illusion Bound Equipment^000000??",
+        "pt-BR": "[Trocador do Booster]\nDevo mostrar o ^FF0066Equipamento Illusion Vinculado^000000??",
+        "es-ES": "[Intercambiador del Booster]\n¿Te muestro el ^FF0066Equipo Illusion Vinculado^000000??"
+    },
+    "Yr84Dg": {
+        "en-US": "[Booster Exchanger]\nThese equipment items have the same performance as the Illusion equipment that appears in Episode 17.1!",
+        "pt-BR": "[Trocador do Booster]\nEsses equipamentos têm o mesmo desempenho dos equipamentos Illusion que aparecem no Episódio 17.1!",
+        "es-ES": "[Intercambiador del Booster]\n¡Estos equipos tienen el mismo rendimiento que los equipos Illusion que aparecen en el Episodio 17.1!"
+    },
+    "Y784Dg": {
+        "en-US": "[Booster Exchanger]\nIf you want to use Illusion equipment in various combinations, it would be good to switch to the equipment directly provided in the episode!",
+        "pt-BR": "[Trocador do Booster]\nSe você quiser usar equipamentos Illusion em várias combinações, seria bom trocar para os equipamentos fornecidos diretamente no episódio!",
+        "es-ES": "[Intercambiador del Booster]\n¡Si quieres usar equipos Illusion en varias combinaciones, sería bueno cambiar a los equipos proporcionados directamente en el episodio!"
+    },
+    "ZL84Dg": {
+        "en-US": "[Booster Exchanger]\nFor equipment provided in the episode, please refer to <TIPBOX>[Illusion, OS Series]<INFO>4110</INFO></TIPBOX>.",
+        "pt-BR": "[Trocador do Booster]\nPara equipamentos fornecidos no episódio, consulte <TIPBOX>[Illusion, Série OS]<INFO>4110</INFO></TIPBOX>.",
+        "es-ES": "[Intercambiador del Booster]\nPara equipos proporcionados en el episodio, por favor consulta <TIPBOX>[Illusion, Serie OS]<INFO>4110</INFO></TIPBOX>."
+    },
+    "Zb84Dg": {
+        "en-US": "[Booster Exchanger]\nNow, would you like to exchange? Exchange requires an <ITEM>[Illusion Equipment Exchange Ticket]<INFO>1000994</INFO></ITEM>!",
+        "pt-BR": "[Trocador do Booster]\nAgora, deseja trocar? A troca requer um <ITEM>[Cupom de Troca de Equipamento Illusion]<INFO>1000994</INFO></ITEM>!",
+        "es-ES": "[Intercambiador del Booster]\nAhora, ¿deseas intercambiar? ¡El intercambio requiere un <ITEM>[Cupón de Intercambio de Equipo Illusion]<INFO>1000994</INFO></ITEM>!"
+    },
+    "Zr84Dg": {
+        "en-US": "[Booster Exchanger]\nBound Illusion equipment can only be exchanged by those who have completed the Episode 17.1 main quest.\nPlease confirm episode completion through the Booster Call.\nYou can receive bonus EXP.",
+        "pt-BR": "[Trocador do Booster]\nEquipamentos Illusion Vinculados só podem ser trocados por aqueles que completaram a missão principal do Episódio 17.1.\nPor favor, confirme a conclusão do episódio através do Chamado do Booster.\nVocê pode receber EXP bônus.",
+        "es-ES": "[Intercambiador del Booster]\nLos equipos Illusion Vinculados solo pueden ser intercambiados por aquellos que hayan completado la misión principal del Episodio 17.1.\nPor favor, confirma la finalización del episodio a través del Llamado del Booster.\nPuedes recibir EXP bonus."
+    },
+    "Z784Dg": {
+        "en-US": "[Booster Exchanger]\nYou must complete Episode 16 to progress through Episode 17.1!!",
+        "pt-BR": "[Trocador do Booster]\nVocê deve completar o Episódio 16 para progredir no Episódio 17.1!!",
+        "es-ES": "[Intercambiador del Booster]\n¡¡Debes completar el Episodio 16 para progresar en el Episodio 17.1!!"
+    },
+    "aL84Dg": {
+        "en-US": "[Booster Exchanger]\nYou can complete it by using the <ITEM>[Episode 16 Clear Ticket]<INFO>1000282</INFO></ITEM> provided in the Booster Pack (100)!!",
+        "pt-BR": "[Trocador do Booster]\nVocê pode completá-lo usando o <ITEM>[Cupom de Conclusão do Episódio 16]<INFO>1000282</INFO></ITEM> fornecido no Pacote Booster (100)!!",
+        "es-ES": "[Intercambiador del Booster]\n¡¡Puedes completarlo usando el <ITEM>[Cupón de Finalización del Episodio 16]<INFO>1000282</INFO></ITEM> proporcionado en el Paquete Booster (100)!!"
+    },
+    "ab84Dg": {
+        "en-US": "[Booster Exchanger]\nYou can check episode information through the Tip Box.\nPlease refer to <TIPBOX>[Episode 16]<INFO>4105</INFO></TIPBOX>\nand <TIPBOX>[Episode 17]<INFO>4106</INFO></TIPBOX>.",
+        "pt-BR": "[Trocador do Booster]\nVocê pode verificar as informações do episódio através da Caixa de Dicas.\nPor favor, consulte <TIPBOX>[Episódio 16]<INFO>4105</INFO></TIPBOX>\ne <TIPBOX>[Episódio 17]<INFO>4106</INFO></TIPBOX>.",
+        "es-ES": "[Intercambiador del Booster]\nPuedes verificar la información del episodio a través de la Caja de Consejos.\nPor favor, consulta <TIPBOX>[Episodio 16]<INFO>4105</INFO></TIPBOX>\ny <TIPBOX>[Episodio 17]<INFO>4106</INFO></TIPBOX>."
+    },
+    "ar84Dg": {
+        "en-US": "[Booster Exchanger]\nAutomatic Bound equipment exchange is provided exclusively to ^4D4DFFPremium Booster Call^000000 users.\nIf you upgrade your Booster Call, you can use the Premium Booster Call!",
+        "pt-BR": "[Trocador do Booster]\nA troca de equipamento Automatic Vinculado é fornecida exclusivamente para usuários do ^4D4DFFChamado do Booster Premium^000000.\nSe você fizer o upgrade do seu Chamado do Booster, poderá usar o Chamado do Booster Premium!",
+        "es-ES": "[Intercambiador del Booster]\nEl intercambio de equipo Automatic Vinculado se proporciona exclusivamente a usuarios del ^4D4DFFLlamado del Booster Premium^000000.\n¡Si actualizas tu Llamado del Booster, podrás usar el Llamado del Booster Premium!"
+    },
+    "a784Dg": {
+        "en-US": "[Booster Exchanger]\nShall I show you the ^FF0066Automatic Bound Equipment^000000??",
+        "pt-BR": "[Trocador do Booster]\nDevo mostrar o ^FF0066Equipamento Automatic Vinculado^000000??",
+        "es-ES": "[Intercambiador del Booster]\n¿Te muestro el ^FF0066Equipo Automatic Vinculado^000000??"
+    },
+    "bL84Dg": {
+        "en-US": "[Booster Exchanger]\nThese equipment items have the same performance as the Automatic equipment that appears in Episode 17.2!",
+        "pt-BR": "[Trocador do Booster]\nEsses equipamentos têm o mesmo desempenho dos equipamentos Automatic que aparecem no Episódio 17.2!",
+        "es-ES": "[Intercambiador del Booster]\n¡Estos equipos tienen el mismo rendimiento que los equipos Automatic que aparecen en el Episodio 17.2!"
+    },
+    "bb84Dg": {
+        "en-US": "[Booster Exchanger]\nIf you want to use Automatic equipment in various combinations, it would be good to switch to the equipment directly provided in the episode!",
+        "pt-BR": "[Trocador do Booster]\nSe você quiser usar equipamentos Automatic em várias combinações, seria bom trocar para os equipamentos fornecidos diretamente no episódio!",
+        "es-ES": "[Intercambiador del Booster]\n¡Si quieres usar equipos Automatic en varias combinaciones, sería bueno cambiar a los equipos proporcionados directamente en el episodio!"
+    },
+    "br84Dg": {
+        "en-US": "[Booster Exchanger]\nFor equipment provided in the episode, please refer to <TIPBOX>[Automatic]<INFO>4111</INFO></TIPBOX>.",
+        "pt-BR": "[Trocador do Booster]\nPara equipamentos fornecidos no episódio, consulte <TIPBOX>[Automatic]<INFO>4111</INFO></TIPBOX>.",
+        "es-ES": "[Intercambiador del Booster]\nPara equipos proporcionados en el episodio, por favor consulta <TIPBOX>[Automatic]<INFO>4111</INFO></TIPBOX>."
+    },
+    "b784Dg": {
+        "en-US": "[Booster Exchanger]\nNow, would you like to exchange? Exchange requires an <ITEM>[Automatic Equipment Exchange Ticket]<INFO>1000985</INFO></ITEM>!",
+        "pt-BR": "[Trocador do Booster]\nAgora, deseja trocar? A troca requer um <ITEM>[Cupom de Troca de Equipamento Automatic]<INFO>1000985</INFO></ITEM>!",
+        "es-ES": "[Intercambiador del Booster]\nAhora, ¿deseas intercambiar? ¡El intercambio requiere un <ITEM>[Cupón de Intercambio de Equipo Automatic]<INFO>1000985</INFO></ITEM>!"
+    },
+    "cL84Dg": {
+        "en-US": "[Booster Exchanger]\nBound Automatic equipment can only be exchanged by those who have completed the Episode 17.2 main quest.\nPlease confirm episode completion through the Booster Call.\nYou can receive bonus EXP.",
+        "pt-BR": "[Trocador do Booster]\nEquipamentos Automatic Vinculados só podem ser trocados por aqueles que completaram a missão principal do Episódio 17.2.\nPor favor, confirme a conclusão do episódio através do Chamado do Booster.\nVocê pode receber EXP bônus.",
+        "es-ES": "[Intercambiador del Booster]\nLos equipos Automatic Vinculados solo pueden ser intercambiados por aquellos que hayan completado la misión principal del Episodio 17.2.\nPor favor, confirma la finalización del episodio a través del Llamado del Booster.\nPuedes recibir EXP bonus."
+    },
+    "cb84Dg": {
+        "en-US": "[Booster Exchanger]\nYou must complete Episode 17.1 to progress through Episode 17.2.",
+        "pt-BR": "[Trocador do Booster]\nVocê deve completar o Episódio 17.1 para progredir no Episódio 17.2.",
+        "es-ES": "[Intercambiador del Booster]\nDebes completar el Episodio 17.1 para progresar en el Episodio 17.2."
+    },
+    "cr84Dg": {
+        "en-US": "[Booster Exchanger]\nYou can check episode information through the Tip Box.\nPlease refer to <TIPBOX>EP 17.1 Appears, Illusion<INFO>7055</INFO></TIPBOX>\nand <TIPBOX>EP 17.2 Legacy of the Wise One<INFO>7068</INFO></TIPBOX>.",
+        "pt-BR": "[Trocador do Booster]\nVocê pode verificar as informações do episódio através da Caixa de Dicas.\nPor favor, consulte <TIPBOX>EP 17.1 Aparece, Illusion<INFO>7055</INFO></TIPBOX>\ne <TIPBOX>EP 17.2 Legado do Sábio<INFO>7068</INFO></TIPBOX>.",
+        "es-ES": "[Intercambiador del Booster]\nPuedes verificar la información del episodio a través de la Caja de Consejos.\nPor favor, consulta <TIPBOX>EP 17.1 Aparece, Illusion<INFO>7055</INFO></TIPBOX>\ny <TIPBOX>EP 17.2 Legado del Sabio<INFO>7068</INFO></TIPBOX>."
+    },
+    "c784Dg": {
+        "en-US": "Booster Guide",
+        "pt-BR": "Guia do Booster",
+        "es-ES": "Guía del Booster"
+    },
+    "dL84Dg": {
+        "en-US": "[Booster Guide]\nHello! Adventurer using the Booster service!\nAre you looking for the exclusive merchant, Job Change Agent, or Reset Service?",
+        "pt-BR": "[Guia do Booster]\nOlá! Aventureiro usando o serviço do Booster!\nEstá procurando o mercador exclusivo, o Agente de Mudança de Classe ou o Serviço de Reset?",
+        "es-ES": "[Guía del Booster]\n¡Hola! ¡Aventurero usando el servicio del Booster!\n¿Estás buscando al mercader exclusivo, al Agente de Cambio de Clase o el Servicio de Reinicio?"
+    },
+    "db84Dg": {
+        "en-US": "[Booster Guide]\nStarting this time, the Booster support system has changed, and all the guides who will assist you\nhave moved to the <NAVI>[Adventurer Convenience Center]<INFO>prt_in,38,95,0,101,0</INFO></NAVI>.",
+        "pt-BR": "[Guia do Booster]\nA partir de agora, o sistema de suporte do Booster mudou, e todos os guias que irão ajudá-lo\nse mudaram para o <NAVI>[Centro de Conveniência do Aventureiro]<INFO>prt_in,38,95,0,101,0</INFO></NAVI>.",
+        "es-ES": "[Guía del Booster]\nA partir de ahora, el sistema de soporte del Booster ha cambiado, y todos los guías que te ayudarán\nse han mudado al <NAVI>[Centro de Conveniencia del Aventurero]<INFO>prt_in,38,95,0,101,0</INFO></NAVI>."
+    },
+    "dr84Dg": {
+        "en-US": "[Booster Guide]\nI will connect the navigation for you, so please go.\nIt is near the Prontera Fountain Square.",
+        "pt-BR": "[Guia do Booster]\nVou conectar a navegação para você, então por favor vá.\nFica perto da Praça da Fonte de Prontera.",
+        "es-ES": "[Guía del Booster]\nTe conectaré la navegación, así que por favor ve.\nEstá cerca de la Plaza de la Fuente de Prontera."
+    },
+    "d784Dg": {
+        "en-US": "[Booster Guide]\nHello!\nI provide brief guidance to adventurers using the Booster Call.\nYou are not a Booster Call user~!",
+        "pt-BR": "[Guia do Booster]\nOlá!\nEstou fornecendo orientações breves para aventureiros que usam o Chamado do Booster.\nVocê não é um usuário do Chamado do Booster~!",
+        "es-ES": "[Guía del Booster]\n¡Hola!\nEstoy proporcionando orientación breve a aventureros que usan el Llamado del Booster.\n¡No eres un usuario del Llamado del Booster~!"
+    }
+}

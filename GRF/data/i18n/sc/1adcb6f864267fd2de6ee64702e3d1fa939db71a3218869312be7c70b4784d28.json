@@ -1,0 +1,902 @@
+{
+    "ALI1Dg": {
+        "en-US": "Mega Booster Job Change Agent",
+        "pt-BR": "Agente de Mudança de Classe do Booster Mega",
+        "es-ES": "Agente de Cambio de Clase del Booster Mega"
+    },
+    "AbI1Dg": {
+        "en-US": "<Mega Booster>",
+        "pt-BR": "<Booster Mega>",
+        "es-ES": "<Booster Mega>"
+    },
+    "ArI1Dg": {
+        "en-US": "[Job Change Agent]\nIf you have a Booster Call or Premium Booster Call, I will kindly assist you with all matters related to job changing.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSe você tiver um Chamado do Booster ou Chamado do Booster Premium, vou ajudá-lo atenciosamente com todos os assuntos relacionados à mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nSi tienes un Llamado del Booster o Llamado del Booster Premium, te ayudaré atentamente con todos los asuntos relacionados con el cambio de clase."
+    },
+    "A7I1Dg": {
+        "en-US": "[Job Change Agent]\nBut... you are a ^0000CDBaby^000000? I cannot provide support for those who are Babies.\nIf you go to the <NAVI>[Civil Office]<INFO>prt_in,282,171,0,101,0</INFO></NAVI> and ^0000CDbecome independent^0000CD, I will help you change jobs. Alternatively, you could go directly to a Job Change Office to change jobs.",
+        "pt-BR": "[Agente de Mudança de Classe]\nMas... você é um ^0000CDBebê^000000? Não posso oferecer suporte para aqueles que são Bebês.\nSe você for ao <NAVI>[Cartório]<INFO>prt_in,282,171,0,101,0</INFO></NAVI> e ^0000CDse tornar independente^0000CD, eu o ajudarei a mudar de classe. Alternativamente, você pode ir diretamente a um Escritório de Mudança de Classe para mudar de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nPero... ¿eres un ^0000CDBebé^000000? No puedo ofrecer soporte para aquellos que son Bebés.\nSi vas al <NAVI>[Oficina Civil]<INFO>prt_in,282,171,0,101,0</INFO></NAVI> y ^0000CDte vuelves independiente^0000CD, te ayudaré a cambiar de clase. Alternativamente, puedes ir directamente a una Oficina de Cambio de Clase para cambiar de clase."
+    },
+    "BLI1Dg": {
+        "en-US": "[Job Change Agent]\nYou are not carrying a <ITEM>[Booster Call]<INFO>100337</INFO></ITEM> or <ITEM>[Premium Booster Call]<INFO>101473</INFO></ITEM>. Unfortunately, you are not eligible for my assistance.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê não está carregando um <ITEM>[Chamado do Booster]<INFO>100337</INFO></ITEM> ou <ITEM>[Chamado do Booster Premium]<INFO>101473</INFO></ITEM>. Infelizmente, você não é elegível para minha assistência.",
+        "es-ES": "[Agente de Cambio de Clase]\nNo estás llevando un <ITEM>[Llamado del Booster]<INFO>100337</INFO></ITEM> o <ITEM>[Llamado del Booster Premium]<INFO>101473</INFO></ITEM>. Lamentablemente, no eres elegible para mi asistencia."
+    },
+    "BbI1Dg": {
+        "en-US": "[Job Change Agent]\nIt seems you didn't properly learn the quest skill previously. I will take care of that part first.",
+        "pt-BR": "[Agente de Mudança de Classe]\nParece que você não aprendeu corretamente a habilidade de quest anteriormente. Vou cuidar dessa parte primeiro.",
+        "es-ES": "[Agente de Cambio de Clase]\nParece que no aprendiste correctamente la habilidad de quest anteriormente. Me encargaré de esa parte primero."
+    },
+    "BrI1Dg": {
+        "en-US": "[Job Change Agent]\nYou currently have no information on quest skills. From now on, you can learn them normally from the person who teaches quest skills.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê atualmente não tem informações sobre habilidades de quest. De agora em diante, você pode aprendê-las normalmente com a pessoa que ensina habilidades de quest.",
+        "es-ES": "[Agente de Cambio de Clase]\nActualmente no tienes información sobre habilidades de quest. De ahora en adelante, puedes aprenderlas normalmente de la persona que enseña habilidades de quest."
+    },
+    "B7I1Dg": {
+        "en-US": "Please change my job.",
+        "pt-BR": "Por favor, mude minha classe.",
+        "es-ES": "Por favor, cambia mi clase."
+    },
+    "CLI1Dg": {
+        "en-US": "What are the job change requirements?",
+        "pt-BR": "Quais são os requisitos de mudança de classe?",
+        "es-ES": "¿Cuáles son los requisitos de cambio de clase?"
+    },
+    "CbI1Dg": {
+        "en-US": "[Job Change Agent]\nYou're curious about the job change requirements? Which tier of job change are you curious about?",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê está curioso sobre os requisitos de mudança de classe? Qual tier de mudança de classe você quer saber?",
+        "es-ES": "[Agente de Cambio de Clase]\n¿Tienes curiosidad sobre los requisitos de cambio de clase? ¿Qué tier de cambio de clase quieres saber?"
+    },
+    "CrI1Dg": {
+        "en-US": "1st Job and Expanded Job Change",
+        "pt-BR": "Mudança para 1ª Classe e Classe Expandida",
+        "es-ES": "Cambio a 1ª Clase y Clase Expandida"
+    },
+    "C7I1Dg": {
+        "en-US": "2nd Job Change",
+        "pt-BR": "Mudança para 2ª Classe",
+        "es-ES": "Cambio a 2ª Clase"
+    },
+    "DLI1Dg": {
+        "en-US": "Transcendence",
+        "pt-BR": "Transcendência",
+        "es-ES": "Trascendencia"
+    },
+    "DbI1Dg": {
+        "en-US": "3rd Job Change",
+        "pt-BR": "Mudança para 3ª Classe",
+        "es-ES": "Cambio a 3ª Clase"
+    },
+    "DrI1Dg": {
+        "en-US": "Super Expanded Job Change",
+        "pt-BR": "Mudança para Classe Super Expandida",
+        "es-ES": "Cambio a Clase Súper Expandida"
+    },
+    "D7I1Dg": {
+        "en-US": "Never mind.",
+        "pt-BR": "Deixa pra lá.",
+        "es-ES": "Déjalo así."
+    },
+    "ELI1Dg": {
+        "en-US": "[Job Change Agent]\nThe requirements for ^0000CDchanging to a 1st Job or Expanded Job^000000 are very simple. You need ^0000CDJob Level 10^000000 and ^0000CDno remaining Skill Points^000000.\nHowever, if you wish to change to Super Novice, you must raise your ^0000CDBase Level to 45^000000.",
+        "pt-BR": "[Agente de Mudança de Classe]\nOs requisitos para ^0000CDmudar para uma 1ª Classe ou Classe Expandida^000000 são muito simples. Você precisa de ^0000CDNível de Classe 10^000000 e ^0000CDnenhum Ponto de Habilidade restante^000000.\nNo entanto, se você deseja mudar para Super Novice, deve subir seu ^0000CDNível Base para 45^000000.",
+        "es-ES": "[Agente de Cambio de Clase]\nLos requisitos para ^0000CDcambiar a una 1ª Clase o Clase Expandida^000000 son muy simples. Necesitas ^0000CDNivel de Clase 10^000000 y ^0000CDningún Punto de Habilidad restante^000000.\nSin embargo, si deseas cambiar a Super Novice, debes subir tu ^0000CDNivel Base a 45^000000."
+    },
+    "EbI1Dg": {
+        "en-US": "[Job Change Agent]\nIf you meet those requirements, I will perform the 1st Job Change for Booster Call holders only.\nI ^0000CDcannot assist with 1st Job Changes after Transcendence^000000, but I will guide you to the respective Job Change Office.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSe você atender a esses requisitos, realizarei a Mudança de 1ª Classe apenas para portadores do Chamado do Booster.\n^0000CDNão posso ajudar com Mudanças de 1ª Classe após a Transcendência^000000, mas vou guiá-lo ao respectivo Escritório de Mudança de Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nSi cumples con esos requisitos, realizaré el Cambio de 1ª Clase solo para portadores del Llamado del Booster.\n^0000CDNo puedo ayudar con Cambios de 1ª Clase después de la Trascendencia^000000, pero te guiaré a la respectiva Oficina de Cambio de Clase."
+    },
+    "ErI1Dg": {
+        "en-US": "[Job Change Agent]\nYou're curious about the requirements for ^0000CDchanging to a 2nd Job^000000.\n2nd Job Changes are for those who have a ^0000CD1st Job^000000.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê está curioso sobre os requisitos para ^0000CDmudar para uma 2ª Classe^000000.\nAs Mudanças de 2ª Classe são para aqueles que têm uma ^0000CD1ª Classe^000000.",
+        "es-ES": "[Agente de Cambio de Clase]\nTienes curiosidad sobre los requisitos para ^0000CDcambiar a una 2ª Clase^000000.\nLos Cambios de 2ª Clase son para aquellos que tienen una ^0000CD1ª Clase^000000."
+    },
+    "E7I1Dg": {
+        "en-US": "[Job Change Agent]\nYour ^0000CDJob Level must be 50^000000 and you must have ^0000CDno remaining Skill Points^000000 to change jobs.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu ^0000CDNível de Classe deve ser 50^000000 e você deve ter ^0000CDnenhum Ponto de Habilidade restante^000000 para mudar de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu ^0000CDNivel de Clase debe ser 50^000000 y debes tener ^0000CDningún Punto de Habilidad restante^000000 para cambiar de clase."
+    },
+    "FLI1Dg": {
+        "en-US": "[Job Change Agent]\nIf you meet those requirements, I will perform the 2nd Job Change for Booster Call holders only.\nI ^0000CDcannot assist with 2nd Job Changes after Transcendence^000000, but I will help you raise your Base Level and Job Level, and guide you to Valhalla, the job change location.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSe você atender a esses requisitos, realizarei a Mudança de 2ª Classe apenas para portadores do Chamado do Booster.\n^0000CDNão posso ajudar com Mudanças de 2ª Classe após a Transcendência^000000, mas vou ajudá-lo a subir seu Nível Base e Nível de Classe, e guiá-lo a Valhalla, o local de mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nSi cumples con esos requisitos, realizaré el Cambio de 2ª Clase solo para portadores del Llamado del Booster.\n^0000CDNo puedo ayudar con Cambios de 2ª Clase después de la Trascendencia^000000, pero te ayudaré a subir tu Nivel Base y Nivel de Clase, y te guiaré a Valhalla, el lugar de cambio de clase."
+    },
+    "FbI1Dg": {
+        "en-US": "[Job Change Agent]\nYou're curious about the ^0000CDTranscendence^000000 requirements.\nTranscendence is for those who have a ^0000CD2nd Job^000000.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê está curioso sobre os requisitos de ^0000CDTranscendência^000000.\nA Transcendência é para aqueles que têm uma ^0000CD2ª Classe^000000.",
+        "es-ES": "[Agente de Cambio de Clase]\nTienes curiosidad sobre los requisitos de ^0000CDTrascendencia^000000.\nLa Trascendencia es para aquellos que tienen una ^0000CD2ª Clase^000000."
+    },
+    "FrI1Dg": {
+        "en-US": "[Job Change Agent]\nYou must reach ^0000CDBase Level 99^000000, and your ^0000CDJob Level must be 50^000000, with ^0000CDno remaining Skill Points^000000 to transcend.\nIf your Base Level and Job Level are insufficient, I will also help you level up.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê deve alcançar ^0000CDNível Base 99^000000, e seu ^0000CDNível de Classe deve ser 50^000000, com ^0000CDnenhum Ponto de Habilidade restante^000000 para transcender.\nSe seu Nível Base e Nível de Classe estiverem insuficientes, também ajudarei você a subir de nível.",
+        "es-ES": "[Agente de Cambio de Clase]\nDebes alcanzar ^0000CDNivel Base 99^000000, y tu ^0000CDNivel de Clase debe ser 50^000000, con ^0000CDningún Punto de Habilidad restante^000000 para trascender.\nSi tu Nivel Base y Nivel de Clase son insuficientes, también te ayudaré a subir de nivel."
+    },
+    "F7I1Dg": {
+        "en-US": "[Job Change Agent]\nIf you meet those requirements, I will guide Booster Call holders to Valhalla, the Transcendence location.\nFor Booster Call holders, the cost and quest requirements for Transcendence are waived, so you can go comfortably.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSe você atender a esses requisitos, guiarei portadores do Chamado do Booster a Valhalla, o local de Transcendência.\nPara portadores do Chamado do Booster, o custo e os requisitos de quest para a Transcendência são dispensados, então você pode ir tranquilamente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSi cumples con esos requisitos, guiaré a los portadores del Llamado del Booster a Valhalla, el lugar de Trascendencia.\nPara portadores del Llamado del Booster, el costo y los requisitos de quest para la Trascendencia están exentos, así que puedes ir tranquilamente."
+    },
+    "GLI1Dg": {
+        "en-US": "[Job Change Agent]\nYou're curious about the requirements for ^0000CDchanging to a 3rd Job^000000.\n3rd Job Changes are for those who have a ^0000CD2nd Job^000000.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê está curioso sobre os requisitos para ^0000CDmudar para uma 3ª Classe^000000.\nAs Mudanças de 3ª Classe são para aqueles que têm uma ^0000CD2ª Classe^000000.",
+        "es-ES": "[Agente de Cambio de Clase]\nTienes curiosidad sobre los requisitos para ^0000CDcambiar a una 3ª Clase^000000.\nLos Cambios de 3ª Clase son para aquellos que tienen una ^0000CD2ª Clase^000000."
+    },
+    "GbI1Dg": {
+        "en-US": "[Job Change Agent]\nYou must reach ^0000CDBase Level 99^000000, and your ^0000CDJob Level must be 70^000000. Naturally, you must have ^0000CDno remaining Skill Points^000000.\nIf your Base Level and Job Level are insufficient, I will also help you level up.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê deve alcançar ^0000CDNível Base 99^000000, e seu ^0000CDNível de Classe deve ser 70^000000. Naturalmente, você deve ter ^0000CDnenhum Ponto de Habilidade restante^000000.\nSe seu Nível Base e Nível de Classe estiverem insuficientes, também ajudarei você a subir de nível.",
+        "es-ES": "[Agente de Cambio de Clase]\nDebes alcanzar ^0000CDNivel Base 99^000000, y tu ^0000CDNivel de Clase debe ser 70^000000. Naturalmente, debes tener ^0000CDningún Punto de Habilidad restante^000000.\nSi tu Nivel Base y Nivel de Clase son insuficientes, también te ayudaré a subir de nivel."
+    },
+    "GrI1Dg": {
+        "en-US": "[Job Change Agent]\nIf you meet those requirements, I will perform the job change for Booster Call holders only.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSe você atender a esses requisitos, realizarei a mudança de classe apenas para portadores do Chamado do Booster.",
+        "es-ES": "[Agente de Cambio de Clase]\nSi cumples con esos requisitos, realizaré el cambio de clase solo para portadores del Llamado del Booster."
+    },
+    "G7I1Dg": {
+        "en-US": "[Job Change Agent]\nYou're curious about the requirements for changing to a higher job of the Expanded Job group.\nThe job change requirements for the Expanded Job group differ slightly depending on your current job.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê está curioso sobre os requisitos para mudar para uma classe superior do grupo de Classes Expandidas.\nOs requisitos de mudança de classe para o grupo de Classes Expandidas diferem ligeiramente dependendo da sua classe atual.",
+        "es-ES": "[Agente de Cambio de Clase]\nTienes curiosidad sobre los requisitos para cambiar a una clase superior del grupo de Clases Expandidas.\nLos requisitos de cambio de clase para el grupo de Clases Expandidas difieren ligeramente dependiendo de tu clase actual."
+    },
+    "HLI1Dg": {
+        "en-US": "[Job Change Agent]\n^0000CDFirst, Taekwon requires Job Level 50^000000 to change jobs.\n^0000CDStar Gladiator and Soul Reaper require Base Level 99 and Job Level 50^000000 to change jobs.",
+        "pt-BR": "[Agente de Mudança de Classe]\n^0000CDPrimeiro, Taekwon requer Nível de Classe 50^000000 para mudar de classe.\n^0000CDStar Gladiator e Soul Reaper requerem Nível Base 99 e Nível de Classe 50^000000 para mudar de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n^0000CDPrimero, Taekwon requiere Nivel de Clase 50^000000 para cambiar de clase.\n^0000CDStar Gladiator y Soul Reaper requieren Nivel Base 99 y Nivel de Clase 50^000000 para cambiar de clase."
+    },
+    "HbI1Dg": {
+        "en-US": "[Job Change Agent]\n^0000CDSuper Novice requires Base Level 99 and Job Level 99^000000 to change jobs.",
+        "pt-BR": "[Agente de Mudança de Classe]\n^0000CDSuper Novice requer Nível Base 99 e Nível de Classe 99^000000 para mudar de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n^0000CDSuper Novice requiere Nivel Base 99 y Nivel de Clase 99^000000 para cambiar de clase."
+    },
+    "HrI1Dg": {
+        "en-US": "[Job Change Agent]\n^0000CDThe remaining Expanded Job group requires Base Level 99 and Job Level 70^000000 to change jobs.",
+        "pt-BR": "[Agente de Mudança de Classe]\n^0000CDO restante do grupo de Classes Expandidas requer Nível Base 99 e Nível de Classe 70^000000 para mudar de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n^0000CDEl resto del grupo de Clases Expandidas requiere Nivel Base 99 y Nivel de Clase 70^000000 para cambiar de clase."
+    },
+    "H7I1Dg": {
+        "en-US": "[Job Change Agent]\n^0000CDAs a common requirement, you must have no remaining Skill Points^000000 at the time of the job change.",
+        "pt-BR": "[Agente de Mudança de Classe]\n^0000CDComo requisito comum, você deve ter nenhum Ponto de Habilidade restante^000000 no momento da mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n^0000CDComo requisito común, debes tener ningún Punto de Habilidad restante^000000 en el momento del cambio de clase."
+    },
+    "ILI1Dg": {
+        "en-US": "[Job Change Agent]\nUnderstood. Then please come find me again if you need help with a job change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEntendido. Então, por favor, venha me encontrar novamente se precisar de ajuda com uma mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nEntendido. Entonces, por favor, ven a buscarme nuevamente si necesitas ayuda con un cambio de clase."
+    },
+    "IbI1Dg": {
+        "en-US": "[Job Change Agent]\nUnderstood. Then, before I assist with the job change, I will check a few necessary things.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEntendido. Então, antes de ajudá-lo com a mudança de classe, vou verificar algumas coisas necessárias.",
+        "es-ES": "[Agente de Cambio de Clase]\nEntendido. Entonces, antes de ayudarte con el cambio de clase, verificaré algunas cosas necesarias."
+    },
+    "IrI1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... To change jobs, you must first dismount from your mount.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Para mudar de classe, você deve primeiro desmontar da sua montaria.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Para cambiar de clase, primero debes desmontarte de tu montura."
+    },
+    "I7I1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... To change jobs, it would be best to first release your Cart or Falcon.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Para mudar de classe, seria melhor primeiro liberar seu Carrinho ou Falcão.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Para cambiar de clase, sería mejor primero liberar tu Carrito o Halcón."
+    },
+    "JLI1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient to change jobs. The 1st Job Change requirement is ^0000CDJob Level 10^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente para mudar de classe. O requisito de Mudança de 1ª Classe é ^0000CDNível de Classe 10^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente para cambiar de clase. El requisito de Cambio de 1ª Clase es ^0000CDNivel de Clase 10^000000. Por favor, sube un poco más y vuelve."
+    },
+    "JbI1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... Your Job Level is sufficient, but you haven't learned the basic skills. Please learn ^0000CDall basic skills^000000 and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Seu Nível de Classe é suficiente, mas você não aprendeu as habilidades básicas. Por favor, aprenda ^0000CDtodas as habilidades básicas^000000 e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Tu Nivel de Clase es suficiente, pero no has aprendido las habilidades básicas. Por favor, aprende ^0000CDtodas las habilidades básicas^000000 y vuelve."
+    },
+    "JrI1Dg": {
+        "en-US": "[Job Change Agent]\nGood. All conditions are perfect. I can help you change jobs right now. Would you like to change jobs?",
+        "pt-BR": "[Agente de Mudança de Classe]\nBom. Todas as condições estão perfeitas. Posso ajudá-lo a mudar de classe agora mesmo. Você gostaria de mudar de classe?",
+        "es-ES": "[Agente de Cambio de Clase]\nBien. Todas las condiciones están perfectas. Puedo ayudarte a cambiar de clase ahora mismo. ¿Te gustaría cambiar de clase?"
+    },
+    "J7I1Dg": {
+        "en-US": "Yes.",
+        "pt-BR": "Sim.",
+        "es-ES": "Sí."
+    },
+    "KLI1Dg": {
+        "en-US": "Not right now...",
+        "pt-BR": "Agora não...",
+        "es-ES": "Ahora no..."
+    },
+    "KbI1Dg": {
+        "en-US": "[Job Change Agent]\nIt seems you have something to prepare. Please come find me again later.",
+        "pt-BR": "[Agente de Mudança de Classe]\nParece que você tem algo a preparar. Por favor, venha me encontrar novamente mais tarde.",
+        "es-ES": "[Agente de Cambio de Clase]\nParece que tienes algo que preparar. Por favor, ven a buscarme nuevamente más tarde."
+    },
+    "KrI1Dg": {
+        "en-US": "[Job Change Agent]\nThe jobs you can currently change to are as follows. Which job would you like me to help you change to?",
+        "pt-BR": "[Agente de Mudança de Classe]\nAs classes para as quais você pode mudar atualmente são as seguintes. Para qual classe você gostaria que eu ajudasse a mudar?",
+        "es-ES": "[Agente de Cambio de Clase]\nLas clases a las que puedes cambiar actualmente son las siguientes. ¿A qué clase te gustaría que te ayudara a cambiar?"
+    },
+    "K7I1Dg": {
+        "en-US": "Let me think a bit more.",
+        "pt-BR": "Vou pensar um pouco mais.",
+        "es-ES": "Voy a pensar un poco más."
+    },
+    "LLI1Dg": {
+        "en-US": "Swordsman",
+        "pt-BR": "Swordsman",
+        "es-ES": "Swordsman"
+    },
+    "LbI1Dg": {
+        "en-US": "Merchant",
+        "pt-BR": "Merchant",
+        "es-ES": "Merchant"
+    },
+    "LrI1Dg": {
+        "en-US": "Thief",
+        "pt-BR": "Thief",
+        "es-ES": "Thief"
+    },
+    "L7I1Dg": {
+        "en-US": "Mage",
+        "pt-BR": "Mage",
+        "es-ES": "Mage"
+    },
+    "MLI1Dg": {
+        "en-US": "Acolyte",
+        "pt-BR": "Acolyte",
+        "es-ES": "Acolyte"
+    },
+    "MbI1Dg": {
+        "en-US": "Archer",
+        "pt-BR": "Archer",
+        "es-ES": "Archer"
+    },
+    "MrI1Dg": {
+        "en-US": "Taekwon",
+        "pt-BR": "Taekwon",
+        "es-ES": "Taekwon"
+    },
+    "M7I1Dg": {
+        "en-US": "Ninja",
+        "pt-BR": "Ninja",
+        "es-ES": "Ninja"
+    },
+    "NLI1Dg": {
+        "en-US": "Gunslinger",
+        "pt-BR": "Gunslinger",
+        "es-ES": "Gunslinger"
+    },
+    "NbI1Dg": {
+        "en-US": "Super Novice",
+        "pt-BR": "Super Novice",
+        "es-ES": "Super Novice"
+    },
+    "NrI1Dg": {
+        "en-US": "[Job Change Agent]\nChoosing a job requires careful consideration. Please come find me again after thinking it through sufficiently.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEscolher uma classe requer consideração cuidadosa. Por favor, venha me encontrar novamente após pensar bem.",
+        "es-ES": "[Agente de Cambio de Clase]\nElegir una clase requiere una consideración cuidadosa. Por favor, ven a buscarme nuevamente después de pensarlo bien."
+    },
+    "N7I1Dg": {
+        "en-US": "Swordsman",
+        "pt-BR": "Swordsman",
+        "es-ES": "Swordsman"
+    },
+    "OLI1Dg": {
+        "en-US": "Merchant",
+        "pt-BR": "Merchant",
+        "es-ES": "Merchant"
+    },
+    "ObI1Dg": {
+        "en-US": "Thief",
+        "pt-BR": "Thief",
+        "es-ES": "Thief"
+    },
+    "OrI1Dg": {
+        "en-US": "Mage",
+        "pt-BR": "Mage",
+        "es-ES": "Mage"
+    },
+    "O7I1Dg": {
+        "en-US": "Acolyte",
+        "pt-BR": "Acolyte",
+        "es-ES": "Acolyte"
+    },
+    "PLI1Dg": {
+        "en-US": "Archer",
+        "pt-BR": "Archer",
+        "es-ES": "Archer"
+    },
+    "PbI1Dg": {
+        "en-US": "Taekwon",
+        "pt-BR": "Taekwon",
+        "es-ES": "Taekwon"
+    },
+    "PrI1Dg": {
+        "en-US": "Ninja",
+        "pt-BR": "Ninja",
+        "es-ES": "Ninja"
+    },
+    "P7I1Dg": {
+        "en-US": "Gunslinger",
+        "pt-BR": "Gunslinger",
+        "es-ES": "Gunslinger"
+    },
+    "QLI1Dg": {
+        "en-US": "Super Novice",
+        "pt-BR": "Super Novice",
+        "es-ES": "Super Novice"
+    },
+    "QbI1Dg": {
+        "en-US": "[Job Change Agent]\nSuper Novice... However, your Base Level is a bit insufficient to become a Super Novice. The Super Novice job change requirement is ^0000CDBase Level 45^000000. You'll need to raise it a bit more.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSuper Novice... No entanto, seu Nível Base está um pouco insuficiente para se tornar um Super Novice. O requisito de mudança de classe para Super Novice é ^0000CDNível Base 45^000000. Você precisará subir um pouco mais.",
+        "es-ES": "[Agente de Cambio de Clase]\nSuper Novice... Sin embargo, tu Nivel Base está un poco insuficiente para convertirte en Super Novice. El requisito de cambio de clase para Super Novice es ^0000CDNivel Base 45^000000. Necesitarás subir un poco más."
+    },
+    "QrI1Dg": {
+        "en-US": "[Job Change Agent]\nThe job you wish to change to is {0}, correct? You can only choose once and it cannot be undone, so please decide carefully.",
+        "pt-BR": "[Agente de Mudança de Classe]\nA classe para a qual você deseja mudar é {0}, correto? Você só pode escolher uma vez e não pode ser desfeito, então por favor decida com cuidado.",
+        "es-ES": "[Agente de Cambio de Clase]\nLa clase a la que deseas cambiar es {0}, ¿correcto? Solo puedes elegir una vez y no se puede deshacer, así que por favor decide con cuidado."
+    },
+    "Q7I1Dg": {
+        "en-US": "That's right! Please change my job.",
+        "pt-BR": "Isso mesmo! Por favor, mude minha classe.",
+        "es-ES": "¡Así es! Por favor, cambia mi clase."
+    },
+    "RLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to {0}.\nThen, please come find me again when it's time for your 2nd Job Change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para {0}.\nEntão, por favor, venha me encontrar novamente quando for hora da sua Mudança de 2ª Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a {0}.\nEntonces, por favor, ven a buscarme nuevamente cuando sea hora de tu Cambio de 2ª Clase."
+    },
+    "RbI1Dg": {
+        "en-US": "You cannot proceed with the conversation because you are carrying too many items.\nPlease organize your items and try again.",
+        "pt-BR": "Você não pode prosseguir com a conversa porque está carregando muitos itens.\nPor favor, organize seus itens e tente novamente.",
+        "es-ES": "No puedes continuar con la conversación porque estás llevando demasiados ítems.\nPor favor, organiza tus ítems e intenta de nuevo."
+    },
+    "RrI1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient to change jobs. The 2nd Job Change requirement is ^0000CDJob Level 50^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente para mudar de classe. O requisito de Mudança de 2ª Classe é ^0000CDNível de Classe 50^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente para cambiar de clase. El requisito de Cambio de 2ª Clase es ^0000CDNivel de Clase 50^000000. Por favor, sube un poco más y vuelve."
+    },
+    "R7I1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... You raised your Job Level to 50, but you ^0000CDstill have Skill Points remaining^000000. Please consume all your Skill Points and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Você subiu seu Nível de Classe para 50, mas você ^0000CDainda tem Pontos de Habilidade restantes^000000. Por favor, consuma todos os seus Pontos de Habilidade e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Subiste tu Nivel de Clase a 50, pero ^0000CDaún tienes Puntos de Habilidad restantes^000000. Por favor, consume todos tus Puntos de Habilidad y vuelve."
+    },
+    "SLI1Dg": {
+        "en-US": "Swordsman",
+        "pt-BR": "Swordsman",
+        "es-ES": "Swordsman"
+    },
+    "SbI1Dg": {
+        "en-US": "Knight",
+        "pt-BR": "Knight",
+        "es-ES": "Knight"
+    },
+    "SrI1Dg": {
+        "en-US": "Crusader",
+        "pt-BR": "Crusader",
+        "es-ES": "Crusader"
+    },
+    "S7I1Dg": {
+        "en-US": "Merchant",
+        "pt-BR": "Merchant",
+        "es-ES": "Merchant"
+    },
+    "TLI1Dg": {
+        "en-US": "Blacksmith",
+        "pt-BR": "Blacksmith",
+        "es-ES": "Blacksmith"
+    },
+    "TbI1Dg": {
+        "en-US": "Alchemist",
+        "pt-BR": "Alchemist",
+        "es-ES": "Alchemist"
+    },
+    "TrI1Dg": {
+        "en-US": "Thief",
+        "pt-BR": "Thief",
+        "es-ES": "Thief"
+    },
+    "T7I1Dg": {
+        "en-US": "Assassin",
+        "pt-BR": "Assassin",
+        "es-ES": "Assassin"
+    },
+    "ULI1Dg": {
+        "en-US": "Rogue",
+        "pt-BR": "Rogue",
+        "es-ES": "Rogue"
+    },
+    "UbI1Dg": {
+        "en-US": "Magician",
+        "pt-BR": "Magician",
+        "es-ES": "Magician"
+    },
+    "UrI1Dg": {
+        "en-US": "Wizard",
+        "pt-BR": "Wizard",
+        "es-ES": "Wizard"
+    },
+    "U7I1Dg": {
+        "en-US": "Sage",
+        "pt-BR": "Sage",
+        "es-ES": "Sage"
+    },
+    "VLI1Dg": {
+        "en-US": "Acolyte",
+        "pt-BR": "Acolyte",
+        "es-ES": "Acolyte"
+    },
+    "VbI1Dg": {
+        "en-US": "Priest",
+        "pt-BR": "Priest",
+        "es-ES": "Priest"
+    },
+    "VrI1Dg": {
+        "en-US": "Monk",
+        "pt-BR": "Monk",
+        "es-ES": "Monk"
+    },
+    "V7I1Dg": {
+        "en-US": "Archer",
+        "pt-BR": "Archer",
+        "es-ES": "Archer"
+    },
+    "WLI1Dg": {
+        "en-US": "Hunter",
+        "pt-BR": "Hunter",
+        "es-ES": "Hunter"
+    },
+    "WbI1Dg": {
+        "en-US": "Dancer",
+        "pt-BR": "Dancer",
+        "es-ES": "Dancer"
+    },
+    "WrI1Dg": {
+        "en-US": "Bard",
+        "pt-BR": "Bard",
+        "es-ES": "Bard"
+    },
+    "W7I1Dg": {
+        "en-US": "[Job Change Agent]\nGood. All preparations for the 2nd Job Change are perfect.",
+        "pt-BR": "[Agente de Mudança de Classe]\nBom. Todos os preparativos para a Mudança de 2ª Classe estão perfeitos.",
+        "es-ES": "[Agente de Cambio de Clase]\nBien. Todos los preparativos para el Cambio de 2ª Clase están perfectos."
+    },
+    "XLI1Dg": {
+        "en-US": "[Job Change Agent]\nYour current job is {0}? If you are {0}, there are two paths: ^0000CD{1}^000000 and ^EE0000{2}^000000.\nWhich job would you like to change to?",
+        "pt-BR": "[Agente de Mudança de Classe]\nSua classe atual é {0}? Se você é {0}, existem dois caminhos: ^0000CD{1}^000000 e ^EE0000{2}^000000.\nPara qual classe você gostaria de mudar?",
+        "es-ES": "[Agente de Cambio de Clase]\nTu clase actual es {0}? Si eres {0}, hay dos caminos: ^0000CD{1}^000000 y ^EE0000{2}^000000.\n¿A qué clase te gustaría cambiar?"
+    },
+    "XbI1Dg": {
+        "en-US": "Let me think a bit more...",
+        "pt-BR": "Vou pensar um pouco mais...",
+        "es-ES": "Voy a pensar un poco más..."
+    },
+    "XrI1Dg": {
+        "en-US": "[Job Change Agent]\nI see. Choosing a job requires careful consideration. Please come find me again after thinking it through sufficiently.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEntendo. Escolher uma classe requer consideração cuidadosa. Por favor, venha me encontrar novamente após pensar bem.",
+        "es-ES": "[Agente de Cambio de Clase]\nEntiendo. Elegir una clase requiere una consideración cuidadosa. Por favor, ven a buscarme nuevamente después de pensarlo bien."
+    },
+    "X7I1Dg": {
+        "en-US": "Knight",
+        "pt-BR": "Knight",
+        "es-ES": "Knight"
+    },
+    "YLI1Dg": {
+        "en-US": "Blacksmith",
+        "pt-BR": "Blacksmith",
+        "es-ES": "Blacksmith"
+    },
+    "YbI1Dg": {
+        "en-US": "Assassin",
+        "pt-BR": "Assassin",
+        "es-ES": "Assassin"
+    },
+    "YrI1Dg": {
+        "en-US": "Wizard",
+        "pt-BR": "Wizard",
+        "es-ES": "Wizard"
+    },
+    "Y7I1Dg": {
+        "en-US": "Priest",
+        "pt-BR": "Priest",
+        "es-ES": "Priest"
+    },
+    "ZLI1Dg": {
+        "en-US": "Hunter",
+        "pt-BR": "Hunter",
+        "es-ES": "Hunter"
+    },
+    "ZbI1Dg": {
+        "en-US": "Crusader",
+        "pt-BR": "Crusader",
+        "es-ES": "Crusader"
+    },
+    "ZrI1Dg": {
+        "en-US": "Alchemist",
+        "pt-BR": "Alchemist",
+        "es-ES": "Alchemist"
+    },
+    "Z7I1Dg": {
+        "en-US": "Rogue",
+        "pt-BR": "Rogue",
+        "es-ES": "Rogue"
+    },
+    "aLI1Dg": {
+        "en-US": "Sage",
+        "pt-BR": "Sage",
+        "es-ES": "Sage"
+    },
+    "abI1Dg": {
+        "en-US": "Monk",
+        "pt-BR": "Monk",
+        "es-ES": "Monk"
+    },
+    "arI1Dg": {
+        "en-US": "Dancer",
+        "pt-BR": "Dancer",
+        "es-ES": "Dancer"
+    },
+    "a7I1Dg": {
+        "en-US": "Bard",
+        "pt-BR": "Bard",
+        "es-ES": "Bard"
+    },
+    "bLI1Dg": {
+        "en-US": "[Job Change Agent]\nThe job you wish to change to is {0}, correct? You can only choose once and it cannot be undone, so please decide carefully.",
+        "pt-BR": "[Agente de Mudança de Classe]\nA classe para a qual você deseja mudar é {0}, correto? Você só pode escolher uma vez e não pode ser desfeito, então por favor decida com cuidado.",
+        "es-ES": "[Agente de Cambio de Clase]\nLa clase a la que deseas cambiar es {0}, ¿correcto? Solo puedes elegir una vez y no se puede deshacer, así que por favor decide con cuidado."
+    },
+    "bbI1Dg": {
+        "en-US": "Wait! I don't think that's the right one!",
+        "pt-BR": "Espere! Acho que não é essa!",
+        "es-ES": "¡Espera! ¡Creo que no es esa!"
+    },
+    "brI1Dg": {
+        "en-US": "That's right! Please change my job!",
+        "pt-BR": "Isso mesmo! Por favor, mude minha classe!",
+        "es-ES": "¡Así es! ¡Por favor, cambia mi clase!"
+    },
+    "b7I1Dg": {
+        "en-US": "[Job Change Agent]\nThen please come find me again after confirming.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEntão, por favor, venha me encontrar novamente após confirmar.",
+        "es-ES": "[Agente de Cambio de Clase]\nEntonces, por favor, ven a buscarme nuevamente después de confirmar."
+    },
+    "cLI1Dg": {
+        "en-US": "[Job Change Agent]\nYou've chosen Sage. I also include the quest skill as a service when performing the job change.\nIf you wish to become a Sage, you must decide the element of the ^FF0000Elemental Change skill^000000.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê escolheu Sage. Eu também incluo a habilidade de quest como serviço ao realizar a mudança de classe.\nSe você deseja se tornar um Sage, deve decidir o elemento da habilidade ^FF0000Elemental Change^000000.",
+        "es-ES": "[Agente de Cambio de Clase]\nHas elegido Sage. También incluyo la habilidad de quest como servicio al realizar el cambio de clase.\nSi deseas convertirte en Sage, debes decidir el elemento de la habilidad ^FF0000Elemental Change^000000."
+    },
+    "cbI1Dg": {
+        "en-US": "[Job Change Agent]\nWhich element of the ^FF0000Elemental Change skill^000000 would you like to learn? Once decided, it cannot be undone, so you must choose carefully.",
+        "pt-BR": "[Agente de Mudança de Classe]\nQual elemento da habilidade ^FF0000Elemental Change^000000 você gostaria de aprender? Uma vez decidido, não pode ser desfeito, então você deve escolher com cuidado.",
+        "es-ES": "[Agente de Cambio de Clase]\n¿Qué elemento de la habilidad ^FF0000Elemental Change^000000 te gustaría aprender? Una vez decidido, no se puede deshacer, así que debes elegir con cuidado."
+    },
+    "crI1Dg": {
+        "en-US": "Fire Elemental Change",
+        "pt-BR": "Elemental Change de Fogo",
+        "es-ES": "Elemental Change de Fuego"
+    },
+    "c7I1Dg": {
+        "en-US": "Earth Elemental Change",
+        "pt-BR": "Elemental Change de Terra",
+        "es-ES": "Elemental Change de Tierra"
+    },
+    "dLI1Dg": {
+        "en-US": "Wind Elemental Change",
+        "pt-BR": "Elemental Change de Vento",
+        "es-ES": "Elemental Change de Viento"
+    },
+    "dbI1Dg": {
+        "en-US": "Water Elemental Change",
+        "pt-BR": "Elemental Change de Água",
+        "es-ES": "Elemental Change de Agua"
+    },
+    "drI1Dg": {
+        "en-US": "[Job Change Agent]\nNow, you have become {0}. Enjoy your adventure, and come find me again around the time you change to a 3rd Job.",
+        "pt-BR": "[Agente de Mudança de Classe]\nAgora, você se tornou {0}. Aproveite sua aventura, e venha me encontrar novamente por volta da época em que você mudar para uma 3ª Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nAhora, te has convertido en {0}. Disfruta tu aventura, y ven a buscarme nuevamente alrededor de la época en que cambies a una 3ª Clase."
+    },
+    "d7I1Dg": {
+        "en-US": "[Job Change Agent]\nIt's time for Transcendence? I don't assist with Transcendence itself, but I can check the Transcendence requirements for you.",
+        "pt-BR": "[Agente de Mudança de Classe]\nÉ hora da Transcendência? Eu não ajudo com a Transcendência em si, mas posso verificar os requisitos de Transcendência para você.",
+        "es-ES": "[Agente de Cambio de Clase]\n¿Es hora de la Trascendencia? No ayudo con la Trascendencia en sí, pero puedo verificar los requisitos de Trascendencia para ti."
+    },
+    "eLI1Dg": {
+        "en-US": "[Job Change Agent]\nLet's see... Your Base Level is a bit insufficient. The Transcendence requirement is ^0000CDBase Level 99^000000. You'll need to raise it a bit more.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVejamos... Seu Nível Base está um pouco insuficiente. O requisito de Transcendência é ^0000CDNível Base 99^000000. Você precisará subir um pouco mais.",
+        "es-ES": "[Agente de Cambio de Clase]\nVeamos... Tu Nivel Base está un poco insuficiente. El requisito de Trascendencia es ^0000CDNivel Base 99^000000. Necesitarás subir un poco más."
+    },
+    "ebI1Dg": {
+        "en-US": "[Job Change Agent]\nLet's see... Your Job Level is a bit insufficient. The Transcendence requirement is ^0000CDJob Level 50^000000. You'll need to raise it a bit more.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVejamos... Seu Nível de Classe está um pouco insuficiente. O requisito de Transcendência é ^0000CDNível de Classe 50^000000. Você precisará subir um pouco mais.",
+        "es-ES": "[Agente de Cambio de Clase]\nVeamos... Tu Nivel de Clase está un poco insuficiente. El requisito de Trascendencia es ^0000CDNivel de Clase 50^000000. Necesitarás subir un poco más."
+    },
+    "erI1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... You raised your Job Level to 50, but you ^0000CDstill have Skill Points remaining^000000. You must consume all your Skill Points.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Você subiu seu Nível de Classe para 50, mas você ^0000CDainda tem Pontos de Habilidade restantes^000000. Você deve consumir todos os seus Pontos de Habilidade.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Subiste tu Nivel de Clase a 50, pero ^0000CDaún tienes Puntos de Habilidad restantes^000000. Debes consumir todos tus Puntos de Habilidad."
+    },
+    "e7I1Dg": {
+        "en-US": "[Job Change Agent]\nAll preparations for Transcendence are perfect. As I mentioned, I don't assist with Transcendence itself, but I will guide you up to that point.",
+        "pt-BR": "[Agente de Mudança de Classe]\nTodos os preparativos para a Transcendência estão perfeitos. Como mencionei, não ajudo com a Transcendência em si, mas vou guiá-lo até esse ponto.",
+        "es-ES": "[Agente de Cambio de Clase]\nTodos los preparativos para la Trascendencia están perfectos. Como mencioné, no ayudo con la Trascendencia en sí, pero te guiaré hasta ese punto."
+    },
+    "fLI1Dg": {
+        "en-US": "[Job Change Agent]\nBooster Call holders can transcend immediately without any other preparations, so please go quickly.",
+        "pt-BR": "[Agente de Mudança de Classe]\nPortadores do Chamado do Booster podem transcender imediatamente sem outros preparativos, então por favor vá rapidamente.",
+        "es-ES": "[Agente de Cambio de Clase]\nLos portadores del Llamado del Booster pueden trascender inmediatamente sin otros preparativos, así que por favor ve rápidamente."
+    },
+    "fbI1Dg": {
+        "en-US": "[Job Change Agent]\nOh... By the way, it's time for your first job change after Transcendence? I don't assist with the job change itself, but I can check the job change requirements for you.",
+        "pt-BR": "[Agente de Mudança de Classe]\nOh... A propósito, é hora da sua primeira mudança de classe após a Transcendência? Eu não ajudo com a mudança de classe em si, mas posso verificar os requisitos de mudança de classe para você.",
+        "es-ES": "[Agente de Cambio de Clase]\nOh... Por cierto, ¿es hora de tu primer cambio de clase después de la Trascendencia? No ayudo con el cambio de clase en sí, pero puedo verificar los requisitos de cambio de clase para ti."
+    },
+    "frI1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient. The 1st Job Change requirement is ^0000CDJob Level 10^000000. You'll need to raise it a bit more.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente. O requisito de Mudança de 1ª Classe é ^0000CDNível de Classe 10^000000. Você precisará subir um pouco mais.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente. El requisito de Cambio de 1ª Clase es ^0000CDNivel de Clase 10^000000. Necesitarás subir un poco más."
+    },
+    "f7I1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... You raised your Job Level to 10, but you ^0000CDhaven't raised your basic skills to 9^000000. You must raise all your basic skills.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Você subiu seu Nível de Classe para 10, mas você ^0000CDnão subiu suas habilidades básicas para 9^000000. Você deve subir todas as suas habilidades básicas.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Subiste tu Nivel de Clase a 10, pero ^0000CDno subiste tus habilidades básicas a 9^000000. Debes subir todas tus habilidades básicas."
+    },
+    "gLI1Dg": {
+        "en-US": "[Job Change Agent]\nAll preparations for the job change are perfect. As I mentioned, I don't assist with the job change itself, but I will guide you up to that point.\nIf you come back after your 1st Job Change, I will help you level up for your 2nd Job Change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nTodos os preparativos para a mudança de classe estão perfeitos. Como mencionei, não ajudo com a mudança de classe em si, mas vou guiá-lo até esse ponto.\nSe você voltar após sua Mudança de 1ª Classe, ajudarei você a subir de nível para sua Mudança de 2ª Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nTodos los preparativos para el cambio de clase están perfectos. Como mencioné, no ayudo con el cambio de clase en sí, pero te guiaré hasta ese punto.\nSi vuelves después de tu Cambio de 1ª Clase, te ayudaré a subir de nivel para tu Cambio de 2ª Clase."
+    },
+    "gbI1Dg": {
+        "en-US": "[Job Change Agent]\nHmm? That's strange? What job on earth do you have? Please check again.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm? Isso é estranho? Que classe você tem afinal? Por favor, verifique novamente.",
+        "es-ES": "[Agente de Cambio de Clase]\n¿Hmm? ¿Eso es extraño? ¿Qué clase tienes realmente? Por favor, verifica nuevamente."
+    },
+    "grI1Dg": {
+        "en-US": "[Job Change Agent]\nOh... By the way, it's time for your 2nd Job Change after Transcendence? I don't assist with the job change itself, but I can check the job change requirements for you.\nIf your level is insufficient, I'll even raise it for you!",
+        "pt-BR": "[Agente de Mudança de Classe]\nOh... A propósito, é hora da sua Mudança de 2ª Classe após a Transcendência? Eu não ajudo com a mudança de classe em si, mas posso verificar os requisitos de mudança de classe para você.\nSe seu nível estiver insuficiente, eu até subirei para você!",
+        "es-ES": "[Agente de Cambio de Clase]\nOh... Por cierto, ¿es hora de tu Cambio de 2ª Clase después de la Trascendencia? No ayudo con el cambio de clase en sí, pero puedo verificar los requisitos de cambio de clase para ti.\n¡Si tu nivel está insuficiente, incluso lo subiré por ti!"
+    },
+    "g7I1Dg": {
+        "en-US": "[Job Change Agent]\nLet's see... There's no Base Level restriction for the 2nd Job Change, but it still feels a bit lacking. Then shall I lend some power?",
+        "pt-BR": "[Agente de Mudança de Classe]\nVejamos... Não há restrição de Nível Base para a Mudança de 2ª Classe, mas ainda parece um pouco aquém. Então, devo emprestar um pouco de poder?",
+        "es-ES": "[Agente de Cambio de Clase]\nVeamos... No hay restricción de Nivel Base para el Cambio de 2ª Clase, pero aún parece un poco escaso. Entonces, ¿debería prestar un poco de poder?"
+    },
+    "hLI1Dg": {
+        "en-US": "[Job Change Agent]\nI've raised your ^0000CDBase Level to 65^000000!",
+        "pt-BR": "[Agente de Mudança de Classe]\nSubi seu ^0000CDNível Base para 65^000000!",
+        "es-ES": "[Agente de Cambio de Clase]\n¡He subido tu ^0000CDNivel Base a 65^000000!"
+    },
+    "hbI1Dg": {
+        "en-US": "[Job Change Agent]\nLet's see... Your Job Level is a bit insufficient. Then shall I lend some power?",
+        "pt-BR": "[Agente de Mudança de Classe]\nVejamos... Seu Nível de Classe está um pouco insuficiente. Então, devo emprestar um pouco de poder?",
+        "es-ES": "[Agente de Cambio de Clase]\nVeamos... Tu Nivel de Clase está un poco insuficiente. Entonces, ¿debería prestar un poco de poder?"
+    },
+    "hrI1Dg": {
+        "en-US": "[Job Change Agent]\nI've raised your ^0000CDJob Level to 50^000000! Don't forget to raise all your skills so no Skill Points remain!",
+        "pt-BR": "[Agente de Mudança de Classe]\nSubi seu ^0000CDNível de Classe para 50^000000! Não se esqueça de subir todas as suas habilidades para que nenhum Ponto de Habilidade permaneça!",
+        "es-ES": "[Agente de Cambio de Clase]\n¡He subido tu ^0000CDNivel de Clase a 50^000000! ¡No olvides subir todas tus habilidades para que no quede ningún Punto de Habilidad!"
+    },
+    "h7I1Dg": {
+        "en-US": "[Job Change Agent]\nAll preparations for the 2nd Job Change after Transcendence are perfect. As I mentioned, I don't assist with the job change itself, but I will guide you up to that point.\nIf you come back after your 2nd Job Change, I will help you level up and change jobs for your 3rd Job Change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nTodos os preparativos para a Mudança de 2ª Classe após a Transcendência estão perfeitos. Como mencionei, não ajudo com a mudança de classe em si, mas vou guiá-lo até esse ponto.\nSe você voltar após sua Mudança de 2ª Classe, ajudarei você a subir de nível e mudar de classe para sua Mudança de 3ª Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nTodos los preparativos para el Cambio de 2ª Clase después de la Trascendencia están perfectos. Como mencioné, no ayudo con el cambio de clase en sí, pero te guiaré hasta ese punto.\nSi vuelves después de tu Cambio de 2ª Clase, te ayudaré a subir de nivel y cambiar de clase para tu Cambio de 3ª Clase."
+    },
+    "iLI1Dg": {
+        "en-US": "[Job Change Agent]\nLet's see... Your Base Level is a bit insufficient. Then shall I lend some power?",
+        "pt-BR": "[Agente de Mudança de Classe]\nVejamos... Seu Nível Base está um pouco insuficiente. Então, devo emprestar um pouco de poder?",
+        "es-ES": "[Agente de Cambio de Clase]\nVeamos... Tu Nivel Base está un poco insuficiente. Entonces, ¿debería prestar un poco de poder?"
+    },
+    "ibI1Dg": {
+        "en-US": "[Job Change Agent]\nI've raised your ^0000CDBase Level to 99^000000! If you speak to me again, I'll check the remaining requirements and then perform the job change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSubi seu ^0000CDNível Base para 99^000000! Se você falar comigo novamente, verificarei os requisitos restantes e então realizarei a mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n¡He subido tu ^0000CDNivel Base a 99^000000! Si hablas conmigo nuevamente, verificaré los requisitos restantes y luego realizaré el cambio de clase."
+    },
+    "irI1Dg": {
+        "en-US": "[Job Change Agent]\nI've raised your ^0000CDJob Level to 70^000000! Now, raise all your skills so no Skill Points remain, and come back, and I'll perform the job change.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSubi seu ^0000CDNível de Classe para 70^000000! Agora, suba todas as suas habilidades para que nenhum Ponto de Habilidade permaneça, e volte, e eu realizarei a mudança de classe.",
+        "es-ES": "[Agente de Cambio de Clase]\n¡He subido tu ^0000CDNivel de Clase a 70^000000! Ahora, sube todas tus habilidades para que no quede ningún Punto de Habilidad, y vuelve, y realizaré el cambio de clase."
+    },
+    "i7I1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... You raised your Job Level to 70, but you ^0000CDstill have Skill Points remaining^000000. I'll be waiting, so please consume all your Skill Points and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Você subiu seu Nível de Classe para 70, mas você ^0000CDainda tem Pontos de Habilidade restantes^000000. Estarei esperando, então por favor consuma todos os seus Pontos de Habilidade e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Subiste tu Nivel de Clase a 70, pero ^0000CDaún tienes Puntos de Habilidad restantes^000000. Estaré esperando, así que por favor consume todos tus Puntos de Habilidad y vuelve."
+    },
+    "jLI1Dg": {
+        "en-US": "[Job Change Agent]\nGood. Your preparations are perfect. Then may I proceed with changing your job to a 3rd Job right now?",
+        "pt-BR": "[Agente de Mudança de Classe]\nBom. Seus preparativos estão perfeitos. Então posso prosseguir com a mudança de sua classe para uma 3ª Classe agora mesmo?",
+        "es-ES": "[Agente de Cambio de Clase]\nBien. Tus preparativos están perfectos. Entonces, ¿puedo proceder con el cambio de tu clase a una 3ª Clase ahora mismo?"
+    },
+    "jbI1Dg": {
+        "en-US": "Not right now!",
+        "pt-BR": "Agora não!",
+        "es-ES": "¡Ahora no!"
+    },
+    "jrI1Dg": {
+        "en-US": "I want to change jobs!",
+        "pt-BR": "Quero mudar de classe!",
+        "es-ES": "¡Quiero cambiar de clase!"
+    },
+    "j7I1Dg": {
+        "en-US": "[Job Change Agent]\nUnderstood. A job change is not something to be decided lightly. I'll be waiting.",
+        "pt-BR": "[Agente de Mudança de Classe]\nEntendido. Uma mudança de classe não é algo para se decidir levianamente. Estarei esperando.",
+        "es-ES": "[Agente de Cambio de Clase]\nEntendido. Un cambio de clase no es algo que se decida a la ligera. Estaré esperando."
+    },
+    "kLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Rune Knight. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Rune Knight. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Rune Knight. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "kbI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Royal Guard. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Royal Guard. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Royal Guard. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "krI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Mechanic. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Mechanic. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Mechanic. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "k7I1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Geneticist. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Geneticist. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Geneticist. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "lLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Guillotine Cross. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Guillotine Cross. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Guillotine Cross. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "lbI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Shadow Chaser. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Shadow Chaser. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Shadow Chaser. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "lrI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Warlock. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Warlock. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Warlock. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "l7I1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Sorcerer. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Sorcerer. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Sorcerer. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "mLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Arch Bishop. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Arch Bishop. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Arch Bishop. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "mbI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Sura. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Sura. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Sura. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "mrI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Ranger. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Ranger. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Ranger. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "m7I1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Minstrel. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Minstrel. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Minstrel. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "nLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Wanderer. My assistance ends here. I wish you success!",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Wanderer. Minha assistência termina aqui. Desejo sucesso!",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Wanderer. Mi asistencia termina aquí. ¡Te deseo éxito!"
+    },
+    "nbI1Dg": {
+        "en-US": "[Job Change Agent]\nSorry, but what is your job?",
+        "pt-BR": "[Agente de Mudança de Classe]\nDesculpe, mas qual é a sua classe?",
+        "es-ES": "[Agente de Cambio de Clase]\nLo siento, pero ¿cuál es tu clase?"
+    },
+    "nrI1Dg": {
+        "en-US": "[Job Change Agent]\nBy the way, your Base Level is a bit insufficient. The Super Job Change requirement is ^0000CDBase Level 99^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nAliás, seu Nível Base está um pouco insuficiente. O requisito de Mudança de Super Classe é ^0000CDNível Base 99^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nPor cierto, tu Nivel Base está un poco insuficiente. El requisito de Cambio de Súper Clase es ^0000CDNivel Base 99^000000. Por favor, sube un poco más y vuelve."
+    },
+    "n7I1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient. The Super Job Change requirement is ^0000CDJob Level 70^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente. O requisito de Mudança de Super Classe é ^0000CDNível de Classe 70^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente. El requisito de Cambio de Súper Clase es ^0000CDNivel de Clase 70^000000. Por favor, sube un poco más y vuelve."
+    },
+    "oLI1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient. The Super Job Change requirement is ^0000CDJob Level 50^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente. O requisito de Mudança de Super Classe é ^0000CDNível de Classe 50^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente. El requisito de Cambio de Súper Clase es ^0000CDNivel de Clase 50^000000. Por favor, sube un poco más y vuelve."
+    },
+    "obI1Dg": {
+        "en-US": "[Job Change Agent]\nYour Job Level is a bit insufficient. The Super Job Change requirement is ^0000CDJob Level 99^000000. Please raise it a bit more and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nSeu Nível de Classe está um pouco insuficiente. O requisito de Mudança de Super Classe é ^0000CDNível de Classe 99^000000. Por favor, suba um pouco mais e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nTu Nivel de Clase está un poco insuficiente. El requisito de Cambio de Súper Clase es ^0000CDNivel de Clase 99^000000. Por favor, sube un poco más y vuelve."
+    },
+    "orI1Dg": {
+        "en-US": "[Job Change Agent]\nHmm... You raised your Job Level to the maximum, but you ^0000CDstill have Skill Points remaining^000000. I'll be waiting, so please consume all your Skill Points and come back.",
+        "pt-BR": "[Agente de Mudança de Classe]\nHmm... Você subiu seu Nível de Classe ao máximo, mas você ^0000CDainda tem Pontos de Habilidade restantes^000000. Estarei esperando, então por favor consuma todos os seus Pontos de Habilidade e volte.",
+        "es-ES": "[Agente de Cambio de Clase]\nHmm... Subiste tu Nivel de Clase al máximo, pero ^0000CDaún tienes Puntos de Habilidad restantes^000000. Estaré esperando, así que por favor consume todos tus Puntos de Habilidad y vuelve."
+    },
+    "o7I1Dg": {
+        "en-US": "[Job Change Agent]\nGood. Your preparations are perfect. Then may I proceed with changing your job to a Super Job now?",
+        "pt-BR": "[Agente de Mudança de Classe]\nBom. Seus preparativos estão perfeitos. Então posso prosseguir com a mudança de sua classe para uma Super Classe agora?",
+        "es-ES": "[Agente de Cambio de Clase]\nBien. Tus preparativos están perfectos. Entonces, ¿puedo proceder con el cambio de tu clase a una Súper Clase ahora?"
+    },
+    "pLI1Dg": {
+        "en-US": "I'm not quite ready yet...",
+        "pt-BR": "Ainda não estou pronto...",
+        "es-ES": "Todavía no estoy listo..."
+    },
+    "pbI1Dg": {
+        "en-US": "[Job Change Agent]\nYou are cautious. Please come find me again after thinking it through a bit more.",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê é cauteloso. Por favor, venha me encontrar novamente após pensar um pouco mais.",
+        "es-ES": "[Agente de Cambio de Clase]\nEres cauteloso. Por favor, ven a buscarme nuevamente después de pensarlo un poco más."
+    },
+    "prI1Dg": {
+        "en-US": "[Job Change Agent]\nYou are a Taekwon? If you are a Taekwon, you can change to ^0000CDStar Gladiator^000000 or ^EE0000Soul Linker^000000. Which job would you like to change to?",
+        "pt-BR": "[Agente de Mudança de Classe]\nVocê é um Taekwon? Se você é um Taekwon, pode mudar para ^0000CDStar Gladiator^000000 ou ^EE0000Soul Linker^000000. Para qual classe você gostaria de mudar?",
+        "es-ES": "[Agente de Cambio de Clase]\n¿Eres un Taekwon? Si eres un Taekwon, puedes cambiar a ^0000CDStar Gladiator^000000 o ^EE0000Soul Linker^000000. ¿A qué clase te gustaría cambiar?"
+    },
+    "p7I1Dg": {
+        "en-US": "Let me think for a moment.",
+        "pt-BR": "Deixe-me pensar por um momento.",
+        "es-ES": "Déjame pensar un momento."
+    },
+    "qLI1Dg": {
+        "en-US": "I want to change to Star Gladiator.",
+        "pt-BR": "Quero mudar para Star Gladiator.",
+        "es-ES": "Quiero cambiar a Star Gladiator."
+    },
+    "qbI1Dg": {
+        "en-US": "I want to change to Soul Linker.",
+        "pt-BR": "Quero mudar para Soul Linker.",
+        "es-ES": "Quiero cambiar a Soul Linker."
+    },
+    "qrI1Dg": {
+        "en-US": "Star Gladiator",
+        "pt-BR": "Star Gladiator",
+        "es-ES": "Star Gladiator"
+    },
+    "q7I1Dg": {
+        "en-US": "Soul Linker",
+        "pt-BR": "Soul Linker",
+        "es-ES": "Soul Linker"
+    },
+    "rLI1Dg": {
+        "en-US": "[Job Change Agent]\nNow, you have become {0}. Enjoy your adventure, and come find me again around the time you change to a Super Job.",
+        "pt-BR": "[Agente de Mudança de Classe]\nAgora, você se tornou {0}. Aproveite sua aventura, e venha me encontrar novamente por volta da época em que você mudar para uma Super Classe.",
+        "es-ES": "[Agente de Cambio de Clase]\nAhora, te has convertido en {0}. Disfruta tu aventura, y ven a buscarme nuevamente alrededor de la época en que cambies a una Súper Clase."
+    },
+    "rbI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Star Emperor.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Star Emperor.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Star Emperor.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "rrI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Soul Reaper.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Soul Reaper.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Soul Reaper.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "r7I1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Oboro.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Oboro.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Oboro.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "sLI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Kagerou.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Kagerou.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Kagerou.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "sbI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have changed your job to Rebellion.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, mudei sua classe para Rebellion.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, he cambiado tu clase a Rebellion.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "srI1Dg": {
+        "en-US": "[Job Change Agent]\nAs requested, I have helped you break the limit of Super Novice.\nI wish for you to become a wonderful adventurer and make your name known across the continent.",
+        "pt-BR": "[Agente de Mudança de Classe]\nConforme solicitado, ajudei você a quebrar o limite do Super Novice.\nDesejo que você se torne um aventureiro maravilhoso e faça seu nome conhecido por todo o continente.",
+        "es-ES": "[Agente de Cambio de Clase]\nSegún lo solicitado, te he ayudado a romper el límite del Super Novice.\nDeseo que te conviertas en un aventurero maravilloso y hagas tu nombre conocido en todo el continente."
+    },
+    "s7I1Dg": {
+        "en-US": "[Job Change Agent]\nSorry, but it seems you are not eligible for my assistance.",
+        "pt-BR": "[Agente de Mudança de Classe]\nDesculpe, mas parece que você não é elegível para minha assistência.",
+        "es-ES": "[Agente de Cambio de Clase]\nLo siento, pero parece que no eres elegible para mi asistencia."
+    }
+}

@@ -138,5 +138,110 @@
         "en-US": "Thanos Helmet-LT",
         "pt-BR": "Elmo de Thanos-LT",
         "es-ES": "Casco de Thanos-LT"
+    },
+    "3EsyDQ": {
+        "en-US": ">Divine Ambivalent Boots",
+        "pt-BR": ">Bota Ambivalente Divina",
+        "es-ES": ">Bota Ambivalente Divina"
+    },
+    "3UsyDQ": {
+        "en-US": ">Boots of Good and Evil (Inquisitor)",
+        "pt-BR": ">Bota Ambivalente (Inquisidor)",
+        "es-ES": ">Botas Ambivalentes (Inquisidor)"
+    },
+    "3ksyDQ": {
+        "en-US": ">Boots of Good and Evil (Soul Ascetic)",
+        "pt-BR": ">Bota Ambivalente (Asceta das Almas)",
+        "es-ES": ">Botas Ambivalentes (Asceta de Almas)"
+    },
+    "30syDQ": {
+        "en-US": ">Boots of Good and Evil (Biolo)",
+        "pt-BR": ">Bota Ambivalente (Cientista)",
+        "es-ES": ">Botas Ambivalentes (Biólogo)"
+    },
+    "4EsyDQ": {
+        "en-US": ">Boots of Good and Evil (Dragon Knight)",
+        "pt-BR": ">Bota Ambivalente (Cavaleiro Draconiano)",
+        "es-ES": ">Botas Ambivalentes (Caballero Dragón)"
+    },
+    "4UsyDQ": {
+        "en-US": ">Boots of Good and Evil (Spirit Handler)",
+        "pt-BR": ">Bota Ambivalente (Animista)",
+        "es-ES": ">Botas Ambivalentes (Animista)"
+    },
+    "4ksyDQ": {
+        "en-US": ">Boots of Good and Evil (Elemental Master)",
+        "pt-BR": ">Bota Ambivalente (Elementalista)",
+        "es-ES": ">Botas Ambivalentes (Elementalista)"
+    },
+    "40syDQ": {
+        "en-US": ">Boots of Good and Evil (Windhawk)",
+        "pt-BR": ">Bota Ambivalente (Falcão dos Ventos)",
+        "es-ES": ">Botas Ambivalentes (Cazavientos)"
+    },
+    "5EsyDQ": {
+        "en-US": ">Boots of Good and Evil (Sky Emperor)",
+        "pt-BR": ">Bota Ambivalente (Mestre Celestial)",
+        "es-ES": ">Botas Ambivalentes (Emperador Celestial)"
+    },
+    "5UsyDQ": {
+        "en-US": ">Boots of Good and Evil (Meister)",
+        "pt-BR": ">Bota Ambivalente Mecânica",
+        "es-ES": ">Botas Ambivalentes Mecánicas"
+    },
+    "5ksyDQ": {
+        "en-US": ">Boots of Good and Evil (Shadow Cross)",
+        "pt-BR": ">Bota Ambivalente (Executor)",
+        "es-ES": ">Botas Ambivalentes (Ejecutor)"
+    },
+    "50syDQ": {
+        "en-US": ">Oriental Ambivalent Boots",
+        "pt-BR": ">Bota Ambivalente Oriental",
+        "es-ES": ">Bota Ambivalente Oriental"
+    },
+    "6EsyDQ": {
+        "en-US": ">Abyssal Ambivalent Boots",
+        "pt-BR": ">Bota Ambivalente Abissal",
+        "es-ES": ">Bota Ambivalente Abisal"
+    },
+    "6UsyDQ": {
+        "en-US": ">Boots of Good and Evil (Maestro & Diva)",
+        "pt-BR": ">Bota Ambivalente (Maestro & Diva)",
+        "es-ES": ">Botas Ambivalentes (Maestro & Diva)"
+    },
+    "6ksyDQ": {
+        "en-US": ">Boots of Good and Evil (Hyper Novice)",
+        "pt-BR": ">Bota Ambivalente (Hiperaprendiz)",
+        "es-ES": ">Botas Ambivalentes (Hiperprincipiante)"
+    },
+    "60syDQ": {
+        "en-US": ">Boots of Good and Evil (Imperial Guard)",
+        "pt-BR": ">Bota Ambivalente Imperial",
+        "es-ES": ">Botas Ambivalentes Imperiales"
+    },
+    "7EsyDQ": {
+        "en-US": ">Boots of Good and Evil (Arch Mage)",
+        "pt-BR": ">Bota Ambivalente Arcana",
+        "es-ES": ">Botas Ambivalentes Arcanas"
+    },
+    "7UsyDQ": {
+        "en-US": ">Boots of Good and Evil (Night Watch)",
+        "pt-BR": ">Bota Ambivalente (Guerrilheiro)",
+        "es-ES": ">Botas Ambivalentes (Guerrillero)"
+    },
+    "7ksyDQ": {
+        "en-US": ">Ambivalent Crown",
+        "pt-BR": ">Coroa Ambivalente",
+        "es-ES": ">Corona Ambivalente"
+    },
+    "70syDQ": {
+        "en-US": ">Cardinal's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Cardeais",
+        "es-ES": ">Equipo Sombrío Magistral de los Cardenales"
+    },
+    "8EsyDQ": {
+        "en-US": ">Master Windhawk Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Falcões",
+        "es-ES": ">Equipo Sombrío Magistral Cazavientos"
     }
 }

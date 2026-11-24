@@ -1,0 +1,137 @@
+{
+    "IB4xDg": {
+        "en-US": "Easy to Grow for Everyone...",
+        "pt-BR": "Como cultivar facilmente...",
+        "es-ES": "Cultiva fácilmente..."
+    },
+    "IR4xDg": {
+        "en-US": "<Fantasy Book-004>",
+        "pt-BR": "<Livro de Ilusões-004>",
+        "es-ES": "<escape><</escape>Libro de Ilusiones-004>"
+    },
+    "Ih4xDg": {
+        "en-US": "You cannot proceed with the quest because you are carrying too many items.\nPlease organize your inventory and try again.",
+        "pt-BR": "Não é possível prosseguir com a missão porque você está carregando itens demais.\nOrganize seus itens e tente novamente.",
+        "es-ES": "No puedes continuar con la misión porque llevas demasiados objetos.\nOrganiza tu inventario y vuelve a intentarlo."
+    },
+    "Ix4xDg": {
+        "en-US": "Only adventurers Lv. 100 or higher can read this book.",
+        "pt-BR": "Apenas aventureiros de nível 100 ou superior podem consultar este livro.",
+        "es-ES": "Solo los aventureros de nivel 100 o superior pueden consultar este libro."
+    },
+    "JB4xDg": {
+        "en-US": "Practical Ornamental Plant Cultivation",
+        "pt-BR": "Prática de Cultivo de Plantas Ornamentais",
+        "es-ES": "Práctica de cultivo de plantas ornamentales"
+    },
+    "JR4xDg": {
+        "en-US": "^FF0000You must form a party of 1 to enter.^000000",
+        "pt-BR": "^FF0000É necessário formar um grupo de 1 pessoa para entrar.^000000",
+        "es-ES": "^FF0000Debes formar un grupo de 1 persona para poder entrar.^000000"
+    },
+    "Jh4xDg": {
+        "en-US": "^4D4DFFYou can only proceed in a party of 1.^000000",
+        "pt-BR": "^4D4DFFSó é possível prosseguir em um grupo de 1 pessoa.^000000",
+        "es-ES": "^4D4DFFSolo puedes continuar en un grupo de 1 persona.^000000"
+    },
+    "Jx4xDg": {
+        "en-US": "This book can only be read once a day.",
+        "pt-BR": "Este livro só pode ser consultado uma vez por dia.",
+        "es-ES": "Este libro solo se puede consultar una vez al día."
+    },
+    "KB4xDg": {
+        "en-US": "^0000FFYou feel like mixing fertilizer with a flourish.^000000",
+        "pt-BR": "^0000FFVocê sentiu vontade de misturar fertilizantes com muita habilidade.^000000",
+        "es-ES": "^0000FFTe han dado ganas de mezclar fertilizantes con gran habilidad.^000000"
+    },
+    "KR4xDg": {
+        "en-US": "^0000FFThe sight of seeds sprouting holds the wonders of nature.^000000",
+        "pt-BR": "^0000FFA visão das sementes germinando revela os mistérios da natureza.^000000",
+        "es-ES": "^0000FFVer cómo germinan las semillas encierra el misterio de la naturaleza.^000000"
+    },
+    "Kh4xDg": {
+        "en-US": "^0000FFYou feel like planting seeds and watering them.^000000",
+        "pt-BR": "^0000FFVocê sentiu vontade de plantar sementes e regá-las.^000000",
+        "es-ES": "^0000FFTe han dado ganas de plantar semillas y regarlas.^000000"
+    },
+    "Kx4xDg": {
+        "en-US": "^0000FFIt might be time to try growing plants again.^000000",
+        "pt-BR": "^0000FFParece que está na hora de tentar cultivar plantas novamente.^000000",
+        "es-ES": "^0000FFParece que ya es hora de intentar cultivar plantas otra vez.^000000"
+    },
+    "LB4xDg": {
+        "en-US": "Fantasy Book-004",
+        "pt-BR": "Livro de Ilusões-004",
+        "es-ES": "Libro de Ilusiones-004"
+    },
+    "LR4xDg": {
+        "en-US": "<FONT SIZE = 15><B>Easy Ornamental Plant Cultivation</B></FONT>\n<FONT SIZE = 15><B>for Everyone (Practical Guide)</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Como Cultivar Facilmente</B></FONT>\n<FONT SIZE = 15><B>Plantas Ornamentais (Parte Prática)</B></FONT>",
+        "es-ES": "<escape><FONT SIZE = 15><B></escape>Cultiva fácilmente<escape></B></FONT>\n<FONT SIZE = 15><B></escape>Plantas ornamentales (Guía práctica)<escape></B></FONT></escape>"
+    },
+    "Lh4xDg": {
+        "en-US": "By Debris",
+        "pt-BR": "Escrito por Debris",
+        "es-ES": "Escrito por Debris"
+    },
+    "Lx4xDg": {
+        "en-US": "^4D4DFF#Practical #Academic #Records^000000",
+        "pt-BR": "^4D4DFF#Prático #Acadêmico #Registro^000000",
+        "es-ES": "^4D4DFF#Práctico #Académico #Registro^000000"
+    },
+    "MB4xDg": {
+        "en-US": "Prepare for Experience",
+        "pt-BR": "Preparar Experiência",
+        "es-ES": "Preparar la experiencia"
+    },
+    "MR4xDg": {
+        "en-US": "Start Experience",
+        "pt-BR": "Iniciar Experiência",
+        "es-ES": "Realizar la experiencia"
+    },
+    "Mh4xDg": {
+        "en-US": "Cancel",
+        "pt-BR": "Cancelar",
+        "es-ES": "Cancelar"
+    },
+    "Mx4xDg": {
+        "en-US": "Party Name: {0}\nParty Leader: {1}\n^0000FF{2} ^000000- Reservation Failed",
+        "pt-BR": "Nome do grupo:{0}\nLíder do grupo:{1}\n^0000FF{2} ^000000- Falha na reserva",
+        "es-ES": "Nombre del grupo:{0}\nLíder del grupo:{1}\n^0000FF{2} ^000000- Error en la reserva"
+    },
+    "NB4xDg": {
+        "en-US": "Reading request completed.",
+        "pt-BR": "Solicitação de leitura concluída.",
+        "es-ES": "Se completó la solicitud de lectura."
+    },
+    "NR4xDg": {
+        "en-US": "^FF0000An unknown error has occurred.^000000",
+        "pt-BR": "^FF0000Ocorreu um erro desconhecido.^000000",
+        "es-ES": "^FF0000Se produjo un error desconocido.^000000"
+    },
+    "Nh4xDg": {
+        "en-US": "^FF0000The virtual space for reading the book has not been created yet.^000000",
+        "pt-BR": "^FF0000O espaço virtual para a leitura do livro ainda não foi criado.^000000",
+        "es-ES": "^FF0000Todavía no se ha creado el espacio virtual para consultar el libro.^000000"
+    },
+    "Nx4xDg": {
+        "en-US": "^FF0000You cannot enter unless you are in a party.^000000",
+        "pt-BR": "^FF0000Você não pode entrar sem estar em um grupo.^000000",
+        "es-ES": "^FF0000No puedes entrar si no formas parte de un grupo.^000000"
+    },
+    "OB4xDg": {
+        "en-US": "Party member {1} of party {0} is reading {2}.",
+        "pt-BR": "O membro {1} do grupo {0} vai ler {2}.",
+        "es-ES": "El miembro {1} del grupo {0} consultará {2}."
+    },
+    "OR4xDg": {
+        "en-US": "Reading canceled.",
+        "pt-BR": "Leitura cancelada.",
+        "es-ES": "Se canceló la lectura."
+    },
+    "Oh4xDg": {
+        "en-US": "Only the party leader can read the book.",
+        "pt-BR": "Apenas o líder do grupo pode consultar o livro.",
+        "es-ES": "Solo el líder del grupo puede consultar el libro."
+    }
+}

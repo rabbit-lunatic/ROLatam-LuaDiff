@@ -2032,7 +2032,7 @@ StateIconList_string = {
 	[EFST_IDs.EFST_GIANTGROWTH] = {
 		descript = {
 			{
-				"Piedra rúnica Turisus: Crecimiento gigante"
+				"Piedra Rúnica Turisus: Crecimiento Agigantado"
 			},
 			{"%s"},
 			{
@@ -4770,7 +4770,7 @@ StateIconList_string = {
 	},
 	[EFST_IDs.EFST_BODYSTATE_FREEZING] = {
 		descript = {
-			{"Escarcha"},
+			{"Congelado"},
 			{"%s"},
 			{
 				"No puede moverse ni evadir"
@@ -8256,6 +8256,131 @@ StateIconList_string = {
 			{"%s"},
 			{
 				"Recibe más daño a distancia y cuerpo a cuerpo."
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_SPEED] = {
+		descript = {
+			{
+				"Aumenta la velocidad de movimiento"
+			},
+			{"%s"},
+			{
+				"Aumenta la velocidad de movimiento"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_ASPD] = {
+		descript = {
+			{
+				"Aumenta la velocidad de ataque"
+			},
+			{"%s"},
+			{
+				"Aumenta la velocidad de ataque"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MHP] = {
+		descript = {
+			{
+				"Aumenta MHP"
+			},
+			{"%s"},
+			{
+				"Aumenta MHP"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MSP] = {
+		descript = {
+			{
+				"Aumenta MSP"
+			},
+			{"%s"},
+			{
+				"Aumenta MSP"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_HIT] = {
+		descript = {
+			{
+				"Aumenta PREC"
+			},
+			{"%s"},
+			{
+				"Aumenta PREC"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_DEF] = {
+		descript = {
+			{
+				"Aumenta DEF"
+			},
+			{"%s"},
+			{
+				"Aumenta DEF"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_MDEF] = {
+		descript = {
+			{
+				"Aumenta DEFM"
+			},
+			{"%s"},
+			{
+				"Aumenta DEFM"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK001] = {
+		descript = {
+			{
+				"Mejora del protagonista"
+			},
+			{"%s"},
+			{"INT + 5"},
+			{"FLEE + 30"},
+			{
+				"Otorga una mejora de velocidad de movimiento"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK002] = {
+		descript = {
+			{
+				"Mejora del protagonista"
+			},
+			{"%s"},
+			{"MHP + 10%"},
+			{"MSP + 5%"},
+			{
+				"Recuperación de Hierba Amarilla + 500%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK003] = {
+		descript = {
+			{
+				"Mejora del protagonista"
+			},
+			{"%s"},
+			{
+				"Daño físico a distancia + 10%"
+			}
+		}
+	},
+	[EFST_IDs.EFST_VR_BOOK004] = {
+		descript = {
+			{
+				"Mejora del protagonista"
+			},
+			{"%s"},
+			{
+				"El lanzamiento no puede interrumpirse."
 			}
 		}
 	},

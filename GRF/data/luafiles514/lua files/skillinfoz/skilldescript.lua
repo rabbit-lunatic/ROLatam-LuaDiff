@@ -6961,7 +6961,9 @@ SKILL_DESCRIPT = {
 		"Taekwons no ranking dos 10 melhores:",
 		"^777777Podem usar todos os chutes em sequência.",
 		"No nível base 90 ou maior, receberão mais",
-		"HP e SP e habilitarão todos os chutes.^000000"
+		"HP e SP e habilitarão todos os chutes.",
+		"Entretanto, os chutes passam a ter",
+		"0,5 segundos de pós-conjuração^000000"
 	},
 	[SKID.SL_HIGH] = {
 		"Espírito dos Transcendentais",
@@ -9141,7 +9143,7 @@ SKILL_DESCRIPT = {
 		"[Nv 5]: ^7777772.500%^000000 l ^7777774.200%^000000 l ^77777711x11 células^000000"
 	},
 	[SKID.WL_MARSHOFABYSS] = {
-		"Pântano de Nifflheim",
+		"Pântano de Niflheim",
 		"Nível máximo: ^7777775^000000",
 		"Pré-requisitos: ^777777Pântano dos Mortos 1^000000",
 		"Tipo: ^777777Ativa^000000",
@@ -11582,7 +11584,7 @@ SKILL_DESCRIPT = {
 		"[Nv 5]: ^777777500%^000000 l ^777777600%^000000"
 	},
 	[SKID.WM_POEMOFNETHERWORLD] = {
-		"Poema de Nifflheim",
+		"Poema de Niflheim",
 		"Nível máximo: ^7777775^000000",
 		"Pré-requisitos: ^777777Domínio Musical 1^000000",
 		"Tipo: ^777777Ativa^000000",
@@ -11603,7 +11605,7 @@ SKILL_DESCRIPT = {
 	[SKID.WM_VOICEOFSIREN] = {
 		"Canto da Sereia",
 		"Nível máximo: ^7777775^000000",
-		"Pré-requisitos: ^777777Poema de Nifflheim 3^000000",
+		"Pré-requisitos: ^777777Poema de Niflheim 3^000000",
 		"Tipo: ^777777Ativa^000000",
 		"Descrição:",
 		"^008080Apenas Chicotes ou Instrumentos.^000000",
@@ -11679,7 +11681,7 @@ SKILL_DESCRIPT = {
 	[SKID.WM_RANDOMIZESPELL] = {
 		"Improviso",
 		"Nível máximo: ^7777775^000000",
-		"Pré-requisitos: ^777777Poema de Nifflheim 1^000000",
+		"Pré-requisitos: ^777777Poema de Niflheim 1^000000",
 		"Tipo: ^777777Suporte^000000",
 		"^777777Remove efeitos de Coral atuante no alvo.",
 		"A chance de sucesso depende da habilidade.^000000",
@@ -14406,11 +14408,11 @@ SKILL_DESCRIPT = {
 		"Descrição: ^777777Teleporta para Eclage.^000000"
 	},
 	[SKID.ALL_NIFLHEIM_RECALL] = {
-		"Para Nifflheim",
+		"Para Niflheim",
 		"Nível máximo: ^7777771^000000",
 		"Tipo: ^777777Ativa^000000",
 		"Recarga: ^7777775 minutos^000000",
-		"Descrição: ^777777Teleporta para Nifflheim.^000000"
+		"Descrição: ^777777Teleporta para Niflheim.^000000"
 	},
 	[SKID.ALL_PRONTERA_RECALL] = {
 		"Para Prontera",
@@ -19053,7 +19055,7 @@ SKILL_DESCRIPT = {
 		"Pré-requisitos: ^777777A.D.P 3",
 		"    Mira Focalizada 1^000000",
 		"Tipo: ^777777Ofensiva^000000",
-		"Regen. de AP: ^0054FF2^000000",
+		"Regen. de AP: ^0054FF1^000000",
 		"^008080Apenas Pistola e Metralhadora.^000000",
 		"^777777Causa dano físico a distância em um alvo.",
 		"A arma usada fornece efeitos diferentes.^000000",
@@ -21344,17 +21346,18 @@ SKILL_DESCRIPT = {
 		"Regen. de AP: ^0054FF2^000000",
 		"Descrição:",
 		"^777777Espalha o pólen das flores cultivadas,",
-		"atingindo 3 vezes os oponentes ao redor,",
+		"atingindo 3 vezes os oponentes ao redor",
+		"de 7x7 células próximos à você,",
 		"causando dano físico corpo a corpo.",
 		"Seu nv. de base e POD influenciam no dano.",
 		"Se o estado de [Eureka] estiver ativo,",
 		"atinge oponentes 5 vezes ao invés de 3.^000000",
-		"Nível l ATQ l ATQ (Eureka) l Área",
-		"[Nv 1]: ^777777850%^000000 l ^777777950%^000000 l ^7777777x7 células^000000",
-		"[Nv 2]: ^7777771.300%^000000 l ^7777771.500%^000000 l ^7777777x7 células^000000",
-		"[Nv 3]: ^7777771.750%^000000 l ^7777772.050%^000000 l ^7777777x7 células^000000",
-		"[Nv 4]: ^7777772.200%^000000 l ^7777772.600%^000000 l ^7777777x7 células^000000",
-		"[Nv 5]: ^7777772.650%^000000 l ^7777773.150%^000000 l ^7777777x7 células^000000"
+		"Nível l ATQ l ATQ (Eureka)",
+		"[Nv 1]: ^777777850%^000000 l ^777777950%^000000",
+		"[Nv 2]: ^7777771.300%^000000 l ^7777771.500%^000000",
+		"[Nv 3]: ^7777771.750%^000000 l ^7777772.050%^000000",
+		"[Nv 4]: ^7777772.200%^000000 l ^7777772.600%^000000",
+		"[Nv 5]: ^7777772.650%^000000 l ^7777773.150%^000000"
 	},
 	[SKID.BO_MAYHEMIC_THORNS] = {
 		"Espinhos Furiosos",

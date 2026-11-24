@@ -1,0 +1,327 @@
+{
+    "gJcvDg": {
+        "en-US": "The Silver-Spoon Lady Wants...",
+        "pt-BR": "A jovem dama de berço de ouro...",
+        "es-ES": "La señorita de familia adinerada..."
+    },
+    "gZcvDg": {
+        "en-US": "<Fantasy Book-001>",
+        "pt-BR": "<Livro de Ilusões-001>",
+        "es-ES": "<Libro de Ilusiones-001>"
+    },
+    "gpcvDg": {
+        "en-US": "Hi! Want to read this book?",
+        "pt-BR": "Olá! Quer ler este livro?",
+        "es-ES": "¡Hola! ¿Quieres leer este libro?"
+    },
+    "g5cvDg": {
+        "en-US": "Ink",
+        "pt-BR": "Ink",
+        "es-ES": "Ink"
+    },
+    "hJcvDg": {
+        "en-US": "[Ink]\nYou want to experience a story with a body thinner than paper? You'd better get stronger before reading this book.",
+        "pt-BR": "[Ink]\nCom esse corpo mais fino que uma folha de papel, você quer participar da experiência? É melhor ficar um pouco mais forte antes de ler o livro.",
+        "es-ES": "[Ink]\n¿Quieres vivir esta experiencia con un cuerpo más delgado que una hoja de papel? Será mejor que te vuelvas más fuerte antes de leer el libro."
+    },
+    "hZcvDg": {
+        "en-US": "This quest is available from level 100. -",
+        "pt-BR": "Missão disponível a partir do nível 100. -",
+        "es-ES": "Misión disponible a partir del nivel 100. -"
+    },
+    "hpcvDg": {
+        "en-US": "Fantasy Book-001",
+        "pt-BR": "Livro de Ilusões-001",
+        "es-ES": "Libro de Ilusiones-001"
+    },
+    "h5cvDg": {
+        "en-US": "<FONT SIZE = 15><B>The Silver-Spoon Lady</B></FONT>\n<FONT SIZE = 15><B>Wants to Live Quietly</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>A jovem dama de berço de ouro</B></FONT>\n<FONT SIZE = 15><B>quer viver tranquilamente</B></FONT>",
+        "es-ES": "<FONT SIZE = 15><B>La señorita de familia adinerada</B></FONT>\n<FONT SIZE = 15><B>quiere vivir tranquilamente</B></FONT>"
+    },
+    "iJcvDg": {
+        "en-US": "Written by Spica Nerius",
+        "pt-BR": "Escrito por Spica Nerius",
+        "es-ES": "Escrito por Spica Nerius"
+    },
+    "iZcvDg": {
+        "en-US": "^4D4DFF#RoyalCourt #PlotDriven #Mystery^000000",
+        "pt-BR": "^4D4DFF#VidaNaCorte #FocoNosAcontecimentos #Mistério^000000",
+        "es-ES": "^4D4DFF#DramaPalaciego #CentradoEnSucesos #Misterio^000000"
+    },
+    "ipcvDg": {
+        "en-US": "Hi~ I'm Ink, the fairy of the Fantasy Book.",
+        "pt-BR": "Olá~ Eu sou Ink, a fada do Livro de Ilusões.",
+        "es-ES": "¡Hola!~ Soy Ink, el hada del Libro de Ilusiones."
+    },
+    "i5cvDg": {
+        "en-US": "[Ink]\nYou picked <The Silver-Spoon Lady Wants to Live Quietly>. Want to read it?",
+        "pt-BR": "[Ink]\nVocê escolheu <A jovem dama de berço de ouro quer viver tranquilamente>. Vai ler este livro?",
+        "es-ES": "[Ink]\nElegiste <La señorita de familia adinerada quiere vivir tranquilamente>. ¿Quieres leer este libro?"
+    },
+    "jJcvDg": {
+        "en-US": "Read Now",
+        "pt-BR": "Ler agora",
+        "es-ES": "Leer ahora"
+    },
+    "jZcvDg": {
+        "en-US": "View Guide",
+        "pt-BR": "Ver instruções",
+        "es-ES": "Ver instrucciones"
+    },
+    "jpcvDg": {
+        "en-US": "[Ink]\nGot it. Then I'll get everything ready.",
+        "pt-BR": "[Ink]\nEntendi. Então vou preparar tudo.",
+        "es-ES": "[Ink]\nEntendido. Entonces haré los preparativos."
+    },
+    "j5cvDg": {
+        "en-US": "[Agnes]\nSilver spoon... Silver spoon... Oh, is it checked out? That's a problem...",
+        "pt-BR": "[Agnes]\nBerço de ouro... Berço de ouro... Ah, será que está emprestado? Que problema...",
+        "es-ES": "[Agnes]\nFamilia adinerada... familia adinerada... Ah, ¿estará prestado? Qué problema..."
+    },
+    "kJcvDg": {
+        "en-US": "Agnes?",
+        "pt-BR": "Senhora Agnes?",
+        "es-ES": "¿Señorita Agnes?"
+    },
+    "kZcvDg": {
+        "en-US": "[Agnes]\nSil... Adventurer? Fancy meeting you here! Are you here to check out a book...",
+        "pt-BR": "[Agnes]\nOu... Aventureiro? Que surpresa encontrar você aqui! Veio pegar um empréstimo...",
+        "es-ES": "[Agnes]\nFami... ¿Aventurero? ¡Qué sorpresa encontrarte aquí! ¿Viniste a pedir un libro prestado...?"
+    },
+    "kpcvDg": {
+        "en-US": "[Agnes]\nOh, oh! That book! Are you going to read it now? Then how about we read it together?",
+        "pt-BR": "[Agnes]\nAh, ah! Esse livro! Vai ler agora? Então, que tal lermos juntos?",
+        "es-ES": "[Agnes]\n¡Ah, ah! ¡Ese libro! ¿Vas a leerlo ahora? Entonces, ¿qué te parece si lo leemos juntos?"
+    },
+    "k5cvDg": {
+        "en-US": "Is it a famous book?",
+        "pt-BR": "É um livro famoso?",
+        "es-ES": "¿Es un libro famoso?"
+    },
+    "lJcvDg": {
+        "en-US": "[Agnes]\nYou know how much I love books about knights, right? But I've already read everything in the royal palace library, and I was wondering what to read next.",
+        "pt-BR": "[Agnes]\nVocê sabe que eu gosto de livros com cavaleiros, não é? Mas já li todos os livros da biblioteca do palácio e estava pensando no que ler depois.",
+        "es-ES": "[Agnes]\nSabes que me gustan los libros sobre caballeros, ¿verdad? Pero ya leí todos los de la biblioteca real y no sabía qué leer después."
+    },
+    "lZcvDg": {
+        "en-US": "[Agnes]\nThe royal palace librarian told me I could experience special books here. Apparently, there's a book everyone's talking about that would be right up my alley.",
+        "pt-BR": "[Agnes]\nO bibliotecário do palácio me disse que, se viesse aqui, poderia vivenciar um livro especial! Disse que um livro que está fazendo sucesso seria perfeito para o meu gosto.",
+        "es-ES": "[Agnes]\nEl bibliotecario de la biblioteca real me dijo que aquí podría vivir la experiencia de un libro especial. También me dijo que un libro del que todo el mundo habla sería perfecto para mis gustos."
+    },
+    "lpcvDg": {
+        "en-US": "[Agnes]\nAnd there you are, Adventurer, holding that very book.",
+        "pt-BR": "[Agnes]\nMas veja só, é você quem está com esse livro.",
+        "es-ES": "[Agnes]\nPero resulta que tú tienes ese libro, aventurero."
+    },
+    "l5cvDg": {
+        "en-US": "[Ink]\nSo, what'll it be? Are you two going to experience the story together? Up to 2 people can participate together! Talk it over and register for the experience!",
+        "pt-BR": "[Ink]\nE então? Vocês vão participar da experiência juntos? A experiência permite até 2 participantes! Conversem e façam a inscrição!",
+        "es-ES": "[Ink]\n¿Qué van a hacer? ¿Quieren vivir la experiencia juntos? ¡Pueden participar hasta 2 personas! ¡Pónganse de acuerdo y regístrense para la experiencia!"
+    },
+    "mJcvDg": {
+        "en-US": "[Agnes]\nAdventurer?",
+        "pt-BR": "[Agnes]\nAventureiro?",
+        "es-ES": "[Agnes]\n¿Aventurero?"
+    },
+    "mZcvDg": {
+        "en-US": "Yes, sounds good. I don't mind.",
+        "pt-BR": "Sim, claro. Não vejo problema.",
+        "es-ES": "Sí, me parece bien. No es mala idea."
+    },
+    "mpcvDg": {
+        "en-US": "I'm not sure...",
+        "pt-BR": "Não sei...",
+        "es-ES": "No estoy seguro..."
+    },
+    "m5cvDg": {
+        "en-US": "[Agnes]\nHow kind of you. I feel much better having you along. Plus, I won't have to wait. Two birds with one stone, right? Then let's hurry and register for the experience.",
+        "pt-BR": "[Agnes]\nQue gentileza! Agora me sinto mais segura. E nem preciso esperar. Duas vantagens de uma vez só, não é? Então, vamos nos inscrever logo.",
+        "es-ES": "[Agnes]\n¡Muchas gracias! Me siento más tranquila contigo. Además, no tendré que esperar. ¿Dos pájaros de un tiro? Entonces, registrémonos para la experiencia."
+    },
+    "nJcvDg": {
+        "en-US": "[Ink]\nHave you decided? So you two are going to experience it together, right? It's more fun with two!",
+        "pt-BR": "[Ink]\nJá decidiram? Então vocês dois vão participar da experiência juntos, certo? É mais divertido a dois.",
+        "es-ES": "[Ink]\n¿Ya se decidieron? Entonces, ¿van a vivir la experiencia juntos? Es más divertido entre dos."
+    },
+    "nZcvDg": {
+        "en-US": "[Ink]\nOh, right! First, take a look at the warning the author of this book specifically asked me to share.",
+        "pt-BR": "[Ink]\nAh, é mesmo! Antes, leiam o aviso especial que o autor deste livro fez questão de deixar.",
+        "es-ES": "[Ink]\n¡Ah, cierto! Primero lean la advertencia que el autor de este libro pidió incluir especialmente."
+    },
+    "npcvDg": {
+        "en-US": "This story is entirely fictional and has no connection to any real people or places.\nIf anyone comes to mind, it is simply a reflection of the image you have always held of them.\nPlease enjoy reading.",
+        "pt-BR": "Esta história é uma obra de ficção e não tem relação com pessoas ou lugares reais.\nSe alguém em particular vier à mente, é apenas uma imagem que vocês já guardavam dentro de si.\nEspero que aproveitem a leitura.",
+        "es-ES": "Esta historia es una obra de ficción y no tiene relación con personas ni lugares reales.\nSi algún personaje les recuerda a alguien en particular, se debe a la imagen que ustedes siempre han tenido de esa persona.\nEsperamos que disfruten de la lectura."
+    },
+    "n5cvDg": {
+        "en-US": "[Ink]\nDid you read it? Then I'll get everything ready for the experience. Just a moment~",
+        "pt-BR": "[Ink]\nLeu direitinho, né? Então vou preparar a experiência. Espera só um pouquinho~",
+        "es-ES": "[Ink]\n¿Ya lo leíste? Entonces prepararé la experiencia. ¡Espérame un poquito~!"
+    },
+    "oJcvDg": {
+        "en-US": "[Agnes]\nOh, really? Well, if you change your mind, be sure to let me know! I guess I'll come back another time.",
+        "pt-BR": "[Agnes]\nAh, é mesmo? Mas, se mudar de ideia, não deixe de me avisar! Acho que vou voltar outra hora.",
+        "es-ES": "[Agnes]\nAh, ¿sí? Pero si cambias de opinión, ¡avísame! Tendré que volver en otra ocasión."
+    },
+    "oZcvDg": {
+        "en-US": "[Ink]\nThis is book 001 of the Fantasy Book series, <The Silver-Spoon Lady Wants to Live Quietly>. Here's a brief overview.",
+        "pt-BR": "[Ink]\nEste é o livro 001 da série Livro de Ilusões, <A jovem dama de berço de ouro quer viver tranquilamente>. Aqui estão algumas informações sobre ele.",
+        "es-ES": "[Ink]\nEste libro es el número 001 de la serie Libro de Ilusiones, <La señorita de familia adinerada quiere vivir tranquilamente>. Aquí tienes un breve resumen de la información."
+    },
+    "opcvDg": {
+        "en-US": "Fantasy Book 001\nThe Silver-Spoon Lady Wants to Live Quietly\nAuthor : Spica Nerius\nRecommended Level: Lv.100",
+        "pt-BR": "Livro de Ilusões 001\nA jovem dama de berço de ouro quer viver tranquilamente\nAutor : Spica Nerius\nNível recomendado para a experiência: Lv.100",
+        "es-ES": "Libro de Ilusiones 001\nLa señorita de familia adinerada quiere vivir tranquilamente\nAutor : Spica Nerius\nNivel recomendado para la experiencia: Lv.100"
+    },
+    "o5cvDg": {
+        "en-US": "[Author's Note]\nThis story is entirely fictional and has no connection to any real people or places.\nIf anyone comes to mind, it is simply a reflection of the image you have always held of them.\nPlease enjoy reading.",
+        "pt-BR": "[Nota do autor]\nEsta história é uma obra de ficção e não tem relação com pessoas ou lugares reais.\nSe alguém em particular vier à mente, é apenas uma imagem que vocês já guardavam dentro de si.\nEspero que aproveitem a leitura.",
+        "es-ES": "[Nota de la autora]\nEsta historia es una obra de ficción y no tiene relación con personas ni lugares reales.\nSi algún personaje les recuerda a alguien en particular, se debe a la imagen que ustedes siempre han tenido de esa persona.\nEsperamos que disfruten de la lectura."
+    },
+    "pJcvDg": {
+        "en-US": "[Ink]\nThat's the end of the guide! If you want to experience the story, just talk to me again.",
+        "pt-BR": "[Ink]\nFim das instruções! Se quiser participar da experiência, fale comigo de novo.",
+        "es-ES": "[Ink]\n¡Eso es todo! Si quieres vivir la experiencia, vuelve a hablar conmigo."
+    },
+    "pZcvDg": {
+        "en-US": "[Agnes]\nAdventurer!! I've been waiting for you!",
+        "pt-BR": "[Agnes]\nAventureiro!! Estava esperando por você!",
+        "es-ES": "[Agnes]\n¡¡Aventurero!! ¡Te estaba esperando!"
+    },
+    "ppcvDg": {
+        "en-US": "[Ink]\nHi! You picked <The Silver-Spoon Lady Wants to Live Quietly> again today, huh? Want to read it?",
+        "pt-BR": "[Ink]\nOlá! Escolheu <A jovem dama de berço de ouro quer viver tranquilamente> de novo hoje? Vai ler este livro?",
+        "es-ES": "[Ink]\n¡Hola! ¿Hoy también elegiste <La señorita de familia adinerada quiere vivir tranquilamente>? ¿Quieres leer este libro?"
+    },
+    "p5cvDg": {
+        "en-US": "[Ink]\nGot it. Then I'll get everything ready for the experience. Just a moment~",
+        "pt-BR": "[Ink]\nEntendi. Então vou preparar a experiência. Espera só um pouquinho~",
+        "es-ES": "[Ink]\nEntendido. Entonces prepararé la experiencia. ¡Espérame un poquito~!"
+    },
+    "qJcvDg": {
+        "en-US": "[Agnes]\nToday, I want to explore the places we didn't get to check out last time! I want to learn more!!! Let's make sure we catch Levi today!",
+        "pt-BR": "[Agnes]\nHoje quero explorar os lugares que não conseguimos investigar da última vez! Quero descobrir mais detalhes!!! Vamos capturar Levi hoje, sem falta!",
+        "es-ES": "[Agnes]\n¡Hoy quiero explorar los lugares que no pudimos revisar la última vez! ¡¡¡Quiero conocerlos más a fondo!!! ¡Hoy tenemos que atrapar a Levi!"
+    },
+    "qZcvDg": {
+        "en-US": "[Ink]\nHi! You picked <The Silver-Spoon Lady Wants to Live Quietly> again today, huh?",
+        "pt-BR": "[Ink]\nOlá! Escolheu <A jovem dama de berço de ouro quer viver tranquilamente> de novo hoje?",
+        "es-ES": "[Ink]\n¡Hola! ¿Hoy también elegiste <La señorita de familia adinerada quiere vivir tranquilamente>?"
+    },
+    "qpcvDg": {
+        "en-US": "[Ink]\nYour reading companion came by a little while ago, too, but I sent them away. Do you really want to push yourself that hard just to read a book?",
+        "pt-BR": "[Ink]\nA pessoa que estava participando da experiência com você também veio há pouco, mas eu a mandei de volta. Você quer tanto ler esse livro a ponto de se esforçar além dos seus limites?",
+        "es-ES": "[Ink]\nLa persona con la que estabas viviendo la experiencia también vino hace un rato, pero le dije que regresara. ¿De verdad quieres esforzarte tanto solo para leer un libro?"
+    },
+    "q5cvDg": {
+        "en-US": "[Ink]\nLet's all get some rest, Adventurer. Resting is nice, isn't it? You need stamina to read, too! Come back after dawn. See you later~",
+        "pt-BR": "[Ink]\nVamos descansar um pouco, você e nós também. Descansar é bom, não é? Até para ler é preciso ter energia. Volte depois do amanhecer. Até mais~",
+        "es-ES": "[Ink]\nDescansemos un poco, tanto tú como nosotros. ¿No es bueno descansar? Para leer también necesitas energía. Vuelve después del amanecer. ¡Nos vemos luego~!"
+    },
+    "rJcvDg": {
+        "en-US": "Lilium Palace",
+        "pt-BR": "Palácio Lilium",
+        "es-ES": "Palacio Lilium"
+    },
+    "rZcvDg": {
+        "en-US": "[Ink]\nThen let's get everything ready for the experience!",
+        "pt-BR": "[Ink]\nEntão vou começar os preparativos para a experiência!",
+        "es-ES": "[Ink]\n¡Entonces comenzaré con los preparativos de la experiencia!"
+    },
+    "rpcvDg": {
+        "en-US": "Prepare Experience",
+        "pt-BR": "Preparar experiência",
+        "es-ES": "Preparar experiencia"
+    },
+    "r5cvDg": {
+        "en-US": "Start Experience",
+        "pt-BR": "Iniciar experiência",
+        "es-ES": "Iniciar experiencia"
+    },
+    "sJcvDg": {
+        "en-US": "I'm not mentally prepared yet...",
+        "pt-BR": "Ainda não estou preparado...",
+        "es-ES": "Todavía no estoy preparado..."
+    },
+    "sZcvDg": {
+        "en-US": "[Ink]\nBut if you go in like that, your body might crumble to pieces! Why don't you come back after training a little more?",
+        "pt-BR": "[Ink]\nMas, se for com esse corpo, vai acabar se despedaçando! Que tal voltar depois de treinar um pouco mais?",
+        "es-ES": "[Ink]\n¡Pero si vas en ese estado, tu cuerpo se hará pedazos! ¿Por qué no regresas después de entrenar un poco más?"
+    },
+    "spcvDg": {
+        "en-US": "^0000CDThis quest is available from Base Level 100.^000000",
+        "pt-BR": "^0000CDEsta missão está disponível a partir do Nível de Base 100.^000000",
+        "es-ES": "^0000CDMisión disponible a partir del nivel base 100.^000000"
+    },
+    "s5cvDg": {
+        "en-US": "[Ink]\nBefore you go, form a 1-person party. The experience is designed for a 1-person party.",
+        "pt-BR": "[Ink]\nAntes de ir, forme um grupo de 1 pessoa. A experiência é realizada em um grupo de 1 pessoa.",
+        "es-ES": "[Ink]\nAntes de ir, forma un grupo de 1 persona. La experiencia se realiza en un grupo de 1 persona."
+    },
+    "tJcvDg": {
+        "en-US": "[Ink]\nHold on! Can you wait just a little longer?",
+        "pt-BR": "[Ink]\nEspera! Pode esperar só mais um pouquinho?",
+        "es-ES": "[Ink]\n¡Un momento! ¿Puedes esperar un poquito más?"
+    },
+    "tZcvDg": {
+        "en-US": "[Ink]\nEverything's ready. Time to experience the story, right?",
+        "pt-BR": "[Ink]\nOs preparativos estão concluídos. Agora é hora de participar da experiência, não é?",
+        "es-ES": "[Ink]\nLos preparativos están listos. ¿Vamos a vivir la experiencia?"
+    },
+    "tpcvDg": {
+        "en-US": "[Ink]\nThen let's start the experience right away!",
+        "pt-BR": "[Ink]\nEntão vou iniciar a experiência agora mesmo!",
+        "es-ES": "[Ink]\n¡Entonces comenzaré la experiencia de inmediato!"
+    },
+    "t5cvDg": {
+        "en-US": "[Ink]\nUm... Hold on. This technology is still new to me... Can you wait a bit?",
+        "pt-BR": "[Ink]\nHum... Um momento. Essa tecnologia é nova para mim... Pode esperar?",
+        "es-ES": "[Ink]\nMmm... Un momento. Esto es tecnología nueva para mí... ¿Puedes esperar?"
+    },
+    "uJcvDg": {
+        "en-US": "[Ink]\nI haven't even opened the book yet! At least give me some time to turn the pages.",
+        "pt-BR": "[Ink]\nAinda nem abri a página! Podia pelo menos me dar tempo de abrir o livro.",
+        "es-ES": "[Ink]\n¡Todavía ni siquiera he abierto el libro! Al menos dame tiempo para pasar las páginas."
+    },
+    "uZcvDg": {
+        "en-US": "[Ink]\nAll right~ Now let's get the experience started for real~",
+        "pt-BR": "[Ink]\nProntinho~ Agora vamos começar a experiência de verdade~",
+        "es-ES": "[Ink]\n¡Bien~! ¡Ahora sí, comenzaremos la experiencia~!"
+    },
+    "upcvDg": {
+        "en-US": "Participant {0}, your experience of The Silver-Spoon Lady Wants to Live Quietly is now beginning.",
+        "pt-BR": "Participante {0}, a experiência de A jovem dama de berço de ouro quer viver tranquilamente está começando.",
+        "es-ES": "Participante {0}, comienza la experiencia de La señorita de familia adinerada quiere vivir tranquilamente."
+    },
+    "u5cvDg": {
+        "en-US": "[Ink]\nNeed to get something ready? Sure, I bet you do. I'll wait, so hurry up and get ready.",
+        "pt-BR": "[Ink]\nPrecisa preparar alguma coisa? Claro, deve ter algo. Vou esperar, então termine os preparativos e volte logo.",
+        "es-ES": "[Ink]\n¿Tienes algo que preparar? Claro, seguro que sí. Te esperaré, así que ve a prepararte rápido."
+    },
+    "vJcvDg": {
+        "en-US": "[Agnes]\nAdventurer! You're back again! I've been waiting for you!",
+        "pt-BR": "[Agnes]\nAventureiro! Você voltou! Estava esperando ansiosamente por você!",
+        "es-ES": "[Agnes]\n¡Aventurero! ¡Has vuelto! ¡Estaba esperando tu llegada!"
+    },
+    "vZcvDg": {
+        "en-US": "Agnes",
+        "pt-BR": "Agnes",
+        "es-ES": "Agnes"
+    },
+    "vpcvDg": {
+        "en-US": "[Agnes]\nI want to experience the story with you, Adventurer. If I miss this chance, who knows when my turn will come...",
+        "pt-BR": "[Agnes]\nQuero participar da experiência com você. Se perder esta oportunidade, nem sei quando chegará a minha vez...",
+        "es-ES": "[Agnes]\nQuiero vivir esta experiencia contigo, aventurero. Si pierdo esta oportunidad, quién sabe cuándo volverá a tocarme..."
+    },
+    "v5cvDg": {
+        "en-US": "[Agnes]\nI'm so curious to see what kind of story it is! There'll be plenty of knights, right?",
+        "pt-BR": "[Agnes]\nEstou muito curiosa para saber como será a história! Vão aparecer muitos cavaleiros, não é?",
+        "es-ES": "[Agnes]\n¡Tengo mucha curiosidad por saber de qué trata la historia! Habrá muchos caballeros, ¿verdad?"
+    },
+    "wJcvDg": {
+        "en-US": "[Agnes]\nI've been asking Spica to write a sequel. She seems to be considering it, so hopefully we'll hear some good news soon!",
+        "pt-BR": "[Agnes]\nEstou sempre pedindo a Spica que publique uma continuação. Parece que ela está considerando a ideia, então teremos boas notícias, não é?",
+        "es-ES": "[Agnes]\nLe sigo pidiendo a Spica que publique una continuación. Parece que lo está considerando, así que pronto tendremos buenas noticias, ¿verdad?"
+    }
+}

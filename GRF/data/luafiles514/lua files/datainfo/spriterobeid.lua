@@ -328,5 +328,15 @@ SPRITE_ROBE_IDs = {
 	ROBE_C_2026RosFesta_4th = 328,
 	ROBE_C_Han_Do = 329,
 	ROBE_C_Smokie_Basket = 330,
-	ROBE_C_Cat_Fryingpan = 331
+	ROBE_C_Cat_Fryingpan = 331,
+	ROBE_Dimension_Criminal_Arc = 332,
+	ROBE_C_Rose_Garden_Scythe = 333,
+	ROBE_C_Deviling_Little_BP = 334,
+	ROBE_Wing_Of_Angel_Move_LB = 335,
+	ROBE_Victor_Caeli_Aura = 336,
+	ROBE_C_Iwin_Doll = 337,
+	ROBE_Nox_Gratia = 338,
+	ROBE_C_RSX_Chain_Arm = 339,
+	ROBE_C_CLB_NOA_Tube = 340,
+	ROBE_C_Holynight_Bell = 341
 }

@@ -6660,5 +6660,365 @@ ReformInfo_string = {
 			"3) Información de cartas y encantamientos : Se conserva",
 			"4) Información de grado : Se conserva"
 		}
+	},
+	[876] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[877] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[878] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[879] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[880] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[881] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[882] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[883] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[884] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[885] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[886] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[887] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[888] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[889] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[890] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[891] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[892] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[893] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[894] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[895] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[896] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[897] = {
+		InformationString = {
+			"<B>Resultado de la Combinación</B>",
+			"1) Nivel de Refinamiento : ^4D4DFF+1^000000",
+			"2) Opciones Aleatorias : Conservadas",
+			"3) Cartas y Encantamientos : Conservados",
+			"4) Grado : Conservado"
+		}
+	},
+	[1039] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1040] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1041] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1042] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1043] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1044] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1045] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1046] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1047] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1142] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1143] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1144] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1145] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1146] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1147] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1138] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1139] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
+	},
+	[1140] = {
+		InformationString = {
+			"<B>Información del resultado de la combinación</B>",
+			"1) Nivel de refinamiento : ^4D4DFF+1^000000",
+			"2) Información de opciones aleatorias : Conservada",
+			"3) Información de cartas y encantamientos : Conservada",
+			"4) Información de grado : Conservada"
+		}
 	}
 }

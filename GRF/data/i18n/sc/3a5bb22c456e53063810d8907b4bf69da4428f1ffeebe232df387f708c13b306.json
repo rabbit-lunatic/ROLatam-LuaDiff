@@ -1320,12 +1320,12 @@
         "es-ES": "[Friederike]\n¿Adónde?\n¿Vamos a salir?\n¿Con este frío?"
     },
     "aFgDDg": {
-        "en-US": "[Mark]\nI found a pit filled with ^E5555EPoison^000000. I think Tamarin fell into it, and that's why he ended up like that.\nIf we don't purify it, there could be more victims.\nMr. Shururu's magic core was shattered too.",
+        "en-US": "[Mark]\nI found a pit filled with ^E5555EPoison^000000. I think Tamarin fell into it, and that's why he ended up like that.\nIf we don't purify it, there could be more victims.\nMr. Surr's magic core was shattered too.",
         "pt-BR": "[Mark]\nEncontramos um poço cheio de ^E5555EVeneno^000000.\nAcho que Tamarin caiu lá e acabou daquele jeito.\nSe não purificarmos o lugar, pode haver outra vítima.\nParece que o núcleo mágico de Surr também foi destruído.",
-        "es-ES": "[Mark]\nEncontré un pozo lleno de ^E5555EVeneno^000000. Creo que Tamarin cayó ahí y por eso terminó así.\nSi no lo purificamos, seguramente habrá más víctimas.\nDicen que hasta el núcleo mágico del señor Syururu se rompió."
+        "es-ES": "[Mark]\nEncontré un pozo lleno de ^E5555EVeneno^000000. Creo que Tamarin cayó ahí y por eso terminó así.\nSi no lo purificamos, seguramente habrá más víctimas.\nDicen que hasta el núcleo mágico del señor Surr se rompió."
     },
     "aVgDDg": {
-        "en-US": "Tataring : Agh, I'm dying!!!",
+        "en-US": "Tamarin : Agh, I'm dying!!!",
         "pt-BR": "Tamarin: Ai, eu vou morrer!",
         "es-ES": "Tamarin: ¡Ay, no puede ser!"
     },
@@ -1380,14 +1380,14 @@
         "es-ES": "[Voglinde]\nQue exista algo así no es precisamente una buena noticia, pero qué alivio que lo hayan descubierto antes de que ocurriera un accidente grave."
     },
     "dFgDDg": {
-        "en-US": "[Shururu]\n<FONT SIZE = 14><B>Lady Voglinde!</FONT></B>\n<FONT SIZE = 14><B>The pit was quite spacious inside, but it didn't appear to connect anywhere else.</FONT></B>",
+        "en-US": "[Surr]\n<FONT SIZE = 14><B>Lady Voglinde!</FONT></B>\n<FONT SIZE = 14><B>The pit was quite spacious inside, but it didn't appear to connect anywhere else.</FONT></B>",
         "pt-BR": "[Surr]\n<FONT SIZE = 14><B>Sra. Voglinde!</FONT></B>\n<FONT SIZE = 14><B>O poço era bem amplo por dentro, mas não parecia estar conectado a nenhum outro lugar.</FONT></B>",
-        "es-ES": "[Syururu]\n<FONT SIZE = 14><B>¡Señora Voglinde!</FONT></B>\n<FONT SIZE = 14><B>El interior del pozo era bastante amplio, pero no parecía estar conectado con ningún otro lugar.</FONT></B>"
+        "es-ES": "[Surr]\n<FONT SIZE = 14><B>¡Señora Voglinde!</FONT></B>\n<FONT SIZE = 14><B>El interior del pozo era bastante amplio, pero no parecía estar conectado con ningún otro lugar.</FONT></B>"
     },
     "dVgDDg": {
-        "en-US": "[Shururu]\n<FONT SIZE = 14><B>However, it was crawling with some sort of mutated Rgan and monsters, so I believe it would be dangerous to leave it as is!</FONT></B>",
+        "en-US": "[Surr]\n<FONT SIZE = 14><B>However, it was crawling with some sort of mutated Rgan and monsters, so I believe it would be dangerous to leave it as is!</FONT></B>",
         "pt-BR": "[Surr]\n<FONT SIZE = 14><B>Mas está infestado de Rgans mutantes e monstros, então acho perigoso deixá-lo desse jeito!</FONT></B>",
-        "es-ES": "[Syururu]\n<FONT SIZE = 14><B>¡Pero estaba repleto de Rgan deformados y monstruos, así que creo que sería peligroso dejarlo así!</FONT></B>"
+        "es-ES": "[Surr]\n<FONT SIZE = 14><B>¡Pero estaba repleto de Rgan deformados y monstruos, así que creo que sería peligroso dejarlo así!</FONT></B>"
     },
     "dlgDDg": {
         "en-US": "[Voglinde]\nIs that so?\nHow are they different?",
@@ -1395,14 +1395,14 @@
         "es-ES": "[Voglinde]\n¿Ah, sí?\n¿En qué son diferentes?"
     },
     "d1gDDg": {
-        "en-US": "[Shururu]\n<FONT SIZE = 14><B>The Rgans moved unnaturally and were grotesquely twisted.</FONT></B>\n<FONT SIZE = 14><B>The monsters had strange colors too… and there were some I'd never seen outside!</FONT></B>",
+        "en-US": "[Surr]\n<FONT SIZE = 14><B>The Rgans moved unnaturally and were grotesquely twisted.</FONT></B>\n<FONT SIZE = 14><B>The monsters had strange colors too… and there were some I'd never seen outside!</FONT></B>",
         "pt-BR": "[Surr]\n<FONT SIZE = 14><B>Os Rgans se moviam de forma estranha e tinham os corpos grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Os monstros também tinham cores estranhas… e havia alguns que nunca tinha visto fora daquele lugar!</FONT></B>",
-        "es-ES": "[Syururu]\n<FONT SIZE = 14><B>Los Rgan tenían movimientos poco naturales y sus cuerpos estaban grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Los monstruos también tenían colores extraños... ¡y había algunos que nunca había visto afuera!</FONT></B>"
+        "es-ES": "[Surr]\n<FONT SIZE = 14><B>Los Rgan tenían movimientos poco naturales y sus cuerpos estaban grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Los monstruos también tenían colores extraños... ¡y había algunos que nunca había visto afuera!</FONT></B>"
     },
     "eFgDDg": {
         "en-US": "[Voglinde]\nGrotesquely twisted Rgan, huh…\nThen that place… may have formed naturally, but we can't rule out the possibility that it's a ^E5555Edumping ground for the Rgans^000000.",
         "pt-BR": "[Voglinde]\nRgans grotescamente retorcidos? Hum...\nEntão, aquele lugar… pode ter se formado naturalmente, mas não podemos descartar a possibilidade de ser um ^E5555Elocal de descarte de Rgans^000000.",
-        "es-ES": "[Syururu]\n<FONT SIZE = 14><B>¡Señora Voglinde!</FONT></B>\n<FONT SIZE = 14><B>El interior del pozo era bastante amplio, pero no parecía estar conectado con ningún otro lugar.</FONT></B>"
+        "es-ES": "[Voglinde]\nUn Rgan grotescamente retorcido…\nEntonces ese lugar… podría haberse formado de manera natural, pero tampoco podemos descartar la posibilidad de que sea el ^E5555Ebasurero de los Rgan^000000."
     },
     "eVgDDg": {
         "en-US": "A dumping ground?",
@@ -1415,9 +1415,9 @@
         "es-ES": "[Voglinde]\nLos Rgan discriminan con una crueldad extrema incluso a los de su propia especie si no cumplen con los estándares que ellos desean.\nAsí que simplemente los desechan."
     },
     "e1gDDg": {
-        "en-US": "[Shururu]\n<FONT SIZE = 14><B>And I brought some meat from there too.</FONT></B>",
+        "en-US": "[Surr]\n<FONT SIZE = 14><B>And I brought some meat from there too.</FONT></B>",
         "pt-BR": "[Surr]\n<FONT SIZE = 14><B>E eu também trouxe um pouco de carne de lá.</FONT></B>",
-        "es-ES": "[Syururu]\n<FONT SIZE = 14><B>Y también traje un poco de carne de ahí.</FONT></B>"
+        "es-ES": "[Surr]\n<FONT SIZE = 14><B>Y también traje un poco de carne de ahí.</FONT></B>"
     },
     "fFgDDg": {
         "en-US": "[Voglinde]\nOh… you did?\nTh-the smell is really awful.",
@@ -1435,9 +1435,9 @@
         "es-ES": "[Friederike]\nSí.\nYa la purifiqué."
     },
     "f1gDDg": {
-        "en-US": "[Shururu]\nHmm.\nNow that it's purified, there's no smell, and the meat is tender and savory.",
+        "en-US": "[Surr]\nHmm.\nNow that it's purified, there's no smell, and the meat is tender and savory.",
         "pt-BR": "[Surr]\nHum.\nDepois de purificado, não tem mais cheiro, e a carne ficou macia e saborosa.",
-        "es-ES": "[Syururu]\nMmm.\nDespués de purificarla, ya no huele mal y la carne está tierna y sabrosa."
+        "es-ES": "[Surr]\nMmm.\nDespués de purificarla, ya no huele mal y la carne está tierna y sabrosa."
     },
     "gFgDDg": {
         "en-US": "[Dew]\nYou ate it?!",
@@ -1450,24 +1450,24 @@
         "es-ES": "[Voglinde]\nBueno, para nosotros puede parecer un poco extraño, pero para ellos los Rgan no son más que simples ^E5555Einsectos^000000."
     },
     "glgDDg": {
-        "en-US": "[Shururu]\nI firmly believe Lady Friederike will purify me if I get an upset stomach.\nHehe.",
+        "en-US": "[Surr]\nI firmly believe Lady Friederike will purify me if I get an upset stomach.\nHehe.",
         "pt-BR": "[Surr]\nTenho plena confiança de que a Srta. Friederike vai me purificar se eu tiver uma dor de barriga.\nHehe.",
-        "es-ES": "[Syururu]\nConfío plenamente en que, si me duele el estómago, la señorita Friederike me purificará.\nJe, je."
+        "es-ES": "[Surr]\nConfío plenamente en que, si me duele el estómago, la señorita Friederike me purificará.\nJe, je."
     },
     "g1gDDg": {
-        "en-US": "[Shururu]\nThen I'll head out hunting again.",
+        "en-US": "[Surr]\nThen I'll head out hunting again.",
         "pt-BR": "[Surr]\nEntão vou sair para caçar de novo.",
-        "es-ES": "[Syururu]\nEntonces volveré a salir de cacería."
+        "es-ES": "[Surr]\nEntonces volveré a salir de cacería."
     },
     "hFgDDg": {
-        "en-US": "[Lehar]\nShururu, aren't you pushing yourself too hard?\nWhy don't you get some rest?",
+        "en-US": "[Lehar]\nSurr, aren't you pushing yourself too hard?\nWhy don't you get some rest?",
         "pt-BR": "[Lehar]\nSurr, você não está se esforçando demais?\nPor que não descansa um pouco?",
-        "es-ES": "[Lehar]\nSyururu, ¿no te estás esforzando demasiado?\n¿Y si descansas un poco?"
+        "es-ES": "[Lehar]\nSurr, ¿no te estás esforzando demasiado?\n¿Y si descansas un poco?"
     },
     "hVgDDg": {
-        "en-US": "[Shururu]\nWith Tataring down too, if I don't push myself, we'll ^E5555Erun out of food^000000.",
+        "en-US": "[Surr]\nWith Tamarin down too, if I don't push myself, we'll ^E5555Erun out of food^000000.",
         "pt-BR": "[Surr]\nCom Tamarin também fora do combate, se eu não me esforçar ^E5555Eao máximo, nossa comida vai acabar^000000.",
-        "es-ES": "[Syururu]\nComo Tamarin también está fuera de combate, si no me esfuerzo, ^E5555Ese nos acabarán los alimentos^000000."
+        "es-ES": "[Surr]\nComo Tamarin también está fuera de combate, si no me esfuerzo, ^E5555Ese nos acabarán los alimentos^000000."
     },
     "hlgDDg": {
         "en-US": "[Lehar]\nI understand how you feel, but…",
@@ -1475,14 +1475,14 @@
         "es-ES": "[Lehar]\nEntiendo cómo te sientes, pero..."
     },
     "h1gDDg": {
-        "en-US": "[Tataring]\nI'll help as soon as I'm back on my feet, so get at least a little rest for now.",
+        "en-US": "[Tamarin]\nI'll help as soon as I'm back on my feet, so get at least a little rest for now.",
         "pt-BR": "[Tamarin]\nVou ajudar assim que me recuperar, então descanse um pouco, pelo menos por enquanto.",
         "es-ES": "[Tamarin]\nYo también ayudaré en cuanto me recupere, pero ahora voy a descansar."
     },
     "iFgDDg": {
-        "en-US": "[Shururu]\nYeah…\nAll right.",
+        "en-US": "[Surr]\nYeah…\nAll right.",
         "pt-BR": "[Surr]\nÉ…\nTudo bem.",
-        "es-ES": "[Syururu]\nSí...\nEstá bien."
+        "es-ES": "[Surr]\nSí...\nEstá bien."
     },
     "iVgDDg": {
         "en-US": "[Voglinde]\nRight.\nThe others will help gather food, so get some rest for now.\nThere's still plenty to do.",
@@ -1700,24 +1700,24 @@
         "es-ES": "[???]\n¡Ah!\n¿Son los visitantes que vinieron de Midgard?\nPerdón por entrar de repente.\nEs urgente..."
     },
     "tFgDDg": {
-        "en-US": "[Lehar]\nShururu, what's wrong?",
+        "en-US": "[Lehar]\nSurr, what's wrong?",
         "pt-BR": "[Lehar]\nSurr, o que aconteceu?",
-        "es-ES": "[Lehar]\nSyururu, ¿qué sucede?"
+        "es-ES": "[Lehar]\nSurr, ¿qué sucede?"
     },
     "tVgDDg": {
-        "en-US": "[Shururu]\nOh! Well…\nDo you happen to have any ^E5555EPurified Magic Core^000000 left?\nA little while ago, while we were hunting, a friend fell into a ^E5555Epit^000000. There must have been water inside, because they got completely soaked and haven't woken up.",
+        "en-US": "[Surr]\nOh! Well…\nDo you happen to have any ^E5555EPurified Magic Core^000000 left?\nA little while ago, while we were hunting, a friend fell into a ^E5555Epit^000000. There must have been water inside, because they got completely soaked and haven't woken up.",
         "pt-BR": "[Surr]\nAh! Bem…\nPor acaso, vocês ainda têm algum ^E5555ENúcleo Mágico Purificado^000000?\nHá pouco, enquanto caçávamos, um amigo caiu em um ^E5555Epoço^000000. Deve ter água lá dentro, porque ele ficou completamente encharcado e ainda não acordou.",
-        "es-ES": "[Syururu]\n¡Ah! Bueno...\n¿Te queda algún ^E5555ENúcleo Mágico Purificado^000000?\nHace un rato, mientras cazábamos, un amigo cayó en un ^E5555Epozo^000000. Parece que había agua adentro y quedó empapado y todavía no despierta."
+        "es-ES": "[Surr]\n¡Ah! Bueno...\n¿Te queda algún ^E5555ENúcleo Mágico Purificado^000000?\nHace un rato, mientras cazábamos, un amigo cayó en un ^E5555Epozo^000000. Parece que había agua adentro y quedó empapado y todavía no despierta."
     },
     "tlgDDg": {
-        "en-US": "[Shururu]\nThe poor thing doesn't have a single feather, so the others gathered feathers and dressed them in them, but their body is still cold.\nIf we use a ^E5555EPurified Magic Core^000000, they should recover quickly.",
+        "en-US": "[Surr]\nThe poor thing doesn't have a single feather, so the others gathered feathers and dressed them in them, but their body is still cold.\nIf we use a ^E5555EPurified Magic Core^000000, they should recover quickly.",
         "pt-BR": "[Surr]\nCoitadinho, ele não tem uma única pena, então os outros juntaram algumas penas e o cobriram com elas, mas o corpo dele continua frio.\nSe usarmos um ^E5555ENúcleo Mágico Purificado^000000, ele deve se recuperar rapidinho.",
-        "es-ES": "[Syururu]\nPobrecito, no tiene ni una sola pluma.\nLos demás reunieron plumas y se las pusieron, pero su cuerpo sigue frío.\nSi usamos un ^E5555ENúcleo Mágico Purificado^000000, podrá recuperarse enseguida."
+        "es-ES": "[Surr]\nPobrecito, no tiene ni una sola pluma.\nLos demás reunieron plumas y se las pusieron, pero su cuerpo sigue frío.\nSi usamos un ^E5555ENúcleo Mágico Purificado^000000, podrá recuperarse enseguida."
     },
     "t1gDDg": {
-        "en-US": "[Shururu]\nI do have some ^E5555Elow-quality magic cores^000000 from Rgan…\nBut ^E5555Ewithout purification, they're just useless stones^000000…",
+        "en-US": "[Surr]\nI do have some ^E5555Elow-quality magic cores^000000 from Rgan…\nBut ^E5555Ewithout purification, they're just useless stones^000000…",
         "pt-BR": "[Surr]\nTenho alguns ^E5555ENúcleos Mágicos Inferiores de Rgan^000000…\nMas, ^E5555Esem purificação, eles são apenas pedras inúteis^000000…",
-        "es-ES": "[Syururu]\nTengo algunos ^E5555Enúcleos mágicos inferiores^000000 de Rgan…\nPero ^E5555Esin purificarlos no son más que piedras inútiles^000000…"
+        "es-ES": "[Surr]\nTengo algunos ^E5555Enúcleos mágicos inferiores^000000 de Rgan…\nPero ^E5555Esin purificarlos no son más que piedras inútiles^000000…"
     },
     "uFgDDg": {
         "en-US": "[Lehar]\nOh no!\nI hope your friend is all right…\nThis is serious!",
@@ -1730,9 +1730,9 @@
         "es-ES": "[Lehar]\nCreo que podremos hacer algo con los núcleos mágicos, tienes que traer a tu amigo."
     },
     "ulgDDg": {
-        "en-US": "[Shururu]\nIs that okay?\nIt seemed like ^E5555ELord Leon and Lady Aurelie^000000 didn't have any energy to spare right now.",
+        "en-US": "[Surr]\nIs that okay?\nIt seemed like ^E5555ELord Leon and Lady Aurelie^000000 didn't have any energy to spare right now.",
         "pt-BR": "[Surr]\nTem certeza?\nParece que o ^E5555ESr. Leon e a Sra. Aurelie^000000 não têm energia de sobra no momento.",
-        "es-ES": "[Syururu]\n¿Está bien?\nParecía que ni ^E5555Eel señor Leon ni la señorita Aurelie^000000 tenían fuerzas de sobra en este momento."
+        "es-ES": "[Surr]\n¿Está bien?\nParecía que ni ^E5555Eel señor Leon ni la señorita Aurelie^000000 tenían fuerzas de sobra en este momento."
     },
     "u1gDDg": {
         "en-US": "[Lehar]\nDon't worry about that!",
@@ -1740,9 +1740,9 @@
         "es-ES": "[Lehar]\n¡No te preocupes por eso!"
     },
     "vFgDDg": {
-        "en-US": "[Shururu]\n<FONT SIZE = 16><B>Thank you!</FONT></B>\nI'll bring them right away!",
+        "en-US": "[Surr]\n<FONT SIZE = 16><B>Thank you!</FONT></B>\nI'll bring them right away!",
         "pt-BR": "[Surr]\n<FONT SIZE = 16><B>Obrigado!</FONT></B>\nVou trazer agora mesmo!",
-        "es-ES": "[Syururu]\n<FONT SIZE = 16><B>¡Gracias!</FONT></B>\n¡Lo traeré enseguida!"
+        "es-ES": "[Surr]\n<FONT SIZE = 16><B>¡Gracias!</FONT></B>\n¡Lo traeré enseguida!"
     },
     "vVgDDg": {
         "en-US": "[Lehar]\nThen, Lady Friederike.",
@@ -1825,14 +1825,14 @@
         "es-ES": "[Friederike]\nJe, je…"
     },
     "zVgDDg": {
-        "en-US": "Shururu",
+        "en-US": "Surr",
         "pt-BR": "Surr",
-        "es-ES": "Syururu"
+        "es-ES": "Surr"
     },
     "zlgDDg": {
-        "en-US": "[Shururu]\nLord Lehar!!\nI brought them!",
+        "en-US": "[Surr]\nLord Lehar!!\nI brought them!",
         "pt-BR": "[Surr]\nSr. Lehar!!\nAqui está!",
-        "es-ES": "[Syururu]\n¡Señor Lehar!\n¡Aquí está!"
+        "es-ES": "[Surr]\n¡Señor Lehar!\n¡Aquí está!"
     },
     "z1gDDg": {
         "en-US": "[Lehar]\nUgh… What is this?\nThis strange smell…",
@@ -1840,9 +1840,9 @@
         "es-ES": "[Lehar]\nUgh… ¿Qué es esto?\nEse olor tan raro..."
     },
     "0FgDDg": {
-        "en-US": "[Shururu]\nI don't know the details either.\nWe'll find out once they wake up.",
+        "en-US": "[Surr]\nI don't know the details either.\nWe'll find out once they wake up.",
         "pt-BR": "[Surr]\nTambém não sei os detalhes.\nVamos descobrir quando ele acordar.",
-        "es-ES": "[Syururu]\nTampoco sé qué pasó.\nLo vamos a saber hasta que despierte."
+        "es-ES": "[Surr]\nTampoco sé qué pasó.\nLo vamos a saber hasta que despierte."
     },
     "0VgDDg": {
         "en-US": "[Lehar]\nLady Friederike, could you purify this person first…",
@@ -1865,17 +1865,17 @@
         "es-ES": "[???]\n<FONT SIZE = 16><B>¡Agh!</FONT></B>"
     },
     "1VgDDg": {
-        "en-US": "[Shururu]\nTataring, are you coming around?\nAre you okay!?",
+        "en-US": "[Surr]\nTamarin, are you coming around?\nAre you okay!?",
         "pt-BR": "[Surr]\nTamarin, está voltando a si?\nVocê está bem!?",
-        "es-ES": "[Syururu]\nTamarin, ¿me escuchas?\n¡¿Estás bien?!"
+        "es-ES": "[Surr]\nTamarin, ¿me escuchas?\n¡¿Estás bien?!"
     },
     "1lgDDg": {
-        "en-US": "[Shururu]\nThank you.\nLord Lehar!\nLady Fri…derike…?",
+        "en-US": "[Surr]\nThank you.\nLord Lehar!\nLady Fri…derike…?",
         "pt-BR": "[Surr]\nObrigado.\nSr. Lehar!\nSrta. Fri…ederike…?",
-        "es-ES": "[Syururu]\nGracias.\n¡Señor Lehar!\n¿Señorita Fri…ederike…?"
+        "es-ES": "[Surr]\nGracias.\n¡Señor Lehar!\n¿Señorita Fri…ederike…?"
     },
     "11gDDg": {
-        "en-US": "[Tataring]\nUghhh!\nI nearly died…",
+        "en-US": "[Tamarin]\nUghhh!\nI nearly died…",
         "pt-BR": "[Tamarin]\nUghhh!\nPor pouco não morri…",
         "es-ES": "[Tamarin]\nAy...\nCasi me muero…"
     },
@@ -1885,7 +1885,7 @@
         "es-ES": "[Du]\n¡Ah!\n¡Tamarin!\n¡¿Qué haces aquí?!"
     },
     "2VgDDg": {
-        "en-US": "[Tataring]\nHuh!!\nDew!\nHow did you get here!!!",
+        "en-US": "[Tamarin]\nHuh!!\nDew!\nHow did you get here!!!",
         "pt-BR": "[Tamarin]\nHã!!\nDu!\nComo você veio parar aqui?",
         "es-ES": "[Tamarin]\n¡¡Ah!!\n¡Du!\n¡¿Cómo llegaste aquí?!"
     },
@@ -1900,7 +1900,7 @@
         "es-ES": "[Mark]\n¿Qué pasó?"
     },
     "3FgDDg": {
-        "en-US": "[Tataring]\nMark too?",
+        "en-US": "[Tamarin]\nMark too?",
         "pt-BR": "[Tamarin]\nAté o Mark?",
         "es-ES": "[Tamarin]\n¿Mark también?"
     },
@@ -1910,64 +1910,64 @@
         "es-ES": "[Lehar]\n¿Lo conocen?\n^E5555ENo debería ser posible entrar a Issgard sin una invitación^000000. ¿Cómo llegaste aquí?"
     },
     "3lgDDg": {
-        "en-US": "[Shururu]\nWhew…\nIt was a truly awful pit.",
+        "en-US": "[Surr]\nWhew…\nIt was a truly awful pit.",
         "pt-BR": "[Surr]\nUfa…\nAquele poço era realmente horrível.",
-        "es-ES": "[Syururu]\nAy, era un pozo terrible..."
+        "es-ES": "[Surr]\nAy, era un pozo terrible..."
     },
     "31gDDg": {
-        "en-US": "[Shururu]\nFinding a place like that is troublesome enough, but at least it seems there aren't any ^E5555ESuperior Rgan^000000 there.",
+        "en-US": "[Surr]\nFinding a place like that is troublesome enough, but at least it seems there aren't any ^E5555ESuperior Rgan^000000 there.",
         "pt-BR": "[Surr]\nJá é preocupante encontrar um lugar daqueles, mas pelo menos parece que não há nenhum ^E5555ERgan Superior^000000 lá.",
-        "es-ES": "[Syururu]\nEl simple hecho de que hayan encontrado algo así ya es un problema, pero al menos parece que no hay ^E5555ERgan Superior^000000."
+        "es-ES": "[Surr]\nEl simple hecho de que hayan encontrado algo así ya es un problema, pero al menos parece que no hay ^E5555ERgan Superior^000000."
     },
     "4FgDDg": {
-        "en-US": "[Shururu]\nWithout anyone among the Rgan capable of using their head, they're nothing more than a disorganized mob of monsters.",
+        "en-US": "[Surr]\nWithout anyone among the Rgan capable of using their head, they're nothing more than a disorganized mob of monsters.",
         "pt-BR": "[Surr]\nSem um líder entre os Rgans, eles não passam de um bando desorganizado de monstros.",
-        "es-ES": "[Syururu]\nSi no hay ningún Rgan capaz de pensar y dirigirlos, no son más que una turba desorganizada de monstruos."
+        "es-ES": "[Surr]\nSi no hay ningún Rgan capaz de pensar y dirigirlos, no son más que una turba desorganizada de monstruos."
     },
     "4VgDDg": {
-        "en-US": "[Shururu]\nAnd the fact that there aren't any Superior Rgan around means the Rgans don't care about that pit,",
+        "en-US": "[Surr]\nAnd the fact that there aren't any Superior Rgan around means the Rgans don't care about that pit,",
         "pt-BR": "[Surr]\nE o fato de não haver nenhum Rgan Superior por lá significa que os Rgans não se importam com aquele poço.",
-        "es-ES": "[Syururu]\nAdemás, que no haya ningún Rgan Superior significa que a ellos no les importa el pozo..."
+        "es-ES": "[Surr]\nAdemás, que no haya ningún Rgan Superior significa que a ellos no les importa el pozo..."
     },
     "4lgDDg": {
-        "en-US": "[Shururu]\nso if we keep it contained on our end, things shouldn't get any worse.\nThough if it comes down to it, we'll have no choice but to ask Lady Friederike for help.",
+        "en-US": "[Surr]\nso if we keep it contained on our end, things shouldn't get any worse.\nThough if it comes down to it, we'll have no choice but to ask Lady Friederike for help.",
         "pt-BR": "[Surr]\nEntão, se conseguirmos conter a situação do nosso lado, as coisas não devem piorar.\nMas, se necessário, não teremos escolha a não ser pedir ajuda à Srta. Friederike.",
-        "es-ES": "[Syururu]\nSi lo mantenemos bien controlado, la situación no empeorará.\nPero de ser necesario, no nos quedaría más remedio que recurrir al poder de la señorita Friederike."
+        "es-ES": "[Surr]\nSi lo mantenemos bien controlado, la situación no empeorará.\nPero de ser necesario, no nos quedaría más remedio que recurrir al poder de la señorita Friederike."
     },
     "41gDDg": {
-        "en-US": "[Shururu]\nIf that works out, we'll have more places to gather food, so it's not all bad.",
+        "en-US": "[Surr]\nIf that works out, we'll have more places to gather food, so it's not all bad.",
         "pt-BR": "[Surr]\nSe conseguirmos resolver isso, teremos mais lugares para coletar alimentos, então nem tudo é ruim.",
-        "es-ES": "[Syururu]\nY si logramos mantenerlo controlado, habrá un lugar de donde podamos conseguir alimento."
+        "es-ES": "[Surr]\nY si logramos mantenerlo controlado, habrá un lugar de donde podamos conseguir alimento."
     },
     "5FgDDg": {
-        "en-US": "[Shururu]\nI'll keep investigating the pit, but we're really short-handed right now, so I'd appreciate it if you could help whenever you have time.",
+        "en-US": "[Surr]\nI'll keep investigating the pit, but we're really short-handed right now, so I'd appreciate it if you could help whenever you have time.",
         "pt-BR": "[Surr]\nVou continuar investigando o poço, mas estamos com pouca gente no momento. Por isso, agradeceria se vocês pudessem ajudar sempre que tiverem tempo.",
-        "es-ES": "[Syururu]\nYo seguiré investigando el pozo, pero nos falta mucha gente. Les agradecería que fueran ayudar en cuanto tengan tiempo."
+        "es-ES": "[Surr]\nYo seguiré investigando el pozo, pero nos falta mucha gente. Les agradecería que fueran ayudar en cuanto tengan tiempo."
     },
     "5VgDDg": {
-        "en-US": "[Shururu]\nYou're back.\nI'm so glad you're safe.",
+        "en-US": "[Surr]\nYou're back.\nI'm so glad you're safe.",
         "pt-BR": "[Surr]\nVocês voltaram.\nQue bom que estão todos em segurança!",
-        "es-ES": "[Syururu]\nYa regresaron.\nMe alegra mucho que estén a salvo."
+        "es-ES": "[Surr]\nYa regresaron.\nMe alegra mucho que estén a salvo."
     },
     "5lgDDg": {
-        "en-US": "[Shururu]\nWhenever I get this much meat,",
+        "en-US": "[Surr]\nWhenever I get this much meat,",
         "pt-BR": "[Surr]\nSempre que recebo tanta carne assim,",
-        "es-ES": "[Syururu]\nCada vez que recibo tanta carne así..."
+        "es-ES": "[Surr]\nCada vez que recibo tanta carne así..."
     },
     "51gDDg": {
-        "en-US": "[Shururu]\npart of me hopes the pit stays just as it is, while another part desperately wants to fill in such a horrible place as soon as possible.",
+        "en-US": "[Surr]\npart of me hopes the pit stays just as it is, while another part desperately wants to fill in such a horrible place as soon as possible.",
         "pt-BR": "[Surr]\nfico sem saber se quero que o poço continue como está\nou que aquele lugar horrível seja soterrado de uma vez.",
-        "es-ES": "[Syururu]\nNo sé qué quiero, que se quede como está o sellarlo para dejar de ver esas cosas horribles."
+        "es-ES": "[Surr]\nNo sé qué quiero, que se quede como está o sellarlo para dejar de ver esas cosas horribles."
     },
     "6FgDDg": {
-        "en-US": "[Shururu]\nHello.\nHow are you feeling?",
+        "en-US": "[Surr]\nHello.\nHow are you feeling?",
         "pt-BR": "[Surr]\nOlá.\nComo está se sentindo?",
-        "es-ES": "[Syururu]\nHola.\n¿Cómo se sienten?"
+        "es-ES": "[Surr]\nHola.\n¿Cómo se sienten?"
     },
     "6VgDDg": {
-        "en-US": "[Shururu]\nIf you have any symptoms of poisoning or feel unwell anywhere, you should get treated.",
+        "en-US": "[Surr]\nIf you have any symptoms of poisoning or feel unwell anywhere, you should get treated.",
         "pt-BR": "[Surr]\nSe apresentar algum sintoma de envenenamento ou sentir algum mal-estar, é melhor procurar tratamento.",
-        "es-ES": "[Syururu]\nSi presentan algún síntoma de envenenamiento o sienten dolor en alguna parte, será mejor que reciban tratamiento."
+        "es-ES": "[Surr]\nSi presentan algún síntoma de envenenamiento o sienten dolor en alguna parte, será mejor que reciban tratamiento."
     },
     "6lgDDg": {
         "en-US": "A Place Worth Abandoning (1)-220lv",
@@ -1990,9 +1990,9 @@
         "es-ES": "Conversar."
     },
     "7lgDDg": {
-        "en-US": "[Shururu]\nIt's too dangerous for you to go there right now.\nThere's plenty of other work to do,\nso why not start with something else?",
+        "en-US": "[Surr]\nIt's too dangerous for you to go there right now.\nThere's plenty of other work to do,\nso why not start with something else?",
         "pt-BR": "[Surr]\nÉ perigoso demais ir até lá agora.\nHá muito trabalho a fazer por aqui,\nentão que tal começar por outra coisa?",
-        "es-ES": "[Syururu]\nEse lugar es demasiado peligroso para ir ahora.\nAdemás, hay mucho más trabajo por hacer, ¿y si empiezan por otra cosa?"
+        "es-ES": "[Surr]\nEse lugar es demasiado peligroso para ir ahora.\nAdemás, hay mucho más trabajo por hacer, ¿y si empiezan por otra cosa?"
     },
     "71gDDg": {
         "en-US": "^4D4DFFThis quest is available to 220-level or higher characters.^000000",
@@ -2000,29 +2000,29 @@
         "es-ES": "^4D4DFFEsta misión está disponible para personajes de nivel 220 o superior.^000000"
     },
     "8FgDDg": {
-        "en-US": "[Shururu]\nAt ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
+        "en-US": "[Surr]\nAt ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
         "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 1^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
-        "es-ES": "[Syururu]\nEn ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne Congelada^000000, unas ^E5555E20^000000."
+        "es-ES": "[Surr]\nEn ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne Congelada^000000, unas ^E5555E20^000000."
     },
     "8VgDDg": {
-        "en-US": "[Shururu]\nAnd if it ever seems too dangerous, just come back.\nNothing is more precious than your life.",
+        "en-US": "[Surr]\nAnd if it ever seems too dangerous, just come back.\nNothing is more precious than your life.",
         "pt-BR": "[Surr]\nE, se achar que está ficando perigoso, volte.\nNada é mais precioso que a sua vida.",
-        "es-ES": "[Syururu]\nY si en algún momento parece demasiado peligroso, simplemente regresen.\nNo hay nada más valioso que la vida."
+        "es-ES": "[Surr]\nY si en algún momento parece demasiado peligroso, simplemente regresen.\nNo hay nada más valioso que la vida."
     },
     "8lgDDg": {
-        "en-US": "[Shururu]\nThat's enough for today!\nYou've already been a huge help, so get some good rest now.",
+        "en-US": "[Surr]\nThat's enough for today!\nYou've already been a huge help, so get some good rest now.",
         "pt-BR": "[Surr]\nPor hoje, chega!\nVocê já ajudou muito, então vá descansar um pouco",
-        "es-ES": "[Syururu]\n¡Eso es todo por hoy!\nLa ayuda ya fue mucha hoy, es importante descansar."
+        "es-ES": "[Surr]\n¡Eso es todo por hoy!\nLa ayuda ya fue mucha hoy, es importante descansar."
     },
     "81gDDg": {
-        "en-US": "[Shururu]\nGoing back to such a dangerous place again… You really can't be stopped, {0}.",
+        "en-US": "[Surr]\nGoing back to such a dangerous place again… You really can't be stopped, {0}.",
         "pt-BR": "[Surr]\nVai voltar àquele lugar perigoso... Você não tem jeito mesmo, {0}.",
-        "es-ES": "[Syururu]\nDe verdad no hay quien te detenga, {0}, si piensas volver a un lugar tan peligroso."
+        "es-ES": "[Surr]\nDe verdad no hay quien te detenga, {0}, si piensas volver a un lugar tan peligroso."
     },
     "9FgDDg": {
-        "en-US": "[Shururu]\nThen at ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
+        "en-US": "[Surr]\nThen at ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
         "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 1^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
-        "es-ES": "[Syururu]\nEntonces, en ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
+        "es-ES": "[Surr]\nEntonces, en ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "9VgDDg": {
         "en-US": "^4D4DFFThis quest is available to 240-level or higher characters.^000000",
@@ -2030,107 +2030,107 @@
         "es-ES": "^4D4DFFEsta misión está disponible para personajes de nivel 240 o superior.^000000"
     },
     "9lgDDg": {
-        "en-US": "[Shururu]\nAt ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
+        "en-US": "[Surr]\nAt ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
         "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 2^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
-        "es-ES": "[Syururu]\nEn ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
+        "es-ES": "[Surr]\nEn ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "91gDDg": {
-        "en-US": "[Shururu]\nThen at ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
+        "en-US": "[Surr]\nThen at ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
         "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 2^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
-        "es-ES": "[Syururu]\nEntonces, en ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
+        "es-ES": "[Surr]\nEntonces, en ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "+FgDDg": {
-        "en-US": "[Shururu]\nWe haven't found any major problems in the Abandoned Pit yet, but we never know what might happen, so we're always investigating it thoroughly.",
-        "pt-BR": "[Syurur]\nAté agora, nenhum grande problema foi encontrado no Poço Abandonado, mas nunca sabemos quando algo pode acontecer, então sempre faço uma investigação minuciosa.",
-        "es-ES": "[Syururu]\nHasta ahora no hemos encontrado ningún problema grave en el Foso Abandonado, pero nunca se sabe cuándo podría ocurrir algo, así que siempre lo investigamos minuciosamente."
+        "en-US": "[Surr]\nWe haven't found any major problems in the Abandoned Pit yet, but we never know what might happen, so we're always investigating it thoroughly.",
+        "pt-BR": "[Surr]\nAté agora, nenhum grande problema foi encontrado no Poço Abandonado, mas nunca sabemos quando algo pode acontecer, então sempre faço uma investigação minuciosa.",
+        "es-ES": "[Surr]\nHasta ahora no hemos encontrado ningún problema grave en el Foso Abandonado, pero nunca se sabe cuándo podría ocurrir algo, así que siempre lo investigamos minuciosamente."
     },
     "+VgDDg": {
-        "en-US": "[Shururu]\n^E5555EAlp^000000 went ahead to investigate again today, but doing it alone takes a long time and is dangerous, so please go ask if there's anything you can help with.",
-        "pt-BR": "[Syurur]\nHoje também, o Sr. ^E5555EAlp^000000 foi investigar primeiro, mas fazer isso sozinho demora muito e é perigoso, então vá até lá e pergunte se há algo em que possa ajudar.",
-        "es-ES": "[Syururu]\nHoy también el señor ^E5555EAlp^000000 fue primero a investigar, pero hacerlo solo lleva mucho tiempo y es peligroso, así que ve a preguntarle si necesita ayuda."
+        "en-US": "[Surr]\n^E5555EAlp^000000 went ahead to investigate again today, but doing it alone takes a long time and is dangerous, so please go ask if there's anything you can help with.",
+        "pt-BR": "[Surr]\nHoje também, o Sr. ^E5555EAlp^000000 foi investigar primeiro, mas fazer isso sozinho demora muito e é perigoso, então vá até lá e pergunte se há algo em que possa ajudar.",
+        "es-ES": "[Surr]\nHoy también el señor ^E5555EAlp^000000 fue primero a investigar, pero hacerlo solo lleva mucho tiempo y es peligroso, así que ve a preguntarle si necesita ayuda."
     },
     "+lgDDg": {
-        "en-US": "[Shururu]\nHave you met ^E5555EAlp^000000?",
-        "pt-BR": "[Syurur]\nVocê encontrou o Sr. ^E5555EAlp^000000?",
-        "es-ES": "[Syururu]\n¿Ya encontraste al señor ^E5555EAlp^000000?"
+        "en-US": "[Surr]\nHave you met ^E5555EAlp^000000?",
+        "pt-BR": "[Surr]\nVocê encontrou o Sr. ^E5555EAlp^000000?",
+        "es-ES": "[Surr]\n¿Ya encontraste al señor ^E5555EAlp^000000?"
     },
     "+1gDDg": {
-        "en-US": "[Shururu]\nIt looks like the investigation still isn't finished…",
-        "pt-BR": "[Syurur]\nParece que a investigação ainda não terminou…",
-        "es-ES": "[Syururu]\nParece que la investigación todavía no ha terminado…"
+        "en-US": "[Surr]\nIt looks like the investigation still isn't finished…",
+        "pt-BR": "[Surr]\nParece que a investigação ainda não terminou…",
+        "es-ES": "[Surr]\nParece que la investigación todavía no ha terminado…"
     },
     "/FgDDg": {
-        "en-US": "[Shururu]\nHahahahaha.\nThe more feathers an Windcy has, the more impressive they look.",
+        "en-US": "[Surr]\nHahahahaha.\nThe more feathers an Windcy has, the more impressive they look.",
         "pt-BR": "[Surr]\nHahahahaha.\nQuanto mais penas um Nevento tiver, mais bonito fica.",
-        "es-ES": "[Syururu]\nJa, ja, ja, ja.\nLos Nevientos se ven mejor si tienen más plumas."
+        "es-ES": "[Surr]\nJa, ja, ja, ja.\nLos Nevientos se ven mejor si tienen más plumas."
     },
     "/VgDDg": {
-        "en-US": "[Shururu]\nWhen your feathers get wet, your body feels heavier and you're more likely to catch a cold.\nIt's important to always dry them thoroughly indoors.",
+        "en-US": "[Surr]\nWhen your feathers get wet, your body feels heavier and you're more likely to catch a cold.\nIt's important to always dry them thoroughly indoors.",
         "pt-BR": "[Surr]\nQuando as penas ficam molhadas, o corpo também fica pesado e é fácil pegar um resfriado.\nÉ importante sempre secá-las bem em um lugar fechado.",
-        "es-ES": "[Syururu]\nCuando las plumas se mojan, el cuerpo se vuelve pesado y es fácil resfriarse.\nPor eso es importante secarlas bien."
+        "es-ES": "[Surr]\nCuando las plumas se mojan, el cuerpo se vuelve pesado y es fácil resfriarse.\nPor eso es importante secarlas bien."
     },
     "/lgDDg": {
-        "en-US": "Tataring",
+        "en-US": "Tamarin",
         "pt-BR": "Tamarin",
-        "es-ES": "Tataring"
+        "es-ES": "Tamarin"
     },
     "/1gDDg": {
-        "en-US": "[Tataring]\nIt's a long story…",
+        "en-US": "[Tamarin]\nIt's a long story…",
         "pt-BR": "[Tamarin]\nÉ uma longa história…",
         "es-ES": "[Tamarin]\nEs una larga historia…"
     },
     "AFkDDg": {
-        "en-US": "[Tataring]\nSo…\nIt happened when I was working at Varmundt's Mansion.\nI heard that the underground waterway had broken again and went to repair it, when suddenly ^E5555EIllusions^000000 appeared and attacked me.",
+        "en-US": "[Tamarin]\nSo…\nIt happened when I was working at Varmundt's Mansion.\nI heard that the underground waterway had broken again and went to repair it, when suddenly ^E5555EIllusions^000000 appeared and attacked me.",
         "pt-BR": "[Tamarin]\nEntão…\nIsso aconteceu quando eu trabalhava na Mansão de Varmunt.\nFiquei sabendo que o canal subterrâneo tinha se rompido de novo e fui consertá-lo, mas, de repente, uns ^E5555EIlusión^000000 apareceram e me atacaram.",
         "es-ES": "[Tamarin]\nVerás…\nFue cuando trabajaba en la Mansión Varmunt.\nRecibí un informe de que el canal subterráneo se había roto otra vez y fui a repararlo, pero de repente apareció ^E5555EIlusión^000000 y me atacaron."
     },
     "AVkDDg": {
-        "en-US": "[Tataring]\nI think they put me aboard something like an ^E5555Eairship^000000…\nWhen I came to, I was in a place like a ^E5555Ecave reeking of rot^000000.",
+        "en-US": "[Tamarin]\nI think they put me aboard something like an ^E5555Eairship^000000…\nWhen I came to, I was in a place like a ^E5555Ecave reeking of rot^000000.",
         "pt-BR": "[Tamarin]\nAcho que me colocaram em algo parecido com uma ^E5555Eaeronave^000000…\nQuando recobrei a consciência, estava em um lugar parecido com uma ^E5555Ecaverna tomada por um cheiro de podridão^000000.",
         "es-ES": "[Tamarin]\nCreo que me subieron a algo parecido a una ^E5555Eaeronave^000000…\nCuando recuperé el conocimiento, estaba en un lugar parecido a una ^E5555Ecueva impregnada de un hedor a podrido^000000."
     },
     "AlkDDg": {
-        "en-US": "[Tataring]\nThere were a lot of ^E5555Ecaptured people^000000 around me, just like me. A few of us barely managed to escape, but I don't know if the others are safe.",
+        "en-US": "[Tamarin]\nThere were a lot of ^E5555Ecaptured people^000000 around me, just like me. A few of us barely managed to escape, but I don't know if the others are safe.",
         "pt-BR": "[Tamarin]\nHavia muitas ^E5555Epessoas capturadas^000000 ao meu redor. Algumas conseguiram escapar por pouco, mas não sei se as outras estão bem.",
         "es-ES": "[Tamarin]\nA mi alrededor había muchas ^E5555Epersonas capturadas^000000, como yo. Algunas lograron escapar por poco, pero no sé si las demás están a salvo."
     },
     "A1kDDg": {
-        "en-US": "[Tataring]\nI barely escaped from the cave and collapsed while fleeing, and Shururu here found me and saved me.",
+        "en-US": "[Tamarin]\nI barely escaped from the cave and collapsed while fleeing, and Surr here found me and saved me.",
         "pt-BR": "[Tamarin]\nConsegui escapar da caverna, mas desmaiei enquanto fugia. Foi quando Surr, que está aqui, me encontrou e me salvou.",
-        "es-ES": "[Tamarin]\nApenas logré escapar de la cueva, pero me desplomé. Syururu me encontró y me salvó."
+        "es-ES": "[Tamarin]\nApenas logré escapar de la cueva, pero me desplomé. Surr me encontró y me salvó."
     },
     "BFkDDg": {
-        "en-US": "[Shururu]\nAh!\nTataring, you weren't an Ice Wind?",
+        "en-US": "[Surr]\nAh!\nTamarin, you weren't an Ice Wind?",
         "pt-BR": "[Surr]\nAh!\nTamarin, então você não era um Nevento?",
-        "es-ES": "[Syururu]\n¡Ah!\nTamarin, ¿no eras un Neviento?"
+        "es-ES": "[Surr]\n¡Ah!\nTamarin, ¿no eras un Neviento?"
     },
     "BVkDDg": {
-        "en-US": "[Tataring]\nNo, what part of me looks like an Ice Wind?\nNo wonder you kept giving me feathers because you felt sorry for me…",
+        "en-US": "[Tamarin]\nNo, what part of me looks like an Ice Wind?\nNo wonder you kept giving me feathers because you felt sorry for me…",
         "pt-BR": "[Tamarin]\nNão, em que parte de mim eu pareço um Nevento?\nAgora entendo por que ficavam com pena de mim e me dando penas…",
-        "es-ES": "[Tataring]\n¿Por qué sería un Neviento?\nCon razón no dejabas de darme plumas y decirme que daba lástima."
+        "es-ES": "[Tamarin]\n¿Por qué sería un Neviento?\nCon razón no dejabas de darme plumas y decirme que daba lástima."
     },
     "BlkDDg": {
-        "en-US": "[Shururu]\nI see!\nWell, let's forget about that little detail.\nWhat happened earlier? Do you know how shocked I was when I found you suddenly collapsed on the ground?",
+        "en-US": "[Surr]\nI see!\nWell, let's forget about that little detail.\nWhat happened earlier? Do you know how shocked I was when I found you suddenly collapsed on the ground?",
         "pt-BR": "[Surr]\nAh, entendi!\nBom, vamos deixar esse pequeno detalhe de lado.\nO que aconteceu antes? Sabe o susto que levei quando te encontrei caído no chão de repente?",
-        "es-ES": "[Syururu]\n¡Ya veo!\nBueno, dejemos de lado esos pequeños detalles.\n¿Qué te pasó hace rato? ¿Sabes cuánto me asusté al encontrarte tirado en el suelo?"
+        "es-ES": "[Surr]\n¡Ya veo!\nBueno, dejemos de lado esos pequeños detalles.\n¿Qué te pasó hace rato? ¿Sabes cuánto me asusté al encontrarte tirado en el suelo?"
     },
     "B1kDDg": {
-        "en-US": "Tataring : What do you mean, it's a little detail…",
+        "en-US": "Tamarin : What do you mean, it's a little detail…",
         "pt-BR": "Tamarin: Como assim, pequeno detalhe?",
         "es-ES": "Tamarin: ¿Cómo que no es importante…?"
     },
     "CFkDDg": {
-        "en-US": "[Shururu]\nYou wouldn't wake up, and your body kept getting colder. I thought you were going to die!",
+        "en-US": "[Surr]\nYou wouldn't wake up, and your body kept getting colder. I thought you were going to die!",
         "pt-BR": "[Surr]\nVocê não acordava e seu corpo ficava cada vez mais frio. Achei que fosse morrer!",
-        "es-ES": "[Syururu]\n¡No recuperabas el conocimiento y tu cuerpo estaba cada vez más frío! ¡Pensé que ibas a morir!"
+        "es-ES": "[Surr]\n¡No recuperabas el conocimiento y tu cuerpo estaba cada vez más frío! ¡Pensé que ibas a morir!"
     },
     "CVkDDg": {
-        "en-US": "[Tataring]\nI was just hunting Limacina like usual…\nThen the ground suddenly gave way and I fell in.",
+        "en-US": "[Tamarin]\nI was just hunting Limacina like usual…\nThen the ground suddenly gave way and I fell in.",
         "pt-BR": "[Tamarin]\nEu só estava caçando Limacina como sempre…\nDe repente, o chão cedeu e eu caí.",
         "es-ES": "[Tamarin]\nSolo estaba cazando Limacina, como siempre…\nDe repente, el suelo cedió y caí."
     },
     "ClkDDg": {
-        "en-US": "[Tataring]\nAt first, I thought the ice had simply broken and I'd fallen into the water, but the water was a strange color, so I got out as fast as I could.\nAfter that… I don't remember anything.",
+        "en-US": "[Tamarin]\nAt first, I thought the ice had simply broken and I'd fallen into the water, but the water was a strange color, so I got out as fast as I could.\nAfter that… I don't remember anything.",
         "pt-BR": "[Tamarin]\nNo começo, achei que o gelo tivesse quebrado e eu tivesse caído na água, mas a cor da água estava estranha, então saí de lá depressa.\nDepois disso... não me lembro de mais nada.",
         "es-ES": "[Tamarin]\nAl principio pensé que nada más se había roto el hielo y había caído al agua, pero el color del agua era extraño, así que salí de ahí rápidamente.\nY después… no recuerdo nada."
     },
@@ -2140,34 +2140,34 @@
         "es-ES": "[Lehar]\nMmm…\n¿Eso no es peligroso?"
     },
     "DFkDDg": {
-        "en-US": "[Tataring]\nIt is.\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.\nBecause of that, the trapped Limacina got loose and attacked me.",
+        "en-US": "[Tamarin]\nIt is.\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.\nBecause of that, the trapped Limacina got loose and attacked me.",
         "pt-BR": "[Tamarin]\nÉ verdade.\nPensando bem, a ^E5555Earmadilha que examinei antes de cair no poço também estava danificada^000000.\nPor causa disso, o Limacina que estava preso conseguiu escapar e me atacou.",
-        "es-ES": "[Tataring]\nSí, parece que sí.\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer.\nPor eso, el Limacina logró soltarse y me atacó."
+        "es-ES": "[Tamarin]\nSí, parece que sí.\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer.\nPor eso, el Limacina logró soltarse y me atacó."
     },
     "DVkDDg": {
-        "en-US": "[Shururu]\nTraps breaking isn't unusual.",
+        "en-US": "[Surr]\nTraps breaking isn't unusual.",
         "pt-BR": "[Surr]\nArmadilhas danificadas são algo bastante comum.",
-        "es-ES": "[Syururu]\nEs común que las trampas se dañen."
+        "es-ES": "[Surr]\nEs común que las trampas se dañen."
     },
     "DlkDDg": {
-        "en-US": "[Tataring]\nThat's not it… There were signs that someone had deliberately broken it.",
+        "en-US": "[Tamarin]\nThat's not it… There were signs that someone had deliberately broken it.",
         "pt-BR": "[Tamarin]\nNão é isso… Havia sinais de que alguém tinha danificado de propósito.",
         "es-ES": "[Tamarin]\nNo es eso… Había señales de que alguien la había dañado a propósito."
     },
     "D1kDDg": {
-        "en-US": "[Shururu]\nWe can't help but suspect that pit…",
+        "en-US": "[Surr]\nWe can't help but suspect that pit…",
         "pt-BR": "[Surr]\nNão tem como não desconfiar daquele poço...",
-        "es-ES": "[Syururu]\nNo podemos evitar sospechar de ese Poso…"
+        "es-ES": "[Surr]\nNo podemos evitar sospechar de ese Poso…"
     },
     "EFkDDg": {
-        "en-US": "[Tataring]\nI think we should investigate it after all.\nWe can't have anyone else getting hurt.",
+        "en-US": "[Tamarin]\nI think we should investigate it after all.\nWe can't have anyone else getting hurt.",
         "pt-BR": "[Tamaring]\nAcho melhor investigarmos mesmo.\nNão podemos deixar outra pessoa se machucar.",
         "es-ES": "[Tamarin]\nCreo que será mejor investigarlo.\nNo está bien que alguien más salga herido."
     },
     "EVkDDg": {
-        "en-US": "[Shururu]\nDon't push yourself!\nYou stay here and rest.\nI'll go investigate.",
+        "en-US": "[Surr]\nDon't push yourself!\nYou stay here and rest.\nI'll go investigate.",
         "pt-BR": "[Surr]\nNão se esforce demais!\nFique aqui e descanse.\nEu vou investigar.",
-        "es-ES": "[Syururu]\n¡No te esfuerces de más!\nTú descansa.\nYo iré a investigar."
+        "es-ES": "[Surr]\n¡No te esfuerces de más!\nTú descansa.\nYo iré a investigar."
     },
     "ElkDDg": {
         "en-US": "[Mark]\nWe'll help too.\nIt would be terrible if you had an accident while investigating alone.",
@@ -2175,9 +2175,9 @@
         "es-ES": "[Mark]\nNosotros también ayudaremos.\nSería terrible que te accidentaras y estuvieras solo."
     },
     "E1kDDg": {
-        "en-US": "[Shururu]\nThank you.\nThen please investigate the traps nearby.\nI'll start by checking around where I found Tataring.",
+        "en-US": "[Surr]\nThank you.\nThen please investigate the traps nearby.\nI'll start by checking around where I found Tamarin.",
         "pt-BR": "[Surr]\nObrigado.\nEntão investiguem as armadilhas ao redor.\nVou dar uma olhada nos arredores de onde encontrei Tamarin.",
-        "es-ES": "[Syururu]\nGracias.\nEntonces, revisen las trampas de los alrededores.\nYo empezaré investigando la zona donde encontré a Tamarin."
+        "es-ES": "[Surr]\nGracias.\nEntonces, revisen las trampas de los alrededores.\nYo empezaré investigando la zona donde encontré a Tamarin."
     },
     "FFkDDg": {
         "en-US": "It's dangerous.",
@@ -2185,72 +2185,72 @@
         "es-ES": "Es peligroso."
     },
     "FVkDDg": {
-        "en-US": "[Shururu]\nDon't worry.\nI'm wearing ^E5555Ediving gear enhanced with a Purified Magic Core^000000, so I can withstand it to some extent.",
+        "en-US": "[Surr]\nDon't worry.\nI'm wearing ^E5555Ediving gear enhanced with a Purified Magic Core^000000, so I can withstand it to some extent.",
         "pt-BR": "[Surr]\nNão se preocupe.\nEstou usando um ^E5555Eequipamento de mergulho reforçado com um Núcleo Mágico Purificado^000000, então consigo aguentar até certo ponto.",
-        "es-ES": "[Syururu]\nNo se preocupen.\nLlevo puesto un ^E5555Eequipo de buceo reforzado con Núcleo Mágico Purificado^000000, así que podré resistir hasta cierto punto."
+        "es-ES": "[Surr]\nNo se preocupen.\nLlevo puesto un ^E5555Eequipo de buceo reforzado con Núcleo Mágico Purificado^000000, así que podré resistir hasta cierto punto."
     },
     "FlkDDg": {
-        "en-US": "[Shururu]\nThen, if you find anything while ^E5555Einvestigating the traps^000000, come to the northwest of Frozen Scale Plains.",
+        "en-US": "[Surr]\nThen, if you find anything while ^E5555Einvestigating the traps^000000, come to the northwest of Frozen Scale Plains.",
         "pt-BR": "[Surr]\nEntão, se encontrarem alguma coisa enquanto ^E5555Einvestigam as armadilhas^000000, venham para o noroeste de Planície de Escamas Congeladas.",
-        "es-ES": "[Syururu]\nEntonces, mientras ^E5555Erevisan las trampas^000000, si encuentran algo, vengan al noroeste de Llanura de Escamas Congeladas."
+        "es-ES": "[Surr]\nEntonces, mientras ^E5555Erevisan las trampas^000000, si encuentran algo, vengan al noroeste de Llanura de Escamas Congeladas."
     },
     "F1kDDg": {
-        "en-US": "[Tataring]\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.",
+        "en-US": "[Tamarin]\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.",
         "pt-BR": "[Tamarin]\nPensando bem, acho que a ^E5555Earmadilha que examinei antes de cair no buraco também estava danificada^000000.",
-        "es-ES": "[Tataring]\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer en el Poso."
+        "es-ES": "[Tamarin]\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer en el Poso."
     },
     "GFkDDg": {
-        "en-US": "[Tataring]\nThere were signs that someone had deliberately broken it.",
+        "en-US": "[Tamarin]\nThere were signs that someone had deliberately broken it.",
         "pt-BR": "[Tamarin]\nHavia sinais de que alguém tinha danificado de propósito.",
         "es-ES": "[Tamarin]\nHabía señales de que alguien la había dañado a propósito."
     },
     "GVkDDg": {
-        "en-US": "[Tataring]\nUgh… Oh man…\nMy stomach feels queasy…\nAnd my feet are tingling…",
+        "en-US": "[Tamarin]\nUgh… Oh man…\nMy stomach feels queasy…\nAnd my feet are tingling…",
         "pt-BR": "[Tamarin]\nAh… ai…\nEstou enjoado…\nE meus pés estão formigando…",
         "es-ES": "[Tamarin]\nAh… ay…\nTengo náuseas…\nSiento cómo me hormiguean los pies…"
     },
     "GlkDDg": {
-        "en-US": "[Tataring]\nMy body isn't recovering as well as I'd hoped.",
+        "en-US": "[Tamarin]\nMy body isn't recovering as well as I'd hoped.",
         "pt-BR": "[Tamarin]\nMeu corpo não está se recuperando como eu esperava.",
         "es-ES": "[Tamarin]\nNo me he recuperado tan bien como esperaba."
     },
     "G1kDDg": {
-        "en-US": "[Tataring]\nIf I don't get back to hunting soon, the refrigerator will be empty in no time.",
+        "en-US": "[Tamarin]\nIf I don't get back to hunting soon, the refrigerator will be empty in no time.",
         "pt-BR": "[Tamarin]\nSe eu não sair para caçar logo, a geladeira vai ficar vazia rapidinho.",
         "es-ES": "[Tamarin]\nSi no salgo a buscar comida, me voy a quedar sin nada en el refrigerador."
     },
     "HFkDDg": {
-        "en-US": "[Tataring]\nLady Friederike says I should just be glad I didn't die, but…",
+        "en-US": "[Tamarin]\nLady Friederike says I should just be glad I didn't die, but…",
         "pt-BR": "[Tamarin]\nA Srta. Friederike diz que eu deveria estar feliz por não ter morrido, mas…",
         "es-ES": "[Tamarin]\nLa señorita Friederike dice que es una suerte que no se haya muerto, pero..."
     },
     "HVkDDg": {
-        "en-US": "[Tataring]\nRight now, Shururu can't join the hunting because of the pit investigation either, so I hear the other hunters are working nonstop.",
+        "en-US": "[Tamarin]\nRight now, Surr can't join the hunting because of the pit investigation either, so I hear the other hunters are working nonstop.",
         "pt-BR": "[Tamarin]\nAgora, como Surr também não pode participar da caça por enquanto, devido à investigação do poço, os outros caçadores estão trabalhando sem parar.",
-        "es-ES": "[Tataring]\nAhora Syururu tampoco puede participar en la cacería porque está investigando el Poso, así que los demás cazadores están trabajando sin descanso."
+        "es-ES": "[Tamarin]\nAhora Surr tampoco puede participar en la cacería porque está investigando el Poso, así que los demás cazadores están trabajando sin descanso."
     },
     "HlkDDg": {
-        "en-US": "[Tataring]\nWith an environment like this, it seems hunting tools and traps become brittle in no time too.",
+        "en-US": "[Tamarin]\nWith an environment like this, it seems hunting tools and traps become brittle in no time too.",
         "pt-BR": "[Tamarin]\nCom um ambiente desses, parece que os equipamentos de caça e as armadilhas também se deterioram rapidinho.",
         "es-ES": "[Tamarin]\nCon un entorno así, parece que las herramientas de caza y las trampas también se vuelven quebradizas muy rápido."
     },
     "H1kDDg": {
-        "en-US": "[Tataring]\n{0}, if you happen to hunt any monsters, please don't just leave them there. Dress them and bring the meat back.",
+        "en-US": "[Tamarin]\n{0}, if you happen to hunt any monsters, please don't just leave them there. Dress them and bring the meat back.",
         "pt-BR": "[Tamarin]\n{0}, se por acaso caçar algum monstro, não o deixe jogado por aí. Aproveite a carne e traga para cá.",
         "es-ES": "[Tamarin]\n{0}, si llegas a cazar algún monstruo, no lo dejes ahí. Despójalo de todo y trae las cosas."
     },
     "IFkDDg": {
-        "en-US": "[Tataring]\nIf we put it in the refrigerator, we can keep it fresh for a long time.",
+        "en-US": "[Tamarin]\nIf we put it in the refrigerator, we can keep it fresh for a long time.",
         "pt-BR": "[Tamarin]\nSe colocarmos na geladeira, podemos manter a carne fresca por bastante tempo.",
         "es-ES": "[Tamarin]\nSi lo guardamos en el refrigerador, podremos comerlo fresco durante mucho tiempo."
     },
     "IVkDDg": {
-        "en-US": "[Tataring]\nUgh…\nOh, {0}, you're here.\nI must've dozed off.",
+        "en-US": "[Tamarin]\nUgh…\nOh, {0}, you're here.\nI must've dozed off.",
         "pt-BR": "[Tamarin]\nAh...\nOra, {0}, você chegou.\nAcho que acabei cochilando.",
         "es-ES": "[Tamarin]\nUgh…\n{0}, ya llegaste.\nMe quedé dormido sin darme cuenta."
     },
     "IlkDDg": {
-        "en-US": "[Tataring]\nYou really worked hard.\nI'll recover as soon as I can and join you.",
+        "en-US": "[Tamarin]\nYou really worked hard.\nI'll recover as soon as I can and join you.",
         "pt-BR": "[Tamarin]\nVocê trabalhou muito!\nVou me recuperar logo e me juntar a vocês.",
         "es-ES": "[Tamarin]\nDe verdad te esforzaste mucho.\nYo también me recuperaré pronto y me uniré a ustedes."
     },
@@ -2270,57 +2270,57 @@
         "es-ES": "Preocuparse."
     },
     "JlkDDg": {
-        "en-US": "[Tataring]\nThen hunt monsters at ^E5555EFrozen Scale Plains^000000, ^E5555E20 or more^000000, and obtain ^E5555EFrozen Meat^000000, ^E5555E10 or more^000000.",
+        "en-US": "[Tamarin]\nThen hunt monsters at ^E5555EFrozen Scale Plains^000000, ^E5555E20 or more^000000, and obtain ^E5555EFrozen Meat^000000, ^E5555E10 or more^000000.",
         "pt-BR": "[Tamarin]\nEntão, cace pelo menos ^E5555E20 monstros^000000 nas ^E5555EPlanícies das Escamas Congeladas^000000 e obtenha pelo menos ^E5555E10 Carnes Congeladas^000000.",
         "es-ES": "[Tamarin]\nEntonces, en ^E5555ELlanura de Escamas Congeladas^000000, caza monstruos, al menos ^E5555E20^000000, y consigue ^E5555ECarne Congelada^000000, al menos ^E5555E10^000000."
     },
     "J1kDDg": {
-        "en-US": "[Tataring]\nI think I'll only be able to rest easy once we stock the refrigerator a bit.",
+        "en-US": "[Tamarin]\nI think I'll only be able to rest easy once we stock the refrigerator a bit.",
         "pt-BR": "[Tamarin]\nAcho que só vou conseguir descansar tranquilo depois de encher um pouco a geladeira.",
         "es-ES": "[Tamarin]\nCreo que solo podré descansar tranquilo cuando hayamos llenado un poco el refrigerador."
     },
     "KFkDDg": {
-        "en-US": "[Tataring]\nWe have enough for today.\nDon't push yourself, and get some good rest.\nTomorrow will need tomorrow's meat!",
+        "en-US": "[Tamarin]\nWe have enough for today.\nDon't push yourself, and get some good rest.\nTomorrow will need tomorrow's meat!",
         "pt-BR": "[Tamarin]\nJá temos o suficiente por hoje.\nNão se esforce demais e descanse bem.\nAmanhã é outro dia, e precisaremos de mais carne!",
         "es-ES": "[Tamarin]\nYa tenemos suficiente para hoy.\nNo te esfuerces demasiado y descansa.\n¡Mañana necesitaremos la carne de mañana!"
     },
     "KVkDDg": {
-        "en-US": "[Tataring]\nOf course!\nIf you leave meat outside in this weather, it'll freeze solid and crumble apart.",
+        "en-US": "[Tamarin]\nOf course!\nIf you leave meat outside in this weather, it'll freeze solid and crumble apart.",
         "pt-BR": "[Tamarin]\nClaro!\nSe deixar a carne do lado de fora com esse tempo, ela vai congelar completamente e se despedaçar.",
         "es-ES": "[Tamarin]\n¡Claro!\nSi dejamos la carne afuera con este clima, se congela y termina rompiéndose."
     },
     "KlkDDg": {
-        "en-US": "[Tataring]\nI'll ask the other Windcys to put it in the refrigerator, so all you need to do is bring back the meat, {0}!",
+        "en-US": "[Tamarin]\nI'll ask the other Windcys to put it in the refrigerator, so all you need to do is bring back the meat, {0}!",
         "pt-BR": "[Tamarin]\nVou pedir aos outros Neventos que guardem a carne na geladeira. Você só precisa trazê-la, {0}!",
         "es-ES": "[Tamarin]\nLes pediré a otros Nevientos que la guarden en el refrigerador, así que {0}, ¡tú solo tienes que conseguir la carne!"
     },
     "K1kDDg": {
-        "en-US": "[Tataring]\nOnce, I touched a trap that had been left unattended for a few days to repair it, and it crumbled into powder and blew away in the wind.",
+        "en-US": "[Tamarin]\nOnce, I touched a trap that had been left unattended for a few days to repair it, and it crumbled into powder and blew away in the wind.",
         "pt-BR": "[Tamarin]\nUma vez, tentei consertar uma armadilha que tinha ficado abandonada por alguns dias, mas, quando toquei nela, virou pó e se espalhou com o vento.",
         "es-ES": "[Tamarin]\nUna vez intenté reparar una trampa que había quedado abandonada durante varios días, pero al tocarla se convirtió en polvo y el viento se la llevó."
     },
     "LFkDDg": {
-        "en-US": "[Tataring]\nBefore that happens, please check the ^E5555Etraps at Frozen Scale Plains^000000.",
+        "en-US": "[Tamarin]\nBefore that happens, please check the ^E5555Etraps at Frozen Scale Plains^000000.",
         "pt-BR": "[Tamarin]\nAntes que isso aconteça, por favor, verifique as ^E5555Earmadilhas nas Planícies de Escamas Congeladas^000000.",
         "es-ES": "[Tamarin]\nAntes de que eso suceda, revisa las ^E5555Etrampas de Llanura de Escamas Congeladas^000000."
     },
     "LVkDDg": {
-        "en-US": "[Tataring]\nIf they break, just getting the materials to make new ones is an even bigger headache.",
+        "en-US": "[Tamarin]\nIf they break, just getting the materials to make new ones is an even bigger headache.",
         "pt-BR": "[Tamarin]\nSe elas quebrarem, conseguir os materiais para fabricar novas será uma dor de cabeça ainda maior.",
         "es-ES": "[Tamarin]\nSi se rompen, conseguir los materiales para fabricar otras nuevas es todavía más difícil."
     },
     "LlkDDg": {
-        "en-US": "[Tataring]\nIt may be hard to believe, but that's really what happens.\nThat's why we have to keep maintaining them.",
+        "en-US": "[Tamarin]\nIt may be hard to believe, but that's really what happens.\nThat's why we have to keep maintaining them.",
         "pt-BR": "[Tamarin]\nPode ser difícil de acreditar, mas é isso mesmo que acontece.\nPor isso, precisamos fazer a manutenção delas regularmente.",
         "es-ES": "[Tamarin]\nAunque cueste creerlo, de verdad pasa eso.\nPor eso hay que darles mantenimiento constantemente."
     },
     "L1kDDg": {
-        "en-US": "[Tataring]\nI'm fine.\nI'll recover soon enough.",
+        "en-US": "[Tamarin]\nI'm fine.\nI'll recover soon enough.",
         "pt-BR": "[Tamarin]\nEstá tudo bem.\nDaqui a pouco eu melhoro.",
         "es-ES": "[Tamarin]\nEstoy bien.\nSeguro me recuperaré pronto."
     },
     "MFkDDg": {
-        "en-US": "[Tataring]\nUgh… I feel like I'm dying.",
+        "en-US": "[Tamarin]\nUgh… I feel like I'm dying.",
         "pt-BR": "[Tamarin]\nAh... não aguento mais.",
         "es-ES": "[Tamarin]\nAh… ay, me muero."
     },
@@ -2377,7 +2377,7 @@
     "O1kDDg": {
         "en-US": "[Alp]\n...Is this poison?\nIt seems similar to what was on Tamarin...",
         "pt-BR": "[Alp]\n...Isso é veneno?\nParece ser semelhante à substância que estava no Tamarin...",
-        "es-ES": "[Alp]\n…¿Será veneno?\nParece tener una composición similar a la que tenía Tataring…"
+        "es-ES": "[Alp]\n…¿Será veneno?\nParece tener una composición similar a la que tenía Tamarin…"
     },
     "PFkDDg": {
         "en-US": "[Mark]\nSo there really is something going on?\nMaybe a monster that fell into that pit got caught in the trap...",
@@ -2390,24 +2390,24 @@
         "es-ES": "[Alp]\nPero si fuera así, esta unión…\nAquí hay una gran concentración de Veneno.\nComo si alguien hubiera ^E5555Eintentado dañarla a propósito^000000."
     },
     "PlkDDg": {
-        "en-US": "[Alp]\n...For now, let's report this to Shururu.\nI don't know who damaged the trap, but it seems to be connected to the pit somehow...",
+        "en-US": "[Alp]\n...For now, let's report this to Surr.\nI don't know who damaged the trap, but it seems to be connected to the pit somehow...",
         "pt-BR": "[Alp]\n...Por enquanto, vamos relatar isso a Surr.\nNão sei quem danificou a armadilha, mas parece que isso tem alguma relação com o poço...",
-        "es-ES": "[Alp]\nHay que informarle a Syururu.\nNo sé quién dañó la trampa, pero parece tener relación con el pozo..."
+        "es-ES": "[Alp]\nHay que informarle a Surr.\nNo sé quién dañó la trampa, pero parece tener relación con el pozo..."
     },
     "P1kDDg": {
-        "en-US": "A frozen Hunting Trap.\nThere are strange signs of decay on it.\nLet's report this to Shururu. -",
+        "en-US": "A frozen Hunting Trap.\nThere are strange signs of decay on it.\nLet's report this to Surr. -",
         "pt-BR": "Uma Armadilha de Caça congelada pelo frio.\nHá sinais estranhos de deterioração.\nVamos informar Surr.",
-        "es-ES": "Una Trampa de Caza congelada por el frío.\nTiene extrañas señales de deterioro.\nInformémosle a Syururu."
+        "es-ES": "Una Trampa de Caza congelada por el frío.\nTiene extrañas señales de deterioro.\nInformémosle a Surr."
     },
     "QFkDDg": {
-        "en-US": "[Shururu]\nYou're here.\nThe Poison in the pit seems to be much more potent than we thought.",
+        "en-US": "[Surr]\nYou're here.\nThe Poison in the pit seems to be much more potent than we thought.",
         "pt-BR": "[Surr]\nVocês chegaram.\nO veneno do poço parece ser muito mais potente do que imaginávamos.",
-        "es-ES": "[Syururu]\nYa llegaron.\nParece que el Veneno es mucho más fuerte de lo que pensábamos."
+        "es-ES": "[Surr]\nYa llegaron.\nParece que el Veneno es mucho más fuerte de lo que pensábamos."
     },
     "QVkDDg": {
-        "en-US": "[Shururu]\nI thought the diving suit would be able to withstand it to some extent, but ^E5555Ethe magic core attached to the diving suit shattered as soon as I entered the pit^000000.",
+        "en-US": "[Surr]\nI thought the diving suit would be able to withstand it to some extent, but ^E5555Ethe magic core attached to the diving suit shattered as soon as I entered the pit^000000.",
         "pt-BR": "[Surr]\nAchei que o traje de mergulho aguentaria até certo ponto, mas ^E5555Eassim que entrei no buraco, o núcleo mágico instalado no traje se quebrou^000000.",
-        "es-ES": "[Syururu]\nPensé que el traje de buceo resistiría hasta cierto punto, pero ^E5555Een cuanto entré al pozo, el núcleo mágico instalado en el traje de buceo se rompió^000000."
+        "es-ES": "[Surr]\nPensé que el traje de buceo resistiría hasta cierto punto, pero ^E5555Een cuanto entré al pozo, el núcleo mágico instalado en el traje de buceo se rompió^000000."
     },
     "QlkDDg": {
         "en-US": "[Mark]\nHmm...\nI don't think there's any point in investigating further.\nLet's head back for now and bring ^E5555EFriederike^000000 here.",
@@ -2417,7 +2417,7 @@
     "Q1kDDg": {
         "en-US": "[Mark]\nPoison was purified from Tamarin earlier, so this pit should be able to be purified too.",
         "pt-BR": "[Mark]\nComo ela purificou o veneno de Tamarin antes, deve conseguir purificar este poço também.",
-        "es-ES": "[Mark]\nComo antes también purificó el Veneno de Tataring, seguro también va a poder purificar el pozo."
+        "es-ES": "[Mark]\nComo antes también purificó el Veneno de Tamarin, seguro también va a poder purificar el pozo."
     },
     "RFkDDg": {
         "en-US": "[Mark]\nIf I'd known this would happen, I would've brought her from the start.",
@@ -2425,44 +2425,44 @@
         "es-ES": "[Mark]\nSi hubiera sabido que esto pasaría, la habría traído desde el principio."
     },
     "RVkDDg": {
-        "en-US": "[Shururu]\nI think the best option right now is to go to Ice Castle and bring ^E5555EFriederike^000000 here.",
+        "en-US": "[Surr]\nI think the best option right now is to go to Ice Castle and bring ^E5555EFriederike^000000 here.",
         "pt-BR": "[Surr]\nAcho melhor irmos agora ao Castelo de Gelo buscar  ^E5555EFriederike^000000.",
-        "es-ES": "[Syururu]\nCreo que lo mejor es ir al Castillo de Hielo y traer a ^E5555EFriederike^000000."
+        "es-ES": "[Surr]\nCreo que lo mejor es ir al Castillo de Hielo y traer a ^E5555EFriederike^000000."
     },
     "RlkDDg": {
-        "en-US": "[Shururu]\nNow that Friederike is here too, let's hurry and purify the ^E5555Epit^000000!",
+        "en-US": "[Surr]\nNow that Friederike is here too, let's hurry and purify the ^E5555Epit^000000!",
         "pt-BR": "[Surr]\nAgora que Friederike também está aqui, vamos nos apressar e purificar o ^E5555Epoço^000000!",
-        "es-ES": "[Syururu]\nAhora que Friederike también está aquí, ¡purifiquemos de una vez el ^E5555Epozo^000000!"
+        "es-ES": "[Surr]\nAhora que Friederike también está aquí, ¡purifiquemos de una vez el ^E5555Epozo^000000!"
     },
     "R1kDDg": {
-        "en-US": "[Shururu]\nCould the rest of you please ^E5555Eclear out the monsters nearby so they don't come any closer^000000?\nAnd if possible, could you collect about ^E5555E3 Frozen Meat^000000?",
+        "en-US": "[Surr]\nCould the rest of you please ^E5555Eclear out the monsters nearby so they don't come any closer^000000?\nAnd if possible, could you collect about ^E5555E3 Frozen Meat^000000?",
         "pt-BR": "[Surr]\nVocês poderiam ^E5555Eeliminar os monstros das redondezas para impedir que se aproximem^000000?\nE, se possível, poderiam coletar cerca de ^E5555E3 Carnes Congeladas^000000?",
-        "es-ES": "[Syururu]\nA los demás, por favor, les pido que ^E5555Ese encarguen de que los monstruos no se acerquen^000000.\nY, si es posible, ¿podrían recolectar ^E5555ECarne Congelada^000000x3?"
+        "es-ES": "[Surr]\nA los demás, por favor, les pido que ^E5555Ese encarguen de que los monstruos no se acerquen^000000.\nY, si es posible, ¿podrían recolectar ^E5555ECarne Congelada^000000x3?"
     },
     "SFkDDg": {
-        "en-US": "[Shururu]\nI think we should check whether any monsters have been affected by this pit.",
+        "en-US": "[Surr]\nI think we should check whether any monsters have been affected by this pit.",
         "pt-BR": "[Surr]\nAcho que precisamos investigar se algum monstro foi afetado por esse poço.",
-        "es-ES": "[Syururu]\nCreo que necesitamos investigar si hay algún monstruo afectado por este pozo."
+        "es-ES": "[Surr]\nCreo que necesitamos investigar si hay algún monstruo afectado por este pozo."
     },
     "SVkDDg": {
-        "en-US": "[Shururu]\nSigh...\nWe may have discovered something terrible...",
+        "en-US": "[Surr]\nSigh...\nWe may have discovered something terrible...",
         "pt-BR": "[Surr]\nAh!\nTalvez tenhamos descoberto algo terrível…",
-        "es-ES": "[Syururu]\nAh…\nPuede que hayamos descubierto algo terrible…"
+        "es-ES": "[Surr]\nAh…\nPuede que hayamos descubierto algo terrible…"
     },
     "SlkDDg": {
-        "en-US": "[Shururu]\nWhen I dove into the pit, there was a narrow passage barely wide enough for one person to get through, and it was blocked by a rock at the end.\nOnce I moved the rock, the water drained away and revealed a huge space.",
+        "en-US": "[Surr]\nWhen I dove into the pit, there was a narrow passage barely wide enough for one person to get through, and it was blocked by a rock at the end.\nOnce I moved the rock, the water drained away and revealed a huge space.",
         "pt-BR": "[Surr]\nQuando mergulhei no poço, encontrei uma passagem estreita, mal dava para uma pessoa passar, que terminava em uma rocha bloqueando o caminho.\nQuando removi a rocha, a água escoou e revelou um espaço enorme.",
-        "es-ES": "[Syururu]\nCuando me sumergí en el pozo, encontré un pasadizo tan estrecho que apenas podía pasar una persona, y al final estaba bloqueado por una roca.\nAl retirar la roca, el agua se drenó y apareció un espacio enorme."
+        "es-ES": "[Surr]\nCuando me sumergí en el pozo, encontré un pasadizo tan estrecho que apenas podía pasar una persona, y al final estaba bloqueado por una roca.\nAl retirar la roca, el agua se drenó y apareció un espacio enorme."
     },
     "S1kDDg": {
-        "en-US": "[Shururu]\nI think I saw something that looked like a ^E5555ERgan^000000, but it seemed too dangerous to investigate alone, so I carefully slipped away.",
+        "en-US": "[Surr]\nI think I saw something that looked like a ^E5555ERgan^000000, but it seemed too dangerous to investigate alone, so I carefully slipped away.",
         "pt-BR": "[Surr]\nAcho que vi algo que parecia um ^E5555ERgan^000000, mas parecia perigoso demais investigar por conta, então saí de lá com cuidado.",
-        "es-ES": "[Syururu]\nCreo que vi algo parecido a un ^E5555ERgan^000000, pero parecía demasiado peligroso investigarlo a solas, así que escapé con cuidado."
+        "es-ES": "[Surr]\nCreo que vi algo parecido a un ^E5555ERgan^000000, pero parecía demasiado peligroso investigarlo a solas, así que escapé con cuidado."
     },
     "TFkDDg": {
-        "en-US": "[Shururu]\nFor now, I think we should ^E5555Ego back down and investigate^000000.\nIf this pit really is dangerous, we should report it to Voglinde right away.",
+        "en-US": "[Surr]\nFor now, I think we should ^E5555Ego back down and investigate^000000.\nIf this pit really is dangerous, we should report it to Voglinde right away.",
         "pt-BR": "[Surr]\nAcho melhor ^E5555Edescermos novamente para investigar^000000.\nSe esse poço for realmente perigoso, precisamos avisar a Voglinde imediatamente.",
-        "es-ES": "[Syururu]\nPor ahora, será mejor ^E5555Ebajar de nuevo e investigar^000000.\nSi este pozo es realmente peligroso, debemos informárselo cuanto antes a Voglinde."
+        "es-ES": "[Surr]\nPor ahora, será mejor ^E5555Ebajar de nuevo e investigar^000000.\nSi este pozo es realmente peligroso, debemos informárselo cuanto antes a Voglinde."
     },
     "TVkDDg": {
         "en-US": "The way is blocked by a murky, sticky liquid, so you cannot enter. -",
@@ -2480,9 +2480,9 @@
         "es-ES": "[Friederike]\nEste lugar se siente horrible…\nAunque purifiquemos toda esta zona, el veneno volverá a subir.\nSiento que hay algo en las profundidades que sigue expulsándolo."
     },
     "UFkDDg": {
-        "en-US": "[Shururu]\nPurifying this entire area would be impossible.\nFor now, let's at least purify and investigate this part of the pit where the Poison has pooled.",
+        "en-US": "[Surr]\nPurifying this entire area would be impossible.\nFor now, let's at least purify and investigate this part of the pit where the Poison has pooled.",
         "pt-BR": "[Surr]\nSeria impossível purificar toda esta área.\nPor enquanto, vamos purificar e investigar ao menos esta parte do poço, onde o veneno se acumulou.",
-        "es-ES": "[Syururu]\nEs imposible purificar toda la zona.\nPor ahora, purifiquemos esta parte del pozo donde se acumuló el Veneno e investiguemos."
+        "es-ES": "[Surr]\nEs imposible purificar toda la zona.\nPor ahora, purifiquemos esta parte del pozo donde se acumuló el Veneno e investiguemos."
     },
     "UVkDDg": {
         "en-US": "[Friederike]\nI've already purified the pit... Achoo!",
@@ -2505,29 +2505,29 @@
         "es-ES": "[Friederike]\nVoy a darles uno de estos núcleos mágicos que purifiqué a cada uno.\nRegresen con bien."
     },
     "VVkDDg": {
-        "en-US": "[Shururu]\nI can't tell you how fortunate we are to have someone like Friederike here at the Ice Castle.\nShe even prepared these magic cores for us...",
+        "en-US": "[Surr]\nI can't tell you how fortunate we are to have someone like Friederike here at the Ice Castle.\nShe even prepared these magic cores for us...",
         "pt-BR": "[Surr]\nÉ muito bom ter alguém como Friederike aqui no Castelo de Gelo.\nEla até preparou núcleos mágicos para nós!",
-        "es-ES": "[Syururu]\nNo sabes cuánto me alegra que alguien como Friederike haya venido.\nIncluso nos preparó estos núcleos mágicos…"
+        "es-ES": "[Surr]\nNo sabes cuánto me alegra que alguien como Friederike haya venido.\nIncluso nos preparó estos núcleos mágicos…"
     },
     "VlkDDg": {
-        "en-US": "[Shururu]\nThe pit looked like vomit just a moment ago, and now it's filled with such clear water...",
+        "en-US": "[Surr]\nThe pit looked like vomit just a moment ago, and now it's filled with such clear water...",
         "pt-BR": "[Surr]\nPensar que, até agora há pouco, esse poço parecia estar cheio de vômito e agora está com uma água tão cristalina...",
-        "es-ES": "[Syururu]\nPensar que el pozo ahora se ve tan claro, antes parecía vómito."
+        "es-ES": "[Surr]\nPensar que el pozo ahora se ve tan claro, antes parecía vómito."
     },
     "V1kDDg": {
-        "en-US": "[Shururu]\n...Oh, right!\nInstead of standing around here, I'll go in first before the poisonous fumes rise again.",
+        "en-US": "[Surr]\n...Oh, right!\nInstead of standing around here, I'll go in first before the poisonous fumes rise again.",
         "pt-BR": "[Surr]\n...Ah, é mesmo!\nEm vez de ficar aqui parado, vou entrar logo, antes que os vapores venenosos subam de novo.",
-        "es-ES": "[Syururu]\n…¡Ah, cierto!\nPero voy a entrar antes de que suba otra vez el veneno."
+        "es-ES": "[Surr]\n…¡Ah, cierto!\nPero voy a entrar antes de que suba otra vez el veneno."
     },
     "WFkDDg": {
-        "en-US": "While Shururu investigates, defeat nearby monsters, ^E5555E10 in total, so they don't come any closer, and collect Frozen Meat, 3 in total^000000.",
+        "en-US": "While Surr investigates, defeat nearby monsters, ^E5555E10 in total, so they don't come any closer, and collect Frozen Meat, 3 in total^000000.",
         "pt-BR": "Enquanto Surr investiga, derrote ^E5555E10 monstros nas proximidades para impedir que se aproximem e colete ^E5555ECarne Congelada^000000 x3.",
-        "es-ES": "Mientras Syururu investiga, elimina ^E5555E10 monstruos de los alrededores y recolecta Carne Congelada x3^000000 para evitar que se acerquen."
+        "es-ES": "Mientras Surr investiga, elimina ^E5555E10 monstruos de los alrededores y recolecta Carne Congelada x3^000000 para evitar que se acerquen."
     },
     "WVkDDg": {
-        "en-US": "It looks like Shururu has finished investigating.\nLet's ^E5555Etalk to Shururu first^000000. -",
+        "en-US": "It looks like Surr has finished investigating.\nLet's ^E5555Etalk to Surr first^000000. -",
         "pt-BR": "Parece que Surr terminou a investigação.\nVamos ^E5555Efalar com Surr primeiro^000000.",
-        "es-ES": "Parece que Syururu terminó de investigar.\nVa a ^E5555Ehabblar con Syururu^000000."
+        "es-ES": "Parece que Surr terminó de investigar.\nVa a ^E5555Ehabblar con Surr^000000."
     },
     "WlkDDg": {
         "en-US": "[Alp]\nWhat are all these?\nSnakes?\nEarthworms??",
@@ -2535,19 +2535,19 @@
         "es-ES": "[Alp]\n¿Qué son todas estas cosas?\n¿Serpientes?\n¿Gusanos?"
     },
     "W1kDDg": {
-        "en-US": "[Shururu]\nThey're a race called Rgan.\nThey're troublesome creatures that serve Jormungand.",
+        "en-US": "[Surr]\nThey're a race called Rgan.\nThey're troublesome creatures that serve Jormungand.",
         "pt-BR": "[Surr]\nÉ uma raça chamada Rgan.\nSão criaturas problemáticas que servem a Jormungand.",
-        "es-ES": "[Syururu]\nSon una raza llamada Rgan.\nSon unos problemáticos que sirven a Jormungand."
+        "es-ES": "[Surr]\nSon una raza llamada Rgan.\nSon unos problemáticos que sirven a Jormungand."
     },
     "XFkDDg": {
-        "en-US": "[Shururu]\nSnake's Nest should be farther inside, so it's surprising to find a group of Rgans gathered in a place like this.\nFor now, let's investigate farther inside.",
+        "en-US": "[Surr]\nSnake's Nest should be farther inside, so it's surprising to find a group of Rgans gathered in a place like this.\nFor now, let's investigate farther inside.",
         "pt-BR": "[Surr]\nO Ninho da Serpente deveria ficar mais adiante, então é estranho encontrar tantos Rgans reunidos neste lugar.\nPor enquanto, vamos investigar mais a fundo.",
-        "es-ES": "[Syururu]\nNido de la Serpiente debería estar más adentro, y aun así encontramos un lugar donde se reúnen los Rgan.\nHay que investigar más a fondo."
+        "es-ES": "[Surr]\nNido de la Serpiente debería estar más adentro, y aun así encontramos un lugar donde se reúnen los Rgan.\nHay que investigar más a fondo."
     },
     "XVkDDg": {
-        "en-US": "[Shururu]\nWe should avoid provoking the Rgan if possible, but while moving, it would be a good idea to quietly ^E5555Etake down a few and investigate them^000000.",
+        "en-US": "[Surr]\nWe should avoid provoking the Rgan if possible, but while moving, it would be a good idea to quietly ^E5555Etake down a few and investigate them^000000.",
         "pt-BR": "[Surr]\nÉ melhor evitar provocar os Rgans, se possível, mas, enquanto avançamos, seria bom ^E5555Ederrotar alguns discretamente e examiná-los^000000.",
-        "es-ES": "[Syururu]\nSería mejor no provocar a los Rgan, pero mientras avanzamos convendría capturar discretamente unas ^E5555Ecuantas criaturas para investigarlas^000000."
+        "es-ES": "[Surr]\nSería mejor no provocar a los Rgan, pero mientras avanzamos convendría capturar discretamente unas ^E5555Ecuantas criaturas para investigarlas^000000."
     },
     "XlkDDg": {
         "en-US": "[Alp]\nYou're here...\nThen I'll investigate this area, so you check somewhere else.",
@@ -2555,14 +2555,14 @@
         "es-ES": "[Alp]\nLlegaste…\nEntonces yo investigaré esta zona y tú revisa otro lugar."
     },
     "X1kDDg": {
-        "en-US": "[Alp]\nOnce you're done investigating the abandoned pit, report directly to ^E5555EShururu^000000.",
+        "en-US": "[Alp]\nOnce you're done investigating the abandoned pit, report directly to ^E5555ESurr^000000.",
         "pt-BR": "[Alp]\nQuando terminar de investigar o buraco abandonado, informe diretamente ^E5555ESurr^000000.",
-        "es-ES": "[Alp]\nCuando termines de investigar el pozo abandonado, repórtaselo directamente a ^E5555ESyururu^000000."
+        "es-ES": "[Alp]\nCuando termines de investigar el pozo abandonado, repórtaselo directamente a ^E5555ESurr^000000."
     },
     "YFkDDg": {
-        "en-US": "[Alp]\nFinished?\nThen return to Ice Castle and report directly to ^E5555EShururu^000000.",
+        "en-US": "[Alp]\nFinished?\nThen return to Ice Castle and report directly to ^E5555ESurr^000000.",
         "pt-BR": "[Alp]\nTerminou?\nEntão volte ao Castelo de Gelo e reporte-se diretamente a ^E5555ESurr^000000.",
-        "es-ES": "[Alp]\n¿Terminaste?\nBueno, regresa al Castillo de Hielo y repórtaselo directamente a ^E5555ESyururu^000000."
+        "es-ES": "[Alp]\n¿Terminaste?\nBueno, regresa al Castillo de Hielo y repórtaselo directamente a ^E5555ESurr^000000."
     },
     "YVkDDg": {
         "en-US": "[Alp]\n...Ugh.\nWhat a horrible place.",
@@ -2590,9 +2590,9 @@
         "es-ES": "[Alp]\nMmm…\nParece ser una especie de Veneno putrefacto…\nAunque no sé si surgió de forma natural o si alguien lo hizo..."
     },
     "ZlkDDg": {
-        "en-US": "[Shururu]\nThe monsters definitely look a little strange too.\nLet's keep moving while ^E5555Edealing with any monsters that get in our way^000000.",
+        "en-US": "[Surr]\nThe monsters definitely look a little strange too.\nLet's keep moving while ^E5555Edealing with any monsters that get in our way^000000.",
         "pt-BR": "[Surr]\nOs monstros realmente estão com uma aparência um pouco estranha.\nVamos avançar mais enquanto ^E5555Eeliminamos os monstros que estiverem no caminho^000000.",
-        "es-ES": "[Syururu]\nSin duda, los monstruos también se ven extraños.\nSigamos avanzando mientras ^E5555Enos encargamos de los monstruos que estorben^000000."
+        "es-ES": "[Surr]\nSin duda, los monstruos también se ven extraños.\nSigamos avanzando mientras ^E5555Enos encargamos de los monstruos que estorben^000000."
     },
     "Z1kDDg": {
         "en-US": "[Alp]\nSame here...\nPoisonous fumes are leaking out.",
@@ -2600,9 +2600,9 @@
         "es-ES": "[Alp]\nAquí pasa lo mismo…\nEl veneno se está filtrando."
     },
     "aFkDDg": {
-        "en-US": "[Shururu]\nAnd this place is larger than I expected.\nAt this scale, I don't think this is something we can deal with easily.",
+        "en-US": "[Surr]\nAnd this place is larger than I expected.\nAt this scale, I don't think this is something we can deal with easily.",
         "pt-BR": "[Surr]\nAlém disso, este lugar é maior do que eu imaginava.\nAcho que um problema dessa proporção não será fácil de resolver.",
-        "es-ES": "[Syururu]\nAdemás, este lugar es más grande de lo que pensaba.\nNo parece que este problema se pueda resolver fácil."
+        "es-ES": "[Surr]\nAdemás, este lugar es más grande de lo que pensaba.\nNo parece que este problema se pueda resolver fácil."
     },
     "aVkDDg": {
         "en-US": "[Mark]\nPant... pant...\nWe have a serious problem.\nEveryone.",
@@ -2610,9 +2610,9 @@
         "es-ES": "[Mark]\n*Jadeando*\nTenemos un problema.\nTodos."
     },
     "alkDDg": {
-        "en-US": "[Shururu]\nWhat happened?",
+        "en-US": "[Surr]\nWhat happened?",
         "pt-BR": "[Surr]\nO que aconteceu?",
-        "es-ES": "[Syururu]\n¿Qué pasa?"
+        "es-ES": "[Surr]\n¿Qué pasa?"
     },
     "a1kDDg": {
         "en-US": "[Mark]\nThere's a passage farther inside that seems to lead somewhere else.",
@@ -2620,9 +2620,9 @@
         "es-ES": "[Mark]\nMás adentro hay un pasadizo que parece conectar con algún otro lugar."
     },
     "bFkDDg": {
-        "en-US": "[Shururu]\nThis isn't the end?!\nLet's hurry and check it out.\nWe should report the monster mutations too.\nAlong the way, let's ^E5555Edefeat monsters and collect some Frozen Meat samples^000000.",
+        "en-US": "[Surr]\nThis isn't the end?!\nLet's hurry and check it out.\nWe should report the monster mutations too.\nAlong the way, let's ^E5555Edefeat monsters and collect some Frozen Meat samples^000000.",
         "pt-BR": "[Surr]\nNão termina aqui?\nVamos depressa.\nTambém precisamos relatar as mutações dos monstros.\nEnquanto avançamos, vamos ^E5555Ederrotar monstros e coletar algumas amostras de Carne Congelada^000000.",
-        "es-ES": "[Syururu]\n¡¿Este lugar no termina aquí?!\nVamos rápido.\nTambién deberíamos informar sobre la transformación de los monstruos.\nMientras avanzamos, ^E5555Eeliminemos monstruos y recolectemos algunas muestras de Carne Congelada^000000."
+        "es-ES": "[Surr]\n¡¿Este lugar no termina aquí?!\nVamos rápido.\nTambién deberíamos informar sobre la transformación de los monstruos.\nMientras avanzamos, ^E5555Eeliminemos monstruos y recolectemos algunas muestras de Carne Congelada^000000."
     },
     "bVkDDg": {
         "en-US": "[Mark]\nSounds good.\nFollow me this way.",
@@ -2640,14 +2640,14 @@
         "es-ES": "[Mark]\nEs aquí.\n¿Lo ven?\nEste pasadizo..."
     },
     "cFkDDg": {
-        "en-US": "[Shururu]\nSigh...\nIt's not as bad as what had pooled at the entrance, but the poisonous fumes seem to be building up little by little.\nThe magic cores also seem to be near their limit, and it's too dangerous to go any farther, so let's quickly investigate down below and head back.",
+        "en-US": "[Surr]\nSigh...\nIt's not as bad as what had pooled at the entrance, but the poisonous fumes seem to be building up little by little.\nThe magic cores also seem to be near their limit, and it's too dangerous to go any farther, so let's quickly investigate down below and head back.",
         "pt-BR": "[Surr]\nUfa...\nNão está tão ruim quanto o veneno que se acumulava na entrada, mas parece que os vapores venenosos estão se acumulando aos poucos.\nOs Núcleos Mágicos também parecem estar quase no limite, e continuar seria perigoso demais. Vamos investigar rapidamente esta parte mais abaixo e voltar.",
-        "es-ES": "[Syururu]\nAh…\nNo es tanto como lo que se había acumulado en la entrada, pero parece que  se acumula poco a poco.\nEl núcleo mágico también parece estar casi al límite y puede ser peligroso seguir. Mejor investiguemos rápido la zona inferior y regresemos."
+        "es-ES": "[Surr]\nAh…\nNo es tanto como lo que se había acumulado en la entrada, pero parece que  se acumula poco a poco.\nEl núcleo mágico también parece estar casi al límite y puede ser peligroso seguir. Mejor investiguemos rápido la zona inferior y regresemos."
     },
     "cVkDDg": {
-        "en-US": "[Shururu]\n^E5555EDefeat monsters and collect some Frozen Meat samples^000000 along the way, then meet me at the end of that path.",
+        "en-US": "[Surr]\n^E5555EDefeat monsters and collect some Frozen Meat samples^000000 along the way, then meet me at the end of that path.",
         "pt-BR": "[Surr]\n^E5555EDerrotem monstros e coletem algumas amostras de Carne Congelada^000000 pelo caminho. Depois, encontrem-me no fim daquela passagem.",
-        "es-ES": "[Syururu]\n^E5555EEliminen monstruos y recolecten algunas muestras de Carne Congelada^000000, y nos vemos al final de ese camino."
+        "es-ES": "[Surr]\n^E5555EEliminen monstruos y recolecten algunas muestras de Carne Congelada^000000, y nos vemos al final de ese camino."
     },
     "clkDDg": {
         "en-US": "End of the Pit",
@@ -2660,9 +2660,9 @@
         "es-ES": "Será mejor ^E5555Eeliminar monstruos y recolectar algunas muestras de Carne Congelada^000000."
     },
     "dFkDDg": {
-        "en-US": "[Shururu]\nThis looks like the end.\nOther than the monsters we've never seen before, there doesn't seem to be anything unusual. Did you find anything?",
+        "en-US": "[Surr]\nThis looks like the end.\nOther than the monsters we've never seen before, there doesn't seem to be anything unusual. Did you find anything?",
         "pt-BR": "[Surr]\nAcho que chegamos ao fim.\nAlém dos monstros que nunca vimos antes, não parece haver nada de estranho. Vocês encontraram alguma coisa?",
-        "es-ES": "[Syururu]\nParece que aquí termina.\nAparte de que había monstruos que nunca había visto, no parece haber nada más. ¿Encontraron algo?"
+        "es-ES": "[Surr]\nParece que aquí termina.\nAparte de que había monstruos que nunca había visto, no parece haber nada más. ¿Encontraron algo?"
     },
     "dVkDDg": {
         "en-US": "[Mark]\nFortunately, there doesn't seem to be another path leading anywhere else.",
@@ -2675,14 +2675,14 @@
         "es-ES": "[Alp]\n..."
     },
     "d1kDDg": {
-        "en-US": "[Shururu]\nIf this really is the end, that's a relief at least...",
+        "en-US": "[Surr]\nIf this really is the end, that's a relief at least...",
         "pt-BR": "[Surr]\nSe este for mesmo o fim, pelo menos é um alívio…",
-        "es-ES": "[Syururu]\nSi esto es todo, al menos es un alivio…"
+        "es-ES": "[Surr]\nSi esto es todo, al menos es un alivio…"
     },
     "eFkDDg": {
-        "en-US": "[Shururu]\nThen let's hurry back and report to Lehar.\nI don't want to stay here any longer either.",
+        "en-US": "[Surr]\nThen let's hurry back and report to Lehar.\nI don't want to stay here any longer either.",
         "pt-BR": "[Surr]\nEntão vamos voltar logo e relatar tudo ao Lehar.\nNão quero ficar aqui nem mais um minuto.",
-        "es-ES": "[Syururu]\nEntonces regresemos rápido e informemos a Lehar.\nYa no quiero seguir aquí."
+        "es-ES": "[Surr]\nEntonces regresemos rápido e informemos a Lehar.\nYa no quiero seguir aquí."
     },
     "eVkDDg": {
         "en-US": "[Mark]\nI'm starting to feel a little sick too...\nLet's hurry back.",
@@ -2710,7 +2710,7 @@
         "es-ES": "Mantenimiento terminado.\nRevisemos la siguiente trampa."
     },
     "flkDDg": {
-        "en-US": "Maintenance is complete.\nLet's return to Tataring and report. -",
+        "en-US": "Maintenance is complete.\nLet's return to Tamarin and report. -",
         "pt-BR": "A manutenção foi concluída.\nVamos voltar e informar Tamarin.",
         "es-ES": "Mantenimiento terminado.\nRegresemos e informemos a Tamarin."
     },
@@ -2725,9 +2725,9 @@
         "es-ES": "Ugh… Qué olor tan asqueroso…"
     },
     "gVkDDg": {
-        "en-US": "The investigation is complete.\nLet's return to Shururu. -",
+        "en-US": "The investigation is complete.\nLet's return to Surr. -",
         "pt-BR": "A investigação foi concluída.\nVamos voltar para Surr.",
-        "es-ES": "Terminamos toda la investigación.\nRegresemos con Syururu."
+        "es-ES": "Terminamos toda la investigación.\nRegresemos con Surr."
     },
     "glkDDg": {
         "en-US": "There are traces that look like something gnawed on this...",

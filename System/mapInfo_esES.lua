@@ -234,19 +234,17 @@ mapTbl_string = {
 		}
 	},
 	["1@ge_st.rsw"] = {
-		displayName = "Torneo de magia de Geffen",
+		displayName = "Torneo de Magia",
 		signName = {
-			mainTitle = "Torneo de magia de Geffen"
+			mainTitle = "Torneo de Magia"
 		}
 	},
 	["1@gef.rsw"] = {
-		displayName = "Torneo de magia de Geffen",
-		signName = {
-			mainTitle = "Torneo de magia de Geffen"
-		}
+		displayName = "Geffen",
+		signName = {mainTitle = "Geffen"}
 	},
 	["1@gef_in.rsw"] = {
-		displayName = "Torneo de magia de Geffen"
+		displayName = "Interior de Geffen"
 	},
 	["1@ghg.rsw"] = {
 		displayName = "Ortus Aqua",
@@ -280,11 +278,11 @@ mapTbl_string = {
 		displayName = "Antigua caballería, piso 1",
 		signName = {
 			mainTitle = "Antigua caballería, piso 1",
-			subTitle = "Glastheim"
+			subTitle = "Glastheim Sombría"
 		}
 	},
 	["1@gl_prq.rsw"] = {
-		displayName = "La caída de Glastheim",
+		displayName = "Edda de Glastheim",
 		signName = {
 			mainTitle = "La caída de Glastheim"
 		}
@@ -614,6 +612,27 @@ mapTbl_string = {
 			mainTitle = "La última Sala"
 		}
 	},
+	["1@vrcas.rsw"] = {
+		displayName = "Libro de Ilusiones - Palacio Lilium",
+		signName = {
+			mainTitle = "Palacio Lilium",
+			subTitle = "Libro de Ilusiones - 001"
+		}
+	},
+	["1@vrev.rsw"] = {
+		displayName = "Libro de Ilusiones - Laboratorio Secreto de Amicitia",
+		signName = {
+			mainTitle = "Laboratorio Secreto de Amicitia",
+			subTitle = "Libro de Ilusiones - 003"
+		}
+	},
+	["1@vrgen.rsw"] = {
+		displayName = "Libro de Ilusiones - Instituto de Investigación Genética",
+		signName = {
+			mainTitle = "Instituto de Investigación Genética",
+			subTitle = "Libro de Ilusiones - 004"
+		}
+	},
 	["1@vrsn.rsw"] = {
 		displayName = "La base secreta del Dr. Eggman",
 		signName = {
@@ -669,7 +688,7 @@ mapTbl_string = {
 		displayName = "Antigua caballería, piso 2",
 		signName = {
 			mainTitle = "Antigua caballería, piso 2",
-			subTitle = "Glastheim"
+			subTitle = "Glastheim Sombría"
 		}
 	},
 	["2@mir.rsw"] = {
@@ -5880,14 +5899,14 @@ mapTbl_string = {
 		displayName = "Ilusión de tortuga (1)",
 		signName = {
 			mainTitle = "Pueblo de las Buenas Tortugas",
-			subTitle = "Ilusión de tortuga"
+			subTitle = "Ilusión de la Tortuga"
 		}
 	},
 	["tur_d04_i.rsw"] = {
-		displayName = "Ilusión de tortuga (2)",
+		displayName = "Ilusión de la Tortuga (2)",
 		signName = {
-			mainTitle = "Palacio de la Tortuga",
-			subTitle = "Ilusión de tortuga"
+			mainTitle = "Palacio Tortuga",
+			subTitle = "Ilusión de la Tortuga"
 		}
 	},
 	["tur_dun01.rsw"] = {
@@ -5903,15 +5922,15 @@ mapTbl_string = {
 		}
 	},
 	["tur_dun03.rsw"] = {
-		displayName = "Aldea de las tortugas buenas",
+		displayName = "Aldea de las Tortugas Buenas",
 		signName = {
-			mainTitle = "Aldea de las tortugas buenas"
+			mainTitle = "Aldea de las Tortugas Buenas"
 		}
 	},
 	["tur_dun04.rsw"] = {
-		displayName = "Palacio de las tortugas",
+		displayName = "Palacio Tortuga",
 		signName = {
-			mainTitle = "Palacio de las tortugas"
+			mainTitle = "Palacio Tortuga"
 		}
 	},
 	["tur_dun05.rsw"] = {

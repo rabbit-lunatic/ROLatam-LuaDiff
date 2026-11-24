@@ -6660,5 +6660,365 @@ ReformInfo_string = {
 			"3) Informações de cartas e encantamentos : Mantidas",
 			"4) Informações de grau : Mantidas"
 		}
+	},
+	[876] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[877] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[878] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[879] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[880] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[881] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[882] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[883] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[884] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[885] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[886] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[887] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[888] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[889] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[890] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[891] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[892] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[893] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[894] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[895] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[896] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[897] = {
+		InformationString = {
+			"<B>Resultado da Combinação</B>",
+			"1) Nível de Refino : ^4D4DFF+1^000000",
+			"2) Opções Aleatórias : Mantidas",
+			"3) Cartas e Encantamentos : Mantidos",
+			"4) Grau : Mantido"
+		}
+	},
+	[1039] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1040] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1041] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1042] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1043] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1044] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1045] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1046] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1047] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1142] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1143] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1144] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1145] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1146] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1147] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1138] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1139] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
+	},
+	[1140] = {
+		InformationString = {
+			"<B>Informações do resultado da combinação</B>",
+			"1) Nível de refino : ^4D4DFF+1^000000",
+			"2) Informações das opções aleatórias : Mantidas",
+			"3) Informações de cartas e encantamentos : Mantidas",
+			"4) Informações de grau : Mantidas"
+		}
 	}
 }

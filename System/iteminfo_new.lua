@@ -67670,7 +67670,8 @@ tbl = {
 		identifiedDisplayName = "Capelo",
 		identifiedResourceName = "학사모",
 		identifiedDescriptionName = {
-			"Chapéu especial usado por estudantes nas solenidades de graduação em universidades.É sólido o suficiente para proteger a cabeça.",
+			"Chapéu especial usado por estudantes nas solenidades de graduação em universidades.",
+			"É sólido o suficiente para proteger a cabeça.",
 			"-------------------------",
 			"Tipo: ^777777Equip. para Cabeça^000000",
 			"Equipa em: ^777777Topo^000000",
@@ -79899,21 +79900,23 @@ tbl = {
 		unidentifiedDisplayName = "Moeda Manuk",
 		unidentifiedResourceName = "금화",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
 			"Moeda usada em Manuka.",
-			"<TIPBOX>[Episode13.2]<INFO>6016</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com^000000",
+			"--------------------------",
+			"<TIPBOX>[Episódio 13.2]<INFO>6016</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Mercador Manuko]<INFO>man_in01,286,16,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Moeda Manuk",
 		identifiedResourceName = "금화",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
 			"Moeda usada em Manuka.",
-			"<TIPBOX>[Episode13.2]<INFO>6016</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com^000000",
+			"--------------------------",
+			"<TIPBOX>[Episódio 13.2]<INFO>6016</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Mercador Manuko]<INFO>man_in01,286,16,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -79924,31 +79927,33 @@ tbl = {
 		unidentifiedDisplayName = "Moeda Esplendor",
 		unidentifiedResourceName = "백금화",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Moeda usada pelos Esplêndidos.",
-			"<TIPBOX>[Episode13.2]<INFO>6016</INFO></TIPBOX>",
-			"<TIPBOX>[Episode14.2]<INFO>6057</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com^000000",
-			"<NAVI>[Mercadora de Esplendor]<INFO> spl_in01,110,322,0,101,0</INFO></NAVI>",
-			"<NAVI>[Mercadora Naphara]<INFO>ecl_in01,66,95,0,101,0</INFO></NAVI>",
-			"<NAVI>[Especialista em Espaços Nattuer]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
-			"<NAVI>[Mercador de Ervas Plafina]<INFO>ecl_in01,33,98,0,101,0</INFO></NAVI>",
+			"Moeda usada em Esplendor e Eclage.",
+			"--------------------------",
+			"<TIPBOX>[Episódio 13.2]<INFO>6016</INFO></TIPBOX>",
+			"<TIPBOX>[Episódio 14.2]<INFO>6057</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Replicador Paltu]<INFO>ecl_in01,67,39,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercadora Naphara]<INFO>ecl_in01,66,95,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercador de Ervas]<INFO>ecl_in01,33,98,0,101,0</INFO></NAVI>",
+			"<NAVI>[Especialista Nattuer]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercadora de Esplendor]<INFO> spl_in01,110,322,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Moeda Esplendor",
 		identifiedResourceName = "백금화",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Moeda usada pelos Esplêndidos.",
-			"<TIPBOX>[Episode13.2]<INFO>6016</INFO></TIPBOX>",
-			"<TIPBOX>[Episode14.2]<INFO>6057</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com^000000",
-			"<NAVI>[Mercadora de Esplendor]<INFO> spl_in01,110,322,0,101,0</INFO></NAVI>",
-			"<NAVI>[Mercadora Naphara]<INFO>ecl_in01,66,95,0,101,0</INFO></NAVI>",
-			"<NAVI>[Especialista em Espaços Nattuer]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
-			"<NAVI>[Mercador de Ervas Plafina]<INFO>ecl_in01,33,98,0,101,0</INFO></NAVI>",
+			"Moeda usada em Esplendor e Eclage.",
+			"--------------------------",
+			"<TIPBOX>[Episódio 13.2]<INFO>6016</INFO></TIPBOX>",
+			"<TIPBOX>[Episódio 14.2]<INFO>6057</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Replicador Paltu]<INFO>ecl_in01,67,39,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercadora Naphara]<INFO>ecl_in01,66,95,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercador de Ervas]<INFO>ecl_in01,33,98,0,101,0</INFO></NAVI>",
+			"<NAVI>[Especialista Nattuer]<INFO>ecl_in01,64,97,0,101,0</INFO></NAVI>",
+			"<NAVI>[Mercadora de Esplendor]<INFO> spl_in01,110,322,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -80976,14 +80981,23 @@ tbl = {
 		costume = false
 	},
 	[6138] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Ticket de Mascote Marionete",
 		unidentifiedResourceName = "쿠폰",
-		unidentifiedDescriptionName = {},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Marionete com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Ticket de Mascote Marionete",
 		identifiedResourceName = "쿠폰",
-		identifiedDescriptionName = {},
+		identifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Marionete com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
 		slotCount = 0,
-		ClassNum = 0
+		ClassNum = 0,
+		costume = false
 	},
 	[6139] = {
 		unidentifiedDisplayName = "Ticket de Gato de Folha",
@@ -84197,23 +84211,23 @@ tbl = {
 		unidentifiedDisplayName = "Moeda de Mora",
 		unidentifiedResourceName = "동화",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Uma moeda pequena com uma superfície polida.",
-			"Ela tem várias utilidades em Mora.",
-			"<TIPBOX>[Episode14.1]<INFO>6041</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com a^000000",
+			"Moeda usada na Vila Mora.",
+			"--------------------------",
+			"<TIPBOX>[Episódio 14.1]<INFO>6041</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Gerente de Relíquias]<INFO>mora,148,98,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Moeda de Mora",
 		identifiedResourceName = "동화",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Uma moeda pequena com uma superfície polida.",
-			"Ela tem várias utilidades em Mora.",
-			"<TIPBOX>[Episode14.1]<INFO>6041</INFO></TIPBOX>",
-			"^0000ffTroque por prêmios com a^000000",
+			"Moeda usada na Vila Mora.",
+			"--------------------------",
+			"<TIPBOX>[Episódio 14.1]<INFO>6041</INFO></TIPBOX>",
+			"--------------------------",
 			"<NAVI>[Gerente de Relíquias]<INFO>mora,148,98,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -84264,7 +84278,6 @@ tbl = {
 		identifiedDisplayName = "Pista sobre Lope",
 		identifiedResourceName = "로페의단서",
 		identifiedDescriptionName = {
-			"^ff0000Este item não pode ser trocado entre contas, mas pode ser vendido para um NPC.^000000",
 			"Um pedaço de papel com algumas palavras escritas. Se você juntar todos os pedaços, talvez consiga descobrir o paradeiro de Lope.",
 			"Peso: ^7777770^000000"
 		},
@@ -87640,17 +87653,21 @@ tbl = {
 		unidentifiedDisplayName = "Marca do Herói",
 		unidentifiedResourceName = "아레나코인",
 		unidentifiedDescriptionName = {
-			"Certifica seu dono como um guerreiro inigualável.",
-			"<TIPBOX>[MD Caverna de Mors]<INFO>6090</INFO></TIPBOX>",
-			"<TIPBOX>[MD Ilha de Bios]<INFO>6092</INFO></TIPBOX>",
+			"Certifica seu portador como um guerreiro inigualável.",
+			"--------------------------",
+			"<TIPBOX>[Ilha de Bios]<INFO>6092</INFO></TIPBOX>",
+			"<TIPBOX>[Caverna de Mors]<INFO>6090</INFO></TIPBOX>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Marca do Herói",
 		identifiedResourceName = "아레나코인",
 		identifiedDescriptionName = {
-			"Certifica seu dono como um guerreiro inigualável.",
-			"<TIPBOX>[MD Caverna de Mors]<INFO>6090</INFO></TIPBOX>",
-			"<TIPBOX>[MD Ilha de Bios]<INFO>6092</INFO></TIPBOX>",
+			"Certifica seu portador como um guerreiro inigualável.",
+			"--------------------------",
+			"<TIPBOX>[Ilha de Bios]<INFO>6092</INFO></TIPBOX>",
+			"<TIPBOX>[Caverna de Mors]<INFO>6090</INFO></TIPBOX>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -88605,14 +88622,10 @@ tbl = {
 		unidentifiedDisplayName = "Componente de Charleston",
 		unidentifiedResourceName = "타버린기계장치",
 		unidentifiedDescriptionName = {
-			"Uma peça queimada de Charleston.",
-			"Leve-a até Ingrata, que perdeu seu nome.",
-			"Talvez algumas partes ainda possam ser reaproveitadas se forem examinadas com atenção...",
+			"Uma peça queimada de Charleston. Talvez algumas partes possam ser reaproveitadas se você a entregar para alguém.",
 			"-------------------------",
-			"Obtido em:",
-			"<TIPBOX>[MD Aos Pés do Rei]<INFO>7101</INFO></TIPBOX>",
+			"<TIPBOX>[Aos Pés do Rei]<INFO>7101</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
 			"<NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^7777770^000000"
@@ -88620,14 +88633,10 @@ tbl = {
 		identifiedDisplayName = "Componente de Charleston",
 		identifiedResourceName = "타버린기계장치",
 		identifiedDescriptionName = {
-			"Uma peça queimada de Charleston.",
-			"Leve-a até Ingrata, que perdeu seu nome.",
-			"Talvez algumas partes ainda possam ser reaproveitadas se forem examinadas com atenção...",
+			"Uma peça queimada de Charleston. Talvez algumas partes possam ser reaproveitadas se você a entregar para alguém.",
 			"-------------------------",
-			"Obtido em:",
-			"<TIPBOX>[MD Aos Pés do Rei]<INFO>7101</INFO></TIPBOX>",
+			"<TIPBOX>[Aos Pés do Rei]<INFO>7101</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
 			"<NAVI>[Ingrata M]<INFO>verus04,69,108,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^7777770^000000"
@@ -90914,20 +90923,22 @@ tbl = {
 		unidentifiedResourceName = "명예의증표",
 		unidentifiedDescriptionName = {
 			"Medalha dada aos convidados de honra do Palácio de Prontera.",
-			"Onde obter:",
+			"--------------------------",
 			"<TIPBOX>[Episódio 16.1]<INFO>8118</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Comissário]<INFO>prt_cas,165,255,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Marca de Honra",
 		identifiedResourceName = "명예의증표",
 		identifiedDescriptionName = {
 			"Medalha dada aos convidados de honra do Palácio de Prontera.",
-			"Onde obter:",
+			"--------------------------",
 			"<TIPBOX>[Episódio 16.1]<INFO>8118</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Comissário]<INFO>prt_cas,165,255,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -91689,12 +91700,10 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Um enorme bloco de sucata que pode ser útil em algum lugar... talvez algum robô o queira.",
 			"-------------------------",
-			"Obtido em:",
 			"<TIPBOX>[Episódio 15.2]<INFO>10013</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
-			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"<NAVI>[MARS 01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^777777100^000000"
 		},
@@ -91703,12 +91712,10 @@ tbl = {
 		identifiedDescriptionName = {
 			"Um enorme bloco de sucata que pode ser útil em algum lugar... talvez algum robô o queira.",
 			"-------------------------",
-			"Obtido em:",
 			"<TIPBOX>[Episódio 15.2]<INFO>10013</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
-			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"<NAVI>[MARS 01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^777777100^000000"
 		},
@@ -91722,12 +91729,10 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Apesar de o tanque estar velho, parece que ainda há um pouco de combustível dentro. Pode ser útil.",
 			"-------------------------",
-			"Obtido em:",
 			"<TIPBOX>[Episódio 15.2]<INFO>10013</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
-			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"<NAVI>[MARS 01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -91736,12 +91741,10 @@ tbl = {
 		identifiedDescriptionName = {
 			"Apesar de o tanque estar velho, parece que ainda há um pouco de combustível dentro. Pode ser útil.",
 			"-------------------------",
-			"Obtido em:",
 			"<TIPBOX>[Episódio 15.2]<INFO>10013</INFO></TIPBOX>",
 			"-------------------------",
-			"Troca de recompensas:",
-			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"<NAVI>[MARS 01]<INFO>verus04,165,217,0,101,0</INFO></NAVI>",
+			"<NAVI>[PLUTO 09]<INFO>verus04,163,219,0,101,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -110583,33 +110586,49 @@ tbl = {
 		unidentifiedResourceName = "성속성알",
 		unidentifiedDescriptionName = {
 			"Ovo contendo um Cavaleiro Branco de estimação. Deve ser chocado por uma Incubadora.",
-			"",
-			"Quando a intimidade estiver Tímida ou Estranha:",
-			"^0000FFMATK +2%.^000000",
-			"Quando a intimidade estiver Neutra:",
-			"^0000FFMATK +3%.^000000",
-			"Quando a intimidade estiver Cordial:",
-			"^0000FFMATK +4%, S.MATK +1, dano mágico contra monstros do tipo Chefe +3%.^000000",
-			"Quando a intimidade estiver Leal:",
-			"^0000FFMATK +5%, S.MATK +2, dano mágico contra monstros do tipo Chefe +5%.^000000",
-			"",
-			"Tipo: ^777777Ovo de Mascote^000000"
+			"--------------------------",
+			"Na Lealdade Baixa ou Baixíssima:",
+			"^0000FFDano mágico +2%.^000000",
+			"--------------------------",
+			"Na Lealdade Nenhuma:",
+			"^0000FFDano mágico +3%.^000000",
+			"--------------------------",
+			"Na Lealdade Normal:",
+			"^0000FFS.ATQM +1.^000000",
+			"^0000FFDano mágico +4%.^000000",
+			"^0000FFDano mágico contra monstros Chefes +3%.^000000",
+			"--------------------------",
+			"Na Lealdade Alta:",
+			"^0000FFS.ATQM +2.^000000",
+			"^0000FFDano mágico +5%.^000000",
+			"^0000FFDano mágico contra monstros Chefes +5%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Ração para Bichinho^000000"
 		},
 		identifiedDisplayName = "Ovo de Cavaleiro Branco",
 		identifiedResourceName = "성속성알",
 		identifiedDescriptionName = {
 			"Ovo contendo um Cavaleiro Branco de estimação. Deve ser chocado por uma Incubadora.",
-			"",
-			"Quando a intimidade estiver Tímida ou Estranha:",
-			"^0000FFMATK +2%.^000000",
-			"Quando a intimidade estiver Neutra:",
-			"^0000FFMATK +3%.^000000",
-			"Quando a intimidade estiver Cordial:",
-			"^0000FFMATK +4%, S.MATK +1, dano mágico contra monstros do tipo Chefe +3%.^000000",
-			"Quando a intimidade estiver Leal:",
-			"^0000FFMATK +5%, S.MATK +2, dano mágico contra monstros do tipo Chefe +5%.^000000",
-			"",
-			"Tipo: ^777777Ovo de Mascote^000000"
+			"--------------------------",
+			"Na Lealdade Baixa ou Baixíssima:",
+			"^0000FFDano mágico +2%.^000000",
+			"--------------------------",
+			"Na Lealdade Nenhuma:",
+			"^0000FFDano mágico +3%.^000000",
+			"--------------------------",
+			"Na Lealdade Normal:",
+			"^0000FFS.ATQM +1.^000000",
+			"^0000FFDano mágico +4%.^000000",
+			"^0000FFDano mágico contra monstros Chefes +3%.^000000",
+			"--------------------------",
+			"Na Lealdade Alta:",
+			"^0000FFS.ATQM +2.^000000",
+			"^0000FFDano mágico +5%.^000000",
+			"^0000FFDano mágico contra monstros Chefes +5%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Ração para Bichinho^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -110950,32 +110969,34 @@ tbl = {
 		unidentifiedDisplayName = "Ovo de Zangão",
 		unidentifiedResourceName = "풍속성알",
 		unidentifiedDescriptionName = {
-			"Ovo que contém um Zangão de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Zangão de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Alta:",
+			"Na Lealdade Normal:",
 			"^0000FFConjuração variável -1%.^000000",
 			"^0000FFDano mágico de propriedade Vento +1%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima:",
+			"Na Lealdade Alta:",
 			"^0000FFConjuração variável -2%.^000000",
 			"^0000FFDano mágico de propriedade Vento +2%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Gelatina de Maçã^000000"
 		},
 		identifiedDisplayName = "Ovo de Zangão",
 		identifiedResourceName = "풍속성알",
 		identifiedDescriptionName = {
-			"Ovo que contém um Zangão de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Zangão de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Alta:",
+			"Na Lealdade Normal:",
 			"^0000FFConjuração variável -1%.^000000",
 			"^0000FFDano mágico de propriedade Vento +1%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima:",
+			"Na Lealdade Alta:",
 			"^0000FFConjuração variável -2%.^000000",
 			"^0000FFDano mágico de propriedade Vento +2%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Gelatina de Maçã^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -111075,44 +111096,46 @@ tbl = {
 		unidentifiedDisplayName = "Ovo de Angelgolt",
 		unidentifiedResourceName = "성속성알",
 		unidentifiedDescriptionName = {
-			"Ovo que contém um Angelgolt de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Angelgolt de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Baixíssima ou Baixa",
+			"Na Lealdade Baixa ou Baixíssima:",
 			"^0000FFConjuração variável -2%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Normal",
+			"Na Lealdade Nenhuma:",
 			"^0000FFConjuração variável -3%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Alta",
+			"Na Lealdade Normal:",
 			"^0000FFConjuração variável -4%.^000000",
 			"^0000FFDano mágico de propriedade Sagrado +3%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima",
+			"Na Lealdade Alta:",
 			"^0000FFConjuração variável -5%.^000000",
 			"^0000FFDano mágico de propriedade Sagrado +5%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Ração para Bichinho^000000"
 		},
 		identifiedDisplayName = "Ovo de Angelgolt",
 		identifiedResourceName = "성속성알",
 		identifiedDescriptionName = {
-			"Ovo que contém um Angelgolt de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Angelgolt de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Baixíssima ou Baixa",
+			"Na Lealdade Baixa ou Baixíssima:",
 			"^0000FFConjuração variável -2%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Normal",
+			"Na Lealdade Nenhuma:",
 			"^0000FFConjuração variável -3%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Alta",
+			"Na Lealdade Normal:",
 			"^0000FFConjuração variável -4%.^000000",
 			"^0000FFDano mágico de propriedade Sagrado +3%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima",
+			"Na Lealdade Alta:",
 			"^0000FFConjuração variável -5%.^000000",
 			"^0000FFDano mágico de propriedade Sagrado +5%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Ração para Bichinho^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -111167,6 +111190,62 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[9178] = {
+		unidentifiedDisplayName = "Ovo de Marionete Demoníaca",
+		unidentifiedResourceName = "염속성알",
+		unidentifiedDescriptionName = {
+			"Um ovo que contém uma Marionete Demoníaca de estimação. Pode ser chocado usando uma [Incubadora].",
+			"",
+			"Quando a intimidade é Estranha ou Tímida: Conjuração variável -1%.",
+			"Quando a intimidade é Neutra: Conjuração variável -2%.",
+			"Quando a intimidade é Cordial: Conjuração variável -3%, resistência a ataques de propriedade Neutro +1%.",
+			"Quando a intimidade é Leal: Conjuração variável -3%, resistência a ataques de propriedade Neutro +2%.",
+			"",
+			"Tipo: ^777777Ovo de Monstro^000000"
+		},
+		identifiedDisplayName = "Ovo de Marionete Demoníaca",
+		identifiedResourceName = "염속성알",
+		identifiedDescriptionName = {
+			"Um ovo que contém uma Marionete Demoníaca de estimação. Pode ser chocado usando uma [Incubadora].",
+			"",
+			"Quando a intimidade é Estranha ou Tímida: Conjuração variável -1%.",
+			"Quando a intimidade é Neutra: Conjuração variável -2%.",
+			"Quando a intimidade é Cordial: Conjuração variável -3%, resistência a ataques de propriedade Neutro +1%.",
+			"Quando a intimidade é Leal: Conjuração variável -3%, resistência a ataques de propriedade Neutro +2%.",
+			"",
+			"Tipo: ^777777Ovo de Monstro^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[9180] = {
+		unidentifiedDisplayName = "Ovo de Poltergeist Sangrento",
+		unidentifiedResourceName = "염속성알",
+		unidentifiedDescriptionName = {
+			"Um ovo que contém um Poltergeist Sangrento de estimação. Pode ser chocado usando uma [Incubadora].",
+			"Quando a intimidade é Estranha ou Tímida: CRI +3.",
+			"Quando a intimidade é Neutra: CRI +5, dano físico corpo a corpo +1%.",
+			"Quando a intimidade é Cordial: CRI +7, dano físico corpo a corpo +2%.",
+			"Quando a intimidade é Leal: CRI +9, dano físico corpo a corpo +3%.",
+			"",
+			"Tipo: ^777777Ovo de Monstro^000000"
+		},
+		identifiedDisplayName = "Ovo de Poltergeist Sangrento",
+		identifiedResourceName = "염속성알",
+		identifiedDescriptionName = {
+			"Um ovo que contém um Poltergeist Sangrento de estimação. Pode ser chocado usando uma [Incubadora].",
+			"Quando a intimidade é Estranha ou Tímida: CRI +3.",
+			"Quando a intimidade é Neutra: CRI +5, dano físico corpo a corpo +1%.",
+			"Quando a intimidade é Cordial: CRI +7, dano físico corpo a corpo +2%.",
+			"Quando a intimidade é Leal: CRI +9, dano físico corpo a corpo +3%.",
+			"",
+			"Tipo: ^777777Ovo de Monstro^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[9187] = {
 		unidentifiedDisplayName = "Ovo de Skeggiold",
 		unidentifiedResourceName = "성속성알",
@@ -111208,30 +111287,32 @@ tbl = {
 		unidentifiedDisplayName = "Ovo de Relógio",
 		unidentifiedResourceName = "지속성알",
 		unidentifiedDescriptionName = {
-			"Ovo que contém um Relógio de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Relógio de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Alta:",
+			"Na Lealdade Normal:",
 			"^0000FFVelocidade de ataque +1%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima:",
-			"^0000FFVelocidade de ataque +1%.^000000",
+			"Na Lealdade Alta:",
 			"^0000FFEsquiva +3.^000000",
+			"^0000FFVelocidade de ataque +1%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Pedra Mística^000000"
 		},
 		identifiedDisplayName = "Ovo de Relógio",
 		identifiedResourceName = "지속성알",
 		identifiedDescriptionName = {
-			"Ovo que contém um Relógio de estimação. Deve ser chocado em uma Incubadora.",
+			"Ovo contendo um Relógio de estimação. Deve ser chocado por uma Incubadora.",
 			"--------------------------",
-			"Quando a lealdade for Alta:",
+			"Na Lealdade Normal:",
 			"^0000FFVelocidade de ataque +1%.^000000",
 			"--------------------------",
-			"Quando a lealdade for Altíssima:",
-			"^0000FFVelocidade de ataque +1%.^000000",
+			"Na Lealdade Alta:",
 			"^0000FFEsquiva +3.^000000",
+			"^0000FFVelocidade de ataque +1%.^000000",
 			"--------------------------",
-			"Tipo: ^777777Ovo de Monstro^000000"
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Pedra Mística^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -111325,6 +111406,41 @@ tbl = {
 			"Na Lealdade Alta:",
 			"^0000ffAnula a penalidade de tamanho da arma.^000000",
 			"^0000ffDano físico contra monstros Normais +7%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Ovo de Mascote^000000",
+			"Comida: ^777777Ração Luxuosa^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[9195] = {
+		unidentifiedDisplayName = "Ovo de Celine Kimi",
+		unidentifiedResourceName = "Xm_Celine_Kimi_Egg",
+		unidentifiedDescriptionName = {
+			"Ovo contendo uma Celine Kimi de estimação. Deve ser chocado por uma Incubadora."
+		},
+		identifiedDisplayName = "Ovo de Celine Kimi",
+		identifiedResourceName = "Xm_Celine_Kimi_Egg",
+		identifiedDescriptionName = {
+			"Ovo contendo uma Celine Kimi de estimação. Deve ser chocado por uma Incubadora.",
+			"--------------------------",
+			"Na Lealdade Baixa ou Baixíssima:",
+			"^0000ffDano físico e mágico contra oponentes de todas as propriedades +2%.^000000",
+			"--------------------------",
+			"Na Lealdade Nenhuma:",
+			"^0000ffConjuração variável -1%.^000000",
+			"^0000ffDano físico e mágico contra oponentes de todas as propriedades +3%.^000000",
+			"--------------------------",
+			"Na Lealdade Normal:",
+			"^0000ffPós-conjuração -1%.^000000",
+			"^0000ffConjuração variável -2%.^000000",
+			"^0000ffDano físico e mágico contra oponentes de todas as propriedades +4%.^000000",
+			"--------------------------",
+			"Na Lealdade Alta:",
+			"^0000ffPós-conjuração -2%.^000000",
+			"^0000ffConjuração variável -3%.^000000",
+			"^0000ffDano físico e mágico contra oponentes de todas as propriedades +5%.^000000",
 			"--------------------------",
 			"Tipo: ^777777Ovo de Mascote^000000",
 			"Comida: ^777777Ração Luxuosa^000000"
@@ -115383,22 +115499,46 @@ tbl = {
 		ClassNum = 0
 	},
 	[11706] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Bife",
 		unidentifiedResourceName = "힘요리03",
-		unidentifiedDescriptionName = {},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"Um bife suculento e tenro.",
+			"-------------------------",
+			"^0000FFRestaura 700 a 1000 HP.^000000",
+			"-------------------------",
+			"Peso: ^77777720^000000"
+		},
+		identifiedDisplayName = "Bife",
 		identifiedResourceName = "힘요리03",
-		identifiedDescriptionName = {},
+		identifiedDescriptionName = {
+			"Um bife suculento e tenro.",
+			"-------------------------",
+			"^0000FFRestaura 700 a 1000 HP.^000000",
+			"-------------------------",
+			"Peso: ^77777720^000000"
+		},
 		slotCount = 0,
 		ClassNum = 0
 	},
 	[11707] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Carne Assada",
 		unidentifiedResourceName = "럭요리05",
-		unidentifiedDescriptionName = {},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"Um prato saboroso de carne de vaca assada.",
+			"-------------------------",
+			"^0000FFRecarrega 100 a 200 SP.^000000",
+			"-------------------------",
+			"Peso: ^77777720^000000"
+		},
+		identifiedDisplayName = "Carne Assada",
 		identifiedResourceName = "럭요리05",
-		identifiedDescriptionName = {},
+		identifiedDescriptionName = {
+			"Um prato saboroso de carne de vaca assada.",
+			"-------------------------",
+			"^0000FFRecarrega 100 a 200 SP.^000000",
+			"-------------------------",
+			"Peso: ^77777720^000000"
+		},
 		slotCount = 0,
 		ClassNum = 0
 	},
@@ -152797,6 +152937,29 @@ tbl = {
 		ClassNum = 2099,
 		costume = true
 	},
+	[15904] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "햇",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Mitra da Guardiã",
+		identifiedResourceName = "박애의수호",
+		identifiedDescriptionName = {
+			"Uma mitra mais comum é dada às guardiãs que se aventuram pela vida sagrada. Apesar de ser um símbolo de aprendizado, é muito valiosa para quem a possui, pois representa o início de uma poderosa jornada.",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Topo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 716,
+		costume = true
+	},
 	[15905] = {
 		unidentifiedDisplayName = "Equipamento Visual",
 		unidentifiedResourceName = "헬름",
@@ -175384,7 +175547,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Item desconhecido. Pode ser identificado com uma [Lupa]."
 		},
-		identifiedDisplayName = "Elmo do Rei do Norte",
+		identifiedDisplayName = "Lobo Vagante Elmo",
 		identifiedResourceName = "떠돌이늑대왕투구",
 		identifiedDescriptionName = {
 			"Um chapéu usado pelos nobres da família Tonistark, que vieram do norte pra fugir do frio, já que o inverno estava chegando.",
@@ -178800,7 +178963,7 @@ tbl = {
 		identifiedDisplayName = "Gorro de Angeling",
 		identifiedResourceName = "엔젤링모자",
 		identifiedDescriptionName = {
-			"E um chapéu feito com a aparência de um Angeling, mãe de todos os Porings, cujo objetivo era progeteger todos dos seres humanos.",
+			"E um chapéu feito com a aparência de um Angeling, mãe de todos os Porings, cujo objetivo era proteger todos dos seres humanos.",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^808080Topo^000000",
 			"Peso: ^7777770^000000",
@@ -180639,21 +180802,23 @@ tbl = {
 		costume = true
 	},
 	[19990] = {
-		unidentifiedDisplayName = "Equipamento Visual",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "햇",
 		unidentifiedDescriptionName = {
-			"Item desconhecido. Pode ser identificado com uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Gorro de Coelho de Inverno",
+		identifiedDisplayName = "[Visual] Gorro de Eclipse",
 		identifiedResourceName = "눈토끼니트모자",
 		identifiedDescriptionName = {
-			"Por que simplesmente se aquecer com um gorro de lã, quando você pode se aquecer e ficar com um visual todo kawaii usando esse gorro com orelhinhas de coelho? Perfeito para aquelas convenções de Anime em Alberta!",
-			"Tipo: ^777777Visual ^000000",
-			"DEF: ^7777770 ^000000",
-			"Equipa em: ^777777Topo ^000000",
-			"Peso: ^7777770 ^000000",
-			"Nível Necessário: ^7777771 ^000000",
-			"Classes: ^777777Todas ^000000"
+			"Gorro feito com pelos de Eclipse, a mãe dos Lunáticos. As orelhas gigantes também aquecerão suas orelhas!",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Topo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
 		ClassNum = 1157,
@@ -183802,23 +183967,25 @@ tbl = {
 		costume = true
 	},
 	[20240] = {
-		unidentifiedDisplayName = "Equipamento Visual",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Item desconhecido. Pode ser identificado com uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Flocos de Neve",
+		identifiedDisplayName = "[Visual] Flocos de Neve",
 		identifiedResourceName = "눈의선물",
 		identifiedDescriptionName = {
-			"Quando você descobriu que tinha o poder de fazer nevar ao seu redor, por algum motivo sentiu uma incontrolável vontade de sair correndo escada acima cantando “Livre estou, livre estou...”",
-			"-------------------------",
+			"Quando você descobriu que tinha o poder de fazer nevar ao seu redor, por algum motivo sentiu uma incontrolável vontade de sair correndo escada acima cantando: “Livre estou, livre estou...”.",
+			"--------------------------",
 			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
-			"-------------------------",
-			"Tipo: ^777777Visual ^000000",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Baixo^000000",
 			"Peso: ^7777770^000000",
-			"Nível Necessário: ^7777771 ^000000",
-			"Classes: ^777777Todas ^000000"
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -187037,6 +187204,31 @@ tbl = {
 		},
 		slotCount = 0,
 		ClassNum = 12,
+		costume = true
+	},
+	[20503] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Sacola Roubada do Antonio",
+		identifiedResourceName = "안토니오가방",
+		identifiedDescriptionName = {
+			"O saco roubado de Antonio, o Papai Noel Sombrio. Ele adora estragar o Natal em Lutie dando carvão para crianças malcriadas.",
+			"--------------------------",
+			"^008080Exibe o visual nas costas do personagem.^000000",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 13,
 		costume = true
 	},
 	[20504] = {
@@ -207848,7 +208040,7 @@ tbl = {
 		identifiedResourceName = "마아모울",
 		identifiedDescriptionName = {
 			"^FF0000Intransferível.^000000",
-			"Este bolinho contém tudo que qualquer pessoa necessite para se manter bem alimentado por muito tempo.",
+			"Este bolinho contém tudo que qualquer pessoa necessite para se manter bem alimentada por muito tempo.",
 			"-------------------------",
 			"^0000FFATQ e ATQM +30.^000000",
 			"^0000FFTodos os atributos +10.^000000",
@@ -231261,17 +231453,16 @@ tbl = {
 		identifiedDescriptionName = {
 			"Equipamento nascido das sombras.",
 			"-------------------------",
-			"^0000ffATQ e ATQM +1 por refino.^000000",
-			"-------------------------",
-			"Nv. base 174 ou menos:",
-			"^0000ffEXP adquirida de monstros +20%.^000000",
-			"Nv. base 175 ou mais:",
-			"^0000ffEXP adquirida de monstros +10%.^000000",
+			"^0000FFATQ e ATQM +1 por refino.^000000",
 			"-------------------------",
 			"A cada 2 refinos:",
-			"^0000ffEXP adquirida de monstros +1%.^000000",
+			"^0000FFEXP adquirida ao derrotar monstros +1%.^000000",
 			"Refino +10 ou mais:",
-			"^0000ffEXP adquirida de monstros +5% adicional.^000000",
+			"^0000FFEXP adquirida ao derrotar monstros +5%.^000000",
+			"--------------------------",
+			"^0000FFEXP adquirida ao derrotar monstros +20%.^000000",
+			"Nv. base 175 ou mais:",
+			"^0000FFEXP adquirida ao derrotar monstros^000000 ^FF0000-10%.^000000",
 			"-------------------------",
 			"Tipo: ^777777Equip. Sombrio^000000",
 			"Equipa em: ^777777Arma^000000",
@@ -231347,6 +231538,133 @@ tbl = {
 			"Equipa em: ^777777Escudo^000000",
 			"Peso: ^7777770^000000 Nível mín.: ^777777200^000000",
 			"Classes: ^777777Classes 4^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24816] = {
+		unidentifiedDisplayName = "Equip. Sombrio",
+		unidentifiedResourceName = "아머쉐도우",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Malha Magistral dos Cardeais",
+		identifiedResourceName = "BK_Armor_Shadow",
+		identifiedDescriptionName = {
+			"Equipamento mais sombrio que o comum.",
+			"--------------------------",
+			"^0000ffHP máx. +10 por refino.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Escudo Sombrio Magistral^000000",
+			"^0000ffTodos os talentos +2.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Escudo Sombrio Magistral^000000",
+			"^fa4e09Greva Magistral dos Cardeais^000000",
+			"^0000ffP.ATQ e S.ATQM +1.^000000",
+			"Soma dos refinos do conjunto 27 ou mais:",
+			"^0000ffIgnora 50% de DEF e DEFM de todas as raças de monstros.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Escudo Sombrio Magistral^000000",
+			"^fa4e09Manopla Sombria Magistral^000000",
+			"^fa4e09Greva Magistral dos Cardeais^000000",
+			"^fa4e09Brinco Magistral dos Cardeais^000000",
+			"^fa4e09Colar Magistral dos Cardeais^000000",
+			"^0000ffIgnora 20% de TEN e TENM de todas as raças de monstros.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. Sombrio^000000",
+			"Equipa em: ^777777Armadura^000000",
+			"Peso: ^7777770^000000 Nível mín.: ^777777200^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24817] = {
+		unidentifiedDisplayName = "Equip. Sombrio",
+		unidentifiedResourceName = "슈즈쉐도우",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Greva Magistral dos Cardeais",
+		identifiedResourceName = "BK_Shoes_Shadow",
+		identifiedDescriptionName = {
+			"Equipamento mais sombrio que o comum.",
+			"--------------------------",
+			"^0000ffHP máx. +10 por refino.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Escudo Sombrio Magistral^000000",
+			"^0000ffTodos os talentos +2.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. Sombrio^000000",
+			"Equipa em: ^777777Calçado^000000",
+			"Peso: ^7777770^000000 Nível mín.: ^777777200^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24818] = {
+		unidentifiedDisplayName = "Equip. Sombrio",
+		unidentifiedResourceName = "이어링쉐도우",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Brinco Magistral dos Cardeais",
+		identifiedResourceName = "BK_Earring_Shadow",
+		identifiedDescriptionName = {
+			"Equipamento mais sombrio que o comum.",
+			"--------------------------",
+			"^0000FFHP máx. +10 por refino.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Manopla Sombria Magistral^000000",
+			"^0000FFTodos os talentos +2.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Manopla Sombria Magistral^000000",
+			"^FA4E09Brinco Magistral dos Cardeais^000000",
+			"^FA4E09Colar Magistral dos Cardeais^000000",
+			"^0000FFP.ATQ e S.ATQM +1.^000000",
+			"Soma dos refinos do conjunto 27 ou mais:",
+			"^0000FFIgnora 50% de DEF e DEFM de todas as raças de monstros.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. Sombrio^000000",
+			"Equipa em: ^777777Aces. Direito^000000",
+			"Peso: ^7777770^000000 Nível mín.: ^777777200^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[24819] = {
+		unidentifiedDisplayName = "Equip. Sombrio",
+		unidentifiedResourceName = "펜던트쉐도우",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Colar Magistral dos Cardeais",
+		identifiedResourceName = "BK_Pendant_Shadow",
+		identifiedDescriptionName = {
+			"Equipamento mais sombrio que o comum.",
+			"--------------------------",
+			"^0000ffHP máx. +10 por refino.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Manopla Sombria Magistral^000000",
+			"^0000ffTodos os talentos +2.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. Sombrio^000000",
+			"Equipa em: ^777777Aces. Esquerdo^000000",
+			"Peso: ^7777770^000000 Nível mín.: ^777777200^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -234376,24 +234694,26 @@ tbl = {
 		costume = false
 	},
 	[25155] = {
-		unidentifiedDisplayName = "Marca de Honra de Schwartz",
+		unidentifiedDisplayName = "Brasão de Honra",
 		unidentifiedResourceName = "슈발츠명예의증표",
 		unidentifiedDescriptionName = {
-			"Uma insígnia especial concedida pela República de Schwartz.",
-			"Onde obter:",
+			"Brasão emitido pela República de Schwartzwald.",
+			"--------------------------",
 			"<TIPBOX>[Episódio 16.2]<INFO>8143</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Strasse]<INFO>rebel_in,74,67,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Marca de Honra de Schwartz",
+		identifiedDisplayName = "Brasão de Honra",
 		identifiedResourceName = "슈발츠명예의증표",
 		identifiedDescriptionName = {
-			"Uma insígnia especial concedida pela República de Schwartz.",
-			"Onde obter:",
+			"Brasão emitido pela República de Schwartzwald.",
+			"--------------------------",
 			"<TIPBOX>[Episódio 16.2]<INFO>8143</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Strasse]<INFO>rebel_in,74,67,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -240962,20 +241282,22 @@ tbl = {
 		unidentifiedResourceName = "Cor_Core",
 		unidentifiedDescriptionName = {
 			"Dizem que esta peça, fabricada com uma tecnologia bastante sofisticada, é utilizada como componente central em todos os dispositivos.",
-			"Onde obter:",
+			"--------------------------",
 			"<TIPBOX>[Episódio 17.1]<INFO>7055</INFO></TIPBOX>",
-			"Troca por recompensas:",
-			"<NAVI>[Rebellion]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>",
+			"--------------------------",
+			"<NAVI>[Insurgente]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Núcleo COR",
 		identifiedResourceName = "Cor_Core",
 		identifiedDescriptionName = {
 			"Dizem que esta peça, fabricada com uma tecnologia bastante sofisticada, é utilizada como componente central em todos os dispositivos.",
-			"Onde obter:",
+			"--------------------------",
 			"<TIPBOX>[Episódio 17.1]<INFO>7055</INFO></TIPBOX>",
-			"Troca por recompensas:",
-			"<NAVI>[Rebellion]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>",
+			"--------------------------",
+			"<NAVI>[Insurgente]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -265565,9 +265887,11 @@ tbl = {
 		identifiedDisplayName = "Carta Presente das Trevas",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
-			"^0000ffHP máx.^000000 ^ff0000-1.225.^000000",
+			"^0000FFHP máx.^000000 ^FF0000-1.225.^000000",
+			"--------------------------",
 			"Ao realizar ataques mágicos:",
-			"^0000ff50% de chance de infligir Maldição no oponente.^000000",
+			"^0000FF50% de chance de infligir Maldição no oponente.^000000",
+			"--------------------------",
 			"Tipo: ^777777Carta^000000",
 			"Equipa em: ^777777Arma^000000",
 			"Peso: ^7777771^000000"
@@ -265593,9 +265917,11 @@ tbl = {
 		identifiedDisplayName = "Carta Lude Grotesco",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
-			"^0000ffHP máx.^000000 ^ff0000-13%.^000000",
+			"^0000FFHP máx.^000000 ^FF0000-13%.^000000",
+			"--------------------------",
 			"Ao receber danos mágicos:",
-			"^0000ff40% de chance de infligir Maldição no oponente.^000000",
+			"^0000FF40% de chance de infligir Maldição no oponente.^000000",
+			"--------------------------",
 			"Tipo: ^777777Carta^000000",
 			"Equipa em: ^777777Acessório^000000",
 			"Peso: ^7777771^000000"
@@ -265621,9 +265947,11 @@ tbl = {
 		identifiedDisplayName = "Carta Poltergeist Sangrento",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
-			"^0000ffHP máx.^000000 ^ff0000-13%.^000000",
+			"^0000FFHP máx.^000000 ^FF0000-13%.^000000",
+			"--------------------------",
 			"Ao receber danos físicos:",
-			"^0000ff40% de chance de infligir Maldição no oponente.^000000",
+			"^0000FF40% de chance de infligir Maldição no oponente.^000000",
+			"--------------------------",
 			"Tipo: ^777777Carta^000000",
 			"Equipa em: ^777777Acessório^000000",
 			"Peso: ^7777771^000000"
@@ -265675,9 +266003,11 @@ tbl = {
 		identifiedDisplayName = "Carta Ursinho Abominável",
 		identifiedResourceName = "이름없는카드",
 		identifiedDescriptionName = {
-			"^0000ffSP máx. +20%^000000",
+			"^0000FFSP máx. +20%^000000",
+			"--------------------------",
 			"Ao realizar ataques físicos ou mágicos:",
-			"^0000ff0,2% de chance de infligir Maldição no usuário.^000000",
+			"^0000FF0,2% de chance de infligir Maldição no usuário.^000000",
+			"--------------------------",
 			"Tipo: ^777777Carta^000000",
 			"Equipa em: ^777777Calçado^000000",
 			"Peso: ^7777771^000000"
@@ -267553,19 +267883,22 @@ tbl = {
 		costume = true
 	},
 	[31189] = {
-		unidentifiedDisplayName = "Equipamento Visual",
-		unidentifiedResourceName = "캡",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "마스크",
 		unidentifiedDescriptionName = {
-			"Item desconhecido. Pode ser identificado com uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Capa Vermelha de Gatinho",
+		identifiedDisplayName = "[Visual] Sobrepeliz Felina Vermelha",
 		identifiedResourceName = "Cat_Ears_Cape_Red",
 		identifiedDescriptionName = {
-			"Uma sobrepeliz com um capuz com orelhas de gatinho, feito pela lutadora e estilista Taocacá, que participa do torneio de lutas Azulblaz. Essa versão é inspirada na moda de Lutie e, como de costume nas peças da estilista, o capuz possui orelhas de gatinho.",
+			"Um capuz com orelhas de gatinho feito pela lutadora e estilista Taocacá, que participa do torneio de lutas Azulblaz. Essa versão é inspirada na moda de Issgard e, como de costume nas peças da estilista, o capuz possui orelhas de gatinho.",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Baixo^000000",
 			"Peso: ^7777770^000000",
-			"Nível Necessário: ^7777771^000000",
+			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
@@ -268472,6 +268805,29 @@ tbl = {
 		ClassNum = 1232,
 		costume = true
 	},
+	[31309] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "햇",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Chapéu da Banda Fantasma",
+		identifiedResourceName = "순백의마칭햇",
+		identifiedDescriptionName = {
+			"Parte do uniforme da Banda Fantasma, concorrente direta da Banda Sagrada, Banda Celestial e Banda Infernal.",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Topo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 1470,
+		costume = true
+	},
 	[31312] = {
 		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "헬름",
@@ -269056,8 +269412,8 @@ tbl = {
 		identifiedDisplayName = "[Visual] Chapéu da Nevasca",
 		identifiedResourceName = "Let_It_Snow",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Um chapéu feito das esperanças das pessoas de lugares onde não neva durante o inverno. A neve cai como uma Nevasca.",
+			"^FF0000Intransferível.^000000",
+			"Um chapéu feito da esperança das pessoas de lugares onde não neva durante o inverno. A neve cai como uma Nevasca.",
 			"-------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Topo^000000",
@@ -269450,12 +269806,24 @@ tbl = {
 		costume = true
 	},
 	[31433] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Auréola Benevolente",
 		identifiedResourceName = "천체서클",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"Inspirada no amor ágape de uma mãe por seus filhos, a Auréola Benevolente é símbolo de compreensão, carinho e afeto maternos. Delicado e brilhante, esse item carrega a imagem do amor puro e zeloso, deixando você cercado de uma aura protetora.",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Topo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1073,
 		costume = true
@@ -270731,12 +271099,24 @@ tbl = {
 		costume = true
 	},
 	[31566] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Estola das Divindades",
 		identifiedResourceName = "C_Stall_Of_Dominions",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"Sedosa e confortável, essa estola é parecida com a usada por emissários divinos. O enfeite de Poporing está ali só pra não te confundirem com um enviado celestial de verdade, afinal, eles jamais perderiam seu tempo com bonecagens (mas se está lendo isso, você provavelmente perderia).",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Baixo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1784,
 		costume = true
@@ -271038,7 +271418,7 @@ tbl = {
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Topo^000000",
 			"Peso: ^7777770^000000",
-			"Nível Necessário: ^7777771^000000",
+			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
@@ -271355,12 +271735,24 @@ tbl = {
 		costume = true
 	},
 	[31625] = {
-		unidentifiedDisplayName = "",
-		unidentifiedResourceName = "캡",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Patrono Celeste",
 		identifiedResourceName = "Protect_cloth",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"Ombreira azul intenso com cachecol, também conhecida entre os guardiões reais como 'Patrono' dos protetores.",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Baixo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
 		slotCount = 0,
 		ClassNum = 1761,
 		costume = true
@@ -273246,9 +273638,10 @@ tbl = {
 		identifiedDescriptionName = {
 			"Confortável e quentinho, esse Cachecol é o companheiro favorito de quem chega de grandes viagens. Uma sopinha, uma lareira e esse cachecol... Nem tem como pedir mais.",
 			"--------------------------",
+			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Baixo^000000",
 			"Peso: ^7777770^000000",
-			"Nível Necessário: ^7777771^000000",
+			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
@@ -274824,6 +275217,62 @@ tbl = {
 			"Peso: ^77777710^000000",
 			"Nível necessário: ^777777130^000000",
 			"Classes: ^777777Todas ^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[32245] = {
+		unidentifiedDisplayName = "Acessório",
+		unidentifiedResourceName = "링",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Anel dos Esquecidos",
+		identifiedResourceName = "RingOfThought_TW",
+		identifiedDescriptionName = {
+			"Um anel formado a partir das memórias dos Esquecidos. Parece ressoar, de alguma forma, com uma entidade pensante.",
+			"--------------------------",
+			"^0000ffHabilita [Teleporte] nv.1.^000000",
+			"^0000ffVelocidade de ataque +5%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Lorde Seyren]^000000",
+			"^0000ffCRÍT +15.^000000",
+			"^0000ffDano físico contra todos os tamanhos +6%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Arquimaga Kathryne]^000000",
+			"^0000ffDEFM +20.^000000",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +6%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Sumo Margaretha]^000000",
+			"^0000ffDEF +20.^000000",
+			"^0000ffResistência à todas as propriedades +6%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Algoz Eremes]^000000",
+			"^0000ffEsquiva +20.^000000",
+			"^0000ffHabilita [Esconderijo] nv.1.^000000",
+			"^0000ffCusto de SP de [Esconderijo] ^ff0000+250.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Atiradora Cecil]^000000",
+			"^0000ffPrecisão +20.^000000",
+			"^0000ffRegenera 1 de SP por ataque.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Mestre Ferreiro Howard]^000000",
+			"^0000ffVelocidade de ataque +2.^000000",
+			"Ao realizar ataques físicos à distância ou corpo a corpo:",
+			"^0000ff1% de chance de autoconjurar [Remover Capacete] nv.3.^000000",
+			"--------------------------",
+			"Tipo: ^777777Aces. Esquerdo^000000",
+			"DEF: ^7777770^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777710^000000",
+			"Nível necessário: ^777777100^000000",
+			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 1,
 		ClassNum = 0,
@@ -278005,23 +278454,31 @@ tbl = {
 		costume = false
 	},
 	[100158] = {
-		unidentifiedDisplayName = "Mado Gear de Emergência (Terno Reforçado)",
+		unidentifiedDisplayName = "Robô de Emergência 2.0",
 		unidentifiedResourceName = "Mado_Box02",
 		unidentifiedDescriptionName = {
-			"Mado Gear de emergência fabricada para ser usada quando o Mado Gear estiver danificado, versão do terno reforçado.",
-			"[Licença do Mado Gear] habilidade: quando você a aprende, o efeito é ativado,",
-			"Ao usar, existe um tempo de reutilização de 3 minutos.",
-			"Nível necessário : ^777777100^000000",
-			"Peso : ^77777730^000000"
+			"Caixa contendo um M.E.C.H.A. reforçado desmontado que surge totalmente reconstruído.",
+			"-------------------------",
+			"^0000FFAo aprender [Licença de Pilotagem] nv. 1, invoca o M.E.C.H.A. como montaria.^000000",
+			"-------------------------",
+			"^FF0000Será consumido mesmo se o usuário já estiver montado em um M.E.C.H.A. e se não for da classe Mecânico.^000000",
+			"-------------------------",
+			"Recarga: ^7777773 minutos^000000",
+			"Nível necessário: ^777777100^000000",
+			"Peso: ^77777730^000000"
 		},
-		identifiedDisplayName = "Mado Gear de Emergência (Terno Reforçado)",
+		identifiedDisplayName = "Robô de Emergência 2.0",
 		identifiedResourceName = "Mado_Box02",
 		identifiedDescriptionName = {
-			"Mado Gear de emergência fabricada para ser usada quando o Mado Gear estiver danificado, versão do terno reforçado.",
-			"[Licença do Mado Gear] habilidade: quando você a aprende, o efeito é ativado,",
-			"Ao usar, existe um tempo de reutilização de 3 minutos.",
-			"Nível necessário : ^777777100^000000",
-			"Peso : ^77777730^000000"
+			"Caixa contendo um M.E.C.H.A. reforçado desmontado que surge totalmente reconstruído.",
+			"-------------------------",
+			"^0000FFAo aprender [Licença de Pilotagem] nv. 1, invoca o M.E.C.H.A. como montaria.^000000",
+			"-------------------------",
+			"^FF0000Será consumido mesmo se o usuário já estiver montado em um M.E.C.H.A. e se não for da classe Mecânico.^000000",
+			"-------------------------",
+			"Recarga: ^7777773 minutos^000000",
+			"Nível necessário: ^777777100^000000",
+			"Peso: ^77777730^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -286439,80 +286896,115 @@ tbl = {
 		costume = false
 	},
 	[100900] = {
-		unidentifiedDisplayName = "Asas de Teleporte do Castelo de Gelo",
+		unidentifiedDisplayName = "Asa de Borboleta Branca",
 		unidentifiedResourceName = "하얀색나비날개",
 		unidentifiedDescriptionName = {
-			"Um pergaminho com registros do Castelo de Gelo de Issgard. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região."
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas geladas.",
+			"--------------------------",
+			"^0000FFTeleporta para o Castelo de Gelo, em Issgard.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Asas de Teleporte do Castelo de Gelo",
+		identifiedDisplayName = "Asa de Borboleta Branca",
 		identifiedResourceName = "하얀색나비날개",
 		identifiedDescriptionName = {
-			"Um pergaminho com registros do Castelo de Gelo de Issgard. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região.",
-			"Peso : ^7777770^000000"
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas geladas.",
+			"--------------------------",
+			"^0000FFTeleporta para o Castelo de Gelo, em Issgard.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[100901] = {
-		unidentifiedDisplayName = "Asas de Teleporte da Vila do Lobo Cinzento",
+		unidentifiedDisplayName = "Asa de Borboleta Cinzenta",
 		unidentifiedResourceName = "보라색나비날개",
 		unidentifiedDescriptionName = {
-			"Um pergaminho com registros da Vila do Lobo Cinzento. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região."
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas cinzentas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Aldeia do Lobo Cinzento.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Asas de Teleporte da Vila do Lobo Cinzento",
+		identifiedDisplayName = "Asa de Borboleta Cinzenta",
 		identifiedResourceName = "보라색나비날개",
 		identifiedDescriptionName = {
-			"Um pergaminho com registros da Vila do Lobo Cinzento. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região.",
-			"Peso : ^7777770^000000"
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas cinzentas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Aldeia do Lobo Cinzento.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[100902] = {
-		unidentifiedDisplayName = "Asas de Teleporte da Mansão de Varmundt",
+		unidentifiedDisplayName = "Asa de Borboleta Rosa",
 		unidentifiedResourceName = "분홍색나비날개",
 		unidentifiedDescriptionName = {
-			"Um pergaminho com registros da Mansão de Varmundt. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região."
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas mágicas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Mansão de Varmunt.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Asas de Teleporte da Mansão de Varmundt",
+		identifiedDisplayName = "Asa de Borboleta Rosa",
 		identifiedResourceName = "분홍색나비날개",
 		identifiedDescriptionName = {
-			"Um pergaminho com registros da Mansão de Varmundt. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região.",
-			"Peso : ^7777770^000000"
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas mágicas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Mansão de Varmunt.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[100903] = {
-		unidentifiedDisplayName = "Asas de Teleporte da Área Fronteiriça de Cor",
+		unidentifiedDisplayName = "Asa de Borboleta Marrom",
 		unidentifiedResourceName = "갈색나비날개",
 		unidentifiedDescriptionName = {
-			"Um pergaminho com registros da Área Fronteiriça Especial de Cor. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região."
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas fronteiriças.",
+			"--------------------------",
+			"^0000FFTeleporta para o Distrito COR.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Asas de Teleporte da Área Fronteiriça de Cor",
+		identifiedDisplayName = "Asa de Borboleta Marrom",
 		identifiedResourceName = "갈색나비날개",
 		identifiedDescriptionName = {
-			"Um pergaminho com registros da Área Fronteiriça Especial de Cor. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região.",
-			"Peso : ^7777770^000000"
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas fronteiriças.",
+			"--------------------------",
+			"^0000FFTeleporta para o Distrito COR.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
 		costume = false
 	},
 	[100904] = {
-		unidentifiedDisplayName = "Asas de Teleporte da Base Militar",
+		unidentifiedDisplayName = "Asa de Borboleta Militar",
 		unidentifiedResourceName = "연두색나비날개",
 		unidentifiedDescriptionName = {
-			"Um pergaminho com registros da Base Militar dos Heart Hunters. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região."
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas secretas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Base Militar desativada dos Caça-Coração.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
-		identifiedDisplayName = "Asas de Teleporte da Base Militar",
+		identifiedDisplayName = "Asa de Borboleta Militar",
 		identifiedResourceName = "연두색나비날개",
 		identifiedDescriptionName = {
-			"Um pergaminho com registros da Base Militar dos Heart Hunters. Ao usá-lo, parece ser possível se teletransportar diretamente para aquela região.",
-			"Peso : ^7777770^000000"
+			"Asas gigantes de uma borboleta que gostava de viajar por áreas secretas.",
+			"--------------------------",
+			"^0000FFTeleporta para a Base Militar desativada dos Caça-Coração.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -290249,6 +290741,22 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101161] = {
+		unidentifiedDisplayName = "Prêmio de Dezembro",
+		unidentifiedResourceName = "냉기입김",
+		unidentifiedDescriptionName = {
+			"Caixa de Recompensa de Neve"
+		},
+		identifiedDisplayName = "Prêmio de Dezembro",
+		identifiedResourceName = "냉기입김",
+		identifiedDescriptionName = {
+			"Caixa de Recompensa de Neve",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101162] = {
 		unidentifiedDisplayName = "Disfarce de Rgan",
 		unidentifiedResourceName = "낡은마법진",
@@ -291276,6 +291784,29 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101271] = {
+		unidentifiedDisplayName = "Baú de Pedras Visuais 26",
+		unidentifiedResourceName = "초록상자",
+		unidentifiedDescriptionName = {
+			"Estimado baú da famosíssima Loja Fashion.",
+			"-------------------------",
+			"^0000ffGarante 1x Pedra Visual aleatória.^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Baú de Pedras Visuais 26",
+		identifiedResourceName = "초록상자",
+		identifiedDescriptionName = {
+			"Estimado baú da famosíssima Loja Fashion.",
+			"-------------------------",
+			"^0000ffGarante 1x Pedra Visual aleatória.^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101304] = {
 		unidentifiedDisplayName = "Registro dos Esquecidos",
 		unidentifiedResourceName = "Dead_Soul_Record_TW",
@@ -291916,6 +292447,26 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[101391] = {
+		unidentifiedDisplayName = "Registro de Fuga de um Cientista",
+		unidentifiedResourceName = "VR_Books001",
+		unidentifiedDescriptionName = {
+			"Livro de Ilusões: Registro de Fuga de um Cientista.",
+			"Um exemplar emprestado do Livro de Ilusões que permite vivenciar o conteúdo do livro nos locais onde os acontecimentos realmente ocorreram. Ao abrir o livro, a Fada do Índice orienta o leitor durante a experiência. Deve ser devolvido à biblioteca no leste de Prontera.",
+			"^ffffff<NAVI>^4D4DFF[Livro de Ilusões-002]^000000<INFO>prt_elib,59,61,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Registro de Fuga de um Cientista",
+		identifiedResourceName = "VR_Books001",
+		identifiedDescriptionName = {
+			"Livro de Ilusões: Registro de Fuga de um Cientista.",
+			"Um exemplar emprestado do Livro de Ilusões que permite vivenciar o conteúdo do livro nos locais onde os acontecimentos realmente ocorreram. Ao abrir o livro, a Fada do Índice orienta o leitor durante a experiência. Deve ser devolvido à biblioteca no leste de Prontera.",
+			"^ffffff<NAVI>^4D4DFF[Livro de Ilusões-002]^000000<INFO>prt_elib,59,61,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[101399] = {
 		unidentifiedDisplayName = "Envelope de Encantos",
 		unidentifiedResourceName = "안부편지",
@@ -291934,6 +292485,79 @@ tbl = {
 			"<NAVI>[Ziki]<INFO>itemmall,31,70,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101404] = {
+		unidentifiedDisplayName = "Poção Fantástica de Crescimento",
+		unidentifiedResourceName = "최하급성장비약",
+		unidentifiedDescriptionName = {
+			"Um suplemento de crescimento fornecido pela equipe editorial da Coleção Fantástica.",
+			"A experiência obtida permite subir apenas um nível.",
+			"Sua eficácia diminui muito a partir do nível 200."
+		},
+		identifiedDisplayName = "Poção Fantástica de Crescimento",
+		identifiedResourceName = "최하급성장비약",
+		identifiedDescriptionName = {
+			"Um suplemento de crescimento fornecido pela equipe editorial da Coleção Fantástica.",
+			"A experiência obtida permite subir apenas um nível.",
+			"Sua eficácia diminui muito a partir do nível 200.",
+			"",
+			"Peso : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101406] = {
+		unidentifiedDisplayName = "Poção Fantástica de Crescimento de Classe",
+		unidentifiedResourceName = "최하급직업비약",
+		unidentifiedDescriptionName = {
+			"Um suplemento de crescimento de classe fornecido pela equipe editorial da Coleção Fantástica.",
+			"A experiência obtida permite subir apenas um nível.",
+			"Sua eficácia diminui muito a partir do nível 200."
+		},
+		identifiedDisplayName = "Poção Fantástica de Crescimento de Classe",
+		identifiedResourceName = "최하급직업비약",
+		identifiedDescriptionName = {
+			"Um suplemento de crescimento de classe fornecido pela equipe editorial da Coleção Fantástica.",
+			"A experiência obtida permite subir apenas um nível.",
+			"Sua eficácia diminui muito a partir do nível 200.",
+			"Peso : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101407] = {
+		unidentifiedDisplayName = "Pergaminho de Teleporte (Serviços)",
+		unidentifiedResourceName = "주문서다발",
+		unidentifiedDescriptionName = {
+			"Uma coleção de destinos úteis e frequentes, selecionados com cuidado pela equipe editorial da Coleção Fantástica com base nas necessidades dos aventureiros."
+		},
+		identifiedDisplayName = "Pergaminho de Teleporte (Serviços)",
+		identifiedResourceName = "주문서다발",
+		identifiedDescriptionName = {
+			"Uma coleção de destinos úteis e frequentes, selecionados com cuidado pela equipe editorial da Coleção Fantástica com base nas necessidades dos aventureiros.",
+			"Peso : ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101408] = {
+		unidentifiedDisplayName = "Pergaminho de Teleporte (Áreas perigosas)",
+		unidentifiedResourceName = "주문서다발",
+		unidentifiedDescriptionName = {
+			"Uma coleção de destinos perigosos, selecionados com cuidado pela equipe editorial da Coleção Fantástica com base nos alertas dos aventureiros."
+		},
+		identifiedDisplayName = "Pergaminho de Teleporte (Áreas perigosas)",
+		identifiedResourceName = "주문서다발",
+		identifiedDescriptionName = {
+			"Uma coleção de destinos perigosos, selecionados com cuidado pela equipe editorial da Coleção Fantástica com base nos alertas dos aventureiros.",
+			"Peso : ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -291992,6 +292616,32 @@ tbl = {
 			"Cachecol Dínamo C",
 			"--------------------------",
 			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101461] = {
+		unidentifiedDisplayName = "Caixa de Pergaminho de Ganância da Coleção Fantástica",
+		unidentifiedResourceName = "빨간상자",
+		unidentifiedDescriptionName = {
+			"Uma caixa da equipe editorial da Coleção Fantástica que contém 1 Pergaminho de Ganância Ilimitada, utilizável por 1 hora.",
+			"",
+			"Item de aluguel",
+			"",
+			"Um pergaminho que permite usar a habilidade Ganância. Por que só de carregá-lo você já se sente mais ganancioso?",
+			"Atenção! - Não pode ser usado em cidades."
+		},
+		identifiedDisplayName = "Caixa de Pergaminho de Ganância da Coleção Fantástica",
+		identifiedResourceName = "빨간상자",
+		identifiedDescriptionName = {
+			"Uma caixa da equipe editorial da Coleção Fantástica que contém 1 Pergaminho de Ganância Ilimitada, utilizável por 1 hora.",
+			"",
+			"Item de aluguel",
+			"",
+			"Um pergaminho que permite usar a habilidade Ganância. Por que só de carregá-lo você já se sente mais ganancioso?",
+			"Atenção! - Não pode ser usado em cidades.",
+			"Peso : ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -292170,6 +292820,94 @@ tbl = {
 			"^0000ffAdiciona até 2 bônus aleatórios no Manto Ultio-OS.^000000",
 			"--------------------------",
 			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101522] = {
+		unidentifiedDisplayName = "Livro de Ilusões 001",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 001, \"A rica herdeira quer uma vida tranquila\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 001]^000000",
+			"INT +5, FLEE +30. Aumenta a velocidade de movimento."
+		},
+		identifiedDisplayName = "Livro de Ilusões 001",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 001, \"A rica herdeira quer uma vida tranquila\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 001]^000000",
+			"INT +5, FLEE +30. Aumenta a velocidade de movimento.",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101523] = {
+		unidentifiedDisplayName = "Livro de Ilusões 002",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 002, \"Registro de Fuga de um Cientista\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 002]^000000",
+			"HP máx. +10%, SP máx. +5%. Aumenta em 500% a recuperação da Erva Amarela."
+		},
+		identifiedDisplayName = "Livro de Ilusões 002",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 002, \"Registro de Fuga de um Cientista\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 002]^000000",
+			"HP máx. +10%, SP máx. +5%. Aumenta em 500% a recuperação da Erva Amarela.",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101524] = {
+		unidentifiedDisplayName = "Livro de Ilusões 003",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 003, \"Elena Volkova, a grande chama\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 003]^000000",
+			"Aumenta o dano físico a distância em 5%."
+		},
+		identifiedDisplayName = "Livro de Ilusões 003",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 003, \"Elena Volkova, a grande chama\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 003]^000000",
+			"Aumenta o dano físico a distância em 5%.",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101525] = {
+		unidentifiedDisplayName = "Livro de Ilusões 004",
+		unidentifiedResourceName = "VRBOOKCARD",
+		unidentifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 004, \"Plantas ornamentais fáceis de cultivar (Guia prático)\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 004]^000000",
+			"Impede que a conjuração seja interrompida."
+		},
+		identifiedDisplayName = "Livro de Ilusões 004",
+		identifiedResourceName = "VRBOOKCARD",
+		identifiedDescriptionName = {
+			"Concede por 30 minutos o efeito do protagonista do Livro de Ilusões 004, \"Plantas ornamentais fáceis de cultivar (Guia prático)\".",
+			"Tempo de recarga: 30 minutos. Todos os efeitos do Livro de Ilusões compartilham o mesmo tempo de recarga.",
+			"^32CD32[Efeito do protagonista do Livro de Ilusões 004]^000000",
+			"Impede que a conjuração seja interrompida.",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -292900,6 +293638,79 @@ tbl = {
 			"--------------------------",
 			"^0000ffFornece 1x Malha Sombria de Pedras Preciosas com refino aleatório (entre +7 e +10).^000000",
 			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101662] = {
+		unidentifiedDisplayName = "Sombrio Perfeito Selecionável",
+		unidentifiedResourceName = "잠긴실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Este item fornece uma caixa de Equipamento Sombrio com refino aleatório entre +7 ~ +10.",
+			"-------------------------",
+			"[^CD3278scolha Um^000000]",
+			"^0000FFCaixa de Malha Perfeita^000000",
+			"^0000FFCaixa de Manopla Perfeita^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Sombrio Perfeito Selecionável",
+		identifiedResourceName = "잠긴실버갑옷상자",
+		identifiedDescriptionName = {
+			"Este item fornece uma caixa de Equipamento Sombrio com refino aleatório entre +7 ~ +10.",
+			"-------------------------",
+			"[^CD3278scolha Um^000000]",
+			"^0000FFCaixa de Malha Perfeita^000000",
+			"^0000FFCaixa de Manopla Perfeita^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101663] = {
+		unidentifiedDisplayName = "Caixa de Manopla Perfeita",
+		unidentifiedResourceName = "열린실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Caixa com inscrições sombrias.",
+			"-------------------------",
+			"^0000ffFornece 1x Manopla Sombria Perfeita com refino aleatório (entre +7 e +10).^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Caixa de Manopla Perfeita",
+		identifiedResourceName = "열린실버갑옷상자",
+		identifiedDescriptionName = {
+			"Caixa com inscrições sombrias.",
+			"-------------------------",
+			"^0000ffFornece 1x Manopla Sombria Perfeita com refino aleatório (entre +7 e +10).^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[101664] = {
+		unidentifiedDisplayName = "Caixa de Malha Perfeita",
+		unidentifiedResourceName = "열린실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Caixa com inscrições sombrias.",
+			"-------------------------",
+			"^0000FFFornece 1x Malha Sombria Perfeita com refino aleatório (entre +7 e +10).^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Caixa de Malha Perfeita",
+		identifiedResourceName = "열린실버갑옷상자",
+		identifiedDescriptionName = {
+			"Caixa com inscrições sombrias.",
+			"-------------------------",
+			"^0000FFFornece 1x Malha Sombria Perfeita com refino aleatório (entre +7 e +10).^000000",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -294274,6 +295085,92 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[102075] = {
+		unidentifiedDisplayName = "Martelo de Refino Ambivalente (Coroa)",
+		unidentifiedResourceName = "Barmund_Hammer",
+		unidentifiedDescriptionName = {
+			"Martelo criado na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"^0000FFPermite adicionar +1 de refino em uma Coroa entre +9 e +11.^000000",
+			"^0000FFCada adição custa 14x Bênção do Ferreiro.^000000",
+			"-------------------------",
+			"[^CD3278Itens afetados^000000]",
+			"Coroas Ambivalentes de Classe",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Martelo de Refino Ambivalente (Coroa)",
+		identifiedResourceName = "Barmund_Hammer",
+		identifiedDescriptionName = {
+			"Martelo criado na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"^0000ffPermite adicionar +1 de refino em uma Coroa entre +9 e +11.^000000",
+			"^0000ffCada adição custa 14x Bênção do Ferreiro.^000000",
+			"-------------------------",
+			"[^CD3278Itens afetados^000000]",
+			"Coroas Ambivalentes de Classe",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[102123] = {
+		unidentifiedDisplayName = "Caixa de Sombrios Aleatórios",
+		unidentifiedResourceName = "잠긴실버갑옷상자",
+		unidentifiedDescriptionName = {
+			"Um misterioso baú que fornece caixas selecionáveis de Equipamentos Sombrios.",
+			"-------------------------",
+			"[^CD3278Aleatório^000000]",
+			"Caixa de Escudo da Recarga",
+			"Penetrante Selecionável",
+			"Tempestivo Selecionável",
+			"Durável Selecionável",
+			"Pontual Selecionável",
+			"Total Selecionável",
+			"Mastodonte Selecionável",
+			"Feitiço Selecionável",
+			"Absorção Selecionável",
+			"Portador Selecionável",
+			"Fugaz Selecionável",
+			"Automagia Selecionável",
+			"Infinito Selecionável",
+			"Mega Repente Selecionável",
+			"Pedra Preciosa Selecionável",
+			"Sombrio de EXP Selecionável",
+			"Sombrio Perfeito Selecionável"
+		},
+		identifiedDisplayName = "Caixa de Sombrios Aleatórios",
+		identifiedResourceName = "잠긴실버갑옷상자",
+		identifiedDescriptionName = {
+			"Um misterioso baú que fornece caixas selecionáveis de Equipamentos Sombrios.",
+			"-------------------------",
+			"[^CD3278Aleatório^000000]",
+			"Caixa de Escudo da Recarga",
+			"Penetrante Selecionável",
+			"Tempestivo Selecionável",
+			"Durável Selecionável",
+			"Pontual Selecionável",
+			"Total Selecionável",
+			"Mastodonte Selecionável",
+			"Feitiço Selecionável",
+			"Absorção Selecionável",
+			"Portador Selecionável",
+			"Fugaz Selecionável",
+			"Automagia Selecionável",
+			"Infinito Selecionável",
+			"Mega Repente Selecionável",
+			"Pedra Preciosa Selecionável",
+			"Sombrio de EXP Selecionável",
+			"Sombrio Perfeito Selecionável",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[102213] = {
 		unidentifiedDisplayName = "Reformador Primordial Selecionável",
 		unidentifiedResourceName = "열린골드갑옷상자",
@@ -294783,6 +295680,35 @@ tbl = {
 			"--------------------------",
 			"^0000FFAdiciona até 2 bônus aleatórios físicos no Selo de Loki.^000000",
 			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[102482] = {
+		unidentifiedDisplayName = "Martelo de Refino Ambivalente (Bota)",
+		unidentifiedResourceName = "Special_Hat_Hammer",
+		unidentifiedDescriptionName = {
+			"Martelo criado na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"^0000ffPermite adicionar +1 de refino em uma Bota entre +9 e +11.^000000",
+			"^0000ffCada adição custa 14x Bênção do Ferreiro.^000000",
+			"-------------------------",
+			"[^CD3278Itens afetados^000000]",
+			"Botas Ambivalentes de Classe"
+		},
+		identifiedDisplayName = "Martelo de Refino Ambivalente (Bota)",
+		identifiedResourceName = "Special_Hat_Hammer",
+		identifiedDescriptionName = {
+			"Martelo criado na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"^0000ffPermite adicionar +1 de refino em uma Bota entre +9 e +11.^000000",
+			"^0000ffCada adição custa 14x Bênção do Ferreiro.^000000",
+			"-------------------------",
+			"[^CD3278Itens afetados^000000]",
+			"Botas Ambivalentes de Classe",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -303137,14 +304063,15 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual I",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual I",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
 			"--------------------------",
 			"Peso: ^7777771^000000"
@@ -303157,14 +304084,15 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual II",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual II",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
 			"--------------------------",
 			"Peso: ^7777771^000000"
@@ -303690,17 +304618,18 @@ tbl = {
 		costume = false
 	},
 	[105816] = {
-		unidentifiedDisplayName = "Pacote de Pedra Visual I",
+		unidentifiedDisplayName = "Pacote de Pedra Visual I-A",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Pacote de Pedra Visual I",
+		identifiedDisplayName = "Pacote de Pedra Visual I-A",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
 			"--------------------------",
 			"Peso: ^7777771^000000"
@@ -303710,17 +304639,18 @@ tbl = {
 		costume = false
 	},
 	[105817] = {
-		unidentifiedDisplayName = "Pacote de Pedra Visual II",
+		unidentifiedDisplayName = "Pacote de Pedra Visual II-A",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Pacote de Pedra Visual II",
+		identifiedDisplayName = "Pacote de Pedra Visual II-A",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais 8 e Artefato Oval.",
 			"--------------------------",
 			"Peso: ^7777771^000000"
@@ -304552,6 +305482,31 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[106078] = {
+		unidentifiedDisplayName = "Martelo Inferno-Celeste Selecionável",
+		unidentifiedResourceName = "대관람차과자상자",
+		unidentifiedDescriptionName = {
+			"Caixa que contém martelos criados na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"[^CD3278scolha Um^000000]",
+			"Martelo de Refino Infernal",
+			"Martelo de Refino Celestial"
+		},
+		identifiedDisplayName = "Martelo Inferno-Celeste Selecionável",
+		identifiedResourceName = "대관람차과자상자",
+		identifiedDescriptionName = {
+			"Caixa que contém martelos criados na guerra dos Anjos contra Demônios.",
+			"-------------------------",
+			"[^CD3278scolha Um^000000]",
+			"Martelo de Refino Infernal",
+			"Martelo de Refino Celestial",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[106088] = {
 		unidentifiedDisplayName = "Artefato Oval Faroeste",
 		unidentifiedResourceName = "용맹한의지",
@@ -304656,14 +305611,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual IV",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual IV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -304674,14 +305632,17 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual IV",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual IV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -305276,16 +306237,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -305296,16 +306258,17 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -305475,14 +306438,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual VI",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual VI",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -305493,14 +306459,17 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual VI",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual VI",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -306117,14 +307086,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual VII",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual VII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -306135,14 +307107,17 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual VII",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual VII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307385,8 +308360,9 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual VIII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307402,8 +308378,9 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual VIII",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307766,13 +308743,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual V",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"Pacote de MiauMiau do mês!"
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -307788,8 +308769,9 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual V",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -308342,14 +309324,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 1.000% IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 1.000% IV",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -308360,14 +309345,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 500% IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 500% IV",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -308378,14 +309366,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 250% IV",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 250% IV",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -309574,10 +310565,10 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual X",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
-			"-------------------------",
-			"Peso ^7777771^000000"
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -309592,10 +310583,10 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual X",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
-			"-------------------------",
-			"Peso ^7777771^000000"
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -310265,7 +311256,7 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual XI",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
 			"--------------------------",
 			"Peso: ^7777771^000000"
@@ -310283,8 +311274,9 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual XI",
 		identifiedResourceName = "추석선물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -310559,16 +311551,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 1.000% V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 1.000% V",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -310579,16 +311572,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 500% V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 500% V",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -310599,16 +311593,17 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 250% V",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 250% V",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -311523,15 +312518,17 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual XII",
 		unidentifiedResourceName = "LT_AnivPack_US",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote da fruta favorita dos Gatos!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual XII",
 		identifiedResourceName = "LT_AnivPack_US",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote da fruta favorita dos Gatos!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -311542,15 +312539,17 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual XII",
 		unidentifiedResourceName = "LT_AnivPack_CN",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote da fruta favorita dos Gatos!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual XII",
 		identifiedResourceName = "LT_AnivPack_CN",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote da fruta favorita dos Gatos!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote de MiauMiau do mês!",
+			"--------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -313743,17 +314742,20 @@ tbl = {
 		costume = false
 	},
 	[108233] = {
-		unidentifiedDisplayName = "Caixa de 250% (7)",
+		unidentifiedDisplayName = "Caixa de 250% VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!"
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Caixa de 250% (7)",
+		identifiedDisplayName = "Caixa de 250% VII",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -313761,18 +314763,20 @@ tbl = {
 		costume = false
 	},
 	[108234] = {
-		unidentifiedDisplayName = "Caixa de 500% (7)",
+		unidentifiedDisplayName = "Caixa de 500% VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Caixa de 500% (7)",
+		identifiedDisplayName = "Caixa de 500% VII",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -313780,18 +314784,20 @@ tbl = {
 		costume = false
 	},
 	[108235] = {
-		unidentifiedDisplayName = "Caixa de 1.000% (7)",
+		unidentifiedDisplayName = "Caixa de 1.000% VII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Caixa de 1.000% (7)",
+		identifiedDisplayName = "Caixa de 1.000% VII",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -314060,7 +315066,7 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual XVI",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314070,7 +315076,7 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual XVI",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314085,7 +315091,7 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual XVI",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314095,7 +315101,7 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual XVI",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314805,7 +315811,7 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedras Visuais XVII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314815,7 +315821,7 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedras Visuais XVII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314830,7 +315836,7 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedras Visuais XVII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314840,7 +315846,7 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedras Visuais XVII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314855,7 +315861,7 @@ tbl = {
 		unidentifiedDisplayName = "Mega Pacote de Pedras Visuais I",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -314865,7 +315871,7 @@ tbl = {
 		identifiedDisplayName = "Mega Pacote de Pedras Visuais I",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
-			"^FF0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
 			"-------------------------",
 			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
@@ -315022,16 +316028,16 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 250% VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_4",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 250% VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_4",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -315043,16 +316049,16 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 500% VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_3",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 500% VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_3",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -315064,16 +316070,16 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 1.000% VIII",
 		unidentifiedResourceName = "Re_Costama_Box_2023_1",
 		unidentifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 1.000% VIII",
 		identifiedResourceName = "Re_Costama_Box_2023_1",
 		identifiedDescriptionName = {
-			"^ff0000Preso na Conta.^000000",
-			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!!!",
+			"^FF0000Preso na Conta.^000000",
+			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -315163,7 +316169,7 @@ tbl = {
 		costume = false
 	},
 	[108548] = {
-		unidentifiedDisplayName = "Pacote de Pedra Visual 19",
+		unidentifiedDisplayName = "Pacote de Pedra Visual XVIII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315173,7 +316179,7 @@ tbl = {
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Pacote de Pedra Visual 19",
+		identifiedDisplayName = "Pacote de Pedra Visual XVIII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315188,7 +316194,7 @@ tbl = {
 		costume = false
 	},
 	[108549] = {
-		unidentifiedDisplayName = "Grande Pacote de Pedra Visual 20",
+		unidentifiedDisplayName = "Grande Pacote de Pedra Visual XVIII",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315198,7 +316204,7 @@ tbl = {
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Grande Pacote de Pedra Visual 20",
+		identifiedDisplayName = "Grande Pacote de Pedra Visual XVIII",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315213,7 +316219,7 @@ tbl = {
 		costume = false
 	},
 	[108550] = {
-		unidentifiedDisplayName = "Mega Pacote de Pedra Visual 21",
+		unidentifiedDisplayName = "Mega Pacote de Pedra Visual II",
 		unidentifiedResourceName = "NewServer_Package",
 		unidentifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315223,7 +316229,7 @@ tbl = {
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
-		identifiedDisplayName = "Mega Pacote de Pedra Visual 21",
+		identifiedDisplayName = "Mega Pacote de Pedra Visual II",
 		identifiedResourceName = "NewServer_Package",
 		identifiedDescriptionName = {
 			"^ff0000Preso na conta.^000000",
@@ -315368,6 +316374,554 @@ tbl = {
 			"Ativa [Amplificação Mística] nv.10.",
 			"-------------------------",
 			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108599] = {
+		unidentifiedDisplayName = "ROStars 2026: 1º Lugar (Equipe)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time vencedor de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 1º Lugar (Equipe)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time vencedor de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108600] = {
+		unidentifiedDisplayName = "ROStars 2026: 1º Lugar (Líder)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada apenas para o líder do time vencedor de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 1º Lugar (Líder)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada apenas para o líder do time vencedor de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108601] = {
+		unidentifiedDisplayName = "ROStars 2026: 2º Lugar (Equipe)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time vice-campeão de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 2º Lugar (Equipe)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time vice-campeão de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108602] = {
+		unidentifiedDisplayName = "ROStars 2026: 2º Lugar (Líder)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para apenas para o líder do time vice-campeão de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 2º Lugar (Líder)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para apenas para o líder do time vice-campeão de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108603] = {
+		unidentifiedDisplayName = "ROStars 2026: 3º Lugar (Equipe)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time em terceiro lugar de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 3º Lugar (Equipe)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para todos os participantes do time em terceiro lugar de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108604] = {
+		unidentifiedDisplayName = "ROStars 2026: 3º Lugar (Líder)",
+		unidentifiedResourceName = "2024ROS_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para apenas para o líder do time em terceiro lugar de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "ROStars 2026: 3º Lugar (Líder)",
+		identifiedResourceName = "2024ROS_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Caixa dada para apenas para o líder do time em terceiro lugar de ROStars Latam 2026.",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108642] = {
+		unidentifiedDisplayName = "Artefato Oval Invernal",
+		unidentifiedResourceName = "Costama_Egg106",
+		unidentifiedDescriptionName = {
+			"Ovo especial para celebrar o Episódio 19: Issgard.",
+			"--------------------------",
+			"<URL>[Concede 1 item aleatório]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Artefato Oval Invernal",
+		identifiedResourceName = "Costama_Egg106",
+		identifiedDescriptionName = {
+			"Ovo especial para celebrar o Episódio 19: Issgard.",
+			"--------------------------",
+			"<URL>[Concede 1 item aleatório]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108643] = {
+		unidentifiedDisplayName = "[Evento] Artefato Oval Invernal",
+		unidentifiedResourceName = "Costama_Egg106",
+		unidentifiedDescriptionName = {
+			"Ovo especial para celebrar o Episódio 19: Issgard.",
+			"--------------------------",
+			"<URL>[Concede 1 item aleatório]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Evento] Artefato Oval Invernal",
+		identifiedResourceName = "Costama_Egg106",
+		identifiedDescriptionName = {
+			"Ovo especial para celebrar o Episódio 19: Issgard.",
+			"--------------------------",
+			"<URL>[Concede 1 item aleatório]<INFO>https://ro.gnjoylatam.com/news/probability</INFO></URL>",
+			"--------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108644] = {
+		unidentifiedDisplayName = "Bolsa de Artefato Invernal",
+		unidentifiedResourceName = "평범한주머니",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma sacola que contém 1x Artefato Oval.",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Bolsa de Artefato Invernal",
+		identifiedResourceName = "평범한주머니",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma sacola que contém 1x Artefato Oval.",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108651] = {
+		unidentifiedDisplayName = "[Dez] Caixa de Ovos Pequena",
+		unidentifiedResourceName = "Re_Costama_Box_2023_4",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 11x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dez] Caixa de Ovos Pequena",
+		identifiedResourceName = "Re_Costama_Box_2023_4",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 11x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108652] = {
+		unidentifiedDisplayName = "[Dez] Caixa de Ovos Média",
+		unidentifiedResourceName = "Re_Costama_Box_2023_3",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 40x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dez] Caixa de Ovos Média",
+		identifiedResourceName = "Re_Costama_Box_2023_3",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 40x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108653] = {
+		unidentifiedDisplayName = "[Dez] Caixa de Ovos Grande",
+		unidentifiedResourceName = "Re_Costama_Box_2023_1",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 85x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dez] Caixa de Ovos Grande",
+		identifiedResourceName = "Re_Costama_Box_2023_1",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 85x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108654] = {
+		unidentifiedDisplayName = "[Dez] Caixa de Ovos Gigante",
+		unidentifiedResourceName = "Re_Costama_Box_2023_2",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 127x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dez] Caixa de Ovos Gigante",
+		identifiedResourceName = "Re_Costama_Box_2023_2",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Uma caixa com 127x Artefato Oval.",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108655] = {
+		unidentifiedDisplayName = "[Dez] Caixa de Combate",
+		unidentifiedResourceName = "최하급직업박스",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Experimente essa caixa repleta de Manuais e alguns Artefatos Ovais!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "[Dez] Caixa de Combate",
+		identifiedResourceName = "최하급직업박스",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"Experimente essa caixa repleta de Manuais e alguns Artefatos Ovais!",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108656] = {
+		unidentifiedDisplayName = "Combo Miau Visual 12",
+		unidentifiedResourceName = "NewServer_Package",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Que tal experimentar um visual novo? Leve os itens desta caixa para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Combo Miau Visual 12",
+		identifiedResourceName = "NewServer_Package",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Que tal experimentar um visual novo? Leve os itens desta caixa para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108657] = {
+		unidentifiedDisplayName = "Combo Miau Visual 13",
+		unidentifiedResourceName = "NewServer_Package",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Que tal experimentar um visual novo? Leve os itens desta caixa para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		identifiedDisplayName = "Combo Miau Visual 13",
+		identifiedResourceName = "NewServer_Package",
+		identifiedDescriptionName = {
+			"^ff0000Preso na conta.^000000",
+			"Que tal experimentar um visual novo? Leve os itens desta caixa para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108660] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 1",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 1 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 1",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 1 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108661] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 2",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 2 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 2",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 2 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108662] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 3",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 3 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 3",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 3 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108663] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 4",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 4 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 4",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 4 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108664] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 5",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 5 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 5",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 5 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108665] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 6",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 6 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 6",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^ff0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 6 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108666] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 7",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 7 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 7",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 7 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108667] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 8",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 8 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 8",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 8 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108668] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 9",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 9 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 9",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 9 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[108669] = {
+		unidentifiedDisplayName = "[Roleta] Prêmio de Dezembro 10",
+		unidentifiedResourceName = "Luxurious_Blue_Box",
+		unidentifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 10 da Roleta de Dezembro de 2026."
+		},
+		identifiedDisplayName = "[Roleta] Prêmio de Dezembro 10",
+		identifiedResourceName = "Luxurious_Blue_Box",
+		identifiedDescriptionName = {
+			"^FF0000Preso na Conta.^000000",
+			"",
+			"Recompensa número 10 da Roleta de Dezembro de 2026.",
+			"",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -316943,18 +318497,20 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 1.000%",
 		unidentifiedResourceName = "금보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000"
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 1.000%",
 		identifiedResourceName = "금보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 1.000% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000",
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -316966,18 +318522,20 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 500%",
 		unidentifiedResourceName = "은보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000"
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 500%",
 		identifiedResourceName = "은보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 500% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000",
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -316989,18 +318547,20 @@ tbl = {
 		unidentifiedDisplayName = "Caixa de 250%",
 		unidentifiedResourceName = "철보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000"
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
+			"-------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Caixa de 250%",
 		identifiedResourceName = "철보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na Conta.^000000",
 			"O patrão ficou maluco! Aproveite 250% de bônus com esse pacote!",
 			"-------------------------",
-			"^ff0000Ao ser aberta, não poderá ser restitutída.^000000",
+			"^FF0000Ao ser aberta, não poderá ser restituída.^000000",
 			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
@@ -317247,7 +318807,7 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Feudos I",
 		unidentifiedResourceName = "캐시상자_검정",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"",
 			"Pacote especial exclusivo para o mês de Agosto!"
 		},
@@ -317300,7 +318860,7 @@ tbl = {
 		identifiedDisplayName = "Pacote de Velocidade",
 		identifiedResourceName = "응급처치상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Aproveite este pacote especial recheado de consumíveis!",
 			"-------------------------",
 			"Peso: ^7777771^000000"
@@ -317413,15 +318973,21 @@ tbl = {
 		unidentifiedDisplayName = "Pacote de Pedra Visual III",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"Pacote de Miau do mês de dezembro."
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial do mês de dezembro.",
+			"--------------------------",
+			"[^CD3278Contém^000000]",
+			"144x MiauMiau",
+			"8x Artefato Oval",
+			"2x Baú de Pedras Visuais 12",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Pacote de Pedra Visual III",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de Miau do mês de dezembro.",
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial do mês de dezembro.",
 			"--------------------------",
 			"[^CD3278Contém^000000]",
 			"144x MiauMiau",
@@ -317438,15 +319004,21 @@ tbl = {
 		unidentifiedDisplayName = "Grande Pacote de Pedra Visual III",
 		unidentifiedResourceName = "동보물상자",
 		unidentifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"",
-			"Pacote de Miau do mês de dezembro."
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial do mês de dezembro.",
+			"--------------------------",
+			"[^CD3278Contém^000000]",
+			"288x MiauMiau",
+			"16x Artefato Oval",
+			"2x Baú de Pedras Visuais 12",
+			"--------------------------",
+			"Peso: ^7777771^000000"
 		},
 		identifiedDisplayName = "Grande Pacote de Pedra Visual III",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
-			"Pacote de Miau do mês de dezembro.",
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial do mês de dezembro.",
 			"--------------------------",
 			"[^CD3278Contém^000000]",
 			"288x MiauMiau",
@@ -318101,8 +319673,11 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual XIII",
 		identifiedResourceName = "LT_AnivPack_UY",
 		identifiedDescriptionName = {
-			"^ff0000Preso na conta.^000000",
-			"Pacote de MiauMiau do mês!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
+			"-------------------------",
+			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -318118,8 +319693,11 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual XIII",
 		identifiedResourceName = "LT_AnivPack_MX",
 		identifiedDescriptionName = {
-			"^ff0000Preso na conta.^000000",
-			"Pacote de MiauMiau do mês!",
+			"^FF0000Preso na conta.^000000",
+			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
+			"-------------------------",
+			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -318301,8 +319879,11 @@ tbl = {
 		identifiedDisplayName = "Pacote de Pedra Visual XIV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
+			"-------------------------",
+			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -318318,8 +319899,11 @@ tbl = {
 		identifiedDisplayName = "Grande Pacote de Pedra Visual XIV",
 		identifiedResourceName = "동보물상자",
 		identifiedDescriptionName = {
-			"^ff0000Intransferível.^000000",
+			"^FF0000Preso na conta.^000000",
 			"Pacote especial contendo MiauMiau, Baú de Pedras Visuais e Artefato Oval.",
+			"-------------------------",
+			"<NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,101,0</INFO></NAVI>",
+			"-------------------------",
 			"Peso: ^7777771^000000"
 		},
 		slotCount = 0,
@@ -334760,6 +336344,29 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[310659] = {
+		unidentifiedDisplayName = "Variável -5% (Dual)",
+		unidentifiedResourceName = "하늘색보석",
+		unidentifiedDescriptionName = {
+			"^0000ffConjuração variável -5%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Variável -10% (Capa)^000000",
+			"^0000ffConjuração fixa -0,5 segundos.^000000"
+		},
+		identifiedDisplayName = "Variável -5% (Dual)",
+		identifiedResourceName = "하늘색보석",
+		identifiedDescriptionName = {
+			"^0000ffConjuração variável -5%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Variável -10% (Capa)^000000",
+			"^0000ffConjuração fixa -0,5 segundos.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[310660] = {
 		unidentifiedDisplayName = "Alcance (Dual)",
 		unidentifiedResourceName = "용의보주_황",
@@ -341310,7 +342917,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"T.CRÍT +1."
 		},
-		identifiedDisplayName = "Flor Invernal (FOR)",
+		identifiedDisplayName = "T.CRÍT +1",
 		identifiedResourceName = "체력의니브",
 		identifiedDescriptionName = {
 			"T.CRÍT +1."
@@ -346918,11 +348525,11 @@ tbl = {
 		identifiedDisplayName = "Cristal Invernal (Tremor de Terra)",
 		identifiedResourceName = "Glacier_F_Orb_106",
 		identifiedDescriptionName = {
-			"^0000FFDano de [Aegis Inferi] +10%.^000000",
+			"^0000FFDano de [Tremor de Terra] +10%.^000000",
 			"A cada 4 refinos:",
-			"^0000FFDano de [Aegis Inferi] +5%.^000000",
+			"^0000FFDano de [Tremor de Terra] +5%.^000000",
 			"Refino +9 ou mais:",
-			"^0000FFDano de [Aegis Inferi] +10%.^000000"
+			"^0000FFDano de [Tremor de Terra] +10%.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -348456,6 +350063,337 @@ tbl = {
 			"Espingarda, Metralhadora",
 			"ou Lança-Granadas^000000",
 			"^0000FFDano mágico contra oponentes de todas as Propriedades +15% adicional.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311354] = {
+		unidentifiedDisplayName = "CRÍT +10 (Dual)",
+		unidentifiedResourceName = "하얀묘안석",
+		unidentifiedDescriptionName = {
+			"^0000ffCRÍT +10.^000000",
+			"^0000ffDano crítico +10%.^000000"
+		},
+		identifiedDisplayName = "CRÍT +10 (Dual)",
+		identifiedResourceName = "하얀묘안석",
+		identifiedDescriptionName = {
+			"^0000ffCRÍT +10.^000000",
+			"^0000ffDano crítico +10%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311355] = {
+		unidentifiedDisplayName = "CON +5 (Dual)",
+		unidentifiedResourceName = "Barmund_Con",
+		unidentifiedDescriptionName = {
+			"^0000ffCON +5.^000000"
+		},
+		identifiedDisplayName = "CON +5 (Dual)",
+		identifiedResourceName = "Barmund_Con",
+		identifiedDescriptionName = {
+			"^0000ffCON +5.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311356] = {
+		unidentifiedDisplayName = "Arcebispo (Topo)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Clementia]:",
+			"^0000ffPós-conjuração -3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico contra todos os tamanhos +15%.^000000"
+		},
+		identifiedDisplayName = "Arcebispo (Topo)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Clementia]:",
+			"^0000ffPós-conjuração -3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico contra todos os tamanhos +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311357] = {
+		unidentifiedDisplayName = "Arcebispo (Meio)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Lauda Agnus]:",
+			"^0000ffConjuração variável -3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano de [Adoramus] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano de [Judex] +15%.^000000"
+		},
+		identifiedDisplayName = "Arcebispo (Meio)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Lauda Agnus]:",
+			"^0000ffConjuração variável -3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano de [Adoramus] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano de [Judex] +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311358] = {
+		unidentifiedDisplayName = "Arcebispo (Baixo)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Expiatio]:",
+			"^0000ffConjuração fixa -0,1 segundo.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico contra todas as raças de monstros +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000"
+		},
+		identifiedDisplayName = "Arcebispo (Baixo)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Expiatio]:",
+			"^0000ffConjuração fixa -0,1 segundo.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico contra todas as raças de monstros +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311359] = {
+		unidentifiedDisplayName = "Sentinela (Topo)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"A cada 2 níveis de [Táticas de Sobrevivência]:",
+			"^0000ffPós-conjuração -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffRecarga de [Ilimitar] -45 segundos.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Tiro Preciso] +15%.^000000"
+		},
+		identifiedDisplayName = "Sentinela (Topo)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"A cada 2 níveis de [Táticas de Sobrevivência]:",
+			"^0000ffPós-conjuração -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffRecarga de [Ilimitar] -45 segundos.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Tiro Preciso] +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311360] = {
+		unidentifiedDisplayName = "Sentinela (Meio)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Perícia com Armadilha]:",
+			"^0000ffConjuração variável -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffDano de [Tempestade de Flechas] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Disparo Certeiro] +15%.^000000"
+		},
+		identifiedDisplayName = "Sentinela (Meio)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Perícia com Armadilha]:",
+			"^0000ffConjuração variável -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffDano de [Tempestade de Flechas] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Disparo Certeiro] +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311361] = {
+		unidentifiedDisplayName = "Sentinela (Baixo)",
+		unidentifiedResourceName = "Sniper_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Disparo Selvagem]:",
+			"^0000ffDano físico a distância +2%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ff2% de chance de converter 1% do dano físico causado em SP.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000"
+		},
+		identifiedDisplayName = "Sentinela (Baixo)",
+		identifiedResourceName = "Sniper_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Disparo Selvagem]:",
+			"^0000ffDano físico a distância +2%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ff2% de chance de converter 1% do dano físico causado em SP.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311362] = {
+		unidentifiedDisplayName = "Desordeiro (Topo)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Escapar]:",
+			"^0000ffVelocidade de ataque +2%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano de [Cópia Explosiva] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ff1% de chance de converter 1% do dano físico causado em SP.^000000"
+		},
+		identifiedDisplayName = "Desordeiro (Topo)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Escapar]:",
+			"^0000ffVelocidade de ataque +2%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano de [Cópia Explosiva] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ff1% de chance de converter 1% do dano físico causado em SP.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311363] = {
+		unidentifiedDisplayName = "Desordeiro (Meio)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Vínculo Sombrio]:",
+			"^0000ffPós-conjuração -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano de [Disparo Triplo] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ffDano de [Ofensiva Fatal] +15%.^000000"
+		},
+		identifiedDisplayName = "Desordeiro (Meio)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Vínculo Sombrio]:",
+			"^0000ffPós-conjuração -1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano de [Disparo Triplo] +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ffDano de [Ofensiva Fatal] +15%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311364] = {
+		unidentifiedDisplayName = "Desordeiro (Baixo)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"A cada nível de [Mimetismo]:",
+			"^0000ffDano físico à distância +1%.^000000",
+			"^0000ffDano físico corpo a corpo +1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000"
+		},
+		identifiedDisplayName = "Desordeiro (Baixo)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"A cada nível de [Mimetismo]:",
+			"^0000ffDano físico à distância +1%.^000000",
+			"^0000ffDano físico corpo a corpo +1%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro (Capa)^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Desordeiro II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -350403,38 +352341,68 @@ tbl = {
 		unidentifiedDisplayName = "Dom Celestial",
 		unidentifiedResourceName = "신성한스크롤",
 		unidentifiedDescriptionName = {
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Marreta Celestial^000000",
-			"^0000ffDano de [Poder Esmagador] +15%.^000000",
-			"^0000ffDano de [Machado Esmagador] +20%.^000000",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Marreta Celestial^000000",
+			"^0000FFDano de [Poder Esmagador] +15%.^000000",
+			"^0000FFDano de [Machado Esmagador] +20%.^000000",
 			"--------------------------",
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Báculo Celestial^000000",
-			"^0000ffDano de [Gelo Cortante] +15%.^000000",
-			"^0000ffDano de [Cascata de Cristal] +20%.^000000",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Báculo Celestial^000000",
+			"^0000FFDano de [Gelo Cortante] +15%.^000000",
+			"^0000FFDano de [Cascata de Cristal] +20%.^000000",
 			"--------------------------",
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Lança Celestial^000000",
-			"^0000ffDano de [Golpe do Destino] +15%.^000000",
-			"^0000ffDano físico corpo a corpo +20%.^000000"
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Lança Celestial^000000",
+			"^0000FFDano de [Golpe do Destino] +15%.^000000",
+			"^0000FFDano físico corpo a corpo +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Férula Celestial^000000",
+			"^0000FFDano de [Flamen] +15%.^000000",
+			"^0000FFDano de [Arbitrium] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Punhal Celestial^000000",
+			"^0000FFDano de [Ofensiva Abissal] +15%.^000000",
+			"^0000FFDano de [Esfaquear] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Shuriken Celestial^000000",
+			"^0000FFDano de [Huuma Andarilho] +15%.^000000",
+			"^0000FFDano de [Huuma Aderente] +20%.^000000"
 		},
 		identifiedDisplayName = "Dom Celestial",
 		identifiedResourceName = "신성한스크롤",
 		identifiedDescriptionName = {
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Marreta Celestial^000000",
-			"^0000ffDano de [Poder Esmagador] +15%.^000000",
-			"^0000ffDano de [Machado Esmagador] +20%.^000000",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Marreta Celestial^000000",
+			"^0000FFDano de [Poder Esmagador] +15%.^000000",
+			"^0000FFDano de [Machado Esmagador] +20%.^000000",
 			"--------------------------",
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Báculo Celestial^000000",
-			"^0000ffDano de [Gelo Cortante] +15%.^000000",
-			"^0000ffDano de [Cascata de Cristal] +20%.^000000",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Báculo Celestial^000000",
+			"^0000FFDano de [Gelo Cortante] +15%.^000000",
+			"^0000FFDano de [Cascata de Cristal] +20%.^000000",
 			"--------------------------",
-			"^fa4e09Conjunto^000000",
-			"^fa4e09Lança Celestial^000000",
-			"^0000ffDano de [Golpe do Destino] +15%.^000000",
-			"^0000ffDano físico corpo a corpo +20%.^000000"
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Lança Celestial^000000",
+			"^0000FFDano de [Golpe do Destino] +15%.^000000",
+			"^0000FFDano físico corpo a corpo +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Férula Celestial^000000",
+			"^0000FFDano de [Flamen] +15%.^000000",
+			"^0000FFDano de [Arbitrium] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Punhal Celestial^000000",
+			"^0000FFDano de [Ofensiva Abissal] +15%.^000000",
+			"^0000FFDano de [Esfaquear] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Shuriken Celestial^000000",
+			"^0000FFDano de [Huuma Andarilho] +15%.^000000",
+			"^0000FFDano de [Huuma Aderente] +20%.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -350457,7 +352425,22 @@ tbl = {
 			"^FA4E09Conjunto^000000",
 			"^FA4E09Espada Infernal^000000",
 			"^0000FFDano de [Crux Tempestas] +15%.^000000",
-			"^0000FFDano mágico de propriedade Sagrado +20%.^000000"
+			"^0000FFDano mágico de propriedade Sagrado +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Bíblia Infernal^000000",
+			"^0000FFDano crítico +25%.^000000",
+			"^0000FFDano de [Petitio] +15%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Arco Infernal^000000",
+			"^0000FFDano de [Disparo em Cadeia] +15%.^000000",
+			"^0000FFDano de [Rajada Frenética] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Tsume Infernal^000000",
+			"^0000FFDano de [Huuma Andarilho] +15%.^000000",
+			"^0000FFDano de [Huuma Aderente] +20%.^000000"
 		},
 		identifiedDisplayName = "Dom Infernal",
 		identifiedResourceName = "악마힘스크롤",
@@ -350475,7 +352458,22 @@ tbl = {
 			"^FA4E09Conjunto^000000",
 			"^FA4E09Espada Infernal^000000",
 			"^0000FFDano de [Crux Tempestas] +15%.^000000",
-			"^0000FFDano mágico de propriedade Sagrado +20%.^000000"
+			"^0000FFDano mágico de propriedade Sagrado +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Bíblia Infernal^000000",
+			"^0000FFDano crítico +25%.^000000",
+			"^0000FFDano de [Petitio] +15%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Arco Infernal^000000",
+			"^0000FFDano de [Disparo em Cadeia] +15%.^000000",
+			"^0000FFDano de [Rajada Frenética] +20%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Tsume Infernal^000000",
+			"^0000FFDano de [Huuma Andarilho] +15%.^000000",
+			"^0000FFDano de [Huuma Aderente] +20%.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -350627,6 +352625,63 @@ tbl = {
 		identifiedDescriptionName = {
 			"A cada 3 refinos:",
 			"^0000ffHP e SP máx. +1%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312217] = {
+		unidentifiedDisplayName = "Alma de Arbitrium",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FFDano de [Arbitrium] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Arbitrium] +1% adicional.^000000"
+		},
+		identifiedDisplayName = "Alma de Arbitrium",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FFDano de [Arbitrium] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Arbitrium] +1% adicional.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312218] = {
+		unidentifiedDisplayName = "Alma de Flamen",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FFDano de [Flamen] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Flamen] +1% adicional.^000000"
+		},
+		identifiedDisplayName = "Alma de Flamen",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FFDano de [Flamen] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Flamen] +1% adicional.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312219] = {
+		unidentifiedDisplayName = "Alma de Petitio",
+		unidentifiedResourceName = "Wolf_Orb_Ran_1",
+		unidentifiedDescriptionName = {
+			"^0000FFDano de [Petitio] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Petitio] +1% adicional.^000000"
+		},
+		identifiedDisplayName = "Alma de Petitio",
+		identifiedResourceName = "Wolf_Orb_Ran_1",
+		identifiedDescriptionName = {
+			"^0000FFDano de [Petitio] +2%.^000000",
+			"A cada 2 refinos:",
+			"^0000FFDano de [Petitio] +1% adicional.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -351605,6 +353660,56 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[312422] = {
+		unidentifiedDisplayName = "Essência Celestial Divina",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffPós-conjuração -5%.^000000",
+			"^0000ffDano de [Flamen] +20%.^000000",
+			"^0000ffDano de [Arbitrium] +40%.^000000",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Celestial Divina",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffPós-conjuração -5%.^000000",
+			"^0000ffDano de [Flamen] +20%.^000000",
+			"^0000ffDano de [Arbitrium] +40%.^000000",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312425] = {
+		unidentifiedDisplayName = "Essência Infernal Divina",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffCRÍT +5.^000000",
+			"^0000ffDano crítico +20%.^000000",
+			"^0000ffDano de [Petitio] +30%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Infernal Divina",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffCRÍT +5.^000000",
+			"^0000ffDano crítico +20%.^000000",
+			"^0000ffDano de [Petitio] +30%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[312649] = {
 		unidentifiedDisplayName = "Essência Celestial Mecânica",
 		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
@@ -351630,6 +353735,31 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[312651] = {
+		unidentifiedDisplayName = "Essência Celestial Oriental",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffConjuração variável -5%.^000000",
+			"^0000ffDano de [Huuma Andarilho] +20%.^000000",
+			"^0000ffDano de [Huuma Aderente] +40%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Celestial Oriental",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffConjuração variável -5%.^000000",
+			"^0000ffDano de [Huuma Andarilho] +20%.^000000",
+			"^0000ffDano de [Huuma Aderente] +40%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[312652] = {
 		unidentifiedDisplayName = "Essência Infernal Mecânica",
 		unidentifiedResourceName = "C_160LV_Warlock_Violet",
@@ -351649,6 +353779,81 @@ tbl = {
 			"^0000ffCRÍT +5.^000000",
 			"^0000ffDano crítico +20%.^000000",
 			"^0000ffDano de [Laser Triplo] +30%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312654] = {
+		unidentifiedDisplayName = "Essência Infernal Oriental",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffConjuração variável -5%.^000000",
+			"^0000ffDano de [Mahou da Escuridão] +20%.^000000",
+			"^0000ffDano de [Mahou da Chama Vermelha] +40%.^000000",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Infernal Oriental",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffConjuração variável -5%.^000000",
+			"^0000ffDano de [Mahou da Escuridão] +20%.^000000",
+			"^0000ffDano de [Mahou da Chama Vermelha] +40%.^000000",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312685] = {
+		unidentifiedDisplayName = "Essência Celestial Abissal",
+		unidentifiedResourceName = "C_160LV_Mechanic_Gold",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffVelocidade de ataque +5%.^000000",
+			"^0000ffDano de [Esfaquear] +40%.^000000",
+			"^0000ffDano de [Ofensiva Abissal] +20%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Celestial Abissal",
+		identifiedResourceName = "C_160LV_Mechanic_Gold",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Celestial^000000",
+			"^0000ffVelocidade de ataque +5%.^000000",
+			"^0000ffDano de [Esfaquear] +40%.^000000",
+			"^0000ffDano de [Ofensiva Abissal] +20%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312686] = {
+		unidentifiedDisplayName = "Essência Infernal Abissal",
+		unidentifiedResourceName = "C_160LV_Warlock_Violet",
+		unidentifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffCRÍT +5.^000000",
+			"^0000ffDano de [Rajada Frenética] +40%.^000000",
+			"^0000ffDano de [Disparo em Cadeia] +20%.^000000",
+			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
+		},
+		identifiedDisplayName = "Essência Infernal Abissal",
+		identifiedResourceName = "C_160LV_Warlock_Violet",
+		identifiedDescriptionName = {
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Dom Infernal^000000",
+			"^0000ffCRÍT +5.^000000",
+			"^0000ffDano de [Rajada Frenética] +40%.^000000",
+			"^0000ffDano de [Disparo em Cadeia] +20%.^000000",
 			"^0000ffDano físico contra oponentes de todas as propriedades +20%.^000000"
 		},
 		slotCount = 0,
@@ -352169,6 +354374,21 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[314066] = {
+		unidentifiedDisplayName = "Pegada: ROStars",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Exibe pegadas do ROStars quando o personagem se movimenta."
+		},
+		identifiedDisplayName = "Pegada: ROStars",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Exibe pegadas do ROStars quando o personagem se movimenta."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[314094] = {
 		unidentifiedDisplayName = "Gráfico: Espírito de Liderança",
 		unidentifiedResourceName = "ROS_BlueSpirit_Effect",
@@ -352302,6 +354522,25 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[314846] = {
+		unidentifiedDisplayName = "Pegada: Estrela Azul",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Exibe Estrelas Azuis quando o personagem se movimenta.",
+			"--------------------------",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000"
+		},
+		identifiedDisplayName = "Pegada: Estrela Azul",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Exibe Estrelas Azuis quando o personagem se movimenta.",
+			"--------------------------",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[315753] = {
 		unidentifiedDisplayName = "X-Voz",
 		unidentifiedResourceName = "CastFixed_Delay50",
@@ -352337,13 +354576,19 @@ tbl = {
 		unidentifiedResourceName = "Black_Winged_Apostle",
 		unidentifiedDescriptionName = {
 			"A cada 5 segundos:",
-			"^0000ffRegenera 500 de HP e 20 de SP.^000000"
+			"^0000FFRegenera 500 de HP e 20 de SP.^000000",
+			"--------------------------",
+			"Ao desequipar:",
+			"^0000FFDrena 5.000 de HP e 500 de SP.^000000"
 		},
 		identifiedDisplayName = "X-Salvaguarda",
 		identifiedResourceName = "Black_Winged_Apostle",
 		identifiedDescriptionName = {
 			"A cada 5 segundos:",
-			"^0000ffRegenera 500 de HP e 20 de SP.^000000"
+			"^0000FFRegenera 500 de HP e 20 de SP.^000000",
+			"--------------------------",
+			"Ao desequipar:",
+			"^0000FFDrena 5.000 de HP e 500 de SP.^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -357389,6 +359634,29 @@ tbl = {
 		ClassNum = 2209,
 		costume = false
 	},
+	[400232] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "캡",
+		unidentifiedDescriptionName = {
+			"Item não identificado. Pode ser identificado usando uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Homem de Neve",
+		identifiedResourceName = "Crushed_Snow_Man",
+		identifiedDescriptionName = {
+			"Um boneco de neve esmagado por alguém.",
+			"Durante o período do evento, HP Máx. +250 a cada 2 Níveis de Base.",
+			"Aumenta em 50% a recuperação do item Sorvete.",
+			"Dano físico contra monstros de todas as raças/propriedades +2%, ATQ Mág. +2% a cada 30 Níveis de Base.",
+			"^ff0000(Os bônus deste item serão removidos ao término do evento.)^000000",
+			"Classe: ^777777Visual^000000 Defesa: ^7777770^000000",
+			"Equipa em: ^777777Topo^000000 Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Profissões: ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2204,
+		costume = true
+	},
 	[400233] = {
 		unidentifiedDisplayName = "Equip. para Cabeça",
 		unidentifiedResourceName = "캡",
@@ -358749,6 +361017,30 @@ tbl = {
 		ClassNum = 2252,
 		costume = true
 	},
+	[400280] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Mini-Nabi IA",
+		identifiedResourceName = "C_AI_Nabi",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: Diário de fuga de um cientista",
+			"Nabi",
+			"\"Miau! Buscando uma rota.\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Superior^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2259,
+		costume = true
+	},
 	[400287] = {
 		unidentifiedDisplayName = "",
 		unidentifiedResourceName = "리본",
@@ -358833,7 +361125,7 @@ tbl = {
 		costume = true
 	},
 	[400325] = {
-		unidentifiedDisplayName = "Equipamento Visual",
+		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "떠돌이늑대왕투구",
 		unidentifiedDescriptionName = {
 			"Item desconhecido. Pode ser identificado com uma [Lupa]."
@@ -358842,10 +361134,11 @@ tbl = {
 		identifiedResourceName = "떠돌이늑대왕투구",
 		identifiedDescriptionName = {
 			"Um chapéu usado pelos nobres da família Tonistark, que vieram do norte pra fugir do frio, já que o inverno estava chegando.",
+			"-------------------------",
 			"Tipo: ^777777Visual^000000",
-			"Equipa em: ^777777Topo e Meio ^000000",
+			"Equipa em: ^777777Topo^000000",
 			"Peso: ^7777770^000000",
-			"Nível Necessário: ^7777771^000000",
+			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
 		slotCount = 0,
@@ -359127,6 +361420,72 @@ tbl = {
 		ClassNum = 2332,
 		costume = false
 	},
+	[400378] = {
+		unidentifiedDisplayName = "Equip. para Cabeça",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Coroa Ambivalente Divina",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Cora usada por Anjos e Demônios para espalhar a bondade e a maldade.",
+			"--------------------------",
+			"A cada 3 refinos:",
+			"^0000ffDano físico e mágico contra todas as raças +5%.^000000",
+			"A cada 4 refinos:",
+			"^0000ffDano físico corpo a corpo +7%.^000000",
+			"^0000ffDano mágico de propriedade Sagrado +7%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000ffTEN +50.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffCRÍT +5.^000000",
+			"^0000ffPós-conjuração variável -5%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano físico e mágico +5%.^000000",
+			"^0000ffConjuração fixa -0,3 segundos.^000000",
+			"--------------------------",
+			"^CC3D3DGrau D ou mais:^000000",
+			"^0000ffHP máx. +5%.^000000",
+			"^CC3D3DGrau C ou mais:^000000",
+			"^0000ffP.ATQ e S.ATQM +3.^000000",
+			"^CC3D3DGrau B ou mais:^000000",
+			"^0000ffPOD e FEI +2.^000000",
+			"^0000ffP.ATQ e S.ATQM +2 adicional.^000000",
+			"^CC3D3DGrau A ou mais:^000000",
+			"^0000ffTEN e TENM +50.^000000",
+			"Refino +12 ou mais:",
+			"^0000ffConjuração fixa -0,2 segundos adicional.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Bíblia Infernal^000000",
+			"A cada 3 refinos da arma:",
+			"^0000ffDano crítico +10%.^000000",
+			"^0000ffDano de [Petitio] +4%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000ffDano de [Petitio] +10%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Férula Celestial^000000",
+			"A cada 3 refinos da arma:",
+			"^0000ffDano de [Flamen] +4%.^000000",
+			"^0000ffDano de [Arbitrium] +5%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000ffDano de [Flamen] +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. para Cabeça^000000",
+			"Equipa em: ^777777Topo^000000",
+			"DEF: ^77777710^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777710^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
 	[400380] = {
 		unidentifiedDisplayName = "Equip. para Cabeça",
 		unidentifiedResourceName = "헬름",
@@ -359188,6 +361547,138 @@ tbl = {
 			"Nível do Equip.: ^7777772^000000",
 			"Nível necessário: ^777777215^000000",
 			"Classes: ^777777Engenheiros e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
+	[400383] = {
+		unidentifiedDisplayName = "Equip. para Cabeça",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Coroa Ambivalente Abissal",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Cora usada por Anjos e Demônios para espalhar a bondade e a maldade.",
+			"--------------------------",
+			"A cada 3 refinos:",
+			"^0000FFDano físico contra todas as raças +5%.^000000",
+			"A cada 4 refinos:",
+			"^0000FFDano físico à distância +7%.^000000",
+			"^0000FFDano físico corpo a corpo +7%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000FFTEN +50.^000000",
+			"Refino +9 ou mais:",
+			"^0000FFCRÍT +5.^000000",
+			"^0000FFVelocidade de ataque +5%.^000000",
+			"Refino +11 ou mais:",
+			"^0000FFDano físico +5%.^000000",
+			"^0000FFConjuração fixa -0,3 segundos.^000000",
+			"--------------------------",
+			"^CC3D3DGrau D ou mais:^000000",
+			"^0000FFHP máx. +5%.^000000",
+			"^CC3D3DGrau C ou mais:^000000",
+			"^0000FFP.ATQ e S.ATQM +3.^000000",
+			"^CC3D3DGrau B ou mais:^000000",
+			"^0000FFCON e FEI +2.^000000",
+			"^0000FFP.ATQ e S.ATQM +2 adicional.^000000",
+			"^CC3D3DGrau A ou mais:^000000",
+			"^0000FFTEN e TENM +50.^000000",
+			"Refino +12 ou mais:",
+			"^0000FFConjuração fixa -0,2 segundos adicional.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Arco Infernal^000000",
+			"A cada 3 refinos da arma:",
+			"^0000FFDano de [Disparo em Cadeia] +4%.^000000",
+			"^0000FFDano de [Rajada Frenética] +5%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000FFDano de [Disparo em Cadeia] +10%.^000000",
+			"--------------------------",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Punhal Celestial^000000",
+			"A cada 3 refinos da arma:",
+			"^0000FFDano de [Ofensiva Abissal] +4%.^000000",
+			"^0000FFDano de [Esfaquear] +5%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000FFDano de [Ofensiva Abissal] +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. para Cabeça^000000",
+			"Equipa em: ^777777Topo^000000",
+			"DEF: ^77777710^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777710^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Mandraques e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 2332,
+		costume = false
+	},
+	[400386] = {
+		unidentifiedDisplayName = "Equip. para Cabeça",
+		unidentifiedResourceName = "헬름",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Coroa Ambivalente Oriental",
+		identifiedResourceName = "GoodnEvil_Circlet",
+		identifiedDescriptionName = {
+			"Cora usada por Anjos e Demônios para espalhar a bondade e a maldade.",
+			"--------------------------",
+			"A cada 3 refinos:",
+			"^0000ffDano físico e mágico contra todas as raças +5%.^000000",
+			"A cada 4 refinos:",
+			"^0000ffDano físico à distância +7%.^000000",
+			"^0000ffDano mágico de todas as propriedades +7%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000ffTEN +50.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffPós-conjuração -5%.^000000",
+			"^0000ffConjuração variável -5%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano físico e mágico +5%.^000000",
+			"^0000ffConjuração fixa -0,3 segundos.^000000",
+			"--------------------------",
+			"^CC3D3DGrau D ou mais:^000000",
+			"^0000ffHP máx. +5%.^000000",
+			"^CC3D3DGrau C ou mais:^000000",
+			"^0000ffP.ATQ e S.ATQM +3.^000000",
+			"^CC3D3DGrau B ou mais:^000000",
+			"^0000ffPOD e FEI +2.^000000",
+			"^0000ffP.ATQ e S.ATQM +2 adicional.^000000",
+			"^CC3D3DGrau A ou mais:^000000",
+			"^0000ffTEN e TENM +50.^000000",
+			"Refino +12 ou mais:",
+			"^0000ffConjuração fixa -0,2 segundos adicional.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Tsume Infernal^000000",
+			"A cada 3 refinos da arma:",
+			"^0000ffDano de [Mahou da Escuridão] +4%.^000000",
+			"^0000ffDano de [Mahou da Chama Vermelha] +5%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000ffDano de [Mahou da Escuridão] +10%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Shuriken Celestial^000000",
+			"A cada 3 refinos da arma:",
+			"^0000ffDano de [Huuma Andarilho] +4%.^000000",
+			"^0000ffDano de [Huuma Aderente] +5%.^000000",
+			"Arma de Grau B ou mais:",
+			"^0000ffDano de [Huuma Andarilho] +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Equip. para Cabeça^000000",
+			"Equipa em: ^777777Topo^000000",
+			"DEF: ^77777710^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777710^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Shinkiro, Shiranui e evoluções^000000"
 		},
 		slotCount = 1,
 		ClassNum = 2332,
@@ -359787,6 +362278,29 @@ tbl = {
 		},
 		slotCount = 0,
 		ClassNum = 417,
+		costume = true
+	},
+	[400633] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Chapéu Multiclasse Azul",
+		identifiedResourceName = "Chic_Peony",
+		identifiedDescriptionName = {
+			"Apesar de ser algo considerado impossível no mundo de Rune-Midgard, muitos aventureiros já sonharam em como seria poder seguir o caminho de duas classes diferentes. Pensando nisso, a estilista Peônia criou esse belo chapéu de Bruxo-Arcebispo. Como marca registrada, ele ainda leva a flor que dá nome à criativa estilista.",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Topo^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2380,
 		costume = true
 	},
 	[400656] = {
@@ -360651,10 +363165,10 @@ tbl = {
 			"Um lendário dragão celestial, guardião das águas e das antigas criaturas aladas. Cada respiração que ele toma está imbuída do poder dos céus; demonstre reverência e caminhe com cautela, caso venha a encontrar seu olhar penetrante.",
 			"--------------------------",
 			"[^CD3278Durante o Evento^000000]",
-			"^0000ffTaxa de DROP +5%.^000000",
-			"^0000ffTodos os atributos +5.^000000",
-			"^0000ffVelocidade de ataque +5%.^000000",
-			"^0000ffEXP adquirida ao derrotar monstros +5%.^000000",
+			"^0000FFTaxa de DROP +10%.^000000",
+			"^0000FFTodos os atributos +5.^000000",
+			"^0000FFVelocidade de ataque +5%.^000000",
+			"^0000FFEXP adquirida ao derrotar monstros +5%.^000000",
 			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Topo^000000",
@@ -361629,19 +364143,20 @@ tbl = {
 		costume = true
 	},
 	[410051] = {
-		unidentifiedDisplayName = "Equipamento Visual",
+		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "햇",
 		unidentifiedDescriptionName = {
-			"Item não identificado. Para identificá-lo, use uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Mini Geada",
+		identifiedDisplayName = "[Visual] Neve Cintilante",
 		identifiedResourceName = "C_Falling_Snow",
 		identifiedDescriptionName = {
-			"Nem todos podem brincar na neve, e em algumas cidades de Midgard sequer neva.",
-			"Por isso, uma grande Arquimaga chamada Else criou esse incrível visual que deixa o clima bem geladinho ao seu redor!",
-			"-------------------------",
+			"Nem todos podem brincar na neve, e em algumas cidades de Midgard sequer neva. Por isso, uma grande Arquimaga chamada Else criou esse incrível visual que deixa o clima bem geladinho ao seu redor!",
+			"--------------------------",
 			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
-			"-------------------------",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Meio^000000",
 			"Peso: ^7777770^000000",
@@ -362460,6 +364975,126 @@ tbl = {
 		ClassNum = 2251,
 		costume = true
 	},
+	[410145] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Agnes Mini",
+		identifiedResourceName = "C_Agnes_Mini",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: A rica herdeira quer uma vida tranquila.",
+			"Agnes Lugenburg",
+			"\"Não acham que tem algo suspeito?\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Meio^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2254,
+		costume = true
+	},
+	[410146] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Debris Mini",
+		identifiedResourceName = "C_Debris_Mini",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: Plantas ornamentais fáceis de cultivar (Guia prático)",
+			"Debris",
+			"\"Popo, não é assim que se rega.\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Meio^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2255,
+		costume = true
+	},
+	[410147] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Elena Mini",
+		identifiedResourceName = "C_ElenaVolkova_Mini",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: Elena Volkova, a grande chama",
+			"Elena Volkova",
+			"\"Conto com vocês, soldados!\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Meio^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2256,
+		costume = true
+	},
+	[410148] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Elumina Mini",
+		identifiedResourceName = "C_Elumina_Mini",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: Elena Volkova, a grande chama",
+			"Elumina",
+			"\"Você manda bem na magia, mas é ainda melhor com máquinas!\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Meio^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2257,
+		costume = true
+	},
+	[410149] = {
+		unidentifiedDisplayName = "Laço",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Não identificado. Use uma [Lupa] para identificá-lo."
+		},
+		identifiedDisplayName = "Visual Eisen Mini",
+		identifiedResourceName = "C_Berner_Mini",
+		identifiedDescriptionName = {
+			"Um item da série de autômatos da equipe editorial da Coleção Fantástica.",
+			"Livro de RV: Diário de fuga de um cientista",
+			"Eisen Werner",
+			"\"Nabi, comece a gravar\"",
+			"",
+			"Este item só pode ser obtido por troca.",
+			"Tipo : ^777777Equipamento visual^000000 DEF : ^7777770^000000",
+			"Posição : ^777777Meio^000000 Peso : ^7777770^000000",
+			"Nível necessário : ^7777771^000000",
+			"Classes : ^777777Todas as classes^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2258,
+		costume = true
+	},
 	[410156] = {
 		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "리본",
@@ -363083,13 +365718,15 @@ tbl = {
 		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "리본",
 		unidentifiedDescriptionName = {
-			"Item desconhecido. Pode ser identificado com uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Castiçal de Pajem",
+		identifiedDisplayName = "[Visual] Castiçal Floral",
 		identifiedResourceName = "C_Bird_Cage_Candle_Hold",
 		identifiedDescriptionName = {
-			"Coronel Mostarda, na biblioteca com o Castiçal Pajem, apenas iluminando o ambiente. Ou achou que seria outra coisa?",
-			"-------------------------",
+			"Um suporte para vela projetado no formato de uma gaiola. Apresenta um design elegante com uma estética antiga e vistosa.",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Meio^000000",
 			"Peso: ^7777770^000000",
@@ -363707,6 +366344,29 @@ tbl = {
 		ClassNum = 2748,
 		costume = true
 	},
+	[410556] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "리본",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Pinguim-Imperador",
+		identifiedResourceName = "C_Emperor_Penguin",
+		identifiedDescriptionName = {
+			"O maior pinguim já conhecido agora resolveu acompanhar sua jornada em Rune-Midgard! Ele anda pra lá e pra cá, onde você for!",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Meio^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 2790,
+		costume = true
+	},
 	[410574] = {
 		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "리본",
@@ -363979,12 +366639,12 @@ tbl = {
 		identifiedDescriptionName = {
 			"Orelhas de coelho adornadas com um pequeno jardim em miniatura na sua cabeça.",
 			"--------------------------",
-			"^0000ffHabilita [Sentido Sobrenatural] e [Identificar Item] nv.1.^000000",
+			"^0000FFHabilita [Sentido Sobrenatural] e [Identificar Item] nv.1.^000000",
 			"--------------------------",
 			"Tipo: ^777777Equip. para Cabeça^000000",
 			"Equipa em: ^777777Meio^000000",
 			"DEF: ^7777770^000000 DEFM: ^7777770^000000",
-			"Peso: ^7777770^000000",
+			"Peso: ^77777710^000000",
 			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
@@ -377024,6 +379684,51 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[470207] = {
+		unidentifiedDisplayName = "Calçado",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Bota Ambivalente Divina",
+		identifiedResourceName = "FateSin_Boots_CD",
+		identifiedDescriptionName = {
+			"Botas usadas na batalha dos Anjos contra Demônios.",
+			"--------------------------",
+			"^0000ffHP máx. +500.^000000",
+			"^0000ffSP máx. +100.^000000",
+			"--------------------------",
+			"A cada 2 refinos:",
+			"^0000ffHP e SP máx. +1%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000ffDano físico +7%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano físico corpo a corpo +10%.^000000",
+			"^0000ffDano mágico de todas as propriedades +10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffTEN e TENM +50.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano físico e mágico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffP.ATQ e S.ATQM +7.^000000",
+			"Grau A ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos adicional.^000000",
+			"--------------------------",
+			"Tipo: ^777777Calçado^000000",
+			"DEF: ^77777720^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777760^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777210^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
 	[470221] = {
 		unidentifiedDisplayName = "Calçado",
 		unidentifiedResourceName = "슈즈",
@@ -377064,6 +379769,96 @@ tbl = {
 			"Nível do Equip.: ^7777772^000000",
 			"Nível necessário: ^777777210^000000",
 			"Classes: ^777777Engenheiros e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[470223] = {
+		unidentifiedDisplayName = "Calçado",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Bota Ambivalente Oriental",
+		identifiedResourceName = "FateSin_Boots_SS",
+		identifiedDescriptionName = {
+			"Botas usadas na batalha dos Anjos contra Demônios.",
+			"--------------------------",
+			"^0000ffHP máx. +500.^000000",
+			"^0000ffSP máx. +100.^000000",
+			"--------------------------",
+			"A cada 2 refinos:",
+			"^0000ffHP e SP máx. +1%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000ffDano físico +7%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano físico corpo a corpo +10%.^000000",
+			"^0000ffDano mágico de todas as propriedades +10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffTEN e TENM +50.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano físico e mágico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffP.ATQ e S.ATQM +7.^000000",
+			"Grau A ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos adicional.^000000",
+			"--------------------------",
+			"Tipo: ^777777Calçado^000000",
+			"DEF: ^77777720^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777760^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777210^000000",
+			"Classes: ^777777Shinkiro, Shiranui e evoluções^000000"
+		},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[470224] = {
+		unidentifiedDisplayName = "Calçado",
+		unidentifiedResourceName = "슈즈",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Bota Ambivalente Abissal",
+		identifiedResourceName = "FateSin_Boots_ABC",
+		identifiedDescriptionName = {
+			"Botas usadas na batalha dos Anjos contra Demônios.",
+			"--------------------------",
+			"^0000ffHP máx. +500.^000000",
+			"^0000ffSP máx. +100.^000000",
+			"--------------------------",
+			"A cada 2 refinos:",
+			"^0000ffHP e SP máx. +1%.^000000",
+			"--------------------------",
+			"Refino +7 ou mais:",
+			"^0000ffDano físico +7%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano físico à distância +10%.^000000",
+			"^0000ffDano físico corpo a corpo +10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffTEN e TENM +50.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano físico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffP.ATQ e S.ATQM +7.^000000",
+			"Grau A ou mais:",
+			"^0000ffConjuração fixa -0,5 segundos adicional.^000000",
+			"--------------------------",
+			"Tipo: ^777777Calçado^000000",
+			"DEF: ^77777720^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777760^000000",
+			"Nível do Equip.: ^7777772^000000",
+			"Nível necessário: ^777777210^000000",
+			"Classes: ^777777Mandraques e evoluções^000000"
 		},
 		slotCount = 1,
 		ClassNum = 0,
@@ -378122,21 +380917,19 @@ tbl = {
 		costume = false
 	},
 	[480055] = {
-		unidentifiedDisplayName = "Equipamento Visual",
+		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "후드",
 		unidentifiedDescriptionName = {
-			"Item não identificado. Você pode identificá-lo usando uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "Asas Encantadas de Rudra",
+		identifiedDisplayName = "[Visual] Asas Esvoaçantes de Rudra",
 		identifiedResourceName = "루드라의날개",
 		identifiedDescriptionName = {
-			"Asas abençoadas por Rudra , O Deus Ancestral. As pétalas flamejantes que escapam desta asa são o sinal do poder e determinação de seu Deus.",
-			"-------------------------",
+			"Asas abençoadas por Rudra. As plumas flamejantes que escapam desta asa são o sinal do poder e determinação de seu Deus.",
+			"--------------------------",
 			"^008080Exibe o visual nas costas do personagem.^000000",
-			"-------------------------",
-			"^ff0000Atenção! Esse item não pode ser negociado, derrubado no chão e nem colocado no carrinho, mas pode ser transferido para o armazém.^000000",
-			"-------------------------",
-			"Tipo: ^777777Visual ^000000",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Capa^000000",
 			"Peso: ^7777770^000000",
 			"Nível necessário: ^7777771^000000",
@@ -380196,12 +382989,26 @@ tbl = {
 		costume = true
 	},
 	[480204] = {
-		unidentifiedDisplayName = "",
+		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "후드",
-		unidentifiedDescriptionName = {""},
-		identifiedDisplayName = "",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Sino Espalhafatoso Azul",
 		identifiedResourceName = "C_Back_Ribbon_Bell_BU",
-		identifiedDescriptionName = {""},
+		identifiedDescriptionName = {
+			"Um laçarote azulado que traz a alegria e os sons angelicais de um sininho por onde você passa. Com ele, fica fácil você lembrar de ativar o sininho, como todo mundo pede para você fazer.",
+			"--------------------------",
+			"^008080Exibe o visual nas costas do personagem.^000000",
+			"--------------------------",
+			"^0000FFTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
 		slotCount = 0,
 		ClassNum = 135,
 		costume = true
@@ -380408,15 +383215,17 @@ tbl = {
 		unidentifiedDisplayName = "Visual",
 		unidentifiedResourceName = "후드",
 		unidentifiedDescriptionName = {
-			"Item desconhecido. Pode ser identificado com uma [Lupa]."
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
 		},
-		identifiedDisplayName = "[Visual] Mochila Gigante de Angeling",
+		identifiedDisplayName = "[Visual] Angeling Gigante",
 		identifiedResourceName = "C_Giant_Angeling",
 		identifiedDescriptionName = {
-			"Além de ser extremamente fofa, essa mochila pode ser usada como travesseiro durante longas jornadas!",
-			"-------------------------",
+			"Uma mochila gigantesca inspirada no Angeling! Além de ser extremamente fofa, pode ser usada como travesseiro durante longas jornadas!",
+			"--------------------------",
 			"^008080Exibe o visual nas costas do personagem.^000000",
-			"-------------------------",
+			"--------------------------",
+			"^0000ffTrocável pelo Baú de Pedras Visuais 26 na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Capa^000000",
 			"Peso: ^7777770^000000",
@@ -381201,7 +384010,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Item desconhecido. Pode ser identificado com uma [Lupa]."
 		},
-		identifiedDisplayName = "Brilho da Lua Minguante",
+		identifiedDisplayName = "[Visual] Brilho da Lua Minguante",
 		identifiedResourceName = "C_Loli_Ruri_Moon_B",
 		identifiedDescriptionName = {
 			"A lenda conta que uma Loli Ruri, mais forte que as demais, decidiu fazer uma oferenda durante a Lua Azul. Como recompensa, seus poderes aumentaram, mas a jovem nunca mais foi vista em Nifflheim...",
@@ -382315,7 +385124,7 @@ tbl = {
 		identifiedDescriptionName = {
 			"Asas sombrias que se abrem como uma força sobrenatural. Sussurros de mistérios de um mundo oculto ressoam, suaves e potentes, a cada movimento.",
 			"--------------------------",
-			"^0000ffTrocável pelo Baú de Pedras Visuais x na^000000 <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"^0000FFExibe o visual nas costas do personagem.^000000",
 			"--------------------------",
 			"Tipo: ^777777Visual^000000",
 			"Equipa em: ^777777Capa^000000",
@@ -382416,6 +385225,29 @@ tbl = {
 		},
 		slotCount = 0,
 		ClassNum = 2828,
+		costume = true
+	},
+	[480810] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Magnus Dominus",
+		identifiedResourceName = "Magnus_Dominus",
+		identifiedDescriptionName = {
+			"Representação da manifestação do Deus de todos os deuses.",
+			"--------------------------",
+			"^008080Exibe o visual nas costas do personagem.^000000",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 307,
 		costume = true
 	},
 	[480812] = {
@@ -382822,6 +385654,75 @@ tbl = {
 		ClassNum = 314,
 		costume = true
 	},
+	[480866] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Pentáculo Dourado",
+		identifiedResourceName = "C_Qualifier26_1st",
+		identifiedDescriptionName = {
+			"Um misterioso pentáculo mágico que irradia estrelas. Dizem que é concedido a indivíduos especiais que alcançaram uma vitória honrosa em batalha.",
+			"--------------------------",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[480867] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Pentáculo Escarlate",
+		identifiedResourceName = "C_Qualifier26_2nd",
+		identifiedDescriptionName = {
+			"Um misterioso pentáculo mágico que irradia estrelas. Dizem que é concedido a indivíduos especiais que tiveram lutas honrosas.",
+			"--------------------------",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
+	[480868] = {
+		unidentifiedDisplayName = "Visual",
+		unidentifiedResourceName = "후드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "[Visual] Pentáculo Bronze",
+		identifiedResourceName = "C_Qualifier26_3rd",
+		identifiedDescriptionName = {
+			"Um misterioso pentáculo mágico que irradia estrelas. Dizem que é concedido a indivíduos especiais que participaram em lutas honrosas.",
+			"--------------------------",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
+			"--------------------------",
+			"Tipo: ^777777Visual^000000",
+			"Equipa em: ^777777Capa^000000",
+			"Peso: ^7777770^000000",
+			"Nível necessário: ^7777771^000000",
+			"Classes: ^777777Todas^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = true
+	},
 	[480926] = {
 		unidentifiedDisplayName = "Capa",
 		unidentifiedResourceName = "후드",
@@ -383087,7 +385988,7 @@ tbl = {
 			"--------------------------",
 			"Tipo: ^777777Capa^000000",
 			"DEF: ^7777770^000000 DEFM: ^7777770^000000",
-			"Peso: ^7777770^000000",
+			"Peso: ^77777750^000000",
 			"Nível necessário: ^7777771^000000",
 			"Classes: ^777777Todas^000000"
 		},
@@ -386700,6 +389601,56 @@ tbl = {
 		identifiedDisplayName = "",
 		identifiedResourceName = "Noblesse_oblige",
 		identifiedDescriptionName = {""},
+		slotCount = 1,
+		ClassNum = 0,
+		costume = false
+	},
+	[490208] = {
+		unidentifiedDisplayName = "Acessório",
+		unidentifiedResourceName = "링",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Anel do Palácio",
+		identifiedResourceName = "Shield_Ring",
+		identifiedDescriptionName = {
+			"Anel usado por Guardiões Reais que protegem o Palácio Real de Prontera.",
+			"--------------------------",
+			"^0000ffHP máx. +10%.^000000",
+			"^0000ffDano físico e mágico contra todas as raças +10%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Lindy Hop]^000000",
+			"^0000ffRecarga de [Impacto Flamejante] -1,5 segundos.^000000",
+			"A cada 2 refinos da arma:",
+			"^0000ffDano físico corpo a corpo +3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Jovem Girassol]^000000",
+			"^0000ffDano de [Tetra Vortex] +30%.^000000",
+			"A cada 2 refinos da arma:",
+			"^0000ffDano mágico contra oponentes de todas as propriedades +4%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Juliette de Rachel]^000000",
+			"^0000ffRecarga de [Garra Sombria] -8 segundos.^000000",
+			"A cada 2 refinos da arma:",
+			"^0000ffDano físico corpo a corpo +3%.^000000",
+			"--------------------------",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09[Carta Jack Wolf]^000000",
+			"^0000ffDano físico e mágico contra monstros Normais e Chefes +10%.^000000",
+			"Ao realizar ataques físicos:",
+			"^0000ff3% de chance de ativar [ATQ +200] por 10 segundos.^000000",
+			"Ao realizar ataques mágicos:",
+			"^0000ff3% de chance de ativar [ATQM +200] por 10 segundos.^000000",
+			"--------------------------",
+			"Tipo: ^777777Acessório^000000",
+			"DEF: ^7777770^000000 DEFM: ^7777770^000000",
+			"Peso: ^77777710^000000",
+			"Nível necessário: ^777777100^000000",
+			"Classes: ^777777Todas^000000"
+		},
 		slotCount = 1,
 		ClassNum = 0,
 		costume = false
@@ -394339,6 +397290,54 @@ tbl = {
 		ClassNum = 15,
 		costume = false
 	},
+	[540060] = {
+		unidentifiedDisplayName = "Livro",
+		unidentifiedResourceName = "북",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Manuscrito Celestial",
+		identifiedResourceName = "Fate_MagicBook",
+		identifiedDescriptionName = {
+			"Arma criada por um anjo de luz. Parece instigar o usuário a fazer uma bondade.",
+			"--------------------------",
+			"^0000ffFEI +2.^000000",
+			"^0000ffDano mágico +5%.^000000",
+			"^0000ffDano de [Execução Aurora] +5%.^000000",
+			"--------------------------",
+			"Refino +5 ou mais:",
+			"^0000ffDano de [Execução Aurora] +10% adicional.^000000",
+			"Refino +7 ou mais:",
+			"^0000ffDano mágico de propriedade Água e Terra +5%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano de [Execução Aurora] +10% adicional.^000000",
+			"Refino +10 ou mais:",
+			"^0000ffConjuração variável -10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano de [Tremor de Terra] +15%.^000000",
+			"^0000ffDano de [Execução Aurora] +5% adicional.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffDano mágico de propriedade Água e Terra +10% adicional.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano mágico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffDano mágico contra todas as raças +10%.^000000",
+			"Grau A ou mais:",
+			"^0000ffDano mágico contra todas as propriedades +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Livro^000000",
+			"ATQ: ^77777760^000000 ATQM: ^777777220^000000",
+			"Nota: ^777777Indestrutível em batalha^000000",
+			"Peso: ^77777780^000000",
+			"Nível da arma: ^7777775^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Elementalistas e evoluções^000000"
+		},
+		slotCount = 2,
+		ClassNum = 15,
+		costume = false
+	},
 	[540099] = {
 		unidentifiedDisplayName = "Livro",
 		unidentifiedResourceName = "북",
@@ -396821,6 +399820,54 @@ tbl = {
 			"Nível da arma: ^7777775^000000",
 			"Nível necessário: ^777777190^000000",
 			"Classes: ^777777Superaprendizes e evoluções^000000"
+		},
+		slotCount = 2,
+		ClassNum = 69,
+		costume = false
+	},
+	[550088] = {
+		unidentifiedDisplayName = "Cajado",
+		unidentifiedResourceName = "롯드",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Férula Celestial",
+		identifiedResourceName = "Fate_HolyStick",
+		identifiedDescriptionName = {
+			"Arma criada por um anjo de luz. Parece instigar o usuário a fazer uma bondade.",
+			"--------------------------",
+			"^0000ffFEI +2.^000000",
+			"^0000ffDano mágico +5%.^000000",
+			"^0000ffDano de [Flamen] +5%.^000000",
+			"--------------------------",
+			"Refino +5 ou mais:",
+			"^0000ffDano de [Flamen] +10% adicional.^000000",
+			"Refino +7 ou mais:",
+			"^0000ffDano mágico de propriedade Sagrado +5%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano de [Flamen] +10% adicional.^000000",
+			"Refino +10 ou mais:",
+			"^0000ffPós-conjuração -10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano de [Arbitrium] +15%.^000000",
+			"^0000ffDano de [Flamen] +5% adicional.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffDano mágico de propriedade Sagrado +10% adicional.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano mágico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffDano mágico contra todas as raças +10%.^000000",
+			"Grau A ou mais:",
+			"^0000ffDano mágico contra todas as propriedades +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Cajado^000000",
+			"ATQ: ^77777760^000000 ATQM: ^777777220^000000",
+			"Nota: ^777777Indestrutível em batalha^000000",
+			"Peso: ^777777100^000000",
+			"Nível da arma: ^7777775^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Cardeais e evoluções^000000"
 		},
 		slotCount = 2,
 		ClassNum = 69,
@@ -405398,6 +408445,54 @@ tbl = {
 		EffectID = 1869,
 		costume = false
 	},
+	[650033] = {
+		unidentifiedDisplayName = "Shuriken Huuma",
+		unidentifiedResourceName = "풍마_편익",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Tsume Infernal",
+		identifiedResourceName = "Sins_Huuma",
+		identifiedDescriptionName = {
+			"Arma criada por um anjo caído. Parece instigar o usuário a cometer um pecado.",
+			"--------------------------",
+			"^0000ffFEI +2.^000000",
+			"^0000ffDano mágico +5%.^000000",
+			"^0000ffDano de [Mahou da Escuridão] +5%.^000000",
+			"--------------------------",
+			"Refino +5 ou mais:",
+			"^0000ffDano de [Mahou da Escuridão] +10% adicional.^000000",
+			"Refino +7 ou mais:",
+			"^0000ffDano mágico de propriedade Fogo e Sombrio +5%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano de [Mahou da Escuridão] +10% adicional.^000000",
+			"Refino +10 ou mais:",
+			"^0000ffConjuração variável -10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano de [Mahou da Chama Vermelha] +15%.^000000",
+			"^0000ffDano de [Mahou da Escuridão] +5% adicional.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffDano mágico de propriedade Fogo e Sombrio +10% adicional.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano mágico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffDano mágico contra todas as raças +10%.^000000",
+			"Grau A ou mais:",
+			"^0000ffDano mágico contra todas as propriedades +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Shuriken Huuma^000000",
+			"ATQ: ^777777100^000000 ATQM: ^777777330^000000",
+			"Nota: ^777777Indestrutível em batalha^000000",
+			"Peso: ^777777200^000000",
+			"Nível da arma: ^7777775^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Shinkiro, Shiranui e evoluções^000000"
+		},
+		slotCount = 2,
+		ClassNum = 22,
+		costume = false
+	},
 	[650034] = {
 		unidentifiedDisplayName = "Shuriken Huuma",
 		unidentifiedResourceName = "풍마_편익",
@@ -407637,6 +410732,53 @@ tbl = {
 		slotCount = 1,
 		ClassNum = 17,
 		EffectID = 1869,
+		costume = false
+	},
+	[800026] = {
+		unidentifiedDisplayName = "Pistola",
+		unidentifiedResourceName = "식스슈터",
+		unidentifiedDescriptionName = {
+			"Item desconhecido. Para identificá-lo, use uma [Lupa]."
+		},
+		identifiedDisplayName = "Facínora Infernal",
+		identifiedResourceName = "Sins_Revolver",
+		identifiedDescriptionName = {
+			"Arma criada por um anjo caído. Parece instigar o usuário a cometer um pecado.",
+			"--------------------------",
+			"^0000ffCON +2.^000000",
+			"^0000ffDano físico +5%.^000000",
+			"^0000ffDano de [Tiro Único] +5%.^000000",
+			"--------------------------",
+			"Refino +5 ou mais:",
+			"^0000ffDano de [Tiro Único] +10% adicional.^000000",
+			"Refino +7 ou mais:",
+			"^0000ffDano físico à distância +5%.^000000",
+			"Refino +9 ou mais:",
+			"^0000ffDano de [Tiro Único] +10% adicional.^000000",
+			"Refino +10 ou mais:",
+			"^0000ffVelocidade de ataque +10%.^000000",
+			"Refino +11 ou mais:",
+			"^0000ffDano de [Tiro Único] +5% adicional.^000000",
+			"^0000ffDano físico à distância +15% adicional.^000000",
+			"--------------------------",
+			"Grau D ou mais:",
+			"^0000ffDano físico à distância +10% adicional.^000000",
+			"Grau C ou mais:",
+			"^0000ffDano físico contra todos os tamanhos +10%.^000000",
+			"Grau B ou mais:",
+			"^0000ffDano físico contra todas as raças +10%.^000000",
+			"Grau A ou mais:",
+			"^0000ffDano físico contra todas as propriedades +10%.^000000",
+			"--------------------------",
+			"Tipo: ^777777Pistola^000000",
+			"ATQ: ^777777250^000000 ATQM: ^7777770^000000",
+			"Peso: ^777777200^000000",
+			"Nível da arma: ^7777775^000000",
+			"Nível necessário: ^777777215^000000",
+			"Classes: ^777777Guerrilheiros e evoluções^000000"
+		},
+		slotCount = 2,
+		ClassNum = 17,
 		costume = false
 	},
 	[810000] = {
@@ -417056,25 +420198,27 @@ tbl = {
 		unidentifiedDisplayName = "Fragmento de Ametista",
 		unidentifiedResourceName = "Ep18_Amethyst_Fragment",
 		unidentifiedDescriptionName = {
-			"Fragmentos de ametista são frequentemente encontrados nas proximidades do Cânion de Oz e da Floresta do Lobo Cinzento.",
-			"Os moradores locais costumam usá-los para fazer acessórios e outros itens, ou oferecê-los como presentes em sinal de gratidão.",
-			"Parece haver um colecionador que reúne Fragmentos de Ametista.",
-			"Onde obter:",
+			"Fragmento de ametista frequentemente encontrado nas proximidades do Cânion de Oz e da Floresta do Lobo Cinzento.",
+			"Os nativos costumam usá-lo para fazer acessórios e coisas do tipo, ou oferecem como presente em sinal de gratidão.",
+			"Parece que existem pessoas interessadas nele.",
+			"--------------------------",
 			"<TIPBOX>[Episódio 18]<INFO>4216</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Emmet]<INFO>wolfvill,164,137,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Fragmento de Ametista",
 		identifiedResourceName = "Ep18_Amethyst_Fragment",
 		identifiedDescriptionName = {
-			"Fragmentos de ametista são frequentemente encontrados nas proximidades do Cânion de Oz e da Floresta do Lobo Cinzento.",
-			"Os moradores locais costumam usá-los para fazer acessórios e outros itens, ou oferecê-los como presentes em sinal de gratidão.",
-			"Parece haver um colecionador que reúne Fragmentos de Ametista.",
-			"Onde obter:",
+			"Fragmento de ametista frequentemente encontrado nas proximidades do Cânion de Oz e da Floresta do Lobo Cinzento.",
+			"Os nativos costumam usá-lo para fazer acessórios e coisas do tipo, ou oferecem como presente em sinal de gratidão.",
+			"Parece que existem pessoas interessadas nele.",
+			"--------------------------",
 			"<TIPBOX>[Episódio 18]<INFO>4216</INFO></TIPBOX>",
-			"Troca por recompensas:",
+			"--------------------------",
 			"<NAVI>[Emmet]<INFO>wolfvill,164,137,0,101,0</INFO></NAVI>",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -419547,8 +422691,9 @@ tbl = {
 			"Embora pareça gelo, na verdade é um cristal de energia.",
 			"Também é usada como moeda em toda Issgard.",
 			"--------------------------",
-			"<NAVI>[Castelo de Gelo]<INFO>icas_in,181,64,0,100,0,0</INFO></NAVI>",
 			"<TIPBOX>[Episódio 19]<INFO>4257</INFO></TIPBOX>",
+			"--------------------------",
+			"<NAVI>[Castelo de Gelo]<INFO>icas_in,181,64,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
@@ -419559,8 +422704,9 @@ tbl = {
 			"Embora pareça gelo, na verdade é um cristal de energia.",
 			"Também é usada como moeda em toda Issgard.",
 			"--------------------------",
-			"<NAVI>[Castelo de Gelo]<INFO>icas_in,181,64,0,100,0,0</INFO></NAVI>",
 			"<TIPBOX>[Episódio 19]<INFO>4257</INFO></TIPBOX>",
+			"--------------------------",
+			"<NAVI>[Castelo de Gelo]<INFO>icas_in,181,64,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
@@ -421106,6 +424252,26 @@ tbl = {
 			"Utilizada como alimento pelos Nevento.",
 			"Será que se pode sequer cozinhar?",
 			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000709] = {
+		unidentifiedDisplayName = "Neve Branca",
+		unidentifiedResourceName = "냉기입김",
+		unidentifiedDescriptionName = {
+			"Um monte de neve fresca coletada e compactada.",
+			"Cuidado para não deixar derreter.",
+			"^ff0000(Este item será removido ao término do evento.)^000000"
+		},
+		identifiedDisplayName = "Neve Branca",
+		identifiedResourceName = "냉기입김",
+		identifiedDescriptionName = {
+			"Um monte de neve fresca coletada e compactada.",
+			"Cuidado para não deixar derreter.",
+			"^ff0000(Este item será removido ao término do evento.)^000000",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -426186,25 +429352,25 @@ tbl = {
 		costume = false
 	},
 	[1000855] = {
-		unidentifiedDisplayName = "Pedra de Critical (Dual)",
+		unidentifiedDisplayName = "Pedra de CRÍT +10 (Dual)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
-			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000FFCRÍT +10.^000000",
-			"^0000FFDano crítico +10%.^000000",
+			"^0000ffCRÍT +10.^000000",
+			"^0000ffDano crítico +10%.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
-		identifiedDisplayName = "Pedra de Critical (Dual)",
+		identifiedDisplayName = "Pedra de CRÍT +10 (Dual)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
-			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000FFCRÍT +10.^000000",
-			"^0000FFDano crítico +10%.^000000",
+			"^0000ffCRÍT +10.^000000",
+			"^0000ffDano crítico +10%.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -426213,23 +429379,412 @@ tbl = {
 		costume = false
 	},
 	[1000856] = {
-		unidentifiedDisplayName = "Pedra de CON (Dual)",
+		unidentifiedDisplayName = "Pedra de CON +5 (Dual)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
-			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
 			"^0000ffCON +5.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
-		identifiedDisplayName = "Pedra de CON (Dual)",
+		identifiedDisplayName = "Pedra de CON +5 (Dual)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
-			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
 			"^0000ffCON +5.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000857] = {
+		unidentifiedDisplayName = "Pedra de Arcebispo (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Clementia]:",
+			"^0000ffPós-conjuração -3%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico contra todos os tamanhos +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Arcebispo (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Clementia]:",
+			"^0000ffPós-conjuração -3%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico contra todos os tamanhos +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000858] = {
+		unidentifiedDisplayName = "Pedra de Arcebispo (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Lauda Agnus]:",
+			"^0000ffConjuração variável -3%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano de [Adoramus] +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano de [Judex] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Arcebispo (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Lauda Agnus]:",
+			"^0000ffConjuração variável -3%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano de [Adoramus] +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano de [Judex] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000859] = {
+		unidentifiedDisplayName = "Pedra de Arcebispo (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Expiatio]:",
+			"^0000ffConjuração fixa -0,1 segundo.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico contra todas as raças de monstros +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Arcebispo (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Expiatio]:",
+			"^0000ffConjuração fixa -0,1 segundo.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo (Capa)^000000",
+			"^0000ffDano mágico contra todas as raças de monstros +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Arcebispo II (Capa)^000000",
+			"^0000ffDano mágico de todas as propriedades +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000860] = {
+		unidentifiedDisplayName = "Pedra de Sentinela (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada 2 níveis de [Táticas de Sobrevivência]",
+			"^0000FFPós-conjuração -1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Sentinela (Capa)^000000",
+			"^0000FFRecarga de [Ilimitar] -45 segundos.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Sentinela II (Capa)^000000",
+			"^0000FFDano de [Tiro Preciso] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sentinela (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada 2 níveis de [Táticas de Sobrevivência]",
+			"^0000FFPós-conjuração -1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Sentinela (Capa)^000000",
+			"^0000FFRecarga de [Ilimitar] -45 segundos.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Sentinela II (Capa)^000000",
+			"^0000FFDano de [Tiro Preciso] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000861] = {
+		unidentifiedDisplayName = "Pedra de Sentinela (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Perícia com Armadilha]:",
+			"^0000ffConjuração variável -1%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffDano de [Tempestade de Flechas] +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Disparo Certeiro] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sentinela (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Perícia com Armadilha]:",
+			"^0000ffConjuração variável -1%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ffDano de [Tempestade de Flechas] +15%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano de [Disparo Certeiro] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000862] = {
+		unidentifiedDisplayName = "Pedra de Sentinela (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Disparo Selvagem]:",
+			"^0000ffDano físico a distância +2%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ff2% de chance de converter 1% do dano físico causado em SP.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sentinela (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Disparo Selvagem]:",
+			"^0000ffDano físico a distância +2%.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela (Capa)^000000",
+			"^0000ff2% de chance de converter 1% do dano físico causado em SP.^000000",
+			"-",
+			"^fa4e09Conjunto^000000",
+			"^fa4e09Sentinela II (Capa)^000000",
+			"^0000ffDano físico contra todos os tamanhos +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000863] = {
+		unidentifiedDisplayName = "Pedra de Renegado (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Escapar]",
+			"^0000FFVelocidade de ataque +2%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano de [Cópia Explosiva] +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FF1% de chance de converter 1% do dano físico causado em SP.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Renegado (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"A cada nível de [Escapar]",
+			"^0000FFVelocidade de ataque +2%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano de [Cópia Explosiva] +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FF1% de chance de converter 1% do dano físico causado em SP.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000864] = {
+		unidentifiedDisplayName = "Pedra de Renegado (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278feito^000000]",
+			"A cada nível de [Vínculo Sombrio]:",
+			"^0000FFPós-conjuração -1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano de [Disparo Triplo] +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FFDano de [Ofensiva Fatal] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Renegado (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278feito^000000]",
+			"A cada nível de [Vínculo Sombrio]:",
+			"^0000FFPós-conjuração -1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano de [Disparo Triplo] +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FFDano de [Ofensiva Fatal] +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000865] = {
+		unidentifiedDisplayName = "Pedra de Renegado (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278feito^000000]",
+			"A cada nível de [Mimetismo]:",
+			"^0000FFDano físico à distância +1%.^000000",
+			"^0000FFDano físico corpo a corpo +1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano físico contra oponentes de todas as propriedades +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FFDano físico contra todos os tamanhos +15%.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Renegado (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278feito^000000]",
+			"A cada nível de [Mimetismo]:",
+			"^0000FFDano físico à distância +1%.^000000",
+			"^0000FFDano físico corpo a corpo +1%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado (Capa)^000000",
+			"^0000FFDano físico contra oponentes de todas as propriedades +15%.^000000",
+			"-",
+			"^FA4E09Conjunto^000000",
+			"^FA4E09Renegado II (Capa)^000000",
+			"^0000FFDano físico contra todos os tamanhos +15%.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -426371,7 +429926,7 @@ tbl = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffFEI +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -426381,7 +429936,32 @@ tbl = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffFEI +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000922] = {
+		unidentifiedDisplayName = "Pedra de Propriedade (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Propriedade (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -426393,16 +429973,20 @@ tbl = {
 		unidentifiedDisplayName = "Marcador Fantástico",
 		unidentifiedResourceName = "VR_Bookmark",
 		unidentifiedDescriptionName = {
-			"Um marcador de páginas mágico. Ele trás memórias daqueles momentos que você viveu ao ler Livros Fantásticos. Você pode usá-lo na <NAVI>^4D4DFF[Biblioteca]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> de Prontera.",
-			"^ff0000Intransferível.^000000",
+			"Um marcador mágico de páginas.",
+			"Contém memórias daqueles momentos que você viveu ao ler Livros Fantásticos.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Marcador Fantástico",
 		identifiedResourceName = "VR_Bookmark",
 		identifiedDescriptionName = {
-			"Um marcador de páginas mágico. Ele trás memórias daqueles momentos que você viveu ao ler Livros Fantásticos. Você pode usá-lo na <NAVI>^4D4DFF[Biblioteca]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> de Prontera.",
-			"^ff0000Intransferível.^000000",
+			"Um marcador mágico de páginas.",
+			"Contém memórias daqueles momentos que você viveu ao ler Livros Fantásticos.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^7777770^000000"
 		},
@@ -426414,17 +429998,516 @@ tbl = {
 		unidentifiedDisplayName = "Cartão Fantástico",
 		unidentifiedResourceName = "VR_Reading_Card",
 		unidentifiedDescriptionName = {
-			"Cartão comemorativo dado em agradecimento aos leitores de Livros Fantásticos! Continue se empenhando na literatura para colecionar vários desses. Você pode usá-lo na <NAVI>^4D4DFF[Biblioteca]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> de Prontera.",
-			"^ff0000Intransferível.^000000",
+			"Cartão comemorativo dado em agradecimento aos leitores de Livros Fantásticos! Continue se empenhando na literatura para colecionar vários desses.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
 			"-------------------------",
 			"Peso: ^7777770^000000"
 		},
 		identifiedDisplayName = "Cartão Fantástico",
 		identifiedResourceName = "VR_Reading_Card",
 		identifiedDescriptionName = {
-			"Cartão comemorativo dado em agradecimento aos leitores de Livros Fantásticos! Continue se empenhando na literatura para colecionar vários desses. Você pode usá-lo na <NAVI>^4D4DFF[Biblioteca]^000000<INFO>prontera,120,264,0,100,0,0</INFO></NAVI> de Prontera.",
-			"^ff0000Intransferível.^000000",
+			"Cartão comemorativo dado em agradecimento aos leitores de Livros Fantásticos! Continue se empenhando na literatura para colecionar vários desses.",
 			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000926] = {
+		unidentifiedDisplayName = "Adesivo de Navi",
+		unidentifiedResourceName = "VR_Navi_Sticker",
+		unidentifiedDescriptionName = {
+			"Um adesivo decorativo com o rosto de Navi, o gato assistente de Eisen Werner.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Adesivo de Navi",
+		identifiedResourceName = "VR_Navi_Sticker",
+		identifiedDescriptionName = {
+			"Um adesivo decorativo com o rosto de Navi, o gato assistente de Eisen Werner.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000927] = {
+		unidentifiedDisplayName = "Registro de Leitura",
+		unidentifiedResourceName = "VR_Book_Tracker",
+		unidentifiedDescriptionName = {
+			"'...Quer uma folha para preenchermos juntos?'",
+			"Um registro de leitura que parece estar sendo preenchido à convite de Elena.",
+			"Os gêmeos já preencheram mais da metade.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Registro de Leitura",
+		identifiedResourceName = "VR_Book_Tracker",
+		identifiedDescriptionName = {
+			"'...Quer uma folha para preenchermos juntos?'",
+			"Um registro de leitura que parece estar sendo preenchido à convite de Elena.",
+			"Os gêmeos já preencheram mais da metade.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000928] = {
+		unidentifiedDisplayName = "Munhequeira",
+		unidentifiedResourceName = "VR_Wristband",
+		unidentifiedDescriptionName = {
+			"Munhequeira de combate da Elena.",
+			"'Sem elas, sinto que falta alguma coisa.'",
+			"Dizem que atualmente ela consegue lutar perfeitamente sem a munhequeira, mas continua usando por hábito.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Munhequeira",
+		identifiedResourceName = "VR_Wristband",
+		identifiedDescriptionName = {
+			"Munhequeira de combate da Elena.",
+			"'Sem elas, sinto que falta alguma coisa.'",
+			"Dizem que atualmente ela consegue lutar perfeitamente sem a munhequeira, mas continua usando por hábito.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000929] = {
+		unidentifiedDisplayName = "Cubo de Metal",
+		unidentifiedResourceName = "VR_Metal_Cube",
+		unidentifiedDescriptionName = {
+			"'Se quebrar, não vou te perdoar!'",
+			"Um delicado quebra-cabeça tridimensional em forma de cubo, feito de metal. Usado para estimular ideias criativas.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Cubo de Metal",
+		identifiedResourceName = "VR_Metal_Cube",
+		identifiedDescriptionName = {
+			"'Se quebrar, não vou te perdoar!'",
+			"Um delicado quebra-cabeça tridimensional em forma de cubo, feito de metal. Usado para estimular ideias criativas.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000930] = {
+		unidentifiedDisplayName = "Biscoitos de Coração",
+		unidentifiedResourceName = "VR_Heart_Cookie",
+		unidentifiedDescriptionName = {
+			"Produto principal da confeitaria recém-inaugurada por Debris. Um biscoito inspirado no formato de um Coração Flamejante que, apesar da aparência, tem sabor de banana.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Biscoitos de Coração",
+		identifiedResourceName = "VR_Heart_Cookie",
+		identifiedDescriptionName = {
+			"Produto principal da confeitaria recém-inaugurada por Debris. Um biscoito inspirado no formato de um Coração Flamejante que, apesar da aparência, tem sabor de banana.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000931] = {
+		unidentifiedDisplayName = "Kit de Mini Canhão",
+		unidentifiedResourceName = "VR_Mini_Cannon_Kit",
+		unidentifiedDescriptionName = {
+			"Kit de montagem que permite criar uma réplica do mesmo tamanho do Mini Mini Canhão desenvolvido pela talentosa Bioquímica Demmi Calverin. Permite montar um brinquedo com mecanismo de mola.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Kit de Mini Canhão",
+		identifiedResourceName = "VR_Mini_Cannon_Kit",
+		identifiedDescriptionName = {
+			"Kit de montagem que permite criar uma réplica do mesmo tamanho do Mini Mini Canhão desenvolvido pela talentosa Bioquímica Demmi Calverin. Permite montar um brinquedo com mecanismo de mola.",
+			"-------------------------",
+			"<NAVI>[Livros Fantásticos]<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>",
+			"-------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000932] = {
+		unidentifiedDisplayName = "Marcador de Trevo de Quatro Folhas",
+		unidentifiedResourceName = "VR_4leaf_Bookmark",
+		unidentifiedDescriptionName = {
+			"Um marcador que Spica encontrou na primavera e guardou como lembrança.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Marcador de Trevo de Quatro Folhas",
+		identifiedResourceName = "VR_4leaf_Bookmark",
+		identifiedDescriptionName = {
+			"Um marcador que Spica encontrou na primavera e guardou como lembrança.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000933] = {
+		unidentifiedDisplayName = "Pequeno Caderno e Caneta-Tinteiro",
+		unidentifiedResourceName = "VR_Note_Pen",
+		unidentifiedDescriptionName = {
+			"Um pequeno caderno e uma caneta-tinteiro de ouro. Muito úteis para organizar os pensamentos.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Pequeno Caderno e Caneta-Tinteiro",
+		identifiedResourceName = "VR_Note_Pen",
+		identifiedDescriptionName = {
+			"Um pequeno caderno e uma caneta-tinteiro de ouro. Muito úteis para organizar os pensamentos.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000934] = {
+		unidentifiedDisplayName = "Insígnia do Cavaleiro",
+		unidentifiedResourceName = "VR_Knights_Badge",
+		unidentifiedDescriptionName = {
+			"Insígnia concedida a um cavaleiro de habilidade excepcional. Está tão bem conservada que brilha intensamente.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Insígnia do Cavaleiro",
+		identifiedResourceName = "VR_Knights_Badge",
+		identifiedDescriptionName = {
+			"Insígnia concedida a um cavaleiro de habilidade excepcional. Está tão bem conservada que brilha intensamente.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000935] = {
+		unidentifiedDisplayName = "Chocolate de Laranja",
+		unidentifiedResourceName = "VR_Orange_Chocolate",
+		unidentifiedDescriptionName = {
+			"Chocolate com aroma de laranja. Um item secreto oferecido quando a pessoa a quem se serve está de mau humor.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Chocolate de Laranja",
+		identifiedResourceName = "VR_Orange_Chocolate",
+		identifiedDescriptionName = {
+			"Chocolate com aroma de laranja. Um item secreto oferecido quando a pessoa a quem se serve está de mau humor.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000936] = {
+		unidentifiedDisplayName = "Conjunto de Bule e Xícara",
+		unidentifiedResourceName = "VR_Tea_Set",
+		unidentifiedDescriptionName = {
+			"Um conjunto para uma breve pausa. Conjunto de Bule e Xícara usado para descansar das complicadas tarefas administrativas.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Conjunto de Bule e Xícara",
+		identifiedResourceName = "VR_Tea_Set",
+		identifiedDescriptionName = {
+			"Um conjunto para uma breve pausa. Conjunto de Bule e Xícara usado para descansar das complicadas tarefas administrativas.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000967] = {
+		unidentifiedDisplayName = "Ticket de Reset (Atributos)",
+		unidentifiedResourceName = "상인영수증",
+		unidentifiedDescriptionName = {
+			"Use este ticket para resetar seus atributos."
+		},
+		identifiedDisplayName = "Ticket de Reset (Atributos)",
+		identifiedResourceName = "상인영수증",
+		identifiedDescriptionName = {
+			"Use este ticket para resetar seus atributos.",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000968] = {
+		unidentifiedDisplayName = "Pedra de Shura (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Shura (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000969] = {
+		unidentifiedDisplayName = "Pedra de Shura (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Shura (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000970] = {
+		unidentifiedDisplayName = "Pedra de Shura (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Shura (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000971] = {
+		unidentifiedDisplayName = "Pedra de Mecânico (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mecânico (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000972] = {
+		unidentifiedDisplayName = "Pedra de Mecânico (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mecânico (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000973] = {
+		unidentifiedDisplayName = "Pedra de Mecânico (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mecânico (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000974] = {
+		unidentifiedDisplayName = "Pedra de Sicário (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sicário (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000975] = {
+		unidentifiedDisplayName = "Pedra de Sicário (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sicário (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000976] = {
+		unidentifiedDisplayName = "Pedra de Sicário (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Sicário (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000983] = {
+		unidentifiedDisplayName = "Ticket de Reset (Habilidades)",
+		unidentifiedResourceName = "상인영수증",
+		unidentifiedDescriptionName = {
+			"Use este ticket para resetar suas habilidades."
+		},
+		identifiedDisplayName = "Ticket de Reset (Habilidades)",
+		identifiedResourceName = "상인영수증",
+		identifiedDescriptionName = {
+			"Use este ticket para resetar suas habilidades.",
+			"--------------------------",
 			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
@@ -426457,6 +430540,24 @@ tbl = {
 			"2. O Passe funciona independente de ter iniciado ou não a missão.",
 			"--------------------------",
 			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1000998] = {
+		unidentifiedDisplayName = "Lenço Branco",
+		unidentifiedResourceName = "추억의수건",
+		unidentifiedDescriptionName = {
+			"Um lenço cuidadosamente lavado que, dizem, todo grande cientista possui.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000"
+		},
+		identifiedDisplayName = "Lenço Branco",
+		identifiedResourceName = "추억의수건",
+		identifiedDescriptionName = {
+			"Um lenço cuidadosamente lavado que, dizem, todo grande cientista possui.",
+			"^ffffff<NAVI>^4D4DFF[Trocador de Lembranças Especiais]^000000<INFO>prt_elib,29,50,0,100,0,0</INFO></NAVI>^000000",
+			"Peso : ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -426706,6 +430807,281 @@ tbl = {
 		EffectID = 1871,
 		costume = false
 	},
+	[1001044] = {
+		unidentifiedDisplayName = "Pedra de Mestre Estelar (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mestre Estelar (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001045] = {
+		unidentifiedDisplayName = "Pedra de Mestre Estelar (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mestre Estelar (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001046] = {
+		unidentifiedDisplayName = "Pedra de Mestre Estelar (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mestre Estelar (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001047] = {
+		unidentifiedDisplayName = "Pedra de Insurgente (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Insurgente (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001048] = {
+		unidentifiedDisplayName = "Pedra de Insurgente (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Insurgente (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001049] = {
+		unidentifiedDisplayName = "Pedra de Insurgente (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Insurgente (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001050] = {
+		unidentifiedDisplayName = "Pedra de Ceifador de Alma (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Ceifador de Alma (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001051] = {
+		unidentifiedDisplayName = "Pedra de Ceifador de Alma (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Ceifador de Alma (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001052] = {
+		unidentifiedDisplayName = "Pedra de Ceifador de Alma (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Ceifador de Alma (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001053] = {
+		unidentifiedDisplayName = "Pedra de Corpo (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Corpo (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001054] = {
+		unidentifiedDisplayName = "Pedra de Alcance (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Alcance (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1001055] = {
 		unidentifiedDisplayName = "Pedra de POD (Dual)",
 		unidentifiedResourceName = "영혼의조각",
@@ -426713,7 +431089,7 @@ tbl = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffPOD +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -426723,7 +431099,7 @@ tbl = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffPOD +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -427125,24 +431501,349 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
-	[1001172] = {
-		unidentifiedDisplayName = "Pedra de Sabsta (Dual)",
+	[1001159] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001160] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001161] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001162] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Oboro (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001163] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Oboro (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001164] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Oboro (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001165] = {
+		unidentifiedDisplayName = "Pedra de Invocador (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Invocador (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001166] = {
+		unidentifiedDisplayName = "Pedra de Invocador (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Invocador (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001167] = {
+		unidentifiedDisplayName = "Pedra de Invocador (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Invocador (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001168] = {
+		unidentifiedDisplayName = "Pedra de Defesa (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Defesa (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001169] = {
+		unidentifiedDisplayName = "Pedra de Defesa (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Defesa (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001170] = {
+		unidentifiedDisplayName = "Pedra de Defesa (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Defesa (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001171] = {
+		unidentifiedDisplayName = "Pedra de Resistência (Capa)",
 		unidentifiedResourceName = "영혼의조각",
 		unidentifiedDescriptionName = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffSAB e STA +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
-		identifiedDisplayName = "Pedra de Sabsta (Dual)",
+		identifiedDisplayName = "Pedra de Resistência (Capa)",
 		identifiedResourceName = "영혼의조각",
 		identifiedDescriptionName = {
 			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"[^CD3278Efeito^000000]",
-			"^0000ffSAB e STA +5.^000000",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001172] = {
+		unidentifiedDisplayName = "Pedra de Tanque (Dual)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Tanque (Dual)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
@@ -427408,6 +432109,206 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[1001322] = {
+		unidentifiedDisplayName = "Pedra de Shinkiro (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Shinkiro (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001323] = {
+		unidentifiedDisplayName = "Pedra de Shiranui (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Shiranui (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001324] = {
+		unidentifiedDisplayName = "Pedra de Executor (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Executor (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001325] = {
+		unidentifiedDisplayName = "Pedra de Cardeal (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Cardeal (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001326] = {
+		unidentifiedDisplayName = "Pedra de Superaprendiz (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Superaprendiz (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001327] = {
+		unidentifiedDisplayName = "Pedra de Superaprendiz (Topo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Superaprendiz (Topo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001328] = {
+		unidentifiedDisplayName = "Pedra de Superaprendiz (Meio)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Superaprendiz (Meio)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001329] = {
+		unidentifiedDisplayName = "Pedra de Superaprendiz (Baixo)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Superaprendiz (Baixo)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,23,113,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1001350] = {
 		unidentifiedDisplayName = "Ticket de Mascote Bafomé",
 		unidentifiedResourceName = "쿠폰",
@@ -427424,6 +432325,81 @@ tbl = {
 			"Um ticket que pode ser trocado por um Ovo de Bafomé com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
 			"--------------------------",
 			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001419] = {
+		unidentifiedDisplayName = "Pedra de Mestre Celestial (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mestre Celestial (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001420] = {
+		unidentifiedDisplayName = "Pedra de Elementalista (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Elementalista (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001421] = {
+		unidentifiedDisplayName = "Pedra de Engenheiro (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Engenheiro (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -427447,6 +432423,81 @@ tbl = {
 			"^ff0000Intransferível.^000000",
 			"-------------------------",
 			"Peso: ^7777771^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001487] = {
+		unidentifiedDisplayName = "Pedra de Mandraque (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Mandraque (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001488] = {
+		unidentifiedDisplayName = "Pedra de Diva & Maestro (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Diva & Maestro (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1001489] = {
+		unidentifiedDisplayName = "Pedra de Hiperaprendiz (Capa)",
+		unidentifiedResourceName = "영혼의조각",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Hiperaprendiz (Capa)",
+		identifiedResourceName = "영혼의조각",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffAguarde o lançamento deste conteúdo.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -428290,8 +433341,46 @@ tbl = {
 		ClassNum = 0,
 		costume = false
 	},
+	[1002235] = {
+		unidentifiedDisplayName = "Ticket de Mascote Poltergeist Sangrento",
+		unidentifiedResourceName = "쿠폰",
+		unidentifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Poltergeist Sangrento com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Ticket de Mascote Poltergeist Sangrento",
+		identifiedResourceName = "쿠폰",
+		identifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Poltergeist Sangrento com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002237] = {
+		unidentifiedDisplayName = "Ticket de Mascote Celine Kimi",
+		unidentifiedResourceName = "쿠폰",
+		unidentifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Celine Kimi com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Ticket de Mascote Celine Kimi",
+		identifiedResourceName = "쿠폰",
+		identifiedDescriptionName = {
+			"Um ticket que pode ser trocado por um Ovo de Celine Kimi com a <NAVI>[Gerente de Mascotes]<INFO>prontera,221,209,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
 	[1002239] = {
-		unidentifiedDisplayName = "Pedra de Pegada: Pegadas do Banguela (Capa",
+		unidentifiedDisplayName = "Pedra de Pegada: Pegadas do Banguela (Capa)",
 		unidentifiedResourceName = "발자국이펙트",
 		unidentifiedDescriptionName = {
 			"Encante o 4º slot de um Visual de Capa para aplicar este efeito.",
@@ -428301,7 +433390,7 @@ tbl = {
 			"-------------------------",
 			"Peso: ^77777710^000000"
 		},
-		identifiedDisplayName = "Pedra de Pegada: Pegadas do Banguela (Capa",
+		identifiedDisplayName = "Pedra de Pegada: Pegadas do Banguela (Capa)",
 		identifiedResourceName = "발자국이펙트",
 		identifiedDescriptionName = {
 			"Encante o 4º slot de um Visual de Capa para aplicar este efeito.",
@@ -428334,6 +433423,31 @@ tbl = {
 			"^ff0000Pulinhos do Banguela^000000",
 			"^ffffff<NAVI>^4D4DFF[Sapo Vittar]^000000<INFO>mal_in01,20,107,0,100,0,0</INFO></NAVI>^000000",
 			"-------------------------",
+			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002286] = {
+		unidentifiedDisplayName = "Pedra de Pegada: ROStars (Capa)",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffExibe pegadas do ROStars quando o personagem se movimenta.^000000",
+			"--------------------------",
+			"Peso: ^77777710^000000"
+		},
+		identifiedDisplayName = "Pedra de Pegada: ROStars (Capa)",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"^0000ffExibe pegadas do ROStars quando o personagem se movimenta.^000000",
+			"--------------------------",
 			"Peso: ^77777710^000000"
 		},
 		slotCount = 0,
@@ -428467,6 +433581,33 @@ tbl = {
 			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
 			"--------------------------",
 			"Peso: ^77777710^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[1002623] = {
+		unidentifiedDisplayName = "Pedra de Pegada: Estrela Azul (Capa)",
+		unidentifiedResourceName = "발자국이펙트",
+		unidentifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,24,121,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"Exibe Estrelas Azuis quando o personagem se movimenta.",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
+		},
+		identifiedDisplayName = "Pedra de Pegada: Estrela Azul (Capa)",
+		identifiedResourceName = "발자국이펙트",
+		identifiedDescriptionName = {
+			"Leve essa pedra para a <NAVI>[Loja Fashion]<INFO>mal_in01,24,121,0,100,0,0</INFO></NAVI>",
+			"--------------------------",
+			"[^CD3278Efeito^000000]",
+			"Exibe Estrelas Azuis quando o personagem se movimenta.",
+			"^008080Exibe efeito gráfico que pode ser desligado com /effect.^000000",
+			"--------------------------",
+			"Peso: ^7777770^000000"
 		},
 		slotCount = 0,
 		ClassNum = 0,
@@ -428809,7 +433950,7 @@ tbl = {
 		unidentifiedDescriptionName = {
 			"Um alimento seco feito por liofilização de Escaragélido. É frio e crocante como gelo, além de ser uma iguaria nutritiva apreciada pelos Neventos.",
 			"-------------------------",
-			"^777777Recupera aproximadamente 1925 HP^000000.",
+			"^0000FFRecupera aproximadamente 1.925 HP^000000.",
 			"-------------------------",
 			"Nível necessário: ^777777200^000000",
 			"Peso: ^7777770,5^000000"
@@ -429052,6 +434193,943 @@ tbl = {
 			"ATQ: ^77777730^000000",
 			"Propriedade: ^777777Sagrado^000000",
 			"Peso: ^7777770,1^000000"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311425] = {
+		unidentifiedDisplayName = "Pedra de Feitiço (Dual)",
+		unidentifiedResourceName = "Barmund_Spl",
+		unidentifiedDescriptionName = {"SPL + 5."},
+		identifiedDisplayName = "Pedra de Feitiço (Dual)",
+		identifiedResourceName = "Barmund_Spl",
+		identifiedDescriptionName = {"SPL + 5."},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311426] = {
+		unidentifiedDisplayName = "Pedra de Ataque Mágico de Feitiço (Capa)",
+		unidentifiedResourceName = "Barmund_Spl",
+		unidentifiedDescriptionName = {
+			"S.Matk + 3.",
+			"Ao equipar com Pedra de Poder Mágico (Superior), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Poder Mágico (Meio), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Poder Mágico (Inferior), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Feitiço (Dual), S.Matk + 5, SPL + 3."
+		},
+		identifiedDisplayName = "Pedra de Ataque Mágico de Feitiço (Capa)",
+		identifiedResourceName = "Barmund_Spl",
+		identifiedDescriptionName = {
+			"S.Matk + 3.",
+			"Ao equipar com Pedra de Poder Mágico (Superior), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Poder Mágico (Meio), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Poder Mágico (Inferior), S.Matk + 1, SPL + 1.",
+			"Ao equipar com Pedra de Feitiço (Dual), S.Matk + 5, SPL + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311427] = {
+		unidentifiedDisplayName = "Pedra de Sura (Superior)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Conjuração fixa -0,1 seg a cada 2 níveis de Rising Dragon.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Lightning Ride +20%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Sura's Divine Fist +15%."
+		},
+		identifiedDisplayName = "Pedra de Sura (Superior)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Conjuração fixa -0,1 seg a cada 2 níveis de Rising Dragon.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Lightning Ride +20%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Sura's Divine Fist +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311428] = {
+		unidentifiedDisplayName = "Pedra de Sura (Meio)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Pressure Point - Activate.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Lightning Ride +20%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Fallen Empire +15%."
+		},
+		identifiedDisplayName = "Pedra de Sura (Meio)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Pressure Point - Activate.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Lightning Ride +20%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Fallen Empire +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311429] = {
+		unidentifiedDisplayName = "Pedra de Sura (Inferior)",
+		unidentifiedResourceName = "Champion_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Pressure Point - Release.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Tiger Cannon +15%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Sura's Divine Fist +15%."
+		},
+		identifiedDisplayName = "Pedra de Sura (Inferior)",
+		identifiedResourceName = "Champion_Figure",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Pressure Point - Release.",
+			"Ao equipar com Pedra de Sura (Capa), dano de Tiger Cannon +15%.",
+			"Ao equipar com Pedra de Sura II (Capa), dano de Sura's Divine Fist +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311430] = {
+		unidentifiedDisplayName = "Pedra de Mechanic (Superior)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Conjuração variável -1% por nível de Fire and Earth Research.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Axe Tornado +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Boost Knuckle +15%."
+		},
+		identifiedDisplayName = "Pedra de Mechanic (Superior)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Conjuração variável -1% por nível de Fire and Earth Research.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Axe Tornado +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Boost Knuckle +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311431] = {
+		unidentifiedDisplayName = "Pedra de Mechanic (Meio)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico corpo a corpo/à distância +1% cada por nível de Madogear License.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Axe Boomerang +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Arms Cannon +15%."
+		},
+		identifiedDisplayName = "Pedra de Mechanic (Meio)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Dano físico corpo a corpo/à distância +1% cada por nível de Madogear License.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Axe Boomerang +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Arms Cannon +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311432] = {
+		unidentifiedDisplayName = "Pedra de Mechanic (Inferior)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Recarga global -1% a cada 2 níveis de Axe Mastery.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Power Swing +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Vulcan Arm +15%."
+		},
+		identifiedDisplayName = "Pedra de Mechanic (Inferior)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Recarga global -1% a cada 2 níveis de Axe Mastery.",
+			"Ao equipar com Pedra de Mechanic (Capa), dano de Power Swing +15%.",
+			"Ao equipar com Pedra de Mechanic II (Capa), dano de Vulcan Arm +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311433] = {
+		unidentifiedDisplayName = "Pedra de Guillotine Cross (Superior)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Recarga global -1% a cada 2 níveis de New Poison Research.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Cross Ripper Slasher +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano de Counter Slash +15%."
+		},
+		identifiedDisplayName = "Pedra de Guillotine Cross (Superior)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Recarga global -1% a cada 2 níveis de New Poison Research.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Cross Ripper Slasher +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano de Counter Slash +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311434] = {
+		unidentifiedDisplayName = "Pedra de Guillotine Cross (Meio)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Dark Illusion.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Rolling Cutter +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano de Cross Impact +15%."
+		},
+		identifiedDisplayName = "Pedra de Guillotine Cross (Meio)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Dark Illusion.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Rolling Cutter +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano de Cross Impact +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311435] = {
+		unidentifiedDisplayName = "Pedra de Guillotine Cross (Inferior)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Cross Ripper Slasher.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Cross Ripper Slasher +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano físico causado a monstros de todas as raças +15% (exceto jogadores)."
+		},
+		identifiedDisplayName = "Pedra de Guillotine Cross (Inferior)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Cross Ripper Slasher.",
+			"Ao equipar com Pedra de Guillotine Cross (Capa), dano de Cross Ripper Slasher +15%.",
+			"Ao equipar com Pedra de Guillotine Cross II (Capa), dano físico causado a monstros de todas as raças +15% (exceto jogadores)."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311460] = {
+		unidentifiedDisplayName = "Pedra de Star Emperor (Superior)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Dano de Full Moon Kick +3% por nível de Blessing of Moon.",
+			"Ao equipar com Pedra de Star Emperor (Capa), dano de New Moon Kick +15%."
+		},
+		identifiedDisplayName = "Pedra de Star Emperor (Superior)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Dano de Full Moon Kick +3% por nível de Blessing of Moon.",
+			"Ao equipar com Pedra de Star Emperor (Capa), dano de New Moon Kick +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311461] = {
+		unidentifiedDisplayName = "Pedra de Star Emperor (Meio)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Blessing of Sun.",
+			"Ao equipar com Pedra de Star Emperor (Capa), dano de Solar Explosion +15%."
+		},
+		identifiedDisplayName = "Pedra de Star Emperor (Meio)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Blessing of Sun.",
+			"Ao equipar com Pedra de Star Emperor (Capa), dano de Solar Explosion +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311462] = {
+		unidentifiedDisplayName = "Pedra de Star Emperor (Inferior)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"Dano de Meteor Fall +4% por nível de Blessing of Star.",
+			"Ao equipar com Pedra de Star Emperor (Capa), ao atacar fisicamente, 2% de chance de absorver 1% do dano como SP."
+		},
+		identifiedDisplayName = "Pedra de Star Emperor (Inferior)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"Dano de Meteor Fall +4% por nível de Blessing of Star.",
+			"Ao equipar com Pedra de Star Emperor (Capa), ao atacar fisicamente, 2% de chance de absorver 1% do dano como SP."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311463] = {
+		unidentifiedDisplayName = "Pedra de Rebellion (Superior)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Dano físico causado a inimigos de todos os tamanhos +2% por nível de Platinum Alter, dano de Dragon Tail +4%.",
+			"Ao equipar com Pedra de Rebellion (Capa), dano de Vanishing Buster +15%."
+		},
+		identifiedDisplayName = "Pedra de Rebellion (Superior)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Dano físico causado a inimigos de todos os tamanhos +2% por nível de Platinum Alter, dano de Dragon Tail +4%.",
+			"Ao equipar com Pedra de Rebellion (Capa), dano de Vanishing Buster +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311464] = {
+		unidentifiedDisplayName = "Pedra de Rebellion (Meio)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Fire Rain.",
+			"Ao equipar com Pedra de Rebellion (Capa), dano de Round Trip +15%."
+		},
+		identifiedDisplayName = "Pedra de Rebellion (Meio)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Fire Rain.",
+			"Ao equipar com Pedra de Rebellion (Capa), dano de Round Trip +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311465] = {
+		unidentifiedDisplayName = "Pedra de Rebellion (Inferior)",
+		unidentifiedResourceName = "정화탄",
+		unidentifiedDescriptionName = {
+			"Dano de Fire Dance e Hammer of God +4% por nível de Hit Barrel.",
+			"Ao equipar com Pedra de Rebellion (Capa), conjuração fixa -0,5 seg."
+		},
+		identifiedDisplayName = "Pedra de Rebellion (Inferior)",
+		identifiedResourceName = "정화탄",
+		identifiedDescriptionName = {
+			"Dano de Fire Dance e Hammer of God +4% por nível de Hit Barrel.",
+			"Ao equipar com Pedra de Rebellion (Capa), conjuração fixa -0,5 seg."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311466] = {
+		unidentifiedDisplayName = "Pedra de Soul Reaper (Superior)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"Dano mágico de todas as propriedades +1% por nível de Espa.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), consumo de SP de Espa -15%."
+		},
+		identifiedDisplayName = "Pedra de Soul Reaper (Superior)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"Dano mágico de todas as propriedades +1% por nível de Espa.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), consumo de SP de Espa -15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311467] = {
+		unidentifiedDisplayName = "Pedra de Soul Reaper (Meio)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"Dano mágico causado a inimigos de todos os tamanhos +1% por nível de Eshu.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), dano de Eshu +15%."
+		},
+		identifiedDisplayName = "Pedra de Soul Reaper (Meio)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"Dano mágico causado a inimigos de todos os tamanhos +1% por nível de Eshu.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), dano de Eshu +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311468] = {
+		unidentifiedDisplayName = "Pedra de Soul Reaper (Inferior)",
+		unidentifiedResourceName = "도깨비불",
+		unidentifiedDescriptionName = {
+			"Recarga de Soul Explosion -0,1 seg por nível de Curse of Evil Spirit.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), conjuração fixa -0,5 seg."
+		},
+		identifiedDisplayName = "Pedra de Soul Reaper (Inferior)",
+		identifiedResourceName = "도깨비불",
+		identifiedDescriptionName = {
+			"Recarga de Soul Explosion -0,1 seg por nível de Curse of Evil Spirit.",
+			"Ao equipar com Pedra de Soul Reaper (Capa), conjuração fixa -0,5 seg."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311469] = {
+		unidentifiedDisplayName = "Pedra de Ataque Físico Corpo a Corpo (Capa)",
+		unidentifiedResourceName = "Barmund_Pow",
+		unidentifiedDescriptionName = {
+			"P.ATK + 3",
+			"Ao equipar com Pedra Corpo a Corpo (Superior), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra Corpo a Corpo (Meio), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra Corpo a Corpo (Inferior), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra de Poder (Dual), P.ATK + 5, POW + 3."
+		},
+		identifiedDisplayName = "Pedra de Ataque Físico Corpo a Corpo (Capa)",
+		identifiedResourceName = "Barmund_Pow",
+		identifiedDescriptionName = {
+			"P.ATK + 3",
+			"Ao equipar com Pedra Corpo a Corpo (Superior), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra Corpo a Corpo (Meio), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra Corpo a Corpo (Inferior), P.ATK + 1, POW + 1.",
+			"Ao equipar com Pedra de Poder (Dual), P.ATK + 5, POW + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311470] = {
+		unidentifiedDisplayName = "Pedra de Ataque Físico à Distância (Capa)",
+		unidentifiedResourceName = "Barmund_Con",
+		unidentifiedDescriptionName = {
+			"P.ATK + 3",
+			"Ao equipar com Pedra à Distância (Superior), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra à Distância (Meio), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra à Distância (Inferior), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra de Concentração (Dual), P.ATK + 5, CON + 3."
+		},
+		identifiedDisplayName = "Pedra de Ataque Físico à Distância (Capa)",
+		identifiedResourceName = "Barmund_Con",
+		identifiedDescriptionName = {
+			"P.ATK + 3",
+			"Ao equipar com Pedra à Distância (Superior), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra à Distância (Meio), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra à Distância (Inferior), P.ATK + 1, CON + 1.",
+			"Ao equipar com Pedra de Concentração (Dual), P.ATK + 5, CON + 3."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311471] = {
+		unidentifiedDisplayName = "Pedra de Poder (Dual)",
+		unidentifiedResourceName = "Barmund_Pow",
+		unidentifiedDescriptionName = {"POW + 5."},
+		identifiedDisplayName = "Pedra de Poder (Dual)",
+		identifiedResourceName = "Barmund_Pow",
+		identifiedDescriptionName = {"POW + 5."},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311912] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Superior)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Dano físico causado a inimigos de todos os tamanhos +2% por nível de Kagerou & Oboro's Right Hand Mastery.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Wind Demon Shuriken: Wild Bloom +25%."
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Superior)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Dano físico causado a inimigos de todos os tamanhos +2% por nível de Kagerou & Oboro's Right Hand Mastery.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Wind Demon Shuriken: Wild Bloom +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311913] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Meio)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Sixteenth Night.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Cross Slash +25%."
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Meio)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Sixteenth Night.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Cross Slash +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311914] = {
+		unidentifiedDisplayName = "Pedra de Kagerou (Inferior)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Dano de Eight Directions Kunai +5% por nível de Clear Mind.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Eight Directions Kunai +25%."
+		},
+		identifiedDisplayName = "Pedra de Kagerou (Inferior)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Dano de Eight Directions Kunai +5% por nível de Clear Mind.",
+			"Ao equipar com Pedra de Kagerou (Capa), dano de Eight Directions Kunai +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311915] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Superior)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Dano mágico causado a inimigos de todos os tamanhos +2% por nível de Kagerou & Oboro's Right Hand Mastery.",
+			"Ao equipar com Pedra de Oboro (Capa), dano de Ice Spear e Wind Blade +25%."
+		},
+		identifiedDisplayName = "Pedra de Oboro (Superior)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Dano mágico causado a inimigos de todos os tamanhos +2% por nível de Kagerou & Oboro's Right Hand Mastery.",
+			"Ao equipar com Pedra de Oboro (Capa), dano de Ice Spear e Wind Blade +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311916] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Meio)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"MSP +3% por nível de Clear Mind.",
+			"Ao equipar com Pedra de Oboro (Capa), dano de Flame Dragon, Ice Fall e Cutting Wind +30%."
+		},
+		identifiedDisplayName = "Pedra de Oboro (Meio)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"MSP +3% por nível de Clear Mind.",
+			"Ao equipar com Pedra de Oboro (Capa), dano de Flame Dragon, Ice Fall e Cutting Wind +30%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311917] = {
+		unidentifiedDisplayName = "Pedra de Oboro (Inferior)",
+		unidentifiedResourceName = "불의부적",
+		unidentifiedDescriptionName = {
+			"Dano de Red Flame Flower, Ice Spear e Wind Blade +4% por nível de Sixteenth Night.",
+			"Ao equipar com Pedra de Oboro (Capa), conjuração variável -15%."
+		},
+		identifiedDisplayName = "Pedra de Oboro (Inferior)",
+		identifiedResourceName = "불의부적",
+		identifiedDescriptionName = {
+			"Dano de Red Flame Flower, Ice Spear e Wind Blade +4% por nível de Sixteenth Night.",
+			"Ao equipar com Pedra de Oboro (Capa), conjuração variável -15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311918] = {
+		unidentifiedDisplayName = "Pedra de Summoner (Superior)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Dano de Lunatic Carrot Beat +5% por nível de Picky Peck.",
+			"Dano de Catnip Meteor +5% por nível de Silvervine Stem Spear.",
+			"Ao equipar com Pedra de Doram (Capa), conjuração fixa -0,5 seg."
+		},
+		identifiedDisplayName = "Pedra de Summoner (Superior)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Dano de Lunatic Carrot Beat +5% por nível de Picky Peck.",
+			"Dano de Catnip Meteor +5% por nível de Silvervine Stem Spear.",
+			"Ao equipar com Pedra de Doram (Capa), conjuração fixa -0,5 seg."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311919] = {
+		unidentifiedDisplayName = "Pedra de Summoner (Meio)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Conjuração variável -2% por nível de Fresh Shrimp.",
+			"Ao equipar com Pedra de Doram (Capa), dano de Catnip Meteor +25%."
+		},
+		identifiedDisplayName = "Pedra de Summoner (Meio)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Conjuração variável -2% por nível de Fresh Shrimp.",
+			"Ao equipar com Pedra de Doram (Capa), dano de Catnip Meteor +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311920] = {
+		unidentifiedDisplayName = "Pedra de Summoner (Inferior)",
+		unidentifiedResourceName = "블랙캣",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Arclouse Dash.",
+			"Ao equipar com Pedra de Doram (Capa), dano de Lunatic Carrot Beat +25%."
+		},
+		identifiedDisplayName = "Pedra de Summoner (Inferior)",
+		identifiedResourceName = "블랙캣",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Arclouse Dash.",
+			"Ao equipar com Pedra de Doram (Capa), dano de Lunatic Carrot Beat +25%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311921] = {
+		unidentifiedDisplayName = "Pedra de Defense (Superior)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4.",
+			"Ao equipar com Pedra de Defense (Meio) e Pedra de Defense (Inferior), DEF + 100, MDEF + 25, RES + 5, MRES + 5."
+		},
+		identifiedDisplayName = "Pedra de Defense (Superior)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4.",
+			"Ao equipar com Pedra de Defense (Meio) e Pedra de Defense (Inferior), DEF + 100, MDEF + 25, RES + 5, MRES + 5."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311922] = {
+		unidentifiedDisplayName = "Pedra de Defense (Meio)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		identifiedDisplayName = "Pedra de Defense (Meio)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311923] = {
+		unidentifiedDisplayName = "Pedra de Defense (Inferior)",
+		unidentifiedResourceName = "마력석_검정",
+		unidentifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		identifiedDisplayName = "Pedra de Defense (Inferior)",
+		identifiedResourceName = "마력석_검정",
+		identifiedDescriptionName = {
+			"DEF + 20, MDEF + 4."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311924] = {
+		unidentifiedDisplayName = "Pedra de Resist Defense (Capa)",
+		unidentifiedResourceName = "투명한보석",
+		unidentifiedDescriptionName = {
+			"DEF + 100, MDEF + 25, RES + 20, MRES + 20.",
+			"Ao equipar com Pedra de Defense (Superior), Pedra de Defense (Meio) e Pedra de Defense (Inferior), RES + 10, MRES + 10.",
+			"Ao equipar com Pedra de Stamina Wisdom (Dual), RES + 15, MRES + 15."
+		},
+		identifiedDisplayName = "Pedra de Resist Defense (Capa)",
+		identifiedResourceName = "투명한보석",
+		identifiedDescriptionName = {
+			"DEF + 100, MDEF + 25, RES + 20, MRES + 20.",
+			"Ao equipar com Pedra de Defense (Superior), Pedra de Defense (Meio) e Pedra de Defense (Inferior), RES + 10, MRES + 10.",
+			"Ao equipar com Pedra de Stamina Wisdom (Dual), RES + 15, MRES + 15."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[311925] = {
+		unidentifiedDisplayName = "Pedra de Stamina Wisdom (Dual)",
+		unidentifiedResourceName = "초록색보석",
+		unidentifiedDescriptionName = {
+			"STA + 5, WIS + 5."
+		},
+		identifiedDisplayName = "Pedra de Stamina Wisdom (Dual)",
+		identifiedResourceName = "초록색보석",
+		identifiedDescriptionName = {
+			"STA + 5, WIS + 5."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312398] = {
+		unidentifiedDisplayName = "Pedra de Shinkiro (Capa)",
+		unidentifiedResourceName = "Kagerou_Figure",
+		unidentifiedDescriptionName = {
+			"Dano de Kunai - Distortion +5%.",
+			"Ao equipar com Pedra de Kagerou (Superior), dano de Kunai - Distortion +10%.",
+			"Ao equipar com Pedra de Kagerou (Meio), dano de Wind Demon Shuriken - Construction +10%.",
+			"Ao equipar com Pedra de Kagerou (Inferior), dano físico à distância +3% por nível de Permeation."
+		},
+		identifiedDisplayName = "Pedra de Shinkiro (Capa)",
+		identifiedResourceName = "Kagerou_Figure",
+		identifiedDescriptionName = {
+			"Dano de Kunai - Distortion +5%.",
+			"Ao equipar com Pedra de Kagerou (Superior), dano de Kunai - Distortion +10%.",
+			"Ao equipar com Pedra de Kagerou (Meio), dano de Wind Demon Shuriken - Construction +10%.",
+			"Ao equipar com Pedra de Kagerou (Inferior), dano físico à distância +3% por nível de Permeation."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312399] = {
+		unidentifiedDisplayName = "Pedra de Shiranui (Capa)",
+		unidentifiedResourceName = "Oboro_Figure",
+		unidentifiedDescriptionName = {
+			"Dano de Dark Strike +10%.",
+			"Ao equipar com Pedra de Oboro (Superior), dano de Red Flame Cannon +10%.",
+			"Ao equipar com Pedra de Oboro (Meio), conjuração variável -3% por nível de Melting.",
+			"Ao equipar com Pedra de Oboro (Inferior), dano de Lightning Cannon +10%."
+		},
+		identifiedDisplayName = "Pedra de Shiranui (Capa)",
+		identifiedResourceName = "Oboro_Figure",
+		identifiedDescriptionName = {
+			"Dano de Dark Strike +10%.",
+			"Ao equipar com Pedra de Oboro (Superior), dano de Red Flame Cannon +10%.",
+			"Ao equipar com Pedra de Oboro (Meio), conjuração variável -3% por nível de Melting.",
+			"Ao equipar com Pedra de Oboro (Inferior), dano de Lightning Cannon +10%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312400] = {
+		unidentifiedDisplayName = "Pedra de Shadow Cross (Capa)",
+		unidentifiedResourceName = "Assasin_Cross_Figure",
+		unidentifiedDescriptionName = {
+			"Dano crítico +4% a cada 2 níveis de Shadow Sense.",
+			"Ao equipar com Pedra de Guillotine Cross (Superior), dano de Impact Crater +10%.",
+			"Ao equipar com Pedra de Guillotine Cross (Meio), dano de Eternal Slash +10%.",
+			"Ao equipar com Pedra de Guillotine Cross (Inferior), C.RATE + 1 por nível de Shadow Sense."
+		},
+		identifiedDisplayName = "Pedra de Shadow Cross (Capa)",
+		identifiedResourceName = "Assasin_Cross_Figure",
+		identifiedDescriptionName = {
+			"Dano crítico +4% a cada 2 níveis de Shadow Sense.",
+			"Ao equipar com Pedra de Guillotine Cross (Superior), dano de Impact Crater +10%.",
+			"Ao equipar com Pedra de Guillotine Cross (Meio), dano de Eternal Slash +10%.",
+			"Ao equipar com Pedra de Guillotine Cross (Inferior), C.RATE + 1 por nível de Shadow Sense."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312401] = {
+		unidentifiedDisplayName = "Pedra de Cardinal (Capa)",
+		unidentifiedResourceName = "High_Priest_Figure",
+		unidentifiedDescriptionName = {
+			"Dano de Flamen +5%.",
+			"Ao equipar com Pedra de Arch Bishop (Superior), dano de Flamen +10%.",
+			"Ao equipar com Pedra de Arch Bishop (Meio), dano mágico de propriedade sagrada +3% a cada 2 níveis de Fidus Animus.",
+			"Ao equipar com Pedra de Arch Bishop (Inferior), dano de Arbitrium +10%."
+		},
+		identifiedDisplayName = "Pedra de Cardinal (Capa)",
+		identifiedResourceName = "High_Priest_Figure",
+		identifiedDescriptionName = {
+			"Dano de Flamen +5%.",
+			"Ao equipar com Pedra de Arch Bishop (Superior), dano de Flamen +10%.",
+			"Ao equipar com Pedra de Arch Bishop (Meio), dano mágico de propriedade sagrada +3% a cada 2 níveis de Fidus Animus.",
+			"Ao equipar com Pedra de Arch Bishop (Inferior), dano de Arbitrium +10%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312402] = {
+		unidentifiedDisplayName = "Pedra de Super Novice (Capa)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Ao aprender Break Through no nível 5, Wind Cutter pode ser usado no nível 5.",
+			"Ao aprender Transcendence no nível 5, Judex pode ser usado no nível 10.",
+			"Ao equipar com Pedra de Paladin (Superior), DEF + 120, MDEF + 15.",
+			"Ao equipar com Pedra de High Wizard (Meio), dano de Judex +3% por nível de Transcendence.",
+			"Ao equipar com Pedra de Stalker (Inferior), dano de Wind Cutter +3% por nível de Break Through."
+		},
+		identifiedDisplayName = "Pedra de Super Novice (Capa)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Ao aprender Break Through no nível 5, Wind Cutter pode ser usado no nível 5.",
+			"Ao aprender Transcendence no nível 5, Judex pode ser usado no nível 10.",
+			"Ao equipar com Pedra de Paladin (Superior), DEF + 120, MDEF + 15.",
+			"Ao equipar com Pedra de High Wizard (Meio), dano de Judex +3% por nível de Transcendence.",
+			"Ao equipar com Pedra de Stalker (Inferior), dano de Wind Cutter +3% por nível de Break Through."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312403] = {
+		unidentifiedDisplayName = "Pedra de Super Novice (Superior)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Conjuração variável -3% por nível de Transcendence.",
+			"Ao equipar com Pedra de Super Novice (Capa), dano de Judex +3% por nível de Transcendence."
+		},
+		identifiedDisplayName = "Pedra de Super Novice (Superior)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Conjuração variável -3% por nível de Transcendence.",
+			"Ao equipar com Pedra de Super Novice (Capa), dano de Judex +3% por nível de Transcendence."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312404] = {
+		unidentifiedDisplayName = "Pedra de Super Novice (Meio)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Break Through.",
+			"Ao equipar com Pedra de Super Novice (Capa), dano de Wind Cutter +3% por nível de Break Through."
+		},
+		identifiedDisplayName = "Pedra de Super Novice (Meio)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Dano físico corpo a corpo +2% por nível de Break Through.",
+			"Ao equipar com Pedra de Super Novice (Capa), dano de Wind Cutter +3% por nível de Break Through."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312405] = {
+		unidentifiedDisplayName = "Pedra de Super Novice (Inferior)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Ao usar Angel, Help Me!, dano mágico de todas as propriedades +15% por 300 segundos.",
+			"Ao equipar com Pedra de Super Novice (Capa), MHP + 15%."
+		},
+		identifiedDisplayName = "Pedra de Super Novice (Inferior)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Ao usar Angel, Help Me!, dano mágico de todas as propriedades +15% por 300 segundos.",
+			"Ao equipar com Pedra de Super Novice (Capa), MHP + 15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312476] = {
+		unidentifiedDisplayName = "Pedra de Sky Emperor (Capa)",
+		unidentifiedResourceName = "푸른야광석",
+		unidentifiedDescriptionName = {
+			"CRI + 10, dano físico causado a monstros de todas as raças +1% a cada 2 níveis de Heavenly Skill (exceto jogadores).",
+			"Ao equipar com Pedra de Star Emperor (Superior), CRI + 1, C.RATE + 1 a cada 2 níveis de Tactics Mastery.",
+			"Ao equipar com Pedra de Star Emperor (Meio), dano de Taecheon Ilyang +10%.",
+			"Ao equipar com Pedra de Star Emperor (Inferior), dano de Cheonyang +15%."
+		},
+		identifiedDisplayName = "Pedra de Sky Emperor (Capa)",
+		identifiedResourceName = "푸른야광석",
+		identifiedDescriptionName = {
+			"CRI + 10, dano físico causado a monstros de todas as raças +1% a cada 2 níveis de Heavenly Skill (exceto jogadores).",
+			"Ao equipar com Pedra de Star Emperor (Superior), CRI + 1, C.RATE + 1 a cada 2 níveis de Tactics Mastery.",
+			"Ao equipar com Pedra de Star Emperor (Meio), dano de Taecheon Ilyang +10%.",
+			"Ao equipar com Pedra de Star Emperor (Inferior), dano de Cheonyang +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312477] = {
+		unidentifiedDisplayName = "Pedra de Elemental Master (Capa)",
+		unidentifiedResourceName = "Professor_Figure",
+		unidentifiedDescriptionName = {
+			"Dano mágico de propriedade fogo e veneno +2% cada por nível de Increasing Activity.",
+			"Ao equipar com Pedra de Sorcerer (Superior), dano de Conflagration e Terra Drive +10%.",
+			"Ao equipar com Pedra de Sorcerer (Meio), dano de Venom Swamp +10%.",
+			"Ao equipar com Pedra de Sorcerer (Inferior), dano mágico causado a inimigos de todas as propriedades +3% por nível de Spell Enchanting."
+		},
+		identifiedDisplayName = "Pedra de Elemental Master (Capa)",
+		identifiedResourceName = "Professor_Figure",
+		identifiedDescriptionName = {
+			"Dano mágico de propriedade fogo e veneno +2% cada por nível de Increasing Activity.",
+			"Ao equipar com Pedra de Sorcerer (Superior), dano de Conflagration e Terra Drive +10%.",
+			"Ao equipar com Pedra de Sorcerer (Meio), dano de Venom Swamp +10%.",
+			"Ao equipar com Pedra de Sorcerer (Inferior), dano mágico causado a inimigos de todas as propriedades +3% por nível de Spell Enchanting."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312478] = {
+		unidentifiedDisplayName = "Pedra de Meister (Capa)",
+		unidentifiedResourceName = "White_Smith_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Device Creation.",
+			"Ao equipar com Pedra de Mechanic (Superior), dano de Triple Laser +10%.",
+			"Ao equipar com Pedra de Mechanic (Meio), dano físico causado a inimigos de todos os tamanhos +3% a cada 2 níveis de Two Axe Defending.",
+			"Ao equipar com Pedra de Mechanic (Inferior), dano de Spark Blaster +15%."
+		},
+		identifiedDisplayName = "Pedra de Meister (Capa)",
+		identifiedResourceName = "White_Smith_Figure",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Device Creation.",
+			"Ao equipar com Pedra de Mechanic (Superior), dano de Triple Laser +10%.",
+			"Ao equipar com Pedra de Mechanic (Meio), dano físico causado a inimigos de todos os tamanhos +3% a cada 2 níveis de Two Axe Defending.",
+			"Ao equipar com Pedra de Mechanic (Inferior), dano de Spark Blaster +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312692] = {
+		unidentifiedDisplayName = "Pedra de Abyss Chaser (Capa)",
+		unidentifiedResourceName = "Stalker_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico causado a monstros de todas as raças +1% a cada 2 níveis de Frenzy Shot (exceto jogadores).",
+			"Ao equipar com Pedra de Shadow Chaser (Superior), dano físico causado a inimigos de todos os tamanhos +3% a cada 2 níveis de Dagger & Bow Mastery.",
+			"Ao equipar com Pedra de Shadow Chaser (Meio), CRI + 10, dano de Frenzy Shot +10%.",
+			"Ao equipar com Pedra de Shadow Chaser (Inferior), dano de Chain Reaction Shot +15%."
+		},
+		identifiedDisplayName = "Pedra de Abyss Chaser (Capa)",
+		identifiedResourceName = "Stalker_Figure",
+		identifiedDescriptionName = {
+			"Dano físico causado a monstros de todas as raças +1% a cada 2 níveis de Frenzy Shot (exceto jogadores).",
+			"Ao equipar com Pedra de Shadow Chaser (Superior), dano físico causado a inimigos de todos os tamanhos +3% a cada 2 níveis de Dagger & Bow Mastery.",
+			"Ao equipar com Pedra de Shadow Chaser (Meio), CRI + 10, dano de Frenzy Shot +10%.",
+			"Ao equipar com Pedra de Shadow Chaser (Inferior), dano de Chain Reaction Shot +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312693] = {
+		unidentifiedDisplayName = "Pedra de Troubadour & Trouvere (Capa)",
+		unidentifiedResourceName = "ClownGypsy_Figure",
+		unidentifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Rhythm Shooting.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Superior), dano físico causado a inimigos de todas as propriedades +3% por nível de Stage Manner.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Meio), dano de Rose Blossom +10%.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Inferior), P.ATK + 3, dano de Rhythm Shooting +15%."
+		},
+		identifiedDisplayName = "Pedra de Troubadour & Trouvere (Capa)",
+		identifiedResourceName = "ClownGypsy_Figure",
+		identifiedDescriptionName = {
+			"Dano físico à distância +2% por nível de Rhythm Shooting.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Superior), dano físico causado a inimigos de todas as propriedades +3% por nível de Stage Manner.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Meio), dano de Rose Blossom +10%.",
+			"Ao equipar com Pedra de Wanderer & Minstrel (Inferior), P.ATK + 3, dano de Rhythm Shooting +15%."
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+	[312694] = {
+		unidentifiedDisplayName = "Pedra de Hyper Novice (Capa)",
+		unidentifiedResourceName = "피규어",
+		unidentifiedDescriptionName = {
+			"Dano de Napalm Vulcan Strike +10%.",
+			"Dano mágico de propriedade água, vento e fantasma +1% cada por nível de Self-Study - Magic.",
+			"Ao equipar com Pedra de Super Novice (Superior), dano mágico causado a inimigos de todas as propriedades +3% a cada 2 níveis de Jack Frost Nova.",
+			"Ao equipar com Pedra de Super Novice (Meio), S.MATK + 5, dano de Jupiter Thunder Storm +10%.",
+			"Ao equipar com Pedra de Super Novice (Inferior), dano de Jack Frost Nova +10%."
+		},
+		identifiedDisplayName = "Pedra de Hyper Novice (Capa)",
+		identifiedResourceName = "피규어",
+		identifiedDescriptionName = {
+			"Dano de Napalm Vulcan Strike +10%.",
+			"Dano mágico de propriedade água, vento e fantasma +1% cada por nível de Self-Study - Magic.",
+			"Ao equipar com Pedra de Super Novice (Superior), dano mágico causado a inimigos de todas as propriedades +3% a cada 2 níveis de Jack Frost Nova.",
+			"Ao equipar com Pedra de Super Novice (Meio), S.MATK + 5, dano de Jupiter Thunder Storm +10%.",
+			"Ao equipar com Pedra de Super Novice (Inferior), dano de Jack Frost Nova +10%."
 		},
 		slotCount = 0,
 		ClassNum = 0,

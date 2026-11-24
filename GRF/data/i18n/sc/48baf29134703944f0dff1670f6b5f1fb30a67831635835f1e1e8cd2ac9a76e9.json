@@ -397,12 +397,12 @@
     "D5JWDA": {
         "en-US": "[Investigator Terel]\nYou just need to defeat 80 monsters on Turtle Island, excluding Thara Frog. If you defeat them all, come to me and get your reward.",
         "pt-BR": "[Agente Terel]\nTudo o que você precisa fazer é matar 80 monstros na Ilha da Tartaruga, exceto os Sapos de Thara. Se você pegar todos eles, venha até mim para receber sua recompensa.",
-        "es-ES": "[Agente Terel]\nTodo lo que debes hacer es matar 80 monstruos en la Isla de la Tortuga, excepto los Sapos de Thara. Si los cazas a todos, ven a mí para recibir tu recompensa."
+        "es-ES": "[Agente Terel]\nTodo lo que debes hacer es matar 80 monstruos en la Isla Tortuga, excepto los Sapos de Thara. Si los cazas a todos, ven a mí para recibir tu recompensa."
     },
     "EJJWDA": {
         "en-US": "[Investigator Terel]\nThis is a quest that requires you to kill 80 monsters on Turtle Island.",
         "pt-BR": "[Agente Terel]\nEsta é uma missão onde você tem que matar 80 monstros na Ilha da Tartaruga.",
-        "es-ES": "[Agente Terel]\nEsta es una misión donde debes matar 80 monstruos en la Isla de la Tortuga."
+        "es-ES": "[Agente Terel]\nEsta es una misión donde debes matar 80 monstruos en la Isla Tortuga."
     },
     "EZJWDA": {
         "en-US": "[Investigator Terel]\nAh! Come to think of it, even if you catch a Thara Frog, it doesn't count. It's a quiet monster if you don't touch it, so you can just avoid it.",
@@ -442,7 +442,7 @@
     "GJJWDA": {
         "en-US": "[Investigator Terel]\nAll you have to do is defeat 80 monsters on Turtle Island, excluding Thara Frog, and come to me to receive a reward.",
         "pt-BR": "[Agente Terel]\nBasta matar 80 monstros na Ilha da Tartaruga, excluindo o Sapo de Thara, e vir até mim para receber uma recompensa.",
-        "es-ES": "[Agente Terel]\nSolo mata 80 monstruos en la Isla de la Tortuga, excluyendo al Sapo de Thara, y ven a mí para recibir una recompensa."
+        "es-ES": "[Agente Terel]\nSolo mata 80 monstruos en la Isla Tortuga, excluyendo al Sapo de Thara, y ven a mí para recibir una recompensa."
     },
     "GZJWDA": {
         "en-US": "[Investigator Terel]\nThis is the promised reward. You can proceed with the Hunting quest again tomorrow, so if you have time, please come.",
@@ -477,7 +477,7 @@
     "H5JWDA": {
         "en-US": "[Investigator Terel]\nYou can repeat the Hunting quest to conquer Turtle Island.",
         "pt-BR": "[Agente Terel]\nVocê pode repetir a missão de caçada na Ilha da Tartaruga novamente.",
-        "es-ES": "[Agente Terel]\nPuedes repetir la misión de cacería en la Isla de la Tortuga nuevamente."
+        "es-ES": "[Agente Terel]\nPuedes repetir la misión de cacería en la Isla Tortuga nuevamente."
     },
     "IJJWDA": {
         "en-US": "Investigator Hugo",

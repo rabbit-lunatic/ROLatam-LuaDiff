@@ -134,7 +134,7 @@ Navi_Map = {
 	},
 	{
 		"abyss_04",
-		"Caverna Subterrânea (4)",
+		"Caverna Subterrânea do Lago do Abismo (4)",
 		5001,
 		340,
 		340
@@ -421,7 +421,7 @@ Navi_Map = {
 	},
 	{
 		"ba_2whs01",
-		"Cofre Tártaro - Andar Superior",
+		"Piso Superior do Depósito Tártaros",
 		5001,
 		320,
 		320
@@ -435,14 +435,14 @@ Navi_Map = {
 	},
 	{
 		"ba_bath",
-		"Grande Banho Meditatio",
+		"Banho de Meditação Grande",
 		5001,
 		320,
 		320
 	},
 	{
 		"ba_chess",
-		"Cheque-mate",
+		"Xeque-mate",
 		5001,
 		48,
 		48
@@ -456,14 +456,14 @@ Navi_Map = {
 	},
 	{
 		"ba_in01",
-		"Interior da Mansão Varmundt",
+		"Dentro da Mansão Varmunt",
 		5003,
 		400,
 		400
 	},
 	{
 		"ba_lib",
-		"Corredor da Biblioteca das Memórias",
+		"Salão de Memórias da Biblioteca",
 		5001,
 		320,
 		320
@@ -498,7 +498,7 @@ Navi_Map = {
 	},
 	{
 		"ba_pw03",
-		"Segunda Usina de Energia",
+		"Usina Mágica 2",
 		5001,
 		300,
 		300
@@ -1324,7 +1324,7 @@ Navi_Map = {
 	},
 	{
 		"gl_cas01_",
-		"Glast Heim (1) ",
+		"Castillo de Glastheim Abyss piso 1",
 		5001,
 		400,
 		400
@@ -5059,6 +5059,27 @@ Navi_Map = {
 		5001,
 		116,
 		116
+	},
+	{
+		"1@vrcas",
+		"",
+		5003,
+		400,
+		356
+	},
+	{
+		"1@vrev",
+		"",
+		5001,
+		300,
+		300
+	},
+	{
+		"1@vrgen",
+		"",
+		5003,
+		100,
+		100
 	},
 	{
 		"1@gat",

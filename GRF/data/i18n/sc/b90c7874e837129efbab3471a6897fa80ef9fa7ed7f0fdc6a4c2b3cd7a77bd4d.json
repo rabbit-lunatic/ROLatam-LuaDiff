@@ -1518,5 +1518,85 @@
         "en-US": "^nItemID^20605",
         "pt-BR": "^nItemID^20605",
         "es-ES": "^nItemID^20605"
+    },
+    "sC7iAQ": {
+        "en-US": "^nItemID^19990",
+        "pt-BR": "^nItemID^19990",
+        "es-ES": "^nItemID^19990"
+    },
+    "sS7iAQ": {
+        "en-US": "^nItemID^31309",
+        "pt-BR": "^nItemID^31309",
+        "es-ES": "^nItemID^31309"
+    },
+    "si7iAQ": {
+        "en-US": "^nItemID^31433",
+        "pt-BR": "^nItemID^31433",
+        "es-ES": "^nItemID^31433"
+    },
+    "sy7iAQ": {
+        "en-US": "^nItemID^400633",
+        "pt-BR": "^nItemID^400633",
+        "es-ES": "^nItemID^400633"
+    },
+    "tC7iAQ": {
+        "en-US": "^nItemID^15904",
+        "pt-BR": "^nItemID^15904",
+        "es-ES": "^nItemID^15904"
+    },
+    "tS7iAQ": {
+        "en-US": "^nItemID^410051",
+        "pt-BR": "^nItemID^410051",
+        "es-ES": "^nItemID^410051"
+    },
+    "ti7iAQ": {
+        "en-US": "^nItemID^410236",
+        "pt-BR": "^nItemID^410236",
+        "es-ES": "^nItemID^410236"
+    },
+    "ty7iAQ": {
+        "en-US": "^nItemID^410556",
+        "pt-BR": "^nItemID^410556",
+        "es-ES": "^nItemID^410556"
+    },
+    "uC7iAQ": {
+        "en-US": "^nItemID^20240",
+        "pt-BR": "^nItemID^20240",
+        "es-ES": "^nItemID^20240"
+    },
+    "uS7iAQ": {
+        "en-US": "^nItemID^31189",
+        "pt-BR": "^nItemID^31189",
+        "es-ES": "^nItemID^31189"
+    },
+    "ui7iAQ": {
+        "en-US": "^nItemID^31566",
+        "pt-BR": "^nItemID^31566",
+        "es-ES": "^nItemID^31566"
+    },
+    "uy7iAQ": {
+        "en-US": "^nItemID^31625",
+        "pt-BR": "^nItemID^31625",
+        "es-ES": "^nItemID^31625"
+    },
+    "vC7iAQ": {
+        "en-US": "^nItemID^20503",
+        "pt-BR": "^nItemID^20503",
+        "es-ES": "^nItemID^20503"
+    },
+    "vS7iAQ": {
+        "en-US": "^nItemID^480204",
+        "pt-BR": "^nItemID^480204",
+        "es-ES": "^nItemID^480204"
+    },
+    "vi7iAQ": {
+        "en-US": "^nItemID^480247",
+        "pt-BR": "^nItemID^480247",
+        "es-ES": "^nItemID^480247"
+    },
+    "vy7iAQ": {
+        "en-US": "^nItemID^480810",
+        "pt-BR": "^nItemID^480810",
+        "es-ES": "^nItemID^480810"
     }
 }

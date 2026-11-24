@@ -242,7 +242,7 @@
     "cEOmDQ": {
         "en-US": "Completed <Margaretha Sorin>.",
         "pt-BR": "[Cobaia Sacerdotisa] - missão concluída.",
-        "es-ES": "Se completó <Margarita Sorin>."
+        "es-ES": "Se completó <Margaretha Sorin>."
     },
     "cUOmDQ": {
         "en-US": "Completed <Seyren Windsor>.",
@@ -702,7 +702,7 @@
     "zEOmDQ": {
         "en-US": "[140] Margaretha Sorin",
         "pt-BR": "[140] Cobaia Sacerdotisa",
-        "es-ES": "[140] Margarita Sorin"
+        "es-ES": "[140] Margaretha Sorin"
     },
     "zUOmDQ": {
         "en-US": "Accepted request {0}",
@@ -1147,12 +1147,12 @@
     "JUSmDQ": {
         "en-US": "^8C8C8CMargaretha Sorin (In Progress)^000000",
         "pt-BR": "^8C8C8C(Em Curso) Cobaia Sacerdotisa^000000",
-        "es-ES": "^8C8C8CMargarita Sorin(en curso)^000000"
+        "es-ES": "^8C8C8CMargaretha Sorin(en curso)^000000"
     },
     "JkSmDQ": {
         "en-US": "^8C8C8CMargaretha Sorin (Pending)^000000",
         "pt-BR": "^8C8C8C(Em Espera) Cobaia Sacerdotisa^000000",
-        "es-ES": "^8C8C8CMargarita Sorin(en espera)^000000"
+        "es-ES": "^8C8C8CMargaretha Sorin(en espera)^000000"
     },
     "J0SmDQ": {
         "en-US": "^8C8C8CSeyren Windsor (In Progress)^000000",
@@ -1787,17 +1787,17 @@
     "pUSmDQ": {
         "en-US": "[Request Complete]\nLocation: Biolabs\nObjective: Defeat Margaretha Sorin 2\nReward: Exp 1000000, Jexp 1000000, Eden Group Coin 1",
         "pt-BR": "[Missão completa]\nLocal: Biolaboratório\nObjetivo: Caçar 2 Margaretha Sorin\nRecompensa: EXP base 1.000.000, EXP classe 1.000.000, 1x Moeda do Éden",
-        "es-ES": "[Solicitud completada]\nUbicación: Laboratorio Biológico\nObjetivo: Margarita Sorin 2 derrotadas\nRecompensa: Exp 1000000, Jexp 1000000, Moneda del Grupo del Edén 1"
+        "es-ES": "[Solicitud completada]\nUbicación: Laboratorio Biológico\nObjetivo: Margaretha Sorin 2 derrotadas\nRecompensa: Exp 1000000, Jexp 1000000, Moneda del Grupo del Edén 1"
     },
     "pkSmDQ": {
         "en-US": "[Margaretha Sorin]\nRequest from an Anonymous Adventurer in the Lighthalzen Slums\nLocation: Biolabs\nObjective: Defeat Margaretha Sorin 2\nReward: Exp 1000000, Jexp 1000000, Eden Group Coin 1",
         "pt-BR": "[Cobaia Sacerdotisa]\nSolicitação de um Anônimo\nLocal: Biolaboratório\nObjetivo: Caçar 2 Margaretha Sorin\nRecompensa: EXP base 1.000.000, EXP classe 1.000.000, 1x Moeda do Éden",
-        "es-ES": "[Margarita Sorin]\nSolicitud de una persona aventurera anónima en los barrios bajos de Lighthalzen\nUbicación: Laboratorio Biológico\nObjetivo: Margarita Sorin 2 derrotadas\nRecompensa: Exp 1000000, Jexp 1000000, Moneda del Grupo del Edén 1"
+        "es-ES": "[Margaretha Sorin]\nSolicitud de una persona aventurera anónima en los barrios bajos de Lighthalzen\nUbicación: Laboratorio Biológico\nObjetivo: Margaretha Sorin 2 derrotadas\nRecompensa: Exp 1000000, Jexp 1000000, Moneda del Grupo del Edén 1"
     },
     "p0SmDQ": {
         "en-US": "Request from an Anonymous Adventurer in the Lighthalzen Slums\nYou have accepted the ^4D4DFF<Margaretha Sorin>^000000 quest.",
         "pt-BR": "A solicitação de um Anônimo\n^4D4DFF[Cobaia Sacerdotisa]^000000 foi aceita.",
-        "es-ES": "Solicitud de una persona aventurera anónima en los barrios bajos de Lighthalzen\n^4D4DFF<Margarita Sorin>^000000 Has aceptado la misión."
+        "es-ES": "Solicitud de una persona aventurera anónima en los barrios bajos de Lighthalzen\n^4D4DFF<Margaretha Sorin>^000000 Has aceptado la misión."
     },
     "qESmDQ": {
         "en-US": "[Request Complete]\nLocation: Biolabs\nObjective: Defeat Seyren Windsor 2\nReward: Exp 1000000, Jexp 1000000, Eden Group Coin 1",

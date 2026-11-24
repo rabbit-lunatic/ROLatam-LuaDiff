@@ -2307,7 +2307,7 @@ SkillInfoList_string = {
 		SkillName = "Temporal de Flechas"
 	},
 	[SKID.WM_POEMOFNETHERWORLD] = {
-		SkillName = "Poema de Nifflheim"
+		SkillName = "Poema de Niflheim"
 	},
 	[SKID.WM_VOICEOFSIREN] = {
 		SkillName = "Canto da Sereia"
@@ -2783,7 +2783,7 @@ SkillInfoList_string = {
 		SkillName = "Beijo da Sorte"
 	},
 	[SKID.ALL_NIFLHEIM_RECALL] = {
-		SkillName = "Para Nifflheim"
+		SkillName = "Para Niflheim"
 	},
 	[SKID.ALL_PRONTERA_RECALL] = {
 		SkillName = "Para Prontera"

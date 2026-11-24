@@ -1,0 +1,352 @@
+{
+    "YPYnDg": {
+        "en-US": "Elena Bolkova, the...",
+        "pt-BR": "Elena Bolkova, Aquela...",
+        "es-ES": "Elena Bolkova, esa..."
+    },
+    "YfYnDg": {
+        "en-US": "〈Fantasy Book-003〉",
+        "pt-BR": "〈Livro de Ilusões-003〉",
+        "es-ES": "〈Libro de Ilusiones-003〉"
+    },
+    "YvYnDg": {
+        "en-US": "Level Requirement",
+        "pt-BR": "Restrição de Nível",
+        "es-ES": "Restricción de nivel"
+    },
+    "Y/YnDg": {
+        "en-US": "This book is available to readers Level 100 or higher.",
+        "pt-BR": "Livro disponível para leitura a partir do nível 100.",
+        "es-ES": "Libro disponible para leer a partir del nivel 100."
+    },
+    "ZPYnDg": {
+        "en-US": "Fantasy Book-003",
+        "pt-BR": "Livro de Ilusões-003",
+        "es-ES": "Libro de Ilusiones-003"
+    },
+    "ZfYnDg": {
+        "en-US": "<FONT SIZE = 15><B>Elena Bolkova,</B></FONT>\n<FONT SIZE = 15><B>The Great Flame</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Elena Bolkova,</B></FONT>\n<FONT SIZE = 15><B>Aquela Grande Chama</B></FONT>",
+        "es-ES": "<FONT SIZE = 15><B>Elena Bolkova,</B></FONT>\n<FONT SIZE = 15><B>esa gran llama</B></FONT>"
+    },
+    "ZvYnDg": {
+        "en-US": "Co-written by Jana Lebedev and Ilya Lebedev",
+        "pt-BR": "Obra escrita em conjunto por Jana Lebedev e Ilya Lebedev",
+        "es-ES": "Escrito en colaboración por Jana Lebedev y Ilya Lebedev"
+    },
+    "Z/YnDg": {
+        "en-US": "^4D4DFF#Biography #Praise^000000",
+        "pt-BR": "^4D4DFF#Biografia #Exaltação^000000",
+        "es-ES": "^4D4DFF#Biografía #Elogio^000000"
+    },
+    "aPYnDg": {
+        "en-US": "Read the Fantasy Book Experience Guidelines",
+        "pt-BR": "Ler as precauções para a experiência do Livro de Ilusões",
+        "es-ES": "Leer las precauciones para experimentar el Libro de Ilusiones"
+    },
+    "afYnDg": {
+        "en-US": "Experience Fantasy Book",
+        "pt-BR": "Experimentar o Livro de Ilusões",
+        "es-ES": "Experimentar el Libro de Ilusiones"
+    },
+    "avYnDg": {
+        "en-US": "[Ink]\nHello, Adventurer! I'm Ink, the Table of Contents Fairy in charge of the Fantasy Book series.",
+        "pt-BR": "[Ink]\nOlá, aventureiro! Sou Ink, a fada do índice responsável pela série Livro de Ilusões.",
+        "es-ES": "[Ink]\n¡Hola, aventurero! Soy Ink, el hada del índice encargada de la serie Libro de Ilusiones."
+    },
+    "a/YnDg": {
+        "en-US": "[Ink]\nI'm here to give a brief introduction to adventurers who wish to experience Fantasy Book-003 Elena Bolkova, The Great Flame.",
+        "pt-BR": "[Ink]\nEstou aqui para dar algumas orientações aos aventureiros que desejam experimentar Livro de Ilusões-003 Elena Bolkova, Aquela Grande Chama.",
+        "es-ES": "[Ink]\nEstoy aquí para darte unas breves indicaciones antes de que experimentes el Libro de Ilusiones-003 Elena Bolkova, esa gran llama."
+    },
+    "bPYnDg": {
+        "en-US": "[Ink]\nFantasy Book is a series of interactive books created through a collaboration between the Geffen Magic Academy and the Rune-Midgarts Royal Library.",
+        "pt-BR": "[Ink]\nO Livro de Ilusões é uma série de livros interativos criada em colaboração entre a Sociedade de Magia de Geffen e a Biblioteca Real de Rune-Midgarts.",
+        "es-ES": "[Ink]\nEl Libro de Ilusiones es una serie de libros interactivos creada en colaboración entre la Asociación de Magia de Geffen y la Biblioteca Real de Rune-Midgarts."
+    },
+    "bfYnDg": {
+        "en-US": "[Ink]\nIf you select Experience Fantasy Book, you can enter a virtual space and experience the book by interacting directly with its characters.",
+        "pt-BR": "[Ink]\nAo selecionar a opção de experimentar o Livro de Ilusões, você poderá entrar em um espaço virtual e interagir diretamente com os personagens do livro.",
+        "es-ES": "[Ink]\nSi seleccionas Experimentar el Libro de Ilusiones, podrás entrar en un espacio virtual e interactuar directamente con los personajes del libro para vivir su historia."
+    },
+    "bvYnDg": {
+        "en-US": "[Ink]\nThe book you're about to experience, Elena Bolkova, The Great Flame, can be enjoyed by a party of multiple adventurers or by a solo adventurer in a 1-person party.",
+        "pt-BR": "[Ink]\nA obra Elena Bolkova, Aquela Grande Chama, que você deseja experimentar, pode ser vivenciada tanto por um grupo com vários integrantes quanto por um grupo de 1 pessoa.",
+        "es-ES": "[Ink]\nLa obra que quieres experimentar ahora, Elena Bolkova, esa gran llama, puede disfrutarse tanto en un grupo de varios integrantes como en un grupo de 1 persona."
+    },
+    "b/YnDg": {
+        "en-US": "[Ink]\nYou can complete each Fantasy Book book only once per day. After receiving your completion reward, you won't be able to read it again that day.",
+        "pt-BR": "[Ink]\nCada volume do Livro de Ilusões só pode ser concluído uma vez por dia. Depois de receber a recompensa pela leitura completa, você não poderá ler o mesmo volume novamente durante o dia.",
+        "es-ES": "[Ink]\nCada volumen del Libro de Ilusiones solo puede completarse una vez al día. Después de recibir la recompensa por completar la lectura, no podrás volver a leerlo durante ese día."
+    },
+    "cPYnDg": {
+        "en-US": "[Ink]\nToo much explanation would take the fun out of it, wouldn't it? Now, select Experience Fantasy Book and step right into the biography of Elena Bolkova to enjoy the story for yourself.",
+        "pt-BR": "[Ink]\nExplicações muito longas não têm graça, não é? Então, selecione a opção de experimentar o Livro de Ilusões e entre diretamente na biografia de Elena Bolkova para aproveitar a história.",
+        "es-ES": "[Ink]\nUna explicación demasiado larga no sería divertida, ¿verdad? Bien, selecciona Experimentar el Libro de Ilusiones y adéntrate en la biografía de Elena Bolkova para disfrutar de su historia."
+    },
+    "cfYnDg": {
+        "en-US": "[Ink]\nYou may even have a different experience depending on who joins you!",
+        "pt-BR": "[Ink]\nA experiência também pode ser diferente dependendo de quem estiver acompanhando você.",
+        "es-ES": "[Ink]\nLa experiencia también puede ser diferente según las personas con quienes participes."
+    },
+    "cvYnDg": {
+        "en-US": "Big Sis",
+        "pt-BR": "Irmã mais velha",
+        "es-ES": "Hermana mayor"
+    },
+    "c/YnDg": {
+        "en-US": "Big Bro",
+        "pt-BR": "Irmão mais velho",
+        "es-ES": "Hermano mayor"
+    },
+    "dPYnDg": {
+        "en-US": "[{0}]\nCome to think of it, Jana and Ilya wrote this book.\nElena Bolkova, The Great Flame? That's quite a title...",
+        "pt-BR": "[{0}]\nAgora que me lembro, este livro foi escrito por Jana e Ilya.\nElena Bolkova, Aquela Grande Chama? Que título impressionante…….",
+        "es-ES": "[{0}]\nAhora que lo pienso, este libro lo escribieron Jana e Ilya.\n¿Elena Bolkova, esa gran llama? Vaya título tan impresionante..."
+    },
+    "dfYnDg": {
+        "en-US": "[Elumina]\nOh, that absentminded-looking figure over there...\nIsn't that the adventurer? You read books, too? What a surprise! Ahaha!",
+        "pt-BR": "[Elumina]\nOra, essa figura distraída aí de costas……\nNão é você, aventureiro? Você também lê livros? Que surpresa! Ahaha!",
+        "es-ES": "[Ellumina]\nVaya, esa figura de espaldas con aspecto de estar en las nubes...\n¿No eres el aventurero? ¿También lees libros? ¡Qué sorpresa! ¡Ja, ja, ja!"
+    },
+    "dvYnDg": {
+        "en-US": "[{0}]\nElumina? I'm pretty surprised to see you coming and going here, too.\nAre you allowed to come and go as you please?",
+        "pt-BR": "[{0}]\nElumina? Também é uma grande surpresa ver você frequentando este lugar.\nPode entrar e sair quando quiser?",
+        "es-ES": "[{0}]\n¿Ellumina? A mí también me sorprende mucho verte por aquí.\n¿Puedes entrar y salir cuando quieras?"
+    },
+    "d/YnDg": {
+        "en-US": "[Elumina]\nGah! Are you still treating me like a criminal scientist? I'm sick of that already!",
+        "pt-BR": "[Elumina]\nAaah! Ainda está me tratando como uma cientista criminosa? Já cansei disso, sabia?",
+        "es-ES": "[Ellumina]\n¡Agh! ¿Todavía me tratas como una científica criminal? ¡Ya estoy harta de eso!"
+    },
+    "ePYnDg": {
+        "en-US": "Elumina : Isn't it enough that that loudmouthed bearded guy keeps calling me that?",
+        "pt-BR": "Elumina : Já basta aquele barbudo tagarela me chamar assim!",
+        "es-ES": "Ellumina : ¡Ya tengo suficiente con que ese barbudo parlanchín me llame así!"
+    },
+    "efYnDg": {
+        "en-US": "[Elumina]\nAnyway, what book are you holding?\nElena Bolkova, The Great Flame? That's quite a title...\nWait, is that about our USU Captain who's all muscle, even in the head?",
+        "pt-BR": "[Elumina]\nMas, afinal, que livro é esse que você está segurando?\nElena Bolkova, Aquela Grande Chama? Que título impressionante…….\nNão me diga que é sobre nossa capitã da USU, que tem músculos até no cérebro?",
+        "es-ES": "[Ellumina]\nPor cierto, ¿qué libro tienes ahí?\n¿Elena Bolkova, esa gran llama? Vaya título tan impresionante...\nEspera, ¿acaso trata sobre nuestra capitana de la USU, que tiene músculos hasta en el cerebro?"
+    },
+    "evYnDg": {
+        "en-US": "[{0}]\nI wasn't treating you like a criminal scientist. You're the one who started by saying I looked absentminded and acting surprised that I read books.",
+        "pt-BR": "[{0}]\nEu nem tratei você como uma cientista criminosa. Foi você quem começou dizendo que eu parecia distraído e que era uma surpresa me ver lendo.",
+        "es-ES": "[{0}]\nYo no te traté como una científica criminal. Tú empezaste diciendo que parecía estar en las nubes y que te sorprendía verme leer un libro."
+    },
+    "e/YnDg": {
+        "en-US": "She's not listening...",
+        "pt-BR": "Não está nem me ouvindo…….",
+        "es-ES": "Ni siquiera me está escuchando..."
+    },
+    "fPYnDg": {
+        "en-US": "[{0}]\nYeah, I guess that's more or less right...\nApparently, Jana and Ilya wrote it. Interested?",
+        "pt-BR": "[{0}]\nÉ, acho que é mais ou menos isso…….\nParece que Jana e Ilya escreveram o livro. Tem interesse?",
+        "es-ES": "[{0}]\nBueno, parece que sí, más o menos...\nDicen que Jana e Ilya escribieron el libro. ¿Te interesa?"
+    },
+    "ffYnDg": {
+        "en-US": "[Elumina]\nJana and Ilya? You mean those cheeky little USU kids? They wrote a book?\nNow that's interesting. Can I read it with you?",
+        "pt-BR": "[Elumina]\nJana e Ilya não são aqueles pirralhos atrevidos da USU? Eles escreveram um livro?\nQue interessante. Posso ler junto com você?",
+        "es-ES": "[Ellumina]\n¿Jana e Ilya? ¿Esos mocosos atrevidos de la USU? ¿Ellos escribieron un libro?\nQué interesante. ¿Puedo leerlo contigo?"
+    },
+    "fvYnDg": {
+        "en-US": "[Elumina]\nHmm, well, well! They've come up with something pretty interesting here in Rune-Midgarts.\nIt's no match for beautiful machinery, but magic isn't half bad, either!\nWhat are you waiting for? Open it already!",
+        "pt-BR": "[Elumina]\nHmm, ora, ora. Até em Rune-Midgarts conseguiram criar algo bem interessante.\nNão chega aos pés das belas máquinas, mas essa magia até que é boa!\nO que está esperando? Abra logo!",
+        "es-ES": "[Ellumina]\nMmm, vaya. Resulta que en Rune-Midgarts también han creado algo bastante interesante.\n¡No se compara con las hermosas máquinas, pero su magia tampoco está nada mal!\n¿Qué esperas? ¡Ábrelo de una vez!"
+    },
+    "f/YnDg": {
+        "en-US": "[Jana Lebedev]\nOh, look! Someone reading our Captain's biography! It's {0}, of course!\nYou've got great taste, as always. Let's read it together!",
+        "pt-BR": "[Jana Lebedev]\nAh~ Encontrei! Alguém lendo a biografia da nossa capitã! E é {0}!\nComo sempre, você tem ótimo gosto. Vamos ler juntos!",
+        "es-ES": "[Jana Lebedev]\n¡Ah, te encontré! ¡Alguien que está leyendo la biografía de nuestra capitana! ¡Pero si eres {0}!\n¡Como siempre, tienes un gusto excelente! ¡Leamos juntos!"
+    },
+    "gPYnDg": {
+        "en-US": "[Elumina]\nOh, aren't you the little authors? What are you doing here?\nYou want to read it together? You wrote the book yourselves. Wouldn't that be boring?",
+        "pt-BR": "[Elumina]\nOra, não são os pirralhos que escreveram o livro? O que estão fazendo aqui?\nQuerem ler junto? Será que vão se divertir lendo um livro que vocês mesmos escreveram?",
+        "es-ES": "[Ellumina]\nVaya, ¿no son los mocosos que escribieron el libro? ¿Qué hacen aquí?\n¿Quieren leerlo juntos? ¿No se aburrirán leyendo algo que ustedes mismos escribieron?"
+    },
+    "gfYnDg": {
+        "en-US": "[Ilya Lebedev]\nIt's a biography of Captain Elena. Every time we read it, we discover something new.\nEven though we wrote it ourselves!",
+        "pt-BR": "[Ilya Lebedev]\nÉ a biografia da capitã Elena. Não importa quantas vezes a gente leia, sempre descobrimos algo novo.\nMesmo tendo sido nós que escrevemos!",
+        "es-ES": "[Ilya Lebedev]\n¡Es la biografía de la capitana Elena! Cada vez que la leemos, descubrimos algo nuevo.\n¡Aunque nosotros mismos la hayamos escrito!"
+    },
+    "gvYnDg": {
+        "en-US": "[Jana Lebedev]\nExactly! We were just thinking of reading it again when {0} showed up!\nCome on, let's get inside!",
+        "pt-BR": "[Jana Lebedev]\nIsso mesmo. Estávamos justamente querendo ler de novo quando {0} apareceu!\nVamos, vamos! Entrem logo!",
+        "es-ES": "[Jana Lebedev]\n¡Así es! Justo cuando teníamos ganas de volver a leerla, ¡llegó {0}!\n¡Vamos, vamos! ¡Entremos de una vez!"
+    },
+    "g/YnDg": {
+        "en-US": "Notice",
+        "pt-BR": "Aviso",
+        "es-ES": "Aviso"
+    },
+    "hPYnDg": {
+        "en-US": "Your inventory is full. Please check your carrying weight and the number of items in your inventory, then speak to me again.",
+        "pt-BR": "Seu inventário está cheio. Verifique o peso carregado e a quantidade de itens no inventário antes de falar comigo novamente.",
+        "es-ES": "El inventario está lleno. Comprueba el peso y la cantidad de objetos que llevas y vuelve a hablar conmigo."
+    },
+    "hfYnDg": {
+        "en-US": "[Ink]\nOh, Adventurer! It hasn't been long enough since you last read this book.",
+        "pt-BR": "[Ink]\nAh, aventureiro! Ainda não faz muito tempo desde que você leu o livro.",
+        "es-ES": "[Ink]\n¡Ah, aventurero! Todavía no ha pasado mucho tiempo desde que leíste el libro."
+    },
+    "hvYnDg": {
+        "en-US": "[Ink]\nEven though it's reading, experiencing Fantasy Book can be pretty exhausting, can't it? There's a lot of walking and fighting involved.",
+        "pt-BR": "[Ink]\nMesmo sendo uma leitura, experimentar o Livro de Ilusões é um pouco cansativo, não é? Você precisa andar bastante e até enfrentar batalhas.",
+        "es-ES": "[Ink]\nAunque se trate de leer, experimentar el Libro de Ilusiones puede ser agotador, ¿verdad? Hay que caminar mucho y también combatir."
+    },
+    "h/YnDg": {
+        "en-US": "[Ink]\nSo get some more rest and come back after dawn.\nYou can enjoy the book again then!",
+        "pt-BR": "[Ink]\nPor isso, descanse bastante e volte depois que a madrugada passar.\nAssim, poderá aproveitar o livro mais uma vez!",
+        "es-ES": "[Ink]\nAsí que descansa un poco más y vuelve después del amanecer.\n¡Entonces podrás disfrutar del libro otra vez!"
+    },
+    "iPYnDg": {
+        "en-US": "Amicitia Secret Laboratory",
+        "pt-BR": "Laboratório Secreto de Amicitia",
+        "es-ES": "Laboratorio secreto de Amicitia"
+    },
+    "ifYnDg": {
+        "en-US": "Prepare to Experience Elena Bolkova, The Great Flame",
+        "pt-BR": "Preparar a experiência de Elena Bolkova, Aquela Grande Chama",
+        "es-ES": "Preparar la experiencia de Elena Bolkova, esa gran llama"
+    },
+    "ivYnDg": {
+        "en-US": "Experience Elena Bolkova, The Great Flame",
+        "pt-BR": "Experimentar Elena Bolkova, Aquela Grande Chama",
+        "es-ES": "Experimentar Elena Bolkova, esa gran llama"
+    },
+    "i/YnDg": {
+        "en-US": "Close the book.",
+        "pt-BR": "Fechar o livro.",
+        "es-ES": "Cerrar el libro."
+    },
+    "jPYnDg": {
+        "en-US": "[Ink]\nI couldn't load Fantasy Book. Would you like to try again?",
+        "pt-BR": "[Ink]\nNão foi possível carregar o Livro de Ilusões. Gostaria de tentar novamente?",
+        "es-ES": "[Ink]\nNo pude cargar el Libro de Ilusiones. ¿Quieres intentarlo de nuevo?"
+    },
+    "jfYnDg": {
+        "en-US": "[Ink]\nRecruiting extras for Fantasy Book... Casting the main characters... Building the sets...",
+        "pt-BR": "[Ink]\nRecrutando figurantes para o Livro de Ilusões…… Selecionando protagonistas…… Construindo cenários……",
+        "es-ES": "[Ink]\nReclutando extras para el Libro de Ilusiones... Buscando protagonistas... Construyendo escenarios..."
+    },
+    "jvYnDg": {
+        "en-US": "[Ink]\nLoading complete! Once you're ready, select 'Experience Elena Bolkova, The Great Flame' to start reading!",
+        "pt-BR": "[Ink]\nCarregamento concluído! Quando terminar os preparativos, selecione 'Experimentar Elena Bolkova, Aquela Grande Chama' para começar a leitura!",
+        "es-ES": "[Ink]\n¡La carga se ha completado! Cuando estés listo, selecciona 'Experimentar Elena Bolkova, esa gran llama' para comenzar la lectura."
+    },
+    "j/YnDg": {
+        "en-US": "[Elumina]\nWell, look who it is! Isn't that the adventurer again?",
+        "pt-BR": "[Elumina]\nNos encontramos de novo, hein? Não é você, aventureiro?",
+        "es-ES": "[Ellumina]\n¿Nos encontramos otra vez? ¿No eres el aventurero?"
+    },
+    "kPYnDg": {
+        "en-US": "[{0}]\nElumina. I keep seeing you around. Have you taken a liking to this book?",
+        "pt-BR": "[{0}]\nElumina. Tenho visto você bastante por aqui. Gostou desse livro?",
+        "es-ES": "[{0}]\nEllumina. Te veo muy seguido. ¿Te gustó este libro?"
+    },
+    "kfYnDg": {
+        "en-US": "[Elumina]\nAhahaha! It's hilarious, isn't it? Though I'd love to change the tags to something like #Comedy and #Absurd.",
+        "pt-BR": "[Elumina]\nAhahahaha! É divertido demais, não acha? Mas eu mudaria as tags para #Comédia e #Absurdo.",
+        "es-ES": "[Ellumina]\n¡Ja, ja, ja! ¿No es divertidísimo? Aunque me gustaría cambiarle las etiquetas por #Comedia y #Absurdo."
+    },
+    "kvYnDg": {
+        "en-US": "[Elumina]\nThose kids are surprisingly cute, too.\nI keep coming back to read it.",
+        "pt-BR": "[Elumina]\nE aqueles pirralhos até que são fofinhos.\nAcabo lendo o livro várias vezes.",
+        "es-ES": "[Ellumina]\nAdemás, esos mocosos tienen su encanto.\nPor eso lo leo tan seguido."
+    },
+    "k/YnDg": {
+        "en-US": "[{0}]\n#Comedy and #Absurd... I don't think that's what the authors intended at all.",
+        "pt-BR": "[{0}]\n#Comédia e #Absurdo…… Acho que isso não tem nada a ver com a intenção dos autores.",
+        "es-ES": "[{0}]\n#Comedia y #Absurdo... No creo que eso tenga nada que ver con la intención de los autores."
+    },
+    "lPYnDg": {
+        "en-US": "[Elumina]\nWell, as long as you're enjoying it, what's the problem?\nIf you're going to read it, let's read it together!",
+        "pt-BR": "[Elumina]\nOra, o importante é se divertir com a leitura, não é?\nSe vai ler, vamos ler juntos!",
+        "es-ES": "[Ellumina]\nBueno, mientras disfrutes la lectura, ¿qué importa?\n¡Si vas a leerlo, hagámoslo juntos!"
+    },
+    "lfYnDg": {
+        "en-US": "[Jana Lebedev]\n#Comedy and #Absurd?! What nonsense!\nDo you have any idea how hard we worked to portray Captain Elena's greatness?!",
+        "pt-BR": "[Jana Lebedev]\nComo assim, #Comédia e #Absurdo?! Que absurdo você está dizendo!\nSabe o quanto nos esforçamos para retratar a grandeza da capitã Elena?!",
+        "es-ES": "[Jana Lebedev]\n¡¿#Comedia y #Absurdo?! ¡Qué disparates está diciendo!\n¡No sabe cuánto nos esforzamos por retratar la grandeza de la capitana Elena!"
+    },
+    "lvYnDg": {
+        "en-US": "[Ilya Lebedev]\nExactly! Jana put so much effort into making this book! Of course, I did too.\nAnyway, let's hurry up and experience it.",
+        "pt-BR": "[Ilya Lebedev]\nExatamente. Você não imagina quanto a Jana se dedicou à criação deste livro! Claro que eu também me dediquei.\nEnfim, vamos logo começar a experiência.",
+        "es-ES": "[Ilya Lebedev]\n¡Así es! ¡Jana se esforzó muchísimo para crear este libro! Aunque yo también puse mucho empeño.\nEn fin, entremos de una vez a disfrutar de la experiencia."
+    },
+    "l/YnDg": {
+        "en-US": "[Elumina]\nNow you're just inviting yourselves along like it's the most natural thing in the world...?\nYou two are keeping up with your training, right? Your Captain will be furious if she finds out!",
+        "pt-BR": "[Elumina]\nAgora vocês se intrometem como se fosse a coisa mais natural do mundo……?\nVocês estão treinando direito? A capitã de vocês vai ficar furiosa se descobrir, viu?",
+        "es-ES": "[Ellumina]\n¿Ahora se unen como si fuera lo más natural del mundo...?\nOigan, ¿están entrenando como es debido? ¡Su capitana se enojará si se entera!"
+    },
+    "mPYnDg": {
+        "en-US": "[Jana Lebedev]\nH-hmph! Of course we are! We stick to our training schedule to the letter! Do you really think we'd do anything to make the Captain angry?\nNow, let's get inside already!",
+        "pt-BR": "[Jana Lebedev]\nH-hmpf! Claro que estamos seguindo rigorosamente os horários de treinamento! Acha mesmo que faríamos algo que deixaria a capitã furiosa?\nEntão vamos entrar logo!",
+        "es-ES": "[Jana Lebedev]\n¡J-jum! ¡Por supuesto que cumplimos rigurosamente con nuestros horarios de entrenamiento! ¿Cree que haríamos algo que pudiera enfadar a la capitana?\n¡Así que entremos de una vez!"
+    },
+    "mfYnDg": {
+        "en-US": "Adventurer {0} begins reading Elena Bolkova, The Great Flame.",
+        "pt-BR": "O aventureiro {0} começa a ler Elena Bolkova, Aquela Grande Chama.",
+        "es-ES": "El aventurero {0} comienza a leer Elena Bolkova, esa gran llama."
+    },
+    "mvYnDg": {
+        "en-US": "[Ink]\nThe party leader hasn't opened the book yet! Please wait a little longer.",
+        "pt-BR": "[Ink]\nO líder do grupo ainda não abriu o livro! Aguarde mais um pouco.",
+        "es-ES": "[Ink]\n¡El líder del grupo todavía no ha abierto el libro! Esperen un poco más."
+    },
+    "m/YnDg": {
+        "en-US": "[Ink]\nIt's still being prepared! Please wait a little longer before entering again.",
+        "pt-BR": "[Ink]\nAinda estamos nos preparando! Aguarde mais um pouco antes de entrar novamente.",
+        "es-ES": "[Ink]\n¡Todavía estamos preparando todo! Esperen un poco más y vuelvan a entrar."
+    },
+    "nPYnDg": {
+        "en-US": "[Ink]\nWhat's going on? Let me check again. Please wait!",
+        "pt-BR": "[Ink]\nO que será que aconteceu? Vou verificar mais uma vez. Aguarde, por favor!",
+        "es-ES": "[Ink]\n¿Qué habrá pasado? Voy a revisar una vez más. ¡Esperen, por favor!"
+    },
+    "nfYnDg": {
+        "en-US": "[Ink]\nSomething unexpected happened. Let me check. Please wait!",
+        "pt-BR": "[Ink]\nOcorreu um problema desconhecido. Vou verificar. Aguarde, por favor!",
+        "es-ES": "[Ink]\nOcurrió algo desconocido. Voy a comprobarlo. ¡Esperen, por favor!"
+    },
+    "nvYnDg": {
+        "en-US": "[Ink]\nHave you decided to come back and read later? Sounds good. Ink is always ready!",
+        "pt-BR": "[Ink]\nDecidiu voltar para ler depois? Ótimo. Ink está sempre a postos!",
+        "es-ES": "[Ink]\n¿Decidieron volver a leerlo más tarde? ¡Muy bien! ¡Ink siempre estará listo!"
+    },
+    "n/YnDg": {
+        "en-US": "[Ink]\nYou need to form a party first! You can enter alone or with others, but you must be in a party.",
+        "pt-BR": "[Ink]\nPrimeiro, você precisa formar um grupo! É possível entrar sozinho ou com outras pessoas, mas é obrigatório formar um grupo.",
+        "es-ES": "[Ink]\n¡Primero deben formar un grupo! Pueden entrar solos o acompañados, pero es obligatorio formar un grupo."
+    },
+    "oPYnDg": {
+        "en-US": "Elumina",
+        "pt-BR": "Ellumina",
+        "es-ES": "Ellumina"
+    },
+    "ofYnDg": {
+        "en-US": "[Elumina]\nHmm, which book would be interesting? I wonder if more volumes of Fantasy Book will come out in the future.",
+        "pt-BR": "[Ellumina]\nHmm, qual livro será interessante? Será que mais volumes do Livro de Ilusões serão lançados no futuro?",
+        "es-ES": "[Ellumina]\nMmm, ¿qué libro será interesante? Seguro que en el futuro habrá más volúmenes del Libro de Ilusiones, ¿verdad?"
+    },
+    "ovYnDg": {
+        "en-US": "Jana Lebedev",
+        "pt-BR": "Jana Lebedev",
+        "es-ES": "Jana Lebedev"
+    },
+    "o/YnDg": {
+        "en-US": "[Jana Lebedev]\nIt's not like I've been hiding here this whole time because I was curious about who's reading our book. ...Well, not the whole time.",
+        "pt-BR": "[Jana Lebedev]\nNão fiquei escondida aqui esse tempo todo só para descobrir quem lê nosso livro. ……Bom, não o tempo todo.",
+        "es-ES": "[Jana Lebedev]\nNo es que haya estado escondida aquí todo este tiempo por curiosidad de saber quién lee nuestro libro. ...Bueno, no todo el tiempo."
+    },
+    "pPYnDg": {
+        "en-US": "Ilya Lebedev",
+        "pt-BR": "Ilya Lebedev",
+        "es-ES": "Ilya Lebedev"
+    },
+    "pfYnDg": {
+        "en-US": "[Ilya Lebedev]\nI've been keeping up with my training and enjoying my hobbies. Of course, reading and writing Fantasy Book is also a hobby that Jana and I share.",
+        "pt-BR": "[Ilya Lebedev]\nEstou treinando e aproveitando meus passatempos como deveria. É claro que ler e escrever o Livro de Ilusões também faz parte dos meus passatempos e dos de Jana.",
+        "es-ES": "[Ilya Lebedev]\nEntreno como es debido y también disfruto de mis pasatiempos. Por supuesto, leer y escribir el Libro de Ilusiones también forma parte de los pasatiempos de Jana y míos."
+    }
+}

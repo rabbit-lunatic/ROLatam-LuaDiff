@@ -2691,7 +2691,7 @@ tbl = {
 		{
 			id = 4661,
 			prob = 1,
-			name = "Charge Basilisk Card",
+			name = "Combat Basilisk Card",
 			group = 6
 		},
 		{
@@ -2739,7 +2739,7 @@ tbl = {
 		{
 			id = 4670,
 			prob = 1,
-			name = "Pom Spider Card",
+			name = "Fruit Pom Spider Card",
 			group = 6
 		},
 		{
@@ -4159,7 +4159,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -6805,7 +6805,7 @@ tbl = {
 		{
 			id = 12432,
 			prob = 300,
-			name = "Siroma Icetea",
+			name = "Siroma Ice Tea",
 			group = 1
 		},
 		{
@@ -6861,7 +6861,7 @@ tbl = {
 		{
 			id = 12432,
 			prob = 180,
-			name = "Siroma Icetea",
+			name = "Siroma Ice Tea",
 			group = 1
 		},
 		{
@@ -6923,7 +6923,7 @@ tbl = {
 		{
 			id = 12432,
 			prob = 80,
-			name = "Siroma Icetea",
+			name = "Siroma Ice Tea",
 			group = 1
 		},
 		{
@@ -11453,7 +11453,7 @@ tbl = {
 		{
 			id = 4661,
 			prob = 1,
-			name = "Charge Basilisk Card",
+			name = "Combat Basilisk Card",
 			group = 6
 		},
 		{
@@ -11501,7 +11501,7 @@ tbl = {
 		{
 			id = 4670,
 			prob = 1,
-			name = "Pom Spider Card",
+			name = "Fruit Pom Spider Card",
 			group = 6
 		},
 		{
@@ -22337,7 +22337,7 @@ tbl = {
 		{
 			id = 12432,
 			prob = 1,
-			name = "Siroma Icetea",
+			name = "Siroma Ice Tea",
 			group = 0
 		},
 		{
@@ -31183,7 +31183,7 @@ tbl = {
 		{
 			id = 16481,
 			prob = 1,
-			name = "[Event] Small Life Water Box x10",
+			name = "[Event] Small Life Potion Box (10)",
 			group = 0
 		},
 		{
@@ -31783,7 +31783,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 750,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 6
 		},
 		{
@@ -33725,7 +33725,7 @@ tbl = {
 		{
 			id = 23548,
 			prob = 3000,
-			name = "Frozen Candy 3",
+			name = "Snow Candy 3",
 			group = 1
 		},
 		{
@@ -37481,7 +37481,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 200,
-			name = "[Event] Minor Life Potion 3",
+			name = "[Event] Small Life Potion 3",
 			group = 6
 		},
 		{
@@ -37591,7 +37591,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 150,
-			name = "[Event] Minor Life Potion 3",
+			name = "[Event] Small Life Potion 3",
 			group = 6
 		},
 		{
@@ -38577,7 +38577,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -40345,7 +40345,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 30",
+			name = "[Event] Small Life Potion 30",
 			group = 0
 		},
 		{
@@ -49495,7 +49495,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 300,
-			name = "[Event] Minor Life Potion 2",
+			name = "[Event] Small Life Potion 2",
 			group = 6
 		},
 		{
@@ -52593,7 +52593,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 200,
-			name = "[Event] Minor Life Potion 3",
+			name = "[Event] Small Life Potion 3",
 			group = 6
 		},
 		{
@@ -52701,57 +52701,33 @@ tbl = {
 	},
 	[101161] = {
 		{
+			id = 6635,
+			prob = 3,
+			name = "Blacksmith Blessing 3",
+			group = 6
+		},
+		{
+			id = 31887,
+			prob = 50,
+			name = "[Costume] Snowman Scarf",
+			group = 6
+		},
+		{
+			id = 31588,
+			prob = 50,
+			name = "[Costume] Snow Flower Tiara",
+			group = 6
+		},
+		{
 			id = 31390,
 			prob = 50,
 			name = "[Costume] Let It Snow",
 			group = 6
 		},
 		{
-			id = 31588,
-			prob = 50,
-			name = "[Costume] Blizzard Tiara",
-			group = 6
-		},
-		{
-			id = 23548,
-			prob = 2300,
-			name = "Frozen Candy",
-			group = 6
-		},
-		{
-			id = 23549,
-			prob = 1600,
-			name = "Snow Cookie",
-			group = 6
-		},
-		{
-			id = 23550,
-			prob = 1600,
-			name = "Winter Cookie",
-			group = 6
-		},
-		{
-			id = 23551,
-			prob = 1600,
-			name = "Festie Cookie",
-			group = 6
-		},
-		{
-			id = 23552,
-			prob = 1600,
-			name = "Flora Cookie",
-			group = 6
-		},
-		{
-			id = 12516,
+			id = 23899,
 			prob = 300,
-			name = "[Event] Minor Life Potion 3",
-			group = 6
-		},
-		{
-			id = 12515,
-			prob = 300,
-			name = "[Event] Medium Life Potion 3",
+			name = "[Event] Almighty",
 			group = 6
 		},
 		{
@@ -52761,9 +52737,45 @@ tbl = {
 			group = 6
 		},
 		{
-			id = 23899,
+			id = 12516,
 			prob = 300,
-			name = "[Event] Almighty",
+			name = "[Event] Small Life Potion 3",
+			group = 6
+		},
+		{
+			id = 12515,
+			prob = 300,
+			name = "[Event] Medium Life Potion 3",
+			group = 6
+		},
+		{
+			id = 23552,
+			prob = 1600,
+			name = "Flora Cookie 2",
+			group = 6
+		},
+		{
+			id = 23551,
+			prob = 1600,
+			name = "Festie Cookie 2",
+			group = 6
+		},
+		{
+			id = 23550,
+			prob = 1600,
+			name = "Winter Cookie 2",
+			group = 6
+		},
+		{
+			id = 23549,
+			prob = 1600,
+			name = "Snow Cookie 2",
+			group = 6
+		},
+		{
+			id = 23548,
+			prob = 2247,
+			name = "Snow Candy 3",
 			group = 6
 		}
 	},
@@ -53479,6 +53491,374 @@ tbl = {
 			group = 6
 		}
 	},
+	[101271] = {
+		{
+			id = 1000855,
+			prob = 1,
+			name = "CRIT +10 Stone (Dual)",
+			group = 6
+		},
+		{
+			id = 1000856,
+			prob = 1,
+			name = "CON +5 Stone (Dual)",
+			group = 6
+		},
+		{
+			id = 25303,
+			prob = 2,
+			name = "Mortal Stone 4",
+			group = 6
+		},
+		{
+			id = 25067,
+			prob = 2,
+			name = "Fixed Cast 1 Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 1000525,
+			prob = 4,
+			name = "SP Absorption Stone (Dual)",
+			group = 6
+		},
+		{
+			id = 25000,
+			prob = 8,
+			name = "SP Absorption Stone (Upper)",
+			group = 6
+		},
+		{
+			id = 25306,
+			prob = 8,
+			name = "Variable cast time Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 25068,
+			prob = 16,
+			name = "Atk Speed 1 Stone (Upper)",
+			group = 6
+		},
+		{
+			id = 1000520,
+			prob = 8,
+			name = "ASPD +1 (Dual)",
+			group = 6
+		},
+		{
+			id = 1000526,
+			prob = 8,
+			name = "HP Absorption Stone (Dual)",
+			group = 6
+		},
+		{
+			id = 25136,
+			prob = 16,
+			name = "Electric Effect (Middle)",
+			group = 6
+		},
+		{
+			id = 25709,
+			prob = 8,
+			name = "Archbishop Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 1000019,
+			prob = 8,
+			name = "Archbishop II (Garment) Stone",
+			group = 6
+		},
+		{
+			id = 25416,
+			prob = 8,
+			name = "Sentinel Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 1000011,
+			prob = 8,
+			name = "Ranger II (Garment) Stone",
+			group = 6
+		},
+		{
+			id = 25493,
+			prob = 8,
+			name = "Renegade Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 25805,
+			prob = 8,
+			name = "Shadow Chaser II Stone (Garment)",
+			group = 6
+		},
+		{
+			id = 1000857,
+			prob = 8,
+			name = "Archbishop Stone (Top)",
+			group = 6
+		},
+		{
+			id = 1000858,
+			prob = 8,
+			name = "Archbishop Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 1000859,
+			prob = 8,
+			name = "Archbishop Stone (Bottom)",
+			group = 6
+		},
+		{
+			id = 1000860,
+			prob = 8,
+			name = "Ranger Stone (Top)",
+			group = 6
+		},
+		{
+			id = 1000861,
+			prob = 8,
+			name = "Ranger Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 1000862,
+			prob = 8,
+			name = "Ranger Stone (Bottom)",
+			group = 6
+		},
+		{
+			id = 1000863,
+			prob = 8,
+			name = "Shadow Chaser Stone (Top)",
+			group = 6
+		},
+		{
+			id = 1000864,
+			prob = 8,
+			name = "Shadow Chaser Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 1000865,
+			prob = 8,
+			name = "Shadow Chaser Stone (Bottom)",
+			group = 6
+		},
+		{
+			id = 100465,
+			prob = 16,
+			name = "Costume Stone Crate I (Garment)",
+			group = 6
+		},
+		{
+			id = 100495,
+			prob = 16,
+			name = "Costume Stone Crate II (Garment)",
+			group = 6
+		},
+		{
+			id = 25069,
+			prob = 24,
+			name = "Skill delay 1 Stone (Upper)",
+			group = 6
+		},
+		{
+			id = 25070,
+			prob = 24,
+			name = "Skill delay 2 Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25071,
+			prob = 24,
+			name = "Skill delay 3 Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 25706,
+			prob = 15,
+			name = "High Priest Stone (Upper)",
+			group = 6
+		},
+		{
+			id = 25707,
+			prob = 15,
+			name = "High Priest Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25708,
+			prob = 15,
+			name = "High Priest Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 1000016,
+			prob = 15,
+			name = "High Priest II (Upper) Stone",
+			group = 6
+		},
+		{
+			id = 1000017,
+			prob = 15,
+			name = "High Priest II (Middle) Stone",
+			group = 6
+		},
+		{
+			id = 1000018,
+			prob = 15,
+			name = "High Priest II (Lower) Stone",
+			group = 6
+		},
+		{
+			id = 25413,
+			prob = 15,
+			name = "Sniper Stone (Top)",
+			group = 6
+		},
+		{
+			id = 25414,
+			prob = 15,
+			name = "Sniper Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25415,
+			prob = 15,
+			name = "Sniper Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 1000008,
+			prob = 15,
+			name = "Sniper II (Upper) Stone",
+			group = 6
+		},
+		{
+			id = 1000009,
+			prob = 15,
+			name = "Sniper II (Middle) Stone",
+			group = 6
+		},
+		{
+			id = 1000010,
+			prob = 15,
+			name = "Sniper II (Lower) Stone",
+			group = 6
+		},
+		{
+			id = 25490,
+			prob = 15,
+			name = "Rogue Stone (Top)",
+			group = 6
+		},
+		{
+			id = 25491,
+			prob = 15,
+			name = "Rogue Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25492,
+			prob = 15,
+			name = "Rogue Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 25806,
+			prob = 15,
+			name = "Stalker II Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 25807,
+			prob = 15,
+			name = "Stalker II Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25808,
+			prob = 15,
+			name = "Stalker II Stone (Upper)",
+			group = 6
+		},
+		{
+			id = 100496,
+			prob = 36,
+			name = "Costume Stone Crate I (Upper)",
+			group = 6
+		},
+		{
+			id = 100497,
+			prob = 36,
+			name = "Costume Stone Crate II (Upper)",
+			group = 6
+		},
+		{
+			id = 100498,
+			prob = 36,
+			name = "Costume Stone Crate I (Middle)",
+			group = 6
+		},
+		{
+			id = 100499,
+			prob = 36,
+			name = "Costume Stone Crate II (Middle)",
+			group = 6
+		},
+		{
+			id = 100500,
+			prob = 36,
+			name = "Costume Stone Crate I (Lower)",
+			group = 6
+		},
+		{
+			id = 100501,
+			prob = 36,
+			name = "Costume Stone Crate II (Lower)",
+			group = 6
+		},
+		{
+			id = 25172,
+			prob = 36,
+			name = "Variable -3% Stone (Top)",
+			group = 6
+		},
+		{
+			id = 25173,
+			prob = 36,
+			name = "Variable -3% Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25174,
+			prob = 36,
+			name = "Variable -3% Stone (Lower)",
+			group = 6
+		},
+		{
+			id = 25060,
+			prob = 36,
+			name = "Critical 1 Stone (Middle)",
+			group = 6
+		},
+		{
+			id = 25304,
+			prob = 36,
+			name = "Mortal Stone 2",
+			group = 6
+		},
+		{
+			id = 25305,
+			prob = 36,
+			name = "Mortal Stone 3",
+			group = 6
+		}
+	},
 	[101314] = {
 		{
 			id = 400178,
@@ -53706,6 +54086,14 @@ tbl = {
 			id = 1000874,
 			prob = 1,
 			name = "Enchant Ticket 3",
+			group = 0
+		}
+	},
+	[101461] = {
+		{
+			id = 22997,
+			prob = 1,
+			name = "[Rental] Greed Scroll (1)",
 			group = 0
 		}
 	},
@@ -54380,6 +54768,58 @@ tbl = {
 			id = 24675,
 			prob = 10,
 			name = "+10 True Gemstone Shadow Armor",
+			group = 6
+		}
+	},
+	[101663] = {
+		{
+			id = 24425,
+			prob = 40,
+			name = "+7 Perfect Size Shadow Weapon",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 30,
+			name = "+8 Perfect Size Shadow Weapon",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 20,
+			name = "+9 Perfect Size Shadow Weapon",
+			group = 6
+		},
+		{
+			id = 24425,
+			prob = 10,
+			name = "+10 Perfect Size Shadow Weapon",
+			group = 6
+		}
+	},
+	[101664] = {
+		{
+			id = 24426,
+			prob = 40,
+			name = "+7 Perfect Size Shadow Armor",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 30,
+			name = "+8 Perfect Size Shadow Armor",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 20,
+			name = "+9 Perfect Size Shadow Armor",
+			group = 6
+		},
+		{
+			id = 24426,
+			prob = 10,
+			name = "+10 Perfect Size Shadow Armor",
 			group = 6
 		}
 	},
@@ -55185,25 +55625,25 @@ tbl = {
 		{
 			id = 24770,
 			prob = 40,
-			name = "+7 EXP Shadow Gauntlet",
+			name = "+7 Experience Shadow Weapon",
 			group = 6
 		},
 		{
 			id = 24770,
 			prob = 30,
-			name = "+8 EXP Shadow Gauntlet",
+			name = "+8 Experience Shadow Weapon",
 			group = 6
 		},
 		{
 			id = 24770,
 			prob = 20,
-			name = "+9 EXP Shadow Gauntlet",
+			name = "+9 Experience Shadow Weapon",
 			group = 6
 		},
 		{
 			id = 24770,
 			prob = 10,
-			name = "+10 EXP Shadow Gauntlet",
+			name = "+10 Experience Shadow Weapon",
 			group = 6
 		}
 	},
@@ -55211,25 +55651,25 @@ tbl = {
 		{
 			id = 24683,
 			prob = 40,
-			name = "+7 Shadow EXP Shield",
+			name = "+7 Experience Shadow Shield",
 			group = 6
 		},
 		{
 			id = 24683,
 			prob = 30,
-			name = "+8 Shadow EXP Shield",
+			name = "+8 Experience Shadow Shield",
 			group = 6
 		},
 		{
 			id = 24683,
 			prob = 20,
-			name = "+9 Shadow EXP Shield",
+			name = "+9 Experience Shadow Shield",
 			group = 6
 		},
 		{
 			id = 24683,
 			prob = 10,
-			name = "+10 Shadow EXP Shield",
+			name = "+10 Experience Shadow Shield",
 			group = 6
 		}
 	},
@@ -55477,6 +55917,110 @@ tbl = {
 			prob = 10,
 			name = "+9 Tempest Shadow Necklace",
 			group = 0
+		}
+	},
+	[102123] = {
+		{
+			id = 101922,
+			prob = 10,
+			name = "Mega Blitz Selectable",
+			group = 6
+		},
+		{
+			id = 101919,
+			prob = 10,
+			name = "EXP Shadow Selectable",
+			group = 6
+		},
+		{
+			id = 101862,
+			prob = 10,
+			name = "Infinity Shadow Selectable",
+			group = 6
+		},
+		{
+			id = 101856,
+			prob = 10,
+			name = "Major Auto Spell Selectable",
+			group = 6
+		},
+		{
+			id = 101806,
+			prob = 10,
+			name = "Hasty Shadow Selectable",
+			group = 6
+		},
+		{
+			id = 101801,
+			prob = 10,
+			name = "Selectable Bearer",
+			group = 6
+		},
+		{
+			id = 101729,
+			prob = 10,
+			name = "Selectable Absorption",
+			group = 6
+		},
+		{
+			id = 101728,
+			prob = 10,
+			name = "Selectable Spell",
+			group = 6
+		},
+		{
+			id = 101727,
+			prob = 10,
+			name = "Selectable Mastodon",
+			group = 6
+		},
+		{
+			id = 101662,
+			prob = 10,
+			name = "Selectable Perfect Shadow",
+			group = 6
+		},
+		{
+			id = 101657,
+			prob = 10,
+			name = "Selectable Gemstone",
+			group = 6
+		},
+		{
+			id = 101654,
+			prob = 10,
+			name = "Selectable Total",
+			group = 6
+		},
+		{
+			id = 101555,
+			prob = 10,
+			name = "Timely Selectable",
+			group = 6
+		},
+		{
+			id = 101552,
+			prob = 10,
+			name = "Durable Selectable",
+			group = 6
+		},
+		{
+			id = 101547,
+			prob = 10,
+			name = "Full Tempest Shadow Selectable",
+			group = 6
+		},
+		{
+			id = 101542,
+			prob = 10,
+			name = "Full Penetration Shadow Selectable",
+			group = 6
+		},
+		{
+			id = 101809,
+			prob = 10,
+			name = "Cooldown Shield Box",
+			group = 6
 		}
 	},
 	[102249] = {
@@ -57461,7 +58005,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 50",
+			name = "[Event] Small Life Potion 50",
 			group = 0
 		}
 	},
@@ -57559,7 +58103,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 15",
+			name = "[Event] Small Life Potion 15",
 			group = 0
 		},
 		{
@@ -57683,7 +58227,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -57789,7 +58333,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -57857,7 +58401,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		},
 		{
@@ -57933,7 +58477,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		},
 		{
@@ -58027,7 +58571,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		},
 		{
@@ -58313,7 +58857,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -58339,7 +58883,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58371,7 +58915,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58403,7 +58947,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58435,7 +58979,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58467,7 +59011,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58499,7 +59043,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58531,7 +59075,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58563,7 +59107,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58583,7 +59127,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		}
 	},
@@ -58615,7 +59159,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		}
 	},
@@ -58655,7 +59199,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		}
 	},
@@ -58663,7 +59207,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58677,7 +59221,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -58697,7 +59241,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 15",
+			name = "[Event] Small Life Potion 15",
 			group = 0
 		},
 		{
@@ -58723,7 +59267,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -58755,7 +59299,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 25",
+			name = "[Event] Small Life Potion 25",
 			group = 0
 		},
 		{
@@ -59769,7 +60313,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 50",
+			name = "[Event] Small Life Potion 50",
 			group = 0
 		}
 	},
@@ -59847,7 +60391,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 50",
+			name = "[Event] Small Life Potion 50",
 			group = 0
 		}
 	},
@@ -60185,7 +60729,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		}
 	},
@@ -60197,93 +60741,93 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 20541,
+			id = 480247,
 			prob = 150,
-			name = "[Costume] Angelic Ribbon Wings",
+			name = "[Costume] Giant Angeling",
 			group = 6
 		},
 		{
-			id = 20605,
+			id = 480204,
 			prob = 300,
-			name = "[Costume] Leaf Umbrella",
+			name = "[Costume] Blue Flashy Bell",
 			group = 6
 		},
 		{
-			id = 31943,
+			id = 31566,
 			prob = 500,
-			name = "[Costume] Tree Frog Hood",
+			name = "[Costume] Stole of the Divinities",
 			group = 6
 		},
 		{
-			id = 420046,
+			id = 410236,
 			prob = 500,
-			name = "[Costume] Royal Mantle",
+			name = "[Costume] Floral Candlestick",
 			group = 6
 		},
 		{
-			id = 410121,
+			id = 410556,
 			prob = 650,
-			name = "[Costume] Guardian Helmet",
+			name = "[Costume] Emperor Penguin",
 			group = 6
 		},
 		{
-			id = 31032,
+			id = 400633,
 			prob = 650,
-			name = "[Costume] Luwmin Doll",
+			name = "[Costume] Blue Multiclass Hat",
 			group = 6
 		},
 		{
-			id = 20075,
+			id = 31625,
 			prob = 650,
-			name = "[Costume] Doram Boots Hat",
+			name = "[Costume] Celestial Patron",
 			group = 6
 		},
 		{
-			id = 31534,
+			id = 19990,
 			prob = 800,
-			name = "[Costume] Rainbow Star Tiara",
+			name = "[Costume] Eclipse Hat",
 			group = 6
 		},
 		{
-			id = 20191,
+			id = 31189,
 			prob = 800,
-			name = "[Costume] Black Cat Ears Beret",
+			name = "[Costume] Red Feline Shoulder",
 			group = 6
 		},
 		{
-			id = 400172,
+			id = 20503,
 			prob = 800,
-			name = "[Costume] Ati-Atihan Headdress",
+			name = "[Costume] Antonio's Stolen Sack",
 			group = 6
 		},
 		{
-			id = 31290,
+			id = 410051,
 			prob = 800,
-			name = "[Costume] School of Angel Hat",
+			name = "[Costume] Mini Frost",
 			group = 6
 		},
 		{
-			id = 31380,
+			id = 15904,
 			prob = 800,
-			name = "[Costume] Crow on Shoulder",
+			name = "[Costume] Guardian's Miter",
 			group = 6
 		},
 		{
-			id = 400224,
+			id = 31433,
 			prob = 800,
-			name = "[Costume] Blue Military Beret",
+			name = "[Costume] Benevolent Halo",
 			group = 6
 		},
 		{
-			id = 400174,
+			id = 31309,
 			prob = 900,
-			name = "[Costume] Beer Pint",
+			name = "[Costume] Ghost Band Hat",
 			group = 6
 		},
 		{
-			id = 19606,
+			id = 20240,
 			prob = 900,
-			name = "[Costume] Ninja Scroll",
+			name = "[Costume] Snowflakes",
 			group = 6
 		}
 	},
@@ -60317,7 +60861,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -60845,7 +61389,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -60877,7 +61421,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 1,
-			name = "[Event] Minor Life Potion 50",
+			name = "[Event] Small Life Potion 50",
 			group = 0
 		},
 		{
@@ -60953,7 +61497,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -60985,7 +61529,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 2",
+			name = "[Event] Small Life Potion 2",
 			group = 6
 		},
 		{
@@ -61023,7 +61567,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -61061,7 +61605,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -63023,7 +63567,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -63109,7 +63653,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -63195,7 +63739,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 30",
+			name = "[Event] Small Life Potion 30",
 			group = 0
 		},
 		{
@@ -63281,7 +63825,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 50",
+			name = "[Event] Small Life Potion 50",
 			group = 0
 		},
 		{
@@ -64109,7 +64653,7 @@ tbl = {
 		{
 			id = 105355,
 			prob = 200,
-			name = "Box of EXP Shadow Gear",
+			name = "Box of Experience Shadow Gear",
 			group = 6
 		},
 		{
@@ -64327,7 +64871,7 @@ tbl = {
 		{
 			id = 105355,
 			prob = 200,
-			name = "Box of EXP Shadow Gear",
+			name = "Box of Experience Shadow Gear",
 			group = 6
 		},
 		{
@@ -68833,7 +69377,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -70871,7 +71415,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -70909,7 +71453,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -71833,7 +72377,7 @@ tbl = {
 		{
 			id = 105355,
 			prob = 400,
-			name = "Box of EXP Shadow Gear",
+			name = "Box of Experience Shadow Gear",
 			group = 6
 		},
 		{
@@ -72087,7 +72631,7 @@ tbl = {
 		{
 			id = 105355,
 			prob = 400,
-			name = "Box of EXP Shadow Gear",
+			name = "Box of Experience Shadow Gear",
 			group = 6
 		},
 		{
@@ -72247,7 +72791,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -73627,7 +74171,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -74545,7 +75089,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		}
 	},
@@ -74601,7 +75145,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		}
 	},
@@ -75423,7 +75967,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -77095,7 +77639,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 30",
+			name = "[Event] Small Life Potion 30",
 			group = 0
 		},
 		{
@@ -77237,7 +77781,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		}
 	},
@@ -77293,7 +77837,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		}
 	},
@@ -78923,7 +79467,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -79723,7 +80267,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -80989,7 +81533,7 @@ tbl = {
 		{
 			id = 101665,
 			prob = 300,
-			name = "EXP Combiner II",
+			name = "Experience Combiner II",
 			group = 6
 		},
 		{
@@ -81249,7 +81793,7 @@ tbl = {
 		{
 			id = 101665,
 			prob = 300,
-			name = "EXP Combiner II",
+			name = "Experience Combiner II",
 			group = 6
 		},
 		{
@@ -81377,7 +81921,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -81487,7 +82031,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -83447,7 +83991,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -85469,7 +86013,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 10",
+			name = "[Event] Small Life Potion 10",
 			group = 0
 		},
 		{
@@ -87017,7 +87561,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -87829,7 +88373,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -88041,7 +88585,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -88795,7 +89339,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
@@ -89077,7 +89621,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 5",
+			name = "[Event] Small Life Potion 5",
 			group = 0
 		}
 	},
@@ -89315,25 +89859,25 @@ tbl = {
 		{
 			id = 24832,
 			prob = 400,
-			name = "Falcon's Masterly Mail",
+			name = "Master Windhawk Armor",
 			group = 6
 		},
 		{
 			id = 24833,
 			prob = 400,
-			name = "Falcon's Masterly Greaves",
+			name = "Master Windhawk Shoes",
 			group = 6
 		},
 		{
 			id = 24834,
 			prob = 400,
-			name = "Falcon's Masterly Earring",
+			name = "Master Windhawk Earring",
 			group = 6
 		},
 		{
 			id = 24835,
 			prob = 300,
-			name = "Falcon's Masterly Necklace",
+			name = "Master Windhawk Pendant",
 			group = 6
 		},
 		{
@@ -89351,73 +89895,73 @@ tbl = {
 		{
 			id = 400375,
 			prob = 200,
-			name = "Imperial Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Imperial Guard) [1]",
 			group = 6
 		},
 		{
 			id = 400380,
 			prob = 200,
-			name = "Mechanical Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Meister) [1]",
 			group = 6
 		},
 		{
 			id = 400376,
 			prob = 200,
-			name = "Arcane Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Arch Mage) [1]",
 			group = 6
 		},
 		{
 			id = 470236,
 			prob = 200,
-			name = "Imperial Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Imperial Guard) [1]",
 			group = 6
 		},
 		{
 			id = 470221,
 			prob = 200,
-			name = "Mechanical Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Meister) [1]",
 			group = 6
 		},
 		{
 			id = 470237,
 			prob = 200,
-			name = "Arcane Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Arch Mage) [1]",
 			group = 6
 		},
 		{
 			id = 101919,
 			prob = 80,
-			name = "Selectable EXP Shadow",
+			name = "EXP Shadow Selectable",
 			group = 6
 		},
 		{
 			id = 101856,
 			prob = 80,
-			name = "Selectable Automagic",
+			name = "Major Auto Spell Selectable",
 			group = 6
 		},
 		{
 			id = 620022,
 			prob = 70,
-			name = "Celestial Mallet [2]",
+			name = "Divine Buster [2]",
 			group = 6
 		},
 		{
 			id = 510092,
 			prob = 70,
-			name = "Celestial Dirk [2]",
+			name = "Holy Light Dagger [2]",
 			group = 6
 		},
 		{
 			id = 500065,
 			prob = 70,
-			name = "Infernal Rapier [2]",
+			name = "Blood Rapier [2]",
 			group = 6
 		},
 		{
 			id = 550093,
 			prob = 70,
-			name = "Infernal Reaper [2]",
+			name = "Soul Harvest [2]",
 			group = 6
 		},
 		{
@@ -89441,7 +89985,7 @@ tbl = {
 		{
 			id = 101922,
 			prob = 5,
-			name = "Selectable Mega Rush",
+			name = "Mega Blitz Selectable",
 			group = 6
 		},
 		{
@@ -89569,25 +90113,25 @@ tbl = {
 		{
 			id = 24832,
 			prob = 400,
-			name = "Falcon's Masterly Mail",
+			name = "Master Windhawk Armor",
 			group = 6
 		},
 		{
 			id = 24833,
 			prob = 400,
-			name = "Falcon's Masterly Greaves",
+			name = "Master Windhawk Shoes",
 			group = 6
 		},
 		{
 			id = 24834,
 			prob = 400,
-			name = "Falcon's Masterly Earring",
+			name = "Master Windhawk Earring",
 			group = 6
 		},
 		{
 			id = 24835,
 			prob = 300,
-			name = "Falcon's Masterly Necklace",
+			name = "Master Windhawk Pendant",
 			group = 6
 		},
 		{
@@ -89605,73 +90149,73 @@ tbl = {
 		{
 			id = 400375,
 			prob = 200,
-			name = "Imperial Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Imperial Guard) [1]",
 			group = 6
 		},
 		{
 			id = 400380,
 			prob = 200,
-			name = "Mechanical Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Meister) [1]",
 			group = 6
 		},
 		{
 			id = 400376,
 			prob = 200,
-			name = "Arcane Ambivalent Crown [1]",
+			name = "Crown of Good and Evil (Arch Mage) [1]",
 			group = 6
 		},
 		{
 			id = 470236,
 			prob = 200,
-			name = "Imperial Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Imperial Guard) [1]",
 			group = 6
 		},
 		{
 			id = 470221,
 			prob = 200,
-			name = "Mechanical Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Meister) [1]",
 			group = 6
 		},
 		{
 			id = 470237,
 			prob = 200,
-			name = "Arcane Ambivalent Boots [1]",
+			name = "Boots of Good and Evil (Arch Mage) [1]",
 			group = 6
 		},
 		{
 			id = 101919,
 			prob = 80,
-			name = "Selectable EXP Shadow",
+			name = "EXP Shadow Selectable",
 			group = 6
 		},
 		{
 			id = 101856,
 			prob = 80,
-			name = "Selectable Automagic",
+			name = "Major Auto Spell Selectable",
 			group = 6
 		},
 		{
 			id = 620022,
 			prob = 70,
-			name = "Celestial Mallet [2]",
+			name = "Divine Buster [2]",
 			group = 6
 		},
 		{
 			id = 510092,
 			prob = 70,
-			name = "Celestial Dirk [2]",
+			name = "Holy Light Dagger [2]",
 			group = 6
 		},
 		{
 			id = 500065,
 			prob = 70,
-			name = "Infernal Rapier [2]",
+			name = "Blood Rapier [2]",
 			group = 6
 		},
 		{
 			id = 550093,
 			prob = 70,
-			name = "Infernal Reaper [2]",
+			name = "Soul Harvest [2]",
 			group = 6
 		},
 		{
@@ -89695,7 +90239,7 @@ tbl = {
 		{
 			id = 101922,
 			prob = 5,
-			name = "Selectable Mega Rush",
+			name = "Mega Blitz Selectable",
 			group = 6
 		},
 		{
@@ -89769,7 +90313,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 20",
+			name = "[Event] Small Life Potion 20",
 			group = 0
 		},
 		{
@@ -89997,6 +90541,856 @@ tbl = {
 			group = 0
 		}
 	},
+	[108599] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Blacksmith Blessing 100",
+			group = 0
+		},
+		{
+			id = 480866,
+			prob = 0,
+			name = "[Costume] Golden Magic Circle",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Footprint Stone: ROStars (Garment)",
+			group = 0
+		}
+	},
+	[108600] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "MVP Card Album 3",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Shadow Hammer +9 10",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Armor Scroll +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Weapon Scroll +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Divine Items Materials Box 5",
+			group = 0
+		}
+	},
+	[108601] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Blacksmith Blessing 50",
+			group = 0
+		},
+		{
+			id = 480867,
+			prob = 0,
+			name = "[Costume] Scarlet Magic Circle",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Footprint Stone: ROStars (Garment)",
+			group = 0
+		}
+	},
+	[108602] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "MVP Card Album 2",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Shadow Hammer +9 8",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Armor Scroll +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Weapon Scroll +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Divine Items Materials Box 4",
+			group = 0
+		}
+	},
+	[108603] = {
+		{
+			id = 6635,
+			prob = 0,
+			name = "Blacksmith Blessing 50",
+			group = 0
+		},
+		{
+			id = 480868,
+			prob = 0,
+			name = "[Costume] Bronze Magic Circle",
+			group = 0
+		},
+		{
+			id = 1002286,
+			prob = 0,
+			name = "Footprint Stone: ROStars (Garment)",
+			group = 0
+		}
+	},
+	[108604] = {
+		{
+			id = 23684,
+			prob = 0,
+			name = "MVP Card Album",
+			group = 0
+		},
+		{
+			id = 23926,
+			prob = 0,
+			name = "Shadow Hammer +9 6",
+			group = 0
+		},
+		{
+			id = 6878,
+			prob = 0,
+			name = "Armor Scroll +15",
+			group = 0
+		},
+		{
+			id = 6872,
+			prob = 0,
+			name = "Weapon Scroll +15",
+			group = 0
+		},
+		{
+			id = 12674,
+			prob = 0,
+			name = "Divine Items Materials Box 3",
+			group = 0
+		}
+	},
+	[108642] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Kachua Coupon",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Biscuit Stick 1 Box 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Chemical Products Briefcase 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Combat Pill 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Event] Weapon Polish 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Event] Blessing Of Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Event] Manual & Gum",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Event] Small Mana Potion 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Energizing Potion 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Force Booster 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limited] Token of Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Box of 3 Blacksmith Blessings",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Advanced Cooking Box",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "New Insurance 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cat Paw Card Box (1 day)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Shadow Hammer Box",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Paenitentia Protector [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Hero's Badge [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Selectable Inferno-Celestial Hammer",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Cardinal's Masterful Mail",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Cardinal's Masterful Greaves",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Cardinal's Masterful Earring",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Cardinal's Masterful Necklace",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Shadow Essence Box",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Enchant Envelope",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Abyssal Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Oriental Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Divine Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Abyssal Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Oriental Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Divine Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Ambivalent Refine Hammer (Crown)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Ambivalent Refine Hammer (Boot)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Infernal Tsume [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Celestial Ferula [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Infernal Scoundrel [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Celestial Manuscript [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Dimensional Core",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Random Shadow Box",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "High Refine Envelope",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Ring of the Forgotten [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Palace Ring [1]",
+			group = 6
+		}
+	},
+	[108643] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Kachua Coupon",
+			group = 0
+		},
+		{
+			id = 108557,
+			prob = 1400,
+			name = "Biscuit Stick 1 Box 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Chemical Products Briefcase 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Combat Pill 2",
+			group = 6
+		},
+		{
+			id = 12514,
+			prob = 1400,
+			name = "[Event] Weapon Polish 2",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Event] Blessing Of Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Event] Manual & Gum",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Event] Small Mana Potion 2",
+			group = 6
+		},
+		{
+			id = 12404,
+			prob = 950,
+			name = "Energizing Potion 5",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Force Booster 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limited] Token of Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Box of 3 Blacksmith Blessings",
+			group = 6
+		},
+		{
+			id = 22539,
+			prob = 600,
+			name = "Advanced Cooking Box",
+			group = 6
+		},
+		{
+			id = 6413,
+			prob = 600,
+			name = "New Insurance 2",
+			group = 6
+		},
+		{
+			id = 17600,
+			prob = 600,
+			name = "Cat Paw Card Box (1 day)",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Shadow Hammer Box",
+			group = 6
+		},
+		{
+			id = 460181,
+			prob = 500,
+			name = "Paenitentia Protector [1]",
+			group = 6
+		},
+		{
+			id = 490163,
+			prob = 500,
+			name = "Hero's Badge [1]",
+			group = 6
+		},
+		{
+			id = 106078,
+			prob = 400,
+			name = "Selectable Inferno-Celestial Hammer",
+			group = 6
+		},
+		{
+			id = 24816,
+			prob = 400,
+			name = "Cardinal's Masterful Mail",
+			group = 6
+		},
+		{
+			id = 24817,
+			prob = 400,
+			name = "Cardinal's Masterful Greaves",
+			group = 6
+		},
+		{
+			id = 24818,
+			prob = 400,
+			name = "Cardinal's Masterful Earring",
+			group = 6
+		},
+		{
+			id = 24819,
+			prob = 300,
+			name = "Cardinal's Masterful Necklace",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 300,
+			name = "Shadow Essence Box",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 300,
+			name = "Enchant Envelope",
+			group = 6
+		},
+		{
+			id = 400383,
+			prob = 200,
+			name = "Abyssal Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 400386,
+			prob = 200,
+			name = "Oriental Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 400378,
+			prob = 200,
+			name = "Divine Ambivalent Crown [1]",
+			group = 6
+		},
+		{
+			id = 470224,
+			prob = 200,
+			name = "Abyssal Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 470223,
+			prob = 200,
+			name = "Oriental Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 470207,
+			prob = 200,
+			name = "Divine Ambivalent Boots [1]",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 80,
+			name = "Ambivalent Refine Hammer (Crown)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 80,
+			name = "Ambivalent Refine Hammer (Boot)",
+			group = 6
+		},
+		{
+			id = 650033,
+			prob = 70,
+			name = "Infernal Tsume [2]",
+			group = 6
+		},
+		{
+			id = 550088,
+			prob = 70,
+			name = "Celestial Ferula [2]",
+			group = 6
+		},
+		{
+			id = 800026,
+			prob = 70,
+			name = "Infernal Scoundrel [2]",
+			group = 6
+		},
+		{
+			id = 540060,
+			prob = 70,
+			name = "Celestial Manuscript [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Dimensional Core",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Random Shadow Box",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "High Refine Envelope",
+			group = 6
+		},
+		{
+			id = 32245,
+			prob = 5,
+			name = "Ring of the Forgotten [1]",
+			group = 6
+		},
+		{
+			id = 490208,
+			prob = 5,
+			name = "Palace Ring [1]",
+			group = 6
+		}
+	},
+	[108644] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact",
+			group = 0
+		}
+	},
+	[108651] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108652] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 40",
+			group = 0
+		}
+	},
+	[108653] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 85",
+			group = 0
+		}
+	},
+	[108654] = {
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 127",
+			group = 0
+		}
+	},
+	[108655] = {
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Event] Manual & Gum 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 0,
+			name = "Advanced Field Manual 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 0,
+			name = "[Event] Battle Tome 2",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 11",
+			group = 0
+		}
+	},
+	[108656] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "Nyangvine 100",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Costume Coin 12",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 6",
+			group = 0
+		}
+	},
+	[108657] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "Nyangvine 200",
+			group = 0
+		},
+		{
+			id = 7000,
+			prob = 0,
+			name = "Costume Coin 25",
+			group = 0
+		},
+		{
+			id = 108643,
+			prob = 0,
+			name = "[Event] Winter Oval Artifact 12",
+			group = 0
+		}
+	},
+	[108660] = {
+		{
+			id = 1002237,
+			prob = 0,
+			name = "Celine Kimi Pet Ticket",
+			group = 0
+		}
+	},
+	[108661] = {
+		{
+			id = 480055,
+			prob = 0,
+			name = "Costume] Rudra's Fluttering Wings",
+			group = 0
+		}
+	},
+	[108662] = {
+		{
+			id = 1002623,
+			prob = 0,
+			name = "Footprint Stone: Blue Star (Garment)",
+			group = 0
+		}
+	},
+	[108663] = {
+		{
+			id = 1002235,
+			prob = 0,
+			name = "Bloody Poltergeist Pet Ticket",
+			group = 0
+		}
+	},
+	[108664] = {
+		{
+			id = 6138,
+			prob = 0,
+			name = "Marionette Pet Ticket",
+			group = 0
+		}
+	},
+	[108665] = {
+		{
+			id = 14602,
+			prob = 0,
+			name = "Tao Gunka Scroll 3",
+			group = 0
+		}
+	},
+	[108666] = {
+		{
+			id = 16555,
+			prob = 0,
+			name = "Playspan magical Stone Box",
+			group = 0
+		}
+	},
+	[108667] = {
+		{
+			id = 103050,
+			prob = 0,
+			name = "Kafra Buff Box (1 Day) [No Trade]",
+			group = 0
+		}
+	},
+	[108668] = {
+		{
+			id = 12928,
+			prob = 0,
+			name = "Holy Aspersio Scroll 5",
+			group = 0
+		}
+	},
+	[108669] = {
+		{
+			id = 9610,
+			prob = 0,
+			name = "[Event] Mysterious Water 5",
+			group = 0
+		}
+	},
 	[200001] = {
 		{
 			id = 25793,
@@ -90201,7 +91595,7 @@ tbl = {
 		{
 			id = 107372,
 			prob = 10,
-			name = "Oval Artifact Pouch 25 11",
+			name = "Oval Artifact Bag 25 11",
 			group = 0
 		}
 	},
@@ -90227,7 +91621,7 @@ tbl = {
 		{
 			id = 107372,
 			prob = 1,
-			name = "Oval Artifact Pouch 25 22",
+			name = "Oval Artifact Bag 25 22",
 			group = 0
 		},
 		{
@@ -90289,7 +91683,7 @@ tbl = {
 		{
 			id = 107372,
 			prob = 10,
-			name = "Oval Artifact Pouch 25 33",
+			name = "Oval Artifact Bag 25 33",
 			group = 0
 		},
 		{
@@ -90369,7 +91763,7 @@ tbl = {
 		{
 			id = 107372,
 			prob = 10,
-			name = "Oval Artifact Pouch 25 11",
+			name = "Oval Artifact Bag 25 11",
 			group = 0
 		}
 	},
@@ -90401,7 +91795,7 @@ tbl = {
 		{
 			id = 107372,
 			prob = 10,
-			name = "Oval Artifact Pouch 25 11",
+			name = "Oval Artifact Bag 25 11",
 			group = 0
 		}
 	},
@@ -90465,9 +91859,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag 11",
+			name = "Winter Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -90479,9 +91873,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag",
+			name = "Winter Artifact Bag",
 			group = 0
 		}
 	},
@@ -90605,9 +91999,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag 11",
+			name = "Winter Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -90619,9 +92013,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag",
+			name = "Winter Artifact Bag",
 			group = 0
 		}
 	},
@@ -90699,9 +92093,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag 11",
+			name = "Winter Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -90713,9 +92107,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag",
+			name = "Winter Artifact Bag",
 			group = 0
 		}
 	},
@@ -91197,9 +92591,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108541,
+			id = 108644,
 			prob = 1,
-			name = "ROStars Oval Artifact Bag 11",
+			name = "Winter Artifact Bag 11",
 			group = 0
 		}
 	},
@@ -91273,7 +92667,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 40",
+			name = "[Event] Small Life Potion 40",
 			group = 0
 		},
 		{
@@ -91487,7 +92881,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 0,
-			name = "[Event] Minor Life Potion 200",
+			name = "[Event] Small Life Potion 200",
 			group = 0
 		},
 		{
@@ -92901,7 +94295,7 @@ tbl = {
 		{
 			id = 12516,
 			prob = 10,
-			name = "[Event] Minor Life Potion 100",
+			name = "[Event] Small Life Potion 100",
 			group = 0
 		},
 		{
