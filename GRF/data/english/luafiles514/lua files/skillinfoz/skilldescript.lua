@@ -7824,7 +7824,7 @@ SKILL_DESCRIPT = {
 		"[Elemental Converter (Fire)]: ^7777771 Red Blood + 1 Blank Scroll^000000"
 	},
 	[SKID.SA_ELEMENTWATER] = {
-		"Elemental Change Water",
+		"Elemental Change - Water",
 		"Skill Requirement: ^777777Quest complete^000000",
 		"Skill Type: ^993300Active^000000",
 		"Type : ^777777Debuff^000000",
@@ -7900,7 +7900,7 @@ SKILL_DESCRIPT = {
 		"Drains SP 40, HP 200 per use."
 	},
 	[SKID.SA_ELEMENTGROUND] = {
-		"Elemental Change Ground",
+		"Elemental Change - Ground",
 		"Skill Requirement: ^777777Quest complete^000000",
 		"Skill Type: ^993300Active^000000",
 		"Type : ^777777Debuff^000000",
@@ -7908,7 +7908,7 @@ SKILL_DESCRIPT = {
 		"Description : ^777777Alters the elemental property of a single target to earth property using 1 earath property elemental converter.^000000"
 	},
 	[SKID.SA_ELEMENTFIRE] = {
-		"Elemental Change Fire",
+		"Elemental Change - Fire",
 		"Skill Requirement: ^777777Quest complete^000000",
 		"Skill Type: ^993300Active^000000",
 		"Type : ^777777Debuff^000000",
@@ -7916,7 +7916,7 @@ SKILL_DESCRIPT = {
 		"Description : ^777777Alters the elemental property of a single target to fire property using 1 fire property elemental converter.^000000"
 	},
 	[SKID.SA_ELEMENTWIND] = {
-		"Elemental Change Wind",
+		"Elemental Change - Wind",
 		"Skill Requirement: ^777777Quest complete^000000",
 		"Skill Type: ^993300Active^000000",
 		"Type : ^777777Debuff^000000",

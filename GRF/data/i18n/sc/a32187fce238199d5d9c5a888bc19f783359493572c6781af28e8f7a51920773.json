@@ -40,353 +40,398 @@
         "es-ES": "[Piercing Brosnan]\nDe acuerdo..."
     },
     "KFAXCg": {
+        "en-US": "[Piercing Brosnan]\nWhich part would you like me to work on?",
+        "pt-BR": "[Piercing Brosnan]\nEm qual parte você gostaria que eu trabalhasse?",
+        "es-ES": "[Piercing Brosnan]\n¿En qué parte te gustaría que trabajara?"
+    },
+    "KVAXCg": {
+        "en-US": "Cancel.",
+        "pt-BR": "Cancelar.",
+        "es-ES": "Cancelar."
+    },
+    "KlAXCg": {
+        "en-US": "Mid Headgear",
+        "pt-BR": "Elmo de Meio",
+        "es-ES": "Yelmo medio"
+    },
+    "K1AXCg": {
+        "en-US": "Upper Headgear",
+        "pt-BR": "Elmo de Topo",
+        "es-ES": "Yelmo superior"
+    },
+    "LFAXCg": {
+        "en-US": "[Piercing Brosnan]\nI understand! I would be afraid too.",
+        "pt-BR": "[Piercing Brosnan]\nEu entendo! Eu também teria medo.",
+        "es-ES": "[Piercing Brosnan]\n¡Entiendo! Yo también tendría miedo."
+    },
+    "LVAXCg": {
+        "en-US": "[Piercing Brosnan]\nCome back when you've worked up the courage!",
+        "pt-BR": "[Piercing Brosnan]\nVolte quando tiver coragem!",
+        "es-ES": "[Piercing Brosnan]\n¡Vuelve cuando te hayas armado de valor!"
+    },
+    "LlAXCg": {
         "en-US": "[Plumber]\nDid you remove your equipment?",
         "pt-BR": "[Piercing Brosnan]\nVocê removeu seu equipamento?",
         "es-ES": "[Fontanera]\n¿Te quitaste el equipamiento?"
     },
-    "KVAXCg": {
+    "L1AXCg": {
         "en-US": "[Piercing Brosnan]\nDo not remove your equipment during the process.",
         "pt-BR": "[Piercing Brosnan]\nNão remova seu equipamento durante o processo.",
         "es-ES": "[Piercing Brosnan]\nNo te quites el equipamiento durante el proceso."
     },
-    "KlAXCg": {
+    "MFAXCg": {
         "en-US": "[Piercing Brosnan]\nThis equipment is not available for enchantment, do you have another one?",
         "pt-BR": "[Piercing Brosnan]\nEste equipamento não está disponível para encantamento, você tem outro?",
         "es-ES": "[Piercing Brosnan]\nEste equipamiento no está disponible para encantamiento. ¿Tienes otro?"
     },
-    "K1AXCg": {
+    "MVAXCg": {
         "en-US": "[Piercing Brosnan]\nMy service costs 100 000 zeny.",
         "pt-BR": "[Piercing Brosnan]\nMeu serviço custa 100.000 zeny.",
         "es-ES": "[Piercing Brosnan]\nMi servicio cuesta 100 000 zeny."
     },
-    "LFAXCg": {
+    "MlAXCg": {
         "en-US": "4",
         "pt-BR": "4",
         "es-ES": "4"
     },
-    "LVAXCg": {
+    "M1AXCg": {
         "en-US": "3",
         "pt-BR": "3",
         "es-ES": "3"
     },
-    "LlAXCg": {
+    "NFAXCg": {
         "en-US": "2",
         "pt-BR": "2",
         "es-ES": "2"
     },
-    "L1AXCg": {
+    "NVAXCg": {
         "en-US": "1",
         "pt-BR": "1",
         "es-ES": "1"
     },
-    "MFAXCg": {
+    "NlAXCg": {
         "en-US": "[Piercing Brosnan]\nThis equipment cannot be enchanted. Try another item or reset its enchantment.",
         "pt-BR": "[Piercing Brosnan]\nEste equipamento não pode ser encantado. Tente outro item ou resete seu encantamento.",
         "es-ES": "[Piercing Brosnan]\nEste equipamiento no se puede encantar. Prueba con otro objeto o restablece su encantamiento."
     },
-    "MVAXCg": {
+    "N1AXCg": {
         "en-US": "[Piercing Brosnan]\nThis equipment cannot be enchanted. Try another item or reset its enchantment.",
         "pt-BR": "[Piercing Brosnan]\nEste equipamento não pode ser encantado. Tente outro item ou resete seu encantamento.",
         "es-ES": "[Piercing Brosnan]\nEste equipamiento no se puede encantar. Prueba con otro objeto o restablece su encantamiento."
     },
-    "MlAXCg": {
+    "OFAXCg": {
         "en-US": "[Piercing Brosnan]\nUnfortunately, the process went wrong. Sorry.",
         "pt-BR": "[Piercing Brosnan]\nInfelizmente, o processo deu errado. Desculpe-me.",
         "es-ES": "[Piercing Brosnan]\nPor desgracia, el proceso salió mal. Lo siento."
     },
-    "M1AXCg": {
+    "OVAXCg": {
         "en-US": "[Piercing Brosnan]\nOh, no!\nThe process went wrong and you lost your equipment.",
         "pt-BR": "[Piercing Brosnan]\nOh, não!\nO processo deu errado e você perdeu seu equipamento.",
         "es-ES": "[Piercing Brosnan]\n¡Oh, no!\nEl proceso salió mal y perdiste tu equipamiento."
     },
-    "NFAXCg": {
+    "OlAXCg": {
         "en-US": "[Piercing Brosnan]\nThe enchantment process was successful.",
         "pt-BR": "[Piercing Brosnan]\nO processo de encantamento foi bem-sucedido.",
         "es-ES": "[Piercing Brosnan]\nEl proceso de encantamiento fue un éxito."
     },
-    "NVAXCg": {
+    "O1AXCg": {
         "en-US": "^AAAAAAReset (insufficient)^000000",
         "pt-BR": "^AAAAAAResetar (insuficiente)^000000",
         "es-ES": "^AAAAAAResetar (insuficiente)^000000"
     },
-    "NlAXCg": {
+    "PFAXCg": {
         "en-US": "Reset",
         "pt-BR": "Redefinir",
         "es-ES": "Resetar"
     },
-    "N1AXCg": {
+    "PVAXCg": {
         "en-US": "[Piercing Brosnan]\nAt the price of 1 Silvervine Fruit or 1 Meowfruit, a.\n^0000FF{0}^000000 will have the enchantment removed.",
         "pt-BR": "[Piercing Brosnan]\nPelo preço de 1 Fruta dos Gatos ou 1 MiauMiau,\n^0000FF{0}^000000 terá o encantamento removido.",
         "es-ES": "[Piercing Brosnan]\nAl precio de 1 Fruta Silvervine o 1 Miaufruto, a\n^0000FF{0}^000000 se le quitará el encantamiento."
     },
-    "OFAXCg": {
+    "PlAXCg": {
         "en-US": "Cancel.",
         "pt-BR": "Cancelar.",
         "es-ES": "Cancelar."
     },
-    "OVAXCg": {
+    "P1AXCg": {
         "en-US": "[Piercing Brosnan]\n[Piercing Brosnan] All right.",
         "pt-BR": "[Piercing Brosnan]\nTudo bem.",
         "es-ES": "[Piercing Brosnan]\nDe acuerdo."
     },
-    "OlAXCg": {
+    "QFAXCg": {
         "en-US": "[Piercing Brosnan]\nPlease bring an object that is enchanted, okay?",
         "pt-BR": "[Piercing Brosnan]\nPor favor, traga um item que esteja encantado, ok?",
         "es-ES": "[Piercing Brosnan]\nPor favor, trae un objeto que esté encantado, ¿de acuerdo?"
     },
-    "O1AXCg": {
+    "QVAXCg": {
         "en-US": "[Piercing Brosnan]\nThe enchantment has been removed.",
         "pt-BR": "[Piercing Brosnan]\nO encantamento foi removido.",
         "es-ES": "[Piercing Brosnan]\nSe ha quitado el encantamiento."
     },
-    "PFAXCg": {
+    "QlAXCg": {
         "en-US": "[Piercing Brosnan]\nYou don't have Meowfruit or Silvervine Fruit....",
         "pt-BR": "[Piercing Brosnan]\nVocê não tem MiauMiau ou Fruta dos Gatos...",
         "es-ES": "[Piercing Brosnan]\nNo tienes Miaufrutos ni Fruta Silvervine..."
     },
-    "PVAXCg": {
+    "Q1AXCg": {
         "en-US": "[Piercing Brosnan]\nMistake?",
         "pt-BR": "[Piercing Brosnan]\nErro?",
         "es-ES": "[Piercing Brosnan]\n¿Error?"
     },
-    "PlAXCg": {
+    "RFAXCg": {
         "en-US": "Master Driller",
         "pt-BR": "Mestre Furacius",
         "es-ES": "Maestro Perforador"
     },
-    "P1AXCg": {
+    "RVAXCg": {
         "en-US": "[Master Driller]\nHello~.\nI'm a specialist in adding slots to special equipment. What do you have for me?",
         "pt-BR": "[Mestre Furacius]\nOlá~.\nSou especialista em adicionar slots a equipamentos especiais. O que você tem para mim?",
         "es-ES": "[Maestro perforador]\nHola~.\nSoy especialista en agregar ranuras a equipamientos especiales. ¿Qué tienes para mí?"
     },
-    "QFAXCg": {
+    "RlAXCg": {
         "en-US": "Cancel.",
         "pt-BR": "Cancelar.",
         "es-ES": "Cancelar."
     },
-    "QVAXCg": {
+    "R1AXCg": {
         "en-US": "Elf ears.",
         "pt-BR": "Orelhas de Elfo",
         "es-ES": "Orejas élficas."
     },
-    "QlAXCg": {
+    "SFAXCg": {
         "en-US": "Mask of the black devil.",
         "pt-BR": "Máscara Esquisita",
         "es-ES": "Máscara del diablo negro."
     },
-    "Q1AXCg": {
+    "SVAXCg": {
         "en-US": "Sunglasses.",
         "pt-BR": "Óculos Escuros",
         "es-ES": "Gafas de sol."
     },
-    "RFAXCg": {
+    "SlAXCg": {
         "en-US": "Glasses.",
         "pt-BR": "Óculos",
         "es-ES": "Gafas."
     },
-    "RVAXCg": {
+    "S1AXCg": {
         "en-US": "Blush.",
         "pt-BR": "Candura",
         "es-ES": "Rubor."
     },
-    "RlAXCg": {
+    "TFAXCg": {
         "en-US": "Small loops.",
         "pt-BR": "Lacinhos",
         "es-ES": "Lazos pequeños."
     },
-    "R1AXCg": {
+    "TVAXCg": {
         "en-US": "Dark blindfold.",
         "pt-BR": "Venda Sombria",
         "es-ES": "Venda oscura."
     },
-    "SFAXCg": {
+    "TlAXCg": {
         "en-US": "[Master Driller]\nWell, if you change your mind, I'll be here.",
         "pt-BR": "[Mestre Furacius]\nBem, se você mudar de ideia, eu estarei aqui.",
         "es-ES": "[Maestro perforador]\nBueno, si cambias de opinión, estaré aquí."
     },
-    "SVAXCg": {
+    "T1AXCg": {
         "en-US": "[Master puncher]\nAhh, you got the equipment and a <ITEM>Spiritual punch<INFO>6396</INFO></ITEM>!",
         "pt-BR": "[Mestre Furacius]\nAhh, você tem o equipamento e um <ITEM>[Perfurador]<INFO>6396</INFO></ITEM>!",
         "es-ES": "[Maestro perforador]\n¡Ahh, tienes el equipamiento y un <ITEM>Punzón espiritual<INFO>6396</INFO></ITEM>!"
     },
-    "SlAXCg": {
+    "UFAXCg": {
         "en-US": "[Master Driller]\nI can open a slot in this equipment, but with only a 25% chance of success!",
         "pt-BR": "[Mestre Furacius]\nPosso abrir um espaço nesse equipamento, mas com apenas 25% de chance de sucesso!",
         "es-ES": "[Maestro perforador]\n¡Puedo abrir una ranura en este equipamiento, pero con tan solo un 25 % de probabilidades de éxito!"
     },
-    "S1AXCg": {
+    "UVAXCg": {
         "en-US": "[Master Driller]\nIf you fail, ^FF0000 you will lose your equipment^000000 forever. Do you want to continue?",
         "pt-BR": "[Mestre Furacius]\nSe falhar, ^FF0000você perderá seu equipamento^000000 para sempre. Deseja continuar?",
         "es-ES": "[Maestro perforador]\nSi falla, ^FF0000perderás tu equipamiento^000000 para siempre. ¿Quieres continuar?"
     },
-    "TFAXCg": {
+    "UlAXCg": {
         "en-US": "Cancel.",
         "pt-BR": "Cancelar.",
         "es-ES": "Cancelar."
     },
-    "TVAXCg": {
+    "U1AXCg": {
         "en-US": "Continue.",
         "pt-BR": "Continuar com o procedimento.",
         "es-ES": "Continuar."
     },
-    "TlAXCg": {
+    "VFAXCg": {
         "en-US": "[Master Driller]\nI understand! I would be afraid too.",
         "pt-BR": "[Mestre Furacius]\nEu entendo! Eu também teria medo.",
         "es-ES": "[Maestro perforador]\n¡Entiendo! Yo también tendría miedo."
     },
-    "T1AXCg": {
+    "VVAXCg": {
         "en-US": "[Master Driller]\nCome back when you've worked up the courage!",
         "pt-BR": "[Mestre Furacius]\nVolte quando tiver coragem!",
         "es-ES": "[Maestro perforador]\n¡Vuelve cuando te hayas armado de valor!"
     },
-    "UFAXCg": {
+    "VlAXCg": {
         "en-US": "[Master Driller]\nLooks like it worked! Come back anytime.",
         "pt-BR": "[Mestre Furacius]\nParece que funcionou! Volte sempre que quiser.",
         "es-ES": "[Maestro perforador]\n¡Parece que funcionó! Vuelve cuando quieras."
     },
-    "UVAXCg": {
+    "V1AXCg": {
         "en-US": "[Master Driller]\nAh...\nSorry, the process failed and you lost your materials.",
         "pt-BR": "[Mestre Furacius]\nAh...\nDesculpe, o processo falhou e você perdeu seus materiais.",
         "es-ES": "[Maestro perforador]\nAh...\nLo siento, el proceso falló y perdiste tus materiales."
     },
-    "UlAXCg": {
+    "WFAXCg": {
         "en-US": "[Master Driller]\nI don't think you have the materials in your possession.",
         "pt-BR": "[Mestre Furacius]\nAcho que você não tem os materiais em sua posse.",
         "es-ES": "[Maestro perforador]\nNo creo que tengas los materiales en tu poder."
     },
-    "U1AXCg": {
+    "WVAXCg": {
         "en-US": "[Master puncher]\nYou should have the item equipped and a <ITEM>Spiritual punch<INFO>6396</INFO></ITEM>.",
         "pt-BR": "[Mestre Furacius]\nVocê deve ter o item equipado e um <ITEM>[Perfurador]<INFO>6396</INFO></ITEM>.",
         "es-ES": "[Maestro perforador]\nDeberías tener el objeto equipado y un <ITEM>Punzón espiritual<INFO>6396</INFO></ITEM>."
     },
-    "VFAXCg": {
+    "WlAXCg": {
         "en-US": "[Master Driller]\nI can open a slot in this equipment, but with only a 25% chance of success!",
         "pt-BR": "[Mestre Furacius]\nPosso abrir um espaço nesse equipamento, mas com apenas 25% de chance de sucesso!",
         "es-ES": "[Maestro perforador]\n¡Puedo abrir una ranura en este equipamiento, pero con tan solo un 25 % de probabilidades de éxito!"
     },
-    "VVAXCg": {
+    "W1AXCg": {
         "en-US": "[Master Driller]\nIf you fail, ^FF0000 you will lose your equipment^000000 forever. Do you want to continue?",
         "pt-BR": "[Mestre Furacius]\nSe falhar, ^FF0000você perderá seu equipamento^000000 para sempre. Deseja continuar?",
         "es-ES": "[Maestro perforador]\nSi falla, ^FF0000perderás tu equipamiento^000000 para siempre. ¿Quieres continuar?"
     },
-    "VlAXCg": {
+    "XFAXCg": {
         "en-US": "[Master Driller]\nIf you fail, ^FF0000 you will lose your equipment^000000 forever. Do you want to continue?",
         "pt-BR": "[Mestre Furacius]\nSe falhar, ^FF0000você perderá seu equipamento^000000 para sempre. Deseja continuar?",
         "es-ES": "[Maestro perforador]\nSi falla, ^FF0000perderás tu equipamiento^000000 para siempre. ¿Quieres continuar?"
     },
-    "V1AXCg": {
+    "XVAXCg": {
         "en-US": "[Master Driller]\nDid we fail?",
         "pt-BR": "[Mestre Furacius]\nFracassamos?",
         "es-ES": "[Maestro perforador]\n¿Fallamos?"
     },
-    "WFAXCg": {
+    "XlAXCg": {
         "en-US": "Plumber",
         "pt-BR": "Encanadora",
         "es-ES": "Fontanera"
     },
-    "WVAXCg": {
-        "en-US": "^666666Open slot (unavailable)^000000",
-        "pt-BR": "^666666Slot aberto (indisponível)^000000",
-        "es-ES": "^666666Abrir slot (indisponível)^000000"
-    },
-    "WlAXCg": {
-        "en-US": "Sigrún handles",
-        "pt-BR": "Asas de Sigrún",
-        "es-ES": "Asas de Sigrún"
-    },
-    "W1AXCg": {
-        "en-US": "Olhos Biônicos",
-        "pt-BR": "Olhos Biônicos",
-        "es-ES": "Olhos Biônicos"
-    },
-    "XFAXCg": {
-        "en-US": "Espírito Olímpico",
-        "pt-BR": "Espírito Olímpico",
-        "es-ES": "Espírito Olímpico"
-    },
-    "XVAXCg": {
-        "en-US": "Binoculars",
-        "pt-BR": "Binóculos",
-        "es-ES": "Binóculos"
-    },
-    "XlAXCg": {
-        "en-US": "Bandage",
-        "pt-BR": "Venda",
-        "es-ES": "Venda"
-    },
     "X1AXCg": {
-        "en-US": "Alarm Mask",
-        "pt-BR": "Máscara de Alarme",
-        "es-ES": "Máscara de Alarme"
+        "en-US": "[Plumber]\nWith the item equipped and a <ITEM>Spiritual Plunger<INFO>25041</INFO></ITEM>, I can open a card slot in a helmet.",
+        "pt-BR": "[Encanadora]\nCom o item equipado e um <ITEM>[Desentupidor]<INFO>25041</INFO></ITEM>, posso abrir um slot.",
+        "es-ES": "[Plomero]\nCon el objeto equipado y un <ITEM>Desatascador espiritual<INFO>25041</INFO></ITEM>, puedo abrir una ranura de carta en un yelmo."
     },
     "YFAXCg": {
-        "en-US": "Opera Mask",
-        "pt-BR": "Máscara de Ópera",
-        "es-ES": "Máscara de Ópera"
+        "en-US": "[Plumber]\nWhich part would you like me to work on?",
+        "pt-BR": "[Encanadora]\nEm qual parte você gostaria que eu trabalhasse?",
+        "es-ES": "[Plomero]\n¿En qué parte te gustaría que trabajara?"
     },
     "YVAXCg": {
-        "en-US": "Óculos de Machão",
-        "pt-BR": "Óculos de Machão",
-        "es-ES": "Óculos de Machão"
-    },
-    "YlAXCg": {
-        "en-US": "Quatro-Olhos",
-        "pt-BR": "Quatro-Olhos",
-        "es-ES": "Quatro-Olhos"
-    },
-    "Y1AXCg": {
-        "en-US": "Happy Mask",
-        "pt-BR": "Máscara Feliz",
-        "es-ES": "Máscara Feliz"
-    },
-    "ZFAXCg": {
-        "en-US": "[Plumber]\nWith the item equipped and a <ITEM>Spiritual Plunger<INFO>25041</INFO></ITEM>, I can open a card slot in a Half helmet.",
-        "pt-BR": "[Encanadora]\nCom o item equipado e um <ITEM>[Desentupidor]<INFO>25041</INFO></ITEM>, posso abrir um slot.",
-        "es-ES": "[Plomero]\nCon el objeto equipado y un <ITEM>Desatascador espiritual<INFO>25041</INFO></ITEM>, puedo abrir una ranura de carta en un Medio yelmo."
-    },
-    "ZVAXCg": {
-        "en-US": "[Plumber]\n^FF0000The probability of success is 25%^000000. If you fail, ^FF0000you will lose all materials^000000. Do you want to open a slot?",
-        "pt-BR": "[Encanadora]\n^FF0000A probabilidade de sucesso é de 25%^000000. Se falhar, ^FF0000você perderá TUDO^000000. Deseja abrir um slot?",
-        "es-ES": "[Plomero]\n^FF0000La probabilidad de éxito es del 25 %.^000000. Si falla, ^FF0000perderás todos los materiales^000000. ¿Quieres abrir una ranura?"
-    },
-    "ZlAXCg": {
         "en-US": "[Plumber]\nI understand! I would be afraid too.",
         "pt-BR": "[Encanadora]\nEu entendo! Eu também teria medo.",
         "es-ES": "[Plomero]\n¡Entiendo! Yo también tendría miedo."
     },
-    "Z1AXCg": {
+    "YlAXCg": {
         "en-US": "[Plumber]\nCome back when you've worked up the courage!",
         "pt-BR": "[Encanadora]\nVolte quando tiver coragem!",
         "es-ES": "[Plomero]\n¡Vuelve cuando te hayas armado de valor!"
     },
+    "Y1AXCg": {
+        "en-US": "^666666Open slot (unavailable)^000000",
+        "pt-BR": "^666666Slot aberto (indisponível)^000000",
+        "es-ES": "^666666Abrir slot (indisponível)^000000"
+    },
+    "ZFAXCg": {
+        "en-US": "Sigrún handles",
+        "pt-BR": "Asas de Sigrún",
+        "es-ES": "Asas de Sigrún"
+    },
+    "ZVAXCg": {
+        "en-US": "Olhos Biônicos",
+        "pt-BR": "Olhos Biônicos",
+        "es-ES": "Olhos Biônicos"
+    },
+    "ZlAXCg": {
+        "en-US": "Espírito Olímpico",
+        "pt-BR": "Espírito Olímpico",
+        "es-ES": "Espírito Olímpico"
+    },
+    "Z1AXCg": {
+        "en-US": "Binoculars",
+        "pt-BR": "Binóculos",
+        "es-ES": "Binóculos"
+    },
     "aFAXCg": {
+        "en-US": "Bandage",
+        "pt-BR": "Venda",
+        "es-ES": "Venda"
+    },
+    "aVAXCg": {
+        "en-US": "Alarm Mask",
+        "pt-BR": "Máscara de Alarme",
+        "es-ES": "Máscara de Alarme"
+    },
+    "alAXCg": {
+        "en-US": "Opera Mask",
+        "pt-BR": "Máscara de Ópera",
+        "es-ES": "Máscara de Ópera"
+    },
+    "a1AXCg": {
+        "en-US": "Óculos de Machão",
+        "pt-BR": "Óculos de Machão",
+        "es-ES": "Óculos de Machão"
+    },
+    "bFAXCg": {
+        "en-US": "Quatro-Olhos",
+        "pt-BR": "Quatro-Olhos",
+        "es-ES": "Quatro-Olhos"
+    },
+    "bVAXCg": {
+        "en-US": "Happy Mask",
+        "pt-BR": "Máscara Feliz",
+        "es-ES": "Máscara Feliz"
+    },
+    "blAXCg": {
+        "en-US": "[Plumber]\nWith the item equipped and a <ITEM>Spiritual Plunger<INFO>25041</INFO></ITEM>, I can open a card slot in a Half helmet.",
+        "pt-BR": "[Encanadora]\nCom o item equipado e um <ITEM>[Desentupidor]<INFO>25041</INFO></ITEM>, posso abrir um slot.",
+        "es-ES": "[Plomero]\nCon el objeto equipado y un <ITEM>Desatascador espiritual<INFO>25041</INFO></ITEM>, puedo abrir una ranura de carta en un Medio yelmo."
+    },
+    "b1AXCg": {
+        "en-US": "[Plumber]\n^FF0000The probability of success is 25%^000000. If you fail, ^FF0000you will lose all materials^000000. Do you want to open a slot?",
+        "pt-BR": "[Encanadora]\n^FF0000A probabilidade de sucesso é de 25%^000000. Se falhar, ^FF0000você perderá TUDO^000000. Deseja abrir um slot?",
+        "es-ES": "[Plomero]\n^FF0000La probabilidad de éxito es del 25 %.^000000. Si falla, ^FF0000perderás todos los materiales^000000. ¿Quieres abrir una ranura?"
+    },
+    "cFAXCg": {
+        "en-US": "Proceed",
+        "pt-BR": "Abrir um slot",
+        "es-ES": "Continuar."
+    },
+    "cVAXCg": {
+        "en-US": "[Plumber]\nCome back when you've worked up the courage!",
+        "pt-BR": "[Encanadora]\nVolte quando tiver coragem!",
+        "es-ES": "[Plomero]\n¡Vuelve cuando te hayas armado de valor!"
+    },
+    "clAXCg": {
         "en-US": "[Plumber]\nI don't know how to open a slot in this object.",
         "pt-BR": "[Encanadora]\nNão sei como abrir um slot nesse item.",
         "es-ES": "[Plomero]\nNo sé cómo abrir una ranura en este objeto."
     },
-    "aVAXCg": {
+    "c1AXCg": {
         "en-US": "[Plumber]\nYou don't have a Spiritual Plunger.",
         "pt-BR": "[Encanadora]\nVocê não tem um <ITEM>[Desentupidor]<INFO>25041</INFO></ITEM>.",
         "es-ES": "[Plomero]\nNo tienes un Desatascador espiritual."
     },
-    "alAXCg": {
+    "dFAXCg": {
         "en-US": "[Plumber]\nDo not remove your equipment during the process.",
         "pt-BR": "[Encanadora]\nNão remova seu equipamento durante o processo.",
         "es-ES": "[Plomero]\nNo te quites el equipamiento durante el proceso."
     },
-    "a1AXCg": {
+    "dVAXCg": {
         "en-US": "[Plumber]\nAh...\nUnfortunately, the procedure went wrong. I'm sorry about your items.",
         "pt-BR": "[Encanadora]\nAh...\nInfelizmente, o procedimento deu errado. Sinto muito por seus itens.",
         "es-ES": "[Plomero]\nAh...\nPor desgracia, el procedimiento salió mal. Siento lo de tus objetos."
     },
-    "bFAXCg": {
+    "dlAXCg": {
         "en-US": "[Plumber]\nLooks like it worked! Come back anytime.",
         "pt-BR": "[Encanadora]\nParece que funcionou! Volte sempre que quiser.",
         "es-ES": "[Plomero]\n¡Parece que funcionó! Vuelve cuando quieras."
-    },
-    "bVAXCg": {
-        "en-US": "Proceed",
-        "pt-BR": "Abrir um slot",
-        "es-ES": "Continuar."
     }
 }

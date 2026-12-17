@@ -1739,6 +1739,1727 @@ Table[25].Slot[2]:AddPerfectEnchant("Acute1", 0, {
 	"Ep18_Amethyst_Fragment",
 	1500
 })
+Table[52] = CreateEnchantInfo()
+Table[52]:SetSlotOrder(3, 2, 1)
+Table[52]:AddTargetItem("Plain_Rune_Armor")
+Table[52]:AddTargetItem("Plain_Rune_Hood")
+Table[52]:AddTargetItem("Plain_Rune_Boots")
+Table[52]:SetCondition(7, 0)
+Table[52]:ApproveRandomOption(true)
+Table[52]:SetReset(true, 80000, 1000000, {
+	"Plain_Barmund_Rune2",
+	1
+})
+Table[52]:SetCaution([[
+Enchantments can be applied to a 7-refined Varmunt Grass Rune Set
+Enchant Success Rate: 100%
+Enchant Reset Rate: 80%]])
+Table[52].Slot[3]:SetRequire(50000, {
+	"Plain_Barmund_Rune2",
+	1
+})
+Table[52].Slot[3]:SetSuccessRate(100000)
+Table[52].Slot[3]:SetGradeBonus(1, 0)
+Table[52].Slot[3]:SetGradeBonus(2, 0)
+Table[52].Slot[3]:SetGradeBonus(3, 0)
+Table[52].Slot[3]:SetGradeBonus(4, 0)
+Table[52].Slot[3]:SetEnchant(0, "Strength3", 15000)
+Table[52].Slot[3]:SetEnchant(0, "Inteligence3", 15000)
+Table[52].Slot[3]:SetEnchant(0, "Agility3", 15000)
+Table[52].Slot[3]:SetEnchant(0, "Vitality3", 15000)
+Table[52].Slot[3]:SetEnchant(0, "Dexterity2", 15000)
+Table[52].Slot[3]:SetEnchant(0, "Strength4", 4500)
+Table[52].Slot[3]:SetEnchant(0, "Inteligence4", 4500)
+Table[52].Slot[3]:SetEnchant(0, "Agility4", 4500)
+Table[52].Slot[3]:SetEnchant(0, "Vitality4", 4500)
+Table[52].Slot[3]:SetEnchant(0, "Dexterity3", 4500)
+Table[52].Slot[3]:SetEnchant(0, "Inteligence5", 500)
+Table[52].Slot[3]:SetEnchant(0, "Agility5", 500)
+Table[52].Slot[3]:SetEnchant(0, "Strength5", 500)
+Table[52].Slot[3]:SetEnchant(0, "Vitality5", 500)
+Table[52].Slot[3]:SetEnchant(0, "Dexterity4", 500)
+Table[52].Slot[3]:SetEnchant(1, "Strength3", 15000)
+Table[52].Slot[3]:SetEnchant(1, "Inteligence3", 15000)
+Table[52].Slot[3]:SetEnchant(1, "Agility3", 15000)
+Table[52].Slot[3]:SetEnchant(1, "Vitality3", 15000)
+Table[52].Slot[3]:SetEnchant(1, "Dexterity2", 15000)
+Table[52].Slot[3]:SetEnchant(1, "Strength4", 4500)
+Table[52].Slot[3]:SetEnchant(1, "Inteligence4", 4500)
+Table[52].Slot[3]:SetEnchant(1, "Agility4", 4500)
+Table[52].Slot[3]:SetEnchant(1, "Vitality4", 4500)
+Table[52].Slot[3]:SetEnchant(1, "Dexterity3", 4500)
+Table[52].Slot[3]:SetEnchant(1, "Inteligence5", 500)
+Table[52].Slot[3]:SetEnchant(1, "Agility5", 500)
+Table[52].Slot[3]:SetEnchant(1, "Strength5", 500)
+Table[52].Slot[3]:SetEnchant(1, "Vitality5", 500)
+Table[52].Slot[3]:SetEnchant(1, "Dexterity4", 500)
+Table[52].Slot[3]:SetEnchant(2, "Strength3", 15000)
+Table[52].Slot[3]:SetEnchant(2, "Inteligence3", 15000)
+Table[52].Slot[3]:SetEnchant(2, "Agility3", 15000)
+Table[52].Slot[3]:SetEnchant(2, "Vitality3", 15000)
+Table[52].Slot[3]:SetEnchant(2, "Dexterity2", 15000)
+Table[52].Slot[3]:SetEnchant(2, "Strength4", 4500)
+Table[52].Slot[3]:SetEnchant(2, "Inteligence4", 4500)
+Table[52].Slot[3]:SetEnchant(2, "Agility4", 4500)
+Table[52].Slot[3]:SetEnchant(2, "Vitality4", 4500)
+Table[52].Slot[3]:SetEnchant(2, "Dexterity3", 4500)
+Table[52].Slot[3]:SetEnchant(2, "Inteligence5", 500)
+Table[52].Slot[3]:SetEnchant(2, "Agility5", 500)
+Table[52].Slot[3]:SetEnchant(2, "Strength5", 500)
+Table[52].Slot[3]:SetEnchant(2, "Vitality5", 500)
+Table[52].Slot[3]:SetEnchant(2, "Dexterity4", 500)
+Table[52].Slot[3]:SetEnchant(3, "Strength3", 15000)
+Table[52].Slot[3]:SetEnchant(3, "Inteligence3", 15000)
+Table[52].Slot[3]:SetEnchant(3, "Agility3", 15000)
+Table[52].Slot[3]:SetEnchant(3, "Vitality3", 15000)
+Table[52].Slot[3]:SetEnchant(3, "Dexterity2", 15000)
+Table[52].Slot[3]:SetEnchant(3, "Strength4", 4500)
+Table[52].Slot[3]:SetEnchant(3, "Inteligence4", 4500)
+Table[52].Slot[3]:SetEnchant(3, "Agility4", 4500)
+Table[52].Slot[3]:SetEnchant(3, "Vitality4", 4500)
+Table[52].Slot[3]:SetEnchant(3, "Dexterity3", 4500)
+Table[52].Slot[3]:SetEnchant(3, "Inteligence5", 500)
+Table[52].Slot[3]:SetEnchant(3, "Agility5", 500)
+Table[52].Slot[3]:SetEnchant(3, "Strength5", 500)
+Table[52].Slot[3]:SetEnchant(3, "Vitality5", 500)
+Table[52].Slot[3]:SetEnchant(3, "Dexterity4", 500)
+Table[52].Slot[3]:SetEnchant(4, "Strength3", 15000)
+Table[52].Slot[3]:SetEnchant(4, "Inteligence3", 15000)
+Table[52].Slot[3]:SetEnchant(4, "Agility3", 15000)
+Table[52].Slot[3]:SetEnchant(4, "Vitality3", 15000)
+Table[52].Slot[3]:SetEnchant(4, "Dexterity2", 15000)
+Table[52].Slot[3]:SetEnchant(4, "Strength4", 4500)
+Table[52].Slot[3]:SetEnchant(4, "Inteligence4", 4500)
+Table[52].Slot[3]:SetEnchant(4, "Agility4", 4500)
+Table[52].Slot[3]:SetEnchant(4, "Vitality4", 4500)
+Table[52].Slot[3]:SetEnchant(4, "Dexterity3", 4500)
+Table[52].Slot[3]:SetEnchant(4, "Inteligence5", 500)
+Table[52].Slot[3]:SetEnchant(4, "Agility5", 500)
+Table[52].Slot[3]:SetEnchant(4, "Strength5", 500)
+Table[52].Slot[3]:SetEnchant(4, "Vitality5", 500)
+Table[52].Slot[3]:SetEnchant(4, "Dexterity4", 500)
+Table[52].Slot[2]:SetRequire(100000, {
+	"Plain_Barmund_Rune2",
+	5
+})
+Table[52].Slot[2]:SetSuccessRate(100000)
+Table[52].Slot[2]:SetGradeBonus(1, 0)
+Table[52].Slot[2]:SetGradeBonus(2, 0)
+Table[52].Slot[2]:SetGradeBonus(3, 0)
+Table[52].Slot[2]:SetGradeBonus(4, 0)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Pow1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Spl1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Con1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Crt1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Wis1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Sta1", 14000)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Pow2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Spl2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Con2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Crt2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Wis2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Sta2", 2400)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Pow3", 300)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Spl3", 200)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Con3", 200)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Crt3", 300)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Wis3", 300)
+Table[52].Slot[2]:SetEnchant(0, "Barmund_Sta3", 300)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Pow1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Spl1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Con1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Crt1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Wis1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Sta1", 14000)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Pow2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Spl2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Con2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Crt2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Wis2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Sta2", 2400)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Pow3", 300)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Spl3", 200)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Con3", 200)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Crt3", 300)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Wis3", 300)
+Table[52].Slot[2]:SetEnchant(1, "Barmund_Sta3", 300)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Pow1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Spl1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Con1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Crt1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Wis1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Sta1", 14000)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Pow2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Spl2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Con2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Crt2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Wis2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Sta2", 2400)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Pow3", 300)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Spl3", 200)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Con3", 200)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Crt3", 300)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Wis3", 300)
+Table[52].Slot[2]:SetEnchant(2, "Barmund_Sta3", 300)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Pow1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Spl1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Con1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Crt1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Wis1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Sta1", 14000)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Pow2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Spl2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Con2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Crt2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Wis2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Sta2", 2400)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Pow3", 300)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Spl3", 200)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Con3", 200)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Crt3", 300)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Wis3", 300)
+Table[52].Slot[2]:SetEnchant(3, "Barmund_Sta3", 300)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Pow1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Spl1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Con1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Crt1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Wis1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Sta1", 14000)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Pow2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Spl2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Con2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Crt2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Wis2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Sta2", 2400)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Pow3", 300)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Spl3", 200)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Con3", 200)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Crt3", 300)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Wis3", 300)
+Table[52].Slot[2]:SetEnchant(4, "Barmund_Sta3", 300)
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Pow1", "Barmund_Pow2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Spl1", "Barmund_Spl2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Con1", "Barmund_Con2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Crt1", "Barmund_Crt2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Wis1", "Barmund_Wis2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Sta1", "Barmund_Sta2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Plain_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Plain_Essence",
+	30
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Pow2", "Barmund_Pow3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Spl2", "Barmund_Spl3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Con2", "Barmund_Con3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Crt2", "Barmund_Crt3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Wis2", "Barmund_Wis3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[2]:AddUpgradeEnchant("Barmund_Sta2", "Barmund_Sta3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Plain_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Plain_Essence",
+	90
+})
+Table[52].Slot[1]:SetRequire(300000, {
+	"Plain_Barmund_Rune2",
+	5
+}, {
+	"Barmund_Plain_Essence",
+	5
+})
+Table[52].Slot[1]:SetSuccessRate(100000)
+Table[52].Slot[1]:SetGradeBonus(1, 0)
+Table[52].Slot[1]:SetGradeBonus(2, 0)
+Table[52].Slot[1]:SetGradeBonus(3, 0)
+Table[52].Slot[1]:SetGradeBonus(4, 0)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Flame1", 12000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Flame2", 7000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Flame3", 3500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Flame4", 2000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Flame5", 500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Ice1", 12000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Ice2", 7000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Ice3", 3500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Ice4", 2000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Ice5", 500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Plain1", 12000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Plain2", 7000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Plain3", 3500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Plain4", 2000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Plain5", 500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Death1", 12000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Death2", 7000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Death3", 3500)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Death4", 2000)
+Table[52].Slot[1]:SetEnchant(0, "Barmund_Death5", 500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Flame1", 12000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Flame2", 7000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Flame3", 3500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Flame4", 2000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Flame5", 500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Ice1", 12000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Ice2", 7000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Ice3", 3500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Ice4", 2000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Ice5", 500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Plain1", 12000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Plain2", 7000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Plain3", 3500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Plain4", 2000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Plain5", 500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Death1", 12000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Death2", 7000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Death3", 3500)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Death4", 2000)
+Table[52].Slot[1]:SetEnchant(1, "Barmund_Death5", 500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Flame1", 12000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Flame2", 7000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Flame3", 3500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Flame4", 2000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Flame5", 500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Ice1", 12000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Ice2", 7000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Ice3", 3500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Ice4", 2000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Ice5", 500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Plain1", 12000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Plain2", 7000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Plain3", 3500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Plain4", 2000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Plain5", 500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Death1", 12000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Death2", 7000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Death3", 3500)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Death4", 2000)
+Table[52].Slot[1]:SetEnchant(2, "Barmund_Death5", 500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Flame1", 12000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Flame2", 7000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Flame3", 3500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Flame4", 2000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Flame5", 500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Ice1", 12000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Ice2", 7000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Ice3", 3500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Ice4", 2000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Ice5", 500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Plain1", 12000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Plain2", 7000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Plain3", 3500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Plain4", 2000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Plain5", 500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Death1", 12000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Death2", 7000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Death3", 3500)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Death4", 2000)
+Table[52].Slot[1]:SetEnchant(3, "Barmund_Death5", 500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Flame1", 12000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Flame2", 7000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Flame3", 3500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Flame4", 2000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Flame5", 500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Ice1", 12000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Ice2", 7000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Ice3", 3500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Ice4", 2000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Ice5", 500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Plain1", 12000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Plain2", 7000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Plain3", 3500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Plain4", 2000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Plain5", 500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Death1", 12000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Death2", 7000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Death3", 3500)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Death4", 2000)
+Table[52].Slot[1]:SetEnchant(4, "Barmund_Death5", 500)
+Table[53] = CreateEnchantInfo()
+Table[53]:SetSlotOrder(3, 2, 1)
+Table[53]:AddTargetItem("Flame_Rune_Armor")
+Table[53]:AddTargetItem("Flame_Rune_Hood")
+Table[53]:AddTargetItem("Flame_Rune_Boots")
+Table[53]:SetCondition(7, 0)
+Table[53]:ApproveRandomOption(true)
+Table[53]:SetReset(true, 80000, 1000000, {
+	"Flame_Barmund_Rune2",
+	1
+})
+Table[53]:SetCaution([[
+Enchantments can be applied to a 7-refined Varmunt Fire Rune Set
+Enchant Success Rate: 100%
+Enchant Reset Rate: 80%]])
+Table[53].Slot[3]:SetRequire(50000, {
+	"Flame_Barmund_Rune2",
+	1
+})
+Table[53].Slot[3]:SetSuccessRate(100000)
+Table[53].Slot[3]:SetGradeBonus(1, 0)
+Table[53].Slot[3]:SetGradeBonus(2, 0)
+Table[53].Slot[3]:SetGradeBonus(3, 0)
+Table[53].Slot[3]:SetGradeBonus(4, 0)
+Table[53].Slot[3]:SetEnchant(0, "Strength3", 15000)
+Table[53].Slot[3]:SetEnchant(0, "Inteligence3", 15000)
+Table[53].Slot[3]:SetEnchant(0, "Agility3", 15000)
+Table[53].Slot[3]:SetEnchant(0, "Vitality3", 15000)
+Table[53].Slot[3]:SetEnchant(0, "Dexterity2", 15000)
+Table[53].Slot[3]:SetEnchant(0, "Strength4", 4500)
+Table[53].Slot[3]:SetEnchant(0, "Inteligence4", 4500)
+Table[53].Slot[3]:SetEnchant(0, "Agility4", 4500)
+Table[53].Slot[3]:SetEnchant(0, "Vitality4", 4500)
+Table[53].Slot[3]:SetEnchant(0, "Dexterity3", 4500)
+Table[53].Slot[3]:SetEnchant(0, "Inteligence5", 500)
+Table[53].Slot[3]:SetEnchant(0, "Agility5", 500)
+Table[53].Slot[3]:SetEnchant(0, "Strength5", 500)
+Table[53].Slot[3]:SetEnchant(0, "Vitality5", 500)
+Table[53].Slot[3]:SetEnchant(0, "Dexterity4", 500)
+Table[53].Slot[3]:SetEnchant(1, "Strength3", 15000)
+Table[53].Slot[3]:SetEnchant(1, "Inteligence3", 15000)
+Table[53].Slot[3]:SetEnchant(1, "Agility3", 15000)
+Table[53].Slot[3]:SetEnchant(1, "Vitality3", 15000)
+Table[53].Slot[3]:SetEnchant(1, "Dexterity2", 15000)
+Table[53].Slot[3]:SetEnchant(1, "Strength4", 4500)
+Table[53].Slot[3]:SetEnchant(1, "Inteligence4", 4500)
+Table[53].Slot[3]:SetEnchant(1, "Agility4", 4500)
+Table[53].Slot[3]:SetEnchant(1, "Vitality4", 4500)
+Table[53].Slot[3]:SetEnchant(1, "Dexterity3", 4500)
+Table[53].Slot[3]:SetEnchant(1, "Inteligence5", 500)
+Table[53].Slot[3]:SetEnchant(1, "Agility5", 500)
+Table[53].Slot[3]:SetEnchant(1, "Strength5", 500)
+Table[53].Slot[3]:SetEnchant(1, "Vitality5", 500)
+Table[53].Slot[3]:SetEnchant(1, "Dexterity4", 500)
+Table[53].Slot[3]:SetEnchant(2, "Strength3", 15000)
+Table[53].Slot[3]:SetEnchant(2, "Inteligence3", 15000)
+Table[53].Slot[3]:SetEnchant(2, "Agility3", 15000)
+Table[53].Slot[3]:SetEnchant(2, "Vitality3", 15000)
+Table[53].Slot[3]:SetEnchant(2, "Dexterity2", 15000)
+Table[53].Slot[3]:SetEnchant(2, "Strength4", 4500)
+Table[53].Slot[3]:SetEnchant(2, "Inteligence4", 4500)
+Table[53].Slot[3]:SetEnchant(2, "Agility4", 4500)
+Table[53].Slot[3]:SetEnchant(2, "Vitality4", 4500)
+Table[53].Slot[3]:SetEnchant(2, "Dexterity3", 4500)
+Table[53].Slot[3]:SetEnchant(2, "Inteligence5", 500)
+Table[53].Slot[3]:SetEnchant(2, "Agility5", 500)
+Table[53].Slot[3]:SetEnchant(2, "Strength5", 500)
+Table[53].Slot[3]:SetEnchant(2, "Vitality5", 500)
+Table[53].Slot[3]:SetEnchant(2, "Dexterity4", 500)
+Table[53].Slot[3]:SetEnchant(3, "Strength3", 15000)
+Table[53].Slot[3]:SetEnchant(3, "Inteligence3", 15000)
+Table[53].Slot[3]:SetEnchant(3, "Agility3", 15000)
+Table[53].Slot[3]:SetEnchant(3, "Vitality3", 15000)
+Table[53].Slot[3]:SetEnchant(3, "Dexterity2", 15000)
+Table[53].Slot[3]:SetEnchant(3, "Strength4", 4500)
+Table[53].Slot[3]:SetEnchant(3, "Inteligence4", 4500)
+Table[53].Slot[3]:SetEnchant(3, "Agility4", 4500)
+Table[53].Slot[3]:SetEnchant(3, "Vitality4", 4500)
+Table[53].Slot[3]:SetEnchant(3, "Dexterity3", 4500)
+Table[53].Slot[3]:SetEnchant(3, "Inteligence5", 500)
+Table[53].Slot[3]:SetEnchant(3, "Agility5", 500)
+Table[53].Slot[3]:SetEnchant(3, "Strength5", 500)
+Table[53].Slot[3]:SetEnchant(3, "Vitality5", 500)
+Table[53].Slot[3]:SetEnchant(3, "Dexterity4", 500)
+Table[53].Slot[3]:SetEnchant(4, "Strength3", 15000)
+Table[53].Slot[3]:SetEnchant(4, "Inteligence3", 15000)
+Table[53].Slot[3]:SetEnchant(4, "Agility3", 15000)
+Table[53].Slot[3]:SetEnchant(4, "Vitality3", 15000)
+Table[53].Slot[3]:SetEnchant(4, "Dexterity2", 15000)
+Table[53].Slot[3]:SetEnchant(4, "Strength4", 4500)
+Table[53].Slot[3]:SetEnchant(4, "Inteligence4", 4500)
+Table[53].Slot[3]:SetEnchant(4, "Agility4", 4500)
+Table[53].Slot[3]:SetEnchant(4, "Vitality4", 4500)
+Table[53].Slot[3]:SetEnchant(4, "Dexterity3", 4500)
+Table[53].Slot[3]:SetEnchant(4, "Inteligence5", 500)
+Table[53].Slot[3]:SetEnchant(4, "Agility5", 500)
+Table[53].Slot[3]:SetEnchant(4, "Strength5", 500)
+Table[53].Slot[3]:SetEnchant(4, "Vitality5", 500)
+Table[53].Slot[3]:SetEnchant(4, "Dexterity4", 500)
+Table[53].Slot[2]:SetRequire(100000, {
+	"Flame_Barmund_Rune2",
+	5
+})
+Table[53].Slot[2]:SetSuccessRate(100000)
+Table[53].Slot[2]:SetGradeBonus(1, 0)
+Table[53].Slot[2]:SetGradeBonus(2, 0)
+Table[53].Slot[2]:SetGradeBonus(3, 0)
+Table[53].Slot[2]:SetGradeBonus(4, 0)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Pow1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Spl1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Con1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Crt1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Wis1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Sta1", 14000)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Pow2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Spl2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Con2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Crt2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Wis2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Sta2", 2400)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Pow3", 300)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Spl3", 200)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Con3", 200)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Crt3", 300)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Wis3", 300)
+Table[53].Slot[2]:SetEnchant(0, "Barmund_Sta3", 300)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Pow1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Spl1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Con1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Crt1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Wis1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Sta1", 14000)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Pow2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Spl2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Con2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Crt2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Wis2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Sta2", 2400)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Pow3", 300)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Spl3", 200)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Con3", 200)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Crt3", 300)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Wis3", 300)
+Table[53].Slot[2]:SetEnchant(1, "Barmund_Sta3", 300)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Pow1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Spl1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Con1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Crt1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Wis1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Sta1", 14000)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Pow2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Spl2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Con2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Crt2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Wis2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Sta2", 2400)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Pow3", 300)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Spl3", 200)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Con3", 200)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Crt3", 300)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Wis3", 300)
+Table[53].Slot[2]:SetEnchant(2, "Barmund_Sta3", 300)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Pow1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Spl1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Con1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Crt1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Wis1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Sta1", 14000)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Pow2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Spl2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Con2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Crt2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Wis2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Sta2", 2400)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Pow3", 300)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Spl3", 200)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Con3", 200)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Crt3", 300)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Wis3", 300)
+Table[53].Slot[2]:SetEnchant(3, "Barmund_Sta3", 300)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Pow1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Spl1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Con1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Crt1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Wis1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Sta1", 14000)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Pow2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Spl2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Con2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Crt2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Wis2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Sta2", 2400)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Pow3", 300)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Spl3", 200)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Con3", 200)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Crt3", 300)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Wis3", 300)
+Table[53].Slot[2]:SetEnchant(4, "Barmund_Sta3", 300)
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Pow1", "Barmund_Pow2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Spl1", "Barmund_Spl2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Con1", "Barmund_Con2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Crt1", "Barmund_Crt2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Wis1", "Barmund_Wis2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Sta1", "Barmund_Sta2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Flame_Barmund_Rune2",
+	50
+}, {
+	"Barmund_Flame_Essence",
+	30
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Pow2", "Barmund_Pow3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Spl2", "Barmund_Spl3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Con2", "Barmund_Con3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Crt2", "Barmund_Crt3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Wis2", "Barmund_Wis3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[2]:AddUpgradeEnchant("Barmund_Sta2", "Barmund_Sta3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Flame_Barmund_Rune2",
+	150
+}, {
+	"Barmund_Flame_Essence",
+	90
+})
+Table[53].Slot[1]:SetRequire(300000, {
+	"Flame_Barmund_Rune2",
+	5
+}, {
+	"Barmund_Flame_Essence",
+	5
+})
+Table[53].Slot[1]:SetSuccessRate(100000)
+Table[53].Slot[1]:SetGradeBonus(1, 0)
+Table[53].Slot[1]:SetGradeBonus(2, 0)
+Table[53].Slot[1]:SetGradeBonus(3, 0)
+Table[53].Slot[1]:SetGradeBonus(4, 0)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Flame1", 12000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Flame2", 7000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Flame3", 3500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Flame4", 2000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Flame5", 500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Ice1", 12000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Ice2", 7000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Ice3", 3500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Ice4", 2000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Ice5", 500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Plain1", 12000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Plain2", 7000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Plain3", 3500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Plain4", 2000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Plain5", 500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Death1", 12000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Death2", 7000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Death3", 3500)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Death4", 2000)
+Table[53].Slot[1]:SetEnchant(0, "Barmund_Death5", 500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Flame1", 12000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Flame2", 7000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Flame3", 3500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Flame4", 2000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Flame5", 500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Ice1", 12000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Ice2", 7000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Ice3", 3500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Ice4", 2000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Ice5", 500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Plain1", 12000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Plain2", 7000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Plain3", 3500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Plain4", 2000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Plain5", 500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Death1", 12000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Death2", 7000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Death3", 3500)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Death4", 2000)
+Table[53].Slot[1]:SetEnchant(1, "Barmund_Death5", 500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Flame1", 12000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Flame2", 7000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Flame3", 3500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Flame4", 2000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Flame5", 500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Ice1", 12000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Ice2", 7000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Ice3", 3500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Ice4", 2000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Ice5", 500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Plain1", 12000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Plain2", 7000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Plain3", 3500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Plain4", 2000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Plain5", 500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Death1", 12000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Death2", 7000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Death3", 3500)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Death4", 2000)
+Table[53].Slot[1]:SetEnchant(2, "Barmund_Death5", 500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Flame1", 12000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Flame2", 7000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Flame3", 3500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Flame4", 2000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Flame5", 500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Ice1", 12000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Ice2", 7000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Ice3", 3500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Ice4", 2000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Ice5", 500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Plain1", 12000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Plain2", 7000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Plain3", 3500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Plain4", 2000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Plain5", 500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Death1", 12000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Death2", 7000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Death3", 3500)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Death4", 2000)
+Table[53].Slot[1]:SetEnchant(3, "Barmund_Death5", 500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Flame1", 12000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Flame2", 7000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Flame3", 3500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Flame4", 2000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Flame5", 500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Ice1", 12000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Ice2", 7000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Ice3", 3500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Ice4", 2000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Ice5", 500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Plain1", 12000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Plain2", 7000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Plain3", 3500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Plain4", 2000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Plain5", 500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Death1", 12000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Death2", 7000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Death3", 3500)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Death4", 2000)
+Table[53].Slot[1]:SetEnchant(4, "Barmund_Death5", 500)
+Table[54] = CreateEnchantInfo()
+Table[54]:SetSlotOrder(3, 2, 1)
+Table[54]:AddTargetItem("Ice_Rune_Armor")
+Table[54]:AddTargetItem("Ice_Rune_Boots")
+Table[54]:AddTargetItem("Ice_Rune_Hood")
+Table[54]:SetCondition(7, 0)
+Table[54]:ApproveRandomOption(true)
+Table[54]:SetReset(true, 80000, 1000000, {
+	"Ice_Barmund_Rune2",
+	1
+})
+Table[54]:SetCaution([[
+Enchantments can be applied to a 7-refined Varmunt Ice Rune Set
+Enchant Success Rate: 100%
+Enchant Reset Rate: 80%]])
+Table[54].Slot[3]:SetRequire(50000, {
+	"Ice_Barmund_Rune2",
+	1
+})
+Table[54].Slot[3]:SetSuccessRate(100000)
+Table[54].Slot[3]:SetGradeBonus(1, 0)
+Table[54].Slot[3]:SetGradeBonus(2, 0)
+Table[54].Slot[3]:SetGradeBonus(3, 0)
+Table[54].Slot[3]:SetGradeBonus(4, 0)
+Table[54].Slot[3]:SetEnchant(0, "Strength3", 15000)
+Table[54].Slot[3]:SetEnchant(0, "Inteligence3", 15000)
+Table[54].Slot[3]:SetEnchant(0, "Agility3", 15000)
+Table[54].Slot[3]:SetEnchant(0, "Vitality3", 15000)
+Table[54].Slot[3]:SetEnchant(0, "Dexterity2", 15000)
+Table[54].Slot[3]:SetEnchant(0, "Strength4", 4500)
+Table[54].Slot[3]:SetEnchant(0, "Inteligence4", 4500)
+Table[54].Slot[3]:SetEnchant(0, "Agility4", 4500)
+Table[54].Slot[3]:SetEnchant(0, "Vitality4", 4500)
+Table[54].Slot[3]:SetEnchant(0, "Dexterity3", 4500)
+Table[54].Slot[3]:SetEnchant(0, "Inteligence5", 500)
+Table[54].Slot[3]:SetEnchant(0, "Agility5", 500)
+Table[54].Slot[3]:SetEnchant(0, "Strength5", 500)
+Table[54].Slot[3]:SetEnchant(0, "Vitality5", 500)
+Table[54].Slot[3]:SetEnchant(0, "Dexterity4", 500)
+Table[54].Slot[3]:SetEnchant(1, "Strength3", 15000)
+Table[54].Slot[3]:SetEnchant(1, "Inteligence3", 15000)
+Table[54].Slot[3]:SetEnchant(1, "Agility3", 15000)
+Table[54].Slot[3]:SetEnchant(1, "Vitality3", 15000)
+Table[54].Slot[3]:SetEnchant(1, "Dexterity2", 15000)
+Table[54].Slot[3]:SetEnchant(1, "Strength4", 4500)
+Table[54].Slot[3]:SetEnchant(1, "Inteligence4", 4500)
+Table[54].Slot[3]:SetEnchant(1, "Agility4", 4500)
+Table[54].Slot[3]:SetEnchant(1, "Vitality4", 4500)
+Table[54].Slot[3]:SetEnchant(1, "Dexterity3", 4500)
+Table[54].Slot[3]:SetEnchant(1, "Inteligence5", 500)
+Table[54].Slot[3]:SetEnchant(1, "Agility5", 500)
+Table[54].Slot[3]:SetEnchant(1, "Strength5", 500)
+Table[54].Slot[3]:SetEnchant(1, "Vitality5", 500)
+Table[54].Slot[3]:SetEnchant(1, "Dexterity4", 500)
+Table[54].Slot[3]:SetEnchant(2, "Strength3", 15000)
+Table[54].Slot[3]:SetEnchant(2, "Inteligence3", 15000)
+Table[54].Slot[3]:SetEnchant(2, "Agility3", 15000)
+Table[54].Slot[3]:SetEnchant(2, "Vitality3", 15000)
+Table[54].Slot[3]:SetEnchant(2, "Dexterity2", 15000)
+Table[54].Slot[3]:SetEnchant(2, "Strength4", 4500)
+Table[54].Slot[3]:SetEnchant(2, "Inteligence4", 4500)
+Table[54].Slot[3]:SetEnchant(2, "Agility4", 4500)
+Table[54].Slot[3]:SetEnchant(2, "Vitality4", 4500)
+Table[54].Slot[3]:SetEnchant(2, "Dexterity3", 4500)
+Table[54].Slot[3]:SetEnchant(2, "Inteligence5", 500)
+Table[54].Slot[3]:SetEnchant(2, "Agility5", 500)
+Table[54].Slot[3]:SetEnchant(2, "Strength5", 500)
+Table[54].Slot[3]:SetEnchant(2, "Vitality5", 500)
+Table[54].Slot[3]:SetEnchant(2, "Dexterity4", 500)
+Table[54].Slot[3]:SetEnchant(3, "Strength3", 15000)
+Table[54].Slot[3]:SetEnchant(3, "Inteligence3", 15000)
+Table[54].Slot[3]:SetEnchant(3, "Agility3", 15000)
+Table[54].Slot[3]:SetEnchant(3, "Vitality3", 15000)
+Table[54].Slot[3]:SetEnchant(3, "Dexterity2", 15000)
+Table[54].Slot[3]:SetEnchant(3, "Strength4", 4500)
+Table[54].Slot[3]:SetEnchant(3, "Inteligence4", 4500)
+Table[54].Slot[3]:SetEnchant(3, "Agility4", 4500)
+Table[54].Slot[3]:SetEnchant(3, "Vitality4", 4500)
+Table[54].Slot[3]:SetEnchant(3, "Dexterity3", 4500)
+Table[54].Slot[3]:SetEnchant(3, "Inteligence5", 500)
+Table[54].Slot[3]:SetEnchant(3, "Agility5", 500)
+Table[54].Slot[3]:SetEnchant(3, "Strength5", 500)
+Table[54].Slot[3]:SetEnchant(3, "Vitality5", 500)
+Table[54].Slot[3]:SetEnchant(3, "Dexterity4", 500)
+Table[54].Slot[3]:SetEnchant(4, "Strength3", 15000)
+Table[54].Slot[3]:SetEnchant(4, "Inteligence3", 15000)
+Table[54].Slot[3]:SetEnchant(4, "Agility3", 15000)
+Table[54].Slot[3]:SetEnchant(4, "Vitality3", 15000)
+Table[54].Slot[3]:SetEnchant(4, "Dexterity2", 15000)
+Table[54].Slot[3]:SetEnchant(4, "Strength4", 4500)
+Table[54].Slot[3]:SetEnchant(4, "Inteligence4", 4500)
+Table[54].Slot[3]:SetEnchant(4, "Agility4", 4500)
+Table[54].Slot[3]:SetEnchant(4, "Vitality4", 4500)
+Table[54].Slot[3]:SetEnchant(4, "Dexterity3", 4500)
+Table[54].Slot[3]:SetEnchant(4, "Inteligence5", 500)
+Table[54].Slot[3]:SetEnchant(4, "Agility5", 500)
+Table[54].Slot[3]:SetEnchant(4, "Strength5", 500)
+Table[54].Slot[3]:SetEnchant(4, "Vitality5", 500)
+Table[54].Slot[3]:SetEnchant(4, "Dexterity4", 500)
+Table[54].Slot[2]:SetRequire(100000, {
+	"Ice_Barmund_Rune2",
+	5
+})
+Table[54].Slot[2]:SetSuccessRate(100000)
+Table[54].Slot[2]:SetGradeBonus(1, 0)
+Table[54].Slot[2]:SetGradeBonus(2, 0)
+Table[54].Slot[2]:SetGradeBonus(3, 0)
+Table[54].Slot[2]:SetGradeBonus(4, 0)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Pow1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Spl1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Con1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Crt1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Wis1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Sta1", 14000)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Pow2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Spl2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Con2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Crt2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Wis2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Sta2", 2400)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Pow3", 300)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Spl3", 200)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Con3", 200)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Crt3", 300)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Wis3", 300)
+Table[54].Slot[2]:SetEnchant(0, "Barmund_Sta3", 300)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Pow1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Spl1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Con1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Crt1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Wis1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Sta1", 14000)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Pow2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Spl2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Con2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Crt2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Wis2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Sta2", 2400)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Pow3", 300)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Spl3", 200)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Con3", 200)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Crt3", 300)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Wis3", 300)
+Table[54].Slot[2]:SetEnchant(1, "Barmund_Sta3", 300)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Pow1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Spl1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Con1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Crt1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Wis1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Sta1", 14000)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Pow2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Spl2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Con2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Crt2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Wis2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Sta2", 2400)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Pow3", 300)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Spl3", 200)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Con3", 200)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Crt3", 300)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Wis3", 300)
+Table[54].Slot[2]:SetEnchant(2, "Barmund_Sta3", 300)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Pow1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Spl1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Con1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Crt1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Wis1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Sta1", 14000)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Pow2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Spl2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Con2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Crt2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Wis2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Sta2", 2400)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Pow3", 300)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Spl3", 200)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Con3", 200)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Crt3", 300)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Wis3", 300)
+Table[54].Slot[2]:SetEnchant(3, "Barmund_Sta3", 300)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Pow1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Spl1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Con1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Crt1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Wis1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Sta1", 14000)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Pow2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Spl2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Con2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Crt2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Wis2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Sta2", 2400)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Pow3", 300)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Spl3", 200)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Con3", 200)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Crt3", 300)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Wis3", 300)
+Table[54].Slot[2]:SetEnchant(4, "Barmund_Sta3", 300)
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Pow1", "Barmund_Pow2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Spl1", "Barmund_Spl2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Con1", "Barmund_Con2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Crt1", "Barmund_Crt2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Wis1", "Barmund_Wis2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Sta1", "Barmund_Sta2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Ice_Essence",
+	30
+}, {
+	"Ice_Barmund_Rune2",
+	50
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Pow2", "Barmund_Pow3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Spl2", "Barmund_Spl3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Con2", "Barmund_Con3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Crt2", "Barmund_Crt3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Wis2", "Barmund_Wis3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[2]:AddUpgradeEnchant("Barmund_Sta2", "Barmund_Sta3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Ice_Essence",
+	90
+}, {
+	"Ice_Barmund_Rune2",
+	150
+})
+Table[54].Slot[1]:SetRequire(300000, {
+	"Ice_Barmund_Rune2",
+	5
+}, {
+	"Barmund_Ice_Essence",
+	5
+})
+Table[54].Slot[1]:SetSuccessRate(100000)
+Table[54].Slot[1]:SetGradeBonus(1, 0)
+Table[54].Slot[1]:SetGradeBonus(2, 0)
+Table[54].Slot[1]:SetGradeBonus(3, 0)
+Table[54].Slot[1]:SetGradeBonus(4, 0)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Flame1", 12000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Flame2", 7000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Flame3", 3500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Flame4", 2000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Flame5", 500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Ice1", 12000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Ice2", 7000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Ice3", 3500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Ice4", 2000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Ice5", 500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Plain1", 12000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Plain2", 7000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Plain3", 3500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Plain4", 2000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Plain5", 500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Death1", 12000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Death2", 7000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Death3", 3500)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Death4", 2000)
+Table[54].Slot[1]:SetEnchant(0, "Barmund_Death5", 500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Flame1", 12000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Flame2", 7000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Flame3", 3500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Flame4", 2000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Flame5", 500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Ice1", 12000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Ice2", 7000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Ice3", 3500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Ice4", 2000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Ice5", 500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Plain1", 12000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Plain2", 7000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Plain3", 3500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Plain4", 2000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Plain5", 500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Death1", 12000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Death2", 7000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Death3", 3500)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Death4", 2000)
+Table[54].Slot[1]:SetEnchant(1, "Barmund_Death5", 500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Flame1", 12000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Flame2", 7000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Flame3", 3500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Flame4", 2000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Flame5", 500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Ice1", 12000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Ice2", 7000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Ice3", 3500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Ice4", 2000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Ice5", 500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Plain1", 12000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Plain2", 7000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Plain3", 3500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Plain4", 2000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Plain5", 500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Death1", 12000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Death2", 7000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Death3", 3500)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Death4", 2000)
+Table[54].Slot[1]:SetEnchant(2, "Barmund_Death5", 500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Flame1", 12000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Flame2", 7000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Flame3", 3500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Flame4", 2000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Flame5", 500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Ice1", 12000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Ice2", 7000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Ice3", 3500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Ice4", 2000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Ice5", 500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Plain1", 12000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Plain2", 7000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Plain3", 3500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Plain4", 2000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Plain5", 500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Death1", 12000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Death2", 7000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Death3", 3500)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Death4", 2000)
+Table[54].Slot[1]:SetEnchant(3, "Barmund_Death5", 500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Flame1", 12000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Flame2", 7000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Flame3", 3500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Flame4", 2000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Flame5", 500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Ice1", 12000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Ice2", 7000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Ice3", 3500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Ice4", 2000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Ice5", 500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Plain1", 12000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Plain2", 7000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Plain3", 3500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Plain4", 2000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Plain5", 500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Death1", 12000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Death2", 7000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Death3", 3500)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Death4", 2000)
+Table[54].Slot[1]:SetEnchant(4, "Barmund_Death5", 500)
+Table[55] = CreateEnchantInfo()
+Table[55]:SetSlotOrder(3, 2, 1)
+Table[55]:AddTargetItem("Death_Rune_Armor")
+Table[55]:AddTargetItem("Death_Rune_Boots")
+Table[55]:AddTargetItem("Death_Rune_Hood")
+Table[55]:SetCondition(7, 0)
+Table[55]:ApproveRandomOption(true)
+Table[55]:SetReset(true, 80000, 1000000, {
+	"Death_Barmund_Rune2",
+	1
+})
+Table[55]:SetCaution([[
+Enchantments can be applied to a 7-refined Varmunt Death Rune Set
+Enchant Success Rate: 100%
+Enchant Reset Rate: 80%]])
+Table[55].Slot[3]:SetRequire(50000, {
+	"Death_Barmund_Rune2",
+	1
+})
+Table[55].Slot[3]:SetSuccessRate(100000)
+Table[55].Slot[3]:SetGradeBonus(1, 0)
+Table[55].Slot[3]:SetGradeBonus(2, 0)
+Table[55].Slot[3]:SetGradeBonus(3, 0)
+Table[55].Slot[3]:SetGradeBonus(4, 0)
+Table[55].Slot[3]:SetEnchant(0, "Strength3", 15000)
+Table[55].Slot[3]:SetEnchant(0, "Inteligence3", 15000)
+Table[55].Slot[3]:SetEnchant(0, "Agility3", 15000)
+Table[55].Slot[3]:SetEnchant(0, "Vitality3", 15000)
+Table[55].Slot[3]:SetEnchant(0, "Dexterity2", 15000)
+Table[55].Slot[3]:SetEnchant(0, "Strength4", 4500)
+Table[55].Slot[3]:SetEnchant(0, "Inteligence4", 4500)
+Table[55].Slot[3]:SetEnchant(0, "Agility4", 4500)
+Table[55].Slot[3]:SetEnchant(0, "Vitality4", 4500)
+Table[55].Slot[3]:SetEnchant(0, "Dexterity3", 4500)
+Table[55].Slot[3]:SetEnchant(0, "Inteligence5", 500)
+Table[55].Slot[3]:SetEnchant(0, "Agility5", 500)
+Table[55].Slot[3]:SetEnchant(0, "Strength5", 500)
+Table[55].Slot[3]:SetEnchant(0, "Vitality5", 500)
+Table[55].Slot[3]:SetEnchant(0, "Dexterity4", 500)
+Table[55].Slot[3]:SetEnchant(1, "Strength3", 15000)
+Table[55].Slot[3]:SetEnchant(1, "Inteligence3", 15000)
+Table[55].Slot[3]:SetEnchant(1, "Agility3", 15000)
+Table[55].Slot[3]:SetEnchant(1, "Vitality3", 15000)
+Table[55].Slot[3]:SetEnchant(1, "Dexterity2", 15000)
+Table[55].Slot[3]:SetEnchant(1, "Strength4", 4500)
+Table[55].Slot[3]:SetEnchant(1, "Inteligence4", 4500)
+Table[55].Slot[3]:SetEnchant(1, "Agility4", 4500)
+Table[55].Slot[3]:SetEnchant(1, "Vitality4", 4500)
+Table[55].Slot[3]:SetEnchant(1, "Dexterity3", 4500)
+Table[55].Slot[3]:SetEnchant(1, "Inteligence5", 500)
+Table[55].Slot[3]:SetEnchant(1, "Agility5", 500)
+Table[55].Slot[3]:SetEnchant(1, "Strength5", 500)
+Table[55].Slot[3]:SetEnchant(1, "Vitality5", 500)
+Table[55].Slot[3]:SetEnchant(1, "Dexterity4", 500)
+Table[55].Slot[3]:SetEnchant(2, "Strength3", 15000)
+Table[55].Slot[3]:SetEnchant(2, "Inteligence3", 15000)
+Table[55].Slot[3]:SetEnchant(2, "Agility3", 15000)
+Table[55].Slot[3]:SetEnchant(2, "Vitality3", 15000)
+Table[55].Slot[3]:SetEnchant(2, "Dexterity2", 15000)
+Table[55].Slot[3]:SetEnchant(2, "Strength4", 4500)
+Table[55].Slot[3]:SetEnchant(2, "Inteligence4", 4500)
+Table[55].Slot[3]:SetEnchant(2, "Agility4", 4500)
+Table[55].Slot[3]:SetEnchant(2, "Vitality4", 4500)
+Table[55].Slot[3]:SetEnchant(2, "Dexterity3", 4500)
+Table[55].Slot[3]:SetEnchant(2, "Inteligence5", 500)
+Table[55].Slot[3]:SetEnchant(2, "Agility5", 500)
+Table[55].Slot[3]:SetEnchant(2, "Strength5", 500)
+Table[55].Slot[3]:SetEnchant(2, "Vitality5", 500)
+Table[55].Slot[3]:SetEnchant(2, "Dexterity4", 500)
+Table[55].Slot[3]:SetEnchant(3, "Strength3", 15000)
+Table[55].Slot[3]:SetEnchant(3, "Inteligence3", 15000)
+Table[55].Slot[3]:SetEnchant(3, "Agility3", 15000)
+Table[55].Slot[3]:SetEnchant(3, "Vitality3", 15000)
+Table[55].Slot[3]:SetEnchant(3, "Dexterity2", 15000)
+Table[55].Slot[3]:SetEnchant(3, "Strength4", 4500)
+Table[55].Slot[3]:SetEnchant(3, "Inteligence4", 4500)
+Table[55].Slot[3]:SetEnchant(3, "Agility4", 4500)
+Table[55].Slot[3]:SetEnchant(3, "Vitality4", 4500)
+Table[55].Slot[3]:SetEnchant(3, "Dexterity3", 4500)
+Table[55].Slot[3]:SetEnchant(3, "Inteligence5", 500)
+Table[55].Slot[3]:SetEnchant(3, "Agility5", 500)
+Table[55].Slot[3]:SetEnchant(3, "Strength5", 500)
+Table[55].Slot[3]:SetEnchant(3, "Vitality5", 500)
+Table[55].Slot[3]:SetEnchant(3, "Dexterity4", 500)
+Table[55].Slot[3]:SetEnchant(4, "Strength3", 15000)
+Table[55].Slot[3]:SetEnchant(4, "Inteligence3", 15000)
+Table[55].Slot[3]:SetEnchant(4, "Agility3", 15000)
+Table[55].Slot[3]:SetEnchant(4, "Vitality3", 15000)
+Table[55].Slot[3]:SetEnchant(4, "Dexterity2", 15000)
+Table[55].Slot[3]:SetEnchant(4, "Strength4", 4500)
+Table[55].Slot[3]:SetEnchant(4, "Inteligence4", 4500)
+Table[55].Slot[3]:SetEnchant(4, "Agility4", 4500)
+Table[55].Slot[3]:SetEnchant(4, "Vitality4", 4500)
+Table[55].Slot[3]:SetEnchant(4, "Dexterity3", 4500)
+Table[55].Slot[3]:SetEnchant(4, "Inteligence5", 500)
+Table[55].Slot[3]:SetEnchant(4, "Agility5", 500)
+Table[55].Slot[3]:SetEnchant(4, "Strength5", 500)
+Table[55].Slot[3]:SetEnchant(4, "Vitality5", 500)
+Table[55].Slot[3]:SetEnchant(4, "Dexterity4", 500)
+Table[55].Slot[2]:SetRequire(100000, {
+	"Death_Barmund_Rune2",
+	5
+})
+Table[55].Slot[2]:SetSuccessRate(100000)
+Table[55].Slot[2]:SetGradeBonus(1, 0)
+Table[55].Slot[2]:SetGradeBonus(2, 0)
+Table[55].Slot[2]:SetGradeBonus(3, 0)
+Table[55].Slot[2]:SetGradeBonus(4, 0)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Spl1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Con1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Crt1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Wis1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Sta1", 14000)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Pow2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Spl2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Con2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Crt2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Wis2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Sta2", 2400)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Pow3", 300)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Spl3", 200)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Con3", 200)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Crt3", 300)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Wis3", 300)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Sta3", 300)
+Table[55].Slot[2]:SetEnchant(0, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Spl1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Con1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Crt1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Wis1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Sta1", 14000)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Pow2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Spl2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Con2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Crt2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Wis2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Sta2", 2400)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Pow3", 300)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Spl3", 200)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Con3", 200)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Crt3", 300)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Wis3", 300)
+Table[55].Slot[2]:SetEnchant(1, "Barmund_Sta3", 300)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Spl1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Con1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Crt1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Wis1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Sta1", 14000)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Pow2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Spl2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Con2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Crt2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Wis2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Sta2", 2400)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Pow3", 300)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Spl3", 200)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Con3", 200)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Crt3", 300)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Wis3", 300)
+Table[55].Slot[2]:SetEnchant(2, "Barmund_Sta3", 300)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Spl1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Con1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Crt1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Wis1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Sta1", 14000)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Pow2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Spl2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Con2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Crt2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Wis2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Sta2", 2400)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Pow3", 300)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Spl3", 200)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Con3", 200)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Crt3", 300)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Wis3", 300)
+Table[55].Slot[2]:SetEnchant(3, "Barmund_Sta3", 300)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Pow1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Spl1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Con1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Crt1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Wis1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Sta1", 14000)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Pow2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Spl2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Con2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Crt2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Wis2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Sta2", 2400)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Pow3", 300)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Spl3", 200)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Con3", 200)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Crt3", 300)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Wis3", 300)
+Table[55].Slot[2]:SetEnchant(4, "Barmund_Sta3", 300)
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Pow1", "Barmund_Pow2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Spl1", "Barmund_Spl2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Con1", "Barmund_Con2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Crt1", "Barmund_Crt2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Wis1", "Barmund_Wis2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Sta1", "Barmund_Sta2", 0, {
+	"BarMealTicket",
+	500
+}, {
+	"Barmund_Death_Essence",
+	30
+}, {
+	"Death_Barmund_Rune2",
+	50
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Pow2", "Barmund_Pow3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Spl2", "Barmund_Spl3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Con2", "Barmund_Con3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Crt2", "Barmund_Crt3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Wis2", "Barmund_Wis3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[2]:AddUpgradeEnchant("Barmund_Sta2", "Barmund_Sta3", 0, {
+	"BarMealTicket",
+	750
+}, {
+	"Barmund_Death_Essence",
+	90
+}, {
+	"Death_Barmund_Rune2",
+	150
+})
+Table[55].Slot[1]:SetRequire(300000, {
+	"Death_Barmund_Rune2",
+	5
+}, {
+	"Barmund_Death_Essence",
+	5
+})
+Table[55].Slot[1]:SetSuccessRate(100000)
+Table[55].Slot[1]:SetGradeBonus(1, 0)
+Table[55].Slot[1]:SetGradeBonus(2, 0)
+Table[55].Slot[1]:SetGradeBonus(3, 0)
+Table[55].Slot[1]:SetGradeBonus(4, 0)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Flame1", 12000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Flame2", 7000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Flame3", 3500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Flame4", 2000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Flame5", 500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Ice1", 12000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Ice2", 7000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Ice3", 3500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Ice4", 2000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Ice5", 500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Plain1", 12000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Plain2", 7000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Plain3", 3500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Plain4", 2000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Plain5", 500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Death1", 12000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Death2", 7000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Death3", 3500)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Death4", 2000)
+Table[55].Slot[1]:SetEnchant(0, "Barmund_Death5", 500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Flame1", 12000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Flame2", 7000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Flame3", 3500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Flame4", 2000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Flame5", 500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Ice1", 12000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Ice2", 7000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Ice3", 3500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Ice4", 2000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Ice5", 500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Plain1", 12000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Plain2", 7000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Plain3", 3500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Plain4", 2000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Plain5", 500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Death1", 12000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Death2", 7000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Death3", 3500)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Death4", 2000)
+Table[55].Slot[1]:SetEnchant(1, "Barmund_Death5", 500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Flame1", 12000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Flame2", 7000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Flame3", 3500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Flame4", 2000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Flame5", 500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Ice1", 12000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Ice2", 7000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Ice3", 3500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Ice4", 2000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Ice5", 500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Plain1", 12000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Plain2", 7000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Plain3", 3500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Plain4", 2000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Plain5", 500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Death1", 12000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Death2", 7000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Death3", 3500)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Death4", 2000)
+Table[55].Slot[1]:SetEnchant(2, "Barmund_Death5", 500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Flame1", 12000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Flame2", 7000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Flame3", 3500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Flame4", 2000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Flame5", 500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Ice1", 12000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Ice2", 7000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Ice3", 3500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Ice4", 2000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Ice5", 500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Plain1", 12000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Plain2", 7000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Plain3", 3500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Plain4", 2000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Plain5", 500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Death1", 12000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Death2", 7000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Death3", 3500)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Death4", 2000)
+Table[55].Slot[1]:SetEnchant(3, "Barmund_Death5", 500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Flame1", 12000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Flame2", 7000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Flame3", 3500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Flame4", 2000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Flame5", 500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Ice1", 12000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Ice2", 7000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Ice3", 3500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Ice4", 2000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Ice5", 500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Plain1", 12000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Plain2", 7000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Plain3", 3500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Plain4", 2000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Plain5", 500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Death1", 12000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Death2", 7000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Death3", 3500)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Death4", 2000)
+Table[55].Slot[1]:SetEnchant(4, "Barmund_Death5", 500)
 Table[70] = CreateEnchantInfo()
 Table[70]:SetSlotOrder(3, 2)
 Table[70]:AddTargetItem("S_Master_Weapon")
@@ -8346,6 +10067,1419 @@ Table[32].Slot[2]:AddUpgradeEnchant("Gray_Fight2", "Gray_Fight3", 0, {
 	"Sakray_Regret",
 	10
 })
+Table[34] = CreateEnchantInfo()
+Table[34]:SetSlotOrder(3, 2, 1)
+Table[34]:AddTargetItem("E_Illusion_Armor_A")
+Table[34]:AddTargetItem("E_Illusion_Armor_B")
+Table[34]:SetCondition(0, 0)
+Table[34]:ApproveRandomOption(true)
+Table[34]:SetReset(false, 0, 0)
+Table[34]:SetCaution("Fixed enchantment can be applied to [Booster] Illusion Armor A and [Booster] Illusion Armor B.")
+Table[34].Slot[3]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[3]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[3]:AddPerfectEnchant("Improve_Orb_Atk", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[3]:AddPerfectEnchant("Improve_Orb_Matk", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[3]:AddPerfectEnchant("Improve_Orb_Archer", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[2]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[2]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[2]:AddPerfectEnchant("Improve_Orb_Atk", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[2]:AddPerfectEnchant("Improve_Orb_Matk", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[2]:AddPerfectEnchant("Improve_Orb_Archer", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[1]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[1]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[34].Slot[1]:AddPerfectEnchant("Improve_Orb_Delay", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[35] = CreateEnchantInfo()
+Table[35]:SetSlotOrder(3, 2, 1)
+Table[35]:AddTargetItem("E_Auto_B_L")
+Table[35]:AddTargetItem("E_Auto_BC_L")
+Table[35]:SetCondition(0, 0)
+Table[35]:ApproveRandomOption(true)
+Table[35]:SetReset(false, 0, 0)
+Table[35]:SetCaution("Fixed enchantment can be applied to [Booster] Automatron Turbine B and [Booster] Automatron Socket B.")
+Table[35].Slot[3]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[3]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[3]:AddPerfectEnchant("Automatic_Orb11", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[3]:AddPerfectEnchant("Automatic_Orb14", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb7", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb8", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb10", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[2]:AddPerfectEnchant("Automatic_Orb12", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb7", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb8", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb10", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb13", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb39", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb33", 0, {
+	"BarMealTicket",
+	25
+})
+Table[35].Slot[1]:AddPerfectEnchant("Automatic_Orb35", 0, {
+	"BarMealTicket",
+	25
+})
+Table[39] = CreateEnchantInfo()
+Table[39]:SetSlotOrder(3, 2, 1)
+Table[39]:AddTargetItem("E_Illusion_Engine_A")
+Table[39]:AddTargetItem("E_Illusion_Engine_B")
+Table[39]:SetCondition(0, 0)
+Table[39]:ApproveRandomOption(true)
+Table[39]:SetReset(false, 0, 0)
+Table[39]:SetCaution("Fixed enchantment can be applied to [Booster] Illusion Engine A and [Booster] Illusion Engine B.")
+Table[39].Slot[3]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[3]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[3]:AddPerfectEnchant("Improve_Orb_Speed", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[3]:AddPerfectEnchant("Improve_Orb_Cast", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[3]:AddPerfectEnchant("Improve_Orb_Cri", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[2]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[2]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[2]:AddPerfectEnchant("Improve_Orb_Speed", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[2]:AddPerfectEnchant("Improve_Orb_Cast", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[2]:AddPerfectEnchant("Improve_Orb_Cri", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[1]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[1]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[39].Slot[1]:AddPerfectEnchant("Improve_Orb_Above", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40] = CreateEnchantInfo()
+Table[40]:SetSlotOrder(3, 2, 1)
+Table[40]:AddTargetItem("E_Illusion_Leg_A")
+Table[40]:AddTargetItem("E_Illusion_Leg_B")
+Table[40]:SetCondition(0, 0)
+Table[40]:ApproveRandomOption(true)
+Table[40]:SetReset(false, 0, 0)
+Table[40]:SetCaution("Fixed enchantment can be applied to [Booster] Illusion Leg A and [Booster] Illusion Leg B.")
+Table[40].Slot[3]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[3]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[3]:AddPerfectEnchant("Improve_Orb_Health", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[3]:AddPerfectEnchant("Improve_Orb_Spirit", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[3]:AddPerfectEnchant("Improve_Orb_Heal", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[2]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[2]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[2]:AddPerfectEnchant("Improve_Orb_Health", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[2]:AddPerfectEnchant("Improve_Orb_Spirit", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[2]:AddPerfectEnchant("Improve_Orb_Heal", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[1]:AddPerfectEnchant("Improve_Orb_Def", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[1]:AddPerfectEnchant("Improve_Orb_Mdef", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[40].Slot[1]:AddPerfectEnchant("Improve_Orb_Fix", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[41] = CreateEnchantInfo()
+Table[41]:SetSlotOrder(3, 2, 1)
+Table[41]:AddTargetItem("E_Auto_B_R")
+Table[41]:AddTargetItem("E_Auto_BC_R")
+Table[41]:SetCondition(0, 0)
+Table[41]:ApproveRandomOption(true)
+Table[41]:SetReset(false, 0, 0)
+Table[41]:SetCaution("Fixed enchantment can be applied to [Booster] Automatron Turbine A and [Booster] Automatron Socket A.")
+Table[41].Slot[3]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[3]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[3]:AddPerfectEnchant("Automatic_Orb11", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[3]:AddPerfectEnchant("Automatic_Orb14", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb5", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb6", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb9", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[2]:AddPerfectEnchant("Automatic_Orb12", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb3", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb4", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb5", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb6", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb9", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb13", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb39", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb32", 0, {
+	"BarMealTicket",
+	25
+})
+Table[41].Slot[1]:AddPerfectEnchant("Automatic_Orb34", 0, {
+	"BarMealTicket",
+	25
+})
+Table[42] = CreateEnchantInfo()
+Table[42]:SetSlotOrder(3, 2, 1)
+Table[42]:AddTargetItem("E_Illusion_B_R")
+Table[42]:AddTargetItem("E_Illusion_BC_R")
+Table[42]:SetCondition(0, 0)
+Table[42]:ApproveRandomOption(true)
+Table[42]:SetReset(false, 0, 0)
+Table[42]:SetCaution("Fixed enchantment can be applied to [Booster] Illusion Battle Chip A and [Booster] Illusion Booster A.")
+Table[42].Slot[3]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[3]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[3]:AddPerfectEnchant("Strength3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[3]:AddPerfectEnchant("Agility3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[3]:AddPerfectEnchant("Spell5", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[3]:AddPerfectEnchant("Expert_Archer5", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Strength3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Agility3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Improve_Orb_HealHP", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[2]:AddPerfectEnchant("Attack_Delay_4", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Strength3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Agility3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Improve_Orb_HealHP", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Fatal4", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Improve_Orb_Life", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[42].Slot[1]:AddPerfectEnchant("Improve_Orb_M_Heal", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43] = CreateEnchantInfo()
+Table[43]:SetSlotOrder(3, 2, 1)
+Table[43]:AddTargetItem("E_Illusion_B_L")
+Table[43]:AddTargetItem("E_Illusion_BC_L")
+Table[43]:SetCondition(0, 0)
+Table[43]:ApproveRandomOption(true)
+Table[43]:SetReset(false, 0, 0)
+Table[43]:SetCaution("Fixed enchantment can be applied to [Booster] Illusion Battle Chip B and [Booster] Illusion Booster B.")
+Table[43].Slot[3]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[3]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[3]:AddPerfectEnchant("Inteligence3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[3]:AddPerfectEnchant("Dexterity3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[3]:AddPerfectEnchant("Spell5", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[3]:AddPerfectEnchant("Expert_Archer5", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Inteligence3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Dexterity3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Improve_Orb_HealSP", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[2]:AddPerfectEnchant("Attack_Delay_4", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Vitality3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Luck3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Inteligence3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Dexterity3", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Improve_Orb_HealSP", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Fatal4", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Improve_Orb_Soul", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[43].Slot[1]:AddPerfectEnchant("Improve_Orb_M_Soul", 0, {
+	"EP17_1_EVT02",
+	15
+}, {
+	"EP17_1_EVT39",
+	5
+})
+Table[44] = CreateEnchantInfo()
+Table[44]:SetSlotOrder(3, 2, 1)
+Table[44]:AddTargetItem("E_Auto_Armor_A")
+Table[44]:AddTargetItem("E_Auto_Armor_B")
+Table[44]:SetCondition(0, 0)
+Table[44]:ApproveRandomOption(true)
+Table[44]:SetReset(false, 0, 0)
+Table[44]:SetCaution("Fixed enchantment can be applied to [Booster] Automatron Vest A and [Booster] Automatron Vest B.")
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb18", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb19", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb20", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb24", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb25", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb26", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb27", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb28", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb97", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[3]:AddPerfectEnchant("Automatic_Orb29", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb18", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb19", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb20", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb46", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb47", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb48", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb49", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb50", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb51", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb52", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb53", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb54", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb55", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb56", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb57", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb58", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb59", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb60", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb61", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb62", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb63", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb64", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb65", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb66", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb67", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb68", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb69", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb70", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb71", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb72", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb73", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb74", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb75", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb76", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb77", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb78", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb79", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb80", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb81", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb82", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb83", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb84", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb85", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb86", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb87", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb88", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb89", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb90", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb91", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb92", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb93", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb94", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb95", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[2]:AddPerfectEnchant("Automatic_Orb96", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb46", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb47", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb48", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb49", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb50", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb51", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb52", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb53", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb54", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb55", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb56", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb57", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb58", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb59", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb60", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb61", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb62", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb63", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb64", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb65", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb66", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb67", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb68", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb69", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb70", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb71", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb72", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb73", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb74", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb75", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb76", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb77", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb78", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb79", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb80", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb81", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb82", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb83", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb84", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb85", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb86", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb87", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb88", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb89", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb90", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb91", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb92", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb93", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb94", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb95", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb96", 0, {
+	"BarMealTicket",
+	25
+})
+Table[44].Slot[1]:AddPerfectEnchant("Automatic_Orb36", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45] = CreateEnchantInfo()
+Table[45]:SetSlotOrder(3, 2, 1)
+Table[45]:AddTargetItem("E_Auto_Engine_A")
+Table[45]:AddTargetItem("E_Auto_Engine_B")
+Table[45]:SetCondition(0, 0)
+Table[45]:ApproveRandomOption(true)
+Table[45]:SetReset(false, 0, 0)
+Table[45]:SetCaution("Fixed enchantment can be applied to [Booster] Automatron Engine A and [Booster] Automatron Engine B.")
+Table[45].Slot[3]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[3]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[3]:AddPerfectEnchant("Automatic_Orb21", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[3]:AddPerfectEnchant("Automatic_Orb22", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[3]:AddPerfectEnchant("Automatic_Orb23", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[2]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[2]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[2]:AddPerfectEnchant("Automatic_Orb21", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[2]:AddPerfectEnchant("Automatic_Orb22", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[2]:AddPerfectEnchant("Automatic_Orb23", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[1]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[1]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[1]:AddPerfectEnchant("Automatic_Orb38", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[1]:AddPerfectEnchant("Automatic_Orb98", 0, {
+	"BarMealTicket",
+	25
+})
+Table[45].Slot[1]:AddPerfectEnchant("Automatic_Orb31", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46] = CreateEnchantInfo()
+Table[46]:SetSlotOrder(3, 2, 1)
+Table[46]:AddTargetItem("E_Auto_Leg_A")
+Table[46]:AddTargetItem("E_Auto_Leg_B")
+Table[46]:SetCondition(0, 0)
+Table[46]:ApproveRandomOption(true)
+Table[46]:SetReset(false, 0, 0)
+Table[46]:SetCaution("Fixed enchantment can be applied to [Booster] Automatron Leg A and [Booster] Automatron Leg B.")
+Table[46].Slot[3]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[3]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[3]:AddPerfectEnchant("Automatic_Orb15", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[3]:AddPerfectEnchant("Automatic_Orb16", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[3]:AddPerfectEnchant("Automatic_Orb17", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb15", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb16", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb17", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[2]:AddPerfectEnchant("Automatic_Orb37", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb1", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb2", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb40", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb41", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb42", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb43", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb44", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb45", 0, {
+	"BarMealTicket",
+	25
+})
+Table[46].Slot[1]:AddPerfectEnchant("Automatic_Orb30", 0, {
+	"BarMealTicket",
+	25
+})
 Table[47] = CreateEnchantInfo()
 Table[47]:SetSlotOrder(3, 2, 1)
 Table[47]:AddTargetItem("D_Glacier_T_Sword")
@@ -10878,12 +14012,28 @@ Table[47].Slot[1]:AddUpgradeEnchant("Magical_Grade_4", "Magical_Grade_5", 0, {
 })
 Table[67] = CreateEnchantInfo()
 Table[67]:SetSlotOrder(3, 2)
+Table[67]:AddTargetItem("GoodnEvil_Circlet_DK")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_IG")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_AG")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_EM")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_CD")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_IQ")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_MT")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_BO")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_SHC")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_ABC")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_WH")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_TR")
 Table[67]:AddTargetItem("GoodnEvil_Circlet_SS")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_SKE")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_SOA")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_HN")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_SH")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_NW")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_NW2")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_NW3")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_NW4")
+Table[67]:AddTargetItem("GoodnEvil_Circlet_NW5")
 Table[67]:SetCondition(0, 0)
 Table[67]:ApproveRandomOption(true)
 Table[67]:SetReset(true, 100000, 1000000, {
@@ -11160,6 +14310,326 @@ Table[67].Slot[2]:AddPerfectEnchant("Injustice_Power", 3000000, {
 	"Enchant_Ticket",
 	3
 })
+Table[71] = CreateEnchantInfo()
+Table[71]:SetSlotOrder(3, 2)
+Table[71]:AddTargetItem("S_DK_Armor")
+Table[71]:AddTargetItem("S_DK_Shoes")
+Table[71]:AddTargetItem("S_DK_Earring")
+Table[71]:AddTargetItem("S_DK_Pendant")
+Table[71]:SetCondition(0, 0)
+Table[71]:ApproveRandomOption(true)
+Table[71]:SetReset(false, 0, 0)
+Table[71]:SetCaution([[
+Enchant Master Dragon Knight Shadow Equipment
+Enchantments cannot be reset]])
+Table[71].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[71].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[71].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[71].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[71].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[71].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_SW", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_HS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_MC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_DB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[71].Slot[2]:AddPerfectEnchant("DK_Soul_DP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[72] = CreateEnchantInfo()
+Table[72]:SetSlotOrder(3, 2)
+Table[72]:AddTargetItem("S_IG_Armor")
+Table[72]:AddTargetItem("S_IG_Shoes")
+Table[72]:AddTargetItem("S_IG_Earring")
+Table[72]:AddTargetItem("S_IG_Pendant")
+Table[72]:SetCondition(0, 0)
+Table[72]:ApproveRandomOption(true)
+Table[72]:SetReset(false, 0, 0)
+Table[72]:SetCaution([[
+Enchant Master Imperial Guard Shadow Equipment
+Enchantments cannot be reset]])
+Table[72].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[72].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[72].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[72].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[72].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[72].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[72].Slot[2]:AddPerfectEnchant("IG_Soul_OS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[72].Slot[2]:AddPerfectEnchant("IG_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[72].Slot[2]:AddPerfectEnchant("IG_Soul_CR", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[73] = CreateEnchantInfo()
+Table[73]:SetSlotOrder(3, 2)
+Table[73]:AddTargetItem("S_SHC_Armor")
+Table[73]:AddTargetItem("S_SHC_Shoes")
+Table[73]:AddTargetItem("S_SHC_Earring")
+Table[73]:AddTargetItem("S_SHC_Pendant")
+Table[73]:SetCondition(0, 0)
+Table[73]:ApproveRandomOption(true)
+Table[73]:SetReset(false, 0, 0)
+Table[73]:SetCaution([[
+Enchant Master Shadow Cross Shadow Equipment
+Enchantments cannot be reset]])
+Table[73].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[73].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[73].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[73].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[73].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[73].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[73].Slot[2]:AddPerfectEnchant("SHC_Soul_ES", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[73].Slot[2]:AddPerfectEnchant("SHC_Soul_SI", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[73].Slot[2]:AddPerfectEnchant("SHC_Soul_IC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[73].Slot[2]:AddPerfectEnchant("SHC_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[73].Slot[2]:AddPerfectEnchant("SHC_Soul_CS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74] = CreateEnchantInfo()
+Table[74]:SetSlotOrder(3, 2)
+Table[74]:AddTargetItem("S_ABC_Armor")
+Table[74]:AddTargetItem("S_ABC_Shoes")
+Table[74]:AddTargetItem("S_ABC_Earring")
+Table[74]:AddTargetItem("S_ABC_Pendant")
+Table[74]:SetCondition(0, 0)
+Table[74]:ApproveRandomOption(true)
+Table[74]:SetReset(false, 0, 0)
+Table[74]:SetCaution([[
+Enchant Master Abyss Chaser Shadow Equipment
+Enchantments cannot be reset]])
+Table[74].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[74].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[74].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[74].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[74].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[74].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_DS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_CR", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_FS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_AD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_AS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_FA", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_HAS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_CB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_CS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[74].Slot[2]:AddPerfectEnchant("ABC_Soul_AF", 0, {
+	"S_Enchant_Essence",
+	5
+})
 Table[75] = CreateEnchantInfo()
 Table[75]:SetSlotOrder(3, 2)
 Table[75]:AddTargetItem("S_CD_Armor")
@@ -11225,6 +14695,242 @@ Table[75].Slot[2]:AddPerfectEnchant("CD_Soul_FL", 0, {
 	5
 })
 Table[75].Slot[2]:AddPerfectEnchant("CD_Soul_PT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[76] = CreateEnchantInfo()
+Table[76]:SetSlotOrder(3, 2)
+Table[76]:AddTargetItem("S_IQ_Armor")
+Table[76]:AddTargetItem("S_IQ_Shoes")
+Table[76]:AddTargetItem("S_IQ_Earring")
+Table[76]:AddTargetItem("S_IQ_Pendant")
+Table[76]:SetCondition(0, 0)
+Table[76]:ApproveRandomOption(true)
+Table[76]:SetReset(false, 0, 0)
+Table[76]:SetCaution([[
+Enchant Master Inquisitor Shadow Equipment
+Enchantments cannot be reset]])
+Table[76].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[76].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[76].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[76].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[76].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[76].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_FT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_JD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_EX", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_FL", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[76].Slot[2]:AddPerfectEnchant("IQ_Soul_BFB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77] = CreateEnchantInfo()
+Table[77]:SetSlotOrder(3, 2)
+Table[77]:AddTargetItem("S_MT_Armor")
+Table[77]:AddTargetItem("S_MT_Shoes")
+Table[77]:AddTargetItem("S_MT_Earring")
+Table[77]:AddTargetItem("S_MT_Pendant")
+Table[77]:SetCondition(0, 0)
+Table[77]:ApproveRandomOption(true)
+Table[77]:SetReset(false, 0, 0)
+Table[77]:SetCaution([[
+Enchant Master Meister Shadow Equipment
+Enchantments cannot be reset]])
+Table[77].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[77].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[77].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[77].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[77].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[77].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_AS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_SB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_MS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_TL", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_RS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_PS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[77].Slot[2]:AddPerfectEnchant("MT_Soul_EC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[78] = CreateEnchantInfo()
+Table[78]:SetSlotOrder(3, 2)
+Table[78]:AddTargetItem("S_BO_Armor")
+Table[78]:AddTargetItem("S_BO_Shoes")
+Table[78]:AddTargetItem("S_BO_Earring")
+Table[78]:AddTargetItem("S_BO_Pendant")
+Table[78]:SetCondition(0, 0)
+Table[78]:ApproveRandomOption(true)
+Table[78]:SetReset(false, 0, 0)
+Table[78]:SetCaution([[
+Enchant Master Biolo Shadow Equipment
+Enchantments cannot be reset]])
+Table[78].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[78].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[78].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[78].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[78].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[78].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[78].Slot[2]:AddPerfectEnchant("BO_Soul_MT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[78].Slot[2]:AddPerfectEnchant("BO_Soul_AZ", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[78].Slot[2]:AddPerfectEnchant("BO_Soul_EP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[78].Slot[2]:AddPerfectEnchant("BO_Soul_MP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[78].Slot[2]:AddPerfectEnchant("BO_Soul_DE", 0, {
 	"S_Enchant_Essence",
 	5
 })
@@ -11311,6 +15017,1285 @@ Table[79].Slot[2]:AddPerfectEnchant("WH_Soul_FT", 0, {
 Table[79].Slot[2]:AddPerfectEnchant("WH_Soul_SW", 0, {
 	"S_Enchant_Essence",
 	5
+})
+Table[80] = CreateEnchantInfo()
+Table[80]:SetSlotOrder(3, 2)
+Table[80]:AddTargetItem("S_TR_Armor")
+Table[80]:AddTargetItem("S_TR_Shoes")
+Table[80]:AddTargetItem("S_TR_Earring")
+Table[80]:AddTargetItem("S_TR_Pendant")
+Table[80]:SetCondition(0, 0)
+Table[80]:ApproveRandomOption(true)
+Table[80]:SetReset(false, 0, 0)
+Table[80]:SetCaution([[
+Enchant Master Troubadour & Trouvere Shadow Equipment
+Enchantments cannot be reset]])
+Table[80].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[80].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[80].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[80].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[80].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[80].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[80].Slot[2]:AddPerfectEnchant("TR_Soul_RB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[80].Slot[2]:AddPerfectEnchant("TR_Soul_RS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[80].Slot[2]:AddPerfectEnchant("TR_Soul_MF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[80].Slot[2]:AddPerfectEnchant("TR_Soul_RW", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81] = CreateEnchantInfo()
+Table[81]:SetSlotOrder(3, 2)
+Table[81]:AddTargetItem("S_AG_Armor")
+Table[81]:AddTargetItem("S_AG_Shoes")
+Table[81]:AddTargetItem("S_AG_Earring")
+Table[81]:AddTargetItem("S_AG_Pendant")
+Table[81]:SetCondition(0, 0)
+Table[81]:ApproveRandomOption(true)
+Table[81]:SetReset(false, 0, 0)
+Table[81]:SetCaution([[
+Enchant Master Arch Mage Shadow Equipment
+Enchantments cannot be reset]])
+Table[81].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[81].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[81].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[81].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[81].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[81].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_SV", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_MI", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_FF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_CA", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_RC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_FS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_TS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_SC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_ST", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[81].Slot[2]:AddPerfectEnchant("AG_Soul_RD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[82] = CreateEnchantInfo()
+Table[82]:SetSlotOrder(3, 2)
+Table[82]:AddTargetItem("S_EM_Armor")
+Table[82]:AddTargetItem("S_EM_Shoes")
+Table[82]:AddTargetItem("S_EM_Earring")
+Table[82]:AddTargetItem("S_EM_Pendant")
+Table[82]:SetCondition(0, 0)
+Table[82]:ApproveRandomOption(true)
+Table[82]:SetReset(false, 0, 0)
+Table[82]:SetCaution([[
+Enchant Master Elemental Master Shadow Equipment
+Enchantments cannot be reset]])
+Table[82].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[82].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[82].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[82].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[82].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[82].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[82].Slot[2]:AddPerfectEnchant("EM_Soul_DS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[82].Slot[2]:AddPerfectEnchant("EM_Soul_CF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[82].Slot[2]:AddPerfectEnchant("EM_Soul_LD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[82].Slot[2]:AddPerfectEnchant("EM_Soul_TD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[82].Slot[2]:AddPerfectEnchant("EM_Soul_VS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83] = CreateEnchantInfo()
+Table[83]:SetSlotOrder(3, 2)
+Table[83]:AddTargetItem("S_NW_Armor")
+Table[83]:AddTargetItem("S_NW_Shoes")
+Table[83]:AddTargetItem("S_NW_Earring")
+Table[83]:AddTargetItem("S_NW_Pendant")
+Table[83]:SetCondition(0, 0)
+Table[83]:ApproveRandomOption(true)
+Table[83]:SetReset(false, 0, 0)
+Table[83]:SetCaution([[
+Enchant Master Night Watch Shadow Equipment
+Enchantments cannot be reset]])
+Table[83].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[83].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[83].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[83].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[83].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[83].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_VN", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_OB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_WF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_MO", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_GR", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_WS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[83].Slot[2]:AddPerfectEnchant("NW_Soul_MF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84] = CreateEnchantInfo()
+Table[84]:SetSlotOrder(3, 2)
+Table[84]:AddTargetItem("S_SH_Armor")
+Table[84]:AddTargetItem("S_SH_Shoes")
+Table[84]:AddTargetItem("S_SH_Earring")
+Table[84]:AddTargetItem("S_SH_Pendant")
+Table[84]:SetCondition(0, 0)
+Table[84]:ApproveRandomOption(true)
+Table[84]:SetReset(false, 0, 0)
+Table[84]:SetCaution([[
+Enchant Master Spirit Handler Shadow Equipment
+Enchantments cannot be reset]])
+Table[84].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[84].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[84].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[84].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[84].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[84].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_CS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_CHB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[84].Slot[2]:AddPerfectEnchant("SH_Soul_HRSP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85] = CreateEnchantInfo()
+Table[85]:SetSlotOrder(3, 2)
+Table[85]:AddTargetItem("S_SS_Armor")
+Table[85]:AddTargetItem("S_SS_Shoes")
+Table[85]:AddTargetItem("S_SS_Earring")
+Table[85]:AddTargetItem("S_SS_Pendant")
+Table[85]:SetCondition(0, 0)
+Table[85]:ApproveRandomOption(true)
+Table[85]:SetReset(false, 0, 0)
+Table[85]:SetCaution([[
+Enchant Master Shinkiro & Shiranui Shadow Equipment
+Enchantments cannot be reset]])
+Table[85].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[85].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[85].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[85].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[85].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[85].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_FS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_FK", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_SH", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_RH", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_RDH", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_KH", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_AH", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_KW", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_KK", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_KN", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[85].Slot[2]:AddPerfectEnchant("SS_Soul_KG", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86] = CreateEnchantInfo()
+Table[86]:SetSlotOrder(3, 2)
+Table[86]:AddTargetItem("S_SKE_Armor")
+Table[86]:AddTargetItem("S_SKE_Shoes")
+Table[86]:AddTargetItem("S_SKE_Earring")
+Table[86]:AddTargetItem("S_SKE_Pendant")
+Table[86]:SetCondition(0, 0)
+Table[86]:ApproveRandomOption(true)
+Table[86]:SetReset(false, 0, 0)
+Table[86]:SetCaution([[
+Enchant Master Sky Emperor Shadow Equipment
+Enchantments cannot be reset]])
+Table[86].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[86].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[86].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[86].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[86].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[86].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_NB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_MK", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_DB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_TG", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SM", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[86].Slot[2]:AddPerfectEnchant("SKE_Soul_SLK", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87] = CreateEnchantInfo()
+Table[87]:SetSlotOrder(3, 2)
+Table[87]:AddTargetItem("S_SOA_Armor")
+Table[87]:AddTargetItem("S_SOA_Shoes")
+Table[87]:AddTargetItem("S_SOA_Earring")
+Table[87]:AddTargetItem("S_SOA_Pendant")
+Table[87]:SetCondition(0, 0)
+Table[87]:ApproveRandomOption(true)
+Table[87]:SetReset(false, 0, 0)
+Table[87]:SetCaution([[
+Enchant Master Ascetic Shadow Equipment
+Enchantments cannot be reset]])
+Table[87].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[87].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[87].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[87].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[87].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[87].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_BD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_WT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_RP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_BT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_MS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_SS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[87].Slot[2]:AddPerfectEnchant("SOA_Soul_FG", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88] = CreateEnchantInfo()
+Table[88]:SetSlotOrder(3, 2)
+Table[88]:AddTargetItem("S_HN_Armor")
+Table[88]:AddTargetItem("S_HN_Shoes")
+Table[88]:AddTargetItem("S_HN_Earring")
+Table[88]:AddTargetItem("S_HN_Pendant")
+Table[88]:SetCondition(0, 0)
+Table[88]:ApproveRandomOption(true)
+Table[88]:SetReset(false, 0, 0)
+Table[88]:SetCaution([[
+Enchant Master Hyper Novice Shadow Equipment
+Enchantments cannot be reset]])
+Table[88].Slot[3]:AddPerfectEnchant("M_Pow3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[3]:AddPerfectEnchant("M_Sta3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[3]:AddPerfectEnchant("M_Wis3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[3]:AddPerfectEnchant("M_Spl3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[3]:AddPerfectEnchant("M_Con3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[3]:AddPerfectEnchant("M_Crt3", 0, {
+	"S_Enchant_Essence",
+	1
+})
+Table[88].Slot[2]:AddPerfectEnchant("Nimble_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[88].Slot[2]:AddPerfectEnchant("Casting_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[88].Slot[2]:AddPerfectEnchant("Critical_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[88].Slot[2]:AddPerfectEnchant("Expert_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[88].Slot[2]:AddPerfectEnchant("Robust_Soul", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_DB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_SB", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_SC", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_SP", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_MS", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_JT", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_JF", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_HD", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_GG", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[88].Slot[2]:AddPerfectEnchant("HN_Soul_NV", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[107] = CreateEnchantInfo()
+Table[107]:SetSlotOrder(3, 2)
+Table[107]:AddTargetItem("FateSin_Boots_IQ")
+Table[107]:SetCondition(0, 0)
+Table[107]:ApproveRandomOption(true)
+Table[107]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[107]:SetCaution([[
+Enchant Inquisitor Ambivalent Boots
+Enchantment success rate: 100%
+Enchantment reset success rate: 90%]])
+Table[107].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[107].Slot[2]:AddPerfectEnchant("Justice_Vigor_IQ", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[107].Slot[2]:AddPerfectEnchant("Injustice_Vigor_IQ", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[109] = CreateEnchantInfo()
+Table[109]:SetSlotOrder(3, 2)
+Table[109]:AddTargetItem("FateSin_Boots_BO")
+Table[109]:SetCondition(0, 0)
+Table[109]:ApproveRandomOption(true)
+Table[109]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[109]:SetCaution([[
+Enchant Scientist Ambivalent Boots
+Enchantment success rate: 100%
+Enchantment reset success rate: 90%]])
+Table[109].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[109].Slot[2]:AddPerfectEnchant("Justice_Vigor_BO", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[109].Slot[2]:AddPerfectEnchant("Injustice_Vigor_BO", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[114] = CreateEnchantInfo()
+Table[114]:SetSlotOrder(3, 2)
+Table[114]:AddTargetItem("FateSin_Boots_EM")
+Table[114]:SetCondition(0, 0)
+Table[114]:ApproveRandomOption(true)
+Table[114]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[114]:SetCaution([[
+Enchant Elemental Ambivalent Boots
+Enchantment success rate: 100%
+Enchantment reset success rate: 90%]])
+Table[114].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[114].Slot[2]:AddPerfectEnchant("Justice_Vigor_EM", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[114].Slot[2]:AddPerfectEnchant("Injustice_Vigor_EM", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
 })
 Table[125] = CreateEnchantInfo()
 Table[125]:SetSlotOrder(3, 2)
@@ -11642,6 +16627,220 @@ Table[106].Slot[2]:AddPerfectEnchant("Injustice_Vigor_CD", 5000000, {
 	"Enchant_Ticket",
 	1
 })
+Table[128] = CreateEnchantInfo()
+Table[128]:SetSlotOrder(3, 2)
+Table[128]:AddTargetItem("S_Full_Power_Armor")
+Table[128]:AddTargetItem("S_Full_Power_Shoes")
+Table[128]:AddTargetItem("S_Full_Rate_Armor")
+Table[128]:AddTargetItem("S_Full_Rate_Shoes")
+Table[128]:AddTargetItem("S_Focusing_Pendant")
+Table[128]:AddTargetItem("S_Focusing_Earring")
+Table[128]:AddTargetItem("S_Stout_Pendant")
+Table[128]:AddTargetItem("S_Stout_Earring")
+Table[128]:AddTargetItem("S_Full_Spell_Armor")
+Table[128]:AddTargetItem("S_Full_Spell_Shoes")
+Table[128]:AddTargetItem("S_Centering_Pendant")
+Table[128]:AddTargetItem("S_Centering_Earring")
+Table[128]:AddTargetItem("S_Witty_Pendant")
+Table[128]:AddTargetItem("S_Witty_Earring")
+Table[128]:SetCondition(0, 0)
+Table[128]:ApproveRandomOption(true)
+Table[128]:SetReset(false, 0, 0)
+Table[128]:SetCaution([[
+Talent Shadow Equipment Enchant
+Cannot be reset]])
+Table[128].Slot[3]:AddPerfectEnchant("Strength3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[3]:AddPerfectEnchant("Dexterity3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[3]:AddPerfectEnchant("Inteligence3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[3]:AddPerfectEnchant("Agility3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[3]:AddPerfectEnchant("Vitality3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[3]:AddPerfectEnchant("Luck3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_ATK_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_MATK_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_CRI_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_CAST_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_HP_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:AddPerfectEnchant("Shadow_SP_1", 0, {
+	"S_Enchant_Essence",
+	7
+})
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_ATK_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_1", "Shadow_ATK_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_1", "Shadow_ATK_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_ATK_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_2", "Shadow_ATK_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_2", "Shadow_ATK_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_ATK_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_3", "Shadow_ATK_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_3", "Shadow_ATK_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_ATK_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_4", "Shadow_ATK_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_ATK_4", "Shadow_ATK_5", 40000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_MATK_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_1", "Shadow_MATK_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_1", "Shadow_MATK_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_MATK_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_2", "Shadow_MATK_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_2", "Shadow_MATK_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_MATK_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_3", "Shadow_MATK_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_3", "Shadow_MATK_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_MATK_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_4", "Shadow_MATK_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_MATK_4", "Shadow_MATK_5", 40000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CRI_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_1", "Shadow_CRI_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_1", "Shadow_CRI_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CRI_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_2", "Shadow_CRI_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_2", "Shadow_CRI_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CRI_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_3", "Shadow_CRI_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_3", "Shadow_CRI_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CRI_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_4", "Shadow_CRI_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CRI_4", "Shadow_CRI_5", 40000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CAST_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_1", "Shadow_CAST_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_1", "Shadow_CAST_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CAST_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_2", "Shadow_CAST_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_2", "Shadow_CAST_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CAST_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_3", "Shadow_CAST_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_3", "Shadow_CAST_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_CAST_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_4", "Shadow_CAST_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_CAST_4", "Shadow_CAST_5", 40000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_HP_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_1", "Shadow_HP_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_1", "Shadow_HP_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_HP_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_2", "Shadow_HP_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_2", "Shadow_HP_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_HP_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_3", "Shadow_HP_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_3", "Shadow_HP_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_HP_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_4", "Shadow_HP_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_HP_4", "Shadow_HP_5", 40000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_SP_1", 0, {
+	"S_Enchant_Essence",
+	2
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_1", "Shadow_SP_1", 30000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_1", "Shadow_SP_2", 70000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_SP_2", 0, {
+	"S_Enchant_Essence",
+	3
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_2", "Shadow_SP_1", 40000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_2", "Shadow_SP_3", 60000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_SP_3", 0, {
+	"S_Enchant_Essence",
+	5
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_3", "Shadow_SP_2", 50000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_3", "Shadow_SP_4", 50000)
+Table[128].Slot[2]:SetRandomUpgradeRequire("Shadow_SP_4", 0, {
+	"S_Enchant_Essence",
+	8
+})
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_4", "Shadow_SP_3", 60000)
+Table[128].Slot[2]:AddRandomUpgradeEnchant("Shadow_SP_4", "Shadow_SP_5", 40000)
 Table[129] = CreateEnchantInfo()
 Table[129]:SetSlotOrder(3, 2)
 Table[129]:AddTargetItem("FateSin_Boots_ABC")
@@ -11801,6 +17000,171 @@ Table[129].Slot[2]:AddPerfectEnchant("Justice_Vigor_ABC", 5000000, {
 	1
 })
 Table[129].Slot[2]:AddPerfectEnchant("Injustice_Vigor_ABC", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[126] = CreateEnchantInfo()
+Table[126]:SetSlotOrder(3, 2)
+Table[126]:AddTargetItem("FateSin_Boots_SHC")
+Table[126]:SetCondition(0, 0)
+Table[126]:ApproveRandomOption(true)
+Table[126]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[126]:SetCaution([[
+Enchant Boots of Good and Evil (Shadow Cross)
+Enchantment success rate: 100%
+Enchantment reset success rate: 90%]])
+Table[126].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[126].Slot[2]:AddPerfectEnchant("Justice_Vigor_SHC", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[126].Slot[2]:AddPerfectEnchant("Injustice_Vigor_SHC", 5000000, {
 	"GH_Cursed_Crystal",
 	50
 }, {
@@ -12300,5 +17664,831 @@ Table[135].Slot[2]:AddPerfectEnchant("Injustice_Vigor_AG", 5000000, {
 	50
 }, {
 	"Enchant_Ticket",
+	1
+})
+Table[136] = CreateEnchantInfo()
+Table[136]:SetSlotOrder(3, 2)
+Table[136]:AddTargetItem("FateSin_Boots_NW")
+Table[136]:SetCondition(0, 0)
+Table[136]:ApproveRandomOption(true)
+Table[136]:SetReset(true, 90000, 1500000, {
+	"GH_Cursed_Crystal",
+	30
+}, {
+	"GH_Cursed_Gemstone",
+	30
+})
+Table[136]:SetCaution([[
+Enchant Boots of Good and Evil (Night Watch)
+Enchantment success rate: 100%
+Enchantment reset success rate: 90%]])
+Table[136].Slot[3]:AddPerfectEnchant("Attack_Delay_2", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddPerfectEnchant("Spell5", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddPerfectEnchant("Expert_Archer3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddPerfectEnchant("Expert_Magician3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddPerfectEnchant("Expert_Fighter3", 1000000, {
+	"GH_Cursed_Gemstone",
+	50
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Attack_Delay_2", "Attack_Delay_3", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Spell5", "Spell6", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Archer3", "Expert_Archer4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Magician3", "Expert_Magician4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Fighter3", "Expert_Fighter4", 0, {
+	"GH_Cursed_Crystal",
+	100
+}, {
+	"GH_Cursed_Gemstone",
+	100
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Attack_Delay_3", "Attack_Delay_4", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Spell6", "Spell7", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Archer4", "Expert_Archer5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Magician4", "Expert_Magician5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[3]:AddUpgradeEnchant("Expert_Fighter4", "Expert_Fighter5", 0, {
+	"GH_Cursed_Crystal",
+	250
+}, {
+	"GH_Cursed_Gemstone",
+	250
+}, {
+	"M_Dimension_Essence",
+	1
+})
+Table[136].Slot[2]:AddPerfectEnchant("Justice_Vigor_NW", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[136].Slot[2]:AddPerfectEnchant("Injustice_Vigor_NW", 5000000, {
+	"GH_Cursed_Crystal",
+	50
+}, {
+	"Enchant_Ticket",
+	1
+})
+Table[36] = CreateEnchantInfo()
+Table[36]:SetSlotOrder(3, 2)
+Table[36]:AddTargetItem("SP_B_Fox")
+Table[36]:AddTargetItem("GB_B_Fox")
+Table[36]:AddTargetItem("ML_B_Book")
+Table[36]:AddTargetItem("SS_B_Book")
+Table[36]:AddTargetItem("FCH_B_Huuma")
+Table[36]:AddTargetItem("SN_B_Huuma")
+Table[36]:AddTargetItem("DF_B_Revolver")
+Table[36]:AddTargetItem("FR_B_Gatling")
+Table[36]:AddTargetItem("ES_B_Staff")
+Table[36]:AddTargetItem("EC_B_Staff")
+Table[36]:AddTargetItem("SN_B_Wand")
+Table[36]:AddTargetItem("SN_B_Dagger")
+Table[36]:AddTargetItem("IW_B_T_Sword")
+Table[36]:AddTargetItem("HB_B_T_Spear")
+Table[36]:AddTargetItem("BC_B_Spear")
+Table[36]:AddTargetItem("PG_B_Sword")
+Table[36]:AddTargetItem("PT_B_Axe")
+Table[36]:AddTargetItem("AK_B_Mace")
+Table[36]:AddTargetItem("AC_B_Club")
+Table[36]:AddTargetItem("HS_T_Sword")
+Table[36]:AddTargetItem("RC_B_Katar")
+Table[36]:AddTargetItem("CA_B_Katar")
+Table[36]:AddTargetItem("TB_B_Bow")
+Table[36]:AddTargetItem("MF_B_Dagger")
+Table[36]:AddTargetItem("CS_B_Staff")
+Table[36]:AddTargetItem("CJ_B_Staff")
+Table[36]:AddTargetItem("SB_B_Book")
+Table[36]:AddTargetItem("ES_B_Stick")
+Table[36]:AddTargetItem("AN_B_Wand")
+Table[36]:AddTargetItem("DD_B_Mace")
+Table[36]:AddTargetItem("PS_B_Knuckle")
+Table[36]:AddTargetItem("CP_B_Knuckle")
+Table[36]:AddTargetItem("AS_B_Bow")
+Table[36]:AddTargetItem("SB_B_Bow")
+Table[36]:AddTargetItem("RS_B_Violin")
+Table[36]:AddTargetItem("RS_B_Whip")
+Table[36]:AddTargetItem("MV_B_Violin")
+Table[36]:AddTargetItem("MV_B_Whip")
+Table[36]:SetCondition(0, 0)
+Table[36]:ApproveRandomOption(true)
+Table[36]:SetReset(false, 0, 0)
+Table[36]:SetCaution([[
+Booster Weapon Enchant
+Success Rate: 100%
+Cannot be reset]])
+Table[36].Slot[3]:AddPerfectEnchant("Sharp5", 0, {
+	"Booster_Coin",
+	80
+})
+Table[36].Slot[3]:AddPerfectEnchant("Hit_Plus5", 0, {
+	"Booster_Coin",
+	80
+})
+Table[36].Slot[3]:AddPerfectEnchant("Attack_Delay_5", 0, {
+	"Booster_Coin",
+	80
+})
+Table[36].Slot[3]:AddPerfectEnchant("Caster5", 0, {
+	"Booster_Coin",
+	80
+})
+Table[36].Slot[2]:AddPerfectEnchant("Expert_Fighter5", 0, {
+	"Booster_Coin",
+	180
+})
+Table[36].Slot[2]:AddPerfectEnchant("Expert_Archer5", 0, {
+	"Booster_Coin",
+	180
+})
+Table[36].Slot[2]:AddPerfectEnchant("Expert_Magician5", 0, {
+	"Booster_Coin",
+	180
+})
+Table[37] = CreateEnchantInfo()
+Table[37]:SetSlotOrder(2, 1, 0)
+Table[37]:AddTargetItem("C_Pretty_Rabbit_Hood_E")
+Table[37]:AddTargetItem("C_Black_Cat_Hood_kr")
+Table[37]:AddTargetItem("C_Squirrel_Ear_Hat_Kr")
+Table[37]:AddTargetItem("C_Black_Moon_Cat_kr")
+Table[37]:SetCondition(0, 0)
+Table[37]:ApproveRandomOption(true)
+Table[37]:SetReset(false, 0, 0)
+Table[37]:SetCaution([[
+Booster Headgear Enchant
+Success Rate: 100%
+Cannot be reset]])
+Table[37].Slot[2]:AddPerfectEnchant("Runeknight_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Runeknight_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Paladin_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Paladin_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Mechanic_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Mechanic_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Genetic_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Genetic_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Assassincross_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Assassincross_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Shadowchaser_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Shadowchaser_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Warlock_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Warlock_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Sorcerer_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Sorcerer_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Highpriest_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Highpriest_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Sura_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Sura_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Ranger_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Ranger_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("WanderMinstrel_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("WanderMins_Bottom2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Gladiator_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Soullinker_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Gunslinger_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Doram_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Ninja_Bottom", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Casting_Bottom", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Fatal_Bottom", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Melee_Bottom", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Magic_Bottom", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[2]:AddPerfectEnchant("Range_Bottom", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Runeknight_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Runeknight_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Paladin_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Paladin_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Mechanic_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Mechanic_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Genetic_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Genetic_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Assassincross_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Assassincross_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Shadowchaser_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Shadowchaser_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Warlock_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Warlock_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Sorcerer_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Sorcerer_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Highpriest_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Highpriest_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Sura_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Sura_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Ranger_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Ranger_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("WanderMinstrel_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("WanderMins_Middle2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Gladiator_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Soullinker_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Gunslinger_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Doram_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Ninja_Middle", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Casting_Middle", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Fatal0", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Melee_Middle", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Magic_Middle", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[1]:AddPerfectEnchant("Range_Middle", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Doram_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Runeknight_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Runeknight_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Paladin_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Paladin_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Mechanic_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Mechanic_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Genetic_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Genetic_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Assassincross_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Assassincross_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Shadowchaser_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Shadowchaser_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Warlock_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Warlock_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Sorcerer_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Sorcerer_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Highpriest_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Highpriest_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Sura_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Sura_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Ranger_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Ranger_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("WanderMinstrel_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("WanderMins_Top2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Gladiator_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Soullinker_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Gunslinger_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Ninja_Top", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Casting_Top", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Fatal_Top", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Melee_Top", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Magic_Top", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[37].Slot[0]:AddPerfectEnchant("Range_Top", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38] = CreateEnchantInfo()
+Table[38]:SetSlotOrder(0, 1)
+Table[38]:AddTargetItem("C_School_Bag_RD_E")
+Table[38]:AddTargetItem("C_School_Bag_BL")
+Table[38]:AddTargetItem("C_School_Bag_BU")
+Table[38]:AddTargetItem("C_School_Bag_PU")
+Table[38]:SetCondition(0, 0)
+Table[38]:ApproveRandomOption(true)
+Table[38]:SetReset(false, 0, 0)
+Table[38]:SetCaution([[
+Booster Garment Enchant
+Success Rate: 100%
+Cannot be reset]])
+Table[38].Slot[0]:AddPerfectEnchant("Runeknight_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Runeknight_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Royalguard_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Royalguard_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Mechanic_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Mechanic_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Genetic_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Genetic_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Guillotinecross_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Guillotinecross_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Shadowchaser_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Shadowchaser_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Warlock_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Warlock_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Sorcerer_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Sorcerer_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Archbishop_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Archbishop_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Sura_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Sura_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Ranger_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Ranger_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("WanderMinstrel_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("WanderMins_Robe2", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Staremperor_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Soulreaper_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Rebellion_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Doram_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Kagerou_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Oboro_Robe", 0, {
+	"Boost_C_Enchant_1",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Casting_Robe", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("Fatal_Robe", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[0]:AddPerfectEnchant("FixedCasting05", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[1]:AddPerfectEnchant("Melee_Robe_D", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[1]:AddPerfectEnchant("Magic_Robe_D", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[1]:AddPerfectEnchant("Range_Robe_D", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[1]:AddPerfectEnchant("HPdrain_Robe_D", 0, {
+	"Boost_C_Enchant_2",
+	1
+})
+Table[38].Slot[1]:AddPerfectEnchant("SPdrain_Robe_D", 0, {
+	"Boost_C_Enchant_2",
 	1
 })

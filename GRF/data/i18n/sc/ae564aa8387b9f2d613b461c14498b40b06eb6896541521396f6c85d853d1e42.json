@@ -682,7 +682,7 @@
     "yJLS": {
         "en-US": "[Gushaar]\nAlright, first of all,\nyou should know why the\nRekenber Corporation is\nour sworn enemy. Did you\nknow that it basically controls\nthe Schwartzwald Republic?",
         "pt-BR": "[Gushaar]\nCerto, antes de tudo,\nVocê deve saber por quê \na Corporação Rekenber é \nnosso inimigo jurado. Você \nsabia que ela basicamente controla\na República de Schwartzwald?",
-        "es-ES": "[Gushaar]\nMuy bien, en primer lugar,\ntengo que decirte por qué \nla Corporación Rekenber\nes nuestro némesis. ¿Sabías\nque ellos básicamente controlan\nla República de Schwarzwald?"
+        "es-ES": "[Gushaar]\nMuy bien, en primer lugar,\ntengo que decirte por qué \nla Corporación Rekenber\nes nuestro némesis. ¿Sabías\nque ellos básicamente controlan\nla República de Schwartzwald?"
     },
     "yZLS": {
         "en-US": "[Gushaar]\nThey're so powerful, they\nmanipulate everything in the\neconomy, media and even the\npolitics of this nation. There are other corporations, sure, but\nthey're nothing in comparsion.",
@@ -697,12 +697,12 @@
     "y5LS": {
         "en-US": "[Gushaar]\nThe ultimate goal of our\ngroup, ''Secret Wing,'' is to\nestablish true independence\nin the Schwartzwald Republic\nby destroying Rekenber Corporation.",
         "pt-BR": "[Gushaar]\nO objetivo máximo do nosso\ngrupo, o ''Vento Secreto'' é \nconseguir a verdadeira independência\nda República de Schwartzwald\ndestruindo a Corporação Rekenber.",
-        "es-ES": "[Gushaar]\nEl objetivo último de nuestro\ngrupo, Viento Secreto, es\nestablecer la verdadera independencia\nde la República de Schwarzwald\ndestruyendo a la Corporación Rekenber."
+        "es-ES": "[Gushaar]\nEl objetivo último de nuestro\ngrupo, Viento Secreto, es\nestablecer la verdadera independencia\nde la República de Schwartzwald\ndestruyendo a la Corporación Rekenber."
     },
     "zJLS": {
         "en-US": "[Gushaar]\nFortunately, the new president\nof the Schwartzwald Republic,\nMr. Weierstrass, is sympathetic\nto our cause. He is working with us to bring about a revolution and\noverthrow Rekenber Corporation.",
         "pt-BR": "[Gushaar]\nFelizmente, o novo presidente\nda República de Schwartzwald, \nSr. Weierstrass, é simpatizante\nda nossa causa. Ele está trabalhando conosco para criar uma revolução\ne pôr um fim à Corporação Rekenber.",
-        "es-ES": "[Gushaar]\nPor suerte, el nuevo presidente\nde la República de Schwarzwald,\nel señor Weierstrass, es fiel\na nuestra causa. Trabajamos con él para iniciar una revolución\ny derrocar a la Corporación Rekenber."
+        "es-ES": "[Gushaar]\nPor suerte, el nuevo presidente\nde la República de Schwartzwald,\nel señor Weierstrass, es fiel\na nuestra causa. Trabajamos con él para iniciar una revolución\ny derrocar a la Corporación Rekenber."
     },
     "zZLS": {
         "en-US": "[Gushaar]\nYour mission will be to\nvisit with the president and\nbring back any information\nhe may have for us. Remember,\nbecause of his position, you can only see him during certain hours.",
@@ -797,7 +797,7 @@
     "35LS": {
         "en-US": "[Hes O'Neil]\nHmm...?\nI'm the personal\nsecretary to the\npresident of the\nSchwartzwald Republic,\nif that's what you mean.",
         "pt-BR": "[Hes O'Neil]\nHmm...?\nEu sou a secretária\npessoal do \npresidente da\nrepública de Schwartzwald,\nse é isso que quer saber.",
-        "es-ES": "[Hes O'Neil]\n¿Mmm...?\nSoy la secretaria\npersonal del\npresidente de la\nRepública de Schwarzwald,\nsi se refiere a eso."
+        "es-ES": "[Hes O'Neil]\n¿Mmm...?\nSoy la secretaria\npersonal del\npresidente de la\nRepública de Schwartzwald,\nsi se refiere a eso."
     },
     "4JLS": {
         "en-US": "Show Secret Wing Card.",
@@ -1157,7 +1157,7 @@
     "J5PS": {
         "en-US": "[Karl]\n''Secret Wing's'' only\ngoal is to destroy the\nRekenber Corporation in\norder to break the Schwartzwald Republic free from its oppression.",
         "pt-BR": "[Karl]\nO único objetivo do\n''Vento Secreto'' é destruir\na Corporação Rekenber para\nlibertar a República de Schwartzwald de sua opressão.",
-        "es-ES": "[Karl]\nEl único objetivo del Viento Secreto es destruir a la Corporación Rekenber para liberar a la República de Schwarzwald de su opresión."
+        "es-ES": "[Karl]\nEl único objetivo del Viento Secreto es destruir a la Corporación Rekenber para liberar a la República de Schwartzwald de su opresión."
     },
     "KJPS": {
         "en-US": "[Karl]\nOf course, we realize\nthat it will take time and\na lot of sacrifice to make\nthis a reality. Now, do you\nhave anything else to ask?",
@@ -1197,7 +1197,7 @@
     "L5PS": {
         "en-US": "[Karl]\nNow, you must first visit\nthe Kafra Headquarters in\nAl De Baran and meet someone\nnamed ^FF0000Benith^000000. She will tell you\nall about your next mission.",
         "pt-BR": "[Karl]\nAgora, primeiro, você precisa visitar\na Sede da Corporação Kafra em\nAl De Baran e encontrar uma pessoa\nchamada ^FF0000Benith^000000. Ela lhe dirá tudo\nsobre a sua próxima missão.",
-        "es-ES": "[Karl]\nPrimero, debes visitar\nla sede central de Kafra en\nAldebaran y reunirte con una mujer\nllamada ^FF0000Benith^000000. Ella te dirá todos los detalles\nde tu próxima misión."
+        "es-ES": "[Karl]\nPrimero, debes visitar\nla sede central de Kafra en\nAl De Baran y reunirte con una mujer\nllamada ^FF0000Benith^000000. Ella te dirá todos los detalles\nde tu próxima misión."
     },
     "MJPS": {
         "en-US": "[Karl]\nBe careful and do not\nfreely mention anything\nabout ''Secret Wing'' or\nyour cooperation with us as\nit may jeopardize our goals.\nHurry, time is of the essense.",
@@ -1212,7 +1212,7 @@
     "MpPS": {
         "en-US": "[Karl]\nHurry and complete\nthe mission given to\nyou by Benith, who is\nin the Kafra Headquarters\nin Al De Baran. It is a very\nurgent, high priority task...",
         "pt-BR": "[Karl]\nSe apresse e complete \na missão dada a você \npela Benith, que está \nna Sede da Corporação Kafra\nem Al De Baran. Isso é uma\ntarefa urgente e de alta prioridade...",
-        "es-ES": "[Karl]\nDate prisa y completa la misión\nque te asignará Benith,\nque está en la sede central de Kafra,\nen Aldebaran.\nEs una misión prioritaria y de suma urgencia..."
+        "es-ES": "[Karl]\nDate prisa y completa la misión\nque te asignará Benith,\nque está en la sede central de Kafra,\nen Al De Baran.\nEs una misión prioritaria y de suma urgencia..."
     },
     "M5PS": {
         "en-US": "[Karl]\nAh, you're here.\nGood work, I hear that\nthe mission was a success.\nAn official success anyway.\n...............................",
@@ -1387,7 +1387,7 @@
     "VZPS": {
         "en-US": "[Karl]\nI hope you continue\nto keep up the good\nwork, not only for the\nsake of the Schwartzwald\nRepublic, but for peace\non all of Rune-Midgard.",
         "pt-BR": "[Karl]\nMe desculpe, mas\nler todas as informações\nrelatadas nesses arquivos \nleva tempo.\nPor favor, espere mais um pouco \npara eu poder analisá-las.",
-        "es-ES": "[Karl]\nEspero que puedas seguir\nhaciendo un buen\ntrabajo, no solo por el\nbien de la República de Schwarzwald,\nsino también por la paz\nde todo Rune-Midgard."
+        "es-ES": "[Karl]\nEspero que puedas seguir\nhaciendo un buen\ntrabajo, no solo por el\nbien de la República de Schwartzwald,\nsino también por la paz\nde todo Rune-Midgard."
     },
     "VpPS": {
         "en-US": "[Karl]\nAh, you're here.\nI've already received a\nmessage from Esuna\nabout your success.\nIf you would, please\nlet me read the file...",
@@ -1557,7 +1557,7 @@
     "d5PS": {
         "en-US": "[{0}]\nSir, let me ask you\none question: are you still\nwilling to fight the Rekenber\nCorporation and free the\nSchwartzwald Republic?",
         "pt-BR": "[{0}]\nPosso perguntar uma coisa, Sr. Presidente.\nVocê está disposto mesmo a enfrentar a corporação Rekenber?",
-        "es-ES": "[{0}]\nSeñor, permítame hacerle\nuna pregunta: ¿sigue\ndispuesto a pelear contra\nla Corporación Rekenber y liberar\na la República de Schwarzwald?"
+        "es-ES": "[{0}]\nSeñor, permítame hacerle\nuna pregunta: ¿sigue\ndispuesto a pelear contra\nla Corporación Rekenber y liberar\na la República de Schwartzwald?"
     },
     "eJPS": {
         "en-US": "[Karl]\nWhy... Of course.\nBut since Secret Wing\nhas disbanded, it seems\nthat Rekenber has the upper\nhand. Lately, I've been\nnothing but their puppet...",
@@ -2027,7 +2027,7 @@
     "1ZPS": {
         "en-US": "[Esuna]\nGood, you're back.\nListen, all members of\nSecret Wing need to leave\nthe Schwartzwald Republic\nimmediately! We've been\nseverely compromised...",
         "pt-BR": "[Esuna]\nBom, você está de volta.\nEscute, todos os membros\ndo Vento Secreto precisam sair\nda República de Schwartzwald\nimediatamente! Nós fomos\nseriamente comprometidos...",
-        "es-ES": "[Esuna]\nBien, estás de vuelta.\n¡Escucha, todos los miembros del\nViento Secreto tienen que salir\nde la República de Schwarzwald\nde inmediato! Estamos\ngravemente comprometidos..."
+        "es-ES": "[Esuna]\nBien, estás de vuelta.\n¡Escucha, todos los miembros del\nViento Secreto tienen que salir\nde la República de Schwartzwald\nde inmediato! Estamos\ngravemente comprometidos..."
     },
     "1pPS": {
         "en-US": "What happened?",
@@ -2062,7 +2062,7 @@
     "3JPS": {
         "en-US": "[Esuna]\nStill, aside from a few\nagents, almost all of Secret\nWing must pull out of the\nSchwartzwald Republic for\nnow so that we can live to\nfight another day.",
         "pt-BR": "[Esuna]\nAinda assim, fora alguns\nagentes, a maioria do Vento\nSecreto precisa sair já da\nRepública de Schwartzwald\npara que possamos viver e\nlutar um outro dia.",
-        "es-ES": "[Esuna]\nAun así, a excepción de unos pocos\nagentes, casi todos los miembros del Viento Secreto\ndeben abandonar la\nRepública de Schwarzwald por ahora\na fin de que podamos vivir\npara pelear más adelante."
+        "es-ES": "[Esuna]\nAun así, a excepción de unos pocos\nagentes, casi todos los miembros del Viento Secreto\ndeben abandonar la\nRepública de Schwartzwald por ahora\na fin de que podamos vivir\npara pelear más adelante."
     },
     "3ZPS": {
         "en-US": "[Esuna]\nFor now, this is\ngoodbye. Take care...",
@@ -2527,7 +2527,7 @@
     "OZTS": {
         "en-US": "[Classified Info]\n^8C1717Karl Weierstrass has\nbeen a long distinguished\npolitician in the Schwartzwald\nRepublic and was elected as\nits president in the year 984.^000000",
         "pt-BR": "[Informação Confidencial]\n^8C1717Karl Weierstrass,\ncom uma longa e distinta carreira\nna política da República de\nSchwartzwald, foi eleito \npresidente no ano de 984.^000000",
-        "es-ES": "[Información clasificada]\n^8C1717Karl Weierstrass\nes un político con una carrera\nlarga y distinguida en la República\nde Schwarzwald y es el\npresidente electo desde el año 984.^000000"
+        "es-ES": "[Información clasificada]\n^8C1717Karl Weierstrass\nes un político con una carrera\nlarga y distinguida en la República\nde Schwartzwald y es el\npresidente electo desde el año 984.^000000"
     },
     "OpTS": {
         "en-US": "[Classified Info]\n^8C1717Although he has enjoyed\nhigh popularity ratings and\nsuccess in his endorsing his\npolicies, Wierstrass is rumored\nto be have some sort of feud\nagainst Rekenber.^000000",
@@ -2577,7 +2577,7 @@
     "Q5TS": {
         "en-US": "[Classified Info]\n^8C1717It is believed that Kafra's\n3rd Security Team has alrady\nplaced secret agents in key\nstrategic locations within\nthe Schwartzwald Republic.^000000",
         "pt-BR": "[Informação Confidencial]\n^8C1717Acredita-se que a 3a. Equipe\nde Segurança da Kafra já \ncolocou agentes secretos em \npontos estratégicos dentro\nda República de Schwartzwald.^000000",
-        "es-ES": "[Información clasificada]\n^8C1717Se cree que el tercer equipo\nde seguridad de Kafra ya\ncolocó agentes secretos en ubicaciones\nestratégicas clave de\nla República de Schwarzwald.^000000"
+        "es-ES": "[Información clasificada]\n^8C1717Se cree que el tercer equipo\nde seguridad de Kafra ya\ncolocó agentes secretos en ubicaciones\nestratégicas clave de\nla República de Schwartzwald.^000000"
     },
     "RJTS": {
         "en-US": "^3355FFThis file is very intriguing,\nbut it doesn't really cover\nany information that can be\nconsidered incriminating.^000000",

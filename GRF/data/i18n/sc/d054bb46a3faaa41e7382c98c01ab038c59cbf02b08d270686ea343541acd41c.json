@@ -151,7 +151,7 @@
     },
     "3gR3": {
         "en-US": "[Busy-Looking Boy]\nOkay, okay...\nDon't even think\nabout floating in\nthe sky. You're like,\nso stable. Don't think...\nJust... Just board that ship...",
-        "pt-BR": "[Garoto Parecendo Ocupado]\nCerto, certo...\nNem mesmo pense\nem flutuar no céu. Você é tipo...\ntão estável. Não pense...\nSó... entre logo naquela aeronave...",
+        "pt-BR": "[Garoto Parecendo Ocupado]\nCerto, certo...\nNem mesmo pense\nem flutuar no céu. Você é tipo...\ntão estável. Não pense...\nSó... entre logo naquele aeroplano...",
         "es-ES": "[Chico ocupado]\nBueno, bueno...\nNi se te ocurra\nflotar por\nel cielo. Eres\ntan estable. No pienses...\nSolo... Solo aborda ese barco..."
     },
     "3wR3": {
@@ -332,17 +332,17 @@
     "AgV3": {
         "en-US": "[Historian]\nI might have it mentioned before, but my name is Karlomoff and\nI work in the Rekenber Historical Research as its 1st scholar. We\nrecently finished our project on the Schwartzwald Republic.",
         "pt-BR": "[Historiador]\nEu posso ter mencionado isso antes, mas meu nome é Karlomoff e\neu trabalho no Grupo de Pesquisas Históricas de Rekenber como 1° professor. Nós terminamos nosso projeto recentemente, sobre a Republica de Schwartzwald.",
-        "es-ES": "[Historiador]\nPuede que ya lo haya mencionado antes, pero me llamo Karlomoff y\ntrabajo en el Grupo de investigación histórica de Rekenber como su primer erudito. Terminamos\nhace poco nuestro proyecto sobre la República de Schwarzwald."
+        "es-ES": "[Historiador]\nPuede que ya lo haya mencionado antes, pero me llamo Karlomoff y\ntrabajo en el Grupo de investigación histórica de Rekenber como su primer erudito. Terminamos\nhace poco nuestro proyecto sobre la República de Schwartzwald."
     },
     "AwV3": {
         "en-US": "[Historian]\nNow, we're trying to learn\nmore about the Rune-Midgard\nKingdom's history. We believe\nit's linked to our Schwartzwald\nRepublic because they share the\ncontinent. Makes sense, right?",
         "pt-BR": "[Historiador]\nAgora, estamos tentando descobrir mais sobre a história do Reino de\nRune-Midgard. Nós acreditamos que ela está conectada à nossa Republica de Schwalzvalt, pois os dois compartilham o mesmo continente. Faz sentido, certo?",
-        "es-ES": "[Historiador]\nBien, estamos tratando de averiguar\nmás sobre la historia del reino de\nRune-Midgard. Creemos que\nse vincula con nuestra\nRepública de Schwarzwald porque\ncomparten el continente. Tiene sentido, ¿no?"
+        "es-ES": "[Historiador]\nBien, estamos tratando de averiguar\nmás sobre la historia del reino de\nRune-Midgard. Creemos que\nse vincula con nuestra\nRepública de Schwartzwald porque\ncomparten el continente. Tiene sentido, ¿no?"
     },
     "BAV3": {
         "en-US": "[Historian]\nUltimately, we hope that\nnew information from our\nresearch of Rune-Midgard will\nshed some new light on our\ncurrent understanding of the\nSchwartzwald Republic's past.",
         "pt-BR": "[Historiador]\nEsperamos, no fundo, que\nnovas informações resultantes da\npesquisa sobre o nosso reino de Rune-Midgard possam\nesclarecer as coisas sobre\nnosso atual entendimento do passado da Republica de Schwartzwald.",
-        "es-ES": "[Historiador]\nEn definitiva, esperamos que\nla nueva información de nuestra\ninvestigación sobre Rune-Midgard\narroje nueva luz sobre nuestro\nconocimiento actual del\npasado de la República de Schwarzwald."
+        "es-ES": "[Historiador]\nEn definitiva, esperamos que\nla nueva información de nuestra\ninvestigación sobre Rune-Midgard\narroje nueva luz sobre nuestro\nconocimiento actual del\npasado de la República de Schwartzwald."
     },
     "BQV3": {
         "en-US": "[Historian]\nIncluding myself, there are\n^3131FF3 members of the Rekenber\nHistorical Research Group^000000\nthat are studying the Rune-\nMidgard Kingdom's history.",
@@ -357,7 +357,7 @@
     "BwV3": {
         "en-US": "[Historian]\nYou adventurers from Rune-\nMidgard may not know it, but\nthe Rekenber Corporation has\nunofficial control over our\nSchwartzwald Republic. Some\nhate it, others don't care.",
         "pt-BR": "[Historiador]\nVocês aventureiros de Rune-\nMidgard podem não saber, mas\na Corporação Rekenber detém\no controle não-oficial sobre a nossa\nRepública de Schwartzwald. Alguns\nodeiam isso, mas outros não se importam.",
-        "es-ES": "[Historiador]\nPuede que ustedes, los trotamundos\nde Rune-Midgard no lo sepan, pero\nla Corporación Rekenber ejerce\nel control no oficial de nuestra\nrepública de Schwarzwald. Algunos\nla odian, a otros les da igual."
+        "es-ES": "[Historiador]\nPuede que ustedes, los trotamundos\nde Rune-Midgard no lo sepan, pero\nla Corporación Rekenber ejerce\nel control no oficial de nuestra\nrepública de Schwartzwald. Algunos\nla odian, a otros les da igual."
     },
     "CAV3": {
         "en-US": "[Historian]\nAnyway, Rekenber has its own\nHistorical Research Group since\nrediscovering ancient technologies has been key to its success, well,\nso far as I can tell. Personally,  I enjoy the pursuit of knowledge.",
@@ -482,7 +482,7 @@
     "IAV3": {
         "en-US": "[Historian Rodafrian]\nOh, why does this place\nhave to be so hot? This\ncan't be good for my skin...\nOoh, I wish I were back home\nin the Scwaltzvalt Republic~",
         "pt-BR": "[Historiadora Rodafrian]\nOh, como pode esse lugar\nser tão quente? Isso\nnão pode ser bom para a minha pele...\nOoh, eu queria estar de volta em\ncasa na República de Schwartzwald!",
-        "es-ES": "[Historiadora Rodafrian]\nOh, ¿por qué este lugar\ntiene que ser tan caluroso? Esto\npuede dañar mi piel...\nOh, me gustaría estar de vuelta en casa,\nen la República de Schwarzwald~."
+        "es-ES": "[Historiadora Rodafrian]\nOh, ¿por qué este lugar\ntiene que ser tan caluroso? Esto\npuede dañar mi piel...\nOh, me gustaría estar de vuelta en casa,\nen la República de Schwartzwald~."
     },
     "IQV3": {
         "en-US": "[Historian Rodafrian]\nHello there.\nE-excuse me, but,\num, may I help you?",

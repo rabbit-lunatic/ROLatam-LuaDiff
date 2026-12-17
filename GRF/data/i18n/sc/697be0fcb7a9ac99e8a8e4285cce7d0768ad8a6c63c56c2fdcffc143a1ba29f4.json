@@ -146,7 +146,7 @@
     },
     "Xcfe": {
         "en-US": "[Kazien]\nRight. Now get back to\nthe Airship and talk to\nLyozien again. Don't give\nhim any trouble and make\nsure you protect him.",
-        "pt-BR": "[Kazien]\nCerto. Agora volte para o\ndirigível e fale com\nLyozien de novo. Não cause\nnenhum problema a ele e certifique-se\nde protegê-lo.",
+        "pt-BR": "[Kazien]\nCerto. Agora volte para o\nAeroplano e fale com\nLyozien de novo. Não cause\nnenhum problema a ele e certifique-se\nde protegê-lo.",
         "es-ES": "[Kazien]\nBien. Ahora vuelve a\nla aeronave y habla con\nLyozien otra vez. Asegúrate de protegerlo\ny no le compliques\nlas cosas."
     },
     "Xsfe": {
@@ -196,7 +196,7 @@
     },
     "Z8fe": {
         "en-US": "[Kazien]\nAnyway, this next job is\nmore of the same. Meet\nLyozien in the international\nflight Airship and protect\nanother package destined\nfor the Rune-Midgard Kingdom.",
-        "pt-BR": "[Kazien]\nDe qualquer forma, esse próximo trabalho é\nmais do mesmo. Encontre\nLyozien no dirigível de\nvoos internacionais e proteja\noutro pacote destinado\nao Reino de Rune-Midgard.",
+        "pt-BR": "[Kazien]\nDe qualquer forma, esse próximo trabalho é\nmais do mesmo. Encontre\nLyozien no Aeroplano de\nvoos internacionais e proteja\noutro pacote destinado\nao Reino de Rune-Midgard.",
         "es-ES": "[Kazien]\nEn fin, tu próximo trabajo es\nmás de lo mismo. Reúnete con\nLyozien en la aeronave\nde vuelos internacionales y protege\nel paquete con destino\nal reino de Rune-Midgard."
     },
     "aMfe": {
@@ -206,7 +206,7 @@
     },
     "acfe": {
         "en-US": "[Kazien]\nLyozien is waiting for\nyou on the international\nflight Airship, so go and\nmeet him there as soon\nas you can. Alright then,\nI'll see you later.",
-        "pt-BR": "[Kazien]\nLyozien está te esperandono dirigível de\nvoos internacionais, então vá\nencontrá-lo lá assim que\npuder. Tudo bem, então,\nte vejo mais tarde.",
+        "pt-BR": "[Kazien]\nLyozien está te esperandono Aeroplano de\nvoos internacionais, então vá\nencontrá-lo lá assim que\npuder. Tudo bem, então,\nte vejo mais tarde.",
         "es-ES": "[Kazien]\nLyozien te está esperando\nen la aeronave de vuelos\ninternacionales, así que ve\na reunirte con él en cuanto\npuedas. En fin,\nte veré más tarde."
     },
     "asfe": {
@@ -216,7 +216,7 @@
     },
     "a8fe": {
         "en-US": "[Kazien]\nGo to the Airship for the\ninternational flights, not\nthe domestic ones, and meet\na man named ^FF0000Lyozien^000000 inside.\nHe's our courier that'll provide you with further instructions.",
-        "pt-BR": "[Kazien]\nVá até o dirigível de\nvoos internacionais, não\nos domésticos, e encontre\num homem chamado ^FF0000Lyozien^000000 lá.\nEle é o nosso mensageiro que te dará mais instruções.",
+        "pt-BR": "[Kazien]\nVá até o Aeroplano de\nvoos internacionais, não\nos domésticos, e encontre\num homem chamado ^FF0000Lyozien^000000 lá.\nEle é o nosso mensageiro que te dará mais instruções.",
         "es-ES": "[Kazien]\nVe a la aeronave de\nvuelos internacionales, no \nnacionales, y reúnete con un hombre\nllamado ^FF0000Lyozien^000000 que estará allí.\nEs nuestro mensajero y te dará más instrucciones."
     },
     "bMfe": {
@@ -226,7 +226,7 @@
     },
     "bcfe": {
         "en-US": "[Kazien]\nDon't forget...\nTalk to ^FF0000Lyozien^000000, our\ncourier, on the Airship\nfor the international flights.",
-        "pt-BR": "[Kazien]\nNão se esqueça...\nFale com ^FF0000Lyozien^000000, nosso\nmensageiro, no dirigível\nde voos internacionais.",
+        "pt-BR": "[Kazien]\nNão se esqueça...\nFale com ^FF0000Lyozien^000000, nosso\nmensageiro, no Aeroplano\nde voos internacionais.",
         "es-ES": "[Kazien]\nNo lo olvides...\nHabla con ^FF0000Lyozien^000000, nuestro\nmensajero, en la aeronave\nde vuelos internacionales."
     },
     "bsfe": {
@@ -582,7 +582,7 @@
     "tMfe": {
         "en-US": "[Lyozien]\nSo you spoke to\nMr. Ahman already?\nGood, good. Now we can\ngo back to the Schwartzwald\nRepublic for our next job.",
         "pt-BR": "[Lyozien]\nEntão você já falou com o\nSr. Ahman?\nÓtimo, ótimo. Agora podemos\nvoltar para a República de Schwartzwald\npara nosso próximo trabalho.",
-        "es-ES": "[Lyozien]\n¿Así que ya hablaste\ncon el señor Ahman?\nBien, bien. Ahora podemos volver\na la República de Schwarzwald\npara nuestro próximo trabajo."
+        "es-ES": "[Lyozien]\n¿Así que ya hablaste\ncon el señor Ahman?\nBien, bien. Ahora podemos volver\na la República de Schwartzwald\npara nuestro próximo trabajo."
     },
     "tcfe": {
         "en-US": "[Lyozien]\nJust talk to my brother\nKazien and he should give\nyou any details you need\nto know. Man, it's good\nthat you're working for us.\nThose thugs frighten me...",
@@ -661,7 +661,7 @@
     },
     "xMfe": {
         "en-US": "[Lyozien]\nAlright, when this Airship\narrives in Izlude, get off and\nenter the Airport to meet with\na man named Mr. Ahman.\nLet him know his order has\nalready arrived, okay?",
-        "pt-BR": "[Lyozien]\nCerto, quando esse dirigível\nchegar em Izlude, desça e entre no\naeroporto para se encontrar com\num homem chamado Sr. Ahman.\nAvise-o que o pedido dele\njá chegou, beleza?",
+        "pt-BR": "[Lyozien]\nCerto, quando esse Aeroplano\nchegar em Izlude, desça e entre no\naeroporto para se encontrar com\num homem chamado Sr. Ahman.\nAvise-o que o pedido dele\njá chegou, beleza?",
         "es-ES": "[Lyozien]\nMuy bien, cuando la aeronave\nllegue a Izlude, bájate\ny ve al aeropuerto para reunirte con\nun hombre llamado Ahman.\nDile que ya llegó \nsu pedido, ¿sí?"
     },
     "xcfe": {
@@ -716,7 +716,7 @@
     },
     "z8fe": {
         "en-US": "[Ahman]\nShouldn't you be\ntaking a break? Besides,\nLyozien is still waiting for\nthe Airship, isn't he?",
-        "pt-BR": "[Ahman]\nVocê não deveria estar\ndescansando? Além disso,\nLyozien ainda está esperando pelo\ndirigível, né?",
+        "pt-BR": "[Ahman]\nVocê não deveria estar\ndescansando? Além disso,\nLyozien ainda está esperando pelo\nAeroplano, né?",
         "es-ES": "[Ahman]\n¿No deberías estar\ndescansando? Además,\nLyozien sigue esperando\nla aeronave, ¿no?"
     },
     "0Mfe": {
@@ -726,7 +726,7 @@
     },
     "0cfe": {
         "en-US": "[Ahman]\nIs something the matter?\nYou seem really pale. Oh\nwell, you'll have plenty of\ntime to relax on the Airship.\nOh, and don't worry, I'll\ntake care of the packages.",
-        "pt-BR": "[Ahman]\nAlgum problema?\nParece que você viu um fantasma.\nEnfim, você terá muito\ntempo para relaxar no dirigível.\nAh, e não se preocupe, eu\ncuido dos pacotes.",
+        "pt-BR": "[Ahman]\nAlgum problema?\nParece que você viu um fantasma.\nEnfim, você terá muito\ntempo para relaxar no Aeroplano.\nAh, e não se preocupe, eu\ncuido dos pacotes.",
         "es-ES": "[Ahman]\n¿Ocurre algo?\nParece que algo te perturba. \nEstá bien, tendrás mucho tiempo\npara relajarte en la aeronave.\nAh, y no te preocupes, yo\nme encargo de los paquetes."
     },
     "0sfe": {
@@ -736,7 +736,7 @@
     },
     "08fe": {
         "en-US": "[Ahman]\nShouldn't you be on\nyour way and report to\nLyozien? You should hurry\nbefore the Airship takes off.",
-        "pt-BR": "[Ahman]\nVocê não deveria estar indo se apresentar a\nLyozien? Corra ou vai perder odirigível.",
+        "pt-BR": "[Ahman]\nVocê não deveria estar indo se apresentar a\nLyozien? Corra ou vai perder oAeroplano.",
         "es-ES": "[Ahman]\n¿No deberías estar\nyendo a informar\na Lyozien? Date prisa\nantes de que la aeronave despegue."
     },
     "1Mfe": {
@@ -761,8 +761,8 @@
     },
     "2Mfe": {
         "en-US": "[Ahman]\nOh, it's you again.\nShouldn't you be getting\non the Airship and heading\nback to the Schwartzwald\nRepublic? There are more\ndeliveries in queue, you know.",
-        "pt-BR": "[Ahman]\nAh, é você de novo.\nNão deveria pegar\no dirigível e voltar\npara a República de Schwartzwald?\nHá mais\nentregas esperando, sabia?",
-        "es-ES": "[Ahman]\nAh, tú otra vez.\n¿No deberías estar camino\na la aeronave para\nvolver a la República\nde Schwarzwald? Hay más\nentregas en cola, ¿sabes?"
+        "pt-BR": "[Ahman]\nAh, é você de novo.\nNão deveria pegar\no Aeroplano e voltar\npara a República de Schwartzwald?\nHá mais\nentregas esperando, sabia?",
+        "es-ES": "[Ahman]\nAh, tú otra vez.\n¿No deberías estar camino\na la aeronave para\nvolver a la República\nde Schwartzwald? Hay más\nentregas en cola, ¿sabes?"
     },
     "2cfe": {
         "en-US": "[Ahman]\nThank you for letting me\nknow that my order has arrived.\nYou should go back to Lyozien\nnow so you can finish your job.\nPerhaps I'll see you again\nsometime, adventurer.",

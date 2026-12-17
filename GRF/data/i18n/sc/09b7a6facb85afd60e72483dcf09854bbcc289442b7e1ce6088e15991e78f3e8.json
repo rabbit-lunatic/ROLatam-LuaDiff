@@ -1,0 +1,1662 @@
+{
+    "AH0pDg": {
+        "en-US": "How to Grow and Take Care of Indoor Plants (Advanced)",
+        "pt-BR": "Cuidados Avançados de Plantas Ornamentais",
+        "es-ES": "Plantas de interior: cuidado avanzado"
+    },
+    "AX0pDg": {
+        "en-US": "<Fantasy Book 004>",
+        "pt-BR": "<Livro Fantástico 004>",
+        "es-ES": "<Libro Fantástico 004>"
+    },
+    "An0pDg": {
+        "en-US": "You cannot proceed with the quest because you are carrying too many items.\nPlease organize your inventory and try again.",
+        "pt-BR": "Não é possível prosseguir com a missão porque você está carregando itens demais.\nOrganize seus itens e tente novamente.",
+        "es-ES": "No puedes continuar con la misión porque llevas demasiados objetos.\nOrganiza tu inventario y vuelve a intentarlo."
+    },
+    "A30pDg": {
+        "en-US": "Only adventurers Lv. 100 or higher can read this book.",
+        "pt-BR": "Apenas aventureiros de nível 100 ou superior podem consultar este livro.",
+        "es-ES": "Solo los aventureros de nivel 100 o superior pueden consultar este libro."
+    },
+    "BH0pDg": {
+        "en-US": "This book can only be read once a day.",
+        "pt-BR": "Este livro só pode ser consultado uma vez por dia.",
+        "es-ES": "Este libro solo se puede consultar una vez al día."
+    },
+    "BX0pDg": {
+        "en-US": "^0000FFYou feel like mixing fertilizer with a flourish.^000000",
+        "pt-BR": "^0000FFVocê sentiu vontade de misturar fertilizantes com muita habilidade.^000000",
+        "es-ES": "^0000FFTe han dado ganas de mezclar fertilizantes con gran habilidad.^000000"
+    },
+    "Bn0pDg": {
+        "en-US": "^0000FFThe sight of seeds sprouting holds the wonders of nature.^000000",
+        "pt-BR": "^0000FFA visão das sementes germinando revela os mistérios da natureza.^000000",
+        "es-ES": "^0000FFVer cómo germinan las semillas encierra el misterio de la naturaleza.^000000"
+    },
+    "B30pDg": {
+        "en-US": "^0000FFYou feel like planting seeds and watering them.^000000",
+        "pt-BR": "^0000FFVocê sentiu vontade de plantar sementes e regá-las.^000000",
+        "es-ES": "^0000FFTe han dado ganas de plantar semillas y regarlas.^000000"
+    },
+    "CH0pDg": {
+        "en-US": "^0000FFIt might be time to try growing plants again.^000000",
+        "pt-BR": "^0000FFParece que está na hora de tentar cultivar plantas novamente.^000000",
+        "es-ES": "^0000FFParece que ya es hora de intentar cultivar plantas otra vez.^000000"
+    },
+    "CX0pDg": {
+        "en-US": "Fantasy Book-004",
+        "pt-BR": "Livro de Ilusões-004",
+        "es-ES": "Libro de Ilusiones-004"
+    },
+    "Cn0pDg": {
+        "en-US": "<FONT SIZE = 15><B>Easy Ornamental Plant Cultivation</B></FONT>\n<FONT SIZE = 15><B>for Everyone (Practical Guide)</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Como Cultivar Facilmente</B></FONT>\n<FONT SIZE = 15><B>Plantas Ornamentais (Parte Prática)</B></FONT>",
+        "es-ES": "<FONT SIZE = 15><B>Cultiva fácilmente</B></FONT>\n<FONT SIZE = 15><B>Plantas ornamentales (Guía práctica)</B></FONT>"
+    },
+    "C30pDg": {
+        "en-US": "By Devries",
+        "pt-BR": "Escrito por Devries",
+        "es-ES": "Escrito por Devries"
+    },
+    "DH0pDg": {
+        "en-US": "^4D4DFF#Practical #Academic #Records^000000",
+        "pt-BR": "^4D4DFF#Prático #Acadêmico #Registro^000000",
+        "es-ES": "^4D4DFF#Práctico #Académico #Registro^000000"
+    },
+    "DX0pDg": {
+        "en-US": "Start Experience",
+        "pt-BR": "Iniciar Experiência",
+        "es-ES": "Realizar la experiencia"
+    },
+    "Dn0pDg": {
+        "en-US": "Cancel",
+        "pt-BR": "Cancelar",
+        "es-ES": "Cancelar"
+    },
+    "D30pDg": {
+        "en-US": "Read the book.",
+        "pt-BR": "O livro será aberto.",
+        "es-ES": "Se consulta el libro."
+    },
+    "EH0pDg": {
+        "en-US": "Reading canceled.",
+        "pt-BR": "Leitura cancelada.",
+        "es-ES": "Se canceló la lectura."
+    },
+    "EX0pDg": {
+        "en-US": "Devries",
+        "pt-BR": "Devries",
+        "es-ES": "Devries"
+    },
+    "En0pDg": {
+        "en-US": "Today's Instructor",
+        "pt-BR": "Instrutor de Hoje",
+        "es-ES": "Instructor de hoy"
+    },
+    "E30pDg": {
+        "en-US": "Cute Spore",
+        "pt-BR": "Spore Fofinho",
+        "es-ES": "Espora Adorable"
+    },
+    "FH0pDg": {
+        "en-US": "Reliable Spore",
+        "pt-BR": "Spore Robusto",
+        "es-ES": "Espora Confiable"
+    },
+    "FX0pDg": {
+        "en-US": "Stylish Spore",
+        "pt-BR": "Spore Estiloso",
+        "es-ES": "Espora Elegante"
+    },
+    "Fn0pDg": {
+        "en-US": "[Devries]\nJust a moment, please...\nI'm not ready for class yet.",
+        "pt-BR": "[Devries]\nEspere um pouquinho...\nAinda não terminei de preparar a aula!",
+        "es-ES": "[Devries]\nEspera un momentito...\nTodavía no he terminado de preparar la clase."
+    },
+    "F30pDg": {
+        "en-US": "[Devries]\nWelcome, adventurer, to today's class!\nMy name is Devries. I'm a Genetic.\nI'm very interested in creating life forms that grow in new and unique ways!",
+        "pt-BR": "[Devries]\nBoas-vindas aos aventureiros que vão participar da aula de hoje!\nMeu nome é Devries. Sou Geneticista!\nTenho muito interesse em criar seres vivos que crescem de maneiras novas e únicas!",
+        "es-ES": "[Devries]\n¡Te doy la bienvenida a la clase de hoy, aventurero!\nMe llamo Devries. Soy Genetista.\nMe interesa mucho crear seres vivos que crezcan de formas nuevas y únicas."
+    },
+    "GH0pDg": {
+        "en-US": "[Devries]\nIf you're a Genetic or Biolo, you may have visited my laboratory in Lighthalzen.\nUnfortunately, I'm not actually here in person.\nSorry I can't greet each of you personally!",
+        "pt-BR": "[Devries]\nQuem é Geneticista ou Bioquímico provavelmente já visitou meu laboratório em Lighthalzen!\nInfelizmente, não estou aqui pessoalmente.\nDesculpem por não poder cumprimentar cada um de vocês!",
+        "es-ES": "[Devries]\nSi eres Genetista o Biolo, seguramente ya habrás visitado mi laboratorio en Lighthalzen.\nPor desgracia, no estoy aquí en persona.\n¡Siento no poder saludarlos a todos personalmente!"
+    },
+    "GX0pDg": {
+        "en-US": "[Devries]\nAs I mentioned during the test, this is my laboratory.\nAlthough this class takes place in a virtual space, the library staff used special technology to faithfully recreate my laboratory and appearance for this book.",
+        "pt-BR": "[Devries]\nComo eu disse durante o teste, este é meu laboratório!\nEmbora esta aula seja virtual e aconteça em um espaço virtual, os funcionários da biblioteca conseguiram reproduzir meu laboratório e minha aparência com perfeição usando uma tecnologia especial para criar este livro!",
+        "es-ES": "[Devries]\nComo mencioné durante la prueba, este es mi laboratorio.\nAunque esta clase se imparte en un espacio virtual, el personal de la biblioteca logró recrear fielmente mi laboratorio y mi apariencia mediante una tecnología especial para crear este libro."
+    },
+    "Gn0pDg": {
+        "en-US": "[Devries]\nI'm not an expert in that field, so I'm not really sure how they did it...",
+        "pt-BR": "[Devries]\nNão sou especialista nessa área, então não sei muito bem como fazem isso...",
+        "es-ES": "[Devries]\nNo sé muy bien cómo lo hacen, porque no soy especialista en ese campo..."
+    },
+    "G30pDg": {
+        "en-US": "[Devries]\nAnyway! You've grown into such an accomplished adventurer that growing simple plants might not seem very exciting to you, but this is an introductory class for beginners!\nDon't be disappointed just because it's easy!",
+        "pt-BR": "[Devries]\nEnfim! Para alguém tão experiente quanto você, cultivar plantas simples pode não parecer uma tarefa tão interessante, mas esta é uma aula fácil, feita para quem não é da área!\nNada de ficar decepcionado por ser fácil!",
+        "es-ES": "[Devries]\n¡En fin! Ahora que te has convertido en un aventurero tan experimentado, puede que cultivar plantas sencillas no te parezca una tarea muy interesante, ¡pero esta clase está pensada para principiantes sin conocimientos especializados!\n¡No te decepciones solo porque sea fácil!"
+    },
+    "HH0pDg": {
+        "en-US": "[Devries]\nFirst of all, this isn't some AI friend modeled after me or anything like that. These really are my lectures. They're being recorded with some kind of special device.\nI'm not an expert, so I'm not sure how they recreate everything...",
+        "pt-BR": "[Devries]\nPrimeiro, isto não é uma inteligência artificial com a minha aparência nem nada do tipo, mas sou eu mesmo dando a aula! Estou sendo gravado com algum tipo de equipamento especial.\nNão sou especialista, então não sei muito bem como conseguem reproduzir tudo isso...",
+        "es-ES": "[Devries]\nPara empezar, ¿esto es una especie de inteligencia artificial con mi apariencia? No, no es eso. Soy yo quien imparte la clase. Me están grabando con algún tipo de dispositivo especial.\nNo sé muy bien cómo logran reproducirlo, porque no soy especialista en ese campo..."
+    },
+    "HX0pDg": {
+        "en-US": "[Devries]\nI've prepared everything quite thoroughly!\nThere shouldn't be any problems with the class.",
+        "pt-BR": "[Devries]\nPreparei tudo com bastante cuidado!\nNão deve haver nenhum problema durante a aula!",
+        "es-ES": "[Devries]\n¡Lo preparé todo con mucho cuidado!\nNo habrá ningún problema durante la clase."
+    },
+    "Hn0pDg": {
+        "en-US": "[Devries]\nThis is the Genetic laboratory in Lighthalzen, where I work.\nI help Creators advance to the Genetic class... You could say I'm something of a senior colleague to other Genetics.\nThough they all seem to prefer going outside to doing research!",
+        "pt-BR": "[Devries]\nEste espaço é o laboratório de Geneticistas de Lighthalzen, onde trabalho!\nAjudo Criadores a se tornarem Geneticistas... Digamos que sou uma espécie de veterano de laboratório para os Geneticistas!\nMas todos parecem preferir sair por aí a ficar pesquisando!",
+        "es-ES": "[Devries]\nEste es el laboratorio de los Genetista en Lighthalzen, donde trabajo.\nAyudo a los Bioquímicos a convertirse en Genetista... Por así decirlo, soy una veterana del laboratorio para los Genetista.\nAunque todos prefieren salir de aventura en lugar de investigar."
+    },
+    "H30pDg": {
+        "en-US": "[Devries]\nIt's a little disappointing for someone like me who prefers research to going outside and spends most of my time in the laboratory...",
+        "pt-BR": "[Devries]\nMas, como prefiro pesquisar a sair por aí e passo meu tempo no laboratório, fico um pouquinho triste com isso...",
+        "es-ES": "[Devries]\nEs una lástima para mí, porque prefiero investigar antes que salir y por eso paso el tiempo en el laboratorio..."
+    },
+    "IH0pDg": {
+        "en-US": "[Devries]\nAnyway, what do you think of this laboratory?\nAlthough this class takes place in a virtual space, the library staff used special technology to faithfully recreate my laboratory and appearance for this book.",
+        "pt-BR": "[Devries]\nAliás, o que você acha deste laboratório?\nEmbora esta aula aconteça em um espaço virtual, os funcionários da biblioteca conseguiram reproduzir meu laboratório e minha aparência com perfeição usando uma tecnologia especial para criar este livro!",
+        "es-ES": "[Devries]\nPor cierto, ¿qué te parece este laboratorio?\nAunque esta clase se imparte en un espacio virtual, el personal de la biblioteca logró recrear fielmente mi laboratorio y mi apariencia mediante una tecnología especial para crear este libro."
+    },
+    "IX0pDg": {
+        "en-US": "[Devries]\nWhat's your name, my student for the day?",
+        "pt-BR": "[Devries]\nComo você se chama, estudante por um dia?",
+        "es-ES": "[Devries]\n¿Cómo te llamas, estudiante por un día?"
+    },
+    "In0pDg": {
+        "en-US": "[{0}]\nI'm {0}.",
+        "pt-BR": "[{0}]\nMeu nome é {0}.",
+        "es-ES": "[{0}]\nMe llamo {0}."
+    },
+    "I30pDg": {
+        "en-US": "[Devries]\nOh, {0}!\nWhat a unique name! Nice to meet you!",
+        "pt-BR": "[Devries]\nUau, {0}!\nQue nome diferente! Prazer em conhecer você!",
+        "es-ES": "[Devries]\n¡Oh, {0}!\n¡Qué nombre tan peculiar! Mucho gusto."
+    },
+    "JH0pDg": {
+        "en-US": "[Devries]\nBut I'm not very good at remembering names... So I'll just call you Popo! That's okay, right?",
+        "pt-BR": "[Devries]\nMas não sou muito bom em memorizar nomes... Vou chamar você de Popo, porque quero! Tudo bem?",
+        "es-ES": "[Devries]\nPero no soy muy buena recordando nombres... Así que voy a llamarte Popo. ¿Te parece bien?"
+    },
+    "JX0pDg": {
+        "en-US": "You have a rather unusual way of speaking.",
+        "pt-BR": "Mas você tem um jeito peculiar de falar.",
+        "es-ES": "Por cierto, tienes una forma de hablar muy peculiar."
+    },
+    "Jn0pDg": {
+        "en-US": "[Devries]\nI'm from Rune-Midgarts, you know!\nHave you ever been to Rune-Midgarts? Everyone there talks just like me!",
+        "pt-BR": "[Devries]\nÉ porque sou de Rune-Midgarts!\nVocê já visitou Rune-Midgarts? Todo mundo de Rune-Midgarts fala desse jeitinho!",
+        "es-ES": "[Devries]\n¡Es que soy de Rune-Midgarts!\n¿Has estado alguna vez en Rune-Midgarts? Allí todo el mundo habla como yo."
+    },
+    "J30pDg": {
+        "en-US": "No way!",
+        "pt-BR": "Não é possível!",
+        "es-ES": "¡¿Cómo va a ser posible?!"
+    },
+    "KH0pDg": {
+        "en-US": "I'm from Rune-Midgarts too, you know!",
+        "pt-BR": "Eu também sou de Rune-Midgarts, viu!",
+        "es-ES": "¡Yo también soy de Rune-Midgarts!"
+    },
+    "KX0pDg": {
+        "en-US": "[Devries]\nIt's true!\nYou must have only visited the really rural parts of Rune-Midgarts, huh?\nMy hometown is really big, and everyone talks just like me!",
+        "pt-BR": "[Devries]\nÉ verdade, viu!\nVocê só deve ter visitado lugares bem rurais de Rune-Midgarts, né?\nMinha cidade é enorme, e todo mundo fala desse jeitinho!",
+        "es-ES": "[Devries]\n¡Es cierto!\n¿Será que solo has visitado las zonas más rurales de Rune-Midgarts?\nMi ciudad es enorme y todos hablamos así."
+    },
+    "Kn0pDg": {
+        "en-US": "[Devries]\nOh my! No wonder you seemed so familiar!\nI'm so happy someone from my homeland signed up for my class!",
+        "pt-BR": "[Devries]\nNossa! Eu sabia que tinha algo familiar em você!\nQue alegria saber que alguém da minha terra se inscreveu na aula!",
+        "es-ES": "[Devries]\n¡Vaya! Con razón sentía algo familiar en ti.\n¡Qué alegría que alguien de mi tierra se haya inscrito en mi clase!"
+    },
+    "K30pDg": {
+        "en-US": "[Devries]\nNow then, Popo! Today, we're going to grow some ornamental plants ourselves!\nBut you noticed this is a practical class, right?",
+        "pt-BR": "[Devries]\nMuito bem, Popo. Hoje vamos cultivar plantas ornamentais na prática!\nMas você viu que o nome da aula diz que esta é a parte prática, né?",
+        "es-ES": "[Devries]\nBien, Popo. Hoy vamos a cultivar plantas ornamentales con nuestras propias manos.\nPero, si recuerdas el título de la clase, esta es la parte práctica, ¿verdad?"
+    },
+    "LH0pDg": {
+        "en-US": "[Devries]\nOf course, theory is important!\nBut Popo, you chose the practical course even though there's no theory course, so I know you can do it!\nDon't think...\nFeel!\nOh, would you like a cookie?",
+        "pt-BR": "[Devries]\nA teoria é importante, claro!\nMas, Popo, mesmo sem uma parte teórica, você escolheu a parte prática. Tenho certeza de que consegue!\nNão pense...\nSinta!\nAh, quer um biscoitinho?",
+        "es-ES": "[Devries]\nPor supuesto, la teoría es importante.\nPero, Popo, si elegiste la parte práctica aunque no exista una parte teórica, ¡seguro que puedes hacerlo!\nNo pienses...\n¡Siente!\nAh, ¿quieres una galleta?"
+    },
+    "LX0pDg": {
+        "en-US": "You received a cookie from Devries.\nIt's a buttery cookie studded with bits of dried fruit.",
+        "pt-BR": "Você recebeu um biscoito de Devries.\nÉ um biscoito amanteigado com pedacinhos de frutas secas.",
+        "es-ES": "Recibiste una galleta de Devries.\nEs una galleta con sabor a mantequilla y trocitos de fruta deshidratada."
+    },
+    "Ln0pDg": {
+        "en-US": "[Devries]\nAnd it'd be even better if this sparked your interest in research!\nI'll always be waiting for you in Lighthalzen!\nAlong with my adorable Spores...",
+        "pt-BR": "[Devries]\nE seria ainda melhor se você acabasse se interessando pela pesquisa!\nEstarei sempre esperando por você em Lighthalzen!\nJunto com meus Spores fofinhos...",
+        "es-ES": "[Devries]\n¡Y sería aún mejor si esto despierta tu interés por la investigación!\n¡Siempre te estaré esperando en Lighthalzen!\nJunto a mis adorables Spore..."
+    },
+    "L30pDg": {
+        "en-US": "[Devries]\nOh, I've gotten sidetracked!\nWell then, Popo, shall we get started?\nHurry up and eat your cookie!",
+        "pt-BR": "[Devries]\nAcabei fugindo do assunto!\nEntão, Popo, vamos começar?\nComa logo seu biscoitinho!",
+        "es-ES": "[Devries]\n¡Me desvié del tema!\nEntonces, Popo, ¿empezamos?\nCómete la galleta antes de que se te olvide."
+    },
+    "MH0pDg": {
+        "en-US": "Oh, yes!",
+        "pt-BR": "Ah, sim!",
+        "es-ES": "¡Ah, sí!"
+    },
+    "MX0pDg": {
+        "en-US": "The rich flavor of the cookie fills your mouth.\nBut something seems strange...",
+        "pt-BR": "O sabor do biscoito toma conta da sua boca.\nMas tem alguma coisa estranha...",
+        "es-ES": "El delicioso sabor de la galleta llena tu boca.\nPero hay algo extraño..."
+    },
+    "Mn0pDg": {
+        "en-US": "Crunch...",
+        "pt-BR": "Croc, croc...",
+        "es-ES": "¡Crunch, crunch...!"
+    },
+    "M30pDg": {
+        "en-US": "What is this!!!",
+        "pt-BR": "O que é isso!!!",
+        "es-ES": "¡¡¡¿Qué es esto?!!!"
+    },
+    "NH0pDg": {
+        "en-US": "[Devries]\nDelicious, right? It's a new treat I found at a shop I recently discovered!\nThey said even something like this could be recreated, so I prepared some for you!\nIsn't technological progress fascinating?",
+        "pt-BR": "[Devries]\nGostoso, né? É uma novidade que encontrei numa loja que descobri recentemente!\nDisseram que era possível reproduzir até isso, então preparei alguns!\nOs avanços da tecnologia são fascinantes, né?",
+        "es-ES": "[Devries]\n¿Verdad que está deliciosa? Es una novedad que encontré en una tienda que descubrí hace poco.\nMe dijeron que también podían reproducir cosas como esta, así que la preparé.\n¡Qué fascinantes son los avances tecnológicos!"
+    },
+    "NX0pDg": {
+        "en-US": "[Devries]\nWelcome back!\nI'm glad you enjoyed growing ornamental plants!\nYou signed up for my class again!\nThat makes me happy as an instructor, too!",
+        "pt-BR": "[Devries]\nBoas-vindas de volta!\nFico feliz que você tenha gostado de cultivar plantas ornamentais!\nE pensar que se inscreveu na aula novamente!\nIsso também deixa quem ensina muito feliz!",
+        "es-ES": "[Devries]\n¡Bienvenido de nuevo!\n¡Me alegra que hayas disfrutado cultivando plantas ornamentales!\nQue te hayas inscrito otra vez en la clase...\n¡También me hace muy feliz como instructora!"
+    },
+    "Nn0pDg": {
+        "en-US": "[Devries]\nWould you like to hear my introduction again?",
+        "pt-BR": "[Devries]\nQuer ouvir minha apresentação de novo?",
+        "es-ES": "[Devries]\n¿Quieres escuchar mi presentación otra vez?"
+    },
+    "N30pDg": {
+        "en-US": "Yes",
+        "pt-BR": "Sim",
+        "es-ES": "Sí"
+    },
+    "OH0pDg": {
+        "en-US": "No",
+        "pt-BR": "Não",
+        "es-ES": "No"
+    },
+    "OX0pDg": {
+        "en-US": "[Devries]\nWell then, shall we get started?\nDon't think...\nFeel!\nOh, would you like a cookie?",
+        "pt-BR": "[Devries]\nEntão, vamos começar?\nNão pense...\nSinta!\nAh, quer um biscoitinho?",
+        "es-ES": "[Devries]\nBueno, ¿empezamos?\nNo pienses...\n¡Siente!\nAh, ¿quieres una galleta?"
+    },
+    "On0pDg": {
+        "en-US": "You received a cookie from Devries.\nIt's a heart-shaped chocolate cookie.",
+        "pt-BR": "Você recebeu um biscoito de Devries.\nÉ um biscoito de chocolate em formato de coração.",
+        "es-ES": "Recibiste una galleta de Devries.\nEs una galleta de chocolate con forma de corazón."
+    },
+    "O30pDg": {
+        "en-US": "[Devries]\nHurry up and eat your cookie!",
+        "pt-BR": "[Devries]\nComa logo seu biscoitinho!",
+        "es-ES": "[Devries]\nCómete la galleta pronto."
+    },
+    "PH0pDg": {
+        "en-US": "The rich flavor of the cookie fills your mouth.\nBut something seems strange.",
+        "pt-BR": "O sabor do biscoito toma conta da sua boca.\nMas tem alguma coisa estranha.",
+        "es-ES": "El sabor de la galleta llena tu boca.\nPero hay algo extraño."
+    },
+    "PX0pDg": {
+        "en-US": "[Devries]\nThis cookie is different from the one I gave you before.\nThey said even something like this could be recreated, so I prepared some for you!\nIsn't technological progress fascinating?",
+        "pt-BR": "[Devries]\nEste biscoito é diferente daquele que dei da primeira vez!\nDisseram que era possível reproduzir até isso, então preparei alguns!\nOs avanços da tecnologia são fascinantes, né?",
+        "es-ES": "[Devries]\nEs una galleta diferente de la que te di al principio.\nMe dijeron que también podían reproducir cosas como esta, así que la preparé.\n¡Qué fascinantes son los avances tecnológicos!"
+    },
+    "Pn0pDg": {
+        "en-US": "[Devries]\nThe seeds we'll be using in class are promising seeds that I, Devries, have specially modified.\nExplaining the process would require a very lengthy theoretical discussion, and you'd have to read my research paper, so I'll skip that in today's practical class.",
+        "pt-BR": "[Devries]\nAs sementes que vamos usar na aula são sementes promissoras que eu, Devries, modifiquei de uma maneira especial!\nExplicar esse processo exigiria uma longa explicação teórica, além da leitura da minha pesquisa, então vou pular essa parte na aula prática de hoje!",
+        "es-ES": "[Devries]\nLas semillas que usaremos en clase son semillas muy prometedoras que yo, Devries, he modificado mediante un método especial.\nExplicar el proceso requeriría una teoría muy extensa y tendrías que leer mi artículo de investigación, así que lo omitiremos en esta clase práctica."
+    },
+    "P30pDg": {
+        "en-US": "Is it okay not to know the theory?",
+        "pt-BR": "Não preciso conhecer a teoria?",
+        "es-ES": "¿No necesito conocer la teoría?"
+    },
+    "QH0pDg": {
+        "en-US": "[Devries]\nPopo, I bet you could figure out how to make the seeds we're using here once you've tried the practical exercises!\nSeeing is believing! We're fellow researchers, after all!\nMake sure you learn while I'm teaching you!",
+        "pt-BR": "[Devries]\nPopo, acho que, se você fizer a parte prática primeiro, vai conseguir imaginar como produzir as sementes que vamos usar aqui!\nVer com os próprios olhos vale mais do que ouvir falar, viu? Somos colegas de profissão!\nAproveite para aprender enquanto estou ensinando!",
+        "es-ES": "[Devries]\nPopo, creo que si primero haces la práctica, ¡podrás idear cómo crear las semillas que usaremos aquí!\nUna demostración vale más que mil palabras. Después de todo, somos colegas.\nAprovecha para aprender mientras te enseño."
+    },
+    "QX0pDg": {
+        "en-US": "[Devries]\nWe don't usually start growing ornamental plants by making the seeds ourselves, Popo!\nWe're starting with something anyone can easily do!",
+        "pt-BR": "[Devries]\nNormalmente, não começamos o cultivo de plantas ornamentais produzindo as próprias sementes, Popo!\nVamos começar pela parte que qualquer pessoa consegue fazer facilmente!",
+        "es-ES": "[Devries]\nNormalmente, no creamos las semillas desde cero para cultivar plantas ornamentales, Popo.\nVamos a empezar por algo que cualquiera pueda hacer fácilmente."
+    },
+    "Qn0pDg": {
+        "en-US": "[Devries]\nThe type of ornamental plant you end up with will depend on how you grow it, Popo!\nI can't wait to see what you grow!",
+        "pt-BR": "[Devries]\nO tipo de planta ornamental que vai crescer depende de como você a cultivar, Popo!\nEstou ansioso para ver o que você vai conseguir cultivar!",
+        "es-ES": "[Devries]\nEl tipo de planta ornamental que crecerá dependerá de cómo la cultives, Popo.\nTengo muchas ganas de ver qué planta conseguirás cultivar."
+    },
+    "Q30pDg": {
+        "en-US": "[Devries]\nFirst, shall we choose a seed?\nI've prepared 3 types for today!",
+        "pt-BR": "[Devries]\nEntão, vamos escolher as sementes primeiro?\nPreparei 3 tipos para hoje!",
+        "es-ES": "[Devries]\nEntonces, ¿elegimos primero una semilla?\nHoy he preparado 3 tipos."
+    },
+    "RH0pDg": {
+        "en-US": "Elongated Seed",
+        "pt-BR": "Semente Alongada",
+        "es-ES": "Semilla alargada"
+    },
+    "RX0pDg": {
+        "en-US": "Round Seed",
+        "pt-BR": "Semente Redonda",
+        "es-ES": "Semilla redonda"
+    },
+    "Rn0pDg": {
+        "en-US": "Cube-Shaped Seed",
+        "pt-BR": "Semente Cúbica",
+        "es-ES": "Semilla cúbica"
+    },
+    "R30pDg": {
+        "en-US": "[Devries]\nGreat! Now, shall we make some fertilizer?",
+        "pt-BR": "[Devries]\nMuito bem! Agora vamos preparar o fertilizante?",
+        "es-ES": "[Devries]\n¡Muy bien! Entonces, ¿preparamos el fertilizante?"
+    },
+    "SH0pDg": {
+        "en-US": "[Devries]\nThe seeds we'll be using in class are promising seeds that I, Devries, have specially modified.\nAs I mentioned before, the theory is too lengthy, so I'll skip it!",
+        "pt-BR": "[Devries]\nAs sementes que vamos usar na aula são sementes promissoras que eu, Devries, modifiquei de uma maneira especial!\nComo já disse, a explicação teórica é longa demais, então vou pular essa parte!",
+        "es-ES": "[Devries]\nLas semillas que usaremos en clase son semillas muy prometedoras que yo, Devries, he modificado mediante un método especial.\nComo ya dije, la teoría es demasiado extensa, así que la omitiremos."
+    },
+    "SX0pDg": {
+        "en-US": "[Devries]\nTo prepare the fertilizer, you'll need to process the ingredients I've set out over there.\nThen, just pop them into the Ultra-Fast Cultivator behind me, and boom! Your fertilizer will be ready in no time!\nOh, would you like a cookie?",
+        "pt-BR": "[Devries]\nPara preparar o fertilizante, você precisa processar os ingredientes que deixei ali!\nDepois, é só usar aquela máquina de cultivo ultrarrápido atrás de mim e... Bum! O fertilizante fica pronto num instante!\nAh, quer um biscoitinho?",
+        "es-ES": "[Devries]\nPara preparar el fertilizante, primero debes procesar los ingredientes que dejé preparados allí.\nDespués, ¡pum! Con la máquina de cultivo ultrarrápido que está detrás de mí, el fertilizante estará listo en un instante.\nAh, ¿quieres una galleta?"
+    },
+    "Sn0pDg": {
+        "en-US": "Is this another different one...?",
+        "pt-BR": "Esse é outro biscoito...",
+        "es-ES": "¿Esta es otra diferente...?"
+    },
+    "S30pDg": {
+        "en-US": "[Devries]\nMaking fertilizer that quickly would be impossible in the real world, but in a recent research paper on fertilizer nutrition, I managed to quantify all the necessary elements!\nNow we can see the results instantly without having to wait for days!",
+        "pt-BR": "[Devries]\nNa vida real, seria impossível produzir fertilizante tão rápido, mas consegui quantificar todos os elementos necessários no meu artigo sobre a composição nutricional do fertilizante que usei outro dia!\nAssim, podemos ver o resultado num instante, sem precisar esperar vários dias!",
+        "es-ES": "[Devries]\nEn la realidad sería imposible preparar fertilizante tan rápido, ¡pero logré cuantificar todos los componentes necesarios en mi reciente artículo de investigación sobre la nutrición de los fertilizantes!\nAsí podemos ver los resultados al instante, sin tener que esperar varios días."
+    },
+    "TH0pDg": {
+        "en-US": "..",
+        "pt-BR": "..",
+        "es-ES": ".."
+    },
+    "TX0pDg": {
+        "en-US": "[Devries]\nNow, shall we think about what's important when making fertilizer?\nRead those books over there and study a little about fertilizer!",
+        "pt-BR": "[Devries]\nEntão, vamos pensar no que é importante em um fertilizante?\nLeia aqueles livros ali e estude um pouquinho sobre fertilizantes!",
+        "es-ES": "[Devries]\nEntonces, ¿qué te parece si pensamos en qué es lo más importante de un fertilizante?\nLee los libros que están allí y aprende un poco sobre los fertilizantes."
+    },
+    "Tn0pDg": {
+        "en-US": "[Devries]\nI'm sure you can figure it out yourself, Popo, but I've prepared a book called \"Fertilizer Making for Beginners\" on the desk. It explains how to make a simple fertilizer blend for these special seeds.\nI've also included an introductory textbook and some research papers, just in case. You can give them a quick read!",
+        "pt-BR": "[Devries]\nSei que você consegue se virar, Popo, mas deixei na mesa um livro chamado 'Como Fazer Fertilizantes para Iniciantes', que ensina a preparar misturas simples para estas sementes especiais!\nTambém deixei um livro introdutório e alguns artigos científicos, por precaução. Basta dar uma olhadinha neles!",
+        "es-ES": "[Devries]\nSé que puedes hacerlo por tu cuenta, Popo, pero dejé sobre el escritorio un libro titulado 'Preparación de fertilizantes para principiantes', que explica cómo preparar una mezcla sencilla para estas semillas especiales.\nPor si acaso, también dejé un libro introductorio y algunos artículos de investigación. Bastará con que les eches un vistazo."
+    },
+    "T30pDg": {
+        "en-US": "[Devries]\nI've prepared a book called \"Fertilizer Making for Beginners\" on the desk.\nI've also included an introductory textbook and some research papers, just in case. You can give them a quick read!",
+        "pt-BR": "[Devries]\nDeixei na mesa um livro chamado 'Como Fazer Fertilizantes para Iniciantes'!\nTambém deixei um livro introdutório e alguns artigos científicos, por precaução. Basta dar uma olhadinha neles!",
+        "es-ES": "[Devries]\nDejé sobre el escritorio un libro titulado 'Preparación de fertilizantes para principiantes'.\nPor si acaso, también dejé un libro introductorio y algunos artículos de investigación. Bastará con que les eches un vistazo."
+    },
+    "UH0pDg": {
+        "en-US": "[Devries]\nIf you ever become interested in the finer details of elemental composition...",
+        "pt-BR": "[Devries]\nSe você acabar se interessando pelas proporções exatas dos elementos...",
+        "es-ES": "[Devries]\nSi te interesa conocer en detalle la composición de los elementos..."
+    },
+    "UX0pDg": {
+        "en-US": "I haven't really thought that far...",
+        "pt-BR": "Não pensei tão longe assim...",
+        "es-ES": "No había pensado llegar tan lejos..."
+    },
+    "Un0pDg": {
+        "en-US": "[Devries]\nYou never know what might interest someone!\nFor now, go read \"Fertilizer Making for Beginners\"!",
+        "pt-BR": "[Devries]\nNunca se sabe o que passa pela cabeça das pessoas!\nPor enquanto, vá ler 'Como Fazer Fertilizantes para Iniciantes'!",
+        "es-ES": "[Devries]\n¡Nunca se sabe lo que puede interesarle a alguien!\nPor ahora, ve a leer 'Preparación de fertilizantes para principiantes'."
+    },
+    "U30pDg": {
+        "en-US": "[Devries]\nHave you figured out how to make the fertilizer?\nWould you like me to explain it again?",
+        "pt-BR": "[Devries]\nJá pensou em como vai preparar o fertilizante?\nPrecisa que eu explique de novo?",
+        "es-ES": "[Devries]\n¿Ya tienes una idea de cómo preparar el fertilizante?\n¿Necesitas que te lo explique otra vez?"
+    },
+    "VH0pDg": {
+        "en-US": "Listen Again",
+        "pt-BR": "Ouvir novamente",
+        "es-ES": "Escuchar la explicación otra vez"
+    },
+    "VX0pDg": {
+        "en-US": "I Can Do It Without an Explanation",
+        "pt-BR": "Consigo fazer sem ouvir",
+        "es-ES": "Puedo hacerlo sin escucharla"
+    },
+    "Vn0pDg": {
+        "en-US": "I think this class might be too much for me...",
+        "pt-BR": "Acho que esta aula é difícil demais para mim...",
+        "es-ES": "Creo que esta clase es demasiado difícil para mí..."
+    },
+    "V30pDg": {
+        "en-US": "[Devries]\nHmm... All right!\nThen let's try combining the fertilizer ingredients at the laboratory table.\nOh, would you like a cookie?",
+        "pt-BR": "[Devries]\nHmm... Tudo bem!\nEntão, vamos combinar os ingredientes do fertilizante na bancada de experimentos!\nAh, quer um biscoitinho?",
+        "es-ES": "[Devries]\nMmm... Está bien.\nEntonces, vamos a combinar los ingredientes del fertilizante en la mesa de experimentos.\nAh, ¿quieres una galleta?"
+    },
+    "WH0pDg": {
+        "en-US": "[Devries]\nAs long as you mix everything well, just like last time, you won't fail!",
+        "pt-BR": "[Devries]\nSe misturar tudo direitinho, como da última vez, não tem como dar errado!",
+        "es-ES": "[Devries]\nSi mezclas bien los ingredientes como la última vez, no habrá ningún problema."
+    },
+    "WX0pDg": {
+        "en-US": "[Devries]\nNow, shall we make some fertilizer?",
+        "pt-BR": "[Devries]\nEntão, vamos preparar o fertilizante?",
+        "es-ES": "[Devries]\nEntonces, ¿preparamos el fertilizante?"
+    },
+    "Wn0pDg": {
+        "en-US": "[Devries]\nThe fertilizer refining option added to the Ultra-Fast Cultivator behind me will make the fertilizer automatically!\nGo choose the ingredients you want to use at the laboratory table!",
+        "pt-BR": "[Devries]\nA opção de refinar fertilizantes adicionada à máquina de cultivo ultrarrápido, aqui atrás, vai preparar tudo automaticamente!\nVá até a bancada de experimentos e escolha os ingredientes que quer usar!",
+        "es-ES": "[Devries]\nLa opción de refinamiento de fertilizantes añadida a la máquina de cultivo ultrarrápido que está detrás de mí se encargará de prepararlo automáticamente.\nVe a la mesa de experimentos y elige los ingredientes que vas a utilizar."
+    },
+    "W30pDg": {
+        "en-US": "[Devries]\nPour the contents of the beaker into the Ultra-Fast Cultivator over here!",
+        "pt-BR": "[Devries]\nDespeje o conteúdo do béquer nesta máquina de cultivo ultrarrápido!",
+        "es-ES": "[Devries]\nVierte el contenido del vaso de precipitados en la máquina de cultivo ultrarrápido que está aquí."
+    },
+    "XH0pDg": {
+        "en-US": "[Devries]\nOnce you've mixed the fertilizer into the potting soil, I'll give you the seed you chose earlier!",
+        "pt-BR": "[Devries]\nQuando você misturar o fertilizante ao substrato, vou entregar a semente que escolheu antes!",
+        "es-ES": "[Devries]\nCuando mezcles el fertilizante con el sustrato de cultivo, te daré la semilla que elegiste antes."
+    },
+    "XX0pDg": {
+        "en-US": "[Devries]\nGo prepare a nutrient solution at the laboratory table!",
+        "pt-BR": "[Devries]\nVá preparar a solução nutritiva na bancada de experimentos!",
+        "es-ES": "[Devries]\nVe a preparar la solución nutritiva en la mesa de experimentos."
+    },
+    "Xn0pDg": {
+        "en-US": "[Devries]\nAhh! I told you not to bring that over here!\nSpray it on the plant over there!\nDon't open the lid yet...!",
+        "pt-BR": "[Devries]\nAh! Eu disse para não trazer isso para cá!\nAplique nas plantas ali!\nNão abra a tampa ainda...!",
+        "es-ES": "[Devries]\n¡Ah! ¡Te dije que no trajeras eso aquí!\nRocíalo sobre las plantas de allí.\n¡Todavía no abras la tapa...!"
+    },
+    "X30pDg": {
+        "en-US": "[Devries]\nPopo, you did it!\nYou've grown a wonderful plant!",
+        "pt-BR": "[Devries]\nPopo, você conseguiu!\nCultivou uma planta magnífica!",
+        "es-ES": "[Devries]\n¡Popo, lo logramos!\n¡Has cultivado una planta magnífica!"
+    },
+    "YH0pDg": {
+        "en-US": "[Devries]\nIt's grown into such a fragrant Mandragora!\nIt's all thanks to your care and dedication, Popo!",
+        "pt-BR": "[Devries]\nEla cresceu e se tornou uma Mandrágora muito perfumada!\nTudo graças ao seu cuidado, Popo!",
+        "es-ES": "[Devries]\n¡Ha crecido hasta convertirse en una Mandrágora muy fragante!\n¡Todo gracias a tus cuidados, Popo!"
+    },
+    "YX0pDg": {
+        "en-US": "[Devries]\nSee how much fun growing plants can be?\nThank you for taking my class!\nAnd here's your last cookie for today!",
+        "pt-BR": "[Devries]\nViu como cultivar plantas é divertido?\nObrigado por participar da aula!\nE este é o último biscoitinho de hoje!",
+        "es-ES": "[Devries]\n¡Así de divertido es cultivar plantas!\n¡Gracias por asistir a la clase!\nY esta es la última galleta de hoy."
+    },
+    "Yn0pDg": {
+        "en-US": "Crunch.",
+        "pt-BR": "Croc!",
+        "es-ES": "Crujido."
+    },
+    "Y30pDg": {
+        "en-US": "Ink: Great job! Now come talk to me!",
+        "pt-BR": "Ink: Bom trabalho! Agora venha falar comigo!",
+        "es-ES": "Ink: ¡Buen trabajo! ¡Ahora ven a hablar conmigo!"
+    },
+    "ZH0pDg": {
+        "en-US": "[Devries]\nIt's grown into such a cute and lively Live Peach Tree!\nYou made the right choices, Popo! That was excellent work!",
+        "pt-BR": "[Devries]\nEla cresceu e se tornou uma Árvore da Vida tão fofinha e cheia de energia!\nSuas escolhas foram certeiras, Popo. Foi uma excelente experiência prática!",
+        "es-ES": "[Devries]\n¡Se ha convertido en un Árbol de la Vida tan adorable y lleno de energía!\n¡Tomaste las decisiones correctas, Popo! ¡Fue una práctica excelente!"
+    },
+    "ZX0pDg": {
+        "en-US": "[Devries]\nWhat a Nepenthes with such beautiful tentacles! Look at them! They're so strong and beautiful!\nYour nutrient solution made it even more beautiful, Popo!",
+        "pt-BR": "[Devries]\nQue Nepenthes com tentáculos lindos! Olhe só esses tentáculos, são tão fortes e bonitos!\nSua solução nutritiva realçou ainda mais a beleza dela, Popo!",
+        "es-ES": "[Devries]\n¡Qué Nepenthes tan hermoso, con esos tentáculos tan bonitos! ¡Mira esos tentáculos, son realmente resistentes y hermosos!\n¡Tu solución nutritiva ha realzado aún más su belleza, Popo!"
+    },
+    "Zn0pDg": {
+        "en-US": "[Devries]\nIt's been a while since I've seen such a charming Drosera!\nYour care and dedication helped this Drosera grow strong, Popo!",
+        "pt-BR": "[Devries]\nFaz tempo que não vejo uma Drosera tão encantadora!\nFoi graças aos seus cuidados que esta Drosera cresceu tão forte, Popo!",
+        "es-ES": "[Devries]\n¡Hacía mucho que no veía una Drosera tan encantadora!\n¡Gracias a tus cuidados, Popo, ha crecido una Drosera fuerte!"
+    },
+    "Z30pDg": {
+        "en-US": "[Devries]\nA Poison Spore? How on earth did you manage that?\nOf course, I know the answer, but this ingenious cultivation is all thanks to your skills, Popo!",
+        "pt-BR": "[Devries]\nUm Poison Spore?! O que será que você fez para conseguir isso?\nÉ claro que sei a resposta, mas esse cultivo tão criativo é mérito seu, Popo!",
+        "es-ES": "[Devries]\n¡¿Un Poison Spore?! ¿Qué hiciste exactamente para conseguirlo?\nPor supuesto, yo sé la respuesta, ¡pero este cultivo tan ingenioso es fruto de tu talento, Popo!"
+    },
+    "aH0pDg": {
+        "en-US": "[Devries]\nLook at this! It's a sturdy Geographer!\nYour skills are truly second to none, Popo!",
+        "pt-BR": "[Devries]\nOlhe só! É um Geographer muito robusto!\nSua habilidade é excepcional, Popo!",
+        "es-ES": "[Devries]\n¡Mira esto, es un Geographer muy resistente!\n¡Tu habilidad es incomparable, Popo!"
+    },
+    "aX0pDg": {
+        "en-US": "[Devries]\nWhat a magnificent Rafflesia! Its colors are so vivid and rich!\nThis is your achievement, Popo! You should be proud!",
+        "pt-BR": "[Devries]\nQue Rafflesia magnífica! Tem um brilho vivo e uma cor intensa!\nEssa conquista é sua, Popo. Pode comemorar!",
+        "es-ES": "[Devries]\n¡Es una Rafflesia magnífica! Tiene un aspecto brillante y colores intensos.\n¡Este es tu logro, Popo! Puedes sentirte muy feliz."
+    },
+    "an0pDg": {
+        "en-US": "[Devries]\nWhat's this? It's a very sturdy-looking Spore!\nDo you like Spores too, Popo? You really should visit me in Lighthalzen sometime!",
+        "pt-BR": "[Devries]\nO que temos aqui? Parece um Spore muito robusto!\nVocê também gosta de Spores, Popo? Então venha me visitar em Lighthalzen qualquer dia!",
+        "es-ES": "[Devries]\n¿Qué es esto? Parece un Spore muy robusto.\n¿A ti también te gustan los Spore, Popo? ¡Definitivamente tienes que visitarme en Lighthalzen algún día!"
+    },
+    "a30pDg": {
+        "en-US": "[Devries]\nYou managed to grow such a cute Muscipular! You've got talent, Popo!\nLiving surrounded by plants isn't so bad, you know!",
+        "pt-BR": "[Devries]\nVocê conseguiu cultivar uma Muscipular tão fofinha! Você tem talento, Popo!\nViver cercado de plantas também não é nada mal!",
+        "es-ES": "[Devries]\n¡Has conseguido cultivar una Muscipular tan adorable! ¡Tienes talento, Popo!\nVivir rodeado de plantas tampoco está nada mal."
+    },
+    "bH0pDg": {
+        "en-US": "[Devries]\nThis is... a beautiful Flora!\nYou have a talent for growing beautiful Flora, Popo! You really should keep growing plants!",
+        "pt-BR": "[Devries]\nEsta é... uma Flora muito bonita!\nVocê tem talento para cultivar uma Flora tão linda! Popo, você realmente deveria se dedicar ao cultivo de plantas!",
+        "es-ES": "[Devries]\nEsto es... una Flora muy bonita.\n¡Tienes talento para cultivar Flora tan hermosas! Definitivamente deberías dedicarte a cultivar plantas, Popo."
+    },
+    "bX0pDg": {
+        "en-US": "[Devries]\nMuka can make a lovely ornamental plant, too!\nAs long as it stays calm, that is. Look! Your careful attention helped it grow into such a well-behaved plant, Popo!",
+        "pt-BR": "[Devries]\nA Muka também serve como planta ornamental!\nDesde que fique quietinha, claro! Olhe só, ela cresceu bem comportada graças aos seus cuidados, Popo!",
+        "es-ES": "[Devries]\n¡Los Muka también sirven como plantas ornamentales!\nSiempre que se queden quietecitos. ¡Mira! Gracias a tus cuidados, Popo, este ha crecido muy tranquilo."
+    },
+    "bn0pDg": {
+        "en-US": "[Devries]\nYou've grown a sturdy Wormtail!\nIt's a long-lasting plant, perfect for decoration!",
+        "pt-BR": "[Devries]\nCresceu um Wormtail bem robusto!\nÉ uma planta muito duradoura. Ótima para decoração!",
+        "es-ES": "[Devries]\n¡Ha crecido un Wormtail muy resistente!\nEs una planta muy duradera. ¡Ideal como planta ornamental!"
+    },
+    "b30pDg": {
+        "en-US": "[Devries]\nThis is... a rather creepy Flora!\nGrowing a Flora exactly as it's supposed to grow is no easy feat!",
+        "pt-BR": "[Devries]\nEsta é... uma Flora repugnante!\nConseguir cultivar uma Flora exatamente como deveria crescer não é nada fácil!",
+        "es-ES": "[Devries]\nEsto es... una Flora espeluznante.\n¡Has conseguido cultivar una Flora siguiendo el método tradicional! No es nada fácil."
+    },
+    "cH0pDg": {
+        "en-US": "[Devries]\nYou managed to grow something that looks like a Pitaya! You really are talented, Popo!\nHow about pursuing this path? You could start your own flower farm!",
+        "pt-BR": "[Devries]\nVocê conseguiu criar uma planta com a aparência de uma Pitaya! Você realmente tem talento, Popo!\nQue tal seguir essa carreira? Você poderia abrir um viveiro de flores!",
+        "es-ES": "[Devries]\n¡Has conseguido crear una planta con apariencia de Pitaya! ¡Sabía que tenías talento, Popo!\n¿Qué te parece? ¿No sería buena idea que siguieras por este camino? ¡Podrías abrir un vivero de flores!"
+    },
+    "cX0pDg": {
+        "en-US": "[Devries]\nA bush... A bush.\nI understand what you were thinking, Popo.\nBut bushes are cute, so it's all good!",
+        "pt-BR": "[Devries]\nUm arbusto... Um arbusto.\nEntendo o que você estava pensando, Popo.\nMas tudo bem, porque arbustos são fofinhos!",
+        "es-ES": "[Devries]\nUn arbusto... Un arbusto.\nEntiendo lo que estabas pensando, Popo.\nPero los arbustos son adorables, así que no pasa nada."
+    },
+    "cn0pDg": {
+        "en-US": "[Devries]\nSee how much fun growing plants can be?\nThank you for taking my class!\nNext time, let's try growing a plant with more distinctive characteristics!",
+        "pt-BR": "[Devries]\nViu como cultivar plantas é divertido?\nObrigado por participar da aula!\nDa próxima vez, vamos tentar cultivar plantas com características mais especiais!",
+        "es-ES": "[Devries]\n¡Así de divertido es cultivar plantas!\n¡Gracias por asistir a la clase!\nLa próxima vez, intenta cultivar una planta con características más especiales."
+    },
+    "c30pDg": {
+        "en-US": "Devries: See you at the next class!",
+        "pt-BR": "Devries: Até a próxima aula!",
+        "es-ES": "Devries: ¡Hasta la próxima clase!"
+    },
+    "dH0pDg": {
+        "en-US": "Ink",
+        "pt-BR": "Ink",
+        "es-ES": "Ink"
+    },
+    "dX0pDg": {
+        "en-US": "[Ink]\nHello!\nThis is your first time taking \"Practical Plant Cultivation,\" right?",
+        "pt-BR": "[Ink]\nOlá!\nÉ sua primeira vez na aula de 'Cultivo Prático de Plantas', não é?",
+        "es-ES": "[Ink]\n¡Hola!\nEs tu primera vez en 'Práctica de cultivo de plantas', ¿verdad?"
+    },
+    "dn0pDg": {
+        "en-US": "[Ink]\nToday, you'll get to experience planting seeds at the Genetic Laboratory and observing them until they grow into plants.\nIf you've ever struggled to grow plants or flowers, this is a great opportunity to learn about ornamental plants firsthand!",
+        "pt-BR": "[Ink]\nHoje, no Laboratório de Geneticistas, você vai experimentar plantar sementes e observar seu desenvolvimento até que se tornem plantas!\nSe você já tentou cultivar plantas ou flores, mas não conseguiu os resultados que queria, esta será uma ótima oportunidade para aprender na prática sobre plantas ornamentais!",
+        "es-ES": "[Ink]\nHoy experimentarás el proceso de plantar una semilla y observar su crecimiento en el laboratorio de los Genetistas.\nSi alguna vez intentaste cultivar plantas o flores sin mucho éxito, ¡esta será una excelente oportunidad para aprender sobre las plantas ornamentales mediante la práctica!"
+    },
+    "d30pDg": {
+        "en-US": "[Ink]\nYour instructor is waiting for you inside.\nCome on, come on! Head on in!",
+        "pt-BR": "[Ink]\nO instrutor está esperando lá dentro!\nVamos, vamos! Entre!",
+        "es-ES": "[Ink]\nEl instructor te está esperando adentro.\n¡Vamos, vamos! ¡Adelante!"
+    },
+    "eH0pDg": {
+        "en-US": "^FF0000Warning!^000000\n^FF0000If you leave the laboratory before finishing the book, you will have to start reading it again from the beginning. Be careful when moving around.^000000",
+        "pt-BR": "^FF0000Atenção!^000000\n^FF0000Se sair do laboratório sem ler o livro até o final, será necessário lê-lo novamente desde o início. Tenha cuidado ao se deslocar.^000000",
+        "es-ES": "^FF0000¡Atención!^000000\n^FF0000Si sales del laboratorio sin leer el libro hasta el final, tendrás que volver a leerlo desde el principio. Ten cuidado al desplazarte.^000000"
+    },
+    "eX0pDg": {
+        "en-US": "[Ink]\nWelcome back!\nInstructor Devries is waiting for you inside!\nCome on, head on in!",
+        "pt-BR": "[Ink]\nVocê voltou!\nO professor Devries está esperando lá dentro!\nVamos, entre!",
+        "es-ES": "[Ink]\n¡Has vuelto!\n¡Devries te está esperando adentro!\n¡Vamos, adelante!"
+    },
+    "en0pDg": {
+        "en-US": "[Ink]\nHead on inside!",
+        "pt-BR": "[Ink]\nEntre!",
+        "es-ES": "[Ink]\n¡Adelante!"
+    },
+    "e30pDg": {
+        "en-US": "[Ink]\nYour instructor is waiting for you inside.",
+        "pt-BR": "[Ink]\nO instrutor está esperando lá dentro.",
+        "es-ES": "[Ink]\nEl instructor te está esperando adentro."
+    },
+    "fH0pDg": {
+        "en-US": "[Ink]\nYou've grown such a big plant!\nI bet you never knew you had such a talent!\nHere, let me reward you for growing such a magnificent plant!\nBut...",
+        "pt-BR": "[Ink]\nVocê conseguiu cultivar uma planta enorme!\nAposto que nem imaginava ter tanto talento!\nAqui está uma recompensa pela sua conquista de cultivar uma planta magnífica!\nMas...",
+        "es-ES": "[Ink]\n¡Has cultivado una planta enorme!\nSeguro que ni tú imaginabas que tenías semejante talento.\nBien, aquí tienes una recompensa por tu logro de cultivar una planta magnífica.\nPero..."
+    },
+    "fX0pDg": {
+        "en-US": "[Ink]\nHow would you like to receive your EXP?\nYou can convert it into an <ITEM>[Potion]<INFO>101404</INFO></ITEM> that stores EXP, but you'll receive less than if you claim the EXP right now.",
+        "pt-BR": "[Ink]\nComo você prefere receber a EXP?\nTambém posso converter a EXP em uma <ITEM>[Poção]<INFO>101404</INFO></ITEM> que armazena experiência, mas a quantidade será menor do que se você receber a EXP agora.",
+        "es-ES": "[Ink]\n¿Cómo quieres recibir la EXP?\nTambién puedes convertirla en una <ITEM>[Poción]<INFO>101404</INFO></ITEM> que almacena EXP, pero recibirás menos cantidad que si la recibes directamente ahora."
+    },
+    "fn0pDg": {
+        "en-US": "Receive EXP Now",
+        "pt-BR": "Receber EXP agora",
+        "es-ES": "Recibir EXP ahora"
+    },
+    "f30pDg": {
+        "en-US": "Convert to Potion",
+        "pt-BR": "Converter em poção",
+        "es-ES": "Convertir en poción"
+    },
+    "gH0pDg": {
+        "en-US": "[Ink]\nLet's see... Oh, dear.\nUnfortunately, adventurers below Lv. 130 cannot receive their EXP as a potion.\nPlease receive your EXP directly for now!",
+        "pt-BR": "[Ink]\nDeixe-me ver... Ah, não!\nInfelizmente, quem está abaixo do nível 130 não pode receber a EXP em forma de poção.\nPor enquanto, receba a EXP diretamente!",
+        "es-ES": "[Ink]\nVeamos... ¡Vaya!\nLamentablemente, quienes tengan un nivel inferior a 130 no pueden recibir la EXP en forma de poción.\n¡Por ahora, recibe la EXP directamente!"
+    },
+    "gX0pDg": {
+        "en-US": "[Ink]\nWould you like to return to the library?",
+        "pt-BR": "[Ink]\nQuer voltar para a biblioteca?",
+        "es-ES": "[Ink]\n¿Quieres regresar a la biblioteca?"
+    },
+    "gn0pDg": {
+        "en-US": "[Ink]\nAll right, here we go...!",
+        "pt-BR": "[Ink]\nEntão, vamos lá...!",
+        "es-ES": "[Ink]\n¡Entonces, vamos...!"
+    },
+    "g30pDg": {
+        "en-US": "[Ink]\nWould you like to look around some more?",
+        "pt-BR": "[Ink]\nQuer explorar mais um pouquinho?",
+        "es-ES": "[Ink]\n¿Quieres seguir explorando un poco más?"
+    },
+    "hH0pDg": {
+        "en-US": "Devries's Research Paper",
+        "pt-BR": "Artigo Científico de Devries",
+        "es-ES": "Artículo de investigación de Devries"
+    },
+    "hX0pDg": {
+        "en-US": "..It's an incredibly lengthy research paper on plant cultivation, and while it's informative, it can be summed up in one sentence: Spores are cute.\nIt doesn't seem very helpful.",
+        "pt-BR": "..É um artigo extremamente longo sobre o cultivo de plantas, com informações educativas, mas que, resumido em uma frase, apenas diz que os Spores são fofinhos.\nParece que não vai ajudar muito.",
+        "es-ES": "..Es un artículo de investigación muy extenso sobre el cultivo de plantas, con contenido educativo, pero, si se resumiera en una sola línea, solo diría que los Spore son adorables.\nParece que no será de mucha ayuda."
+    },
+    "hn0pDg": {
+        "en-US": "..You can't understand a single word of it.",
+        "pt-BR": "..Não dá para entender absolutamente nada do conteúdo.",
+        "es-ES": "..No entiendo absolutamente nada de lo que dice."
+    },
+    "h30pDg": {
+        "en-US": "..It's an excellent, informative research paper on growing plants without exhausting the soil, but it can be summed up in one sentence: Spores are cute.\nIt doesn't seem very helpful in this situation.",
+        "pt-BR": "..É um artigo científico excelente e educativo sobre como cultivar plantas sem esgotar o solo, mas que, resumido em uma frase, apenas diz que os Spores são fofinhos.\nParece que não vai ajudar muito nesta situação.",
+        "es-ES": "..Es un excelente artículo de investigación sobre cómo cultivar plantas sin agotar el suelo, con contenido educativo, pero, si se resumiera en una sola línea, solo diría que los Spore son adorables.\nParece que no será de mucha ayuda en esta situación."
+    },
+    "iH0pDg": {
+        "en-US": "Fertilizer Making for Beginners",
+        "pt-BR": "Como Fazer Fertilizantes para Iniciantes",
+        "es-ES": "Preparación de fertilizantes para principiantes"
+    },
+    "iX0pDg": {
+        "en-US": "You cannot proceed with the quest because you are carrying too many items. -",
+        "pt-BR": "Não é possível prosseguir com a missão porque você está carregando itens demais. -",
+        "es-ES": "No puedes continuar con la misión porque llevas demasiados objetos. -"
+    },
+    "in0pDg": {
+        "en-US": "-Fertilizer Making for Beginners--",
+        "pt-BR": "-Como Fazer Fertilizantes para Iniciantes--",
+        "es-ES": "-Preparación de fertilizantes para principiantes--"
+    },
+    "i30pDg": {
+        "en-US": "Would you like to read this book?",
+        "pt-BR": "Deseja ler este livro?",
+        "es-ES": "¿Quieres leer este libro?"
+    },
+    "jH0pDg": {
+        "en-US": "Read",
+        "pt-BR": "Ler",
+        "es-ES": "Leer"
+    },
+    "jX0pDg": {
+        "en-US": "Don't Read",
+        "pt-BR": "Não ler",
+        "es-ES": "No leer"
+    },
+    "jn0pDg": {
+        "en-US": "Fertilizer Making for Beginners",
+        "pt-BR": "Como Fazer Fertilizantes para Iniciantes",
+        "es-ES": "Preparación de fertilizantes para principiantes"
+    },
+    "j30pDg": {
+        "en-US": "Compiled by the Genetic Laboratory",
+        "pt-BR": "Organizado pelo Laboratório de Geneticistas",
+        "es-ES": "Compilado por el Laboratorio de Genetista"
+    },
+    "kH0pDg": {
+        "en-US": "...When making fertilizer, important factors include whether it contains the essential nutrients, whether it is compatible with the soil, and so on.\nHowever, this study focuses on producing more noticeable results to make plant cultivation more accessible to beginners.",
+        "pt-BR": "...Ao preparar fertilizantes, é importante verificar se contêm os nutrientes essenciais, se são compatíveis com o solo, entre outros fatores.\nEntretanto, o objetivo desta pesquisa é proporcionar efeitos mais evidentes, facilitando o cultivo para quem está tendo seu primeiro contato com as plantas.",
+        "es-ES": "...Al preparar fertilizantes, es importante considerar si contienen los nutrientes esenciales, si son compatibles con el suelo, entre otros factores.\nSin embargo, esta investigación se centra en obtener efectos más evidentes, con el objetivo de facilitar el acceso al cultivo de plantas a quienes se inician en esta actividad."
+    },
+    "kX0pDg": {
+        "en-US": "Although plants require various nutrients, the portion of Devries's research provided as instructional material for Fantasy Book limits the variables to 5 types, considering the nature of the research and the beginner-level audience.\nWhile the resulting plants may differ in appearance, each seed actually grows into a predetermined plant. This research aims to alter the appearance of ornamental plants through different types of nutrients, not to grow entirely different plants.",
+        "pt-BR": "Existem diversos tipos de nutrientes necessários, mas, considerando as características da pesquisa de Devries apresentada como material didático do Livro Fantástico e o fato de que os usuários são iniciantes, os fatores variáveis foram limitados a 5 tipos.\nEmbora as plantas resultantes tenham aparências diferentes, cada semente produz uma planta de espécie predeterminada. Esta pesquisa busca modificar a aparência das plantas ornamentais conforme os tipos de nutrientes utilizados, e não cultivar espécies diferentes.",
+        "es-ES": "Existen diversos tipos de nutrientes necesarios, pero la parte de la investigación de Devries que se presenta como material didáctico del Libro de Ilusiones limita los factores variables a 5 tipos, teniendo en cuenta las características de la investigación y que los usuarios son principiantes.\nLas plantas obtenidas al crecer solo presentan diferencias de apariencia, ya que cada semilla produce una planta predeterminada. Esta investigación busca modificar la forma de las plantas ornamentales según el tipo de nutrientes, no cultivar especies diferentes."
+    },
+    "kn0pDg": {
+        "en-US": "Therefore, the names of the plants are not particularly important. However, Devries, an outstanding researcher at our laboratory and the developer of these seeds, named them as follows:\nThe plant grown from the Elongated Seed is called Nini,\nthe plant grown from the Round Seed is called Lulu,\nand the plant grown from the Cube-Shaped Seed is called Tutu. However, Devries has trouble remembering names and refers to the seeds by their shapes instead. Please keep this in mind.",
+        "pt-BR": "Portanto, os nomes das plantas não são tão importantes, mas Devries, um dos talentos excepcionais do nosso laboratório e responsável pelo desenvolvimento dessas sementes, deu a elas os seguintes nomes:\nA planta que cresce da semente alongada se chama Nini,\na da semente redonda se chama Lulu,\ne a da semente cúbica se chama Tutu. Entretanto, como Devries não tem boa memória para nomes, costuma chamar as sementes apenas por seus formatos. Tenha isso em mente.",
+        "es-ES": "Por lo tanto, los nombres de las plantas no son especialmente importantes, pero Devries, una persona de gran talento de nuestro laboratorio y responsable del desarrollo de estas semillas, les dio los siguientes nombres:\nLa planta que crece de la semilla alargada se llama Nini;\nla de la semilla redonda, Lulu;\ny la de la semilla cúbica, Tutu. Sin embargo, Devries tiene dificultades para recordar los nombres y se refiere a las semillas por su forma. Téngase esto en cuenta."
+    },
+    "k30pDg": {
+        "en-US": "By conducting the practical exercises with Devries, participants should be able to obtain results without much difficulty.\n For example, applying fertilizer made from Jellopy, Star Dust, Insect Feeler, and Poisonous Maculata Herb to an Elongated Seed, along with a nutrient solution containing Red Liquid, will produce Nini in the form of a Wormtail.\nOther experiments conducted at the laboratory have produced plants resembling Flora, Poison Spore, Mandragora, Nepenthes, and others.\nAccording to the developer, Devries, the 3 types of seeds can theoretically produce 15 types of mimic plants that can be grown at home.",
+        "pt-BR": "Ao realizar a atividade prática com Devries, será possível obter resultados sem grandes dificuldades.\n Por exemplo, ao aplicar em uma semente alongada um fertilizante feito de Jellopy, Areia Estelar de Bruxa, Antena de Inseto e Erva Venenosa Maculata, junto com uma solução nutritiva preparada com Líquido Vermelho, crescerá uma Nini com a aparência de um Wormtail.\nAlém disso, os experimentos realizados no laboratório produziram plantas com a aparência de Flora, Poison Spore, Mandrágora e Nepenthes, entre outras.\nSegundo Devries, responsável pelo projeto, as 3 variedades de sementes permitem, teoricamente, cultivar em casa 15 tipos de plantas miméticas.",
+        "es-ES": "La práctica con Devries permitirá obtener resultados sin demasiada dificultad.\nPor ejemplo, si se aplica a una semilla alargada un fertilizante elaborado con Jellopy, Arena Estelar de Bruja, Antena de Insecto y Hierba Venenosa Maculata, junto con una solución nutritiva a la que se haya añadido líquido rojo, crecerá una Nini con apariencia de Wormtail.\nAdemás, los experimentos realizados en el laboratorio dieron como resultado plantas con apariencia de Flora, Poison Spore, Mandrágora y Nepenthes, entre otras.\nSegún Devries, responsable de su diseño, las 3 variedades de semillas permitirían cultivar en casa, en teoría, 15 tipos de plantas que imitan la apariencia de otras especies."
+    },
+    "lH0pDg": {
+        "en-US": "Devries is enthusiastic about the possibility of introducing new research to Fantasy Book based on participant feedback.\nThis research will be useful not only to all Genetics, but also to adventurers who want to enjoy fond memories and observe plants at home. ...",
+        "pt-BR": "Devries está muito animado com a possibilidade de incluir novas pesquisas no Livro Fantástico com base nas opiniões dos participantes.\nEsta pesquisa será útil não apenas para todos os Geneticistas, mas também para aventureiros que desejam cultivar boas lembranças e observar plantas em casa. ...",
+        "es-ES": "Devries muestra gran entusiasmo ante la posibilidad de incorporar nuevas investigaciones al Libro de Ilusiones según los comentarios de los participantes.\nEsta investigación será útil no solo para todos los Genetic, sino también para los aventureros que deseen revivir recuerdos y observar plantas en casa. ..."
+    },
+    "lX0pDg": {
+        "en-US": "-------------------------\n<FONT SIZE = 12>References: Soleido Pram. (AW859). Continental Botany. Rune-Midgarts: Alchemist Association Press.</FONT>",
+        "pt-BR": "-------------------------\n<FONT SIZE = 12>Referência bibliográfica: Soleido Pram. (AW859). Botânica Continental. Rune-Midgarts: Editora da Associação dos Alquimistas.</FONT>",
+        "es-ES": "-------------------------\n<FONT SIZE = 12>Referencia bibliográfica: Soleido Pram. (AW859). Botánica continental. Rune-Midgarts: Editorial de la Asociación de Alquimistas.</FONT>"
+    },
+    "ln0pDg": {
+        "en-US": "[Devries]\nBeing able to read a book inside another book! The library really has come up with some fascinating technology!\nI can't wait to see what kinds of books they'll create next!",
+        "pt-BR": "[Devries]\nPoder ler um livro dentro de outro livro! A biblioteca realmente desenvolveu uma tecnologia muito interessante!\nEstou ansioso para descobrir que outros livros vão criar no futuro!",
+        "es-ES": "[Devries]\n¡Permitir leer un libro dentro de otro libro! La biblioteca ha desarrollado una tecnología realmente fascinante.\nTengo muchas ganas de ver qué libros crearán en el futuro."
+    },
+    "l30pDg": {
+        "en-US": "[Devries]\nNow then, Popo! If you've read enough, shall we try mixing the ingredients?\nLet's get to work at the laboratory table!",
+        "pt-BR": "[Devries]\nPopo, agora que já leu o suficiente, vamos preparar a mistura?\nVamos trabalhar na bancada de experimentos!",
+        "es-ES": "[Devries]\nBien, Popo, si ya leíste lo suficiente, ¿qué tal si empezamos a mezclar los ingredientes?\nVamos a trabajar en la mesa de experimentos."
+    },
+    "mH0pDg": {
+        "en-US": "Studying requires mental preparation.",
+        "pt-BR": "É preciso se preparar mentalmente para estudar.",
+        "es-ES": "Para estudiar, primero hay que prepararse mentalmente."
+    },
+    "mX0pDg": {
+        "en-US": "Laboratory Table",
+        "pt-BR": "Bancada de Experimentos",
+        "es-ES": "Mesa de experimentos"
+    },
+    "mn0pDg": {
+        "en-US": "Let's read \"Fertilizer Making for Beginners\" first.",
+        "pt-BR": "Primeiro, é melhor ler o livro 'Como Fazer Fertilizantes para Iniciantes'.",
+        "es-ES": "Primero, ve a leer el libro 'Preparación de fertilizantes para principiantes'."
+    },
+    "m30pDg": {
+        "en-US": "[Devries]\nAll right, Popo!\nWe're going to combine the fertilizer ingredients based on what you've learned from the book.\nI've prepared everything you'll need, so don't worry!",
+        "pt-BR": "[Devries]\nMuito bem, Popo!\nVamos combinar os ingredientes do fertilizante com base no que você leu no livro!\nJá preparei tudo de que precisamos, então não se preocupe!",
+        "es-ES": "[Devries]\nBien, Popo.\nVamos a combinar los ingredientes del fertilizante basándonos en lo que dice el libro.\nYa preparé todo lo necesario, así que no te preocupes."
+    },
+    "nH0pDg": {
+        "en-US": "[Devries]\nWhat would you like to put into that beaker first?\nChoose from the ingredients gathered over there. I won't take any of your own items, Popo!",
+        "pt-BR": "[Devries]\nEntão, o que você quer colocar primeiro naquele béquer?\nEscolha entre os ingredientes que deixei ali. Não vou pegar nada do seu inventário, Popo!",
+        "es-ES": "[Devries]\nEntonces, ¿qué quieres poner primero en ese vaso de precipitados?\nElige entre los ingredientes que dejé allí. No voy a quitarte los tuyos, Popo."
+    },
+    "nX0pDg": {
+        "en-US": "Jellopy",
+        "pt-BR": "Jellopy",
+        "es-ES": "Jellopy"
+    },
+    "nn0pDg": {
+        "en-US": "Bird Feather",
+        "pt-BR": "Pena de Ave",
+        "es-ES": "Pluma de Ave"
+    },
+    "n30pDg": {
+        "en-US": "Sticky Mucus",
+        "pt-BR": "Líquido Pegajoso",
+        "es-ES": "Líquido Pegajoso"
+    },
+    "oH0pDg": {
+        "en-US": "Devries's Leftover Cookie",
+        "pt-BR": "Biscoito que Devries Deixou pela Metade",
+        "es-ES": "Galleta a medio comer de Devries"
+    },
+    "oX0pDg": {
+        "en-US": "[Devries]\nWhat would you like to add second?",
+        "pt-BR": "[Devries]\nO que vamos colocar em segundo lugar?",
+        "es-ES": "[Devries]\n¿Qué ponemos en segundo lugar?"
+    },
+    "on0pDg": {
+        "en-US": "Star Dust",
+        "pt-BR": "Areia Estelar de Bruxa",
+        "es-ES": "Arena Estelar de Bruja"
+    },
+    "o30pDg": {
+        "en-US": "Moth Dust",
+        "pt-BR": "Pó de Asa de Mariposa",
+        "es-ES": "Polvo de Alas de Polilla"
+    },
+    "pH0pDg": {
+        "en-US": "Old Tree Root",
+        "pt-BR": "Raiz de Árvore Velha",
+        "es-ES": "Raíz de Árbol Viejo"
+    },
+    "pX0pDg": {
+        "en-US": "Devries's Leftover Chocolate Chip Cookie",
+        "pt-BR": "Biscoito com Gotas de Chocolate que Devries Deixou pela Metade",
+        "es-ES": "Galleta con chispas de chocolate a medio comer de Devries"
+    },
+    "pn0pDg": {
+        "en-US": "[Devries]\nWhat would you like to add third?",
+        "pt-BR": "[Devries]\nO que vamos colocar em terceiro lugar?",
+        "es-ES": "[Devries]\n¿Qué ponemos en tercer lugar?"
+    },
+    "p30pDg": {
+        "en-US": "Insect Feeler",
+        "pt-BR": "Antena de Inseto",
+        "es-ES": "Antena de Insecto"
+    },
+    "qH0pDg": {
+        "en-US": "Goat Horn",
+        "pt-BR": "Chifre de Cabra",
+        "es-ES": "Cuerno de Cabra"
+    },
+    "qX0pDg": {
+        "en-US": "Dorsal Fin",
+        "pt-BR": "Barbatana Dorsal",
+        "es-ES": "Aleta Dorsal"
+    },
+    "qn0pDg": {
+        "en-US": "Devries's Leftover Black Tea Cookie",
+        "pt-BR": "Biscoito de Chá Preto que Devries Deixou pela Metade",
+        "es-ES": "Galleta de té negro a medio comer de Devries"
+    },
+    "q30pDg": {
+        "en-US": "[Devries]\nWhat would you like to add fourth?",
+        "pt-BR": "[Devries]\nO que vamos colocar em quarto lugar?",
+        "es-ES": "[Devries]\n¿Qué ponemos en cuarto lugar?"
+    },
+    "rH0pDg": {
+        "en-US": "Poisonous Maculata Herb",
+        "pt-BR": "Erva Venenosa Maculata",
+        "es-ES": "Hierba Venenosa Maculata"
+    },
+    "rX0pDg": {
+        "en-US": "Poisonous Ceratum Herb",
+        "pt-BR": "Erva Venenosa Ceratum",
+        "es-ES": "Hierba Venenosa Ceratum"
+    },
+    "rn0pDg": {
+        "en-US": "Poisonous Nerium Herb",
+        "pt-BR": "Erva Venenosa Nerium",
+        "es-ES": "Hierba Venenosa Nerium"
+    },
+    "r30pDg": {
+        "en-US": "Devries's Leftover Sablé Cookie",
+        "pt-BR": "Biscoito Sablé que Devries Deixou pela Metade",
+        "es-ES": "Galleta sablé a medio comer de Devries"
+    },
+    "sH0pDg": {
+        "en-US": "[Devries]\nGreat...\nNow we'll put everything in the beaker into the Ultra-Fast Cultivator and activate Fertilizer Mode!\nCome over here, Popo!",
+        "pt-BR": "[Devries]\nMuito bem...\nAgora vamos colocar todo o conteúdo deste béquer na máquina de cultivo ultrarrápido e ativar o modo de produção de fertilizante!\nPopo, venha para cá!",
+        "es-ES": "[Devries]\nMuy bien...\nAhora vamos a verter todo el contenido de este vaso de precipitados en la máquina de cultivo ultrarrápido y activar el modo de fertilizante.\nVen por aquí, Popo."
+    },
+    "sX0pDg": {
+        "en-US": "[Devries]\nCome over here, Popo!\nWe're going to activate the Ultra-Fast Cultivator!",
+        "pt-BR": "[Devries]\nPopo, venha para cá!\nVamos ligar a máquina de cultivo ultrarrápido!",
+        "es-ES": "[Devries]\nVen por aquí, Popo.\nVamos a poner en marcha la máquina de cultivo ultrarrápido."
+    },
+    "sn0pDg": {
+        "en-US": "[Devries]\nMaking a nutrient solution isn't difficult!\nJust choose one of the many herbs you see around this laboratory, add it to a reagent bottle containing a prepared diluent, and then... add the dissolving solution!\nIf you'd like to learn more about herbs, refer to \"The World's Easiest Alchemy\" over there.",
+        "pt-BR": "[Devries]\nPreparar a solução nutritiva não tem nada de difícil!\nVamos escolher uma das muitas ervas que você vê neste laboratório, colocá-la no frasco de reagente que já contém a solução diluente e depois... adicionar a solução dissolvente!\nSe quiser saber mais sobre as ervas, consulte o livro 'A Alquimia Mais Fácil do Mundo', que deixei ali!",
+        "es-ES": "[Devries]\nPreparar la solución nutritiva no tiene ninguna dificultad.\nEn un frasco de reactivos que ya contiene una solución diluyente, añadiremos una de las muchas hierbas que ves en este laboratorio... y después agregaremos una solución disolvente.\nSi quieres saber más sobre las hierbas, consulta el libro 'La alquimia más fácil del mundo' que está allí."
+    },
+    "s30pDg": {
+        "en-US": "[Devries]\nFirst, think about which nutrients the plant you've grown might be lacking, Popo, and choose an herb that could provide them!",
+        "pt-BR": "[Devries]\nPrimeiro, pense em quais nutrientes estão faltando à planta que você cultivou, Popo, e escolha uma erva que possa suprir essa deficiência!",
+        "es-ES": "[Devries]\nPrimero, piensa en qué nutrientes podrían faltarle a la planta que has cultivado, Popo, y elige una hierba que pueda compensar esa carencia."
+    },
+    "tH0pDg": {
+        "en-US": "[Devries]\nNow, shall we bring your chosen herb to the laboratory table and make the nutrient solution?",
+        "pt-BR": "[Devries]\nEntão, que tal levar a erva escolhida até a bancada de experimentos e começar a preparar a solução?",
+        "es-ES": "[Devries]\nBien, ¿qué tal si llevas la hierba que quieras a la mesa de experimentos y empezamos a preparar la solución?"
+    },
+    "tX0pDg": {
+        "en-US": "[Devries]\nThere should be a book called \"The World's Easiest Alchemy\" somewhere near the laboratory table.\nUse it as a reference to choose an herb for your nutrient solution!",
+        "pt-BR": "[Devries]\nDeve haver um livro chamado 'A Alquimia Mais Fácil do Mundo' em algum lugar perto da bancada de experimentos!\nConsulte o livro e escolha uma erva para preparar a solução nutritiva!",
+        "es-ES": "[Devries]\nCerca de la mesa de experimentos debería haber un libro titulado 'La alquimia más fácil del mundo'.\nConsúltalo y elige una hierba para preparar la solución nutritiva."
+    },
+    "tn0pDg": {
+        "en-US": "[Devries]\nHow was the book? Pretty easy, right?\nNow you can use the plants in this laboratory!\nChoose one and bring it to the laboratory table!",
+        "pt-BR": "[Devries]\nO que achou do livro? Muito fácil, né?\nAgora você pode usar as plantas deste laboratório!\nEscolha uma e leve até a bancada de experimentos!",
+        "es-ES": "[Devries]\n¿Qué te pareció el libro? Muy fácil, ¿verdad?\nAhora puedes utilizar las plantas de este laboratorio.\nElige una y llévala a la mesa de experimentos."
+    },
+    "t30pDg": {
+        "en-US": "[Devries]\nAll right... See that slightly larger reagent bottle over there?\nPut your fresh ingredients inside. If the leaves are too big, crumple them up. Just find a way to fit them in!\nNow, see the dropper next to it?",
+        "pt-BR": "[Devries]\nMuito bem...\nPegue o ingrediente fresco e coloque naquele frasco de reagente um pouco maior, está vendo?\nSe as folhas forem grandes, amasse-as para caber. Dê um jeito de colocá-las lá dentro!\nAgora, está vendo o conta-gotas ao lado?",
+        "es-ES": "[Devries]\nMuy bien... Toma el ingrediente fresco. ¿Ves ese frasco de reactivos un poco más grande?\nSi las hojas son grandes, arrúgalas para meterlas. Intenta introducirlas como puedas.\nAhora, ¿ves el gotero que está al lado?"
+    },
+    "uH0pDg": {
+        "en-US": "[Devries]\nYou're going to drip the liquid from the dropper onto the herb.\nJust five drops, slowly!\nDon't worry. Even if it splashes, your hands won't melt, Popo!",
+        "pt-BR": "[Devries]\nVamos pingar o líquido do conta-gotas sobre as ervas!\nApenas cinco gotas, devagar!\nNão se preocupe. Mesmo que respingue, suas mãos não vão derreter, Popo!",
+        "es-ES": "[Devries]\nVamos a echar el líquido del gotero sobre la hierba.\nSolo cinco gotas, lentamente.\nNo te preocupes. Aunque te salpique, no se te derretirán las manos, Popo."
+    },
+    "uX0pDg": {
+        "en-US": "Melt??",
+        "pt-BR": "Derreter??",
+        "es-ES": "¡¡¿Se me van a derretir?!!"
+    },
+    "un0pDg": {
+        "en-US": "[Devries]\nOf course, making something anyone can do comes with risks!\nBut it's okay! I'm here, after all!",
+        "pt-BR": "[Devries]\nÉ claro que existem riscos quando tentamos fazer algo que qualquer pessoa possa realizar!\nMas está tudo bem. Afinal, estou aqui!",
+        "es-ES": "[Devries]\nPara que cualquiera pueda hacerlo, naturalmente hay que correr ciertos riesgos.\nPero no te preocupes. Estoy aquí para ayudarte."
+    },
+    "u30pDg": {
+        "en-US": "But you're so far away!?",
+        "pt-BR": "Mas você está longe!?",
+        "es-ES": "¡¡¿Pero si estás lejos?!!"
+    },
+    "vH0pDg": {
+        "en-US": "[Devries]\nGood... Slowly now.\nFive drops, slowly. One, two, three...",
+        "pt-BR": "[Devries]\nMuito bem... Devagar.\nCinco gotas, bem devagar. Uma, duas, três...",
+        "es-ES": "[Devries]\nMuy bien... Despacio.\nCinco gotas, lentamente. Una, dos, tres..."
+    },
+    "vX0pDg": {
+        "en-US": "[Devries]\nFour, five. Good job!\nNow put the dropper back, close the reagent bottle, and shake it gently.\nOnce you notice a smell, bring it over here!",
+        "pt-BR": "[Devries]\nQuatro, cinco. Muito bem, você conseguiu!\nAgora coloque o conta-gotas de volta no lugar, tampe o frasco de reagente e agite suavemente!\nQuando começar a sentir um cheiro, traga o frasco até aqui!",
+        "es-ES": "[Devries]\nCuatro, cinco. Muy bien, ¡lo hiciste excelente!\nAhora deja el gotero en su lugar, tapa el frasco de reactivos y agítalo suavemente.\nCuando empiece a desprender olor, tráelo aquí."
+    },
+    "vn0pDg": {
+        "en-US": "..",
+        "pt-BR": "..",
+        "es-ES": ".."
+    },
+    "v30pDg": {
+        "en-US": "..\n…",
+        "pt-BR": "..\n...",
+        "es-ES": "..\n..."
+    },
+    "wH0pDg": {
+        "en-US": "..\n...\n...",
+        "pt-BR": "..\n...\n...",
+        "es-ES": "..\n...\n..."
+    },
+    "wX0pDg": {
+        "en-US": "..\n...\n...\nA sour smell begins to emerge.",
+        "pt-BR": "..\n...\n...\nUm cheiro azedo começou a surgir.",
+        "es-ES": "..\n...\n...\nEmpezó a sentirse un olor agrio."
+    },
+    "wn0pDg": {
+        "en-US": "[Devries]\nJudging by the look on your face, Popo, I think it's ready!\nNow, shall we spray the nutrient solution?",
+        "pt-BR": "[Devries]\nPela sua expressão, Popo, parece que está pronto!\nEntão, vamos aplicar a solução nutritiva?",
+        "es-ES": "[Devries]\nPor la expresión de Popo, parece que ya está listo.\nEntonces, ¿qué tal si rociamos el fertilizante líquido?"
+    },
+    "w30pDg": {
+        "en-US": "Ultra-Fast Cultivator",
+        "pt-BR": "Máquina de Cultivo Ultrarrápido",
+        "es-ES": "Cultivador ultrarrápido"
+    },
+    "xH0pDg": {
+        "en-US": "[Devries]\nNow pour the contents of that beaker into the Ultra-Fast Cultivator over here.\nSince this is a class, I'll let you have the honor of pressing the button, Popo!\nHere, this button!",
+        "pt-BR": "[Devries]\nAgora despeje o conteúdo daquele béquer nesta máquina de cultivo ultrarrápido!\nComo esta é uma aula, vou dar a você o privilégio de apertar o botão, Popo!\nAqui, é este botão!",
+        "es-ES": "[Devries]\nAhora vierte el contenido de ese vaso de precipitados en este cultivador ultrarrápido.\nComo esto es una clase, le daré a Popo el honor de presionar el botón.\nAquí está. Es este botón."
+    },
+    "xX0pDg": {
+        "en-US": "[Fertilizer Refining Option]",
+        "pt-BR": "[Opção de Refino de Fertilizante]",
+        "es-ES": "[Opciones de refinación de fertilizante]"
+    },
+    "xn0pDg": {
+        "en-US": "Clunk, clunk.\n...",
+        "pt-BR": "Clanc, clanc.\n...",
+        "es-ES": "Clac, clac.\n..."
+    },
+    "x30pDg": {
+        "en-US": "[Devries]\nPopo, you've made some excellent fertilizer!\nNow, mix it into the potting soil back there.\nThe soil is soft, so it should mix in nicely!",
+        "pt-BR": "[Devries]\nPopo, você conseguiu fazer um fertilizante excelente!\nAgora, misture isso ao substrato que está ali atrás.\nComo a terra é macia, vai ser fácil misturar!",
+        "es-ES": "[Devries]\n¡Popo, preparaste un fertilizante excelente!\nAhora mézclalo con la tierra de cultivo que está allá atrás.\nLa tierra es suave, así que se mezclará fácilmente."
+    },
+    "yH0pDg": {
+        "en-US": "Plant Encyclopedia",
+        "pt-BR": "Enciclopédia de Plantas",
+        "es-ES": "Enciclopedia de plantas"
+    },
+    "yX0pDg": {
+        "en-US": "The World's Easiest Alchemy (Revised Edition)\nBy Bob Rose",
+        "pt-BR": "A Alquimia Mais Fácil do Mundo (Edição Revisada)\nPor Bob Rose",
+        "es-ES": "La alquimia más fácil del mundo (edición revisada)\nPor Bob Rose"
+    },
+    "yn0pDg": {
+        "en-US": "Animals",
+        "pt-BR": "Animais",
+        "es-ES": "Animales"
+    },
+    "y30pDg": {
+        "en-US": "Plants",
+        "pt-BR": "Plantas",
+        "es-ES": "Plantas"
+    },
+    "zH0pDg": {
+        "en-US": "Minerals",
+        "pt-BR": "Minerais",
+        "es-ES": "Minerales"
+    },
+    "zX0pDg": {
+        "en-US": "Other",
+        "pt-BR": "Outros",
+        "es-ES": "Otros"
+    },
+    "zn0pDg": {
+        "en-US": "...Alchemy involving animals is incredibly simple for anyone to perform.\nPlace the animal(s) you wish to perform alchemy on atop a white tray, imagine the desired transformation three times in your mind, and then perform alchemy.\nIt's that easy.",
+        "pt-BR": "...A alquimia com animais é tão simples que qualquer pessoa pode praticá-la.\nBasta colocar o animal ou os animais que deseja usar na alquimia sobre uma bandeja branca, imaginar três vezes o resultado da transformação e, então, realizar a alquimia.\nMuito fácil.",
+        "es-ES": "...La alquimia con animales es tan sencilla que cualquiera puede practicarla.\nSolo hay que colocar al animal o los animales que se deseen transformar sobre una bandeja blanca, imaginar tres veces el resultado deseado y luego realizar la alquimia.\nAsí de fácil."
+    },
+    "z30pDg": {
+        "en-US": "...The animals commonly used in alchemy may be endangered due to indiscriminate capture by alchemists, so they will not be listed here.",
+        "pt-BR": "...Os animais mais utilizados na alquimia podem estar ameaçados de extinção devido à captura indiscriminada por alquimistas. Por isso, não serão mencionados aqui.",
+        "es-ES": "...Se omitirán los animales más utilizados en la alquimia, ya que podrían estar en peligro de extinción debido a las capturas indiscriminadas de los alquimistas."
+    },
+    "0H0pDg": {
+        "en-US": "...Alchemy involving plants is so easy that even a young child can do it.\nPlace the plant(s) you wish to perform alchemy on atop a table, use simple tools to break or cut them and join them together, and then perform alchemy.\nWhat an amazing method.",
+        "pt-BR": "...A alquimia com plantas é tão fácil que até uma criança consegue praticá-la.\nBasta colocar a planta ou as plantas que deseja usar na alquimia sobre uma mesa, quebrá-las ou cortá-las com ferramentas simples, unir suas partes e, então, realizar a alquimia.\nUm método realmente extraordinário.",
+        "es-ES": "...La alquimia con plantas es tan sencilla que incluso un niño pequeño puede practicarla.\nSolo hay que colocar las plantas que se deseen transformar sobre una mesa, romperlas o cortarlas con herramientas sencillas, unirlas entre sí y luego realizar la alquimia.\nEs un método realmente extraordinario."
+    },
+    "0X0pDg": {
+        "en-US": "...Plants commonly used in alchemy include the Bigi Bigi Plant, known for its enormous size; the Muka Tree, which is delicate inside but covered in sharp thorns; and the Bogi Bush, which grows at an astonishing rate but can only survive by parasitizing other living things.\n......",
+        "pt-BR": "...Entre as plantas mais utilizadas na alquimia estão a Vigivigi, famosa por seu tamanho gigantesco, a Árvore Muca, que possui um interior frágil, mas espinhos afiados, e o Arbusto Bogi, que cresce extraordinariamente rápido, mas só consegue sobreviver parasitando outros seres vivos.\n......",
+        "es-ES": "...Entre las plantas más utilizadas en la alquimia se encuentran la hierba Bigibigi, famosa por su enorme tamaño; el árbol Muka, de interior delicado pero provisto de espinas afiladas; y el arbusto Bogi, que crece a una velocidad extraordinaria, pero solo puede sobrevivir como parásito de otros seres vivos.\n......"
+    },
+    "0n0pDg": {
+        "en-US": "...The fruit of the Bigi Bigi Plant is adorable, so be sure to see it at least once.\nBoiling the thorns of the Muka Tree and using the resulting liquid as fertilizer is said to enhance the beauty of plants. Keep this in mind, and be careful not to prick yourself when collecting them.",
+        "pt-BR": "...Os frutos da Vigivigi são adoráveis, então vale a pena vê-los pelo menos uma vez.\nDizem que ferver os espinhos da Árvore Muca e usá-los como fertilizante aumenta a beleza das plantas. Vale a pena experimentar. Tome cuidado para não se espetar durante a coleta.",
+        "es-ES": "...Los frutos de la hierba Bigibigi son adorables, así que no dejes de verlos al menos una vez.\nSe dice que hervir las espinas del árbol Muka para usarlas como fertilizante aumenta la belleza de las plantas, así que vale la pena tenerlo en cuenta. Ten cuidado de no pincharte al recolectarlas."
+    },
+    "030pDg": {
+        "en-US": "Recent studies have revealed that the Bogi Bush not only grows rapidly but also enhances the fragrance of the plants it parasitizes.\n...",
+        "pt-BR": "Pesquisas recentes revelaram que o Arbusto Bogi não apenas cresce rapidamente, mas também intensifica a fragrância da planta que parasita.\n...",
+        "es-ES": "Investigaciones recientes han revelado que el arbusto Bogi no solo crece rápidamente, sino que también intensifica el aroma de las plantas que parasita.\n..."
+    },
+    "1H0pDg": {
+        "en-US": "...Aole Tura is not a commonly used ingredient, but despite its appearance, its fruit contains various toxins, so it is sometimes used in carefully measured amounts.",
+        "pt-BR": "...A Aolethura não é um ingrediente muito utilizado, mas, apesar de sua aparência, seus frutos contêm diversas toxinas. Por isso, às vezes é utilizada em doses controladas.",
+        "es-ES": "...La Aoletyu no es un material de uso común, pero, a pesar de su apariencia, sus frutos contienen diversas toxinas, por lo que a veces se utiliza en dosis controladas."
+    },
+    "1X0pDg": {
+        "en-US": "Congra is popular among certain enthusiasts because grafting a specific part of its large leaves onto a Muka Tree is said to produce a bizarre, otherworldly growth.",
+        "pt-BR": "A Congra é popular entre alguns entusiastas porque, ao enxertar determinadas partes de suas folhas grandes na Árvore Muca, ela cresce assumindo formas bizarras que parecem não ser deste mundo.",
+        "es-ES": "La Congra es popular entre algunos aficionados porque, al injertar ciertas partes de sus grandes hojas en un árbol Muka, crece y adquiere una apariencia tan extraña que parece de otro mundo."
+    },
+    "1n0pDg": {
+        "en-US": "...Alchemy involving minerals is a method beginners often turn to.\nPlace the mineral(s) you wish to perform alchemy on inside a beautifully crafted box, sing whatever song comes to mind twice, and then perform alchemy.\nIt's an incredibly easy method.",
+        "pt-BR": "...A alquimia com minerais é um método bastante procurado por iniciantes.\nBasta colocar o mineral ou os minerais que deseja usar na alquimia dentro de uma caixa lindamente trabalhada, cantar duas vezes uma música que vier à mente e, então, realizar a alquimia.\nUm método extremamente fácil.",
+        "es-ES": "...La alquimia con minerales es un método al que los principiantes pueden recurrir fácilmente.\nSolo hay que colocar los minerales que se deseen transformar en una caja bellamente decorada, cantar dos veces la primera canción que venga a la mente y luego realizar la alquimia.\nEs un método increíblemente sencillo."
+    },
+    "130pDg": {
+        "en-US": "...The mineral most commonly used in alchemy is Phracon, which is relatively inexpensive.",
+        "pt-BR": "...O mineral mais utilizado na alquimia é o Phracon, que não pesa muito no bolso.",
+        "es-ES": "...El mineral más utilizado en la alquimia es el Pracon, ya que resulta bastante económico."
+    },
+    "2H0pDg": {
+        "en-US": "...Alchemy is the easiest thing in the world.\nEvery week, I demonstrate cobalt-blue mineral alchemy before my students, and they always reward me with thunderous applause.\nI'm certain that you'll be drawn into the world of alchemy as soon as you read this book.",
+        "pt-BR": "...A alquimia é a coisa mais fácil do mundo.\nToda semana, faço uma demonstração de alquimia com minerais de cor azul-cobalto diante dos meus alunos e sempre recebo aplausos calorosos.\nTenho certeza de que vocês também vão se apaixonar pelo mundo da alquimia assim que começarem a ler este livro.",
+        "es-ES": "...La alquimia es lo más fácil del mundo.\nCada semana, hago una demostración de alquimia con minerales de color azul cobalto frente a mis alumnos, quienes siempre me reciben con una ovación entusiasta.\nEstoy seguro de que ustedes también quedarán fascinados con el mundo de la alquimia en cuanto lean este libro."
+    },
+    "2X0pDg": {
+        "en-US": "Potting Soil",
+        "pt-BR": "Substrato",
+        "es-ES": "Tierra de cultivo"
+    },
+    "2n0pDg": {
+        "en-US": "[Devries]\nPopo, we need to make the fertilizer first!",
+        "pt-BR": "[Devries]\nPopo, primeiro precisamos fazer o fertilizante!",
+        "es-ES": "[Devries]\nPopo, primero tenemos que preparar el fertilizante."
+    },
+    "230pDg": {
+        "en-US": "You thoroughly mixed the fertilizer matured by the Ultra-Fast Cultivator into the soil.\n...It smells a little unpleasant.",
+        "pt-BR": "O fertilizante maturado pela Máquina de Cultivo Ultrarrápido foi bem misturado à terra.\n...Está com um cheiro um pouco desagradável.",
+        "es-ES": "Se mezcló bien con la tierra el fertilizante madurado en el cultivador ultrarrápido.\n...Desprende un olor un poco desagradable."
+    },
+    "3H0pDg": {
+        "en-US": "[Devries]\nNow, shall we plant the seed?\nI wonder how this seed will grow!",
+        "pt-BR": "[Devries]\nEntão, vamos plantar a semente?\nComo será que essa semente vai crescer?",
+        "es-ES": "[Devries]\nEntonces, ¿qué tal si plantamos la semilla?\n¿Cómo crecerá esta semilla?"
+    },
+    "3X0pDg": {
+        "en-US": "You took the seed you chose earlier from Devries, buried it in the potting soil, and carefully covered it with soil.",
+        "pt-BR": "Recebi de Devries a semente que havia escolhido antes, enterrei-a no substrato e a cobri bem com terra.",
+        "es-ES": "Recibiste de Devries la semilla que habías elegido antes, la enterraste en la tierra de cultivo y la cubriste bien con tierra."
+    },
+    "3n0pDg": {
+        "en-US": "[Devries]\nGreat... Now let's water it, walk around it, and dance!",
+        "pt-BR": "[Devries]\nMuito bem... Agora vamos regar, dar uma volta ao redor e dançar!",
+        "es-ES": "[Devries]\nMuy bien... Ahora vamos a regarla, dar vueltas a su alrededor y bailar."
+    },
+    "330pDg": {
+        "en-US": "Dance??",
+        "pt-BR": "Dançar??",
+        "es-ES": "¿¡Bailar!?"
+    },
+    "4H0pDg": {
+        "en-US": "[Devries]\nJust kidding!\nNow, sprinkle all the water from this watering can evenly over the soil.",
+        "pt-BR": "[Devries]\nEstou brincando.\nAgora, espalhe toda a água deste regador de maneira uniforme.",
+        "es-ES": "[Devries]\nEs una broma.\nAhora distribuye uniformemente toda el agua de esta regadera."
+    },
+    "4X0pDg": {
+        "en-US": "You startled me...",
+        "pt-BR": "Que susto...",
+        "es-ES": "¡Qué susto...!"
+    },
+    "4n0pDg": {
+        "en-US": "The watering can Devries handed you doesn't contain that much water.",
+        "pt-BR": "O regador que Devries me entregou não contém tanta água assim.",
+        "es-ES": "La regadera que te entregó Devries no contiene demasiada agua."
+    },
+    "430pDg": {
+        "en-US": "[Devries]\nTime for a drink of water~",
+        "pt-BR": "[Devries]\nHora de beber água~",
+        "es-ES": "[Devries]\n¡Es hora de beber agua~!"
+    },
+    "5H0pDg": {
+        "en-US": "[Devries]\nPopo, what did you put in there?\nThis sprout is unusually sturdy!\nI have a good feeling that it'll grow into a strong plant, whatever it is!\nWe'll find out once we use the nutrient solution, right?\nCome on, Popo. Let's head back to the experiment table.",
+        "pt-BR": "[Devries]\nPopo, o que você colocou aí?\nO broto está estranhamente robusto.\nNão sei o que é, mas tenho um bom pressentimento de que vai crescer uma planta bem resistente!\nVamos descobrir o resultado usando o suplemento nutritivo, certo?\nVamos, Popo. Voltemos à bancada de experimentos.",
+        "es-ES": "[Devries]\nPopo, ¿qué le pusiste?\nEl brote está extrañamente robusto.\n¡No sé qué será, pero tengo el presentimiento de que crecerá una planta muy resistente!\n¿Podremos ver el resultado si usamos el suplemento nutritivo?\nVamos, Popo. Regresemos a la mesa de experimentos."
+    },
+    "5X0pDg": {
+        "en-US": "[Devries]\nHmm, it looks like it didn't get quite enough nutrients.\nBut that's okay! We'll make a nutrient solution in the next step.\nCome on, Popo. Let's head back to the experiment table.",
+        "pt-BR": "[Devries]\nHmm, parece que faltaram alguns nutrientes.\nMas tudo bem. Na próxima etapa, vamos preparar um suplemento nutritivo.\nVamos, Popo. Voltemos à bancada de experimentos.",
+        "es-ES": "[Devries]\nMmm, parece que le faltaron algunos nutrientes.\nPero no pasa nada. En el siguiente paso prepararemos un suplemento nutritivo.\nVamos, Popo. Regresemos a la mesa de experimentos."
+    },
+    "5n0pDg": {
+        "en-US": "[Devries]\nPopo, you've done an amazing job growing such a sturdy sprout!\nNow, let's make a nutrient solution to help it keep growing strong.\nCome on, Popo. Let's head back to the experiment table.",
+        "pt-BR": "[Devries]\nPopo, você conseguiu cultivar um broto tão forte! Impressionante!\nEntão, vamos preparar um suplemento nutritivo para que ele continue crescendo bem.\nVamos, Popo. Voltemos à bancada de experimentos.",
+        "es-ES": "[Devries]\n¡Popo, es increíble que hayas cultivado un brote tan fuerte!\nEntonces, preparemos un suplemento nutritivo para que siga creciendo bien.\nVamos, Popo. Regresemos a la mesa de experimentos."
+    },
+    "530pDg": {
+        "en-US": "[Devries]\nGreat, Popo! An adorable little sprout has appeared!\nNow, let's make a nutrient solution to help it keep growing strong.\nCome on, Popo. Let's head back to the experiment table.",
+        "pt-BR": "[Devries]\nMuito bem, Popo. Nasceu um brotinho adorável.\nEntão, vamos preparar um suplemento nutritivo para que ele continue crescendo bem.\nVamos, Popo. Voltemos à bancada de experimentos.",
+        "es-ES": "[Devries]\n¡Muy bien, Popo! Ha brotado una plantita adorable.\nEntonces, preparemos un suplemento nutritivo para que siga creciendo bien.\nVamos, Popo. Regresemos a la mesa de experimentos."
+    },
+    "6H0pDg": {
+        "en-US": "[Devries]\nHmm, we planted a seed, but a spore grew instead!\nI can sense its incredible vitality.\nWe'll find out what happens once we use the nutrient solution, right?\nCome on, Popo. Let's head back to the experiment table.",
+        "pt-BR": "[Devries]\nHmm, plantamos uma semente, mas nasceu um esporo.\nSinto uma força vital incrível.\nVamos descobrir o resultado usando o suplemento nutritivo, certo?\nVamos, Popo. Voltemos à bancada de experimentos.",
+        "es-ES": "[Devries]\nMmm, plantamos una semilla, pero creció una espora.\nSe siente una gran vitalidad.\n¿Podremos ver el resultado si usamos el suplemento nutritivo?\nVamos, Popo. Regresemos a la mesa de experimentos."
+    },
+    "6X0pDg": {
+        "en-US": "[Devries]\nNow, let's make the nutrient solution at the experiment table.",
+        "pt-BR": "[Devries]\nAgora, vamos preparar o suplemento nutritivo na bancada de experimentos.",
+        "es-ES": "[Devries]\nAhora preparemos el suplemento nutritivo en la mesa de experimentos."
+    },
+    "6n0pDg": {
+        "en-US": "Wilted Sprout",
+        "pt-BR": "Broto Murcho",
+        "es-ES": "Brote marchito"
+    },
+    "630pDg": {
+        "en-US": "[Devries]\nOpen the bottle cap...\nWait! Let me move a little farther away before you open it...",
+        "pt-BR": "[Devries]\nAbra a tampa do frasco...\nEspere um pouquinho! Só abra depois que eu me afastar mais...",
+        "es-ES": "[Devries]\nAbre la tapa del frasco...\nEspera un momento. Deja que me aleje un poco más antes de abrirlo..."
+    },
+    "7H0pDg": {
+        "en-US": "[Devries]\nGreat! You can open it now.\nSlowly pour the contents into the soil in a circle around the sprout.\nTry not to get any on the leaves.",
+        "pt-BR": "[Devries]\nMuito bem. Agora pode abrir.\nDespeje lentamente o conteúdo na terra, fazendo um círculo ao redor do broto.\nÉ melhor evitar que caia nas folhas.",
+        "es-ES": "[Devries]\nMuy bien. Ya puedes abrirlo.\nVierte lentamente el contenido sobre la tierra, formando un círculo alrededor del brote.\nEs mejor que no toque las hojas."
+    },
+    "7X0pDg": {
+        "en-US": "Slowly...",
+        "pt-BR": "Devagar...",
+        "es-ES": "Despacio..."
+    },
+    "7n0pDg": {
+        "en-US": "[Devries]\nGood. Slowly...\nSlowly...\nThat's it...",
+        "pt-BR": "[Devries]\nMuito bem. Devagar...\nDevagar...\nMuito bem...",
+        "es-ES": "[Devries]\nMuy bien. Despacio...\nDespacio...\nMuy bien..."
+    },
+    "730pDg": {
+        "en-US": "[Devries]\nGood. Slowly...\nSlowly...\nThat's it... All done!",
+        "pt-BR": "[Devries]\nMuito bem. Devagar...\nDevagar...\nMuito bem... Pronto.",
+        "es-ES": "[Devries]\nMuy bien. Despacio...\nDespacio...\nMuy bien... Listo."
+    },
+    "8H0pDg": {
+        "en-US": "[Devries]\nNow, all we need to do is expose it to light, and it'll be fully grown!\nNormally, growing ornamental plants takes a lot of time and care, but this process is all about growing them the \"easy\" way!",
+        "pt-BR": "[Devries]\nAgora é só expor a planta à luz para concluir o cultivo.\nNormalmente, cultivar plantas ornamentais exige muito tempo e cuidado, mas este processo serve justamente para cultivá-las de maneira \"fácil\"!",
+        "es-ES": "[Devries]\nAhora solo falta exponerla a la luz para completar el cultivo.\nNormalmente, cultivar plantas ornamentales requiere mucho tiempo y cuidados, ¡pero este procedimiento está diseñado para cultivarlas de forma 'sencilla'!"
+    },
+    "8X0pDg": {
+        "en-US": "[Devries]\nThat's why we're practicing every step, from preparing fertilizer and nutrient solutions to adjusting the light intensity!",
+        "pt-BR": "[Devries]\nÉ por isso que estamos praticando todas as etapas, desde a preparação do fertilizante e do suplemento nutritivo até o controle da intensidade da luz.",
+        "es-ES": "[Devries]\nPor eso estamos practicando todos los pasos, desde la preparación del fertilizante y el suplemento nutritivo hasta el ajuste de la intensidad de la luz."
+    },
+    "8n0pDg": {
+        "en-US": "[Devries]\nAnother great thing about this course is that you can repeat the hands-on exercises as many times as you like!",
+        "pt-BR": "[Devries]\nOutra vantagem deste curso é que você pode repetir os exercícios práticos quantas vezes quiser!",
+        "es-ES": "[Devries]\n¡Otro atractivo de este curso es que puedes repetir las prácticas tantas veces como quieras!"
+    },
+    "830pDg": {
+        "en-US": "[Devries]\nI've already calculated the amount of light needed based on everything we've done so far.\nSince this is a type of seed you've never seen before, Popo, it would take you a long time to calculate it yourself.\nTrust me, and let's keep going!",
+        "pt-BR": "[Devries]\nJá calculei a quantidade de luz necessária para esta etapa do processo.\nComo é a primeira vez que você vê esse tipo de semente, Popo, levaria muito tempo para fazer os cálculos.\nConfie em mim e vamos continuar assim!",
+        "es-ES": "[Devries]\nYa calculé la cantidad de luz necesaria para el proceso que hemos seguido hasta ahora.\nComo es un tipo de semilla que nunca has visto, Popo, te llevaría mucho tiempo hacer los cálculos.\n¡Confía en mí y sigamos adelante!"
+    },
+    "9H0pDg": {
+        "en-US": "[Devries]\nShall we give it some light now?\nI've already calculated the light intensity, so it should grow quickly after just a little exposure.",
+        "pt-BR": "[Devries]\nEntão, vamos expor a planta à luz?\nComo já calculei a quantidade de luz, basta expô-la por um instante para que cresça rapidamente.",
+        "es-ES": "[Devries]\nEntonces, ¿qué tal si la exponemos a la luz?\nYa calculé la cantidad de luz, así que crecerá rápidamente con solo exponerla un momento."
+    },
+    "9X0pDg": {
+        "en-US": "[Devries]\nNow then... Popo.\nI'm so excited to see what kind of plant your loving care has turned this seed into!\nLet's turn on the artificial sun for a moment!",
+        "pt-BR": "[Devries]\nBem... Popo.\nEstou ansioso para descobrir em que planta a semente se transformou graças aos seus cuidados.\nEntão, vou ligar o sol artificial por um instante!",
+        "es-ES": "[Devries]\nBueno... Popo.\n¡Me emociona descubrir en qué clase de planta se habrá convertido la semilla gracias a tus cuidados!\n¡Entonces encenderé el sol artificial por un momento!"
+    },
+    "9n0pDg": {
+        "en-US": "[Devries]\nPoof!!",
+        "pt-BR": "[Devries]\nPuf!!",
+        "es-ES": "[Devries]\n¡Puf!"
+    },
+    "930pDg": {
+        "en-US": "Sturdy Sprout",
+        "pt-BR": "Broto Forte",
+        "es-ES": "Brote robusto"
+    },
+    "+H0pDg": {
+        "en-US": "[Devries]\nNow, all we need to do is expose it to light, and it'll be fully grown!\nNormally, growing ornamental plants takes a lot of time and care, but this process is all about growing them the \"easy\" way!\nWe're practicing every step, from preparing fertilizer and nutrient solutions to adjusting the light intensity.",
+        "pt-BR": "[Devries]\nAgora é só expor a planta à luz para concluir o cultivo.\nNormalmente, cultivar plantas ornamentais exige muito tempo e cuidado, mas este processo serve justamente para cultivá-las de maneira \"fácil\"!\nEstamos praticando todas as etapas, desde a preparação do fertilizante e do suplemento nutritivo até o controle da intensidade da luz.",
+        "es-ES": "[Devries]\nAhora solo falta exponerla a la luz para completar el cultivo.\nNormalmente, cultivar plantas ornamentales requiere mucho tiempo y cuidados, ¡pero este procedimiento está diseñado para cultivarlas de forma 'sencilla'!\nEstamos practicando todos los pasos, desde la preparación del fertilizante y el suplemento nutritivo hasta el ajuste de la intensidad de la luz."
+    },
+    "+X0pDg": {
+        "en-US": "[Devries]\nI've already calculated the amount of light needed based on everything we've done so far.\nSince this is a type of seed you've never seen before, Popo, it would take you a long time to calculate it yourself.\nEven a 3-minute meal takes 30 minutes of preparation, but it's still called a 3-minute meal, right?",
+        "pt-BR": "[Devries]\nJá calculei a quantidade de luz necessária para esta etapa do processo.\nComo é a primeira vez que você vê esse tipo de semente, Popo, levaria muito tempo para fazer os cálculos.\nAté uma receita de 3 minutos pode exigir 30 minutos de preparação, mas continua sendo uma receita de 3 minutos, não é?",
+        "es-ES": "[Devries]\nYa calculé la cantidad de luz necesaria para el proceso que hemos seguido hasta ahora.\nComo es un tipo de semilla que nunca has visto, Popo, te llevaría mucho tiempo hacer los cálculos.\nAunque preparar los ingredientes de una comida de 3 minutos lleve 30 minutos, sigue siendo una comida de 3 minutos, ¿verdad?"
+    },
+    "+n0pDg": {
+        "en-US": "Ordinary Sprout",
+        "pt-BR": "Broto Comum",
+        "es-ES": "Brote común"
+    },
+    "+30pDg": {
+        "en-US": "Mushroom",
+        "pt-BR": "Cogumelo",
+        "es-ES": "Hongo"
+    },
+    "/H0pDg": {
+        "en-US": "Robust Sprout",
+        "pt-BR": "Broto Robusto",
+        "es-ES": "Brote vigoroso"
+    },
+    "/X0pDg": {
+        "en-US": "[Devries]\nGood. Slowly...\nSlowly...",
+        "pt-BR": "[Devries]\nMuito bem. Devagar...\nDevagar...",
+        "es-ES": "[Devries]\nMuy bien. Despacio...\nDespacio..."
+    },
+    "/n0pDg": {
+        "en-US": "Mandragora",
+        "pt-BR": "Mandragora",
+        "es-ES": "Mandragora"
+    },
+    "/30pDg": {
+        "en-US": "Live Peach Tree",
+        "pt-BR": "Árvore da Vida",
+        "es-ES": "Árbol de la vida"
+    },
+    "AH4pDg": {
+        "en-US": "Nepenthes",
+        "pt-BR": "Nepenthes",
+        "es-ES": "Nepenthes"
+    },
+    "AX4pDg": {
+        "en-US": "Drosera",
+        "pt-BR": "Drosera",
+        "es-ES": "Drosera"
+    },
+    "An4pDg": {
+        "en-US": "Poison Spore",
+        "pt-BR": "Esporo Venenoso",
+        "es-ES": "Poison Spore"
+    },
+    "A34pDg": {
+        "en-US": "Geographer",
+        "pt-BR": "Geógrafo",
+        "es-ES": "Geographer"
+    },
+    "BH4pDg": {
+        "en-US": "Rafflesia",
+        "pt-BR": "Rafflesia",
+        "es-ES": "Rafflesia"
+    },
+    "BX4pDg": {
+        "en-US": "Robust Spore",
+        "pt-BR": "Esporo Robusto",
+        "es-ES": "Espora vigorosa"
+    },
+    "Bn4pDg": {
+        "en-US": "Muscipular",
+        "pt-BR": "Muscipular",
+        "es-ES": "Muscipular"
+    },
+    "B34pDg": {
+        "en-US": "Flora",
+        "pt-BR": "Flora",
+        "es-ES": "Flora"
+    },
+    "CH4pDg": {
+        "en-US": "Muka",
+        "pt-BR": "Muka",
+        "es-ES": "Muka"
+    },
+    "CX4pDg": {
+        "en-US": "Wormtail",
+        "pt-BR": "Rabo de Verme",
+        "es-ES": "Wormtail"
+    },
+    "Cn4pDg": {
+        "en-US": "Pitaya",
+        "pt-BR": "Pitaya",
+        "es-ES": "Pitaya"
+    },
+    "C34pDg": {
+        "en-US": "Bush",
+        "pt-BR": "Arbusto",
+        "es-ES": "Arbusto"
+    },
+    "DH4pDg": {
+        "en-US": "Spore",
+        "pt-BR": "Esporo",
+        "es-ES": "Spore"
+    },
+    "DX4pDg": {
+        "en-US": "Wilted Spore",
+        "pt-BR": "Esporo Murcho",
+        "es-ES": "Espora marchita"
+    },
+    "Dn4pDg": {
+        "en-US": "Sturdy Spore",
+        "pt-BR": "Esporo Forte",
+        "es-ES": "Espora robusta"
+    },
+    "D34pDg": {
+        "en-US": "Bigi Bigi Plant",
+        "pt-BR": "Vigivigi",
+        "es-ES": "Hierba Bigibigi"
+    },
+    "EH4pDg": {
+        "en-US": "This plant is called the Bigi Bigi Plant because of its enormous size for a grass.\nUpon closer inspection, you notice some adorable blue fruit growing on it.",
+        "pt-BR": "É uma planta chamada Vigivigi por ser gigantesca para uma erva.\nOlhando mais de perto, dá para ver que ela tem frutinhos azuis adoráveis.",
+        "es-ES": "Es una hierba llamada Bigibigi por su tamaño extraordinariamente grande.\nAl observarla de cerca, se ven unos adorables frutos azules."
+    },
+    "EX4pDg": {
+        "en-US": "[Devries]\nThe Bigi Bigi Plant only flowers and bears fruit when the temperature, humidity, and light intensity are just right.\nIt grows well even in dry environments, but it won't flower unless the humidity is increased.",
+        "pt-BR": "[Devries]\nA Vigivigi só floresce e dá frutos quando a temperatura, a umidade e a quantidade de luz estão perfeitamente ajustadas.\nEla cresce bem até em lugares secos, mas não floresce se a umidade não for aumentada.",
+        "es-ES": "[Devries]\nLa hierba Bigibigi solo florece y da frutos cuando la temperatura, la humedad y la cantidad de luz son las adecuadas.\nCrece bien incluso en lugares secos, pero no florece si no se aumenta la humedad."
+    },
+    "En4pDg": {
+        "en-US": "[Devries]\nThis fruit is the pride of the Genetic Research Institute, carefully grown to just the right size in time for the filming date...",
+        "pt-BR": "[Devries]\nEste fruto é o orgulho do Laboratório Genérico, pois foi cultivado para atingir o tamanho ideal exatamente na data da filmagem...",
+        "es-ES": "[Devries]\nEste fruto es el orgullo del laboratorio de Genetista, ya que lo cultivamos hasta alcanzar el tamaño perfecto justo para la fecha de la filmación..."
+    },
+    "E34pDg": {
+        "en-US": "Are you done explaining?",
+        "pt-BR": "Já terminou a explicação?",
+        "es-ES": "¿Ya terminaste la explicación?"
+    },
+    "FH4pDg": {
+        "en-US": "Use as an ingredient.",
+        "pt-BR": "Usar como ingrediente.",
+        "es-ES": "Usarlo como material."
+    },
+    "FX4pDg": {
+        "en-US": "Do not use.",
+        "pt-BR": "Não usar.",
+        "es-ES": "No usarlo."
+    },
+    "Fn4pDg": {
+        "en-US": "[Devries]\nIt's hard to pick by hand, so I'll give you some scissors.",
+        "pt-BR": "[Devries]\nÉ difícil arrancar com as mãos, então vou te dar uma tesoura.",
+        "es-ES": "[Devries]\nEs difícil arrancarlo con las manos, así que te daré unas tijeras."
+    },
+    "F34pDg": {
+        "en-US": "You decided to use the fruit of the Bigi Bigi Plant as a fertilizer ingredient.",
+        "pt-BR": "Decidi usar o fruto da Vigivigi como ingrediente para o fertilizante.",
+        "es-ES": "Decidiste utilizar el fruto de la hierba Bigibigi como material para el fertilizante."
+    },
+    "GH4pDg": {
+        "en-US": "Maybe I should use something else?",
+        "pt-BR": "Será que é melhor usar outra coisa?",
+        "es-ES": "¿Será mejor usar otra cosa?"
+    },
+    "GX4pDg": {
+        "en-US": "Muka Tree",
+        "pt-BR": "Árvore Muca",
+        "es-ES": "Árbol Muka"
+    },
+    "Gn4pDg": {
+        "en-US": "This is a Muka Tree, with sharp thorns protecting its delicate body.",
+        "pt-BR": "É uma Árvore Muca, cujo corpo frágil é protegido por espinhos afiados.",
+        "es-ES": "Es un árbol Muka cuyo delicado cuerpo está protegido por espinas afiladas."
+    },
+    "G34pDg": {
+        "en-US": "[Devries]\nLong ago, people used to dry those thorns thoroughly and...",
+        "pt-BR": "[Devries]\nAntigamente, esses espinhos eram bem secos e...",
+        "es-ES": "[Devries]\nAntiguamente, esas espinas se secaban muy bien y..."
+    },
+    "HH4pDg": {
+        "en-US": "Dry them and...",
+        "pt-BR": "Secos e...",
+        "es-ES": "Se secaban y..."
+    },
+    "HX4pDg": {
+        "en-US": "[Devries]\nBoil them to make cold medicine, or so I've heard.\nBut there are plenty of better cold medicines now.\nThese days, they're better known as an additive for plant nutrient solutions.",
+        "pt-BR": "[Devries]\nDepois eram fervidos para fazer remédio contra resfriados.\nMas hoje existem muitos remédios melhores para resfriados.\nAtualmente, são mais conhecidos como aditivos para suplementos nutritivos de plantas.",
+        "es-ES": "[Devries]\nSe hervían para preparar un remedio contra el resfriado.\nPero ahora existen muchos medicamentos mejores para el resfriado.\nHoy en día son más conocidas como aditivo para suplementos nutritivos de plantas."
+    },
+    "Hn4pDg": {
+        "en-US": "[Devries]\nThey don't taste good, though.",
+        "pt-BR": "[Devries]\nNão têm gosto bom.",
+        "es-ES": "[Devries]\nNo saben bien."
+    },
+    "H34pDg": {
+        "en-US": "Oh, they don't...",
+        "pt-BR": "Ah, não têm...",
+        "es-ES": "Así que no saben bien..."
+    },
+    "IH4pDg": {
+        "en-US": "[Devries]\nBe careful not to hurt your hands.",
+        "pt-BR": "[Devries]\nTome cuidado para não machucar as mãos.",
+        "es-ES": "[Devries]\nTen cuidado de no lastimarte las manos."
+    },
+    "IX4pDg": {
+        "en-US": "You don't have to worry about me.",
+        "pt-BR": "Não precisa se preocupar.",
+        "es-ES": "No tienes que preocuparte."
+    },
+    "In4pDg": {
+        "en-US": "[Devries]\nWe wouldn't want Popo's blood getting mixed into the nutrient solution.",
+        "pt-BR": "[Devries]\nSeria um problema se o sangue de Popo se misturasse ao suplemento nutritivo.",
+        "es-ES": "[Devries]\nSería un problema si tu sangre se mezclara con el suplemento nutritivo, Popo."
+    },
+    "I34pDg": {
+        "en-US": "That's what you were worried about!?",
+        "pt-BR": "Era com isso que você estava preocupado!?",
+        "es-ES": "¿¡Eso era lo que te preocupaba!?"
+    },
+    "JH4pDg": {
+        "en-US": "You decided to use the Muka Tree as a fertilizer ingredient.",
+        "pt-BR": "Decidi usar a Árvore Muca como ingrediente para o fertilizante.",
+        "es-ES": "Decidiste utilizar el árbol Muka como material para el fertilizante."
+    },
+    "JX4pDg": {
+        "en-US": "It looks like you need more information about the plants. You might be able to find some somewhere in this room.",
+        "pt-BR": "Parece que preciso de informações sobre as plantas. Acho que posso encontrá-las em algum lugar desta sala.",
+        "es-ES": "Parece que necesitas información sobre las plantas. Quizás puedas encontrarla en algún lugar de la habitación."
+    },
+    "Jn4pDg": {
+        "en-US": "Bogi Bush",
+        "pt-BR": "Arbusto Bogi",
+        "es-ES": "Arbusto Bogi"
+    },
+    "J34pDg": {
+        "en-US": "This is a Bogi Bush, known for its astonishingly rapid growth.",
+        "pt-BR": "É um Arbusto Bogi que cresce extraordinariamente rápido.",
+        "es-ES": "Es un arbusto Bogi que crece a una velocidad extraordinaria."
+    },
+    "KH4pDg": {
+        "en-US": "[Devries]\nGrowing the Bogi Bush was a bit complicated. As you can see, this laboratory has all the equipment needed for selective breeding, but...\nIt grew so quickly that we often couldn't tell whether our improvements had worked.",
+        "pt-BR": "[Devries]\nO cultivo do Arbusto Bogi foi um pouco complicado. Como você pode ver, este laboratório tem todos os equipamentos necessários para o melhoramento de variedades, mas...\nEle crescia tão rápido que muitas vezes era difícil saber se o melhoramento tinha funcionado ou não.",
+        "es-ES": "[Devries]\nCultivar el arbusto Bogi fue un poco complicado. Como puedes ver, este laboratorio tiene todo el equipo necesario para mejorar las variedades de plantas, pero...\nCrecía tan rápido que muchas veces no podíamos determinar si las mejoras habían dado resultado."
+    },
+    "KX4pDg": {
+        "en-US": "[Devries]\nAt first, I couldn't even sleep because I had to keep watching the Bogi Bush grow...\nCompared to those days, everything is manageable now.",
+        "pt-BR": "[Devries]\nNo começo, eu nem conseguia dormir de tanto observar o crescimento do Arbusto Bogi...\nComparado àquela época, agora tudo é muito mais suportável.",
+        "es-ES": "[Devries]\nAl principio, ni siquiera podía dormir porque me pasaba todo el tiempo observando cómo crecía el arbusto Bogi...\nComparado con aquella época, ahora todo es mucho más llevadero."
+    },
+    "Kn4pDg": {
+        "en-US": "[Devries]\nIts surface is rougher than it looks, so be careful not to scratch your palms.",
+        "pt-BR": "[Devries]\nA superfície é mais áspera do que parece, então tome cuidado para não arranhar as palmas das mãos.",
+        "es-ES": "[Devries]\nSu superficie es más áspera de lo que parece, así que ten cuidado de no rasparte las palmas de las manos."
+    },
+    "K34pDg": {
+        "en-US": "I'm a pretty capable junior myself, you know!",
+        "pt-BR": "Eu também sou um aprendiz bastante competente, sabia?",
+        "es-ES": "¡Yo también soy bastante competente como aprendiz!"
+    },
+    "LH4pDg": {
+        "en-US": "I'm a pretty capable adventurer myself, you know!",
+        "pt-BR": "Eu também sou um aventureiro bastante competente, sabia?",
+        "es-ES": "¡Yo también soy bastante competente como aventurero!"
+    },
+    "LX4pDg": {
+        "en-US": "[Devries]\nThe nutrient solution reagent is very delicate, so there's no telling what might happen if human cells get into it.",
+        "pt-BR": "[Devries]\nO reagente do suplemento nutritivo é delicado, então não sabemos o que pode acontecer se células humanas entrarem nele.",
+        "es-ES": "[Devries]\nEl reactivo del suplemento nutritivo es muy delicado, así que no sabemos qué podría pasar si entraran células humanas en él."
+    },
+    "Ln4pDg": {
+        "en-US": "You're really a terrible teacher!",
+        "pt-BR": "Esse professor não tem jeito mesmo!",
+        "es-ES": "Este profesor sí que es un desastre."
+    },
+    "L34pDg": {
+        "en-US": "You decided to use the Bogi Bush as a fertilizer ingredient.",
+        "pt-BR": "Decidi usar o Arbusto Bogi como ingrediente para o fertilizante.",
+        "es-ES": "Decidiste utilizar el arbusto Bogi como material para el fertilizante."
+    },
+    "MH4pDg": {
+        "en-US": "Aole Tura",
+        "pt-BR": "Aolethura",
+        "es-ES": "Aoletyu"
+    },
+    "MX4pDg": {
+        "en-US": "This plant is said to produce ten thousand flowers in a single bloom.",
+        "pt-BR": "É uma planta que dizem produzir dez mil flores de uma só vez ao florescer.",
+        "es-ES": "Es una planta que, según dicen, produce diez mil flores cada vez que florece."
+    },
+    "Mn4pDg": {
+        "en-US": "[Devries]\nBeautiful, isn't it...!\nRumor has it that it can produce up to ten thousand flowers, but the highest number ever recorded at the Genetic Research Institute was 268.",
+        "pt-BR": "[Devries]\nÉ linda, não é...?!\nDizem por aí que ela pode produzir até dez mil flores, mas o máximo registrado nas observações do Laboratório Genérico foi de 268 flores.",
+        "es-ES": "[Devries]\n¡Es hermosa...!\nAunque se rumorea que puede producir hasta diez mil flores, el récord de observación del laboratorio de Genetista es de 268 flores."
+    },
+    "M34pDg": {
+        "en-US": "[Devries]\nThere might be a more optimal combination of nutrients that would make it bloom even more, but it wasn't considered a particularly important research topic.",
+        "pt-BR": "[Devries]\nProvavelmente existem nutrientes mais adequados para fazê-la produzir ainda mais flores, mas essa pesquisa não era tão importante.",
+        "es-ES": "[Devries]\nProbablemente exista una combinación de nutrientes más adecuada para que produzca más flores, pero no era una investigación tan importante."
+    },
+    "NH4pDg": {
+        "en-US": "[Devries]\nThe truly remarkable thing about Aole Tura is that when only a single flower blooms, it produces a single fruit containing an incredibly potent poison.\nSee that purple fruit on the branch next to the flower?",
+        "pt-BR": "[Devries]\nO verdadeiro segredo da Aolethura é que, quando apenas uma flor desabrocha, ela produz um único fruto extremamente venenoso.\nEstá vendo aquele fruto roxo no galho ao lado da flor?",
+        "es-ES": "[Devries]\nLo verdaderamente especial de la Aoletyu es que, cuando florece una sola flor, produce un único fruto que contiene un veneno extremadamente potente.\n¿Ves ese fruto morado en la rama junto a la flor?"
+    },
+    "NX4pDg": {
+        "en-US": "[Devries]\nOf course, it can be used in plant nutrient solutions.\nJust be careful not to touch it with your bare hands.",
+        "pt-BR": "[Devries]\nÉ claro que ele pode ser usado como suplemento nutritivo para plantas.\nTome cuidado para não tocar nele com as mãos desprotegidas.",
+        "es-ES": "[Devries]\nPor supuesto, también puede utilizarse como suplemento nutritivo para plantas.\nTen cuidado de no tocarlo con las manos descubiertas."
+    },
+    "Nn4pDg": {
+        "en-US": "Okay~",
+        "pt-BR": "Tá bom~",
+        "es-ES": "¡Síp~!"
+    },
+    "N34pDg": {
+        "en-US": "[Devries]\nIts skin is thin, so I can't take responsibility if it bursts.",
+        "pt-BR": "[Devries]\nA casca é fina, então não me responsabilizo se o fruto estourar.",
+        "es-ES": "[Devries]\nLa cáscara es muy delgada, así que no me hago responsable si se revienta."
+    },
+    "OH4pDg": {
+        "en-US": "..Give me the scissors, please~",
+        "pt-BR": "..Me dá uma tesoura~",
+        "es-ES": "..Dame las tijeras, por favor~"
+    },
+    "OX4pDg": {
+        "en-US": "You obtained the only fruit produced by Aole Tura.",
+        "pt-BR": "Consegui obter o único fruto produzido pela Aolethura.",
+        "es-ES": "Conseguiste el único fruto que produjo la Aoletyu."
+    },
+    "On4pDg": {
+        "en-US": "[Devries]\nYou don't need to hold your nose, but don't try to smell it, either~.",
+        "pt-BR": "[Devries]\nNão precisa tapar o nariz, mas também não tente sentir o cheiro~.",
+        "es-ES": "[Devries]\nNo hace falta que te tapes la nariz, pero tampoco lo huelas~."
+    },
+    "O34pDg": {
+        "en-US": "You made me do something like this during my job change exam without explaining anything???????",
+        "pt-BR": "No exame de mudança de classe, você me mandou fazer uma coisa dessas sem explicar absolutamente nada???????",
+        "es-ES": "¿¡Cómo pudieron hacernos hacer algo así sin darnos ninguna explicación durante el examen de cambio de clase???????"
+    },
+    "PH4pDg": {
+        "en-US": "Is it really okay to make beginners handle something this dangerous??????",
+        "pt-BR": "É certo mandar um iniciante fazer algo tão perigoso assim??????",
+        "es-ES": "¿¡Está bien hacer que los principiantes hagan algo tan peligroso??????"
+    },
+    "PX4pDg": {
+        "en-US": "Congra",
+        "pt-BR": "Congra",
+        "es-ES": "Congra"
+    },
+    "Pn4pDg": {
+        "en-US": "This plant has a large, sturdy stem and enormous leaves.",
+        "pt-BR": "É uma planta com caule grande e resistente e folhas enormes.",
+        "es-ES": "Es una planta con un tallo grande y resistente y hojas enormes."
+    },
+    "P34pDg": {
+        "en-US": "[Devries]\nFor a while, it was popular among Genetics to cut off Congra leaves before they fully matured and turned bluish-green, then graft them onto other trees.",
+        "pt-BR": "[Devries]\nPor algum tempo, virou moda entre os Genéricos cortar as folhas da Congra antes que amadurecessem completamente e ficassem verde-azuladas, para enxertá-las em outras árvores.",
+        "es-ES": "[Devries]\nDurante un tiempo, estuvo de moda entre los Genetista cortar las hojas de Congra antes de que terminaran de crecer y adquirieran un color verde azulado, para injertarlas en otros árboles."
+    },
+    "QH4pDg": {
+        "en-US": "It was actually popular?",
+        "pt-BR": "Isso virou moda mesmo?",
+        "es-ES": "¿¡Hasta se puso de moda!?"
+    },
+    "QX4pDg": {
+        "en-US": "[Devries]\nAccording to research conducted by a renowned Genetic at the time, grafting alone normally wouldn't cause such a transformation.\nApparently, Congra undergoes excessive growth due to its unique abnormal immune response.",
+        "pt-BR": "[Devries]\nSegundo as pesquisas de um Genérico renomado daquela época, normalmente um simples enxerto não deveria provocar mudanças tão grandes.\nMas parece que a Congra apresenta um crescimento excessivo devido a uma reação imunológica anormal característica da espécie.",
+        "es-ES": "[Devries]\nSegún las investigaciones de un Genetista muy reconocido de aquella época, normalmente un simple injerto no debería provocar cambios tan grandes.\nPero parece que la Congra experimenta un crecimiento excesivo debido a una reacción inmunitaria anormal característica de esta planta."
+    },
+    "Qn4pDg": {
+        "en-US": "[Devries]\nSo we ended up competing to see who could create the strangest-looking Congra leaves...",
+        "pt-BR": "[Devries]\nEntão, começou uma competição para ver quem conseguia criar folhas de Congra com as formas mais bizarras...",
+        "es-ES": "[Devries]\nAsí que empezó una competencia para ver quién podía conseguir hojas de Congra con las formas más extrañas..."
+    },
+    "Q34pDg": {
+        "en-US": "You should've taught me about that sooner...",
+        "pt-BR": "Se existia algo assim, você deveria ter me ensinado antes...",
+        "es-ES": "Si existía algo así, deberías habérmelo enseñado antes..."
+    },
+    "RH4pDg": {
+        "en-US": "I guess people are the same everywhere...",
+        "pt-BR": "As pessoas são iguais em qualquer lugar...",
+        "es-ES": "En todas partes pasa lo mismo..."
+    },
+    "RX4pDg": {
+        "en-US": "[Devries]\nAnyway, I won! When I grafted it onto a Muka Tree, it turned into something that looked like it came from another world.\nEveryone praised it while saying how horrifying it looked. It even made it into the revised edition of Professor Bob Rose's book!",
+        "pt-BR": "[Devries]\nDe qualquer forma, eu venci. Quando enxertei uma folha de Congra na Árvore Muca, ela ficou com uma aparência que parecia ter saído de outro mundo.\nTodo mundo ficou horrorizado, mas me elogiou. Minha criação até apareceu na edição revisada do livro do professor Bob Rose!",
+        "es-ES": "[Devries]\nEn fin, yo gané la competencia. Cuando la injerté en un árbol Muka, adquirió una apariencia que parecía sacada de otro mundo.\nTodos me felicitaron, aunque les pareció espantosa. ¡Hasta apareció en la edición revisada del libro del profesor Bob Rose!"
+    },
+    "Rn4pDg": {
+        "en-US": "It must've been horrifyingly impressive...",
+        "pt-BR": "Parece que foi algo horrivelmente digno de elogios...",
+        "es-ES": "Parece que era tan espantosa como para merecer tantos elogios..."
+    },
+    "R34pDg": {
+        "en-US": "You plucked an immature leaf from the Congra.",
+        "pt-BR": "Arranquei uma folha de Congra que ainda não havia amadurecido completamente.",
+        "es-ES": "Arrancaste una hoja de Congra que todavía no había terminado de crecer."
+    },
+    "SH4pDg": {
+        "en-US": "Sticky Grass",
+        "pt-BR": "Erva Pegajosa",
+        "es-ES": "Hierba pegajosa"
+    },
+    "SX4pDg": {
+        "en-US": "You don't know its name, but this grass is so sticky that it looks like it could cling to just about anything.\nYou don't recall seeing any information about it in Bob Rose's book...",
+        "pt-BR": "É uma erva de nome desconhecido, mas tão pegajosa que parece grudar facilmente em qualquer superfície.\nAcho que não havia nenhuma explicação sobre ela no livro de Bob Rose...",
+        "es-ES": "Es una hierba de nombre desconocido, tan pegajosa que parece capaz de adherirse a cualquier superficie.\nNo parece que hubiera ninguna explicación sobre ella en el libro de Bob Rose..."
+    },
+    "Sn4pDg": {
+        "en-US": "[Devries]\nSticky Grass won't have much effect on this lesson, Popo.\nBut if you want to try using it, I won't stop you.",
+        "pt-BR": "[Devries]\nA Erva Pegajosa não vai fazer muita diferença nesta aula, Popo.\nMas, se quiser experimentar, não vou impedir.",
+        "es-ES": "[Devries]\nLa hierba pegajosa no influirá mucho en esta clase, Popo.\nPero si quieres probarla, no te lo impediré."
+    },
+    "S34pDg": {
+        "en-US": "You plucked about two leaves.\nEverything is sticky...",
+        "pt-BR": "Arranquei cerca de duas folhas.\nEstá tudo pegajoso...",
+        "es-ES": "Arrancaste un par de hojas.\nTodo está pegajoso..."
+    }
+}

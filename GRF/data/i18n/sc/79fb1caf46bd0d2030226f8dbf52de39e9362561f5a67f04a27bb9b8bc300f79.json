@@ -246,7 +246,7 @@
     },
     "USbX": {
         "en-US": "[??]\nAmazing. You've accomplished\nwhat most have thought to be\nimpossible ahead of schedule.\nAn imitation of Ymir's Heart!\nThis will surely spur Airship\nand Guardian development~!",
-        "pt-BR": "[??]\nIncrível. Você conseguiu\no que a maioria pensava ser\nimpossível antes do previsto.\nUma imitação do Coração de Ymir!\nIsso certamente vai estimular o desenvolvimento do Dirigível\ne do Guardião~!",
+        "pt-BR": "[??]\nIncrível. Você conseguiu\no que a maioria pensava ser\nimpossível antes do previsto.\nUma imitação do Coração de Ymir!\nIsso certamente vai estimular o desenvolvimento do Aeroplano\ne do Guardião~!",
         "es-ES": "[¿¿??]\nAsombroso. Completó \nlo que la mayoría consideraba\nimposible, y antes de lo previsto.\n¡Una imitación del Corazón de Ymir!\n¡No hay duda de que esto acelerará \nel desarrollo de la aeronave y los Guardianes!"
     },
     "UibX": {
@@ -1112,7 +1112,7 @@
     "/ibX": {
         "en-US": "[Representative]\nRekenber was established\n400 years ago, around the\nsame time as the foundation\nof the Schwartzwald Republic.",
         "pt-BR": "[Representante]\nA Rekenber foi fundada\n400 anos atrás, por volta da\nmesma época da fundação\nda República de Schwartzwald.",
-        "es-ES": "[Representante]\nRekenber se fundó \nhace 400 años, prácticamente\nal mismo tiempo en que se fundó \nla República de Schwarzwald."
+        "es-ES": "[Representante]\nRekenber se fundó \nhace 400 años, prácticamente\nal mismo tiempo en que se fundó \nla República de Schwartzwald."
     },
     "/ybX": {
         "en-US": "[Representative]\nWe began as the ''Zent Zerter\nLighthal Research Center,''\nnamed after our first chairman.\nIn 560 A.W. (After War), our\norganization was renamed after\nour new chairman, Mr. Rekenber.",
@@ -1157,7 +1157,7 @@
     "ByfX": {
         "en-US": "By making scientific\nheadway, we hope we can\nimprove current technologies\nto provide more convenient\nand affordable services in\nthe Schwartzwald Republic.",
         "pt-BR": "Ao fazer progressos científicos,\nesperamos poder\naprimorar as tecnologias atuais\npara oferecer serviços mais convenientes\ne acessíveis na\nRepública de Schwartzwald.",
-        "es-ES": "Con estos avances\ncientíficos, aspiramos a\nmejorar la tecnología actual\na fin de proporcionar servicios\nmás convenientes y asequibles\nen la República de Schwarzwald."
+        "es-ES": "Con estos avances\ncientíficos, aspiramos a\nmejorar la tecnología actual\na fin de proporcionar servicios\nmás convenientes y asequibles\nen la República de Schwartzwald."
     },
     "CCfX": {
         "en-US": "^3131FF#The Commitment^000000\nAlthough magic and the\npower of the gods has always\nmaintained an aura of mystery\nand superstition, Rekenber hopes^FFFFFF  ^3131FF to understand these forces from\na more logical standpoint.",
@@ -2277,7 +2277,7 @@
     "5yfX": {
         "en-US": "[Kariya]\nStill, it's a fitting\nname for the wealthiest\nand most luxurious city in\nall the Schwartzwald Republic.\nSo how do you like this place?",
         "pt-BR": "[Kariya]\nAinda assim, é um nome adequado\npara a cidade mais rica\ne mais luxuosa de\ntoda a República de Schwartzwald.\nEntão, o que você acha desse lugar?",
-        "es-ES": "[Kariya]\nAun así, es un nombre apropiado\npara la ciudad más rica\ny más lujosa de toda\nla República de Schwarzwald.\n¿Qué te parece este sitio?"
+        "es-ES": "[Kariya]\nAun así, es un nombre apropiado\npara la ciudad más rica\ny más lujosa de toda\nla República de Schwartzwald.\n¿Qué te parece este sitio?"
     },
     "6CfX": {
         "en-US": "Greedy Looking Man",
@@ -2691,7 +2691,7 @@
     },
     "OijX": {
         "en-US": "[Benatuth]\nDown there, the repairman\nis just finishing maintenance\non our chairman's private\nAirship. Can you imagine\nhaving one of those of your\nvery own to fly around in?",
-        "pt-BR": "[Benatuth]\nLá embaixo, o técnico\nestá terminando a manutenção\nno dirigível particular de nosso presidente.\nVocê consegue imaginar\nter um desses\npara voar por aí?",
+        "pt-BR": "[Benatuth]\nLá embaixo, o técnico\nestá terminando a manutenção\nno Aeroplano particular de nosso presidente.\nVocê consegue imaginar\nter um desses\npara voar por aí?",
         "es-ES": "[Benatuth]\nEl reparador ahí abajo\nestá terminando el mantenimiento\nde la aeronave privada de nuestro\npresidente. ¿Te imaginas\ntener uno de esos\npara volar por ahí?"
     },
     "OyjX": {

@@ -16,22 +16,22 @@
     },
     "AxMRDg": {
         "en-US": "Browse tools and miscellaneous goods.",
-        "pt-BR": "Ver ferramentas e mercadorias.",
+        "pt-BR": "Abrir Loja de Ferramentas.",
         "es-ES": "Ver herramientas y artículos varios."
     },
     "BBMRDg": {
         "en-US": "View armor.",
-        "pt-BR": "Ver armaduras.",
+        "pt-BR": "Ver Armaduras Invernais.",
         "es-ES": "Ver armaduras."
     },
     "BRMRDg": {
         "en-US": "View weapons.",
-        "pt-BR": "Ver armas.",
+        "pt-BR": "Ver Armas Invernais.",
         "es-ES": "Ver armas."
     },
     "BhMRDg": {
         "en-US": "Sell items.",
-        "pt-BR": "Vender itens do inventário.",
+        "pt-BR": "Vender meus itens",
         "es-ES": "Vender objetos."
     },
     "BxMRDg": {
@@ -46,7 +46,7 @@
     },
     "CRMRDg": {
         "en-US": "[Maram]\nThese are armors crafted by Vellgunde.\nThey're made with the magic of snow flowers, so I'm exchanging them for Snow Flower Petal.",
-        "pt-BR": "[Maram]\nEstas armaduras foram feitas por Vellgunde.\nComo foram criadas com o poder mágico da neve, estou trocando por Pétala de Flor de Neve.",
+        "pt-BR": "[Maram]\nEstas armaduras foram feitas por Vellgunde.\nComo foram criadas com o poder mágico da neve, estou trocando por Pétala de Flor Invernal",
         "es-ES": "[Maram]\nEstas son armaduras fabricadas por Vellgunde.\nEstán hechas con la magia de las Flores de Nieve, así que las intercambio por Pétalo de Flor Invernal."
     },
     "ChMRDg": {
@@ -56,12 +56,12 @@
     },
     "CxMRDg": {
         "en-US": "View melee weapons and bows.",
-        "pt-BR": "Ver armas corpo a corpo e arcos.",
+        "pt-BR": "Armas Corpo a Corpo e à Distância.",
         "es-ES": "Ver armas cuerpo a cuerpo y arcos."
     },
     "DBMRDg": {
         "en-US": "View shuriken, guns, and staves.",
-        "pt-BR": "Ver shurikens, armas de fogo e cajados.",
+        "pt-BR": "Armas de Fogo, Shurikens e Cajados.",
         "es-ES": "Ver shuriken, armas de fuego y bastones."
     },
     "DRMRDg": {
@@ -81,7 +81,7 @@
     },
     "EBMRDg": {
         "en-US": "[Maram]\nSince supplies are scarce here, I discussed it with Ginger and decided to make regular unofficial supply deliveries.",
-        "pt-BR": "[Maram]\nComo este lugar tem poucos suprimentos, conversei com Gengibre e decidimos fazer entregas regulares de suprimentos por dirigível.",
+        "pt-BR": "[Maram]\nComo este lugar tem poucos suprimentos, conversei com Ginger e decidimos fazer entregas regulares de suprimentos por aeroplano.",
         "es-ES": "[Maram]\nComo aquí escasean los suministros habituales, hablé con Ginger y decidimos hacer entregas periódicas de suministros por vía aérea."
     },
     "ERMRDg": {
@@ -101,7 +101,7 @@
     },
     "FBMRDg": {
         "en-US": "[Hoyoyo]\nSo you're the adventurer who came to the Ice Castle this time.\nMy true name is Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot).",
-        "pt-BR": "[Hoyoyo]\nEntão é você o aventureiro que veio ao Castelo de Gelo.\nMeu verdadeiro nome é Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot).",
+        "pt-BR": "[Hoyoyo]\nEntão é você o aventureiro que veio ao Castelo de Gelo.\nMeu verdadeiro nome é Hoyoyo Hoyoyo Hoyoyo.",
         "es-ES": "[Hoyoyo]\nAsí que tú eres el aventurero que llegó esta vez al Castillo de Hielo.\nMi verdadero nombre es Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot)."
     },
     "FRMRDg": {
@@ -121,17 +121,17 @@
     },
     "GBMRDg": {
         "en-US": "Exchange Various Snow Flower Magic Stone",
-        "pt-BR": "Trocar diversos tipos de Pedra Mágica de Flor de Neve",
+        "pt-BR": "Trocar minérios invernais",
         "es-ES": "Intercambiar varios tipos de Piedras Mágicas de Copo de Nieve."
     },
     "GRMRDg": {
         "en-US": "Exchange Snow Flower Petal",
-        "pt-BR": "Trocar Pétala de Flor de Neve",
+        "pt-BR": "Trocar Pétala Invernal",
         "es-ES": "Intercambiar Pétalo de Flor Invernal"
     },
     "GhMRDg": {
         "en-US": "Is Hoyoyo your real name?",
-        "pt-BR": "Seu nome verdadeiro é Hoyoyo?",
+        "pt-BR": "Seu nome é Hoyoyo?",
         "es-ES": "¿Hoyoyo es tu verdadero nombre?"
     },
     "GxMRDg": {
@@ -151,7 +151,7 @@
     },
     "HhMRDg": {
         "en-US": "[Hoyoyo]\nHmm? Do you want to do something with Snow Flower Petal?\nVellgunde has been doing quite a lot of research lately.",
-        "pt-BR": "[Hoyoyo]\nHmm? Quer fazer alguma coisa com Pétala de Flor de Neve?\nVellgunde tem pesquisado bastante coisa ultimamente.",
+        "pt-BR": "[Hoyoyo]\nHmm? Quer fazer alguma coisa com Pétala de Flor Invernal?\nVellgunde tem pesquisado bastante coisa ultimamente.",
         "es-ES": "[Hoyoyo]\n¿Mmm? ¿Quieres hacer algo con los Pétaloss de Copo de Nieve?\nÚltimamente, Vellgunde ha estado investigando bastante."
     },
     "HxMRDg": {
@@ -161,7 +161,7 @@
     },
     "IBMRDg": {
         "en-US": "[Hoyoyo]\nMy true name is Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot).",
-        "pt-BR": "[Hoyoyo]\nMeu verdadeiro nome é Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot).",
+        "pt-BR": "[Hoyoyo]\nMeu verdadeiro nome é Hoyoyo Hoyoyo Hoyoyo.",
         "es-ES": "[Hoyoyo]\nMi verdadero nombre es Hoyoyo Hoyoyo Hoyoyo (Royal Signature Bergamot)."
     },
     "IRMRDg": {
@@ -181,17 +181,17 @@
     },
     "JBMRDg": {
         "en-US": "[Vellgunde]\nAre you the adventurer who recently came over from the continent?\nMe? I'm Vellgunde Geoborg. I'm researching the magic of Jormungand here.",
-        "pt-BR": "[Vellgunde]\nVocê é o aventureiro que veio do continente desta vez?\nEu? Sou Vellgunde Gaebolg. Estou pesquisando o poder mágico de Jormungand neste lugar.",
+        "pt-BR": "[Vellgunde]\nVocê é quem veio do continente desta vez?\nEu? Sou Vellgunde Gaebolg. Estou pesquisando o poder mágico de Jormungand neste lugar.",
         "es-ES": "[Vellgunde]\n¿Eres el aventurero que llegó hace poco del continente?\n¿Yo? Soy Vellgunde Geoborg. Estoy investigando aquí el poder mágico de Jormungand."
     },
     "JRMRDg": {
         "en-US": "[Vellgunde]\nWhat brings you here?\nOh, you brought Purified Magic Core!\nThanks, as always.\nThings sure are easier with more people around.",
-        "pt-BR": "[Vellgunde]\nO que foi?\nOh, você trouxe Núcleo Mágico Purificado!\nObrigado, como sempre.\nRealmente fica mais fácil com mais gente por aqui.",
+        "pt-BR": "[Vellgunde]\nO que foi?\nOh, você trouxe um Núcleo Mágico Purificado!\nObrigada, como sempre.\nRealmente fica mais fácil com mais gente por aqui.",
         "es-ES": "[Vellgunde]\n¿Qué te trae por aquí?\n¡Oh, trajiste un Núcleo Mágico Purificado!\nGracias, como siempre.\nSin duda, es más fácil cuando hay más gente."
     },
     "JhMRDg": {
         "en-US": "[Vellgunde]\nI'll give you Snow Flower Petal in return.\nYou'll need it when enhancing weapons or armor.",
-        "pt-BR": "[Vellgunde]\nEm troca, vou lhe dar Pétala de Flor de Neve.\nVocê vai precisar disso para aprimorar armas ou armaduras.",
+        "pt-BR": "[Vellgunde]\nEm troca, vou lhe dar Pétala de Flor Invernal.\nVocê vai precisar disso para encantar armas ou armaduras.",
         "es-ES": "[Vellgunde]\nTe daré Pétalos de Flor Invernal a cambio.\nLos necesitarás para mejorar armas o armaduras."
     },
     "JxMRDg": {
@@ -201,22 +201,22 @@
     },
     "KBMRDg": {
         "en-US": "Supply Research Materials for Vellgunde",
-        "pt-BR": "Obter materiais de pesquisa para Vellgunde",
+        "pt-BR": "Ajudar na Pesquisa",
         "es-ES": "Conseguir materiales de investigación para Vellgunde"
     },
     "KRMRDg": {
         "en-US": "Extract Ice Flower Spell",
-        "pt-BR": "Extração de Pedra Mágica de Flor de Gelo",
+        "pt-BR": "Trocar Pétalas por Peças",
         "es-ES": "Extraer Piedra Mágica de Flor Invernal"
     },
     "KhMRDg": {
         "en-US": "Extract Ice Flower Magic",
-        "pt-BR": "Extração de Poder Mágico de Flor de Gelo",
+        "pt-BR": "Trocar Pétalas por Peças",
         "es-ES": "Extraer Piedra Mágica de Flor Invernal"
     },
     "KxMRDg": {
         "en-US": "Enchant Snow Flower Armor and Glacier Weapons",
-        "pt-BR": "Encantamento de Armadura de Flor de Neve e Arma Glacial",
+        "pt-BR": "Encantamento Invernal",
         "es-ES": "Encantar armaduras de Flor Invernal y Armas Glaciales"
     },
     "LBMRDg": {
@@ -231,17 +231,17 @@
     },
     "LhMRDg": {
         "en-US": "[Vellgunde]\nYou can obtain Low-quality Rgan Magic Core by defeating Primitive Rgan or lower-class Rgans.",
-        "pt-BR": "[Vellgunde]\nNúcleo Mágico Inferior de Rgan pode ser obtido ao derrotar Rgan Primitivo ou Rgans inferiores.",
+        "pt-BR": "[Vellgunde]\nNúcleo Mágico Inferior pode ser obtido ao derrotar Rgans Primitivos ou Rgans inferiores.",
         "es-ES": "[Vellgunde]\nPuedes obtener Núcleo Mágico de Rgan Inferior derrotando a los Rgan."
     },
     "LxMRDg": {
         "en-US": "[Vellgunde]\nWhat I need is purified Rgan Magic Core.\nYou should be able to obtain Low-quality Rgan Magic Core by defeating Rgans.",
-        "pt-BR": "[Vellgunde]\nO que eu preciso é de Núcleo Mágico de Rgan purificado.\nAo derrotar os Rgans, você poderá obter Núcleo Mágico Inferior de Rgan.",
+        "pt-BR": "[Vellgunde]\nO que eu preciso é de Núcleo Mágico Purificado.\nAo derrotar os Rgans, você poderá obter Núcleo Mágico Inferior.",
         "es-ES": "[Vellgunde]\nLo que necesito es un Núcleo Mágico de Rgan purificado.\nSi derrotas a los Rgan, podrás obtener Núcleo Mágico de Rgan Inferior."
     },
     "MBMRDg": {
         "en-US": "[Vellgunde]\nThat's also a crystal formed by absorbing the residual magic of Jormungand.\nIf it's purified properly, it can be used like Snow Flower Petal.",
-        "pt-BR": "[Vellgunde]\nIsso também é um cristal que absorveu o poder mágico residual de Jormungand, sabe?\nSe for bem purificado, pode ser usado como Pétala de Flor de Neve.",
+        "pt-BR": "[Vellgunde]\nIsso também é um cristal que absorveu o poder mágico residual de Jormungand, sabe?\nSe for bem purificado, pode ser usado como Pétala de Flor Invernal.",
         "es-ES": "[Vellgunde]\nEso también es un cristal formado al absorber la magia residual de Jormungand.\nSi se purifica correctamente, puede utilizarse como los Pétaloss de Copo de Nieve."
     },
     "MRMRDg": {
@@ -271,22 +271,22 @@
     },
     "NhMRDg": {
         "en-US": "[Vellgunde]\nIt's fine. No need to feel pressured.\nI can just have Lehar do it.",
-        "pt-BR": "[Vellgunde]\nTudo bem. Não precisa se sentir pressionado.\nPosso mandar Lehar fazer isso.",
+        "pt-BR": "[Vellgunde]\nTudo bem. Não precisa ter pressa.\nPosso mandar Lehar fazer isso.",
         "es-ES": "[Vellgunde]\nEstá bien. No te presionaré.\nPuedo pedírselo a Lehar."
     },
     "NxMRDg": {
         "en-US": "[Vellgunde]\nYou need Ice Flower Magic Stones?\nThey can be made from Snow Flower Petal...\nBut it takes a bit of luck.",
-        "pt-BR": "[Vellgunde]\nVocê precisa de Pedra Mágica de Flor de Gelo?\nDá para fazer com Pétala de Flor de Neve...\nMas é preciso ter um pouco de sorte.",
+        "pt-BR": "[Vellgunde]\nVocê precisa de Peças Invernais?\nDá para fazer com Pétala de Flor Invernal...\nMas é preciso ter um pouco de sorte.",
         "es-ES": "[Vellgunde]\n¿Necesitas Piedras Mágicas de Flor Invernal?\nSe pueden fabricar a partir de Pétalos de Flor Invernal...\nPero necesitas un poco de suerte."
     },
     "OBMRDg": {
         "en-US": "[Vellgunde]\nIf you're willing to risk a little bad luck, I can make them for you.\nI need to grind up about ^4D4DFFSnow Flower Petal 35^000000 and compress them.",
-        "pt-BR": "[Vellgunde]\nSe estiver disposto a aceitar um pouco de azar, posso fazer para você.\nÉ preciso moer e comprimir cerca de ^4D4DFF35x Pétala de Flor de Neve^000000.",
+        "pt-BR": "[Vellgunde]\nSe estiver com disposição a aceitar um pouco de azar, posso fazer para você.\nÉ preciso moer e comprimir cerca de ^4D4DFF35x Pétala de Flor Invernal^000000.",
         "es-ES": "[Vellgunde]\nSi estás dispuesto a aceptar algo de mala suerte, puedo hacerla.\nNecesito triturar y comprimir unos ^4D4DFF35 Pétalos de Flor Invernal^000000."
     },
     "ORMRDg": {
         "en-US": "Extract Ice Flower Magic Stones.",
-        "pt-BR": "Extrair Pedra Mágica de Flor de Gelo.",
+        "pt-BR": "Dar 35 Pétalas Invernais",
         "es-ES": "Extraer Piedras Mágicas de Flor Invernal."
     },
     "OhMRDg": {
@@ -296,12 +296,12 @@
     },
     "OxMRDg": {
         "en-US": "[Vellgunde]\nHere, these are the magic stones you got.\nDid you get as many as you needed?",
-        "pt-BR": "[Vellgunde]\nPronto, aqui está o resultado da extração das pedras mágicas.\nConseguiu a quantidade de que precisava?",
+        "pt-BR": "[Vellgunde]\nPronto, aqui está o resultado da extração.\nConseguiu a quantidade de que precisava?",
         "es-ES": "[Vellgunde]\nAquí tienes las piedras mágicas que obtuviste.\n¿Conseguiste todas las que necesitabas?"
     },
     "PBMRDg": {
         "en-US": "[Vellgunde]\nDo you want to extract more magic stones?",
-        "pt-BR": "[Vellgunde]\nQuer extrair mais pedras mágicas?",
+        "pt-BR": "[Vellgunde]\nQuer extrair mais Peças Invernais?",
         "es-ES": "[Vellgunde]\n¿Quieres extraer más piedras mágicas?"
     },
     "PRMRDg": {
@@ -311,7 +311,7 @@
     },
     "PhMRDg": {
         "en-US": "[Vellgunde]\nTo make Ice Flower Magic Stones, you need ^4D4DFFSnow Flower Petal 35^000000.\nThey're crystals of magic, you know?\nThat's why they're also used as fuel in various places.",
-        "pt-BR": "[Vellgunde]\nPara criar Pedra Mágica de Flor de Gelo, são necessárias ^4D4DFF35x Pétala de Flor de Neve^000000.\nAfinal, isso é um cristal de poder mágico, sabe?\nPor isso também é usado como combustível em vários lugares.",
+        "pt-BR": "[Vellgunde]\nPara criar Peças de Flor Invernal, são necessárias ^4D4DFF35x Pétala de Flor Invernal^000000.\nAfinal, isso é um cristal de poder mágico, sabe?\nPor isso também é usado como combustível em vários lugares.",
         "es-ES": "[Vellgunde]\nPara fabricar Piedras Mágicas de Flor Invernal, necesitas ^4D4DFF35 Pétalos de Flor Invernal^000000.\nSon cristales de magia.\nPor eso también se utilizan como combustible en distintos lugares."
     },
     "PxMRDg": {
@@ -326,7 +326,7 @@
     },
     "QRMRDg": {
         "en-US": "[Vellgunde]\nYou want to extract Ice Flower Magic...?\nDid you bring all the materials?\nWell, try putting them into this extractor first.",
-        "pt-BR": "[Vellgunde]\nVocê quer extrair o poder mágico da Flor de Gelo...?\nTrouxe todos os materiais?\nBem, para começar, coloque-os neste extrator.",
+        "pt-BR": "[Vellgunde]\nVocê quer extrair o poder mágico da Flor Invernal...?\nTrouxe todos os materiais?\nBem, para começar, coloque-os neste extrator.",
         "es-ES": "[Vellgunde]\n¿Quieres extraer magia de Flor Invernal...?\n¿Trajiste todos los materiales?\nBueno, primero prueba a ponerlos en este extractor."
     },
     "QhMRDg": {
@@ -341,32 +341,32 @@
     },
     "RBMRDg": {
         "en-US": "Snow Flower Armor/Robe",
-        "pt-BR": "Armadura de Flor de Neve/Robe de Flor de Neve",
+        "pt-BR": "Armaduras Invernais",
         "es-ES": "Armadura/Túnica de Flor Invernal"
     },
     "RRMRDg": {
         "en-US": "Snow Flower Manteau/Muffler",
-        "pt-BR": "Manto de Flor de Neve/Cachecol de Flor de Neve",
+        "pt-BR": "Capas Invernais",
         "es-ES": "Manto/Bufanda de Flor Invernal"
     },
     "RhMRDg": {
         "en-US": "Snow Flower Boots/Shoes",
-        "pt-BR": "Botas de Flor de Neve/Sapatos de Flor de Neve",
+        "pt-BR": "Calçados Invernais",
         "es-ES": "Botas/Zapatos de Flor Invernal"
     },
     "RxMRDg": {
         "en-US": "Snow Flower Pendant/Necklace",
-        "pt-BR": "Pingente de Flor de Neve/Colar de Flor de Neve",
+        "pt-BR": "Acessório Direito",
         "es-ES": "Colgante/Collar de Flor Invernal"
     },
     "SBMRDg": {
         "en-US": "Snow Flower Ring/Earrings",
-        "pt-BR": "Anel de Flor de Neve/Brincos de Flor de Neve",
+        "pt-BR": "Acessório Esquerdo",
         "es-ES": "Anillo/Aretes de Flor Invernal"
     },
     "SRMRDg": {
         "en-US": "Glacier Weapons",
-        "pt-BR": "Arma Glacial",
+        "pt-BR": "Armas Invernais",
         "es-ES": "Armas Glaciales"
     },
     "ShMRDg": {
@@ -391,7 +391,7 @@
     },
     "ThMRDg": {
         "en-US": "[Vellgunde]\nAnything should work on Glacier Weapons.\nI mean, anything.",
-        "pt-BR": "[Vellgunde]\nSe for uma Arma Glacial, deve dar para adicionar qualquer coisa.\nQualquer coisa mesmo.",
+        "pt-BR": "[Vellgunde]\nSe for uma Arma Invernal, deve dar para adicionar qualquer coisa.\nQualquer coisa mesmo.",
         "es-ES": "[Vellgunde]\nCualquier cosa debería funcionar con las armas glaciales.\nSí, cualquier cosa."
     },
     "TxMRDg": {
@@ -421,17 +421,17 @@
     },
     "VBMRDg": {
         "en-US": "Put 500z into the first storage cabinet.",
-        "pt-BR": "No primeiro armário, colocar 500z.",
+        "pt-BR": "Armazém 1 » 500z",
         "es-ES": "Introducir 500 zeny en el primer almacén."
     },
     "VRMRDg": {
         "en-US": "Put 500z into the second storage cabinet.",
-        "pt-BR": "No segundo armário, colocar 500z.",
+        "pt-BR": "Armazém 2 » 500z",
         "es-ES": "Introducir 500 zeny en el segundo armario."
     },
     "VhMRDg": {
         "en-US": "Put 500z into the third storage cabinet.",
-        "pt-BR": "No terceiro armário, colocar 500z.",
+        "pt-BR": "Armazém 3 » 500z",
         "es-ES": "Introducir 500 zeny en el tercer armario."
     },
     "VxMRDg": {
@@ -456,7 +456,7 @@
     },
     "WxMRDg": {
         "en-US": "Decided to use it next time.",
-        "pt-BR": "Decidiu usar na próxima vez.",
+        "pt-BR": "Vou deixar pra uma próxima.",
         "es-ES": "Decidiste usarlo la próxima vez."
     },
     "XBMRDg": {
@@ -466,7 +466,7 @@
     },
     "XRMRDg": {
         "en-US": "It seems you need to insert 500zeny to use the storage cabinet.",
-        "pt-BR": "Parece que é preciso inserir 500zeny para usar o armário.",
+        "pt-BR": "Parece que é preciso inserir 500 zeny para usar o armário.",
         "es-ES": "Parece que hay que introducir 500 zeny para usar el armario."
     },
     "XhMRDg": {
@@ -481,12 +481,12 @@
     },
     "YBMRDg": {
         "en-US": "[Poruru]\nDid you know that weapons have recently been found in places like the Abandoned Pit?\nSince they contain unusual magic, we've been calling them Dim Glacier.",
-        "pt-BR": "[Poruru]\nVocê sabia que recentemente estão encontrando armas em lugares como o Poço Abandonado?\nComo possuem um poder mágico incomum, nós as chamamos de Dim Glacial.",
+        "pt-BR": "[Poruru]\nVocê sabia que recentemente estão encontrando armas em lugares como o Poço Abandonado?\nComo possuem um poder mágico incomum, nós as chamamos de Vil Invernal.",
         "es-ES": "[Poruru]\n¿Sabías que últimamente se han encontrado armas en lugares como el Pozo Abandonado?\nComo contienen una magia inusual, las hemos llamado Glaciar Sombrío."
     },
     "YRMRDg": {
         "en-US": "[Poruru]\nAfter doing some research with Vellgunde, we discovered that they contain altered magic from Jormungand.\nIf you happen to have a Dim Glacier Weapon, I can adjust its magic to improve its performance.",
-        "pt-BR": "[Poruru]\nDepois de algumas pesquisas com Vellgunde, descobrimos que elas contêm o poder mágico alterado de Jormungand.\nSe você tiver uma arma Dim Glacial, posso ajustar seu poder mágico para melhorar o desempenho da arma.",
+        "pt-BR": "[Poruru]\nDepois de algumas pesquisas com Vellgunde, descobrimos que elas contêm o poder mágico alterado de Jormungand.\nSe você tiver uma arma Vil Invernal, posso ajustar seu poder mágico para melhorar o desempenho da arma.",
         "es-ES": "[Poruru]\nDespués de investigar un poco con Vellgunde, descubrimos que contienen magia alterada de Jormungand.\nSi tienes un arma Glaciar Sombrío, puedo ajustar su magia para mejorar su rendimiento."
     },
     "YhMRDg": {
@@ -501,12 +501,12 @@
     },
     "ZBMRDg": {
         "en-US": "Awaken the potential of a Dim Glacier Weapon.",
-        "pt-BR": "Despertar o potencial de uma arma Dim Glacial.",
+        "pt-BR": "Encantar Arma Vil Invernal",
         "es-ES": "Despertar el potencial de un arma Glaciar Sombrío."
     },
     "ZRMRDg": {
         "en-US": "What should I do with weapons I don't need?",
-        "pt-BR": "O que faço com as armas de que não preciso?",
+        "pt-BR": "Como me livrar dessas armas?",
         "es-ES": "¿Qué hago con las armas que no necesito?"
     },
     "ZhMRDg": {
@@ -516,7 +516,7 @@
     },
     "ZxMRDg": {
         "en-US": "[Poruru]\nThe amethyst fragments brought by Maram have been useful for making various storage containers.\nSince they're unavailable here, I may ask for them from time to time.",
-        "pt-BR": "[Poruru]\nOs fragmentos de ametista trazidos por Maram foram úteis para fabricar vários recipientes de armazenamento.\nComo não é possível obtê-los por aqui, talvez eu peça alguns de vez em quando.",
+        "pt-BR": "[Poruru]\nOs Fragmentos de Ametista trazidos por Maram foram úteis para fabricar vários recipientes de armazenamento.\nComo não é possível obtê-los por aqui, talvez eu peça alguns de vez em quando.",
         "es-ES": "[Poruru]\nLos fragmentos de amatista que trajo Maram fueron útiles para fabricar diversos recipientes de almacenamiento.\nComo no se pueden conseguir aquí, puede que te los pida de vez en cuando."
     },
     "aBMRDg": {
@@ -531,7 +531,7 @@
     },
     "ahMRDg": {
         "en-US": "[Poruru]\nIf you're going to throw something away, use that incinerator.\nDim Glacier contains magic, so if you melt it down, you should get something out of it.",
-        "pt-BR": "[Poruru]\nSe quiser descartar algo, use aquela fornalha.\nComo as armas Dim Glacial contêm poder mágico, alguma coisa deve sobrar quando forem derretidas.",
+        "pt-BR": "[Poruru]\nSe quiser descartar algo, use aquela fornalha.\nComo as armas do tipo Vil Invernal contêm poder mágico, alguma coisa deve sobrar quando forem derretidas.",
         "es-ES": "[Poruru]\nSi vas a tirar algo, usa ese incinerador.\nEl Glaciar Sombrío contiene magia, así que, si lo fundes, seguro que obtendrás algo."
     },
     "axMRDg": {
@@ -551,7 +551,7 @@
     },
     "bhMRDg": {
         "en-US": "There is a furnace radiating intense heat.\nIf you have any useless Dim Glacier Weapons, put them in and melt them down.",
-        "pt-BR": "Há uma fornalha que emana um calor intenso.\nSe tiver alguma arma Dim Glacial inútil, coloque-a dentro e derreta-a.",
+        "pt-BR": "Há uma fornalha que emana um calor intenso.\nSe tiver alguma arma Vil Invernal inútil, coloque-a dentro e derreta-a.",
         "es-ES": "Hay un horno que irradia un calor intenso.\nSi tienes armas Glaciar Sombrío que ya no te sirvan, mételas y fúndelas."
     }
 }

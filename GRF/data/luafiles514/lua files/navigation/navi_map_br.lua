@@ -134,7 +134,7 @@ Navi_Map = {
 	},
 	{
 		"abyss_04",
-		"Caverna Subterrânea do Lago do Abismo (4)",
+		"Caverna Subterrânea (4)",
 		5001,
 		340,
 		340
@@ -421,7 +421,7 @@ Navi_Map = {
 	},
 	{
 		"ba_2whs01",
-		"Piso Superior do Depósito Tártaros",
+		"Cofre Tártaro - Andar Superior",
 		5001,
 		320,
 		320
@@ -435,21 +435,21 @@ Navi_Map = {
 	},
 	{
 		"ba_bath",
-		"Banho de Meditação Grande",
+		"Grande Banho Meditatio",
 		5001,
 		320,
 		320
 	},
 	{
 		"ba_chess",
-		"Xeque-mate",
+		"Cheque-mate",
 		5001,
 		48,
 		48
 	},
 	{
 		"ba_go",
-		"Campo de Batalha Aquático",
+		"Campo de Batalha Fileira de Palmeiras",
 		5001,
 		104,
 		100
@@ -470,35 +470,35 @@ Navi_Map = {
 	},
 	{
 		"ba_lost",
-		"Menageria do Vale Perdido",
+		"Fazenda Vale Perdido",
 		5001,
 		320,
 		360
 	},
 	{
 		"ba_maison",
-		"Jardim da Mansão Varmundt",
+		"Jardim da Mansão Varmunt",
 		5001,
 		400,
 		400
 	},
 	{
 		"ba_pw01",
-		"Primeira Usina de Energia",
+		"Usina Mágica 1",
 		5001,
 		300,
 		300
 	},
 	{
 		"ba_pw02",
-		"Estação de Tratamento de Esgoto",
+		"Planta de Tratamento de Esgoto",
 		5001,
 		300,
 		300
 	},
 	{
 		"ba_pw03",
-		"Usina Mágica 2",
+		"Segunda Usina de Energia",
 		5001,
 		300,
 		300
@@ -3214,7 +3214,7 @@ Navi_Map = {
 	},
 	{
 		"odin_past",
-		"Templo de Odin",
+		"Antigo Templo de Odin",
 		5001,
 		400,
 		400
@@ -4152,7 +4152,7 @@ Navi_Map = {
 	},
 	{
 		"rockrdg2",
-		"Deserto Kiwawa (2)",
+		"Kiwawa Desert",
 		5001,
 		400,
 		400
@@ -4800,6 +4800,20 @@ Navi_Map = {
 		5001,
 		240,
 		240
+	},
+	{
+		"vr_cas",
+		"",
+		5001,
+		400,
+		356
+	},
+	{
+		"vr_gen",
+		"",
+		5001,
+		100,
+		100
 	},
 	{
 		"wolfvill",

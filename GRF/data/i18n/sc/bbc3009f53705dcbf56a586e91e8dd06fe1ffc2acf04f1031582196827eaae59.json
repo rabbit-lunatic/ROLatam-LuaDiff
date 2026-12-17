@@ -112,12 +112,12 @@
     "9sGXAg": {
         "en-US": "[Tourist]\nI was told that I could only find\nthe entrance to Lutie in\nAl De Baran...",
         "pt-BR": "[Turista]\nDisseram-me que eu só poderia encontrar\na entrada para Lutie em\nAl De Baran...",
-        "es-ES": "[Turista]\nMe dijeron que la entrada de Lutie solo se puede encontrar en Aldebaran..."
+        "es-ES": "[Turista]\nMe dijeron que la entrada de Lutie solo se puede encontrar en Al De Baran..."
     },
     "98GXAg": {
         "en-US": "[Tourist]\nSo I came here after searching\nfor Al De Baran...almost\nkilling myself when I passed the desert...*Sob*",
         "pt-BR": "[Turista]\nEntão, vim para cá depois de procurar\npor Al De Baran... quase me matei\nme matar quando passei pelo deserto... *soluço*",
-        "es-ES": "[Turista]\nAsí que vine aquí después de buscar Aldebaran... y casi\nperder la vida cuando pasé el desierto...*Sollozo*"
+        "es-ES": "[Turista]\nAsí que vine aquí después de buscar Al De Baran... y casi\nperder la vida cuando pasé el desierto...*Sollozo*"
     },
     "+MGXAg": {
         "en-US": "[Tourist]\nI see...I can understand that you\ncan't help me. It's alright...\nIt's not like I have the right\nto demand anything of you...\nBut...",
@@ -367,7 +367,7 @@
     "KcKXAg": {
         "en-US": "This is Al De Baran.",
         "pt-BR": "Este é Al De Baran.",
-        "es-ES": "Esto es Aldebaran."
+        "es-ES": "Esto es Al De Baran."
     },
     "KsKXAg": {
         "en-US": "[Tourist]\nAh...I see. So this is\nAlberta...crud. I'm\nsupposed to go to ^0000FFLutie^000000...",
@@ -387,12 +387,12 @@
     "LcKXAg": {
         "en-US": "[Tourist]\nOh...oh right!\nYeah, Al De Baran...\nGuess I'm not lost\nafter all.",
         "pt-BR": "[Turista]\nOh... oh certo!\nSim, Al De Baran...\nAcho que não estou perdido\nafinal de contas.",
-        "es-ES": "[Turista]\n¡Oh...! ¡Oh, cierto!\nSí, Aldebaran...\nSupongo que no estoy perdido\ndespués de todo."
+        "es-ES": "[Turista]\n¡Oh...! ¡Oh, cierto!\nSí, Al De Baran...\nSupongo que no estoy perdido\ndespués de todo."
     },
     "LsKXAg": {
         "en-US": "[Tourist]\nI was told that I can see a ^FF0000Clock Tower^000000 in Al De Baran.\nCan you tell me where I can find the ^FF0000Clock Tower^000000?",
         "pt-BR": "[Turista]\nDisseram-me que posso ver uma ^FF0000Clock Tower^000000 em Al De Baran.\nVocê pode me dizer onde posso encontrar a ^FF0000Clock Tower^000000?",
-        "es-ES": "[Turista]\nMe dijeron que puedo ver una ^FF0000Torre del reloj^000000 en Aldebaran.\n¿Puedes decirme dónde encontrar la ^FF0000Torre del reloj^000000?"
+        "es-ES": "[Turista]\nMe dijeron que puedo ver una ^FF0000Torre del reloj^000000 en Al De Baran.\n¿Puedes decirme dónde encontrar la ^FF0000Torre del reloj^000000?"
     },
     "L8KXAg": {
         "en-US": "It's in the center of the town.",

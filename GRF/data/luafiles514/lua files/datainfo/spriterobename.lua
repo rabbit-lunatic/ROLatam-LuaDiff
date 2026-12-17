@@ -918,7 +918,9 @@ RobeTopLayer = {
 	SPRITE_ROBE_IDs.ROBE_Nox_Gratia,
 	SPRITE_ROBE_IDs.ROBE_C_RSX_Chain_Arm,
 	SPRITE_ROBE_IDs.ROBE_C_CLB_NOA_Tube,
-	SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell
+	SPRITE_ROBE_IDs.ROBE_C_Holynight_Bell,
+	SPRITE_ROBE_IDs.ROBE_C_Sixth_Sense_Satan,
+	SPRITE_ROBE_IDs.ROBE_Wing_Of_Angel_Move
 }
 RobeSideLayer = {
 	SPRITE_ROBE_IDs.ROBE_C_Juncea_Wing,

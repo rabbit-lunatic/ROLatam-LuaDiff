@@ -292,7 +292,7 @@
     "epsPAQ": {
         "en-US": "[Herico]\nSure, some of them did dirty\nwork sometimes, but mercenaries\nin the Schwartzwald Republic,\nfor the most part anyway, were\nrespected for risking their lives,\nand they made good money.",
         "pt-BR": "[Herico]\nClaro, alguns deles faziam\ntrabalhos sujos às vezes, mas os mercenários\nda República de Schwartzwald,\na maior parte, pelo menos, eram\nrespeitados por arriscarem suas vidas,\ne eles ganharam um bom dinheiro.",
-        "es-ES": "[Herico]\nSí, algunos de ellos a veces cometían atrocidades,\npero los mercenarios\nde la República de Schwarzwald\neran, en su mayoría, respetados\nporque arriesgaban sus vidas,\ny además ganaban mucho dinero."
+        "es-ES": "[Herico]\nSí, algunos de ellos a veces cometían atrocidades,\npero los mercenarios\nde la República de Schwartzwald\neran, en su mayoría, respetados\nporque arriesgaban sus vidas,\ny además ganaban mucho dinero."
     },
     "e5sPAQ": {
         "en-US": "[Herico]\nThen, just like that, the\nmercenaries became obsolete\nonce the Guardians were invented.^FFFFFF ^000000 Although all humans were safer,\nmost mercenaries could no longer^FFFFFF  ^000000 make a living. Can you imagine?",
@@ -607,7 +607,7 @@
     "uZsPAQ": {
         "en-US": "[{0}]\nOh! The president!\nPresident Karl Theodore\nWeierstrass of the Schwartzwald\nRepublic. Maybe he can help!",
         "pt-BR": "[{0}]\nAh! O presidente!\nPresidente Karl Theodore\nWeierstrass da República de Schwartzwald\nRepública. Talvez ele possa ajudar!",
-        "es-ES": "[{0}]\n¡Ah, el presidente!\nEl presidente Karl Theodor\nWeierstrass de la República de Schwarzwald.\n¡Quizá él pueda ayudarnos!"
+        "es-ES": "[{0}]\n¡Ah, el presidente!\nEl presidente Karl Theodor\nWeierstrass de la República de Schwartzwald.\n¡Quizá él pueda ayudarnos!"
     },
     "upsPAQ": {
         "en-US": "[Herico]\nAre you sure...?\nRekenber practically owns\nthis country, so wouldn't he\nbe influenced by them?",
@@ -617,7 +617,7 @@
     "u5sPAQ": {
         "en-US": "[{0}]\nActually, I met the\npresident, and he's working\nto free the Schwartzwald\nRepublic from the Rekenber\nCorporation's influence...",
         "pt-BR": "[{0}]\nNa verdade, eu conheci o\npresidente, e ele está trabalhando\npara libertar a República de Schwartzwald\n\nda influência da Corporação Rekenber...",
-        "es-ES": "[{0}]\nLa verdad es que conocí al\npresidente, y está trabajando\npara liberar la República de Schwarzwald\nde la influencia de la Corporación Rekenber."
+        "es-ES": "[{0}]\nLa verdad es que conocí al\npresidente, y está trabajando\npara liberar la República de Schwartzwald\nde la influencia de la Corporación Rekenber."
     },
     "vJsPAQ": {
         "en-US": "[Herico]\nI see...\nThen, I'll rely on what you\nsaid. I'll give the master copy\nof the research data to you,\nso please deliver it to the\npresident. That should work...",
@@ -697,7 +697,7 @@
     "y5sPAQ": {
         "en-US": "[Enquro Carson]\nHi, I'm Enquro Carson\nof Light News. I've been\nreporting on the major events\nof the Schwartzwald Republic\nfor years. Mine is a voice that\nthe people have come to trust.",
         "pt-BR": "[Enquro Carson]\nOlá, eu sou Enquro Carson\nda Light News. Eu tenho\nrelatado os principais eventos\nda República de Schwartzwald\nhá anos. Minha voz é uma voz na qual\nas pessoas passaram a confiar.",
-        "es-ES": "[Enquro Carson]\nHola, soy Enquro Carson\nde Light al Día. Hace años que cubro\nlos principales acontecimientos\nde la República de Schwarzwald.\nCon mi voz gané\nla confianza de la gente."
+        "es-ES": "[Enquro Carson]\nHola, soy Enquro Carson\nde Light al Día. Hace años que cubro\nlos principales acontecimientos\nde la República de Schwartzwald.\nCon mi voz gané\nla confianza de la gente."
     },
     "zJsPAQ": {
         "en-US": "[Enquro Carson]\nAs a professional journalist,\nI feel it is my responsibility\nto report unbiased, accurate\nnews to the public. You'd be\namazed at the things that\noccur everyday in this world.",

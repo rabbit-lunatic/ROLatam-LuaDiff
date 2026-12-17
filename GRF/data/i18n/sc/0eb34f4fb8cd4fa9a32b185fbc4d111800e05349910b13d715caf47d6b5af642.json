@@ -16,7 +16,7 @@
     },
     "I7QYDg": {
         "en-US": "^0000FFWhen the airship's core entered Sleep Mode, the exit leading outside was activated.^000000",
-        "pt-BR": "^0000FFQuando o núcleo da aeronave entrou no modo de repouso, a saída para o exterior foi ativada.^000000",
+        "pt-BR": "^0000FFAquila entrou em Modo Descanso. A saída do aeroplano foi liberada.^000000",
         "es-ES": "^0000FFCuando el núcleo de la aeronave entró en modo de suspensión, se activó la salida al exterior.^000000"
     },
     "JLQYDg": {
@@ -31,27 +31,27 @@
     },
     "JrQYDg": {
         "en-US": "^0000FFYou participated in the battle, but did not contribute to defeating the boss. Let's try again next time.^000000",
-        "pt-BR": "^0000FFVocê participou da batalha, mas não contribuiu para derrotar o chefe. Vamos tentar novamente na próxima oportunidade.^000000",
+        "pt-BR": "^0000FFVocê participou da batalha, mas não contribuiu para derrotar Aquila. Tente novamente na próxima oportunidade.^000000",
         "es-ES": "^0000FFParticipaste en el combate, pero no contribuiste a derrotar al jefe. Intentémoslo de nuevo en otra ocasión.^000000"
     },
     "J7QYDg": {
         "en-US": "Snow Flower Petal",
-        "pt-BR": "Pétala de Flor de Neve",
+        "pt-BR": "Pétala de Flor Invernal",
         "es-ES": "Copo de Nieve"
     },
     "KLQYDg": {
         "en-US": "Snow Flower Magic Ore",
-        "pt-BR": "Minério de Pedra Mágica de Flor de Neve",
+        "pt-BR": "Minério Mágico Invernal",
         "es-ES": "Mineral de Piedra Mágica de Copo de Nieve"
     },
     "KbQYDg": {
         "en-US": "======== Rewards ========\n<ITEM>[{0}]<INFO>1000608</INFO></ITEM> {1} pcs.\n<ITEM>[{2}]<INFO>1000811</INFO></ITEM> {3} pcs.\nYou gained EXP and Job EXP.",
-        "pt-BR": "======== Recompensa ========\n<ITEM>[{0}]<INFO>1000608</INFO></ITEM> {1} unidades\n<ITEM>[{2}]<INFO>1000811</INFO></ITEM> {3} unidades\nVocê recebeu EXP e EXP de Classe.",
+        "pt-BR": "======== Recompensa ========\n{1}x <ITEM>[{0}]<INFO>1000608</INFO></ITEM>\n{3}x <ITEM>[{2}]<INFO>1000811</INFO></ITEM>\nVocê recebeu EXP e EXP de Classe.",
         "es-ES": "======== Recompensa ========\n<ITEM>[{0}]<INFO>1000608</INFO></ITEM> {1} unidades\n<ITEM>[{2}]<INFO>1000811</INFO></ITEM> {3} unidades\nObtuvo EXP y EXP de clase."
     },
     "KrQYDg": {
         "en-US": "======================\nDue to your close relationship with the Ice Castle, you additionally received <ITEM>[{0}]<INFO>1000608</INFO></ITEM> {1} pcs.",
-        "pt-BR": "======================\nDevido à relação próxima com o Castelo de Gelo, você recebeu adicionalmente <ITEM>[{0}]<INFO>1000608</INFO></ITEM> {1} unidades.",
+        "pt-BR": "======================\nDevido à reputação com o Castelo de Gelo, você recebeu adicionalmente {1}x <ITEM>[{0}]<INFO>1000608</INFO></ITEM>.",
         "es-ES": "======================\nDebido a tu estrecha relación con el Castillo de Hielo, obtuviste adicionalmente <ITEM>[{0}]<INFO>1000608</INFO></ITEM>  {1} unidades."
     },
     "K7QYDg": {
@@ -61,32 +61,32 @@
     },
     "LLQYDg": {
         "en-US": "If cleaning robots become too concentrated, press this button to send a dispatch signal to another area.",
-        "pt-BR": "Se houver uma grande concentração de robôs de limpeza, pressione este botão para enviar um sinal de despacho para outra área",
+        "pt-BR": "Se houver uma grande concentração de Robôs de Limpeza, pressione este botão para enviar um sinal de despacho para outra área.",
         "es-ES": "Si hay una alta concentración de robots de limpieza, presiona este botón para enviar una señal de despliegue a otra zona."
     },
     "LbQYDg": {
         "en-US": "Broken Cleaning Robot#",
-        "pt-BR": "Robô de limpeza avariado#",
+        "pt-BR": "Robô de Limpeza#",
         "es-ES": "Robot de limpieza roto#"
     },
     "LrQYDg": {
         "en-US": "Unauthorized intruder detected in the Core Control Room. Cleaning robots, initiate the cleaning procedure immediately.",
-        "pt-BR": "Intruso não autorizado detectado na sala de gerenciamento do núcleo. Robôs de limpeza, iniciem imediatamente o procedimento de limpeza",
+        "pt-BR": "Intruso detectado. Robôs, iniciem o procedimento de limpeza!",
         "es-ES": "Intruso no autorizado en la sala de control del núcleo. Robots de limpieza, inicien de inmediato el procedimiento de limpieza."
     },
     "L7QYDg": {
         "en-US": "Robots that have completed area deployment, please begin self-cleaning in order.",
-        "pt-BR": "Os robôs que concluíram a distribuição pelas áreas devem iniciar, em ordem, o processo de autolimpeza.",
+        "pt-BR": "Robôs iniciem o processo de autodestruição!",
         "es-ES": "Los robots que hayan completado su asignación de zona deberán iniciar, en orden, el proceso de autolimpieza."
     },
     "MLQYDg": {
         "en-US": "Execute Purification Sequence",
-        "pt-BR": "Executar sequência de limpeza",
+        "pt-BR": "Executar protocolo Explodir!",
         "es-ES": "Ejecutar secuencia de limpieza"
     },
     "MbQYDg": {
         "en-US": "Purify the contaminants!!",
-        "pt-BR": "Purificar os contaminantes!",
+        "pt-BR": "Hora de Limpar!",
         "es-ES": "¡¡Purificar los contaminantes!!"
     }
 }

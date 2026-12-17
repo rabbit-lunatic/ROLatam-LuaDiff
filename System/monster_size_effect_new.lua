@@ -4332,7 +4332,9 @@ tbl = {
 	},
 	[21537] = {
 		MonsterSize = 1.5,
-		MonsterEff = {EF_LEVEL99_RED}
+		MonsterEff = {
+			EFFECT.EF_LEVEL99_RED
+		}
 	},
 	[21853] = {
 		MonsterSize = 1.2,

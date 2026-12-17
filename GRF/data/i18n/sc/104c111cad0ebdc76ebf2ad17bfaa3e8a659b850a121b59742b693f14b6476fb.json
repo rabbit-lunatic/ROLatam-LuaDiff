@@ -19,7 +19,11 @@
         "pt-BR": "[Moryara]\nHmm... Você ainda é fraco.\nAlém de pequeno, você também é muito fraco, e ainda diz que vai me ajudar?\nAgradeço a intenção.",
         "es-ES": "[Moryara]\nHmm... todavía eres débil.\nNo eres tan grande y eres débil, ¿dices que vas a ayudarme?\nAgradezco la intención."
     },
-    "pGQGDg": {},
+    "pGQGDg": {
+        "en-US": "== This is a quest for level 200 or higher ==",
+        "pt-BR": "- Missão para nível 200 ou superior -",
+        "es-ES": "== Esta es una misión para nivel 200 o superior =="
+    },
     "pWQGDg": {
         "en-US": "[Moryara]\n...\nShh.\nIt's getting away. The prey.",
         "pt-BR": "[Moryara]\n...\nShh.\nA presa está fugindo.",
@@ -37,7 +41,7 @@
     },
     "qGQGDg": {
         "en-US": "Are fish that small even worth eating?",
-        "pt-BR": "Vale a pena comer peixes tão pequenos assim?",
+        "pt-BR": "Vale a pena comer peixes pequenos?",
         "es-ES": "¿Vale la pena comer un pez tan pequeño?"
     },
     "qWQGDg": {
@@ -47,7 +51,7 @@
     },
     "qmQGDg": {
         "en-US": "[Moryara]\nEven if every catch isn't a big one, it's important to prepare different kinds of fish.\nThat way, the table can be a bit more varied.\nHuman, are you good at fishing?",
-        "pt-BR": "[Moryara]\nMesmo que nem sempre seja um peixe grande, é importante preparar vários tipos de peixe.\nAssim a mesa fica mais variada.\nHumano, você sabe pescar?",
+        "pt-BR": "[Moryara]\nMesmo que nem sempre seja um peixe grande, é importante preparar vários tipos de peixe.\nAssim a mesa fica mais variada.\nViajante, você sabe pescar?",
         "es-ES": "[Moryara]\nAunque no siempre se pesque algo grande, es importante preparar distintos tipos de pescado.\nAsí la mesa tendrá un poco más de variedad.\n¿A ti se te da bien pescar?"
     },
     "q2QGDg": {
@@ -182,7 +186,7 @@
     },
     "xWQGDg": {
         "en-US": "I'm busy, so I'll be going.",
-        "pt-BR": "Não tenho tempo, então vou indo.",
+        "pt-BR": "Sem tempo.",
         "es-ES": "No tengo tiempo, me voy."
     },
     "xmQGDg": {
@@ -202,7 +206,7 @@
     },
     "yWQGDg": {
         "en-US": "[Moryara]\nOh, the human has returned.",
-        "pt-BR": "[Moryara]\nOh, o humano voltou!",
+        "pt-BR": "[Moryara]\nOh, viajante voltou!",
         "es-ES": "[Moryara]\nAh, volvió el humano."
     },
     "ymQGDg": {
@@ -262,12 +266,12 @@
     },
     "1WQGDg": {
         "en-US": "[Joryara]\nHmm... You're still weak.\nYou're so small, and you're that weak too, yet you say you'll help me?\nI appreciate the thought.",
-        "pt-BR": "[Joryara]\nHmm... Você ainda é fraco.\nAlém de pequeno, você também é muito fraco, e ainda diz que vai me ajudar?\nAgradeço a intenção.",
+        "pt-BR": "[Joryara]\nHmm... Você precisa se esforçar mais.\nAlém de pequeno, você também é muito fraco, e ainda diz que vai me ajudar?\nAgradeço a intenção.",
         "es-ES": "[Joryara]\nHmm... todavía eres débil.\nNo eres tan grande y, además, eres débil. ¿Y así ibas a ayudarme?\nAgradezco la intención."
     },
     "1mQGDg": {
         "en-US": "[Joryara]\nAre you the human who came with Hellock this time? Nice to meet you.\nI'm Jo...\nAlvin Alexandria Adel David Cassia Harry Apollo.\nCall me whichever you prefer.",
-        "pt-BR": "[Joryara]\nVocê é o humano que veio com Hellock?\nPrazer.\nSou Jo...\nAlvin Alexandria Adel David Cassia Harry Apollo.\nPode me chamar como preferir.",
+        "pt-BR": "[Joryara]\nVocê é o viajante que veio com Hellock?\nPrazer.\nSou Jo...\nAlvin Alexandria Adel David Cassia Harry Apollo.\nPode me chamar como preferir.",
         "es-ES": "[Joryara]\n¿Eres el humano que llegó esta vez junto con Hellock? Un gusto.\nYo soy Jo...\nAlvin Alexandria Adele David Cassia Harry Apollo.\nDime como tú prefieras."
     },
     "12QGDg": {
@@ -342,7 +346,7 @@
     },
     "5WQGDg": {
         "en-US": "[Joryara]\nYou mean <ITEM>[Thin Tough Shell]<INFO>1000830</INFO></ITEM>...? I'm completely out of stock.\nIf I had about 15, I could manage...",
-        "pt-BR": "[Joryara]\nEstá falando de <ITEM>[Casca Fina e Resistente]<INFO>1000830</INFO></ITEM>...? O estoque acabou.\nSe tivéssemos umas 15, daria um jeito...",
+        "pt-BR": "[Joryara]\nEstá falando de <ITEM>[Tentáculo Fino]<INFO>1000830</INFO></ITEM>...? O estoque acabou.\nSe tivéssemos umas 15, daria um jeito...",
         "es-ES": "[Joryara]\n¿Hablas de <ITEM>[Caparazón Fino y Resistente]<INFO>1000830</INFO></ITEM>? Se nos acabaron.\nSi tuviera 15 unidades, podría arreglármelas..."
     },
     "5mQGDg": {
@@ -367,7 +371,7 @@
     },
     "6mQGDg": {
         "en-US": "[Joryara]\nI can't thank you enough!\nI'll look after the children... Ah, of course, human, you have nothing to do with our little ones, but...\nYou can get <ITEM>[Thin Tough Shell]<INFO>1000830</INFO></ITEM> by hunting Ice Wigglers.\nPlease bring me just 15!",
-        "pt-BR": "[Joryara]\nNão sei como agradecer!\nVou cuidar das crianças... Ah, claro, humano, você não tem nada a ver com os nossos pequenos, mas...\nPoderia conseguir <ITEM>[Casca Fina e Resistente]<INFO>1000830</INFO></ITEM> caçando Palha de Gelo?\nTraga apenas 15, por favor!",
+        "pt-BR": "[Joryara]\nNão sei como agradecer!\nVou cuidar das crianças... Ah, claro, humano, você não tem nada a ver com os nossos pequenos, mas...\nPoderia caçar Minhogelix e conseguir <ITEM>[Tentáculo Fino]<INFO>1000830</INFO></ITEM>?\nTraga apenas 15, por favor!",
         "es-ES": "[Joryara]\n¡Te lo agradezco mucho!\nYo los cuidaré. Aunque no tengas nada que ver, ¿podrías conseguir <ITEM>[Caparazón Fino y Resistente]<INFO>1000830</INFO></ITEM> cazando Gusanieves?\n¡Solo necesito 15!"
     },
     "62QGDg": {
@@ -382,17 +386,17 @@
     },
     "7WQGDg": {
         "en-US": "[Joryara]\nThanks, human!",
-        "pt-BR": "[Joryara]\nAgradeço, humano!",
+        "pt-BR": "[Joryara]\nAgradeço, viajante!",
         "es-ES": "[Joryara]\n¡Gracias!"
     },
     "7mQGDg": {
         "en-US": "Horyara : Thanks, human!",
-        "pt-BR": "Horyara: Agradeço, humano!",
+        "pt-BR": "Horyara: Agradeço, viajante!",
         "es-ES": "Horyara: ¡Muchas gracias!"
     },
     "72QGDg": {
         "en-US": "Thanks, human!",
-        "pt-BR": "Agradeço, humano!",
+        "pt-BR": "Agradeço, viajante!",
         "es-ES": "¡Gracias!"
     },
     "8GQGDg": {
@@ -402,7 +406,7 @@
     },
     "8WQGDg": {
         "en-US": "[Joryara]\nAll right... I'll chop it up nice and small, so stay well back.\nIt's dangerous if the ice shards go flying.\nHuman, if you're going to watch, step back a little.\nNow then, shall I get chopping...",
-        "pt-BR": "[Joryara]\nMuito bem... Vou cortar tudo em pedacinhos, então fique bem longe. Os estilhaços de gelo podem sair voando. Humano, se quiser assistir, recue um pouco.\nAgora, hora de cortar...",
+        "pt-BR": "[Joryara]\nMuito bem... Vou cortar tudo em pedacinhos, então fique bem longe. Os estilhaços de gelo podem sair voando. Viajante, se quiser assistir, recue um pouco.\nAgora, hora de cortar...",
         "es-ES": "[Joryara]\nBien, bien... Lo cortaré en trocitos, aléjense.\nEs peligroso si salen volando pedazos de hielo.\nSi vas a mirar, retrocede un poco.\nA ver qué tal manejo el cuchillo..."
     },
     "8mQGDg": {
@@ -422,7 +426,7 @@
     },
     "9WQGDg": {
         "en-US": "[Joryara]\nWould you bring me 15 <ITEM>[Thin Tough Shell]<INFO>1000830</INFO></ITEM>...?\nThe kids want to eat them, so I don't have much choice.",
-        "pt-BR": "[Joryara]\nPoderia trazer 15x <ITEM>[Casca Fina e Resistente]<INFO>1000830</INFO></ITEM> para mim...?\nAs crianças querem comer, então não tem jeito.",
+        "pt-BR": "[Joryara]\nPoderia trazer 15x <ITEM>[Tentáculo Finoe]<INFO>1000830</INFO></ITEM>...?\nAs crianças querem comer, então não tem jeito.",
         "es-ES": "[Joryara]\n¿Podrías conseguirme 15 unidades de <ITEM>[Caparazón Fino y Resistente]<INFO>1000830</INFO></ITEM>...?\nLos niños quieren comer eso, no hay de otra."
     },
     "9mQGDg": {
@@ -447,12 +451,12 @@
     },
     "+mQGDg": {
         "en-US": "[Joryara]\nPant, pant...\nHuman, good to see you...",
-        "pt-BR": "[Joryara]\nArf, arf...\nHumano, que bom ver você...",
+        "pt-BR": "[Joryara]\nArf, arf...\nViajante, que bom ver você...",
         "es-ES": "[Joryara]\nUf, uf...\nHumano, qué gusto verte..."
     },
     "+2QGDg": {
         "en-US": "Busy again today, huh?",
-        "pt-BR": "Está ocupado hoje também.",
+        "pt-BR": "Está ocupado hoje também?",
         "es-ES": "Hoy también estás ocupado."
     },
     "/GQGDg": {
@@ -472,7 +476,7 @@
     },
     "/2QGDg": {
         "en-US": "[Joryara]\n...I mean, well.\nIt's not that I can't manage the stock... The kids just really like it.\nWould you happen to bring me 15 <ITEM>[Thin Tough Shell]<INFO>1000830</INFO></ITEM>...",
-        "pt-BR": "[Joryara]\n...Quer dizer, é que...\nNão é que eu não saiba administrar o estoque... É que as crianças gostam muito disso.\nSerá que você poderia trazer 15x <ITEM>[Casca Fina e Resistente]<INFO>1000830</INFO></ITEM> para mim...?",
+        "pt-BR": "[Joryara]\n...Quer dizer, é que...\nNão é que eu não saiba administrar o estoque... É que as crianças gostam muito disso.\nSerá que você poderia trazer 15x <ITEM>[Tentáculo Fino]<INFO>1000830</INFO></ITEM>...?",
         "es-ES": "[Joryara]\n...Bueno, es que...\nNo es que no sepa administrar las existencias... es que a los niños les gusta mucho.\n¿Podrías conseguirme  <ITEM>[Caparazón Fino y Resistente] x15<INFO>1000830</INFO></ITEM>...?"
     },
     "AGUGDg": {
@@ -482,7 +486,7 @@
     },
     "AWUGDg": {
         "en-US": "[Joryara]\nThanks...\nYou can get <ITEM>[Thin Tough Shell]<INFO>1000830</INFO></ITEM> by hunting Ice Wigglers.",
-        "pt-BR": "[Joryara]\nEu agradeço...\nVocê pode conseguir <ITEM>[Casca Fina e Resistente]<INFO>1000830</INFO></ITEM> caçando Palha de Gelo.",
+        "pt-BR": "[Joryara]\nEu agradeço...\nVocê pode caçar Minhogelix para conseguir <ITEM>[Tentáuclo FIno]<INFO>1000830</INFO></ITEM>.",
         "es-ES": "[Joryara]\nGracias...\nPuedes conseguir <ITEM>[Caparazón fino y resistente]<INFO>1000830</INFO></ITEM> cazando Gusanieves."
     },
     "AmUGDg": {
@@ -517,7 +521,7 @@
     },
     "CGUGDg": {
         "en-US": "Torarung : Thanks, human!",
-        "pt-BR": "Torarung: Obrigado, humano!",
+        "pt-BR": "Torarung: Obrigado, viajante!",
         "es-ES": "Torarung: ¡Gracias!"
     },
     "CWUGDg": {
@@ -687,7 +691,7 @@
     },
     "KmUGDg": {
         "en-US": "Joryara : Human, that's Calamaring salted seafood made with a thousand-year-old secret recipe, but apparently humans can't eat it. What a shame.",
-        "pt-BR": "Joryara: Humano, isso é uma conserva de Calamaring feita com uma receita secreta de mil anos, mas parece que humanos não podem comer. Que pena!",
+        "pt-BR": "Joryara: Isso é uma conserva de Calamaring feita com uma receita secreta de mil anos, mas parece que viajantes não podem comer. Que pena!",
         "es-ES": "Joryara: Humano, eso es una conserva de Calamaring con una receta secreta de mil años, pero resulta que los humanos no pueden comerla. Qué lástima."
     },
     "K2UGDg": {
@@ -817,7 +821,7 @@
     },
     "RGUGDg": {
         "en-US": "[Doraro]\nOn duty... Hm? You're a human I haven't seen before.\nBe careful not to catch a cold.\nNot even a single feather... Tsk, tsk.",
-        "pt-BR": "[Doraro]\nSobre o plantão... Hum? Você é um humano que nunca vi aqui.\nTome cuidado para não pegar um resfriado.\nE nem tem uma única pena... Tsc, tsc.",
+        "pt-BR": "[Doraro]\nSobre o plantão... Hum? Você é um viajante que nunca vi aqui.\nTome cuidado para não pegar um resfriado.\nE nem tem uma única pena... Tsc, tsc.",
         "es-ES": "[Doraro]\nDe servicio... ¿Mm? Eres un humano que no había visto antes.\nTen cuidado de no resfriarte.\nNo tienes ni plumas."
     },
     "RWUGDg": {
@@ -837,7 +841,7 @@
     },
     "SGUGDg": {
         "en-US": "[Ttororo]\nHuman, don't step onto that ice crystal.\nIt'll sink. You need to be careful.",
-        "pt-BR": "[Tororo]\nHumano, não suba naquele bloco de gelo.\nEle afunda. Tome cuidado.",
+        "pt-BR": "[Tororo]\nViajante, não suba naquele bloco de gelo.\nEle afunda. Tome cuidado.",
         "es-ES": "[Ttororo]\nHumano, no te subas a ese cristal de hielo.\nSe hunde. Debes tener cuidado."
     },
     "SWUGDg": {
@@ -887,7 +891,7 @@
     },
     "UmUGDg": {
         "en-US": "Title:\nIn Memory of the Deer Seen in the Warm South.\nMade from the hardest ice mined beneath Ice Castle by Jefferson Amy Elin Solomon Arista Cliff Edith Monica Alice Nima.\n--- Do Not Climb ---",
-        "pt-BR": "Título da obra:\nEm Memória do Cervo Visto no Quente Sul.\nFeita com o gelo mais resistente extraído sob o Castelo de Gelo por Jefferson, Amy, Elin, Solomon, Arista, Cliff, Edith, Monica, Alice e Nima.\n--- Não Suba ---",
+        "pt-BR": "Título da obra:\nEm Memória do Cervo visto no Sul Quente.\nFeita com o gelo mais resistente extraído sob o Castelo de Gelo por Jefferson, Amy, Elin, Solomon, Arista, Cliff, Edith, Monica, Alice e Nima.\n--- Não Suba ---",
         "es-ES": "Título de la obra:\nEn recuerdo del ciervo que vimos en el cálido sur.\nHecho con el hielo más duro extraído debajo de Castillo de Hielo, por Jefferson, Amy, Elin, Solomon, Arista, Cliff, Edith, Monica, Alice y Nima.\n--- No subir ---"
     },
     "U2UGDg": {
@@ -942,7 +946,7 @@
     },
     "XWUGDg": {
         "en-US": "Choruryong : Care!",
-        "pt-BR": "Choruryong: Dado!",
+        "pt-BR": "Choruryong: ..dado!",
         "es-ES": "Choruryong: ¡La otra izquierda!"
     },
     "XmUGDg": {
@@ -1037,7 +1041,7 @@
     },
     "cGUGDg": {
         "en-US": "[Sororyo]\nDon't come any closer, human.\nI'm practicing spear techniques that won't make me slip even on ice.\nYou could get hurt.",
-        "pt-BR": "[Sororyo]\nNão se aproxime, humano.\nEstou treinando técnicas de lança para não escorregar no gelo.\nVocê pode se machucar.",
+        "pt-BR": "[Sororyo]\nNão se aproxime, viajante.\nEstou treinando técnicas de lança para não escorregar no gelo.\nVocê pode se machucar.",
         "es-ES": "[Sororyo]\nNo te acerques, humano.\nEstoy practicando el manejo de la lanza para no resbalar sobre el hielo.\nPodría herirte."
     },
     "cWUGDg": {
@@ -1052,7 +1056,7 @@
     },
     "c2UGDg": {
         "en-US": "[Jororo]\nYou're an adult, right?\nAdults can join the real patrol, so we can't let you join our patrol game.",
-        "pt-BR": "[Jororo]\nVocê é adulto, não é, humano?\nAdultos podem entrar para a patrulha de verdade, então não podemos deixar você participar da nossa brincadeira de patrulha.",
+        "pt-BR": "[Jororo]\nVocê é adulto, não é, viajante?\nAdultos podem entrar para a patrulha de verdade, então não podemos deixar você participar da nossa brincadeira de patrulha.",
         "es-ES": "[Jororo]\nEres adulto, ¿verdad?\nLos adultos pueden formar parte de la patrulla de verdad, no podemos dejarte jugar con nosotros."
     },
     "dGUGDg": {
@@ -1062,7 +1066,7 @@
     },
     "dWUGDg": {
         "en-US": "[Nororu]\nYou're an adult, right?\nAdults do real patrols. We're in charge of this yard.",
-        "pt-BR": "[Nororu]\nVocê é adulto, não é, humano?\nAdultos entram para a patrulha de verdade. Nós somos responsáveis por este pátio.",
+        "pt-BR": "[Nororu]\nVocê é adulto, não é, viajante?\nAdultos entram para a patrulha de verdade. Nós somos responsáveis por este pátio.",
         "es-ES": "[Nororu]\nEres adulto, ¿verdad?\nLos adultos forman parte de la patrulla de verdad. Nosotros nos encargamos de este patio."
     },
     "dmUGDg": {
@@ -1072,7 +1076,7 @@
     },
     "d2UGDg": {
         "en-US": "[Doryaro]\nYou're an adult, right?\nAdults join the real patrol. Don't get in the way of our training.",
-        "pt-BR": "[Doryaro]\nVocê é adulto, não é, humano?\nAdultos entram para a patrulha de verdade. Não atrapalhe nosso treinamento.",
+        "pt-BR": "[Doryaro]\nVocê é adulto, não é, viajante?\nAdultos entram para a patrulha de verdade. Não atrapalhe nosso treinamento.",
         "es-ES": "[Doryaro]\nEres adulto, ¿verdad?\nLos adultos forman parte de la patrulla de verdad. No interrumpas nuestro entrenamiento."
     },
     "eGUGDg": {
@@ -1082,7 +1086,7 @@
     },
     "eWUGDg": {
         "en-US": "[Choruryong]\nYou're an adult, right?\nAdults join the real patrol. Don't poke your nose into what we're doing.",
-        "pt-BR": "[Choruryong]\nVocê é adulto, não é, humano?\nAdultos entram para a patrulha de verdade. Não fique se metendo no que estamos fazendo.",
+        "pt-BR": "[Choruryong]\nVocê é adulto, não é, viajante?\nAdultos entram para a patrulha de verdade. Não fique se metendo no que estamos fazendo.",
         "es-ES": "[Choruryong]\nEres adulto, ¿verdad?\nLos adultos forman parte de la patrulla de verdad. No te metas en nuestros asuntos."
     },
     "emUGDg": {
@@ -1137,12 +1141,12 @@
     },
     "hGUGDg": {
         "en-US": "Watching Mororyo's skills with sparkling eyes.",
-        "pt-BR": "Está observando as habilidades de Mororyo com os olhos brilhando.",
+        "pt-BR": "Ele está observando as habilidades de Mororyo com os olhos brilhando.",
         "es-ES": "Observa con los ojos brillantes la destreza de Mororyo."
     },
     "hWUGDg": {
         "en-US": "Mororyo : Jjorarung, I'll teach you when you're a little bigger.",
-        "pt-BR": "Mororyo: Jorarung, quando você crescer mais um pouco, eu ensino.",
+        "pt-BR": "Mororyo: Jorarung, quando você crescer, eu ensino.",
         "es-ES": "Mororyo: Jjorarung, te enseñaré cuando crezcas un poco más."
     },
     "hmUGDg": {
@@ -1157,7 +1161,7 @@
     },
     "iGUGDg": {
         "en-US": "[Nororyong]\nHuman, want a drink too?",
-        "pt-BR": "[Nororyong]\nHumano, quer beber também?",
+        "pt-BR": "[Nororyong]\nViajante, quer beber também?",
         "es-ES": "[Nororyong]\nHumano, ¿quieres tomar algo?"
     },
     "iWUGDg": {
@@ -1167,7 +1171,7 @@
     },
     "imUGDg": {
         "en-US": "[Nororyong]\nIt's called Adkara. It warms you right up.",
-        "pt-BR": "[Nororyong]\nÉ Adkara. Aquece o corpo.",
+        "pt-BR": "[Nororyong]\nSe chama Adkara. Aquece o corpo.",
         "es-ES": "[Nororyong]\nSe llama Adkara. Te hace entrar en calor."
     },
     "i2UGDg": {
@@ -1192,7 +1196,7 @@
     },
     "j2UGDg": {
         "en-US": "[Porara]\nHuman, can you hold your liquor?\nThis'll warm you up.\nIt's brewed with seaweed stems, and it's pretty good.",
-        "pt-BR": "[Porara]\nHumano, você aguenta bebida alcoólica?\nIsto vai aquecer você.\nÉ feito com talos de alga-marinha e é bem gostoso.",
+        "pt-BR": "[Porara]\nViajante, você aguenta bebida alcoólica?\nIsto vai aquecer você.\nÉ feito com talos de alga-marinha e é bem gostoso.",
         "es-ES": "[Porara]\n¿Aguantas bien el alcohol?\nCon esto entras en calor.\nEstá hecho con algas, es muy bueno."
     },
     "kGUGDg": {
@@ -1217,17 +1221,17 @@
     },
     "lGUGDg": {
         "en-US": "[Toriro]\nI'm not giving you any!\nIf you want some too, human, go shave some ice over there.",
-        "pt-BR": "[Toriro]\nEu não vou dar nada!\nSe você também quiser comer, humano, vá raspar gelo ali.",
+        "pt-BR": "[Toriro]\nEu não vou dar nada!\nSe você também quiser comer, viajante, vá raspar gelo ali.",
         "es-ES": "[Toriro]\n¡No te voy a dar!\nSi tú también quieres comer, ve a raspar hielo de allá."
     },
     "lWUGDg": {
         "en-US": "[Toriro]\nSnow slush!\nShave the ice with your beak and sprinkle chopped Calamaring on top...\nThat's how you make it...",
-        "pt-BR": "[Toriro]\nRaspadinha de neve!\nÉ só raspar o gelo com o bico e polvilhar Calamaring picada por cima...\nÉ assim que se faz...",
+        "pt-BR": "[Toriro]\nRaspadinha de neve!\nÉ só raspar o gelo com o bico e polvilhar Calamaring picado por cima...\nÉ assim que se faz...",
         "es-ES": "[Toriro]\n¡Es raspado!\nSi raspo el hielo con el pico y le echo Calamaring picado...\nqueda listo..."
     },
     "lmUGDg": {
         "en-US": "[Toriro]\nHumans don't have beaks.\nThat must be inconvenient.",
-        "pt-BR": "[Toriro]\nHumanos não têm bico.\nDeve ser inconveniente.",
+        "pt-BR": "[Toriro]\nViajantes não têm bico.\nDeve ser inconveniente.",
         "es-ES": "[Toriro]\nLos humanos no tienen pico.\nDebe ser incómodo."
     },
     "l2UGDg": {
@@ -1252,7 +1256,7 @@
     },
     "m2UGDg": {
         "en-US": "[Orir]\nHuman, if you're an adult, you can drink alcohol.\nYou can't drink water outside. Melt some ice indoors and drink that.",
-        "pt-BR": "[Orir]\nHumano, se você é adulto, pode beber álcool.\nNão dá para beber água lá fora. Tem que derreter gelo dentro de casa para beber.",
+        "pt-BR": "[Orir]\nViajante, se você é adulto, pode beber álcool.\nNão dá para beber água lá fora. Tem que derreter gelo dentro de casa para beber.",
         "es-ES": "[Orir]\nHumano, si eres adulto, puedes beber alcohol.\nAfuera no se puede beber agua. Adentro derretimos hielo para beberlo."
     }
 }

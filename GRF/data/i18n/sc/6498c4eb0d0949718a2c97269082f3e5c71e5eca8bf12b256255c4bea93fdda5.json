@@ -62,7 +62,7 @@
     "7P/gAg": {
         "en-US": "[Alchemist Guildsman]\nExcellent choice!\nThis specific Geneticist is called Deveris.",
         "pt-BR": "[Membro Alquimista]\nQue grande ideia!\nA Bioquímico de maior popularidade no momento é 'Devries'.",
-        "es-ES": "[Alquimista gremial]\n¡Excelente desición!\nEsta Genetista en particular se llama Deveris."
+        "es-ES": "[Alquimista gremial]\n¡Excelente desición!\nEsta Genetista en particular se llama Devries."
     },
     "7f/gAg": {
         "en-US": "[Alchemist Guildsman]\nShe's in our Lighthalzen lab. Also, there's another Geneticist who specializes in weaponry. I guarantee you a visit with her will be much more fruitful than you think.",
@@ -87,37 +87,37 @@
     "8f/gAg": {
         "en-US": "Deveris",
         "pt-BR": "Devries",
-        "es-ES": "Deveris"
+        "es-ES": "Devries"
     },
     "8v/gAg": {
         "en-US": "[Deveris]\nAh, Vampiric Plant Sample C is wilting agayn.\nHm, should aey give her different nutrients?\nCome on, gerl! Buck up!",
         "pt-BR": "[Devries]\nOh! A amostra C da planta sanguessuga está murchando novamente.\nSerá que devo trocar o ingrediente do tratamento de crescimento?\nEi, por favor, anime-se logo!",
-        "es-ES": "[Deveris]\nAh, la muestra C de la Planta vampírrica se está marchitando de nuevo.\n¿Deberría darle diferrentes nutrientes?\n¡Vamos, chica! ¡Arriba el ánimo!"
+        "es-ES": "[Devries]\nAh, la muestra C de la Planta vampírrica se está marchitando de nuevo.\n¿Deberría darle diferrentes nutrientes?\n¡Vamos, chica! ¡Arriba el ánimo!"
     },
     "8//gAg": {
         "en-US": "[Deveris]\nMm? Aey don't think aey've seen you befawe.\nBut judging by your clothes, you're an Alchemist, too.",
         "pt-BR": "[Devries]\nHã? Um estranho?\nSua expressão me diz que você também está fazendo alquimia, não é?",
-        "es-ES": "[Deveris]\n¿Mmm? Crreo que nunca te vi antes.\nPerro a juzgarr por tu ropa, también erres Alquimista."
+        "es-ES": "[Devries]\n¿Mmm? Crreo que nunca te vi antes.\nPerro a juzgarr por tu ropa, también erres Alquimista."
     },
     "9P/gAg": {
         "en-US": "[Deveris]\nLately, more people have joined the wawld of alchemy, but ta be honest, not many of them know what they're a-doin'.",
         "pt-BR": "[Devries]\nAs pessoas dizem que o número de alquimistas está crescendo hoje em dia, mas não há muitas pessoas que estudam essa área corretamente!",
-        "es-ES": "[Deveris]\nÚltimamente, más gente se unió al mundo de la alquimia, perro, parra serr sincerra, la mayorría no sabe lo que está haciendo."
+        "es-ES": "[Devries]\nÚltimamente, más gente se unió al mundo de la alquimia, perro, parra serr sincerra, la mayorría no sabe lo que está haciendo."
     },
     "9f/gAg": {
         "en-US": "[Deveris]\nThey're just too busy showing off their bombs ayn' homunculi to try anything awful.",
         "pt-BR": "[Devries]\nEles estão todos muito preocupados com dizer coisas como ''Olhe os danos de minha bomba!'' ou 'O meu homúnculo não é o mais bonito?''",
-        "es-ES": "[Deveris]\nEstán demasiado ocupados prresumiendo sus bombas y homúnculos para intentarr algo horrible."
+        "es-ES": "[Devries]\nEstán demasiado ocupados prresumiendo sus bombas y homúnculos para intentarr algo horrible."
     },
     "9v/gAg": {
         "en-US": "[Deveris]\nThe Guild isn't helping, either. It acted as if it could do anything faw hardwawking members. Well, the only thing aey've got in return faw my hard wawk is this thing, ''Spores that ever'one can grow!''",
         "pt-BR": "[Devries]\nA União de Alquimistas estava dizendo que eles apoiariam as pesquisas, mas atualmente o que você obtém dos estudos é só 'Esporos Que Podem Ser Facilmente Cultivados'!",
-        "es-ES": "[Deveris]\nEl grremio tampoco ayuda. Fingía que podía hacerr cualquierr cosa porr los miembrros que se esfuerzan. Bueno, lo único que conseguí a cambio de trrabajarr durro es esta cosa, ¡Esporras que todos pueden cultivarr!."
+        "es-ES": "[Devries]\nEl grremio tampoco ayuda. Fingía que podía hacerr cualquierr cosa porr los miembrros que se esfuerzan. Bueno, lo único que conseguí a cambio de trrabajarr durro es esta cosa, ¡Esporras que todos pueden cultivarr!."
     },
     "9//gAg": {
         "en-US": "[Deveris]\nThat's why my lab is overflowin' with spores like this. Look, they're ever'where!",
         "pt-BR": "[Devries]\nGraças a isso, há esporos por todos os lados de meu laboratório! Há esporos por todos os lados!",
-        "es-ES": "[Deveris]\nPorr eso, mi laboratorrio rebosa de esporras como esta. ¡Mirra, están por todas partes!"
+        "es-ES": "[Devries]\nPorr eso, mi laboratorrio rebosa de esporras como esta. ¡Mirra, están por todas partes!"
     },
     "+P/gAg": {
         "en-US": "You sound interesting.",
@@ -127,7 +127,7 @@
     "+f/gAg": {
         "en-US": "[Deveris]\nWhel, aey'm from Rune-Midgard.\nHave you been ta Rune-Midgard? Everyone in Rune-Midgard speaks like me.",
         "pt-BR": "[Devries]\nPorque eu venho de Rune-Midgard!\nVocê já foi a Rune-Midgard? Todos em Rune-Midgard falam assim.",
-        "es-ES": "[Deveris]\nBueno, soy de Rune-Midgard.\n¿Estuviste en Rune-Midgard? Todos en Rune-Midgard hablan como yo."
+        "es-ES": "[Devries]\nBueno, soy de Rune-Midgard.\n¿Estuviste en Rune-Midgard? Todos en Rune-Midgard hablan como yo."
     },
     "+v/gAg": {
         "en-US": "No way!",
@@ -142,12 +142,12 @@
     "/P/gAg": {
         "en-US": "[Deveris]\nWay.\nAey bet you've only been ta the countryside there.\nAey'm from a city, and ever'one there speaks just like me.",
         "pt-BR": "[Devries]\nÉ verdade.\nVocê deve conhecer somente o interior de Rune-Midgard?\nNossa cidade é muito grande e todos falam assim.",
-        "es-ES": "[Deveris]\nLo es.\nApuesto a que solo estuviste en el campo.\nSoy de una ciudad y todos hablan como yo."
+        "es-ES": "[Devries]\nLo es.\nApuesto a que solo estuviste en el campo.\nSoy de una ciudad y todos hablan como yo."
     },
     "/f/gAg": {
         "en-US": "[Deveris]\nOh, that explains why ya looked so familiar.\nAey met someone from maw hometown in Schwarzwald. Nice to meet cha!",
         "pt-BR": "[Devries]\nVerdade! Por isso que eu senti um ar meio familiar a sua volta.\nConhecer uma pessoa de minha cidade natal em Schwartzwald, é um prazer lhe conhecer!",
-        "es-ES": "[Deveris]\nAh, eso explica porr qué me resultabas tan familiar.\nConocí a alguien de mi pueblo en Schwarzwald. ¡Un placerr conocerrte!"
+        "es-ES": "[Devries]\nAh, eso explica porr qué me resultabas tan familiar.\nConocí a alguien de mi pueblo en Schwartzwald. ¡Un placerr conocerrte!"
     },
     "/v/gAg": {
         "en-US": "*CRASH!*",
@@ -157,7 +157,7 @@
     "///gAg": {
         "en-US": "[Deveris]\nArgh! There she goes agayn!",
         "pt-BR": "[Devries]\nAaargh! Aquela mulher começou de novo!",
-        "es-ES": "[Deveris]\n¡Aj! ¡Otrra vez!"
+        "es-ES": "[Devries]\n¡Aj! ¡Otrra vez!"
     },
     "AADhAg": {
         "en-US": "What was that?",
@@ -167,12 +167,12 @@
     "AQDhAg": {
         "en-US": "[Deveris]\nMy colleague and roommate, Demmi Calverine. She's testin' somethin'.\nBein' a ammo technician, she's always so loud.",
         "pt-BR": "[Devries]\nÉ o barulho de um experimento sendo carregado para fora pela minha colega de quarto, Demi Calberine.\nDemi é uma técnica de cascas de fogo, então ela é sempre barulhenta assim.",
-        "es-ES": "[Deveris]\nMi colega y compañerra de piso, Demmi Calverine. Está prrobando algo.\nComo es técnica de munición, siemprre hace mucho ruido."
+        "es-ES": "[Devries]\nMi colega y compañerra de piso, Demmi Calverine. Está prrobando algo.\nComo es técnica de munición, siemprre hace mucho ruido."
     },
     "AgDhAg": {
         "en-US": "[Deveris]\nAnd look how terrified\nmy spores and plants are now.\nAey can't focus on my research, either, because of that noise. It's so distressin'!",
         "pt-BR": "[Devries]\nVeja só isso!\nMeus esporos e plantas estão todos assustados!\nEu não fazer o meu trabalho com tanto barulho. Me deixa tão estressada!!",
-        "es-ES": "[Deveris]\nY mirra lo aterrorizadas\nque están mis esporras y plantas ahora.\nTampoco puedo concentrrarme en mi investigación con esos ruidos. ¡Me angustia mucho!"
+        "es-ES": "[Devries]\nY mirra lo aterrorizadas\nque están mis esporras y plantas ahora.\nTampoco puedo concentrrarme en mi investigación con esos ruidos. ¡Me angustia mucho!"
     },
     "AwDhAg": {
         "en-US": "*Chomp, Chomp*",
@@ -182,22 +182,22 @@
     "BADhAg": {
         "en-US": "[Deveris]\nOrlean's homemade cookies are the only thing that helps me feel better at times like this.",
         "pt-BR": "[Devries]\nQuando não me sinto bem, saboreio os biscoitos artesanais do Sr. Orlean aos poucos.",
-        "es-ES": "[Deveris]\nLas galletas caserras de Orlean son lo único que me ayuda a sentirrme mejorr en momentos así."
+        "es-ES": "[Devries]\nLas galletas caserras de Orlean son lo único que me ayuda a sentirrme mejorr en momentos así."
     },
     "BQDhAg": {
         "en-US": "[Deveris]\nAey jumped through hoops to bring these luxurious cookies from Prontera. They make me feel as if aey'm rising toward Asgard every time.\nEven the noisy Demmi Calverine can't stop me from enjoyn' their sweetness.",
         "pt-BR": "[Devries]\nÉ um biscoito de alta qualidade que consegui em Prontera. Quando eu dou uma mordida, parece que estou flutuando para Asgard.\nA maciez do biscoito abafa os barulhos de batidas de Demi Calberine.",
-        "es-ES": "[Deveris]\nHice malabarres para traerr estas galletas desde Pronterra. Me hacen sentirr como si me elevarra hacia Asgard.\nNi siquierra la ruidosa Demmi Calverine puede impedirrme disfrutarr de su dulzurra."
+        "es-ES": "[Devries]\nHice malabarres para traerr estas galletas desde Pronterra. Me hacen sentirr como si me elevarra hacia Asgard.\nNi siquierra la ruidosa Demmi Calverine puede impedirrme disfrutarr de su dulzurra."
     },
     "BgDhAg": {
         "en-US": "[Deveris]\nWant one?\nOops, aey already finished them all.",
         "pt-BR": "[Devries]\nQuer experimentar um?\nOh, eu comi tudo.",
-        "es-ES": "[Deveris]\n¿Quierres una?\nUy, ya me las terrminé."
+        "es-ES": "[Devries]\n¿Quierres una?\nUy, ya me las terrminé."
     },
     "BwDhAg": {
         "en-US": "[Deveris]\nBut that's fine. Aey've got boxes of them in my room upstairs!\nAey'm glad aey ordered them in bulk. Teehee!",
         "pt-BR": "[Devries]\nMas não tem problema! No segundo andar do meu quarto, há caixas de biscoitos!\nNão conseguia parar de comprá-los no atacado. Ho hoho.",
-        "es-ES": "[Deveris]\nPero no pasa nada. ¡Tengo muchas cajas arriba en mi habitación!\nMe alegrro de haberrlas pedido al por mayorr. ¡Iuju!"
+        "es-ES": "[Devries]\nPero no pasa nada. ¡Tengo muchas cajas arriba en mi habitación!\nMe alegrro de haberrlas pedido al por mayorr. ¡Iuju!"
     },
     "CADhAg": {
         "en-US": "*Creeeeeaaak*",
@@ -217,17 +217,17 @@
     "CwDhAg": {
         "en-US": "[Deveris]\n...",
         "pt-BR": "[Devries]\n..................",
-        "es-ES": "[Deveris]\n..."
+        "es-ES": "[Devries]\n..."
     },
     "DADhAg": {
         "en-US": "[Deveris]\nGrr...\nKyaaaaak!",
         "pt-BR": "[Devries]\nIooooooooooou\nIuuupiiiiiiii!!!!!",
-        "es-ES": "[Deveris]\nGrrr...\n¡Iaaaaaaa!"
+        "es-ES": "[Devries]\nGrrr...\n¡Iaaaaaaa!"
     },
     "DQDhAg": {
         "en-US": "[Deveris]\nDemmmiii! DEMMMIII!",
         "pt-BR": "[Devries]\nDemiiiiiiiiiiiiiiiiiiiiiii!!!\nDemiiiiiiiiiiiiiiiiiiii!!!!",
-        "es-ES": "[Deveris]\n¡Demmmiii! ¡DEMMMIII!"
+        "es-ES": "[Devries]\n¡Demmmiii! ¡DEMMMIII!"
     },
     "DgDhAg": {
         "en-US": "- I'd better calm her down. -",
@@ -237,7 +237,7 @@
     "DwDhAg": {
         "en-US": "[Deveris]\nKyaaaaak!\nDemmmiii! DEMMMIII!",
         "pt-BR": "[Devries]\nIuuupiiiiiiii!!!!!\nDemiiiiiiiiiiiiiiii!!!\nDemiiiiiiiiiiiiiiiiii!!!!",
-        "es-ES": "[Deveris]\n¡Iaaaaaaa!\n¡Demmmiii! ¡DEMMMIII!"
+        "es-ES": "[Devries]\n¡Iaaaaaaa!\n¡Demmmiii! ¡DEMMMIII!"
     },
     "EADhAg": {
         "en-US": "- I need something to calm her down with. -",
@@ -252,7 +252,7 @@
     "EgDhAg": {
         "en-US": "- Like a ravenous wolf, Deveris snatched the cookie out of my hand and stuffed her mouth with it. -",
         "pt-BR": "- Devries pega rapidamente - \n- o biscoito e coloca - \n- ele inteiro em sua boca. -",
-        "es-ES": "(Como un lobo voraz, Deveris me arrebató la galleta de la mano y se la metió en la boca)."
+        "es-ES": "(Como un lobo voraz, Devries me arrebató la galleta de la mano y se la metió en la boca)."
     },
     "EwDhAg": {
         "en-US": "*Chomp, Chomp*\n*Chomp, Chomp*\n*Chomp, Chomp*",
@@ -262,12 +262,12 @@
     "FADhAg": {
         "en-US": "[Deveris]\nAh!\nThis lingerin' smooth butter taste!\nIt brings me peace like no other.",
         "pt-BR": "[Devries]\nAh, o doce aroma de manteiga continua no fim de minha língua.\nIsso realmente me acalma.",
-        "es-ES": "[Deveris]\n¡Ah!\n¡El saborr suave y perrsistente a mantequilla!\nMe trae una paz inigualable."
+        "es-ES": "[Devries]\n¡Ah!\n¡El saborr suave y perrsistente a mantequilla!\nMe trae una paz inigualable."
     },
     "FQDhAg": {
         "en-US": "[Deveris]\nDemmi is studyin' hard as usual.\nHo ho ho. She's so industrious.",
         "pt-BR": "[Devries]\nDemi também está estudando bastante hoje.\nHuhuhu. Ela é realmente muito esforçada.",
-        "es-ES": "[Deveris]\nDemmi está estudiando mucho como siemprre.\nJo, jo, jo. Es tan dedicada."
+        "es-ES": "[Devries]\nDemmi está estudiando mucho como siemprre.\nJo, jo, jo. Es tan dedicada."
     },
     "FgDhAg": {
         "en-US": "- That cookie surely works like a charm! -",
@@ -277,17 +277,17 @@
     "FwDhAg": {
         "en-US": "[Deveris]\nYou're here because you love alchemy as much as we do, aren't you?",
         "pt-BR": "[Devries]\nVocê veio com a paixão pela alquimia?",
-        "es-ES": "[Deveris]\nEstás aquí porrque te gusta la alquimia tanto como a nosotrras, ¿verrdad?"
+        "es-ES": "[Devries]\nEstás aquí porrque te gusta la alquimia tanto como a nosotrras, ¿verrdad?"
     },
     "GADhAg": {
         "en-US": "[Deveris]\nOops, where are my manners?\nAy'm Deveris.\nAy'm interested in creating new, unique lifeforms.",
         "pt-BR": "[Devries]\nOh, espere, nós ainda não nos apresentamos.\nMeu nome é Devries.\nTenho muito interesse em fazer coisas vivas que mostram crescimento novo e peculiar.",
-        "es-ES": "[Deveris]\nUps, ¿dónde están mis modales?\nSoy Deveris.\nMe interesa crearr forrmas de vida nuevas y únicas."
+        "es-ES": "[Devries]\nUps, ¿dónde están mis modales?\nSoy Devries.\nMe interesa crearr forrmas de vida nuevas y únicas."
     },
     "GQDhAg": {
         "en-US": "[Deveris]\nWhat's your name, my junior Alchemist?",
         "pt-BR": "[Devries]\nComo é o seu nome, alquimista júnior?",
-        "es-ES": "[Deveris]\n¿Cómo te llamas, mi Alquimista júniorr?"
+        "es-ES": "[Devries]\n¿Cómo te llamas, mi Alquimista júniorr?"
     },
     "GgDhAg": {
         "en-US": "{0}.",
@@ -297,42 +297,42 @@
     "GwDhAg": {
         "en-US": "[Deveris]\n{0}?\nOh, what an interestin' name! Nice to meet you!",
         "pt-BR": "[Devries]\nAh, {0}!\nQue nome mais raro. Prazer em conhecer você.",
-        "es-ES": "[Deveris]\n¿{0}?\n¡Qué nombrre tan interresante! ¡Un placer conocerte!"
+        "es-ES": "[Devries]\n¿{0}?\n¡Qué nombrre tan interresante! ¡Un placer conocerte!"
     },
     "HADhAg": {
         "en-US": "[Deveris]\nAey'm sorry, but ay'm not good at rememberin' names. Mind if aey call you... ''Popo?''",
         "pt-BR": "[Devries]\nMas eu não consigo memorizar o nome direito. Então vou lhe chamar de <Popo>. Está bem?",
-        "es-ES": "[Deveris]\nLo siento, perro recordar nombrres no se me da bien. Te imporrta si te llamo... ¿Pupe?"
+        "es-ES": "[Devries]\nLo siento, perro recordar nombrres no se me da bien. Te imporrta si te llamo... ¿Pupe?"
     },
     "HQDhAg": {
         "en-US": "[Deveris]\nPopo, have you heard of my research?\nThat's why you came, my research. Isn't it?",
         "pt-BR": "[Devries]\nMuito bom...\nPopo, já ouviu falar do meu estudo?\nVocê veio aqui por causa dele, estou certa?",
-        "es-ES": "[Deveris]\nPupe, ¿oíste hablarr de mi investigación?\nPorr eso viniste, porr mi investigación. ¿No?"
+        "es-ES": "[Devries]\nPupe, ¿oíste hablarr de mi investigación?\nPorr eso viniste, porr mi investigación. ¿No?"
     },
     "HgDhAg": {
         "en-US": "[Deveris]\nPfft, your face gave you away.\nDon't be shy.",
         "pt-BR": "[Devries]\nHum, está escrito na sua testa.\nVocê não precisa ficar tímido.",
-        "es-ES": "[Deveris]\nTu exprresión te delata.\nQue no te dé verrgüenza."
+        "es-ES": "[Devries]\nTu exprresión te delata.\nQue no te dé verrgüenza."
     },
     "HwDhAg": {
         "en-US": "[Deveris]\nAey know, right?\nIt's as if we're telepathically connected, bein' from the same place.",
         "pt-BR": "[Devries]\nIsso mesmo, né?\nBem, como eu esperava, realmente há algo que faz conterrâneos se entenderem bem.",
-        "es-ES": "[Deveris]\nYa sé.\nEs como si tuviérramos una conexión telepática, como somos del mismo lugar."
+        "es-ES": "[Devries]\nYa sé.\nEs como si tuviérramos una conexión telepática, como somos del mismo lugar."
     },
     "IADhAg": {
         "en-US": "[Deveris]\nPopo, when you saw me lose control, you remembered what aey had said ayn' brought me back ta my normal self.",
         "pt-BR": "[Devries]\nQuando você me viu naquele estado agitado, você lembrou do que eu disse antes e aquilo me acalmou.",
-        "es-ES": "[Deveris]\nPupe, cuando me viste perderr el contrrol, recordaste lo que dije y me hiciste volverr a mi estado norrmal."
+        "es-ES": "[Devries]\nPupe, cuando me viste perderr el contrrol, recordaste lo que dije y me hiciste volverr a mi estado norrmal."
     },
     "IQDhAg": {
         "en-US": "[Deveris]\nYour attention to detail an' quick decision-makin' ability are impressive.\nYou have the makings of a good Geneticist.",
         "pt-BR": "[Devries]\nGosto da maneira como você se vira e lida com os pequenos detalhes.\nVocê tem o talento para se tornar um Bioquímico.",
-        "es-ES": "[Deveris]\nTu atención al detalle y tu rapidez parra tomarr decisiones son imprresionantes.\nTienes maderra para triunfarr como Genetista."
+        "es-ES": "[Devries]\nTu atención al detalle y tu rapidez parra tomarr decisiones son imprresionantes.\nTienes maderra para triunfarr como Genetista."
     },
     "IgDhAg": {
         "en-US": "[Deveris]\n^FF0000If you become a Geneticist, you can't continue studying the fields that you haven't as an Alchemist or Biochemist.^000000\nIf that's okay, do you want to be a Geneticist now?",
         "pt-BR": "[Devries]\n^FF0000Se você se tornar um Bioquímico, não poderá tomar o curso de estudo dos Alquimistas ou Bioquímicos que você não investigou antes.^000000\nSe você concordar com isso, que tal tentar agora mesmo?",
-        "es-ES": "[Deveris]\n^FF0000Si te convierrtes en Genetista, no puedes seguirr estudiando los campos que no estudiaste como Alquimista o Bioquímico.^000000\nSi te parrece bien, ¿quieres convertirrte en Genetista ahora?"
+        "es-ES": "[Devries]\n^FF0000Si te convierrtes en Genetista, no puedes seguirr estudiando los campos que no estudiaste como Alquimista o Bioquímico.^000000\nSi te parrece bien, ¿quieres convertirrte en Genetista ahora?"
     },
     "IwDhAg": {
         "en-US": "I'll come back later.",
@@ -347,17 +347,17 @@
     "JQDhAg": {
         "en-US": "[Deveris]\nI understand.\nOne can't be successful in their field without creatin' ay solid foundation first.\nPopo, please come back when you're ready. Okay?",
         "pt-BR": "[Devries]\nBem, não há nada a fazer.\nÉ um curso inferior do que o dos Bioquímicos, mas de qualquer forma, estabelecer uma base é o mais importante.\nVolte quando tiver terminado os seus estudos.",
-        "es-ES": "[Deveris]\nEntiendo.\nNo puedes triunfarr en tu campo si no crreas una base sólida primerro.\nVuelve cuando tengas todo listo, Pupe. ¿De acuerdo?"
+        "es-ES": "[Devries]\nEntiendo.\nNo puedes triunfarr en tu campo si no crreas una base sólida primerro.\nVuelve cuando tengas todo listo, Pupe. ¿De acuerdo?"
     },
     "JgDhAg": {
         "en-US": "[Deveris]\nGood!\nThen, let's do it!",
         "pt-BR": "[Devries]\nÓtimo!\nVamos nessa!",
-        "es-ES": "[Deveris]\n¡Bien!\nEntonces, ¡hagámoslo!"
+        "es-ES": "[Devries]\n¡Bien!\nEntonces, ¡hagámoslo!"
     },
     "JwDhAg": {
         "en-US": "[Deveris]\nPopo!\nAre you ready to become a Geneticist now?",
         "pt-BR": "[Devries]\nPopo!\nEstá pronto para tentar ser um Bioquímico agora?",
-        "es-ES": "[Deveris]\n¡Pupe!\n¿Todo listo para convertirrte en Genetista?"
+        "es-ES": "[Devries]\n¡Pupe!\n¿Todo listo para convertirrte en Genetista?"
     },
     "KADhAg": {
         "en-US": "Not yet.",
@@ -372,12 +372,12 @@
     "KgDhAg": {
         "en-US": "[Deveris]\nKeep up the good wawk! There's no royal road ta learnin'!",
         "pt-BR": "[Devries]\nTente com mais vontade e você estará pronto.",
-        "es-ES": "[Deveris]\n¡Sigue así! ¡El camino del aprrendizaje no es fácil!"
+        "es-ES": "[Devries]\n¡Sigue así! ¡El camino del aprrendizaje no es fácil!"
     },
     "KwDhAg": {
         "en-US": "[Deveris]\nPopo, what do you think about plants?\nDo you like them? What kind of plant do you like?",
         "pt-BR": "[Devries]\nO que você acha de plantas, Popo?\nVocê gosta de plantas? Você se interessa por que tipos de planta?",
-        "es-ES": "[Deveris]\nPupe, ¿qué opinas de las plantas?\n¿Te gustan? ¿Qué tipo de planta te gusta?"
+        "es-ES": "[Devries]\nPupe, ¿qué opinas de las plantas?\n¿Te gustan? ¿Qué tipo de planta te gusta?"
     },
     "LADhAg": {
         "en-US": "*Thud, Thud, Thud!*",
@@ -387,12 +387,12 @@
     "LQDhAg": {
         "en-US": "[Deveris]\nOh, no. Is Demmi Calverine going at it agayn?\nPlease, don't. Please... Demmi, please...",
         "pt-BR": "[Devries]\nAh, por favor, diga que Demi Calberina não está começando de novo?\nPor favor, faça com que eu esteja errada... Por favor... Demi, por favor...",
-        "es-ES": "[Deveris]\nAy, no. ¿Demmi está haciendo de las suyas otrra vez?\nPor favorr, no. Por favor... Demmi, porr favorr..."
+        "es-ES": "[Devries]\nAy, no. ¿Demmi está haciendo de las suyas otrra vez?\nPor favorr, no. Por favor... Demmi, porr favorr..."
     },
     "LgDhAg": {
         "en-US": "[Deveris]\nWhere was aey?\nOh, yes. Plants are very important in the field of alchemy.\nEspecially, Floras ayn' Marine Spheres. We can grow them quickly and use them in battle--",
         "pt-BR": "[Devries]\nOnde foi que eu parei de falar?\nAh, certo. As plantas são grande parte da Alquimia.\nFaça Flora e Esfera Marina crescerem muito rápido, para que elas possam ajudar uma batalha, como aqueles Alquimistas...",
-        "es-ES": "[Deveris]\n¿Qué estaba diciendo?\nAh, sí. Las plantas son muy imporrtantes en el campo de la alquimia.\nEn especial, las Floras y las Esferras marinas. Podemos cultivarrlas rápido y usarrlas en la batalla..."
+        "es-ES": "[Devries]\n¿Qué estaba diciendo?\nAh, sí. Las plantas son muy imporrtantes en el campo de la alquimia.\nEn especial, las Floras y las Esferras marinas. Podemos cultivarrlas rápido y usarrlas en la batalla..."
     },
     "LwDhAg": {
         "en-US": "*Thud, Thud, Thud, Thud!*",
@@ -402,7 +402,7 @@
     "MADhAg": {
         "en-US": "[Deveris]\nSo, plants are relatively...",
         "pt-BR": "[Devries]\nTécnicas, plantas são relativamente fáceis de...",
-        "es-ES": "[Deveris]\nAsí que las plantas son relativamente..."
+        "es-ES": "[Devries]\nAsí que las plantas son relativamente..."
     },
     "MQDhAg": {
         "en-US": "*Kaboom!*",
@@ -412,7 +412,7 @@
     "MgDhAg": {
         "en-US": "[Deveris]\n...easy to grow...",
         "pt-BR": "[Devries]\nCruzar raças...",
-        "es-ES": "[Deveris]\n...fácil de cultivarr..."
+        "es-ES": "[Devries]\n...fácil de cultivarr..."
     },
     "MwDhAg": {
         "en-US": "*Kaboom!*\n*Creeeaaaakkk!*\n*Booom!*\n*Crash, Crash!* *KABOOM!*",
@@ -422,22 +422,22 @@
     "NADhAg": {
         "en-US": "[Deveris]\nPopo.",
         "pt-BR": "[Devries]\nPopo.",
-        "es-ES": "[Deveris]\nPupe."
+        "es-ES": "[Devries]\nPupe."
     },
     "NQDhAg": {
         "en-US": "[Deveris]\nThis is what you need ta do ta become a Geneticist.",
         "pt-BR": "[Devries]\nVou lhe dar um teste para se tornar um Bioquímico.",
-        "es-ES": "[Deveris]\nEsto es lo que hay que hacerr para serr Genetista."
+        "es-ES": "[Devries]\nEsto es lo que hay que hacerr para serr Genetista."
     },
     "NgDhAg": {
         "en-US": "[Deveris]\nYour challenge is... ''a perfect soundproof system!''\nPlease use the plants ayn' testing equipment on the first floor of this lab ta save me from Demmi Calverine's horrible noise pollution.",
         "pt-BR": "[Devries]\nO assunto é <o sistema à prova de som perfeito>!\nPor favor, pense em uma maneira de me poupar do barulho de Demi Calberine usando plantas e aparatos experimentais que estão no primeiro andar do laboratório.",
-        "es-ES": "[Deveris]\nTu desafío es... ¡un sistema de insonorización perfecto!\nUsa el equipamiento de prruebas y las plantas en el primerr piso del laboratorrio, y sálvame de la contaminación acústica de Demmi Calverine."
+        "es-ES": "[Devries]\nTu desafío es... ¡un sistema de insonorización perfecto!\nUsa el equipamiento de prruebas y las plantas en el primerr piso del laboratorrio, y sálvame de la contaminación acústica de Demmi Calverine."
     },
     "NwDhAg": {
         "en-US": "[Deveris]",
         "pt-BR": "[Devries]",
-        "es-ES": "[Deveris]"
+        "es-ES": "[Devries]"
     },
     "OADhAg": {
         "en-US": "Now, go!",
@@ -447,12 +447,12 @@
     "OQDhAg": {
         "en-US": "[Deveris]\nIf you don't know how ta do it, refer to the books on the shelf in there.\nNow, go!",
         "pt-BR": "[Devries]\nHá livros sobre o assunto na prateleira, podem ser úteis para você.\nBem, é melhor você começar!",
-        "es-ES": "[Deveris]\nSi no sabes cómo hacerrlo, consulta los libros de la estantería.\n¡Ahora vete!"
+        "es-ES": "[Devries]\nSi no sabes cómo hacerrlo, consulta los libros de la estantería.\n¡Ahora vete!"
     },
     "OgDhAg": {
         "en-US": "[Deveris]\nWhat brings you?",
         "pt-BR": "[Devries]\nO que foi?",
-        "es-ES": "[Deveris]\n¿Qué te trae por aquí?"
+        "es-ES": "[Devries]\n¿Qué te trae por aquí?"
     },
     "OwDhAg": {
         "en-US": "Nothing.",
@@ -467,12 +467,12 @@
     "PQDhAg": {
         "en-US": "[Deveris]\nYou'd better hurry, or aey'll scream!",
         "pt-BR": "[Devries]\nSe não se apressar, irei gritar!",
-        "es-ES": "[Deveris]\n¡Serrá mejorr que te des prrisa o gritarré!"
+        "es-ES": "[Devries]\n¡Serrá mejorr que te des prrisa o gritarré!"
     },
     "PgDhAg": {
         "en-US": "[Deveris]\nOkay, then why don't you just start over?\nDo aey have ta tell you that?",
         "pt-BR": "[Devries]\nVocê pode começar pelo \ncomeço, então?\nPor que você me pede\nessas coisas?",
-        "es-ES": "[Deveris]\nBueno, ¿porr qué no empiezas de nuevo?\n¿Tengo que decírrtelo?"
+        "es-ES": "[Devries]\nBueno, ¿porr qué no empiezas de nuevo?\n¿Tengo que decírrtelo?"
     },
     "PwDhAg": {
         "en-US": "*Pzzing! Pzzing! Pzzzzt!*",
@@ -487,102 +487,102 @@
     "QQDhAg": {
         "en-US": "[Deveris]\nGeez, what in the hell is Demmi Calverine doin'?\nShe's so loud!",
         "pt-BR": "[Devries]\nQue diabo Demi Calberine está fazendo?\nEsse é realmente barulhento.",
-        "es-ES": "[Deveris]\nRayos, ¿qué demonios está haciendo Demmi Calverine?\n¡Es tan ruidosa!"
+        "es-ES": "[Devries]\nRayos, ¿qué demonios está haciendo Demmi Calverine?\n¡Es tan ruidosa!"
     },
     "QgDhAg": {
         "en-US": "[Deveris]\nDid you finish your research, Popo?\nPlease give me your seed.",
         "pt-BR": "[Devries]\nSeu estudo está pronto, Popo?\nMe dê essas sementes.",
-        "es-ES": "[Deveris]\n¿Terrminaste tu investigación, Pupe?\nDame la semilla."
+        "es-ES": "[Devries]\n¿Terrminaste tu investigación, Pupe?\nDame la semilla."
     },
     "QwDhAg": {
         "en-US": "[Deveris]\nWhat's goin' on?\nNo research is completed without results.\nPlease start agayn.",
         "pt-BR": "[Devries]\nQue aconteceu?\nComo você pode dizer que o estudo está pronto sem nenhum resultado?\nComece novamente.",
-        "es-ES": "[Deveris]\n¿Qué ocurre?\nNinguna investigación está completa sin resultados.\nVuelve a empezarr."
+        "es-ES": "[Devries]\n¿Qué ocurre?\nNinguna investigación está completa sin resultados.\nVuelve a empezarr."
     },
     "RADhAg": {
         "en-US": "[Deveris]\nOkay, let's check your seed, Popo.\nWhat kind of thing will it grow into?",
         "pt-BR": "[Devries]\nBem, vou dar uma olhada nas sementes que Popo fez.\nQual é o resultado?",
-        "es-ES": "[Deveris]\nBien, veamos la semilla, Pupe.\n¿En qué se convertirrá?"
+        "es-ES": "[Devries]\nBien, veamos la semilla, Pupe.\n¿En qué se convertirrá?"
     },
     "RQDhAg": {
         "en-US": "[Deveris]\nIf aey place it on this Rapid Incubator ayn' set the humidity ayn' light ta suitable levels...",
         "pt-BR": "[Devries]\nQuando você coloca uma semente em uma máquina de crescimento de alta velocidade e ajusta a umidade e iluminação solar que você quer...",
-        "es-ES": "[Deveris]\nSi la coloca en esta incubadorra rápida, y ajusto la humedad y la luz a niveles adecuados..."
+        "es-ES": "[Devries]\nSi la coloca en esta incubadorra rápida, y ajusto la humedad y la luz a niveles adecuados..."
     },
     "RgDhAg": {
         "en-US": "[Deveris]\nThere!",
         "pt-BR": "[Devries]\nDroga!",
-        "es-ES": "[Deveris]\n¡Listo!"
+        "es-ES": "[Devries]\n¡Listo!"
     },
     "RwDhAg": {
         "en-US": "[Deveris]\nPopo, look over there!\nWhat a mysterius-lookin' plant!",
         "pt-BR": "[Devries]\nPopo, veja só isso!\nÉ uma planta realmente misteriosa!",
-        "es-ES": "[Deveris]\nPupe, ¡mirra!\n¡Qué planta tan misterriosa!"
+        "es-ES": "[Devries]\nPupe, ¡mirra!\n¡Qué planta tan misterriosa!"
     },
     "SADhAg": {
         "en-US": "[Deveris]\nIt's fillin' the incubator with its thorny vines!\nLook how its vines crisscross each other, formin' ay durable fortress, as they grow!",
         "pt-BR": "[Devries]\nA parte de dentro do cultivador agora está cheia de caules com espinhos!\nÉ como se os caules estivessem fazendo um muro e crescendo violentamente e aqueles estão ficando enrolados!",
-        "es-ES": "[Deveris]\n¡Esa enrredaderra espinosa está llenando la incubadorra!\n¡Mirra cómo se entrecruza la enrredaderra y forrma una fortaleza duraderra a medida que crece!"
+        "es-ES": "[Devries]\n¡Esa enrredaderra espinosa está llenando la incubadorra!\n¡Mirra cómo se entrecruza la enrredaderra y forrma una fortaleza duraderra a medida que crece!"
     },
     "SQDhAg": {
         "en-US": "[Deveris]\nThis is it, Popo!\nAey think aey can use its characteristics faw many different purposes!",
         "pt-BR": "[Devries]\nÉ isso, Popo!\nAs propriedades dessa planta podem ser usadas para muitas aplicações!",
-        "es-ES": "[Deveris]\n¡Eso es, Pupe!\nCrreo que podemos usarr sus caracterrísticas para muchos fines diferrentes."
+        "es-ES": "[Devries]\n¡Eso es, Pupe!\nCrreo que podemos usarr sus caracterrísticas para muchos fines diferrentes."
     },
     "SgDhAg": {
         "en-US": "[Deveris]\nYou're amazin', Popo.\nAey knew you were good, but not this good!",
         "pt-BR": "[Devries]\nIsso é realmente ótimo, Popo.\nSabia que você era inteligente, mas sua habilidade é mais que isso!",
-        "es-ES": "[Deveris]\nErres incrreíble, Pupe.\n¡Sabía que tenías talento, perro no tanto!"
+        "es-ES": "[Devries]\nErres incrreíble, Pupe.\n¡Sabía que tenías talento, perro no tanto!"
     },
     "SwDhAg": {
         "en-US": "[Deveris]\nAey'd better report to the Guild with your research results,\nso it knows you have the makings of a great Geneticist.",
         "pt-BR": "[Devries]\nVou contar o resultado para a União de Alquimistas.\nMandarei uma carta de recomendação dizendo que a sua habilidade é ótima e que você pode ser um membro brilhante.",
-        "es-ES": "[Deveris]\nSerrá mejorr que inforrmes al grremio los resultados de tu investigación\nparra que sepa que tienes maderra de grran Genetista."
+        "es-ES": "[Devries]\nSerrá mejorr que inforrmes al grremio los resultados de tu investigación\nparra que sepa que tienes maderra de grran Genetista."
     },
     "TADhAg": {
         "en-US": "[Deveris]\nIt'll be a while befaw we get a response from the Guild. Could you wait?\nMaybe you can check out Demmi Calverine upstairs for the time bein'.",
         "pt-BR": "[Devries]\nVai demorar até que a União responda, então você pode esperar um pouco?\nPor que você não vai até Demi Calberine?",
-        "es-ES": "[Deveris]\nLa respuesta del grremio tardarrá un tiempo en llegar. ¿Puedes esperrar?\nTal vez, puedas verr a Demmi Calverine arriba mientras tanto."
+        "es-ES": "[Devries]\nLa respuesta del grremio tardarrá un tiempo en llegar. ¿Puedes esperrar?\nTal vez, puedas verr a Demmi Calverine arriba mientras tanto."
     },
     "TQDhAg": {
         "en-US": "[Deveris]\nShe's a Geneticist specializin' in mini cannons.\nWhy don't you go take a look at her research results?\nPlease tell her to keep quiet while you're at it.",
         "pt-BR": "[Devries]\nEla é uma Bioquímico especialista em minicanhões.\nVá e dê uma olhada no resultado dos estudos dela.\nE você também pode entregar essa mensagem, 'por favor, teste em silêncio'.",
-        "es-ES": "[Deveris]\nEs una Genetista que se especializa en minicañones.\n¿Porr qué no echas un vistazo a los resultados de su investigación?\nDe paso, dile que no haga ruido."
+        "es-ES": "[Devries]\nEs una Genetista que se especializa en minicañones.\n¿Porr qué no echas un vistazo a los resultados de su investigación?\nDe paso, dile que no haga ruido."
     },
     "TgDhAg": {
         "en-US": "[Deveris]\nAh! We failed, Popo.\nThe seed died in a blink instead of growin'.\nPlease try again.",
         "pt-BR": "[Devries]\nOh! Você falhou. Popo.\nNão está crescendo.\nEstá murchando muito rapidamente.\nPor favor, estude novamente!",
-        "es-ES": "[Deveris]\n¡Ah! Fallamos, Pupe.\nLa semilla murrió en un abrir y cerrar de ojos en lugar de crecerr.\nPor favor, vuelve a intentarlo."
+        "es-ES": "[Devries]\n¡Ah! Fallamos, Pupe.\nLa semilla murrió en un abrir y cerrar de ojos en lugar de crecerr.\nPor favor, vuelve a intentarlo."
     },
     "TwDhAg": {
         "en-US": "[Deveris]\nOh, wait a minute.\nWe've got mail.",
         "pt-BR": "[Devries]\nOh, espere um pouco.\nParece que a correspondência chegou.",
-        "es-ES": "[Deveris]\nOh, espera un momento.\nTenemos correo."
+        "es-ES": "[Devries]\nOh, espera un momento.\nTenemos correo."
     },
     "UADhAg": {
         "en-US": "[Deveris]\nWhy don't you go check out Demmi Calverine's workshop while waitin' for a response from the Guild?",
         "pt-BR": "[Devries]\nVocê pode dar uma olhada no local de trabalho de Demi Calberine enquanto obtemos a resposta da União.",
-        "es-ES": "[Deveris]\n¿Porr qué no vas a ver el tallerr de Demmi Calverine mientras esperas la respuesta del gremio?"
+        "es-ES": "[Devries]\n¿Porr qué no vas a ver el tallerr de Demmi Calverine mientras esperas la respuesta del gremio?"
     },
     "UQDhAg": {
         "en-US": "[Deveris]\nPopohh!\nAey've got good news!",
         "pt-BR": "[Devries]\nPopo!\nEu tenho boas notícias para você!",
-        "es-ES": "[Deveris]\n¡Pupeee!\n¡Tengo buenas noticias!"
+        "es-ES": "[Devries]\n¡Pupeee!\n¡Tengo buenas noticias!"
     },
     "UgDhAg": {
         "en-US": "[Deveris]\nOh, aey don't think you're ready ta hear this good news, just yet.",
         "pt-BR": "[Devries]\nOh, mas parece que você não está pronto para ouvir essas notícias.",
-        "es-ES": "[Deveris]\nCreo que no podrrás creerr las buenas noticias que tengo."
+        "es-ES": "[Devries]\nCreo que no podrrás creerr las buenas noticias que tengo."
     },
     "UwDhAg": {
         "en-US": "[Deveris]\nWhy don't you remove that heavy, grubby-lookin' cart first? It's not appropriate faw a happy occasion like this.",
         "pt-BR": "[Devries]\nPrimeiro, leve embora esse carrinho pesado e sujo, não combina com esse momento feliz.",
-        "es-ES": "[Deveris]\n¿Porr qué primerro no quitas ese carro pesado y mugrriento? No es aprropiada parra una ocasión alegrre como esta."
+        "es-ES": "[Devries]\n¿Porr qué primerro no quitas ese carro pesado y mugrriento? No es aprropiada parra una ocasión alegrre como esta."
     },
     "VADhAg": {
         "en-US": "[Deveris]\nYou look like you still haven't decided what to learn in your current field of study.",
         "pt-BR": "[Devries]\nMas parece que você tem um desejo contínuo por estudos anteriores.",
-        "es-ES": "[Deveris]\nParrece que aún no decidiste qué aprenderr en tu actual campo de estudio."
+        "es-ES": "[Devries]\nParrece que aún no decidiste qué aprenderr en tu actual campo de estudio."
     },
     "VQDhAg": {
         "en-US": "- Wait a moment!!-\n- You're carrying too many items -\n- to get more. -\n- Please lighten your load, -\n- and then try again. -",
@@ -592,17 +592,17 @@
     "VgDhAg": {
         "en-US": "[Deveris]\nWe've got a response from the Guild.\nLet me read it to you, Popoh.",
         "pt-BR": "[Devries]\nChegou uma carta da União de Alquimistas.\nVou ler ela para você, Popo!",
-        "es-ES": "[Deveris]\nTenemos una respuesta del gremio.\nDéjame leérrtela, Pupe."
+        "es-ES": "[Devries]\nTenemos una respuesta del gremio.\nDéjame leérrtela, Pupe."
     },
     "VwDhAg": {
         "en-US": "''Dear Miss Deveris of the Geneticist Department,''\n''We've been hearin' many great things about you lately.''",
         "pt-BR": "<Prezada Senhorita Devries,>\n<Temos conhecimento sobre as atividades brilhantes que você tem mostrado.>",
-        "es-ES": "Querrida Srta. Deveris del Departamento de Genética,\nOímos hablarr muy bien de usted últimamente."
+        "es-ES": "Querrida Srta. Devries del Departamento de Genética,\nOímos hablarr muy bien de usted últimamente."
     },
     "WADhAg": {
         "en-US": "[Deveris]\nHe's from the same place as we are.",
         "pt-BR": "[Devries]\nEsse cara também é da minha terra natal.",
-        "es-ES": "[Deveris]\nEs del mismo lugarr que tú y yo."
+        "es-ES": "[Devries]\nEs del mismo lugarr que tú y yo."
     },
     "WQDhAg": {
         "en-US": "''We're especially excited that many of your inventions have reached commercialization.''\n''You're an exemplary member of the Guild.''",
@@ -622,12 +622,12 @@
     "XADhAg": {
         "en-US": "''Dear Miss Deveris,''\n''it's apparent that {0} is a perfect candidate faw the title of Geneticist.''\n''Please tell them that we look forward ta hearin' more great things from them.''",
         "pt-BR": "<Estamos ansiosos por mais quantidades de estudos e resultados, especialmente de outros Bioquímicos que ouviram essas notícias.>",
-        "es-ES": "Querrida Srta.Deveris,\nes evidente que {0} es la perrsona perrfecta parra el título de Genetista.\nDígale que esperramos oír más buenas noticias de su parrte."
+        "es-ES": "Querrida Srta.Devries,\nes evidente que {0} es la perrsona perrfecta parra el título de Genetista.\nDígale que esperramos oír más buenas noticias de su parrte."
     },
     "XQDhAg": {
         "en-US": "''The Alchemist Guild is proud of you, Miss Deveris, and other talented members such as {0} and Miss Demmi Calverine.''\n''Keep up the good work, y'all.''",
         "pt-BR": "<Senhorita Devries,>\nEu acho que {0} tem habilidade e talento o bastante para se tornar um Bioquímico.>",
-        "es-ES": "El grremio de Alquimistas se enorrgullece de tenerr miembrros con tanto talento como usted, señorrita Deveris, {0} y la señorrita Demmi Calverine.\nSigan así."
+        "es-ES": "El grremio de Alquimistas se enorrgullece de tenerr miembrros con tanto talento como usted, señorrita Devries, {0} y la señorrita Demmi Calverine.\nSigan así."
     },
     "XgDhAg": {
         "en-US": "^0000FFYou have unused Skill Points. Please use them all, and then try again.^000000",
@@ -637,42 +637,42 @@
     "XwDhAg": {
         "en-US": "[Deveris]\nAlright, then we should proceed\nwith your ceremo--mm?",
         "pt-BR": "<Por favor, dia a {PcName} o quanto antes que esperamos atividades notáveis dele como Bioquímico daqui para frente.>",
-        "es-ES": "[Deveris]\nMuy bien, entonces, debemos procederr\ncon la cerremo... ¿Mmm?"
+        "es-ES": "[Devries]\nMuy bien, entonces, debemos procederr\ncon la cerremo... ¿Mmm?"
     },
     "YADhAg": {
         "en-US": "[Deveris]\nPlease dismount from that ugly thin' first. It's not appropriate faw a happy occasion like this.",
         "pt-BR": "<A União de Alquimistas tem muito orgulho da Senhorita Devries, Senhorita Demi Calberine e de {PcName} , que são pessoas de talento excelente.>\n<Esperamos que você também gere bons frutos no futuro.>",
-        "es-ES": "[Deveris]\nBájate de esa cosa fea primerro. No es aprropiada parra una ocasión alegrre como esta."
+        "es-ES": "[Devries]\nBájate de esa cosa fea primerro. No es aprropiada parra una ocasión alegrre como esta."
     },
     "YQDhAg": {
         "en-US": "[Deveris]\nCongratulations, Popo!\nYou're now a Geneticist!",
         "pt-BR": "[Devries]\nParabéns, Popo!\nA partir de agora você é um Bioquímico!!",
-        "es-ES": "[Deveris]\n¡Felicidades, Pupe!\n¡Ahorra erres Genetista!"
+        "es-ES": "[Devries]\n¡Felicidades, Pupe!\n¡Ahorra erres Genetista!"
     },
     "YgDhAg": {
         "en-US": "[Deveris]\nJust like the Guild said, aey also look forward to hearin' more great things from you.\nLet's try together, to become the world's greatest Geneticists!",
         "pt-BR": "[Devries]\nAssim como disse a União, também estou ansiosa pelas suas atividades incríveis.\nVamos nos esforçar juntos! Para sermos os melhores Bioquímicos!",
-        "es-ES": "[Deveris]\nComo dijo el grremio, también esperro oírr más buenas noticias tuyas.\n¡Intentemos convertirrnos en el mejorr dúo de Genetistas del mundo!"
+        "es-ES": "[Devries]\nComo dijo el grremio, también esperro oírr más buenas noticias tuyas.\n¡Intentemos convertirrnos en el mejorr dúo de Genetistas del mundo!"
     },
     "YwDhAg": {
         "en-US": "[Deveris]\nOh, where did you get that? Isn't that my ticket?\nAey gave you. When?",
         "pt-BR": "[Devries]\nMinha nossa, esse é o meu bilhete, por que você está com ele?",
-        "es-ES": "[Deveris]\nOh, ¿de dónde sacaste eso? ¿Ese no es mi boleto?\nTe lo di yo. ¿Cuándo?"
+        "es-ES": "[Devries]\nOh, ¿de dónde sacaste eso? ¿Ese no es mi boleto?\nTe lo di yo. ¿Cuándo?"
     },
     "ZADhAg": {
         "en-US": "[Deveris]\nHo ho ho, I'm sorry.\nLet me give you this instead. Don't get mad at me. Ho ho ho.",
         "pt-BR": "[Devries]\nHohoho, me desculpe.\nVou lhe dar esse no lugar, não fique bravo. Hoho.",
-        "es-ES": "[Deveris]\nJo, jo, jo, lo siento.\nDéjame darrte esto en su lugarr. No te enfades conmigo. Jo, jo, jo."
+        "es-ES": "[Devries]\nJo, jo, jo, lo siento.\nDéjame darrte esto en su lugarr. No te enfades conmigo. Jo, jo, jo."
     },
     "ZQDhAg": {
         "en-US": "[Deveris]\nPopo, how'd you like to join Lovelean? It's a circle of people who love Orlean's cookies. Aey swear, we have no impure thoughts about the chef himself.",
         "pt-BR": "[Devries]\nPopo, você tem interesse em se registrar para Lovleans? É uma reunião com as pessoas que amam biscoitos. Não há nada como o desejo pelos biscoitos do Sr. Orlean.",
-        "es-ES": "[Deveris]\nPupe, ¿te gustarría unirrte a Lovelean? Es un grupo de gente que ama las galletas de Orlean. Te jurro que no tenemos pensamientos impurros sobre el chef."
+        "es-ES": "[Devries]\nPupe, ¿te gustarría unirrte a Lovelean? Es un grupo de gente que ama las galletas de Orlean. Te jurro que no tenemos pensamientos impurros sobre el chef."
     },
     "ZgDhAg": {
         "en-US": "[Deveris]\nDo you like the way aey look? Why are you staring at me?",
         "pt-BR": "[Devries]\nVocê me acha bonita? Por que você está me olhando desse jeito?",
-        "es-ES": "[Deveris]\n¿Te gusta cómo me veo? ¿Por qué me estás mirando?"
+        "es-ES": "[Devries]\n¿Te gusta cómo me veo? ¿Por qué me estás mirando?"
     },
     "ZwDhAg": {
         "en-US": "Delivery Box",
@@ -722,7 +722,7 @@
     "cADhAg": {
         "en-US": "[From Lovelean in Prontera, Rune-Midgard Kingdom]\n[To Deveris in Lighthalzen, Schwarzwald Republic]",
         "pt-BR": "[De: Reino de Rune Midgard, Prontera, Loveleans]\n[Para: República de Schwartwaltz, Lighthalzen, Senhorita Devries]",
-        "es-ES": "[De Lovelean de Prontera, reino de Rune-Midgard]\n[Para Deveris de Lighthalzen, República de Schwarzwald]"
+        "es-ES": "[De Lovelean de Prontera, reino de Rune-Midgard]\n[Para Devries de Lighthalzen, República de Schwartzwald]"
     },
     "cQDhAg": {
         "en-US": "Plant Book",
@@ -1047,7 +1047,7 @@
     "sQDhAg": {
         "en-US": "[{0}]\nAlright, now I should show this seed to Miss Deveris.",
         "pt-BR": "[{0}]\nÓtimo, agora posso deixar a Senhorita Devries olhar essa semente!",
-        "es-ES": "[{0}]\nMuy bien, ahora debo mostrarle esta semilla a la señorita Deveris."
+        "es-ES": "[{0}]\nMuy bien, ahora debo mostrarle esta semilla a la señorita Devries."
     },
     "sgDhAg": {
         "en-US": "- I'm not ready to experiment yet. -",
@@ -1062,7 +1062,7 @@
     "tADhAg": {
         "en-US": "- Now, I should show this seed to Deveris. -",
         "pt-BR": "- Acho que posso deixar a Senhorita Devries olhar essa semente. -",
-        "es-ES": "(Ahora debo mostrarle esta semilla a la señorita Deveris)."
+        "es-ES": "(Ahora debo mostrarle esta semilla a la señorita Devries)."
     },
     "tQDhAg": {
         "en-US": "Rapid Incubator",
@@ -1207,7 +1207,7 @@
     "0QDhAg": {
         "en-US": "[Demmi Calverine]\nWhatever Deveris is doing downstairs is child's play.\nI can't believe her thesis has gained so much attention. Hmpf!",
         "pt-BR": "[Demi Calberine]\nA Miss Devries parece estar estudando algumas crianças brincando no andar debaixo.\nNão entendo por que esses estudos se tornam tão populares.",
-        "es-ES": "[Demmi Calverine]\nLo que Deveris hace abajo es un juego de niños.\nNo puedo creer que su tesis haya llamado tanto la atención. ¡Mpf!"
+        "es-ES": "[Demmi Calverine]\nLo que Devries hace abajo es un juego de niños.\nNo puedo creer que su tesis haya llamado tanto la atención. ¡Mpf!"
     },
     "0gDhAg": {
         "en-US": "[Demmi Calverine]\nLook at this mini cannon.\nIt's the world's smallest and lightest cannon that's the size of a palm.\nIt's cute, isn't it? I've made it. Squee!",
@@ -1277,12 +1277,12 @@
     "3wDhAg": {
         "en-US": "[Demmi Calverine]\nHow disappointing! I'd love to see Deveris hit the roof.",
         "pt-BR": "[Demi Calberine]\nÉ uma pena. Eu queria ver a Senhorita Devries ficar brava.",
-        "es-ES": "[Demmi Calverine]\n¡Qué decepción! Me encantaría ver a Deveris enloquecer."
+        "es-ES": "[Demmi Calverine]\n¡Qué decepción! Me encantaría ver a Devries enloquecer."
     },
     "4ADhAg": {
         "en-US": "[Demmi Calverine]\nIt seems Deveris knows I'm the one who sent you into her cage.\nWhat a bummer! I loved that look on her face when she realized her Spores were dead.",
         "pt-BR": "[Demi Calberine]\nAcho que a Senhorita Devries notou que fui eu quem lhe enviou ao cercado.\nFoi muito divertido ver a cara dela quando ela olhou todos os esporos espalhados.",
-        "es-ES": "[Demmi Calverine]\nParece que Deveris sabe que fui yo quien te envió a su jaula.\n¡Qué lástima! Me encantó su expresión cuando vio que sus Esporas estaban muertas."
+        "es-ES": "[Demmi Calverine]\nParece que Devries sabe que fui yo quien te envió a su jaula.\n¡Qué lástima! Me encantó su expresión cuando vio que sus Esporas estaban muertas."
     },
     "4QDhAg": {
         "en-US": "Scattered Objects",
@@ -1327,7 +1327,7 @@
     "6QDhAg": {
         "en-US": "- I'd better get out of here before Deveris sees me. -",
         "pt-BR": "- Decidi ficar parado. -",
-        "es-ES": "(Será mejor que salga de aquí antes de que Deveris me vea)."
+        "es-ES": "(Será mejor que salga de aquí antes de que Devries me vea)."
     },
     "6gDhAg": {
         "en-US": "- I decided to just stay still. -",
@@ -1377,6 +1377,6 @@
     "8wDhAg": {
         "en-US": "Deveris: Mm? Did a stray cat sneak inta my Spore cage?",
         "pt-BR": "Devries: Uau! Havia um gatinho perdido no cercado de esporos?",
-        "es-ES": "Deveris: ¿Mmm? ¿Acaso un gato se metió en mi jaula de Esporas?"
+        "es-ES": "Devries: ¿Mmm? ¿Acaso un gato se metió en mi jaula de Esporas?"
     }
 }

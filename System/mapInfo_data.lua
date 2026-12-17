@@ -908,6 +908,8 @@ mapTbl_data = {
 	["vis_h02.rsw"] = {backgroundBmp = "dungeon_s2", notifyEnter = true},
 	["vis_h03.rsw"] = {backgroundBmp = "dungeon_s2", notifyEnter = true},
 	["vis_h04.rsw"] = {backgroundBmp = "dungeon_s2", notifyEnter = true},
+	["vr_cas.rsw"] = {backgroundBmp = "village", notifyEnter = true},
+	["vr_gen.rsw"] = {backgroundBmp = "noname", notifyEnter = true},
 	["wolfvill.rsw"] = {backgroundBmp = "village", notifyEnter = true},
 	["x_lhz.rsw"] = {backgroundBmp = "noname", notifyEnter = true},
 	["x_prt.rsw"] = {backgroundBmp = "noname", notifyEnter = true},

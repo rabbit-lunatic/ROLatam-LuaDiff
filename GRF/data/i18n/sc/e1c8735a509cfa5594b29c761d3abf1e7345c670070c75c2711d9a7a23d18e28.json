@@ -1,18 +1,18 @@
 {
     "wG8mDg": {
-        "en-US": "Table of Contents Fairy",
-        "pt-BR": "Fada do Índice",
-        "es-ES": "Hada del Índice"
+        "en-US": "Book Fairy",
+        "pt-BR": "Fada do Livro",
+        "es-ES": "Hada del Libro"
     },
     "wW8mDg": {
-        "en-US": "<Fantasy Book-002>",
-        "pt-BR": "<Livro de Ilusões-002>",
-        "es-ES": "<Libro de Ilusiones-002>"
+        "en-US": "<Fantasy Book 002>",
+        "pt-BR": "<Livro Fantástico 002>",
+        "es-ES": "<Libro Fantástico 002>"
     },
     "wm8mDg": {
-        "en-US": "[Ink]\nHello, dear reader.\nYou are currently experiencing A Scientist's Escape Record.\nI'm Ink, the Table of Contents Fairy, and I'll be helping you through your reading experience.",
-        "pt-BR": "[Ink]\nOlá, leitor.\nVocê está vivenciando Registro de Fuga de um Cientista.\nEu sou Ink, a Fada do Índice, e vou ajudar você nesta experiência literária.",
-        "es-ES": "[Ink]\nHola, estimado lector.\nActualmente está viviendo la experiencia de Registro de escape de cierto científico.\nSoy Ink, el Hada del Índice, y lo ayudaré durante su experiencia de lectura."
+        "en-US": "[Ink]\nHello, dear reader.\nYou are currently experiencing A Scientist's Escape Note.\nI'm Ink, the Book Fairy, and I'll be helping you through your reading experience.",
+        "pt-BR": "[Ink]\nOlá, leitor.\nVocê está vivenciando Diário de Fuga de um Cientista.\nEu sou Ink, a Fada do Índice, e vou ajudar você nesta experiência literária.",
+        "es-ES": "[Ink]\nHola, estimado lector.\nActualmente está viviendo la experiencia de Memorias de fuga de un científico.\nSoy Ink, el Hada del Libro, y lo ayudaré durante su experiencia de lectura."
     },
     "w28mDg": {
         "en-US": "Continue Experience",
@@ -20,7 +20,7 @@
         "es-ES": "Continuar la experiencia"
     },
     "xG8mDg": {
-        "en-US": "Skip Chapter",
+        "en-US": "Skip chapter",
         "pt-BR": "Pular capítulo",
         "es-ES": "Saltar capítulo"
     },
@@ -30,9 +30,9 @@
         "es-ES": "Finalizar la experiencia y devolver el libro"
     },
     "xm8mDg": {
-        "en-US": "[Ink]\nI'll guide you to the appropriate location based on your current progress.\nThis will consume ^4D4DFFBlue Gemstone^000000 to charge the magic needed for travel.\nWould you like to use 1 Blue Gemstone to travel?",
-        "pt-BR": "[Ink]\nVou levar você até a área correspondente ao seu progresso atual.\nPara recarregar o poder mágico necessário ao transporte, será consumida uma ^4D4DFFGema Azul^000000.\nDeseja consumir 1 Gema Azul para se transportar?",
-        "es-ES": "[Ink]\nLo guiaré a la zona correspondiente según su progreso actual.\nPara recargar el poder mágico necesario para el traslado, se consumirá ^4D4DFFGema Azul^000000.\n¿Desea trasladarse consumiendo 1 Gema Azul?"
+        "en-US": "[Ink]\nI'll guide you to the appropriate location based on your current progress.\nThis will consume ^4D4DFF1 Blue Gemstone^000000 to charge the magic needed for travel.\nWould you like to use 1 Blue Gemstone to travel?",
+        "pt-BR": "[Ink]\nVou levar você até a área correspondente ao seu progresso atual.\nPara recarregar o poder mágico necessário ao transporte, será consumida ^4D4DFF1 Gema Azul^000000.\nDeseja consumir 1 Gema Azul para se transportar?",
+        "es-ES": "[Ink]\nLo guiaré a la zona correspondiente según su progreso actual.\nPara recargar el poder mágico necesario para el traslado, se consumirá ^4D4DFF1 Gema Azul^000000.\n¿Desea trasladarse consumiendo 1 Gema Azul?"
     },
     "x28mDg": {
         "en-US": "Travel.",
@@ -55,9 +55,9 @@
         "es-ES": "[Ink]\nSin embargo, ahora no tiene ninguna Gema Azul.\nLamentablemente, tendrá que dirigirse por su cuenta al capítulo en curso..."
     },
     "y28mDg": {
-        "en-US": "[Ink]\nI'll guide you to the location that matches your progress~!\nCheckpoints will take you to areas in later chapters.",
-        "pt-BR": "[Ink]\nVou levar você até o local correspondente ao seu progresso~!\nO ponto de controle leva à área de um capítulo posterior.",
-        "es-ES": "[Ink]\n¡Lo llevaré al lugar correspondiente a su progreso~!\nLos puntos de control permiten trasladarse a las zonas de capítulos posteriores."
+        "en-US": "[Ink]\nI'll guide you to the location that matches your progress.\nCheckpoints will take you to areas in later chapters.",
+        "pt-BR": "[Ink]\nVou levar você até o local correspondente ao seu progresso.\nO ponto de controle leva à área de um capítulo posterior.",
+        "es-ES": "[Ink]\n¡Lo llevaré al lugar correspondiente a su progreso.\nLos puntos de control permiten trasladarse a las zonas de capítulos posteriores."
     },
     "zG8mDg": {
         "en-US": "[Ink]\nThis book offers an exploration-based experience.\nYou can continue your progress at any time using the book you've borrowed.\nJust open the book whenever you're ready.",
@@ -65,9 +65,9 @@
         "es-ES": "[Ink]\nEsta obra es un libro de experiencias de exploración.\nPuede continuar la experiencia en cualquier momento utilizando el libro que tiene prestado.\nAbra el libro cuando lo desee."
     },
     "zW8mDg": {
-        "en-US": "[Ink]\nChapter skipping is available to readers who have completed this book.\nYou can use <ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> to start from a designated chapter.",
-        "pt-BR": "[Ink]\nA opção de pular capítulos está disponível para quem já leu esta obra até o fim.\nVocê pode usar o <ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> para começar a partir de um capítulo específico.",
-        "es-ES": "[Ink]\nLa opción de saltar capítulos está disponible para quienes ya hayan terminado de leer esta obra.\nPuede usar <ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> para comenzar desde un capítulo determinado."
+        "en-US": "[Ink]\nChapter skipping is available to readers who have completed this book.\nYou can use <ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> to start from a designated chapter.",
+        "pt-BR": "[Ink]\nA opção de pular capítulos está disponível para quem já leu esta obra até o fim.\nVocê pode usar o <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM> para começar a partir de um capítulo específico.",
+        "es-ES": "[Ink]\nLa opción de saltar capítulos está disponible para quienes ya hayan terminado de leer esta obra.\nPuede usar <ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> para comenzar desde un capítulo determinado."
     },
     "zm8mDg": {
         "en-US": "[Ink]\nIf you'd like to revisit your favorite highlights, I recommend skipping chapters!",
@@ -75,9 +75,9 @@
         "es-ES": "[Ink]\n¡Si desea revivir sus momentos favoritos una y otra vez, le recomiendo saltar capítulos!"
     },
     "z28mDg": {
-        "en-US": "[Ink]\nThis book is divided into Chapter 1 and Chapter 2.\nIf you're currently in Chapter 1, you can skip ahead to Chapter 2.\nSkipping chapters consumes 2 <ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>.",
-        "pt-BR": "[Ink]\nEsta obra está dividida em capítulo1 e capítulo2.\nSe você estiver no capítulo1, poderá começar pelo capítulo2.\nPara pular o capítulo, serão consumidas 2 unidades de <ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM>.",
-        "es-ES": "[Ink]\nEsta obra se divide en el capítulo1 y el capítulo2.\nSi está avanzando en el capítulo1, puede comenzar desde el capítulo2.\nPara saltar capítulos, se consumen 2 unidades de <ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM>."
+        "en-US": "[Ink]\nThis book is divided into Chapter 1 and Chapter 2.\nIf you're currently in Chapter 1, you can skip ahead to Chapter 2.\nSkipping chapters consumes 2 <ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM>.",
+        "pt-BR": "[Ink]\nEsta obra está dividida em capítulo 1 e capítulo 2.\nSe você estiver no capítulo 1, poderá começar pelo capítulo 2.\nPara pular o capítulo, serão consumidas 2 unidades de <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>.",
+        "es-ES": "[Ink]\nEsta obra se divide en el capítulo1 y el capítulo2.\nSi está avanzando en el capítulo1, puede comenzar desde el capítulo2.\nPara saltar capítulos, se consumen 2 unidades de <ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM>."
     },
     "0G8mDg": {
         "en-US": "Go to Chapter 2-1.",
@@ -106,8 +106,8 @@
     },
     "1W8mDg": {
         "en-US": "[Ink]\nSkipping chapters requires 2 <ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>.\nPlease check how many bookmarks you have.",
-        "pt-BR": "[Ink]\nPara pular o capítulo, são necessárias 2 unidades de <ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM>.\nVerifique a quantidade de marcadores que você possui.",
-        "es-ES": "[Ink]\nPara saltar capítulos, necesita 2 unidades de <ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM>.\nCompruebe cuántos marcapáginas tiene."
+        "pt-BR": "[Ink]\nPara pular o capítulo, são necessárias 2 unidades de <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>.\nVerifique a quantidade de marcadores que você possui.",
+        "es-ES": "[Ink]\nPara saltar capítulos, necesita 2 unidades de <ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM>.\nCompruebe cuántos marcapáginas tiene."
     },
     "1m8mDg": {
         "en-US": "[Ink]\nGreat!\nAfter all, reading a story all the way through again is even more fun!",
@@ -115,9 +115,9 @@
         "es-ES": "[Ink]\n¡Muy bien!\n¡Después de todo, volver a disfrutar una historia desde el principio siempre es más divertido!"
     },
     "128mDg": {
-        "en-US": "[Ink]\nCongratulations! You've finished reading 'A Scientist's Escape Record'!\nPlease return to the Prontera Library and return the book!\nWould you like to return now?",
-        "pt-BR": "[Ink]\nParabéns! Você terminou de ler 'Registro de Fuga de um Cientista'!\nVolte à Biblioteca de Prontera e devolva o livro!\nDeseja retornar agora?",
-        "es-ES": "[Ink]\n¡Felicidades! ¡Ha terminado de leer 'Registro de escape de cierto científico'!\n¡Regrese a la Biblioteca de Prontera y devuelva el libro!\n¿Desea regresar ahora?"
+        "en-US": "[Ink]\nCongratulations! You've finished reading 'A Scientist's Escape Note'!\nPlease return to the Prontera Library and return the book!\nWould you like to return now?",
+        "pt-BR": "[Ink]\nParabéns! Você terminou de ler 'Diário de Fuga de um Cientista'!\nVolte à Biblioteca de Prontera e devolva o livro!\nDeseja retornar agora?",
+        "es-ES": "[Ink]\n¡Felicidades! ¡Ha terminado de leer 'Memorias de fuga de un científico'!\n¡Regrese a la Biblioteca de Prontera y devuelva el libro!\n¿Desea regresar ahora?"
     },
     "2G8mDg": {
         "en-US": "Let's go back to the library!",
@@ -125,9 +125,9 @@
         "es-ES": "¡Quiero regresar a la biblioteca!"
     },
     "2W8mDg": {
-        "en-US": "Just a moment~!",
-        "pt-BR": "Só um instante~!",
-        "es-ES": "¡Un momento~!"
+        "en-US": "Just a moment!",
+        "pt-BR": "Só um instante!",
+        "es-ES": "¡Un momento!"
     },
     "2m8mDg": {
         "en-US": "[Ink]\nOnce you return to the East Prontera Library, click the book on the reading stand to return it.\nYou'll receive your completion reward then!",
@@ -140,9 +140,9 @@
         "es-ES": "[Ink]\n¡También puede dirigirse directamente a la Biblioteca del Este de Prontera!\nSi hace doble clic en el libro que tiene prestado o selecciona el capítulo2-4, también lo guiaré."
     },
     "3G8mDg": {
-        "en-US": "[Ink]\nYou're currently experiencing A Scientist's Escape Record.\nReturning the book now will interrupt and end your experience.\nWould you like to return the book and end your experience?",
-        "pt-BR": "[Ink]\nVocê está vivenciando Registro de Fuga de um Cientista.\nSe devolver o livro agora, a experiência será interrompida e encerrada.\nDeseja devolver o livro e encerrar a experiência?",
-        "es-ES": "[Ink]\nActualmente está viviendo la experiencia de Registro de escape de cierto científico.\nSi devuelve el libro ahora, interrumpirá y finalizará la experiencia.\n¿Desea devolver el libro y finalizar la experiencia?"
+        "en-US": "[Ink]\nYou're currently experiencing A Scientist's Escape Note.\nReturning the book now will interrupt and end your experience.\nWould you like to return the book and end your experience?",
+        "pt-BR": "[Ink]\nVocê está vivenciando Diário de Fuga de um Cientista.\nSe devolver o livro agora, a experiência será interrompida e encerrada.\nDeseja devolver o livro e encerrar a experiência?",
+        "es-ES": "[Ink]\nActualmente está viviendo la experiencia de Memorias de fuga de un científico.\nSi devuelve el libro ahora, interrumpirá y finalizará la experiencia.\n¿Desea devolver el libro y finalizar la experiencia?"
     },
     "3W8mDg": {
         "en-US": "Return the book and end the experience.",

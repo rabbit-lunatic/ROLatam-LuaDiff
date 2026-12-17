@@ -11,7 +11,7 @@
     },
     "Yv7N": {
         "en-US": "[Kain Himere]\nA few days ago, a customer\nfrom Einbroch left this on the\nAirship. He called and let us\nknow that he can't come back\nto get it, but he is staying\nover at the Einbroch Hotel.",
-        "pt-BR": "[Kain Himere]\nHá alguns dias, um cliente\nde Einbroch deixou isso no\ndirigível. Ele ligou e nos informou\nque não poderá voltar\npara buscá-lo, mas está hospedado\nno Hotel Einbroch.",
+        "pt-BR": "[Kain Himere]\nHá alguns dias, um cliente\nde Einbroch deixou isso no\nAeroplano. Ele ligou e nos informou\nque não poderá voltar\npara buscá-lo, mas está hospedado\nno Hotel Einbroch.",
         "es-ES": "[Kain Himere]\nHace unos días, un cliente\nde Einbroch dejó esto en la\naeronave. Llamó y nos dijo\nque no puede venir a\nbuscarlo, pero que se quedará\nen el hotel de Einbroch."
     },
     "Y/7N": {
@@ -26,12 +26,12 @@
     },
     "Zf7N": {
         "en-US": "[Kain Himere]\nWelcome to the Airship~\nIf you have questions or\nneed any assistance, please\ndon't hesitate to ask me or\nany one of the other crewmen.",
-        "pt-BR": "[Kain Himere]\nBem-vindo ao dirigível~\nSe você tiver dúvidas ou\nprecisar de ajuda, por favor\nnão hesite em perguntar a mim ou a qualquer\num dos outros tripulantes.",
+        "pt-BR": "[Kain Himere]\nBem-vindo ao Aeroplano~\nSe você tiver dúvidas ou\nprecisar de ajuda, por favor\nnão hesite em perguntar a mim ou a qualquer\num dos outros tripulantes.",
         "es-ES": "[Kain Himere]\nTe damos la bienvenida a la aeronave.\nSi tienes preguntas o\nnecesitas ayuda,\nno dudes en preguntarme a mí o\na cualquiera de los tripulantes."
     },
     "Zv7N": {
         "en-US": "About the Airship...",
-        "pt-BR": "Sobre o dirigível...",
+        "pt-BR": "Sobre o Aeroplano...",
         "es-ES": "Preguntar por la aeronave."
     },
     "Z/7N": {
@@ -41,18 +41,18 @@
     },
     "aP7N": {
         "en-US": "[Kain Himere]\nIs this your first time flying?\nI understand if you feel nervous. Before I worked here, I used to feel the same way. Still, this\nAirship is pretty amazing. It's incredible what science can do...",
-        "pt-BR": "[Kain Himere]\nÉ a primeira vez que está voando?\nEntendo se você estiver nervoso. Antes de trabalhar aqui, eu costumava me sentir da mesma forma. Mesmo assim, este\ndirigível é demais. É incrível o que a ciência pode fazer...",
+        "pt-BR": "[Kain Himere]\nÉ a primeira vez que está voando?\nEntendo se você estiver nervoso. Antes de trabalhar aqui, eu costumava me sentir da mesma forma. Mesmo assim, este\nAeroplano é demais. É incrível o que a ciência pode fazer...",
         "es-ES": "[Kain Himere]\n¿Es la primera vez que vuelas?\nEntiendo que tengas los nervios a flor de piel. Antes de trabajar aquí, también me sentía así. Aun así, esta\naeronave es bastante sorprendente. Es increíble lo que la ciencia puede lograr..."
     },
     "af7N": {
         "en-US": "[Kain Himere]\nI hear from the scholars\nwho developed the Airship\ntechnology that just a little\npiece of the heart of Ymir\ngenerates the power for\nthis ship to fly. Incredible...",
-        "pt-BR": "[Kain Himere]\nSoube pelos estudiosos\nque desenvolveram a tecnologia do dirigível\nque apenas um pequeno\npedaço do coração de Ymir\ngera a energia para\nesse aeroplano voar. Incrível...",
+        "pt-BR": "[Kain Himere]\nSoube pelos estudiosos\nque desenvolveram a tecnologia do Aeroplano\nque apenas um pequeno\npedaço do coração de Ymir\ngera a energia para\nesse aeroplano voar. Incrível...",
         "es-ES": "[Kain Himere]\nLos eruditos que\ndesarrollaron la tecnología de\nla aeronave dicen que la energía\nproviene de un pequeño fragmento del\nCorazón de Ymir\ny hace que esta aeronave pueda volar. Increíble..."
     },
     "av7N": {
         "en-US": "[Kain Himere]\nYou know, scientific research\nhas made living easier and more\ncomfortable in the Schwartzwald\nRepublic, much in the way magic\nresearch has changed life in the Rune-Midgard Kingdom.",
         "pt-BR": "[Kain Himere]\nSabe, a pesquisa científica\ntornou a vida mais fácil e mais\nconfortável na República de Schwartzwald,\nda mesma forma que a pesquisa\nmágica mudou a vida no Reino de Rune-Midgard.",
-        "es-ES": "[Kain Himere]\nYa sabes, la investigación científica\nhizo que la vida sea más fácil y\ncómoda en la República de\nSchwarzwald tal como la investigación\nde la magia ha cambiado la vida en el reino de Rune-Midgard."
+        "es-ES": "[Kain Himere]\nYa sabes, la investigación científica\nhizo que la vida sea más fácil y\ncómoda en la República de\nSchwartzwald tal como la investigación\nde la magia ha cambiado la vida en el reino de Rune-Midgard."
     },
     "a/7N": {
         "en-US": "What else is used for transportation?",
@@ -101,12 +101,12 @@
     },
     "dP7N": {
         "en-US": "[Kain Himere]\nYou want to hear more\nabout the Airship? Hmm,\nthere's not too much that\nI know, but let me see...",
-        "pt-BR": "[Kain Himere]\nVocê quer saber mais\nsobre o dirigível? Hmm,\nnão há muita coisa que\neu saiba, mas deixe-me ver...",
+        "pt-BR": "[Kain Himere]\nVocê quer saber mais\nsobre o Aeroplano? Hmm,\nnão há muita coisa que\neu saiba, mas deixe-me ver...",
         "es-ES": "[Kain Himere]\n¿Quieres saber más\nsobre la aeronave? Mmm,\nno sé mucho\nque digamos, pero déjame ver..."
     },
     "df7N": {
         "en-US": "[Kain Himere]\nWell, it's rumored that this\nreally big corporation runs\nthis Airship. Supposedly,\nthey've got their hands in\nall sorts of enterprises.",
-        "pt-BR": "[Kain Himere]\nBem, há rumores de que uma\ncorporação realmente grande administra\nesse dirigível. Supostamente,\neles têm suas mãos em\ntodos os tipos de empreendimentos.",
+        "pt-BR": "[Kain Himere]\nBem, há rumores de que uma\ncorporação realmente grande administra\nesse Aeroplano. Supostamente,\neles têm suas mãos em\ntodos os tipos de empreendimentos.",
         "es-ES": "[Kain Himere]\nBueno, se rumorea que esta\ngigantesca corporación está a cargo\nde la aeronave. Por lo visto,\ntienen participación en\ntodo tipo de empresas."
     },
     "dv7N": {
@@ -121,7 +121,7 @@
     },
     "eP7N": {
         "en-US": "[Kain Himere]\nYou must really want\nto know all about the\nAirship, don't you? I'm\nsorry, but I don't know\nmuch more than what\nI've already told you.",
-        "pt-BR": "[Kain Himere]\nVocê deve realmente querer\nsaber tudo sobre o\ndirigível, não é? Eu\nsinto muito, mas não sei\nmuito mais do que\njá lhe disse.",
+        "pt-BR": "[Kain Himere]\nVocê deve realmente querer\nsaber tudo sobre o\nAeroplano, não é? Eu\nsinto muito, mas não sei\nmuito mais do que\njá lhe disse.",
         "es-ES": "[Kain Himere]\nDe verdad quieres\nsaber todo sobre la\naeronave, ¿no? Lo\nsiento, pero ya te\ndije todo lo\nque sé."
     },
     "ef7N": {
@@ -146,7 +146,7 @@
     },
     "ff7N": {
         "en-US": "[Kain Himere]\nI-I'm sorry...\nThat was so\nunprofessional.\nH-have a safe trip\nand th-thank you for\nusing the Airship! ^333333*Sob*^000000",
-        "pt-BR": "[Kain Himere]\nE-eu sinto muito...\nIsso foi tão\npouco profissional.\nFaça uma boa viagem\ne obrigado por\nusar o dirigível! ^333333*Chora*^000000",
+        "pt-BR": "[Kain Himere]\nE-eu sinto muito...\nIsso foi tão\npouco profissional.\nFaça uma boa viagem\ne obrigado por\nusar o Aeroplano! ^333333*Chora*^000000",
         "es-ES": "[Kain Himere]\nLo siento...\nEso fue tan\npoco profesional.\n¡Q-que tengan buen viaje\ny g-gracias por\nvolar en la aeronave! ^333333*Solloza*^000000"
     },
     "fv7N": {
@@ -211,7 +211,7 @@
     },
     "iv7N": {
         "en-US": "[Kain Himere]\nI spent years wandering\nfrom town to town, living\na pretty wild life until I could pick myself up again. And finally, I became an Airship crewman.",
-        "pt-BR": "[Kain Himere]\nPassei anos vagando\nde cidade em cidade, vivendo\numa vida bastante dura até conseguir me reerguer. E, finalmente, tornei-me tripulante de um dirigível.",
+        "pt-BR": "[Kain Himere]\nPassei anos vagando\nde cidade em cidade, vivendo\numa vida bastante dura até conseguir me reerguer. E, finalmente, tornei-me tripulante de um Aeroplano.",
         "es-ES": "[Kain Himere]\nPasé años vagando\nde ciudad en ciudad, viviendo\nuna vida bastante salvaje hasta que pude levantarme de nuevo. Y finalmente, me convertí en tripulante de aeronave."
     },
     "i/7N": {
@@ -286,7 +286,7 @@
     },
     "mf7N": {
         "en-US": "[Kain Himere]\nWelcome back\nto the Airship.\nSo did you deliver\nthat little box safely?",
-        "pt-BR": "[Kain Himere]\nBem-vindo de volta\nao dirigível.\nEntão, você entregou\nessa caixinha em segurança?",
+        "pt-BR": "[Kain Himere]\nBem-vindo de volta\nao Aeroplano.\nEntão, você entregou\nessa caixinha em segurança?",
         "es-ES": "[Kain Himere]\nTe vuelvo a dar la bienvenida\na la aeronave.\nEntonces, ¿entregaste\nla pequeña caja a salvo?"
     },
     "mv7N": {
@@ -376,7 +376,7 @@
     },
     "q/7N": {
         "en-US": "[Kain Himere]\nNow, I can't really leave\nthe Airship, so would you help\nme by finding that journal and\nseeing if Tarsha is really related to me somehow? I'd be grateful\nif you could do that for me...",
-        "pt-BR": "[Kain Himere]\nEu realmente não posso deixar\no dirigível, então você poderia me ajudar\na encontrar esse diário e\ne ver se Tarsha está relacionada a mim de alguma forma?\nEu ficaria muito grato se você pudesse fazer isso por mim...",
+        "pt-BR": "[Kain Himere]\nEu realmente não posso deixar\no Aeroplano, então você poderia me ajudar\na encontrar esse diário e\ne ver se Tarsha está relacionada a mim de alguma forma?\nEu ficaria muito grato se você pudesse fazer isso por mim...",
         "es-ES": "[Kain Himere]\nAhora mismo no puedo dejar\nla aeronave, así que, ¿me ayudarías\na encontrar ese diario y\nver si de verdad Tarsha tiene algún tipo de relación conmigo? Estaría bastante agradecido\nsi pudieras hacer eso por mí..."
     },
     "rP7N": {
@@ -446,7 +446,7 @@
     },
     "uf7N": {
         "en-US": "[{0}]\nOh well...\nI guess I can\njust give this\nback to Kain\non the Airship.",
-        "pt-BR": "[{0}]\nAh, bem...\nAcho que posso\nsimplesmente devolver isso\npara o Kain\nno dirigível.",
+        "pt-BR": "[{0}]\nAh, bem...\nAcho que posso\nsimplesmente devolver isso\npara o Kain\nno Aeroplano.",
         "es-ES": "[{0}]\nAh, bueno...\nSupongo que puedo\ndevolverle esto\na Kain\nen la aeronave."
     },
     "uv7N": {
@@ -801,7 +801,7 @@
     },
     "AP/N": {
         "en-US": "[{0}]\nThat's it!\nTarsha, your\nfather's name is\nKain Himere and he's\nworking on the Airship\nas one of the crewmen.",
-        "pt-BR": "[{0}]\nÉ isso aí!\nTarsha, seu\npai se chama\nKain Himere e ele está\ntrabalhando no dirigível\ncomo um dos tripulantes.",
+        "pt-BR": "[{0}]\nÉ isso aí!\nTarsha, seu\npai se chama\nKain Himere e ele está\ntrabalhando no Aeroplano\ncomo um dos tripulantes.",
         "es-ES": "[{0}]\n¡Eso es todo!\nTarsha, el\nnombre de tu padre es\nKain Himere y\ntrabaja en la aeronave\ncomo tripulante."
     },
     "Af/N": {

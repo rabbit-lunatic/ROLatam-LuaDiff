@@ -1326,7 +1326,7 @@
     },
     "6TSLAQ": {
         "en-US": "[Rican]\nKhhh khhh!\nCan you believe it?\n^0000FFThat enormous ship just flied vroom~~ like an airship and was dropped here in the middle of this island? ^000000",
-        "pt-BR": "[Rican]\nKhhh khhh!\nDá para acreditar?\n^0000FFAquele enorme navio simplesmente voou como um dirigível e foi jogado aqui no meio desta ilha!^000000",
+        "pt-BR": "[Rican]\nKhhh khhh!\nDá para acreditar?\n^0000FFAquele enorme navio simplesmente voou como um Aeroplano e foi jogado aqui no meio desta ilha!^000000",
         "es-ES": "[Rican]\n¡Kjjj, kjjj!\n¿Puedes creerlo?\n^0000FFEse enorme barco voló como una aeronave así: ¡fium! Y cayó aquí, en medio de esta isla. ^000000"
     },
     "6jSLAQ": {
@@ -2437,7 +2437,7 @@
     "xzWLAQ": {
         "en-US": "Schwartzwald",
         "pt-BR": "Schwartzwald",
-        "es-ES": "Schwarzwald."
+        "es-ES": "Schwartzwald."
     },
     "yDWLAQ": {
         "en-US": "Arunafeltz",
@@ -2462,7 +2462,7 @@
     "zDWLAQ": {
         "en-US": "Al De Baran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Aldebaran."
+        "es-ES": "Al De Baran."
     },
     "zTWLAQ": {
         "en-US": "Payon",
@@ -2517,7 +2517,7 @@
     "1zWLAQ": {
         "en-US": "[Portali]\nThen to Al De Baran~",
         "pt-BR": "[Portali]\nEntão vamos para Al De Baran~",
-        "es-ES": "[Portali]\nViaje a Aldebaran."
+        "es-ES": "[Portali]\nViaje a Al De Baran."
     },
     "2DWLAQ": {
         "en-US": "[Portali]\nThen to Payon~",
@@ -2597,7 +2597,7 @@
     "5zWLAQ": {
         "en-US": "[Portali]\n3 for Rune-Midgard unified!\n6 for Schwartzwald, 5 for Arunafeltz\nSchwartzwald is the nation prohibited magic, and Arunafeltz seems layed a curse on is hard!",
         "pt-BR": "[Portali]\nSão 3 para Rune-Midgard unificados!\nE 6 para Schwartzwald, 5 para Arunafeltz\nSchwartzwald é a nação que proíbe a magia, e Arunafeltz parece ter lançado uma maldição sobre ela!",
-        "es-ES": "[Portali]\n¡3 para Rune-Midgard unificado!\n6 para Schwarzwald, 5 para Arunafeltz.\n¡Schwarzwald es la nación que prohíbe la magia y Arunafeltz parece tener una maldición sobre ella!"
+        "es-ES": "[Portali]\n¡3 para Rune-Midgard unificado!\n6 para Schwartzwald, 5 para Arunafeltz.\n¡Schwartzwald es la nación que prohíbe la magia y Arunafeltz parece tener una maldición sobre ella!"
     },
     "6DWLAQ": {
         "en-US": "[Portali]\nI have no business for a immature fellow!",

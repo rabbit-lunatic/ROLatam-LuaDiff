@@ -222,7 +222,7 @@
     "rM1oAw": {
         "en-US": "[Checkpoint Guard]\nWhat brings you here?\nIf you head north from here, you will see Schwartzwald.\nJust so you know where you're going...",
         "pt-BR": "[Guarda da Fronteira]\nAlgum problema?\nA República de Schwartzwald fica depois dessa fronteira.\nFaça uma boa viagem...",
-        "es-ES": "[Guardia de control]\n¿Qué te trae por aquí?\nSi te diriges al norte desde aquí, verás Schwarzwald.\nSolo para que sepas adónde vas..."
+        "es-ES": "[Guardia de control]\n¿Qué te trae por aquí?\nSi te diriges al norte desde aquí, verás Schwartzwald.\nSolo para que sepas adónde vas..."
     },
     "rc1oAw": {
         "en-US": "(The food Skadi gave you is missing.\nShould you go back and ask for another bundle?)",
@@ -232,7 +232,7 @@
     "rs1oAw": {
         "en-US": "[Checkpoint Guard]\nAcross the river and up north, you'll find Schwartzwald.\nKeep that in mind.",
         "pt-BR": "[Guarda da Fronteira]\nA República de Schwartzwald fica depois dessa fronteira.\nTome cuidado com os monstros.",
-        "es-ES": "[Guardia de control]\nAl otro lado del río y hacia el norte, se encuentra Schwarzwald.\nTenlo en cuenta."
+        "es-ES": "[Guardia de control]\nAl otro lado del río y hacia el norte, se encuentra Schwartzwald.\nTenlo en cuenta."
     },
     "r81oAw": {
         "en-US": "[Checkpoint Guard]\nThere are some nasty monsters out there, so you should be on guard.\nOh, and ^4D4DFFKiel Hyre Academy^000000 is in the northeast.",
@@ -252,7 +252,7 @@
     "ss1oAw": {
         "en-US": "[Cesare]\nYou've taken a great load off my mind.\nGeographers spawn north and northwest of here in Schwartzwald field.\nIt's quite a common flower...",
         "pt-BR": "[César]\nReconheço sua ajuda, agora posso descansar.\nPlantas Carnívoras são monstros que aparecem muito nessa região.\nParecem flores inocentes...",
-        "es-ES": "[Cesare]\nMe quitaste un gran peso de encima.\nLos Geógrafos aparecen al norte y noroeste de aquí, en el campo de Schwarzwald.\nEs una flor bastante común..."
+        "es-ES": "[Cesare]\nMe quitaste un gran peso de encima.\nLos Geógrafos aparecen al norte y noroeste de aquí, en el campo de Schwartzwald.\nEs una flor bastante común..."
     },
     "s81oAw": {
         "en-US": "[Cesare]\nNo, the word 'flower' isn't right.\nAnyways, they stay still just like flowers, but bite at people's ankles whenever you're near them.",
@@ -297,7 +297,7 @@
     "u81oAw": {
         "en-US": "[Cesare]\nPlease help us kill\n^4D4DFFGeographers^000000 and ^4D4DFFMantises^000000 hiding around the Schwartzwald field across the river to the north.",
         "pt-BR": "[Cesare]\nNos ajude a eliminar\n^4D4DFFPlantas Carnívoras^000000 e ^4D4DFFLouva-a-Deus^000000 escondidas no campo de Schwartzwald ao norte, do outro lado do rio.",
-        "es-ES": "[Cesare]\nPor favor, ayúdanos a matar\na los ^4D4DFFGeógrafos^000000 y las ^4D4DFFMantis^000000 que se esconden en el campo de Schwarzwald, al otro lado del río, hacia el norte."
+        "es-ES": "[Cesare]\nPor favor, ayúdanos a matar\na los ^4D4DFFGeógrafos^000000 y las ^4D4DFFMantis^000000 que se esconden en el campo de Schwartzwald, al otro lado del río, hacia el norte."
     },
     "vM1oAw": {
         "en-US": "[Cesare]\nI'll have to do it if you don't, but I'd rather take a break now.\nI'll leave it to you, then.",
@@ -492,7 +492,7 @@
     "4s1oAw": {
         "en-US": "Al De Baran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Preguntar cómo llegar a Aldebaran."
+        "es-ES": "Preguntar cómo llegar a Al De Baran."
     },
     "481oAw": {
         "en-US": "Kiel Hyre Academy",
@@ -807,7 +807,7 @@
     "Ic5oAw": {
         "en-US": "[Cerdin]\nThis clock tower is the symbol of Al De Baran.\nIt was originally designed to be a maze, so once you get in, you can no longer consider it a clock tower.",
         "pt-BR": "[Serdin]\nA Torre do Relógio é o símbolo de Al De Baran.\nEla foi projetada para que o seu interior seja um labirinto.",
-        "es-ES": "[Cerdin]\nEsta Torre del reloj es el símbolo de Aldebaran.\nOriginalmente, se diseñó para ser un laberinto, así que una vez que entras, ya no puedes considerarla una torre de reloj."
+        "es-ES": "[Cerdin]\nEsta Torre del reloj es el símbolo de Al De Baran.\nOriginalmente, se diseñó para ser un laberinto, así que una vez que entras, ya no puedes considerarla una torre de reloj."
     },
     "Is5oAw": {
         "en-US": "[Cerdin]\nHey, you look bored.\nI can give you something to do if you wish.",
@@ -852,7 +852,7 @@
     "Ks5oAw": {
         "en-US": "[Cerdin]\nI heard it's north of Schwartzwald, but I don't know the exact location.",
         "pt-BR": "[Serdin]\nOuvi dizer que a Torre de Thanatos fica no extremo norte da República de Schwartzwald, mas não sei a localização exata.",
-        "es-ES": "[Cerdin]\nOí que está al norte de Schwarzwald, pero no sé la ubicación exacta."
+        "es-ES": "[Cerdin]\nOí que está al norte de Schwartzwald, pero no sé la ubicación exacta."
     },
     "K85oAw": {
         "en-US": "[Cerdin]\nAnyways, come back again tomorrow if you can.\nI'm happy to see the tower so clean for the first time in a long time.\nI want you to take the job.",
@@ -1012,7 +1012,7 @@
     "Ss5oAw": {
         "en-US": "[Cerdin]\nBut the Alarms at Al De Baran's clock tower are different.\nThey look like they will trample you to death if you don't wake up....",
         "pt-BR": "[Serdin]\nMas os Alarmes da torre são diferenciados.\nSe você não acordar, eles vão pisar em você....",
-        "es-ES": "[Cerdin]\nPero las Alarmas de la torre del reloj de Aldebaran son diferentes.\nParece que te van a pisotear hasta la muerte si no despiertas..."
+        "es-ES": "[Cerdin]\nPero las Alarmas de la torre del reloj de Al De Baran son diferentes.\nParece que te van a pisotear hasta la muerte si no despiertas..."
     },
     "S85oAw": {
         "en-US": "[Cerdin]\nThey are surely a big problem to all of us.\nI want you to destroy those ^4D4DFFAlarms^000000 for me.",

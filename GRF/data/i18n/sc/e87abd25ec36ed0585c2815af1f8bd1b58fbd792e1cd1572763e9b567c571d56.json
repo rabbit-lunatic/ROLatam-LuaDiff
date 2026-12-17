@@ -1,18 +1,18 @@
 {
     "IOkkDg": {
-        "en-US": "A Scientist's...",
-        "pt-BR": "De um certo cientista...",
-        "es-ES": "De cierto científico..."
+        "en-US": "A Scientist's Escape Note",
+        "pt-BR": "Diário de Fuga de um Cientista",
+        "es-ES": "Memorias de fuga de un científico"
     },
     "IekkDg": {
-        "en-US": "<Fantasy Book-002>",
-        "pt-BR": "<Livro de Ilusões-002>",
-        "es-ES": "<Libro de Ilusiones-002>"
+        "en-US": "<Fantasy Book 002>",
+        "pt-BR": "<Livro Fantástico 002>",
+        "es-ES": "<Libro Fantástico 002>"
     },
     "IukkDg": {
-        "en-US": "[Ink]\nDid you enjoy experiencing A Scientist's Escape Record?\nI'll take back the book you borrowed and give you a reward for finishing it.",
-        "pt-BR": "[Ink]\nVocê gostou de vivenciar Registro de Fuga de um Cientista?\nVou recolher o livro emprestado e entregar sua recompensa pela leitura completa.",
-        "es-ES": "[Ink]\n¿Disfrutaste la experiencia de Registro de escape de cierto científico?\nTe devolveré el libro que te presté y te entregaré la recompensa por terminar de leerlo."
+        "en-US": "[Ink]\nDid you enjoy experiencing A Scientist's Escape Note?\nI'll take back the book you borrowed and give you a reward for finishing it.",
+        "pt-BR": "[Ink]\nVocê gostou de vivenciar Diário de Fuga de um Cientista?\nVou recolher o livro emprestado e entregar sua recompensa pela leitura completa.",
+        "es-ES": "[Ink]\n¿Disfrutaste la experiencia de Memorias de fuga de un científico?\nTe devolveré el libro que te presté y te entregaré la recompensa por terminar de leerlo."
     },
     "I+kkDg": {
         "en-US": "[Ink]\nOh my, you're carrying too many items.\nCould you organize your inventory and come back?",
@@ -25,9 +25,9 @@
         "es-ES": "[Ink]\nA diferencia de las otras entregas de la serie, esta obra se diseñó como un recorrido de exploración porque los acontecimientos no ocurrían en un espacio limitado, ¿verdad?\nGracias por acompañarnos en este viaje sin rendirte hasta el final."
     },
     "JekkDg": {
-        "en-US": "[Ink]\nI'll give you <ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>,\nand <ITEM>[Butterfly Sticker]<INFO>1000926</INFO></ITEM>.\nYou can collect these items and exchange them for various goods, so visit the exchange agent near the exit.",
-        "pt-BR": "[Ink]\nVou entregar a você <ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> e\n<ITEM>[Adesivo de Borboleta]<INFO>1000926</INFO></ITEM>.\nVocê pode juntar esses itens e trocá-los por diversos produtos. Procure o responsável pelas trocas perto da saída.",
-        "es-ES": "[Ink]\nTe entregaré <ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> y\n<ITEM>[Pegatina de mariposa]<INFO>1000926</INFO></ITEM>.\nPuedes reunir estos objetos e intercambiarlos por diversos artículos. Visita al encargado de intercambios cerca de la salida."
+        "en-US": "[Ink]\nI'll give you <ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>,\nand <ITEM>[Butterfly Sticker]<INFO>1000926</INFO></ITEM>.\nYou can collect these items and exchange them for various goods, so visit the exchange agent near the exit.",
+        "pt-BR": "[Ink]\nVou entregar a você <ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM> e\n<ITEM>[Adesivo de Borboleta]<INFO>1000926</INFO></ITEM>.\nVocê pode juntar esses itens e trocá-los por diversos produtos. Procure o responsável pelas trocas perto da saída.",
+        "es-ES": "[Ink]\nTe entregaré <ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM>,\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> y\n<ITEM>[Pegatina de mariposa]<INFO>1000926</INFO></ITEM>.\nPuedes reunir estos objetos e intercambiarlos por diversos artículos. Visita al encargado de intercambios cerca de la salida."
     },
     "JukkDg": {
         "en-US": "[Ink]\nWe give a small amount of EXP to our loyal Fantasy Book readers,\nbut readers who are ^4D4DFFLv. 130 or higher can choose to receive^000000\n^4D4DFFan <ITEM>[Illusion Growth Potion]<INFO>101404</INFO></ITEM> packed with EXP^000000 instead.",
@@ -65,13 +65,13 @@
         "es-ES": "[Ink]\n¿Eh? ¿No tienes el libro contigo?\nSi lo dejaste en casa, ve a buscarlo cuanto antes.\nEs un valioso recurso de la biblioteca."
     },
     "LekkDg": {
-        "en-US": "Fantasy Book-002\nCriminal Records Series:",
-        "pt-BR": "Livro de Ilusões-002\nSérie de Registros Criminais:",
-        "es-ES": "Libro de Ilusiones-002\nSerie de registros criminales:"
+        "en-US": "Fantasy Book 002\nCriminal Record Series:",
+        "pt-BR": "Livro Fantástico 002\nSérie Criminal:",
+        "es-ES": "Libro Fantástico 002\nSerie Criminal:"
     },
     "LukkDg": {
-        "en-US": "<FONT SIZE = 15><B>A Scientist's</B></FONT>\n<FONT SIZE = 15><B>Escape Record</B></FONT>",
-        "pt-BR": "<FONT SIZE = 15><B>Registro de Fuga</B></FONT>\n<FONT SIZE = 15><B>de um Cientista</B></FONT>",
+        "en-US": "<FONT SIZE = 15><B>A Scientist's</B></FONT>\n<FONT SIZE = 15><B>Escape Note</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Diário de Fuga</B></FONT>\n<FONT SIZE = 15><B>de um Cientista</B></FONT>",
         "es-ES": "<FONT SIZE = 15><B>Registro de escape</B></FONT>\n<FONT SIZE = 15><B>de cierto científico</B></FONT>"
     },
     "L+kkDg": {
@@ -110,29 +110,29 @@
         "es-ES": "[Ink]\n¡Hola, estimado lector!\n¡Has vuelto a visitarnos!\nSin embargo, este libro todavía está recargando su poder mágico.\nLa recarga lleva tiempo, ¡así que vuelve mañana!"
     },
     "NukkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou are currently experiencing this story.\nSummoning the Table of Contents Fairy to guide you.\nPlease follow the fairy's instructions!",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê está vivenciando esta obra no momento.\nVamos invocar a Fada do Índice para orientar você.\nSiga as instruções da Fada do Índice para prosseguir!",
-        "es-ES": "[Registro de escape de cierto científico]\nActualmente estás experimentando esta obra.\nSe invocará al Hada del Índice para guiarte.\n¡Sigue sus indicaciones para continuar!"
+        "en-US": "[A Scientist's Escape Note]\nYou are currently experiencing this story.\nSummoning the Book Fairy to guide you.\nPlease follow the fairy's instructions!",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê está vivenciando esta obra no momento.\nVamos invocar a Fada do Índice para orientar você.\nSiga as instruções da Fada do Índice para prosseguir!",
+        "es-ES": "[Memorias de fuga de un científico]\nActualmente estás experimentando esta obra.\nSe invocará al Hada del Libro para guiarte.\n¡Sigue sus indicaciones para continuar!"
     },
     "N+kkDg": {
-        "en-US": "[A Scientist's Escape Record]\nThis story involves exploring actual locations.\nYou may encounter situations that are difficult to handle at your current level.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
+        "en-US": "[A Scientist's Escape Note]\nThis story involves exploring actual locations.\nYou may encounter situations that are difficult to handle at your current level.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
         "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra envolve a exploração de locais reais.\nDependendo do seu nível, você poderá enfrentar algumas dificuldades durante a experiência.\nO nível recomendado para vivenciar esta obra é ^4D4DFF100^000000 ou superior.",
-        "es-ES": "[Registro de escape de cierto científico]\nEsta obra consiste en explorar lugares reales.\nDebido a tu nivel, podrías encontrarte con situaciones difíciles durante la experiencia.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
+        "es-ES": "[Memorias de fuga de un científico]\nEsta obra consiste en explorar lugares reales.\nDebido a tu nivel, podrías encontrarte con situaciones difíciles durante la experiencia.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
     },
     "OOkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nThis story involves exploring actual locations.\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra envolve a exploração de locais reais.\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.",
-        "es-ES": "[Registro de escape de cierto científico]\nEsta obra consiste en explorar lugares reales.\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate."
+        "en-US": "[A Scientist's Escape Note]\nThis story involves exploring actual locations.\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nEsta obra envolve a exploração de locais reais.\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.",
+        "es-ES": "[Memorias de fuga de un científico]\nEsta obra consiste en explorar lugares reales.\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate."
     },
     "OekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nSince this story involves exploring actual locations, you will be lent a book that you can use to travel to the exploration sites.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nComo esta obra envolve exploração, vamos emprestar um livro que permitirá que você se desloque até os locais de exploração.",
-        "es-ES": "[Registro de escape de cierto científico]\nComo esta obra requiere explorar lugares reales, se te prestará un libro que podrás utilizar para trasladarte a los lugares de exploración."
+        "en-US": "[A Scientist's Escape Note]\nSince this story involves exploring actual locations, you will be lent a book that you can use to travel to the exploration sites.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nComo esta obra envolve exploração, vamos emprestar um livro que permitirá que você se desloque até os locais de exploração.",
+        "es-ES": "[Memorias de fuga de un científico]\nComo esta obra requiere explorar lugares reales, se te prestará un libro que podrás utilizar para trasladarte a los lugares de exploración."
     },
     "OukkDg": {
-        "en-US": "[A Scientist's Escape Record]\nFor your safety, please pay close attention to your surroundings at each exploration site.\nOnce you have reviewed all the precautions, we will begin the experience.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nPara garantir uma experiência segura, observe atentamente os arredores dos locais de exploração.\nSe você leu todas as precauções, vamos iniciar a experiência.",
-        "es-ES": "[Registro de escape de cierto científico]\nPara disfrutar de una experiencia segura, presta atención a los alrededores de los lugares de exploración.\nSi has leído todas las precauciones, comenzaremos la experiencia."
+        "en-US": "[A Scientist's Escape Note]\nFor your safety, please pay close attention to your surroundings at each exploration site.\nOnce you have reviewed all the precautions, we will begin the experience.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nPara garantir uma experiência segura, observe atentamente os arredores dos locais de exploração.\nSe você leu todas as precauções, vamos iniciar a experiência.",
+        "es-ES": "[Memorias de fuga de un científico]\nPara disfrutar de una experiencia segura, presta atención a los alrededores de los lugares de exploración.\nSi has leído todas las precauciones, comenzaremos la experiencia."
     },
     "O+kkDg": {
         "en-US": "Begin.",
@@ -145,14 +145,14 @@
         "es-ES": "Cancelar."
     },
     "PekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nSince you will be borrowing a physical book for this experience, you need enough inventory space to store it.\nPlease organize your inventory and try borrowing the book again.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nComo esta obra exige o empréstimo de um livro físico, você precisa ter espaço suficiente para guardá-lo.\nOrganize seu inventário e tente pegar o livro emprestado novamente.",
-        "es-ES": "[Registro de escape de cierto científico]\nPara experimentar esta obra, se te prestará un libro físico, por lo que necesitas espacio suficiente para guardarlo.\nOrganiza tu inventario y vuelve a solicitar el préstamo."
+        "en-US": "[A Scientist's Escape Note]\nSince you will be borrowing a physical book for this experience, you need enough inventory space to store it.\nPlease organize your inventory and try borrowing the book again.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nComo esta obra exige o empréstimo de um livro físico, você precisa ter espaço suficiente para guardá-lo.\nOrganize seu inventário e tente pegar o livro emprestado novamente.",
+        "es-ES": "[Memorias de fuga de un científico]\nPara experimentar esta obra, se te prestará un libro físico, por lo que necesitas espacio suficiente para guardarlo.\nOrganiza tu inventario y vuelve a solicitar el préstamo."
     },
     "PukkDg": {
-        "en-US": "[A Scientist's Escape Record]",
-        "pt-BR": "[Registro de Fuga de um Cientista]",
-        "es-ES": "[Registro de escape de cierto científico]"
+        "en-US": "[A Scientist's Escape Note]",
+        "pt-BR": "[Diário de Fuga de um Cientista]",
+        "es-ES": "[Memorias de fuga de un científico]"
     },
     "P+kkDg": {
         "en-US": "<I>This is a reconstructed account based on the audio recordings of a scientist who escaped from the scene of a raid on an illegal research facility, reviewed and compiled by Rebellion.</I>",
@@ -160,34 +160,34 @@
         "es-ES": "<I>Este documento es una reconstrucción de las grabaciones de voz de un científico que huyó durante una redada en un laboratorio ilegal. Rebelión revisó y reconstruyó su contenido.</I>"
     },
     "QOkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou will soon be transported to the location where your exploration experience will begin.\nOnce you arrive, find ^4D4DFFA Scientist's Escape Record Chapter 1-1^000000 and follow the instructions provided there.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê será transportado em breve para o local da experiência de exploração.\nAo chegar, procure ^4D4DFFRegistro de Fuga de um Cientista Capítulo 1-1^000000 e siga as instruções disponíveis no local.",
-        "es-ES": "[Registro de escape de cierto científico]\nPronto serás trasladado al lugar donde comenzará la experiencia de exploración.\nUna vez allí, busca ^4D4DFFRegistro de escape de cierto científico Capítulo 1-1^000000 y sigue las indicaciones que encuentres en el lugar."
+        "en-US": "[A Scientist's Escape Note]\nYou will soon be transported to the location where your exploration experience will begin.\nOnce you arrive, find ^4D4DFFA Scientist's Escape Note Chapter 1-1^000000 and follow the instructions provided there.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê será transportado em breve para o local da experiência de exploração.\nAo chegar, procure ^4D4DFFDiário de Fuga de um Cientista Capítulo 1-1^000000 e siga as instruções disponíveis no local.",
+        "es-ES": "[Memorias de fuga de un científico]\nPronto serás trasladado al lugar donde comenzará la experiencia de exploración.\nUna vez allí, busca ^4D4DFFMemorias de fuga de un científico Capítulo 1-1^000000 y sigue las indicaciones que encuentres en el lugar."
     },
     "QekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou have canceled.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê cancelou.",
-        "es-ES": "[Registro de escape de cierto científico]\nHas cancelado."
+        "en-US": "[A Scientist's Escape Note]\nYou have canceled.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê cancelou.",
+        "es-ES": "[Memorias de fuga de un científico]\nHas cancelado."
     },
     "QukkDg": {
-        "en-US": "[A Scientist's Escape Record]\nThis is an interactive book that takes you to actual locations for exploration.\nSince the experience takes place in the field, you must be strong enough to protect yourself.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nEsta obra é um livro interativo que envolve a exploração de locais reais.\nComo a experiência ocorre em áreas reais do jogo, você precisa ter habilidades suficientes para se proteger.\nO nível recomendado para vivenciar esta obra é ^4D4DFF100^000000 ou superior.",
-        "es-ES": "[Registro de escape de cierto científico]\nEsta obra es un libro interactivo que consiste en explorar lugares reales.\nComo la experiencia se desarrolla en el campo, necesitas contar con la capacidad suficiente para protegerte.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
+        "en-US": "[A Scientist's Escape Note]\nThis is an interactive book that takes you to actual locations for exploration.\nSince the experience takes place in the field, you must be strong enough to protect yourself.\nThe recommended level for experiencing this story is ^4D4DFF100^000000 or higher.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nEsta obra é um livro interativo que envolve a exploração de locais reais.\nComo a experiência ocorre em áreas reais do jogo, você precisa ter habilidades suficientes para se proteger.\nO nível recomendado para vivenciar esta obra é ^4D4DFF100^000000 ou superior.",
+        "es-ES": "[Memorias de fuga de un científico]\nEsta obra es un libro interactivo que consiste en explorar lugares reales.\nComo la experiencia se desarrolla en el campo, necesitas contar con la capacidad suficiente para protegerte.\nEl nivel recomendado para experimentar esta obra es ^4D4DFF100^000000 o superior."
     },
     "Q+kkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.\nIf you wish to stop the experience, activate the book to summon the Table of Contents Fairy.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.\nSe quiser interromper a experiência, ative o livro para invocar a Fada do Índice.",
-        "es-ES": "[Registro de escape de cierto científico]\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate.\nSi deseas interrumpir la experiencia, activa el libro para invocar al Hada del Índice."
+        "en-US": "[A Scientist's Escape Note]\nYou will be assigned a specific role in the story, and depending on that role, you may encounter combat situations.\nIf you wish to stop the experience, activate the book to summon the Book Fairy.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê receberá um papel específico na história e, dependendo desse papel, poderá enfrentar situações de combate.\nSe quiser interromper a experiência, ative o livro para invocar a Fada do Índice.",
+        "es-ES": "[Memorias de fuga de un científico]\nSe te asignará un papel específico dentro de la historia y, según ese papel, podrías enfrentarte a situaciones de combate.\nSi deseas interrumpir la experiencia, activa el libro para invocar al Hada del Libro."
     },
     "ROkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nFantasy Book:002\nCriminal Records Series\nOriginal Work: Eisen Werner\nAdapted by: Rebellion\nCategory: Interactive Exploration Book\nRecommended Level: Lv100",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nLivro de Ilusões:002\nSérie de Registros Criminais\nObra original: Eisen Werner\nAdaptação: Rebelião\nCategoria: Livro interativo de exploração\nNível recomendado: Lv100",
-        "es-ES": "[Registro de escape de cierto científico]\nLibro de Ilusiones:002\nSerie de registros criminales\nObra original: Eisen Werner\nAdaptación: Rebelión\nCategoría: Libro interactivo de exploración\nNivel recomendado para la experiencia: Lv100"
+        "en-US": "[A Scientist's Escape Note]\nFantasy Book:002\nCriminal Records Series\nOriginal Work: Eisen Werner\nAdapted by: Rebellion\nCategory: Interactive Exploration Book\nRecommended Level: Lv100",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nLivro de Ilusões:002\nSérie de Registros Criminais\nObra original: Eisen Werner\nAdaptação: Rebelião\nCategoria: Livro interativo de exploração\nNível recomendado: Lv100",
+        "es-ES": "[Memorias de fuga de un científico]\nLibro de Ilusiones:002\nSerie de registros criminales\nObra original: Eisen Werner\nAdaptación: Rebelión\nCategoría: Libro interactivo de exploración\nNivel recomendado para la experiencia: Lv100"
     },
     "RekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou can return the book you borrowed.\nReturning it will reset all your progress.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê pode devolver o livro emprestado.\nSe devolvê-lo, todo o seu progresso será reiniciado.",
-        "es-ES": "[Registro de escape de cierto científico]\nPuedes devolver el libro que tienes en préstamo.\nSi lo devuelves, se reiniciará todo el progreso realizado hasta ahora."
+        "en-US": "[A Scientist's Escape Note]\nYou can return the book you borrowed.\nReturning it will reset all your progress.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê pode devolver o livro emprestado.\nSe devolvê-lo, todo o seu progresso será reiniciado.",
+        "es-ES": "[Memorias de fuga de un científico]\nPuedes devolver el libro que tienes en préstamo.\nSi lo devuelves, se reiniciará todo el progreso realizado hasta ahora."
     },
     "RukkDg": {
         "en-US": "Return Book.",
@@ -200,19 +200,19 @@
         "es-ES": "Seguir leyendo."
     },
     "SOkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nThank you for experiencing this story.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nAgradecemos por vivenciar esta obra.",
-        "es-ES": "[Registro de escape de cierto científico]\nGracias por disfrutar de esta obra."
+        "en-US": "[A Scientist's Escape Note]\nThank you for experiencing this story.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nAgradecemos por vivenciar esta obra.",
+        "es-ES": "[Memorias de fuga de un científico]\nGracias por disfrutar de esta obra."
     },
     "SekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou have no book to return.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê não tem nenhum livro para devolver.",
-        "es-ES": "[Registro de escape de cierto científico]\nNo tienes ningún libro para devolver."
+        "en-US": "[A Scientist's Escape Note]\nYou have no book to return.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê não tem nenhum livro para devolver.",
+        "es-ES": "[Memorias de fuga de un científico]\nNo tienes ningún libro para devolver."
     },
     "SukkDg": {
-        "en-US": "[A Scientist's Escape Record]\nYou'll receive a special reward for finishing this story, so don't miss out!",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nVocê receberá uma pequena recompensa ao concluir a leitura desta obra. Não perca!",
-        "es-ES": "[Registro de escape de cierto científico]\n¡No te pierdas las recompensas que recibirás al completar la lectura de esta obra!"
+        "en-US": "[A Scientist's Escape Note]\nYou'll receive a special reward for finishing this story, so don't miss out!",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nVocê receberá uma pequena recompensa ao concluir a leitura desta obra. Não perca!",
+        "es-ES": "[Memorias de fuga de un científico]\n¡No te pierdas las recompensas que recibirás al completar la lectura de esta obra!"
     },
     "S+kkDg": {
         "en-US": "Chapter 1-1",
@@ -220,14 +220,14 @@
         "es-ES": "Capítulo 1-1"
     },
     "TOkkDg": {
-        "en-US": "A Scientist's Escape Record",
-        "pt-BR": "Registro de Fuga de um Cientista",
-        "es-ES": "Registro de escape de cierto científico"
+        "en-US": "A Scientist's Escape Note",
+        "pt-BR": "Diário de Fuga de um Cientista",
+        "es-ES": "Memorias de fuga de un científico"
     },
     "TekkDg": {
-        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before beginning this experience.\nAre your surroundings safe?",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nOs arredores estão seguros?",
-        "es-ES": "[Registro de escape de cierto científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\n¿Es seguro el entorno?"
+        "en-US": "[A Scientist's Escape Note]\nPlease make sure your surroundings are safe before beginning this experience.\nAre your surroundings safe?",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nOs arredores estão seguros?",
+        "es-ES": "[Memorias de fuga de un científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\n¿Es seguro el entorno?"
     },
     "TukkDg": {
         "en-US": "It's safe.",
@@ -240,24 +240,24 @@
         "es-ES": "No es seguro."
     },
     "UOkkDg": {
-        "en-US": "A Scientist's Escape Record\nChapter 1-1",
-        "pt-BR": "Registro de Fuga de um Cientista\nCapítulo 1-1",
-        "es-ES": "Registro de escape de cierto científico\nCapítulo 1-1"
+        "en-US": "A Scientist's Escape Note\nChapter 1-1",
+        "pt-BR": "Diário de Fuga de um Cientista\nCapítulo 1-1",
+        "es-ES": "Memorias de fuga de un científico\nCapítulo 1-1"
     },
     "UekkDg": {
-        "en-US": "The Table of Contents Fairy will be summoned to guide you.",
+        "en-US": "The Book Fairy will be summoned to guide you.",
         "pt-BR": "A Fada do Índice será invocada para orientar o progresso.",
-        "es-ES": "Se invocará al Hada del Índice para guiarte."
+        "es-ES": "Se invocará al Hada del Libro para guiarte."
     },
     "UukkDg": {
-        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before continuing the experience.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nGaranta a segurança dos arredores antes de iniciar a experiência desta obra.",
-        "es-ES": "[Registro de escape de cierto científico]\nAsegúrate de que los alrededores sean seguros antes de comenzar la experiencia de esta obra."
+        "en-US": "[A Scientist's Escape Note]\nPlease make sure your surroundings are safe before continuing the experience.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nGaranta a segurança dos arredores antes de iniciar a experiência desta obra.",
+        "es-ES": "[Memorias de fuga de un científico]\nAsegúrate de que los alrededores sean seguros antes de comenzar la experiencia de esta obra."
     },
     "U+kkDg": {
-        "en-US": "[Ink]\nHello, dear reader!\nThank you for choosing A Scientist's Escape Record~!",
-        "pt-BR": "[Ink]\nOlá, leitor!\nAgradeço por escolher Registro de Fuga de um Cientista~!",
-        "es-ES": "[Ink]\n¡Hola, estimado lector!\n¡Gracias por elegir Registro de escape de cierto científico~!"
+        "en-US": "[Ink]\nHello, dear reader!\nThank you for choosing the book \"A Scientist's Escape Note\"!",
+        "pt-BR": "[Ink]\nOlá, leitor!\nAgradeço por ter escolhido o livro \"Diário de Fuga de um Cientista\"!",
+        "es-ES": "[Ink]\n¡Hola, estimado lector!\n¡Gracias por elegir el livro Memorias de fuga de un científico~!"
     },
     "VOkkDg": {
         "en-US": "[Ink]\nIn this story, you'll take on the role of ^4D4DFFNavi^000000, one of the characters.\nNavi is an AI assistant capable of recording video.",
@@ -275,9 +275,9 @@
         "es-ES": "[Ink]\nMientras desempeñes el papel de Navi, tus acciones y palabras estarán restringidas.\nComo se trata de una experiencia de exploración, también se han incluido elementos de combate para que no te aburras."
     },
     "V+kkDg": {
-        "en-US": "[Table of Contents Fairy]\nWell then,\nA Scientist's Escape Record\nbegins now.",
+        "en-US": "[Book Fairy]\nWell then,\nA Scientist's Escape Note\nbegins now.",
         "pt-BR": "[Fada do Índice]\nEntão,\nvamos começar\nRegistro de Fuga de um Cientista.",
-        "es-ES": "[Hada del Índice]\nEntonces,\ncomienza\nRegistro de escape de cierto científico."
+        "es-ES": "[Hada del Libro]\nEntonces,\ncomienza\nMemorias de fuga de un científico."
     },
     "WOkkDg": {
         "en-US": "[Eisen Werner]\nNavi, begin recording.\nCurrent location: a field near Hugel.\nI've arrived at one of the designated emergency escape points.",
@@ -495,14 +495,14 @@
         "es-ES": "Hierba extraña"
     },
     "g+kkDg": {
-        "en-US": "[A Scientist's Escape Record]\nThick leaves are visible beneath a low shrub. They look like two hands cupped together, concealing something precious.\nCould this be the Fairy Grass the village boy mentioned?",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nSob um arbusto baixo, é possível ver folhas grossas e carnudas. Elas parecem duas mãos unidas, escondendo algo precioso entre si.\nSerá que esta é a Erva das Fadas mencionada pelo garoto da vila?",
-        "es-ES": "[Registro de escape de cierto científico]\nBajo un arbusto bajo se distinguen unas hojas gruesas y carnosas. Parecen dos manos juntas que ocultan algo valioso entre ellas.\n¿Será esta la hierba de hada de la que habló el niño?"
+        "en-US": "[A Scientist's Escape Note]\nThick leaves are visible beneath a low shrub. They look like two hands cupped together, concealing something precious.\nCould this be the Fairy Grass the village boy mentioned?",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nSob um arbusto baixo, é possível ver folhas grossas e carnudas. Elas parecem duas mãos unidas, escondendo algo precioso entre si.\nSerá que esta é a Erva das Fadas mencionada pelo garoto da vila?",
+        "es-ES": "[Memorias de fuga de un científico]\nBajo un arbusto bajo se distinguen unas hojas gruesas y carnosas. Parecen dos manos juntas que ocultan algo valioso entre ellas.\n¿Será esta la hierba de hada de la que habló el niño?"
     },
     "hOkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nAre your surroundings safe?\nIf the area is secure, please proceed to the next step.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nOs arredores estão seguros?\nSe a segurança estiver garantida, prossiga para a próxima etapa.",
-        "es-ES": "[Registro de escape de cierto científico]\n¿Es seguro el entorno?\nSi la zona es segura, continúa con el siguiente paso."
+        "en-US": "[A Scientist's Escape Note]\nAre your surroundings safe?\nIf the area is secure, please proceed to the next step.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nOs arredores estão seguros?\nSe a segurança estiver garantida, prossiga para a próxima etapa.",
+        "es-ES": "[Memorias de fuga de un científico]\n¿Es seguro el entorno?\nSi la zona es segura, continúa con el siguiente paso."
     },
     "hekkDg": {
         "en-US": "Continue.",
@@ -691,7 +691,7 @@
     },
     "qukkDg": {
         "en-US": "Hmm... Can't say I have. And don't go around asking about people's identities in this town.",
-        "pt-BR": "Hmm… Não sei de nada. E não fiquem por aí investigando a identidade das pessoas nesta vila.",
+        "pt-BR": "Hmm... Não sei de nada. E não fiquem por aí investigando a identidade das pessoas nesta vila.",
         "es-ES": "Mmm... No sabría decirles. Y no anden por aquí investigando la identidad de la gente."
     },
     "q+kkDg": {
@@ -751,7 +751,7 @@
     },
     "tukkDg": {
         "en-US": "[Eisen Werner]\nHmm…. When I first acquired it, was I able to control it for reasons other than the restraints working properly?",
-        "pt-BR": "[Eisen Werner]\nHmm…. Então, quando acabei de capturá-la, será que consegui controlá-la não porque os dispositivos de contenção funcionaram bem?",
+        "pt-BR": "[Eisen Werner]\nHmm.... Então, quando acabei de capturá-la, será que consegui controlá-la não porque os dispositivos de contenção funcionaram bem?",
         "es-ES": "[Eisen Werner]\nMmm…. Entonces, ¿la razón por la que pude controlarlo cuando acababa de obtenerlo no fue que los dispositivos de restricción funcionaran correctamente?"
     },
     "t+kkDg": {
@@ -776,7 +776,7 @@
     },
     "u+kkDg": {
         "en-US": "[Eisen Werner]\nSigh…. I need to rejoin them, if only to investigate this.\nI must reach Illusion's current base as soon as possible. It's a chance to see the Sage's Mansion for myself, so I'd better hurry.",
-        "pt-BR": "[Eisen Werner]\nSuspiro…. Preciso me reunir com eles, nem que seja para confirmar essa hipótese.\nTenho que chegar à base atual da Ilusão o quanto antes. É uma oportunidade de ver a Mansão dos Sábios pessoalmente, então preciso me apressar.",
+        "pt-BR": "[Eisen Werner]\nSuspiro.... Preciso me reunir com eles, nem que seja para confirmar essa hipótese.\nTenho que chegar à base atual da Ilusão o quanto antes. É uma oportunidade de ver a Mansão dos Sábios pessoalmente, então preciso me apressar.",
         "es-ES": "[Eisen Werner]\nSuspiro…. Tengo que reunirme con ellos, aunque solo sea para comprobar esta hipótesis.\nDebo llegar cuanto antes a la base actual de Ilusión. Es una oportunidad de ver personalmente la Mansión del Sabio, así que tendré que apresurarme."
     },
     "vOkkDg": {
@@ -911,7 +911,7 @@
     },
     "1ukkDg": {
         "en-US": "[Navi]\n<I>Meow! Should I calculate a route over land? Some terrain data is missing along the way and will need to be updated manually.</I>\n<I>Doesn't matter. The Rebellion will be stationed along all the known routes anyway….</I>",
-        "pt-BR": "[Navi]\n<I>Miau! Devo calcular uma rota terrestre? Faltam informações sobre algumas regiões no caminho, então será necessário atualizá-las diretamente.</I>\n<I>Não importa. A Rebelião deve estar espalhada por todas as rotas conhecidas….</I>",
+        "pt-BR": "[Navi]\n<I>Miau! Devo calcular uma rota terrestre? Faltam informações sobre algumas regiões no caminho, então será necessário atualizá-las diretamente.</I>\n<I>Não importa. A Rebelião deve estar espalhada por todas as rotas conhecidas....</I>",
         "es-ES": "[Navi]\n<I>¡Miau! ¿Calculo la ruta por tierra? Faltan datos de algunas zonas del trayecto, por lo que será necesario actualizarlos directamente.</I>\n<I>No importa. Seguro que los miembros de Rebelión están vigilando todas las rutas conocidas….</I>"
     },
     "1+kkDg": {
@@ -960,9 +960,9 @@
         "es-ES": "Punto de control 9-1"
     },
     "4OkkDg": {
-        "en-US": "[A Scientist's Escape Record]\nPlease make sure your surroundings are safe before beginning this experience.\nOnce you've confirmed it's safe, proceed with the character's dialogue.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nApós confirmar a segurança, prossiga com o diálogo com o personagem.",
-        "es-ES": "[Registro de escape de cierto científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\nUna vez que hayas confirmado que la zona es segura, continúa la conversación con el personaje."
+        "en-US": "[A Scientist's Escape Note]\nPlease make sure your surroundings are safe before beginning this experience.\nOnce you've confirmed it's safe, proceed with the character's dialogue.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nAntes de vivenciar esta obra, verifique se os arredores estão seguros.\nApós confirmar a segurança, prossiga com o diálogo com o personagem.",
+        "es-ES": "[Memorias de fuga de un científico]\nAntes de comenzar la experiencia de esta obra, comprueba que los alrededores sean seguros.\nUna vez que hayas confirmado que la zona es segura, continúa la conversación con el personaje."
     },
     "4ekkDg": {
         "en-US": "Eisen Werner: Where am I supposed to go from here?",
@@ -1131,7 +1131,7 @@
     },
     "AuokDg": {
         "en-US": "Gasp.. Pant.. Damn.. Pant.. No.. Phew……",
-        "pt-BR": "Ah.. Arf.. Maldição.. Arf.. Não.. Ufa……",
+        "pt-BR": "Ah.. Arf.. Maldição.. Arf.. Não.. Ufa......",
         "es-ES": "Jadeo.. Jadeo.. Maldición.. Jadeo.. No.. Uf……"
     },
     "A+okDg": {
@@ -1161,7 +1161,7 @@
     },
     "COokDg": {
         "en-US": "[Eisen Werner]\nNavi, I'm activating the safety device.\nDuration…… The sun sets early in the mountains.\nIt's still early evening, so I'll set it to 12 hours.",
-        "pt-BR": "[Eisen Werner]\nNavi, vou ativar o dispositivo de segurança.\nO tempo de duração será…… Nas montanhas, o sol se põe cedo.\nComo ainda é começo da noite, vou configurar para 12 horas.",
+        "pt-BR": "[Eisen Werner]\nNavi, vou ativar o dispositivo de segurança.\nO tempo de duração será...... Nas montanhas, o sol se põe cedo.\nComo ainda é começo da noite, vou configurar para 12 horas.",
         "es-ES": "[Eisen Werner]\nNavi, voy a activar el dispositivo de seguridad.\nLa duración será…… En las montañas, el sol se pone temprano.\nComo apenas está anocheciendo, lo configuraré para 12 horas."
     },
     "CeokDg": {
@@ -1191,7 +1191,7 @@
     },
     "DuokDg": {
         "en-US": "[Eisen Werner]\nBack then, Vercébu's reckless experiments left an entire laboratory half-destroyed.\nThe divided specimens made it impossible to approach.\nBut by bringing in adventurers, we were finally able to gain access…….\nUp to that point, everything had gone according to Vercébu's plan.",
-        "pt-BR": "[Eisen Werner]\nNaquela época, os experimentos absurdos de Varmunt destruíram metade de um laboratório.\nEra impossível se aproximar por causa dos indivíduos que haviam se dividido.\nMas, ao envolver aventureiros, conseguimos acesso ao local…….\nAté esse ponto, tudo estava conforme os planos de Varmunt.",
+        "pt-BR": "[Eisen Werner]\nNaquela época, os experimentos absurdos de Varmunt destruíram metade de um laboratório.\nEra impossível se aproximar por causa dos indivíduos que haviam se dividido.\nMas, ao envolver aventureiros, conseguimos acesso ao local.......\nAté esse ponto, tudo estava conforme os planos de Varmunt.",
         "es-ES": "[Eisen Werner]\nEn aquel entonces, los experimentos descabellados de Varmundt destruyeron la mitad de un laboratorio.\nNo podíamos acercarnos debido a los individuos que se habían dividido.\nSin embargo, al involucrar a un aventurero, logramos acceder al lugar…….\nHasta ese punto, todo había ocurrido según lo planeado por Varmundt."
     },
     "D+okDg": {
@@ -1246,7 +1246,7 @@
     },
     "GeokDg": {
         "en-US": "[Eisen Werner]\nI thought that was the best I could achieve with an imitation Heart of Ymir.\nThen some eccentrics at the laboratory approached me with an offer to harness the power of the real Heart of Ymir.\nAnd now…. Look what I've gotten myself into.",
-        "pt-BR": "[Eisen Werner]\nEu acreditava que esse era o melhor resultado possível com um Coração de Ymir artificial.\nFoi então que aqueles excêntricos do laboratório me perguntaram se eu não gostaria de trabalhar com o poder do verdadeiro Coração de Ymir.\nE agora…. Veja só a situação em que me encontro.",
+        "pt-BR": "[Eisen Werner]\nEu acreditava que esse era o melhor resultado possível com um Coração de Ymir artificial.\nFoi então que aqueles excêntricos do laboratório me perguntaram se eu não gostaria de trabalhar com o poder do verdadeiro Coração de Ymir.\nE agora.... Veja só a situação em que me encontro.",
         "es-ES": "[Eisen Werner]\nCreía que eso era lo máximo que podía conseguir con una imitación del Corazón de Ymir.\nEntonces, unos excéntricos del laboratorio me propusieron experimentar con el poder del auténtico Corazón de Ymir.\nY ahora…. Mírenme, en qué estado he terminado."
     },
     "GuokDg": {
@@ -1256,7 +1256,7 @@
     },
     "G+okDg": {
         "en-US": "[Eisen Werner]\nAnd it was stolen, no less. Heh heh heh…\nIsn't that what got me into this mess in the first place?\nWhat on earth was Rekenber, that corporation, thinking when it gave those lunatics free rein?",
-        "pt-BR": "[Eisen Werner]\nE ainda por cima, tinha sido roubada. Hehehe…\nNo fim, foi por causa disso que acabei neste estado.\nO que a Rekenber, essa corporação, estava pensando ao dar rédea solta àqueles lunáticos?",
+        "pt-BR": "[Eisen Werner]\nE ainda por cima, tinha sido roubada. Hehehe...\nNo fim, foi por causa disso que acabei neste estado.\nO que a Rekenber, essa corporação, estava pensando ao dar rédea solta àqueles lunáticos?",
         "es-ES": "[Eisen Werner]\nY para colmo, era robada. Je, je, je…\nAl final, ¿no fue precisamente por eso que terminé en este estado?\n¿Qué diablos estaba pensando Rekenber, qué estaba pensando esa corporación al dejar que esos lunáticos actuaran sin control?"
     },
     "HOokDg": {
@@ -1331,7 +1331,7 @@
     },
     "KuokDg": {
         "en-US": "[Eisen Werner]\n….. How much longer do I have to follow this wretched mountain path?\nNavi, check if there are any houses nearby.",
-        "pt-BR": "[Eisen Werner]\n….. Até quando vou ter que continuar por essa trilha da montanha?\nNavi, verifique se há alguma residência por perto.",
+        "pt-BR": "[Eisen Werner]\n..... Até quando vou ter que continuar por essa trilha da montanha?\nNavi, verifique se há alguma residência por perto.",
         "es-ES": "[Eisen Werner]\n….. ¿Hasta cuándo tendremos que seguir por este maldito camino de montaña?\nNavi, comprueba si hay alguna vivienda cerca."
     },
     "K+okDg": {
@@ -1355,9 +1355,9 @@
         "es-ES": "[Eisen Werner]\n¿Un campamento? ¿Hay personas? No serán de la Rebelión, ¿verdad? ¡Si hay un campamento, podré descansar cómodamente!\n¡Con suerte, incluso podré conseguir un poco de agua!\n¡Navi, vayamos a ese campamento de inmediato!"
     },
     "L+okDg": {
-        "en-US": "[A Scientist's Escape Record]\nPlease secure the surrounding area for safe viewing.",
-        "pt-BR": "[Registro de Fuga de um Cientista]\nGaranta a segurança da área para acompanhar os acontecimentos sem riscos.",
-        "es-ES": "[Registro de escape de cierto científico]\nAsegura los alrededores para poder contemplar la historia sin peligro."
+        "en-US": "[A Scientist's Escape Note]\nPlease secure the surrounding area for safe viewing.",
+        "pt-BR": "[Diário de Fuga de um Cientista]\nGaranta a segurança da área para acompanhar os acontecimentos sem riscos.",
+        "es-ES": "[Memorias de fuga de un científico]\nAsegura los alrededores para poder contemplar la historia sin peligro."
     },
     "MOokDg": {
         "en-US": "Checkpoint 13-1",
@@ -1575,9 +1575,9 @@
         "es-ES": "Se inicia el capítulo 2-4.\nAsegura los alrededores antes de reunirte con los personajes."
     },
     "W+okDg": {
-        "en-US": "[Ink]\nCongratulations! You've finished reading 'A Scientist's Escape Record'!\nPlease return to the Prontera Library and return the book!\nWould you like to return now?",
-        "pt-BR": "[Ink]\nParabéns! Você terminou de ler 'Registro de Fuga de um Cientista'!\nVolte à Biblioteca de Prontera para devolver o livro!\nDeseja retornar agora?",
-        "es-ES": "[Ink]\n¡Felicidades! ¡Has terminado de leer 'Registro de escape de cierto científico'!\n¡Regresa a la Biblioteca de Prontera para devolver el libro!\n¿Quieres regresar ahora?"
+        "en-US": "[Ink]\nCongratulations! You've finished reading 'A Scientist's Escape Note'!\nPlease return to the Prontera Library and return the book!\nWould you like to return now?",
+        "pt-BR": "[Ink]\nParabéns! Você terminou de ler 'Diário de Fuga de um Cientista'!\nVolte à Biblioteca de Prontera para devolver o livro!\nDeseja retornar agora?",
+        "es-ES": "[Ink]\n¡Felicidades! ¡Has terminado de leer 'Memorias de fuga de un científico'!\n¡Regresa a la Biblioteca de Prontera para devolver el libro!\n¿Quieres regresar ahora?"
     },
     "XOokDg": {
         "en-US": "I want to return to the library!",
@@ -1750,9 +1750,9 @@
         "es-ES": "Hasta aquí llega la información registrada en Navi cuya divulgación está autorizada.\nPosteriormente, Eisen Werner fue arrestado por Elena Bolkova, miembro de la Rebelión que se encontraba cumpliendo una misión en la Mansión del Sabio.\nSegún los datos de investigación registrados en Navi, se descubrió que Eisen Werner realizaba principalmente experimentos con organismos vivos.\nActualmente, Eisen Werner se encuentra detenido por un delito especial de primer grado.\n¿Qué lo llevó a investigar cómo perpetuar la existencia de los seres vivos?\n¿Acaso sufrió la trágica pérdida de alguien cercano?\nSea cual sea el motivo, sus métodos fueron incorrectos y recibirá el castigo que merece."
     },
     "fuokDg": {
-        "en-US": "End of A Scientist's Escape Record",
-        "pt-BR": "Fim de Registro de Fuga de um Cientista",
-        "es-ES": "Fin de Registro de escape de cierto científico"
+        "en-US": "End of A Scientist's Escape Note",
+        "pt-BR": "Fim de Diário de Fuga de um Cientista",
+        "es-ES": "Fin de Memorias de fuga de un científico"
     },
     "f+okDg": {
         "en-US": "Bard",

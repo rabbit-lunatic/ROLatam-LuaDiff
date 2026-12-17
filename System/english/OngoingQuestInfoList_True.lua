@@ -43259,7 +43259,7 @@ QuestInfoList = {
 		Summary = "Place Holder"
 	},
 	[14849] = {
-		Title = "Making a Snow Flower Bouquet",
+		Title = "Snow Festival",
 		Description = {
 			"Do you want to make snow flower bouquet? Then, collect 10x Magical Snowflake and come back here."
 		},
@@ -43287,32 +43287,32 @@ QuestInfoList = {
 		Summary = "To Twinkle"
 	},
 	[14853] = {
-		Title = "Make snow flower bouquet",
+		Title = "Making a Snow Flower Bouquet",
 		Description = {
 			"You need 10x Magical Snowflake to make a snow flower bouquet. Please don't forget to bring 1x Carrot for decorating the snowman."
 		},
 		Summary = "Collect 10x Magical Snowflake and 1x Carrot."
 	},
 	[14854] = {
-		Title = "The Chilly Air Lingers",
+		Title = "[Waiting] Making a Snow Flower Bouquet",
 		Description = {
 			"The effect of the Magical Snowflake remains. Please come back after dawn."
 		},
-		Summary = "Waiting time"
+		Summary = "Resets at 04:00"
 	},
 	[14855] = {
-		Title = "Surviving the Hot Winter",
+		Title = "Getting through winter",
 		Description = {
 			"Snow for children in warm regions! Warm cotton clothes for children in cold regions! Donate 10x Warm Cotton."
 		},
 		Summary = "Donate 10x Warm Cotton."
 	},
 	[14856] = {
-		Title = "Wrapping Cotton",
+		Title = "[Waiting] Getting through winter",
 		Description = {
 			"Cotton is being wrapped, and it seems it will be finished by dawn, so please come back after this time."
 		},
-		Summary = "Waiting time"
+		Summary = "Resets at 04:00"
 	},
 	[14857] = {
 		Title = "Exchange Festival Cards",
@@ -43351,11 +43351,11 @@ QuestInfoList = {
 		Summary = "Collect the cards that spell out: FLOWER."
 	},
 	[14861] = {
-		Title = "Cards exchange happens once a day",
+		Title = "[Waiting] Exchange Festival Cards",
 		Description = {
 			"Card exchange happens only once a day, okay? So please comeback after dawn!"
 		},
-		Summary = "Waiting time"
+		Summary = "Resets at 04:00"
 	},
 	[14958] = {
 		Title = "The Gatekeeper of Nyail Cave",
@@ -47865,7 +47865,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, The Great Flame - First Read",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have begun reading ¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> for the first time. Finish reading it and meet Ink, the Table of Contents Fairy."
+			"You have begun reading [Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> for the first time. Finish reading it and meet Ink, the Table of Contents Fairy."
 		},
 		Summary = "Fantasy Book First Read Complete"
 	},
@@ -47873,7 +47873,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, The Great Flame - Waiting",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> can only be read once per day. Even if you want to read it again, wait a little longer."
+			"[Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> can only be read once per day. Even if you want to read it again, wait a little longer."
 		},
 		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
@@ -47882,7 +47882,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, The Great Flame",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"You have begun reading ¡ºElena Bolkova, The Great Flame¡» from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Finish reading it and meet Ink, the Table of Contents Fairy."
+			"You have begun reading [Elena Bolkova, The Great Flame] from <NAVI>[Fantasy Book]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Finish reading it and meet Ink, the Table of Contents Fairy."
 		},
 		Summary = "Fantasy Book Reading Complete"
 	},
@@ -49071,7 +49071,7 @@ QuestInfoList = {
 		Description = {
 			"You can only exchange cards once a day, got it? So come back after dawn! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Reset at 04:00",
+		Summary = "Resets at 04:00",
 		CoolTimeQuest = 1
 	},
 	[17396] = {
@@ -50139,7 +50139,7 @@ QuestInfoList = {
 		Title = "Snowman Contest",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"It may be a Snowflake Festival without snow, but it wouldn't be complete without snowmen. Head to the <NAVI>[contest grounds]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>. I wonder what kinds of snowmen everyone has made?"
+			"It may be a Snow Festival without snow, but it wouldn't be complete without snowmen. Head to the <NAVI>[contest grounds]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>. I wonder what kinds of snowmen everyone has made?"
 		},
 		Summary = "Head to the Contest Grounds"
 	},
@@ -50147,7 +50147,7 @@ QuestInfoList = {
 		Title = "The Best Snowman",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Sally went to the <NAVI>[festival grounds]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> in the center of town, so she should be easy to find."
+			"Sally went to the <NAVI>[festival grounds]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI>, at the town center, so she should be easy to find."
 		},
 		Summary = "Find Sally"
 	},
@@ -50155,7 +50155,7 @@ QuestInfoList = {
 		Title = "The Best Snowman",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"I think I'll figure it out if I look around a little longer. Please tell <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> I'll be there soon."
+			"I think I'll figure it out if I look around a little longer. Please go to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>, tell him I'll be there soon."
 		},
 		Summary = "Talk to Krem"
 	},
@@ -50203,12 +50203,12 @@ QuestInfoList = {
 		Title = "The Best Snowman",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"I've gathered all the Clean Snow. Now let's return to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> with 10 Magic Snowflakes."
+			"I've gathered all the Clean Snow. Now let's gather 10x Magical Snowflake and bring them to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Magic Snowflakes"
 	},
 	[17605] = {
-		Title = "Waiting: The Best Snowman",
+		Title = "[Waiting] The Best Snowman",
 		IconName = "ico_ev.bmp",
 		Description = {
 			"Thanks to you, I was able to build the snowman. I'll need to patch it up, so please come back after dawn! - <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>"
@@ -50220,7 +50220,7 @@ QuestInfoList = {
 		Title = "The Best Snowman",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"I've gathered all the Clean Snow. Now let's return to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> with 10 Magic Snowflakes."
+			"I've gathered all the Clean Snow. Now let's gather 10x Magical Snowflake and bring them to <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Magic Snowflakes"
 	},
@@ -50758,6 +50758,382 @@ QuestInfoList = {
 		Title = "",
 		Description = {""},
 		Summary = ""
+	},
+	[17956] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You have started the <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> experience 'The Golden-Spoon Young Lady Wants to Live Quietly'. Meet <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> in the garden and listen to the guidance."
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17957] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Let's talk to <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, who will be joining you on the Fantasy Book experience."
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17958] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,83,69,0,101,0</INFO></NAVI> is about to explain the incident that Agnes is said to have suffered."
+		},
+		Summary = "Talk to Seraphina"
+	},
+	[17959] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"The King is looking for Agnes. Let's follow <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>'s guidance."
+		},
+		Summary = "Seraphina's Guidance"
+	},
+	[17960] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"The group of adventurers has come for an audience with the <NAVI>[King]<INFO>vr_cas,236,220,0,101,0</INFO></NAVI>, who is looking for Agnes. What could he want?"
+		},
+		Summary = "Audience with the King"
+	},
+	[17961] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI>, who arrived in the middle of the audience, reports an urgent matter to the King. It sounds like ominous news..."
+		},
+		Summary = "Ominous News"
+	},
+	[17962] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI>, who heard the King's story, has a gleam in her eyes. What is she thinking?"
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17963] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes wants to know what happened in the library. She needs <NAVI>[Selkine]<INFO>vr_cas,49,340,0,101,0</INFO></NAVI>'s guidance."
+		},
+		Summary = "To Selkine"
+	},
+	[17964] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes and the adventurer decided to visit the <NAVI>[Library]<INFO>vr_cas,348,54,0,101,0</INFO></NAVI> where the incident took place."
+		},
+		Summary = "To the Library"
+	},
+	[17965] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"You met <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI>, who was investigating the incident in the library. Something seems to have made Blue angry..."
+		},
+		Summary = "Talk to Blue"
+	},
+	[17966] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"The banquet has finally begun. <NAVI>[Agnes]<INFO>vr_cas,108,222,0,101,0</INFO></NAVI> has decided to attend the banquet. Let's escort Agnes."
+		},
+		Summary = "To the Banquet Hall"
+	},
+	[17967] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Eavesdrop on Conversation 01"
+	},
+	[17968] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Eavesdrop on Conversation 02"
+	},
+	[17969] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes wants to gather information from <NAVI>[Other People]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Eavesdrop on Conversation 03"
+	},
+	[17970] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"The <NAVI>[King]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> has joined the banquet. Agnes goes to meet the King."
+		},
+		Summary = "To the King"
+	},
+	[17971] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"A suspicious intruder appeared during the banquet. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> shows her curiosity."
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17972] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Due to the commotion caused by the suspicious intruder at the banquet, all the distinguished guests have taken refuge in the <NAVI>[Knights' Chamber]<INFO>vr_cas,261,87,0,101,0</INFO></NAVI>."
+		},
+		Summary = "To the Knights' Chamber"
+	},
+	[17973] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask the <NAVI>[King]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Talk to the King"
+	},
+	[17974] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 01"
+	},
+	[17975] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 02"
+	},
+	[17976] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 03"
+	},
+	[17977] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes wants to go to the <NAVI>[Banquet Hall]<INFO>vr_cas,104,242,0,101,0</INFO></NAVI>. Let's escort Agnes to the dining hall."
+		},
+		Summary = "To the Banquet Hall"
+	},
+	[17978] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 04"
+	},
+	[17979] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 05"
+	},
+	[17980] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 06"
+	},
+	[17981] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes wants to go to the <NAVI>[Dining Hall]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Let's escort Agnes to the dining hall."
+		},
+		Summary = "To the Dining Hall"
+	},
+	[17982] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 07"
+	},
+	[17983] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 08"
+	},
+	[17984] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 09"
+	},
+	[17985] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"To investigate the incident, Agnes decides to ask <NAVI>[Other People]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> about what she is curious about."
+		},
+		Summary = "Investigation 10"
+	},
+	[17986] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Having heard that something important is in the <NAVI>[Private Chamber]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI>, Agnes decides to go there."
+		},
+		Summary = "To the Private Chamber"
+	},
+	[17987] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Let's search the <NAVI>[Private Chamber]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> with Agnes and look for clues."
+		},
+		Summary = "Investigate Private Chamber"
+	},
+	[17988] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"A letter was found in the private chamber. <NAVI>[Agnes]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> has a gleam in her eyes."
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17989] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"While talking with Agnes, <NAVI>[Selkine]<INFO>vr_cas,332,336,0,101,0</INFO></NAVI> came looking for you. What could it be?"
+		},
+		Summary = "Talk to Selkine"
+	},
+	[17990] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Selkine announced that the <NAVI>[Court Meeting]<INFO>vr_cas,93,293,0,101,0</INFO></NAVI> is starting. Let's hurry and attend."
+		},
+		Summary = "Attend Court Meeting"
+	},
+	[17991] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> objected to Seraphina's words. What is she going to say?"
+		},
+		Summary = "Agnes's Statement"
+	},
+	[17992] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,94,287,0,101,0</INFO></NAVI> opened her mouth to clear up the suspicions."
+		},
+		Summary = "Seraphina's Statement"
+	},
+	[17993] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> seems delighted to have solved the case. Let's talk to Agnes."
+		},
+		Summary = "Talk to Agnes"
+	},
+	[17994] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"After solving the case, Agnes decides to rest in the <NAVI>[Garden]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "To the Garden"
+	},
+	[17995] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"After capturing the thief who revealed their true identity, let's report to <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Levy Captured"
+	},
+	[17996] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly - Waiting",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"You can reread <NAVI>[Fantasy Book-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'The Golden-Spoon Young Lady Wants to Live Quietly' after dawn. Please come back then."
+		},
+		Summary = "Resets at 04:00",
+		CoolTimeQuest = 1
+	},
+	[17997] = {
+		Title = "The Golden-Spoon Young Lady Wants to Live Quietly",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Fantasy Book 'The Golden-Spoon Young Lady Wants to Live Quietly' experience complete!"
+		},
+		Summary = "Experience Complete"
 	},
 	[18000] = {
 		Title = "Prepare to Enter",

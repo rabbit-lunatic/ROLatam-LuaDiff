@@ -3380,7 +3380,7 @@ QuestInfoList = {
 	[1495] = {
 		Title = "Investigación de Mitchell",
 		Description = {
-			"Investiga la cabaña cerca del campamento de la guardia de Schwarzwald, al este de la Academia Kiel Hyre."
+			"Investiga la cabaña cerca del campamento de la guardia de Schwartzwald, al este de la Academia Kiel Hyre."
 		},
 		Summary = "Busca una cabaña al este de la Academia de Kiel Hyre."
 	},
@@ -3950,7 +3950,7 @@ QuestInfoList = {
 		Description = {
 			"Descubrí que el incendio del laboratorio en verdad sucedió. Tengo que buscar la aldea de la Cueva."
 		},
-		Summary = "Aldea de la Cueva en el campo de Schwarzwald."
+		Summary = "Aldea de la Cueva en el campo de Schwartzwald."
 	},
 	[2067] = {
 		Title = "El cuervo del destino 5",
@@ -4291,7 +4291,7 @@ QuestInfoList = {
 	[2128] = {
 		Title = "Campamento del volcán Thor",
 		Description = {
-			"Viste gente llevando cajas con el sello de la República de Schwarzwald. Estos deben ser los recursos militares para el campamento. Vuelve con Sahedi e infórmale del estado actual del volcán."
+			"Viste gente llevando cajas con el sello de la República de Schwartzwald. Estos deben ser los recursos militares para el campamento. Vuelve con Sahedi e infórmale del estado actual del volcán."
 		},
 		Summary = "Sahedi."
 	},
@@ -4886,7 +4886,7 @@ QuestInfoList = {
 	[2215] = {
 		Title = "Cambio de clase a Genetista",
 		Description = {
-			"Reúnete con una genetista llamada Deveris en Lighthalzen, en el laboratorio de alquimia al oeste de Lighthalzen."
+			"Reúnete con una genetista llamada Devries en Lighthalzen, en el laboratorio de alquimia al oeste de Lighthalzen."
 		},
 		Summary = ""
 	},
@@ -6074,7 +6074,7 @@ QuestInfoList = {
 	[3093] = {
 		Title = "Informa al continente: Informa al continente",
 		Description = {
-			"Debes entregar 3 Informes en 3 países. Los entregarás a Laur en Prontera, Nuria en Rachel y Gerhart en la República de Schwarzwald."
+			"Debes entregar 3 Informes en 3 países. Los entregarás a Laur en Prontera, Nuria en Rachel y Gerhart en la República de Schwartzwald."
 		},
 		Summary = " "
 	},
@@ -23033,7 +23033,7 @@ QuestInfoList = {
 	[8248] = {
 		Title = "Los avances de la investigación",
 		Description = {
-			"¿Cómo vamos a unificar tanta cantidad de datos y convertirlos en un traductor portátil...? ¿Puedes preguntarle su opinión al ingeniero mecánico de Schwarzwald?"
+			"¿Cómo vamos a unificar tanta cantidad de datos y convertirlos en un traductor portátil...? ¿Puedes preguntarle su opinión al ingeniero mecánico de Schwartzwald?"
 		},
 		Summary = ""
 	},
@@ -23061,7 +23061,7 @@ QuestInfoList = {
 	[8252] = {
 		Title = "Las joyas artesanales",
 		Description = {
-			"Esta es la última solicitud. Lleva esta joya refinada al ingeniero mecánico de Schwarzwald."
+			"Esta es la última solicitud. Lleva esta joya refinada al ingeniero mecánico de Schwartzwald."
 		},
 		Summary = ""
 	},
@@ -28529,7 +28529,7 @@ QuestInfoList = {
 		Description = {
 			"Inscríbete en la Alianza de Midgard Unido en la sede de la Corporación Rekenber."
 		},
-		Summary = "Ve a Lighthalzen en Schwarzwald."
+		Summary = "Ve a Lighthalzen en Schwartzwald."
 	},
 	[10066] = {
 		Title = "¡Hacia el otro mundo!",
@@ -34240,7 +34240,7 @@ QuestInfoList = {
 		Title = "Santa de la Purificación",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Llegamos a Aldebaran en el trineo de Hellock. Hablemos de nuevo con <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI>."
+			"Llegamos a Al De Baran en el trineo de Hellock. Hablemos de nuevo con <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI>."
 		},
 		Summary = "Habla con Hellock"
 	},
@@ -34320,7 +34320,7 @@ QuestInfoList = {
 		Title = "Santa de la Purificación",
 		IconName = "ico_ep.bmp",
 		Description = {
-			"Todo está listo para partir hacia Issgard. Encontremos a <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI> en Aldebaran y vayamos a Issgard."
+			"Todo está listo para partir hacia Issgard. Encontremos a <NAVI>[Hellock]<INFO>aldebaran,102,103,0,101,0</INFO></NAVI> en Al De Baran y vayamos a Issgard."
 		},
 		Summary = "Habla con Hellock"
 	},
@@ -41775,7 +41775,7 @@ QuestInfoList = {
 	[14504] = {
 		Title = "En busca de Helmut",
 		Description = {
-			"¿Podrías convencer a Helmut de que venga? Debe estar en el cuartel fronterizo de Schwarzwald."
+			"¿Podrías convencer a Helmut de que venga? Debe estar en el cuartel fronterizo de Schwartzwald."
 		},
 		Summary = "En busca de Helmut."
 	},
@@ -43058,12 +43058,12 @@ QuestInfoList = {
 		Summary = "Recolecta 10x Copo de Nieve Mágico y 1x Zanahoria"
 	},
 	[14854] = {
-		Title = "La sensación de frío persiste",
+		Title = "[Espera] Hacer un Ramo de Flores de Nieve",
 		Description = {
 			"El efecto del Copo Mágico de Nieve continúa.",
 			"Regresa después del amanecer."
 		},
-		Summary = "En espera"
+		Summary = "Reinicio a las 04:00"
 	},
 	[14855] = {
 		Title = "Sobrellevar el invierno",
@@ -43074,12 +43074,12 @@ QuestInfoList = {
 		Summary = "Dona 10x Algodón Calientito"
 	},
 	[14856] = {
-		Title = "Están envolviendo el algodón",
+		Title = "[Espera] Sobrellevar el invierno",
 		Description = {
 			"Están envolviendo el algodón.",
 			"Parece que terminarán de envolverlo al amanecer, así que vuelve luego."
 		},
-		Summary = "En espera"
+		Summary = "Reinicio a las 04:00"
 	},
 	[14857] = {
 		Title = "Canje de Tarjetas del Festival",
@@ -43118,12 +43118,12 @@ QuestInfoList = {
 		Summary = "Reúne las tarjetas que forman: FLOWER"
 	},
 	[14861] = {
-		Title = "El canje de tarjetas se hace una vez al día",
+		Title = "[Espera] Canje de Tarjetas del Festival",
 		Description = {
 			"El canje de tarjetas del alfabeto se hace una vez al día.",
 			"¿Está bien? Así que regresa después del amanecer."
 		},
-		Summary = "En espera"
+		Summary = "Reinicio a las 04:00"
 	},
 	[14958] = {
 		Title = "El portero de la cueva de Nyail",
@@ -47633,7 +47633,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, la Gran Llama - Primera lectura",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer por primera vez ?Elena Bolkova, la Gran Llama?. Termina de leerlo y ve a ver a Ink, el hada del índice."
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer por primera vez [?Elena Bolkova, la Gran Llama]. Termina de leerlo y ve a ver a Ink, el hada del índice."
 		},
 		Summary = "Primera lectura de Libro de Ilusiones completada"
 	},
@@ -47641,7 +47641,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, la Gran Llama - Espera",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> ?Elena Bolkova, la Gran Llama? solo puede leerse una vez al día. Aunque quieras volver a leerlo, tendrás que esperar un poco más."
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> [?Elena Bolkova, la Gran Llama] solo puede leerse una vez al día. Aunque quieras volver a leerlo, tendrás que esperar un poco más."
 		},
 		Summary = "Se reinicia a las 04:00",
 		CoolTimeQuest = 1
@@ -47650,7 +47650,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, la Gran Llama",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer ?Elena Bolkova, la Gran Llama?. Termina de leerlo y ve a ver a Ink, el hada del índice."
+			"<NAVI>[Libro de Ilusiones]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> Has comenzado a leer [?Elena Bolkova, la Gran Llama]. Termina de leerlo y ve a ver a Ink, el hada del índice."
 		},
 		Summary = "Lectura de Libro de Ilusiones completada"
 	},
@@ -48837,7 +48837,7 @@ QuestInfoList = {
 		Description = {
 			"Solo puedes canjear tarjetas una vez al día, ¿de acuerdo? ¡Así que vuelve después del amanecer! - <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Se reinicia a las 4:00.",
+		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[17396] = {
@@ -49907,90 +49907,90 @@ QuestInfoList = {
 		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Puede que sea un Festival de Copos de Nieve sin nieve, pero no estaría completo sin muñecos de nieve. Ve al <NAVI>[recinto del concurso]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>. ¿Qué clase de muñecos habrán hecho los demás?"
+			"Ayuda a los participantes del [<NAVI>Concurso<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>] con sus muñecos de nieve."
 		},
-		Summary = "Ve al Recinto del Concurso"
+		Summary = "Habla con Krem"
 	},
 	[17597] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Sally fue al <NAVI>[recinto del festival]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> en el centro de la ciudad, así que será fácil encontrarla."
+			"Encuentra a Sally <NAVI>[en este lugar]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> y habla con ella."
 		},
-		Summary = "Busca a Sally"
+		Summary = "Habla con Sally"
 	},
 	[17598] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Creo que descubriré cómo hacerlo si observo un poco más. Por favor, dile a <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> que iré pronto."
+			"Vuelve a hablar con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> en el lugar del evento."
 		},
 		Summary = "Habla con Krem"
 	},
 	[17599] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Necesitaré 5 montones de Nieve Limpia para reconstruir el muñeco de nieve. ¿Podrías recogerlos cerca de <NAVI>[Lutie]<INFO>xmas_fild01,128,123,0,101,0</INFO></NAVI>?"
+			"Ve a los <NAVI>[campos de Lutie]<INFO>xmas_fild01,128,123,0,101,0</INFO></NAVI> y recolecta <ITEM>[Nieve Blanca]<INFO>1000709</INFO></ITEM>."
 		},
-		Summary = "Nieve Limpia"
+		Summary = "Recolecta 5x Nieve Blanca"
 	},
 	[17600] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Ya conseguí un montón de Nieve Limpia. Vamos al siguiente <NAVI>[lugar]<INFO>xmas_fild01,141,166,0,101,0</INFO></NAVI>."
+			"Ya recolectaste la Nieve Blanca de aquí. Vamos a la siguiente <NAVI>[área]<INFO>xmas_fild01,141,166,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Nieve Limpia"
+		Summary = "Recolecta Nieve Blanca"
 	},
 	[17601] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Esta nieve parece lo bastante limpia. Busquemos en otro <NAVI>[lugar]<INFO>xmas_fild01,169,214,0,101,0</INFO></NAVI>."
+			"Ya recolectaste la Nieve Blanca de aquí. Vamos a la siguiente <NAVI>[área]<INFO>xmas_fild01,169,214,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Nieve Limpia"
+		Summary = "Recolecta Nieve Blanca"
 	},
 	[17602] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Valió la pena cavar tanto. Vamos a buscar más <NAVI>[Nieve Limpia]<INFO>xmas_fild01,59,219,0,101,0</INFO></NAVI>."
+			"Ya recolectaste la Nieve Blanca de aquí. Vamos a la siguiente <NAVI>[área]<INFO>xmas_fild01,59,219,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Nieve Limpia"
+		Summary = "Recolecta Nieve Blanca"
 	},
 	[17603] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"¡Solo falta un montón más! Busquemos otro lugar donde se haya acumulado <NAVI>[Nieve Limpia]<INFO>xmas_fild01,119,52,0,101,0</INFO></NAVI>."
+			"Ya recolectaste la Nieve Blanca de aquí. Vamos a la siguiente <NAVI>[área]<INFO>xmas_fild01,119,52,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Nieve Limpia"
+		Summary = "Recolecta Nieve Blanca"
 	},
 	[17604] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Ya conseguí toda la Nieve Limpia. Ahora volvamos con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> y llevémosle 10 Copos de Nieve Mágicos."
+			"Ahora que tenemos 5x Nieve Blanca, debemos conseguir 10x Copo de Nieve Mágico y llevarlos a <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Copos de Nieve Mágicos"
+		Summary = "Recolecta 10x Copo de Nieve Mágico"
 	},
 	[17605] = {
-		Title = "En Espera: El Mejor Muñeco de Nieve",
+		Title = "[Espera] Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Gracias a ti, pude construir el muñeco de nieve. Tendré que repararlo, ¡así que agradecería que volvieras después del amanecer! - <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>"
+			"Cuando salga el sol, vuelve a hablar con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Se reinicia a las 04:00",
+		Summary = "Reinicio a las 04:00",
 		CoolTimeQuest = 1
 	},
 	[17606] = {
-		Title = "El Mejor Muñeco de Nieve",
+		Title = "Concurso de Muñecos de Nieve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Ya conseguí toda la Nieve Limpia. Ahora volvamos con <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> y llevémosle 10 Copos de Nieve Mágicos."
+			"Ahora que tenemos 5x Nieve Blanca, debemos conseguir 10x Copo de Nieve Mágico y llevarlos a <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Copos de Nieve Mágicos"
+		Summary = "Recolecta 10x Copo de Nieve Mágico"
 	},
 	[17607] = {
 		Title = "Ecosfera",
@@ -50526,6 +50526,382 @@ QuestInfoList = {
 		Title = "",
 		Description = {""},
 		Summary = ""
+	},
+	[17956] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> Has comenzado la experiencia 'La joven noble de cuna privilegiada quiere vivir en paz'. Encuentra a <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> en el jardín y escucha sus indicaciones."
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17957] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Hablemos con <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, que te acompañará en la experiencia del Libro de Ilusiones."
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17958] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,83,69,0,101,0</INFO></NAVI> está a punto de explicar el accidente que Agnes habría sufrido."
+		},
+		Summary = "Habla con Seraphina"
+	},
+	[17959] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"El Rey busca a Agnes. Sigamos la guía de <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Guía de Seraphina"
+	},
+	[17960] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"El grupo de aventureros ha venido a presentarse ante el <NAVI>[Rey]<INFO>vr_cas,236,220,0,101,0</INFO></NAVI>, que busca a Agnes. ¿Para qué la habrá llamado?"
+		},
+		Summary = "Audiencia con el Rey"
+	},
+	[17961] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI>, que llegó en pleno transcurso de la audiencia, informa al Rey de un asunto urgente. Parece una noticia siniestra..."
+		},
+		Summary = "Noticias siniestras"
+	},
+	[17962] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"A <NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI>, que escuchó lo que dijo el Rey, le brillan los ojos. ¿En qué estará pensando?"
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17963] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere saber qué ocurrió en la biblioteca. Necesita la guía de <NAVI>[Selkine]<INFO>vr_cas,49,340,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Con Selkine"
+	},
+	[17964] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes y el aventurero decidieron ir a la <NAVI>[Biblioteca]<INFO>vr_cas,348,54,0,101,0</INFO></NAVI>, donde ocurrió el incidente."
+		},
+		Summary = "A la biblioteca"
+	},
+	[17965] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Te encontraste con <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI>, que investigaba el incidente en la biblioteca. Algo parece haber enfurecido a Blue..."
+		},
+		Summary = "Habla con Blue"
+	},
+	[17966] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"El banquete por fin ha comenzado. <NAVI>[Agnes]<INFO>vr_cas,108,222,0,101,0</INFO></NAVI> ha decidido asistir. Escoltemos a Agnes."
+		},
+		Summary = "Al salón de banquetes"
+	},
+	[17967] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escuchar conversación 01"
+	},
+	[17968] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escuchar conversación 02"
+	},
+	[17969] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quiere obtener información de <NAVI>[Otras personas]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escuchar conversación 03"
+	},
+	[17970] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"El <NAVI>[Rey]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> ha asistido al banquete. Agnes va a encontrarse con el Rey."
+		},
+		Summary = "Al Rey"
+	},
+	[17971] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Un individuo sospechoso apareció durante el banquete. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> muestra curiosidad."
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17972] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Por el alboroto causado por el individuo sospechoso durante el banquete, todos los invitados de honor se refugiaron en la <NAVI>[Sala de los Caballeros]<INFO>vr_cas,261,87,0,101,0</INFO></NAVI>."
+		},
+		Summary = "A la sala de los Caballeros"
+	},
+	[17973] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntarle al <NAVI>[Rey]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Habla con el Rey"
+	},
+	[17974] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 01"
+	},
+	[17975] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 02"
+	},
+	[17976] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 03"
+	},
+	[17977] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes quiere ir al <NAVI>[Salón de banquetes]<INFO>vr_cas,104,242,0,101,0</INFO></NAVI>. Escoltemos a Agnes hasta el comedor."
+		},
+		Summary = "Al salón de banquetes"
+	},
+	[17978] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 04"
+	},
+	[17979] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 05"
+	},
+	[17980] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 06"
+	},
+	[17981] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes quiere ir al <NAVI>[Comedor]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Escoltemos a Agnes hasta el comedor."
+		},
+		Summary = "Al comedor"
+	},
+	[17982] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 07"
+	},
+	[17983] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 08"
+	},
+	[17984] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 09"
+	},
+	[17985] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar el incidente, Agnes decide preguntar a <NAVI>[Otras personas]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> lo que le intriga."
+		},
+		Summary = "Investigación 10"
+	},
+	[17986] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Al oír que hay algo importante en la <NAVI>[Habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI>, Agnes decide ir allí."
+		},
+		Summary = "A la habitación privada"
+	},
+	[17987] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Investiguemos la <NAVI>[Habitación privada]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> con Agnes para encontrar pistas."
+		},
+		Summary = "Investigar habitación privada"
+	},
+	[17988] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Se encontró una carta en la habitación privada. A <NAVI>[Agnes]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> le brillan los ojos."
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17989] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Mientras hablabas con Agnes, <NAVI>[Selkine]<INFO>vr_cas,332,336,0,101,0</INFO></NAVI> vino a buscarte. ¿Qué habrá pasado?"
+		},
+		Summary = "Habla con Selkine"
+	},
+	[17990] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Selkine avisó de que la <NAVI>[Reunión de la corte]<INFO>vr_cas,93,293,0,101,0</INFO></NAVI> está por comenzar. Asistamos cuanto antes."
+		},
+		Summary = "Asistir a la reunión de la corte"
+	},
+	[17991] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> objetó a lo dicho por Seraphina. ¿Qué querrá decir?"
+		},
+		Summary = "Declaración de Agnes"
+	},
+	[17992] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,94,287,0,101,0</INFO></NAVI> habló para aclarar las sospechas."
+		},
+		Summary = "Declaración de Seraphina"
+	},
+	[17993] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> parece contenta por haber resuelto el caso. Hablemos con Agnes."
+		},
+		Summary = "Habla con Agnes"
+	},
+	[17994] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Tras resolver el caso, Agnes decide descansar en el <NAVI>[Jardín]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Al jardín"
+	},
+	[17995] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Tras capturar al ladrón que reveló su verdadera identidad, informemos a <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Levy capturado"
+	},
+	[17996] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz - Espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Después del amanecer, podrás volver a leer <NAVI>[Libro de Ilusiones-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI> 'La joven noble de cuna privilegiada quiere vivir en paz'. Regresa entonces."
+		},
+		Summary = "Se reinicia a las 04:00",
+		CoolTimeQuest = 1
+	},
+	[17997] = {
+		Title = "La joven noble de cuna privilegiada quiere vivir en paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"¡Experiencia de 'La joven noble de cuna privilegiada quiere vivir en paz' del Libro de Ilusiones completada!"
+		},
+		Summary = "Experiencia completada"
 	},
 	[18000] = {
 		Title = "Preparativos para la incursión",

@@ -1407,62 +1407,62 @@
     "ufKwDQ": {
         "en-US": "[Quest Complete]\nLocation: Aldebaran Clock Tower Ground Floor 1\nTarget: Defeat Rideword 20, Punk 15\nReward: Exp 33820, Jexp 40650",
         "pt-BR": "[Missão Completa]\nLocal: Torre do Relógio 1º piso\nObjetivo: Caçar 20 Ridewords e 15 Punks\nRecompensa: EXP base 33.820, EXP classe 40.650",
-        "es-ES": "[Encargo completado]\nUbicación: 1 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Rideword 20, Punk 15\nRecompensa: Exp 33820, Jexp 40650"
+        "es-ES": "[Encargo completado]\nUbicación: 1 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Rideword 20, Punk 15\nRecompensa: Exp 33820, Jexp 40650"
     },
     "uvKwDQ": {
         "en-US": "[Aldebaran Clock Tower Administrator Serdin's Request]\nLocation: Aldebaran Clock Tower Ground Floor 1\nTarget: Defeat Rideword 20, Punk 15\nReward: Exp 33820, Jexp 40650",
         "pt-BR": "[Solicitação]\nLocal: Torre do Relógio 1º piso\nObjetivo: Caçar 20 Ridewords e 15 Punks\nRecompensa: EXP base 33.820, EXP classe 40.650",
-        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran]\nUbicación: 1 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Rideword 20, Punk 15\nRecompensa: Exp 33820, Jexp 40650"
+        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran]\nUbicación: 1 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Rideword 20, Punk 15\nRecompensa: Exp 33820, Jexp 40650"
     },
     "u/KwDQ": {
         "en-US": "Aldebaran Clock Tower Administrator Serdin's Request\n^4D4DFF<Clock Tower 1F Cleaning>^000000 quest has been accepted.",
         "pt-BR": "[Solicitação]\n^4D4DFF[Faxina na Torre]^000000 foi aceita.",
-        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran\nHas aceptado la misión ^4D4DFF<Limpieza del 1 piso de la Torre del Reloj>^000000."
+        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran\nHas aceptado la misión ^4D4DFF<Limpieza del 1 piso de la Torre del Reloj>^000000."
     },
     "vPKwDQ": {
         "en-US": "[Request Complete]\nLocation: Aldebaran Clock Tower 2nd Floor\nTarget: Clock 15 Defeated\nReward: Exp 20310, Jexp 17370",
         "pt-BR": "[Missão Completa]\nLocal: Torre do Relógio 2º piso\nObjetivo: Caçar 15 Relógios\nRecompensa: EXP base 20.310, EXP classe 17.370",
-        "es-ES": "[Encargo completado]\nUbicación: 2 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Reloj 15\nRecompensa: Exp 20310, Jexp 17370"
+        "es-ES": "[Encargo completado]\nUbicación: 2 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Reloj 15\nRecompensa: Exp 20310, Jexp 17370"
     },
     "vfKwDQ": {
         "en-US": "[Request from Serdin, Aldebaran Clock Tower Administrator]\nLocation: Aldebaran Clock Tower 2nd Floor\nTarget: Clock 15 Defeated\nReward: Exp 20310, Jexp 17370",
         "pt-BR": "[Solicitação]\nLocal: Torre do Relógio 2º piso\nObjetivo: Caçar 15 Relógios\nRecompensa: EXP base 20.310, EXP classe 17.370",
-        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran]\nUbicación: 2 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Reloj 15\nRecompensa: Exp 20310, Jexp 17370"
+        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran]\nUbicación: 2 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Reloj 15\nRecompensa: Exp 20310, Jexp 17370"
     },
     "vvKwDQ": {
         "en-US": "Request from Serdin, Aldebaran Clock Tower Administrator\n^4D4DFF<Living Clock 1>^000000 Quest accepted.",
         "pt-BR": "[Solicitação]\n^4D4DFF[Objeto Animado]^000000 foi aceita.",
-        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran\nHas aceptado la misión ^4D4DFF<Reloj viviente 1>^000000."
+        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran\nHas aceptado la misión ^4D4DFF<Reloj viviente 1>^000000."
     },
     "v/KwDQ": {
         "en-US": "[Request Complete]\nLocation: Aldebaran Clock Tower 3rd Floor\nTarget: Alarm 20 Defeated\nReward: Exp 28320, Jexp 27960",
         "pt-BR": "[Missão Completa]\nLocal: Torre do Relógio 3º piso\nObjetivo: Caçar 20 Alarmes\nRecompensa: EXP base 28.320, EXP classe 27.960",
-        "es-ES": "[Encargo completado]\nUbicación: 3 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Alarma 20\nRecompensa: Exp 28320, Jexp 27960"
+        "es-ES": "[Encargo completado]\nUbicación: 3 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Alarma 20\nRecompensa: Exp 28320, Jexp 27960"
     },
     "wPKwDQ": {
         "en-US": "[Request from Serdin, Aldebaran Clock Tower Administrator]\nLocation: Aldebaran Clock Tower 3rd Floor\nTarget: Alarm 20 Defeated\nReward: Exp 28320, Jexp 27960",
         "pt-BR": "[Solicitação]\nLocal: Torre do Relógio 3º piso\nObjetivo: Caçar 20 Alarmes\nRecompensa: EXP base 28.320, EXP classe 27.960",
-        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran]\nUbicación: 3 piso de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Alarma 20\nRecompensa: Exp 28320, Jexp 27960"
+        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran]\nUbicación: 3 piso de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Alarma 20\nRecompensa: Exp 28320, Jexp 27960"
     },
     "wfKwDQ": {
         "en-US": "Request from Serdin, Aldebaran Clock Tower Administrator\n^4D4DFF<Living Clock 2>^000000 Quest accepted.",
         "pt-BR": "[Solicitação]\n^4D4DFF[Objeto Vivo]^000000 foi aceita.",
-        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran\nHas aceptado la misión ^4D4DFF<Reloj viviente 2>^000000."
+        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran\nHas aceptado la misión ^4D4DFF<Reloj viviente 2>^000000."
     },
     "wvKwDQ": {
         "en-US": "[Request Complete]\nLocation: Aldebaran Clock Tower Basement 4th Floor\nTarget: Bathory 20 Defeated\nReward: Exp 25720, Jexp 27280",
         "pt-BR": "[Missão Completa]\nLocal: Subsolo da Torre do Relógio 4º piso\nObjetivo: Caçar 20 Bathorys\nRecompensa: EXP base 25.720, EXP classe 27.280",
-        "es-ES": "[Encargo completado]\nUbicación: 4 piso subterráneo de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Bathory 20\nRecompensa: Exp 25720, Jexp 27280"
+        "es-ES": "[Encargo completado]\nUbicación: 4 piso subterráneo de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Bathory 20\nRecompensa: Exp 25720, Jexp 27280"
     },
     "w/KwDQ": {
         "en-US": "[Request from Serdin, Aldebaran Clock Tower Administrator]\nLocation: Aldebaran Clock Tower Basement 4th Floor\nTarget: Bathory 20 Defeated\nReward: Exp 25720, Jexp 27280",
         "pt-BR": "[Solicitação]\nLocal: Subsolo da Torre do Relógio 4º piso\nObjetivo: Caçar 20 Bathorys\nRecompensa: EXP base 25.720, EXP classe 27.280",
-        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran]\nUbicación: 4 piso subterráneo de la Torre del Reloj de Aldebaran\nObjetivo: eliminar Bathory 20\nRecompensa: Exp 25720, Jexp 27280"
+        "es-ES": "[Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran]\nUbicación: 4 piso subterráneo de la Torre del Reloj de Al De Baran\nObjetivo: eliminar Bathory 20\nRecompensa: Exp 25720, Jexp 27280"
     },
     "xPKwDQ": {
         "en-US": "Request from Serdin, Aldebaran Clock Tower Administrator\n^4D4DFF<Laughter from Below>^000000 Quest accepted.",
         "pt-BR": "[Solicitação]\n^4D4DFF[Risadas no Subsolo]^000000 foi aceita.",
-        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Aldebaran\nHas aceptado la misión ^4D4DFF<Risas desde el subsuelo>^000000."
+        "es-ES": "Encargo de Serdin, administrador de la Torre del Reloj de Al De Baran\nHas aceptado la misión ^4D4DFF<Risas desde el subsuelo>^000000."
     },
     "xfKwDQ": {
         "en-US": "[Request Complete]\nLocation: Glastheim Monastery 1st Floor\nTarget: Wraith 15, Evil Druid 15 Defeated\nReward: Exp 37640, Jexp 37050",
@@ -2022,17 +2022,17 @@
     "NPOwDQ": {
         "en-US": "[Request Complete]\nLocation: Field Near Schwarzwald Border Checkpoint\nTarget: Geographer 10, Mantis 10 Defeated\nReward: Exp 19760, Jexp 15150",
         "pt-BR": "[Missão Completa]\nLocal: Norte de Al De Baran\nObjetivo: Caçar 10 Plantas Carnívoras e 10 Louva-a-Deus\nRecompensa: EXP base 19.760, EXP classe 15.150",
-        "es-ES": "[Solicitud completada]\nUbicación: Campo cercano al puesto fronterizo de Schwarzwald\nObjetivos: Elimina Geógrafo 10 y Mantis 10\nRecompensa: Exp 19760, Jexp 15150"
+        "es-ES": "[Solicitud completada]\nUbicación: Campo cercano al puesto fronterizo de Schwartzwald\nObjetivos: Elimina Geógrafo 10 y Mantis 10\nRecompensa: Exp 19760, Jexp 15150"
     },
     "NfOwDQ": {
         "en-US": "[Schwarzwald Border Checkpoint Guard Captain Cesare's Request]\nLocation: Field Near Schwarzwald Border Checkpoint\nTarget: Geographer 10, Mantis 10 Defeated\nReward: Exp 19760, Jexp 15150",
         "pt-BR": "[Solicitação]\nLocal: Norte de Al De Baran\nObjetivo: Caçar 10 Plantas Carnívoras e 10 Louva-a-Deus\nRecompensa: EXP base 19.760, EXP classe 15.150",
-        "es-ES": "[Solicitud de Cesare, jefe del puesto fronterizo de Schwarzwald]\nUbicación: Campo cercano al puesto fronterizo de Schwarzwald\nObjetivos: Elimina Geógrafo 10 y Mantis 10\nRecompensa: Exp 19760, Jexp 15150"
+        "es-ES": "[Solicitud de Cesare, jefe del puesto fronterizo de Schwartzwald]\nUbicación: Campo cercano al puesto fronterizo de Schwartzwald\nObjetivos: Elimina Geógrafo 10 y Mantis 10\nRecompensa: Exp 19760, Jexp 15150"
     },
     "NvOwDQ": {
         "en-US": "Schwarzwald Border Checkpoint Guard Captain Cesare's Request\n^4D4DFF<Work at the Border Checkpoint>^000000 quest accepted.",
         "pt-BR": "[Solicitação]\n^4D4DFF[Problema na Fronteira]^000000 foi aceita.",
-        "es-ES": "Solicitud de Cesare, jefe del puesto fronterizo de Schwarzwald\nHas aceptado la misión ^4D4DFF<El trabajo del puesto fronterizo>^000000."
+        "es-ES": "Solicitud de Cesare, jefe del puesto fronterizo de Schwartzwald\nHas aceptado la misión ^4D4DFF<El trabajo del puesto fronterizo>^000000."
     },
     "N/OwDQ": {
         "en-US": "[Request Complete]\nLocation: Hugel Southwest Field\nTarget: Red Novus Yellow 10, Red Novus Red 10 Defeated\nReward: Exp 43080, Jexp 40160",

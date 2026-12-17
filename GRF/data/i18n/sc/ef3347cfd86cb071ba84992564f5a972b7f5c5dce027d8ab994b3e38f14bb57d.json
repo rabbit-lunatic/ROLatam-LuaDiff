@@ -46,7 +46,7 @@
     },
     "SesHDg": {
         "en-US": "Decide to do that.",
-        "pt-BR": "Decidir fazer isso.",
+        "pt-BR": "Vou fazer isso!",
         "es-ES": "Decides hacer eso."
     },
     "SusHDg": {
@@ -66,7 +66,7 @@
     },
     "TesHDg": {
         "en-US": "Not all of them yet.",
-        "pt-BR": "Não por todos.",
+        "pt-BR": "Ainda não por todos",
         "es-ES": "Todavía no reviso todos."
     },
     "TusHDg": {
@@ -81,7 +81,7 @@
     },
     "UOsHDg": {
         "en-US": "Say that you have as well.",
-        "pt-BR": "Dizer que também já terminou.",
+        "pt-BR": "Já terminei!",
         "es-ES": "Dice que también ya terminó."
     },
     "UesHDg": {
@@ -91,12 +91,12 @@
     },
     "UusHDg": {
         "en-US": "About the relationship between the two Illusions",
-        "pt-BR": "Sobre a relação entre os dois membros da Ilusión",
+        "pt-BR": "Sobre os membros da Ilusión",
         "es-ES": "Sobre la relación entre los dos Ilusión."
     },
     "U+sHDg": {
         "en-US": "About the experiments the Illusions are conducting",
-        "pt-BR": "Sobre os experimentos realizados pelos membros da Ilusión",
+        "pt-BR": "Sobre os experimentos da Ilusión",
         "es-ES": "Sobre los experimentos que están realizando los Ilusión."
     },
     "VOsHDg": {
@@ -136,7 +136,7 @@
     },
     "W+sHDg": {
         "en-US": "[Leizi]\nOh… and it looks like Bagot is getting more research support too.\nWe saw that together. You brought the ledger? Wow, you're good. Let's see.",
-        "pt-BR": "[Nalandro]\nOh… Além disso, parece que Bagot recebe mais apoio para a pesquisa.\nIsso nós vimos juntos. Você trouxe o livro-caixa? Nossa, que competente. Deixe-me ver.",
+        "pt-BR": "[Nalandro]\nOh... Além disso, parece que Bagot recebe mais apoio para a pesquisa.\nIsso nós vimos juntos. Você trouxe o livro-caixa? Nossa, que competente. Deixe-me ver.",
         "es-ES": "[Lazy]\nOh… además, parece que Bagot recibe más apoyo para la investigación.\nEso ya lo habíamos visto. ¿Trajiste el libro de cuentas? Qué eficiente. A ver."
     },
     "XOsHDg": {
@@ -151,7 +151,7 @@
     },
     "XusHDg": {
         "en-US": "[Leizi]\nHmm… I thought the two Illusions at least weren't on bad terms, but if their relationship is actually much worse than we thought, we might be able to use that. Don't you think?",
-        "pt-BR": "[Nalandro]\nHmm… eu achava que a relação entre os dois membros da Ilusión não era tão ruim, mas, se na verdade for muito pior do que imaginávamos, acho que podemos tirar proveito disso. Não acha?",
+        "pt-BR": "[Nalandro]\nHmm... eu achava que a relação entre os dois membros da Ilusión não era tão ruim, mas, se na verdade for muito pior do que imaginávamos, acho que podemos tirar proveito disso. Não acha?",
         "es-ES": "[Lazy]\nVaya… Pensaba que la relación entre los dos Ilusión no era tan mala, pero si es mucho peor de lo que creíamos, quizá podamos aprovecharlo. ¿No te parece?"
     },
     "X+sHDg": {
@@ -176,12 +176,12 @@
     },
     "Y+sHDg": {
         "en-US": "Tell her it's a good idea.",
-        "pt-BR": "Dizer que é uma boa ideia.",
+        "pt-BR": "É uma boa ideia",
         "es-ES": "Le dices que es buena idea."
     },
     "ZOsHDg": {
         "en-US": "Tell her it's not a very good idea.",
-        "pt-BR": "Dizer que não é uma boa ideia.",
+        "pt-BR": "Não acho uma boa ideia",
         "es-ES": "Le dices que no es buena idea."
     },
     "ZesHDg": {
@@ -196,7 +196,7 @@
     },
     "Z+sHDg": {
         "en-US": "Agree since there is no other choice.",
-        "pt-BR": "Como não há outra opção, concordar.",
+        "pt-BR": "Como não há outra opção, vou concordar.",
         "es-ES": "Dices que no hay otra opción."
     },
     "aOsHDg": {
@@ -216,7 +216,7 @@
     },
     "a+sHDg": {
         "en-US": "Nod.",
-        "pt-BR": "Assentir com a cabeça.",
+        "pt-BR": "Concordar com a cabeça",
         "es-ES": "Asientes."
     },
     "bOsHDg": {
@@ -266,17 +266,17 @@
     },
     "desHDg": {
         "en-US": "[Report]\n…artificially implanting artificial magical power into an individual…\n…using this method, we have determined that it is possible to further increase the grade of an unhatched egg…",
-        "pt-BR": "[Relatório]\n…implantando artificialmente poder mágico artificial nos indivíduos…\n…foi constatado que, usando esse método, é possível elevar ainda mais a classe de ovos que ainda não nasceram…",
+        "pt-BR": "[Relatório]\n...implantando artificialmente poder mágico artificial nos indivíduos...\n...foi constatado que, usando esse método, é possível elevar ainda mais a classe de ovos que ainda não nasceram...",
         "es-ES": "[Informe]\n...implantando artificialmente poder mágico artificial en los individuos…\n…se descubrió que, mediante este método, es posible aumentar el nivel de los huevos que aún no han nacido…"
     },
     "dusHDg": {
         "en-US": "Is this similar to the experiment Bagot was conducting? I'm not sure….",
-        "pt-BR": "Será que isso é parecido com o experimento que Bagot estava fazendo? Não sei ao certo….",
+        "pt-BR": "Será que isso é parecido com o experimento que Bagot estava fazendo? Não sei ao certo....",
         "es-ES": "¿Esto se parece al experimento que hacía Bagot? No lo sé…"
     },
     "d+sHDg": {
         "en-US": "[{0}]\nIs this about all the information I can find…?",
-        "pt-BR": "[{0}]\nAcho que é só isso que dá para descobrir….",
+        "pt-BR": "[{0}]\nAcho que é só isso que dá para descobrir....",
         "es-ES": "[{0}]\nParece que esto es todo lo que puedo averiguar…"
     },
     "eOsHDg": {
@@ -286,7 +286,7 @@
     },
     "eesHDg": {
         "en-US": "(Have I looked around the other places enough…? Now let's return to <NAVI>[Leizi]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI>.)",
-        "pt-BR": "(Já olhei o suficiente pelos outros lugares… Agora vamos voltar até <NAVI>[Nalandro]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI>.)",
+        "pt-BR": "(Já olhei o suficiente pelos outros lugares... Agora vamos voltar até <NAVI>[Nalandro]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI>.)",
         "es-ES": "(¿Ya revisé bien todo? Volvamos con <NAVI>[Lazy]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI>.)"
     },
     "eusHDg": {
@@ -306,7 +306,7 @@
     },
     "fesHDg": {
         "en-US": "[Report]\n…not only that, but if the same method is used on an individual that has already been born…\n…we have also confirmed that it can be transformed into an even superior individual…",
-        "pt-BR": "[Relatório]\n…além disso, se o mesmo método for usado em indivíduos que já nasceram…\n…também foi constatado que é possível transformá-los em indivíduos ainda superiores…",
+        "pt-BR": "[Relatório]\n...além disso, se o mesmo método for usado em indivíduos que já nasceram...\n...também foi constatado que é possível transformá-los em indivíduos ainda superiores...",
         "es-ES": "[Informe]\n…además, si se utiliza el mismo método en individuos ya nacidos…\n…se ha comprobado que pueden convertirse en individuos aún más superiores…"
     },
     "fusHDg": {
@@ -316,12 +316,12 @@
     },
     "f+sHDg": {
         "en-US": "[Jörmungandr]\nThe outsiders should be away. What are you doing here?!",
-        "pt-BR": "[Jormungand]\nOs forasteiros deveriam estar ausentes. O que você está fazendo aqui?!",
+        "pt-BR": "[Yugrungand]\nOs forasteiros deveriam estar ausentes. O que você está fazendo aqui?!",
         "es-ES": "[Jormungand]\nAquí no aceptamos forasteros. ¡¿Qué hacen aquí?!"
     },
     "gOsHDg": {
         "en-US": "[Jörmungandr]\nHm? I haven't seen you before. You're of the priest rank?\nAh, I see. Are you the one who was newly born? How cute. What's your name?",
-        "pt-BR": "[Jormungand]\nHum? Não conheço esse rosto. Você é da classe sacerdotal?\nAh, entendi. Então você é um nos nascimentos recentes. Que gracinha. Qual é o seu nome?",
+        "pt-BR": "[Yugrungand]\nHum? Não conheço esse rosto. Você é da classe sacerdotal?\nAh, entendi. Então você é um nos nascimentos recentes. Que gracinha. Qual é o seu nome?",
         "es-ES": "[Jormungand]\n¿Hm? No había visto tu cara antes. ¿Dices que eres de rango sacerdotal?\nAh, ya. ¿Tú fuiste quien acaba de nacer? Qué adorable. ¿Cómo te llamas?"
     },
     "gesHDg": {
@@ -331,37 +331,37 @@
     },
     "gusHDg": {
         "en-US": "[Jörmungandr]\nI see, Senekiogand. Did you wander all the way here while playing by yourself?\nBut there are many dangerous things in the outsiders' quarters. You mustn't come in here without permission.",
-        "pt-BR": "[Jormungand]\nCerto, Senekiogand. Veio até aqui enquanto brincava sem supervisão?\nMas há muitas coisas perigosas nos alojamentos dos forasteiros. Não pode entrar aqui sem permissão.",
+        "pt-BR": "[Yugrungand]\nCerto, Senekiogand. Veio até aqui enquanto brincava sem supervisão?\nMas há muitas coisas perigosas nos alojamentos dos forasteiros. Não pode entrar aqui sem permissão.",
         "es-ES": "[Yugrungand]\nYa veo, Senekiogand. ¿Llegaste aquí mientras jugabas?\nHay muchas cosas peligrosas de donde viven los forasteros. No debes entrar aquí sin permiso."
     },
     "g+sHDg": {
         "en-US": "[{0}]\n(…This is convenient. I don't even need to make an excuse.)\nYes, that's right. I won't do it again.",
-        "pt-BR": "[{0}]\n(…Assim é fácil, nem preciso inventar uma desculpa.)\nSim, é isso mesmo. Não vou fazer de novo.",
+        "pt-BR": "[{0}]\n(...Assim é fácil, nem preciso inventar uma desculpa.)\nSim, é isso mesmo. Não vou fazer de novo.",
         "es-ES": "[{0}]\n(Qué bien, no tengo ni que inventar excusas.)\nSí, no volveré a hacerlo."
     },
     "hOsHDg": {
         "en-US": "[Jörmungandr]\nThat's right. Good child. My name is Jörmungandr. I'm in overall command of the guards assigned to the quarters of the outside humans.",
-        "pt-BR": "[Jormungand]\nIsso, muito bem. Eu me chamo Jormungand. Sou o responsável geral pela guarda dos alojamentos dos humanos de fora.",
+        "pt-BR": "[Yugrungand]\nIsso, muito bem. Eu me chamo Yugrungand. Sou o responsável geral pela guarda dos alojamentos dos humanos de fora.",
         "es-ES": "[Yugrungand]\nBien. Me llamo Yugrungand. Soy el responsable de la guardia del alojamiento de los humanos forasteros."
     },
     "hesHDg": {
         "en-US": "[Jörmungandr]\nPart of our purpose is to protect them… but we're also here to keep an eye on them. Humans can't be trusted, after all.",
-        "pt-BR": "[Jormungand]\nNosso objetivo também é protegê-los… mas, é claro, também vigiá-los. Afinal, não dá para confiar nos humanos.",
+        "pt-BR": "[Yugrungand]\nNosso objetivo também é protegê-los... mas, é claro, também vigiá-los. Afinal, não dá para confiar nos humanos.",
         "es-ES": "[Yugrungand]\nTenemos el objetivo de protegerlos… pero también de vigilarlos. No se puede confiar en los humanos."
     },
     "husHDg": {
         "en-US": "[Jörmungandr]\nBut it seems humans can't even trust one another.",
-        "pt-BR": "[Jormungand]\nMas parece que nem os próprios humanos confiam uns nos outros.",
+        "pt-BR": "[Yugrungand]\nMas parece que nem os próprios humanos confiam uns nos outros.",
         "es-ES": "[Yugrungand]\nPero parece que los humanos tampoco confían entre ellos."
     },
     "h+sHDg": {
         "en-US": "[Jörmungandr]\nFor a while, they seemed to pretend they were somewhat close, but lately it looks like they've started showing their true colors.",
-        "pt-BR": "[Jormungand]\nHouve uma época em que até pareciam fingir que eram um pouco próximos, mas ultimamente parece que os dois revelaram sua verdadeira natureza.",
+        "pt-BR": "[Yugrungand]\nHouve uma época em que até pareciam fingir que eram um pouco próximos, mas ultimamente parece que os dois revelaram sua verdadeira natureza.",
         "es-ES": "[Jormungand]\nDurante un tiempo parecía que fingían llevarse un poco mejor, pero últimamente están mostrando su verdadera naturaleza."
     },
     "iOsHDg": {
         "en-US": "[Jörmungandr]\nThe human who mainly uses this place… yes, Juncea seems to think Bagot has taken her place.",
-        "pt-BR": "[Jormungand]\nA humana que usa este lugar principalmente… sim, Juncea parece achar que Bagot tomou o lugar dela.",
+        "pt-BR": "[Yugrungand]\nA humana que usa este lugar principalmente... sim, Juncea parece achar que Bagot tomou o lugar dela.",
         "es-ES": "[Yugrungand]\nLa humana que usa principalmente este lugar… sí, Juncea piensa que Bagot le quitó su lugar."
     },
     "iesHDg": {
@@ -371,12 +371,12 @@
     },
     "iusHDg": {
         "en-US": "[Jörmungandr]\nYes. Bagot took all the favor Lord Rasgand had been showing her until now.",
-        "pt-BR": "[Jormungand]\nSim. Afinal, Bagot tomou para si todo o favor que ela recebia do senhor Ragand até agora.",
+        "pt-BR": "[Yugrungand]\nSim. Afinal, Bagot tomou para si todo o favor que ela recebia do senhor Ragand até agora.",
         "es-ES": "[Yugrungand]\nSí. Porque Bagot se quedó con todo el favor que hasta ahora recibía de Lord Ragand."
     },
     "i+sHDg": {
         "en-US": "[Jörmungandr]\nLooks like they're trying to get results any way they can… but I don't think it's possible right now.\nWhoops, was that too complicated for a young one like you?",
-        "pt-BR": "[Jormungand]\nParece que está tentando conseguir algum resultado de qualquer jeito… mas, no momento, acho que é impossível.\nOpa, será que falei de coisas difíceis demais para uma criança?",
+        "pt-BR": "[Yugrungand]\nParece que está tentando conseguir algum resultado de qualquer jeito... mas, no momento, acho que é impossível.\nOpa, será que falei de coisas difíceis demais para uma criança?",
         "es-ES": "[Yugrungand]\nAsí que intenta conseguir resultados a toda costa… pero ahora mismo no hay forma.\n¿Será que dije cosas muy complicadas para tu comprensión?"
     },
     "jOsHDg": {
@@ -386,17 +386,17 @@
     },
     "jesHDg": {
         "en-US": "[Jörmungandr]\nHaha, kid. I can tell from your face that you didn't understand a thing.\nI was just rambling, so don't worry about it.",
-        "pt-BR": "[Jormungand]\nHaha, criança. Está estampado na sua cara que você não entendeu nada.\nEu falei demais, então não se preocupe.",
+        "pt-BR": "[Yugrungand]\nHaha, criança. Está estampado na sua cara que você não entendeu nada.\nEu falei demais, então não se preocupe.",
         "es-ES": "[Yugrungand]\nSe te ve en la cara que no entendiste nada. Ja, ja...\nHablé de más, no te preocupes."
     },
     "jusHDg": {
         "en-US": "[Jörmungandr]\nI'll head back first. Senekio, don't touch anything you shouldn't, and make sure you get back soon too.",
-        "pt-BR": "[Jormungand]\nEntão vou na frente. Senekiogand, não mexa em nada que não saiba o que é, e volte logo.",
+        "pt-BR": "[Yugrungand]\nEntão vou na frente. Senekiogand, não mexa em nada que não saiba o que é, e volte logo.",
         "es-ES": "[Yugrungand]\nEntonces me adelantaré. Senekiogand, no toques nada y regresa a tu lugar."
     },
     "j+sHDg": {
         "en-US": "[{0}]\nDon't worry. Thank you, Jörmungandr.",
-        "pt-BR": "[{0}]\nNão se preocupe. Obrigado, Jormungand.",
+        "pt-BR": "[{0}]\nNão se preocupe. Obrigado, Yugrungand.",
         "es-ES": "[{0}]\nNo se preocupe. Gracias, Yugrungand."
     },
     "kOsHDg": {
@@ -406,17 +406,17 @@
     },
     "kesHDg": {
         "en-US": "Jörmungandr",
-        "pt-BR": "Jormungand",
+        "pt-BR": "Yugrungand",
         "es-ES": "Yugrungand"
     },
     "kusHDg": {
         "en-US": "[Jörmungandr]\nWho are you?! How dare a human come here!",
-        "pt-BR": "[Jormungand]\nQuem é você?! Como um humano ousa vir aqui!",
+        "pt-BR": "[Yugrungand]\nQuem é você?! Como um humano ousa vir aqui!",
         "es-ES": "[Yugrungand]\n¿Quién eres tú? ¡¿Cómo se atreve un humano?!"
     },
     "k+sHDg": {
         "en-US": "[Jörmungandr]\nA child shouldn't be wandering around a place like this alone.",
-        "pt-BR": "[Jormungand]\nUma criança não deve andar sozinha por um lugar como este.",
+        "pt-BR": "[Yugrungand]\nUma criança não deve andar sozinha por um lugar como este.",
         "es-ES": "[Yugrungand]\nUn niño no debería andar solo por un lugar como este."
     },
     "lOsHDg": {
@@ -431,17 +431,17 @@
     },
     "lusHDg": {
         "en-US": "[Jungkea]\n……What? Who are you? You……. Don't come in without saying anything.",
-        "pt-BR": "[Juncea]\n……O quê? Quem é você? Você……. Não entre sem avisar.",
+        "pt-BR": "[Juncea]\n......O quê? Quem é você? Você....... Não entre sem avisar.",
         "es-ES": "[Juncea]\n¿Quién eres tú? No puedes entrar sin avisar."
     },
     "l+sHDg": {
         "en-US": "[Jungkea]\n…Someone else barging in without a word… Oh, Senekiogand. It's you.",
-        "pt-BR": "[Juncea]\n…De novo alguém entrando sem avisar… Ah, Senekiogand. É você.",
+        "pt-BR": "[Juncea]\n...De novo alguém entrando sem avisar... Ah, Senekiogand. É você.",
         "es-ES": "[Juncea]\n...otra vez alguien entró sin avisar. Ah, Senekiogand, eres tú."
     },
     "mOsHDg": {
         "en-US": "[{0}]\nI'm Senekiogand. Human Jungkea, what are you doing?",
-        "pt-BR": "[{0}]\nSou Senekiogand. Humana Yunkea, o que você está fazendo?",
+        "pt-BR": "[{0}]\nSou Senekiogand. Humana Juncea, o que você está fazendo?",
         "es-ES": "[{0}]\nSoy Senekiogand. Juncea, ¿qué está haciendo?"
     },
     "mesHDg": {
@@ -466,7 +466,7 @@
     },
     "nesHDg": {
         "en-US": "[Jungkea]\n……That's quite a tempting offer.\nBut no. If I want proper results, I can't hide the process.",
-        "pt-BR": "[Juncea]\n……Essa é uma proposta bem tentadora, não é?\nMas não. Para obter resultados adequados, não posso esconder o processo.",
+        "pt-BR": "[Juncea]\n......Essa é uma proposta bem tentadora, não é?\nMas não. Para obter resultados adequados, não posso esconder o processo.",
         "es-ES": "[Juncea]\n……Es una propuesta bastante tentadora.\nPero no. Para obtener resultados adecuados, no se puede ocultar el proceso."
     },
     "nusHDg": {
@@ -496,22 +496,22 @@
     },
     "o+sHDg": {
         "en-US": "[Jungkea]\nLow blood sugar just means I want something sweet.\nIf you bring me something sweet, I might listen to your chatter for a while….",
-        "pt-BR": "[Juncea]\nQuando digo que minha glicose caiu, quero dizer que estou com vontade de comer algo doce.\nSe você trouxer alguma coisa doce, talvez eu até escute um pouco da sua conversa….",
+        "pt-BR": "[Juncea]\nQuando digo que minha glicose caiu, quero dizer que estou com vontade de comer algo doce.\nSe você trouxer alguma coisa doce, talvez eu até escute um pouco da sua conversa....",
         "es-ES": "[Juncea]\nQue me baje el azúcar significa que tengo ganas de comer algo dulce.\nSi me trajeras algo dulce, tal vez podría seguir hablando contigo..."
     },
     "pOsHDg": {
         "en-US": "[{0}]\n(Something sweet… She knows I can't get any, so she's just trying to get rid of me. But if I actually bring some back, I might earn some points with her.)",
-        "pt-BR": "[{0}]\n(Algo doce… Ela está me mandando embora porque sabe que eu não conseguiria arranjar isso. Mas, se eu realmente trouxer, talvez consiga ganhar alguns pontos com ela.)",
+        "pt-BR": "[{0}]\n(Algo doce... Ela está me mandando embora porque sabe que eu não conseguiria arranjar isso. Mas, se eu realmente trouxer, talvez consiga ganhar alguns pontos com ela.)",
         "es-ES": "[{0}]\n(Algo dulce… Sabe que no podré conseguirlo y por eso me está echando. Pero si de verdad consigo algo, seguro que me ganaré algunos puntos.)"
     },
     "pesHDg": {
         "en-US": "[{0}]\n(Should I go back to <NAVI>[Ice Castle]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> and see if anyone has some snacks? Maybe someone at the Adventurer's Lodging has something. As long as I can get some, I can come up with an excuse.)",
-        "pt-BR": "[{0}]\n(Será que devo voltar para o <NAVI>[Castelo de Gelo]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> e procurar alguém que tenha algum petisco? Talvez encontre alguém no alojamento dos aventureiros. Se eu conseguir, basta inventar uma desculpa.)",
+        "pt-BR": "[{0}]\n(Será que devo voltar para o <NAVI>[Castelo de Gelo]<INFO>icas_in,245,197,0,101,0</INFO></NAVI>? Devo procurar alguém que tenha algum petisco? Talvez encontre alguém no alojamento dos aventureiros. Se eu conseguir, basta inventar uma desculpa.)",
         "es-ES": "[{0}]\n(¿Debería volver al <NAVI>[Castillo de Hielo]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> y buscar a alguien que tenga algún bocadillo? Quizá encuentre algo. Si consigo algo, ya pensaré en alguna excusa.)"
     },
     "pusHDg": {
         "en-US": "[Jungkea]\n…Senekiogand.\nYou and Bagot are the only ones who come and go without saying anything.",
-        "pt-BR": "[Juncea]\n…Senekiogand.\nSó você e Bagot entram e saem daqui sem avisar.",
+        "pt-BR": "[Juncea]\n...Senekiogand.\nSó você e Bagot entram e saem daqui sem avisar.",
         "es-ES": "[Juncea]\n…Senekiogand.\nLos únicos que entran y salen sin decir nada son tú y Bagot."
     },
     "p+sHDg": {
@@ -531,12 +531,12 @@
     },
     "qusHDg": {
         "en-US": "[{0}]\nI went outside and caught those round, furry things… the Windcys, and told them I'd let them go if they handed something over.\nSo they gave me this. They said it was sweet.",
-        "pt-BR": "[{0}]\nSaí e capturei aquelas coisas redondas e peludas… Iwins. E disse que os soltaria se entregassem alguma coisa.\nEntão me deram isto. Disseram que é doce.",
+        "pt-BR": "[{0}]\nSaí e capturei aquelas coisas redondas e peludas... Neventos. E disse que os soltaria se entregassem alguma coisa.\nEntão me deram isto. Disseram que é doce.",
         "es-ES": "[{0}]\nSalí y atrapé a esas cosas redondas y peludas… a los Nevientos, y les dije que si me lo entregaban, los dejaría vivir.\nY me lo dieron, dijeron que es dulce."
     },
     "q+sHDg": {
         "en-US": "[Jungkea]\nYou're pretty resourceful, aren't you?\n…Mmm, you really are resourceful. It's cold and sweet. I like it.",
-        "pt-BR": "[Juncea]\nVocê sabe desenrolar, hein?\n…Hum, hum, realmente, tem suas habilidades. É gelado e doce. Gostei.",
+        "pt-BR": "[Juncea]\nVocê sabe desenrolar, hein?\n...Hum, hum, realmente, tem suas habilidades. É gelado e doce. Gostei.",
         "es-ES": "[Juncea]\nSí que eres hábil.\n…De verdad que lo eres. Está frío y dulce. Me gusta."
     },
     "rOsHDg": {
@@ -556,7 +556,7 @@
     },
     "r+sHDg": {
         "en-US": "[{0}]\nCan't you ask the great Lord Rasgand for some?\nLord Rasgand said he would provide us with what we need in Lord Jörmungandr's stead.",
-        "pt-BR": "[{0}]\nVocê não pode pedir ao grande Lorde Lasgand?\nDisseram que Lorde Lasgand nos concede aquilo de que precisamos em nome de Lorde Jormungand.",
+        "pt-BR": "[{0}]\nVocê não pode pedir ao grande Lorde Ragand?\nDisseram que Lorde Ragand nos concede aquilo de que precisamos em nome de Lorde Jormungand.",
         "es-ES": "[{0}]\n¿No puede pedírselas al gran Ragand?\nDijeron que Ragand nos concede lo que necesitamos en nombre de Jormungand."
     },
     "sOsHDg": {
@@ -586,7 +586,7 @@
     },
     "tesHDg": {
         "en-US": "[Jungkea]\nNot for free. I told you, I'm busy.\nBring me more of this snack…, or bring me <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 10 for my research.",
-        "pt-BR": "[Juncea]\nDe graça, não. Eu disse que estou ocupada.\nTraga mais desse petisco…, ou então 10x <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM> para eu usar na pesquisa.",
+        "pt-BR": "[Juncea]\nDe graça, não. Eu disse que estou ocupada.\nTraga mais desse petisco... ou então 10x <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>... para eu usar na pesquisa.",
         "es-ES": "[Juncea]\nNo puedo. Te dije que tengo cosas que hacer.\nTrae más de este bocadillo…, o trae 10 <ITEM>[Núcleo Mágico Inferior Rgan]<INFO>1000707</INFO></ITEM> para usar en la investigación."
     },
     "tusHDg": {
@@ -611,17 +611,17 @@
     },
     "uusHDg": {
         "en-US": "[Jungkea]\nI told you I'm busy, so I can't just hang out with you. Did you bring more Ice Snack? Or <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 10?",
-        "pt-BR": "[Juncea]\nEu disse que estou ocupada e não posso ficar brincando com você de graça. Trouxe mais Doce Gelado? Ou então 10x <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM>?",
+        "pt-BR": "[Juncea]\nEu disse que estou ocupada e não posso ficar brincando com você de graça. Trouxe mais Petisco de Gelo? Ou então 10x <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>?",
         "es-ES": "[Juncea]\nTe dije que estoy ocupada. ¿Trajiste más Galleta Helada? ¿O 10 <ITEM>[Núcleo Mágico Inferior Rgan]<INFO>1000707</INFO></ITEM>?"
     },
     "u+sHDg": {
         "en-US": "I brought more Ice Snack.",
-        "pt-BR": "Eu trouxe mais Doce Gelado.",
+        "pt-BR": "Eu trouxe mais Petisco de Gelo.",
         "es-ES": "Traje más Galleta Helada."
     },
     "vOsHDg": {
         "en-US": "I brought Low-quality Rgan Magic Core 10.",
-        "pt-BR": "Eu trouxe 10 Núcleos Mágicos Inferiores de Rgan.",
+        "pt-BR": "Eu trouxe 10 Núcleos Mágicos Inferiores.",
         "es-ES": "Traje Núcleo Mágico Inferior Rgan x10."
     },
     "vesHDg": {
@@ -641,7 +641,7 @@
     },
     "wOsHDg": {
         "en-US": "[{0}]\n(…Gulp.)",
-        "pt-BR": "[{0}]\n(…Ih, lascou.)",
+        "pt-BR": "[{0}]\n(...Ih, lascou.)",
         "es-ES": "[{0}]\n(…Gulp.)"
     },
     "wesHDg": {
@@ -656,7 +656,7 @@
     },
     "w+sHDg": {
         "en-US": "[Jungkea]\nI can experiment with that for a while… but it won't be enough if I want to keep producing results.\nBagot is probably still pulling ahead….",
-        "pt-BR": "[Juncea]\nCom aquilo, dá para fazer experimentos por algum tempo… mas acho que não vai ser suficiente. Não se eu quiser continuar obtendo resultados.\nBagot ainda deve estar na frente e avançando mais….",
+        "pt-BR": "[Juncea]\nCom aquilo, dá para fazer experimentos por algum tempo... mas acho que não vai ser suficiente. Não se eu quiser continuar obtendo resultados.\nBagot ainda deve estar na frente e avançando mais....",
         "es-ES": "[Juncea]\nPodría experimentar con eso por un tiempo... pero si quiero resultados, no es suficiente.\nBagot debe de seguir avanzando..."
     },
     "xOsHDg": {
@@ -691,12 +691,12 @@
     },
     "yusHDg": {
         "en-US": "[Jungkea]\n……You really worry about the strangest things.\nAll right, break time's over! Go play somewhere else.",
-        "pt-BR": "[Juncea]\n……Você se preocupa com cada coisa.\nPronto, acabou a hora do descanso! Agora vá brincar.",
+        "pt-BR": "[Juncea]\n......Você se preocupa com cada coisa.\nPronto, acabou a hora do descanso! Agora vá brincar.",
         "es-ES": "[Juncea]\n...te preocupan cosas muy extrañas.\n¡Bien, se acabó el descanso! Ve a jugar."
     },
     "y+sHDg": {
         "en-US": "[Jungkea]\nIf you want to talk more… you know the deal. Don't come empty-handed.\nBring Ice Snack 1 like the one you brought before, or <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 10.",
-        "pt-BR": "[Juncea]\nSe quiser conversar mais… já sabe, não é? Não pode vir de mãos vazias.\nTraga 1 Doce Gelado ou 10x <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM>.",
+        "pt-BR": "[Juncea]\nSe quiser conversar mais... já sabe, não é? Não pode vir de mãos vazias.\nTraga 1 Doce Gelado ou 10x <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>.",
         "es-ES": "[Juncea]\nSi quieres seguir hablando... ya sabes, ¿no? No puedes venir con las manos vacías.\nTrae Galleta Helada x1 o <ITEM>[Núcleo Mágico Inferior Rgan]<INFO>1000707</INFO></ITEM> x10."
     },
     "zOsHDg": {
@@ -721,17 +721,17 @@
     },
     "0OsHDg": {
         "en-US": "[Jungkea]\nBut I can't just hang out with you for free. Which did you bring, Ice Snack 1 or <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 10?",
-        "pt-BR": "[Juncea]\nMas não posso ficar brincando com você de graça. O que você trouxe? 1 Doce Gelado ou 10x <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM>?",
+        "pt-BR": "[Juncea]\nMas não posso ficar brincando com você de graça. O que você trouxe? 1 Petisco de Gelo ou 10x <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>?",
         "es-ES": "[Juncea]\nHabla. ¿Trajiste Galleta Helada x1 o  <ITEM>[Núcleo Mágico Inferior Rgan]<INFO>1000707</INFO></ITEM> x10?"
     },
     "0esHDg": {
         "en-US": "I brought Ice Snack 1.",
-        "pt-BR": "Eu trouxe 1 Doce Gelado.",
+        "pt-BR": "Eu trouxe 1 Petisco de Gelo.",
         "es-ES": "Traje Galleta Helada x1."
     },
     "0usHDg": {
         "en-US": "I brought Low-quality Rgan Magic Core 10.",
-        "pt-BR": "Eu trouxe 10 Núcleos Mágicos Inferiores de Rgan.",
+        "pt-BR": "Eu trouxe 10 Núcleos Mágicos Inferiores.",
         "es-ES": "Traje Núcleo Mágico Inferior Rgan x10."
     },
     "0+sHDg": {
@@ -746,7 +746,7 @@
     },
     "1esHDg": {
         "en-US": "[Jungkea]\n…What am I even doing, making a child do this?\nAnyway, thanks.",
-        "pt-BR": "[Juncea]\n…O que estou fazendo, mandando uma criança me trazer coisas?\nEnfim, obrigada.",
+        "pt-BR": "[Juncea]\n...O que estou fazendo, mandando uma criança me trazer coisas?\nEnfim, obrigada.",
         "es-ES": "[Juncea]\n¿...Por qué un niño está haciendo esto por mí?\nComo sea, gracias."
     },
     "1usHDg": {
@@ -791,12 +791,12 @@
     },
     "3usHDg": {
         "en-US": "[Jungkea]\nThey're already giving him all sorts of accommodations… surely they wouldn't favor him that much. Besides, resources are scarce overall.",
-        "pt-BR": "[Juncea]\nJá estão dando várias facilidades para ele… Não devem estar favorecendo tanto assim. Além disso, os recursos estão escassos no geral.",
+        "pt-BR": "[Juncea]\nJá estão dando várias facilidades para ele... Não devem estar favorecendo tanto assim. Além disso, os recursos estão escassos no geral.",
         "es-ES": "[Juncea]\nYa se la ponen muy fácil... no creo que sea tan diferente como conmigo. Además, faltan recursos en general."
     },
     "3+sHDg": {
         "en-US": "[{0}]\n(…I did bring the ledger with me. Should I show Jungkea the evidence?)",
-        "pt-BR": "[{0}]\n(…Eu tinha trazido o livro contábil. Será que mostro a prova para Juncea?)",
+        "pt-BR": "[{0}]\n(...Eu tinha trazido o livro contábil. Será que mostro a prova para Juncea?)",
         "es-ES": "[{0}]\n(...había traido el libro contable. ¿Debería mostrarle las pruebas a Juncea?)"
     },
     "4OsHDg": {
@@ -826,7 +826,7 @@
     },
     "5esHDg": {
         "en-US": "[Jungkea]\nEven so, an Accounting Ledger… But if I look at this, I can really find out.",
-        "pt-BR": "[Juncea]\nMesmo assim, um livro contábil… Mas se eu examinar isto, dá para saber de verdade.",
+        "pt-BR": "[Juncea]\nMesmo assim, um livro contábil... Mas se eu examinar isto, dá para saber de verdade.",
         "es-ES": "[Juncea]\nPero es un libro contable... Pero este libro puede decir la verdad."
     },
     "5usHDg": {
@@ -851,12 +851,12 @@
     },
     "6usHDg": {
         "en-US": "[Jungkea]\n……………………\n……………………",
-        "pt-BR": "[Juncea]\n……………………\n……………………",
+        "pt-BR": "[Juncea]\n........................\n........................",
         "es-ES": "[Jungkea]\n……………………\n……………………"
     },
     "6+sHDg": {
         "en-US": "[Jungkea]\n…No way. Have they been deceiving me all this time?\nThere really were this many experimental materials? And they were all going only to Bagot?",
-        "pt-BR": "[Juncea]\n…Não pode ser. Estavam me enganando esse tempo todo?\nExistia mesmo tanto material de pesquisa assim? E tudo estava indo só para o Bagot?",
+        "pt-BR": "[Juncea]\n...Não pode ser. Estavam me enganando esse tempo todo?\nExistia mesmo tanto material de pesquisa assim? E tudo estava indo só para o Bagot?",
         "es-ES": "[Juncea]\nNo puede ser. ¿Me estuvieron engañando todo este tiempo?\n¿De verdad existían tantos materiales de experimentación? ¿Y se los estaban dando todos solo a Bagot?"
     },
     "7OsHDg": {
@@ -886,17 +886,17 @@
     },
     "8esHDg": {
         "en-US": "[Jungkea]\nBagot, you…!",
-        "pt-BR": "[Juncea]\nBagot, seu…!",
+        "pt-BR": "[Juncea]\nBagot, seu...!",
         "es-ES": "[Juncea]\nBagot, tú...!"
     },
     "8usHDg": {
         "en-US": "[Bagot]\nWhat's the matter? Is there something you want to say to Bagot?\nOh, you're…?",
-        "pt-BR": "[Bagot]\nO que foi? Tem algo que quer dizer para Bagot?\nOra, você é…?",
+        "pt-BR": "[Bagot]\nO que foi? Tem algo que quer dizer para Bagot?\nOra, você é...?",
         "es-ES": "[Bagot]\n¿Qué sucede? ¿Tienes algo que decirle a Bagot?\nAh, tú eres..."
     },
     "8+sHDg": {
         "en-US": "[Bagot]\nWhat was your name again? Let's see… You were the high-grade one born together with the highest-grade one, right?",
-        "pt-BR": "[Bagot]\nQual era mesmo o seu nome? Então… Você era o Rgan de categoria superior que nasceu junto com o de categoria máxima, não era?",
+        "pt-BR": "[Bagot]\nQual era mesmo o seu nome? Então... Você era o Rgan de categoria superior que nasceu junto com o de categoria máxima, não era?",
         "es-ES": "[Bagot]\n¿Cómo te llamabas? A ver… Eres el Rgan superior que nació apenas, ¿no?"
     },
     "9OsHDg": {
@@ -916,12 +916,12 @@
     },
     "9+sHDg": {
         "en-US": "[Bagot]\nBagot came because there was something I wanted to talk to Jungkea about too. Perfect timing.\nThe adults are going to have an important conversation now, so could the child step outside for a bit?",
-        "pt-BR": "[Bagot]\nBagot também veio porque queria falar com Yunkea. Que coincidência conveniente.\nEntão os adultos vão ter uma conversa importante. Criança, pode sair um pouco?",
+        "pt-BR": "[Bagot]\nBagot também veio porque queria falar com Juncea. Que coincidência conveniente.\nEntão os adultos vão ter uma conversa importante. Criança, pode sair um pouco?",
         "es-ES": "[Bagot]\nBagot vino porque quería hablar contigo. Qué oportuno.\nLos adultos vamos a hablar de algo importante, ¿puedes irte?"
     },
     "+OsHDg": {
         "en-US": "[Jungkea]\n…Yeah. Senekiogand. You wait outside.\nIt's not something a child needs to hear.",
-        "pt-BR": "[Yunkea]\n…Certo. Senekiogand. Você fica lá fora.\nNão é uma conversa que uma criança deva ouvir.",
+        "pt-BR": "[Juncea]\n...Certo. Senekiogand. Você fica lá fora.\nNão é uma conversa que uma criança deva ouvir.",
         "es-ES": "[Jungkea]\n…Sí. Senekiogand. Sal un momento.\nNo es una conversación que le convenga escuchar a un niño."
     },
     "+esHDg": {
@@ -931,22 +931,22 @@
     },
     "+usHDg": {
         "en-US": "[Bagot]\nBagot thinks we should move somewhere else too.\nShall we go over there, Jungkea?",
-        "pt-BR": "[Bagot]\nBagot acha melhor mudarmos de lugar também.\nQuer ir para lá, Yunkea?",
+        "pt-BR": "[Bagot]\nBagot acha melhor mudarmos de lugar também.\nQuer ir para lá, Juncea?",
         "es-ES": "[Bagot]\nBagot preferiría que nosotros también cambiáramos de lugar.\n¿Vamos hacia allá, Jungkea?"
     },
     "++sHDg": {
         "en-US": "[{0}]\n(Still, the way Bagot was looking at me seemed a little suspicious. Should I go back to Ice Castle and find <NAVI>[Leizi]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> to talk about it?)",
-        "pt-BR": "[{0}]\n(Mas o jeito como Bagot está me olhando parece meio estranho. Será que devo voltar para o Castelo de Gelo, procurar <NAVI>[Nalandro]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> e conversar com ele?)",
+        "pt-BR": "[{0}]\n(Mas o jeito como Bagot está me olhando parece meio estranho. Será que devo voltar para o Castelo de Gelo, procurar <NAVI>[Nalandro]<INFO>icas_in,245,197,0,101,0</INFO></NAVI>?)",
         "es-ES": "[{0}]\n(Por cierto, la forma en que Bagot me mira no me da buena espina. ¿Debería volver al Castillo de Hielo, buscar a <NAVI>[Lazy]<INFO>icas_in,245,197,0,101,0</INFO></NAVI> y hablar con él?)"
     },
     "/OsHDg": {
         "en-US": "[Jungkea]\n…I don't think I can play with you right now, Senekiogand.\nI'm busy.",
-        "pt-BR": "[Juncea]\n…Agora vai ser difícil brincar com você, Senekiogand.\nEu disse que estou ocupada.",
+        "pt-BR": "[Juncea]\n...Agora vai ser difícil brincar com você, Senekiogand.\nEu disse que estou ocupada.",
         "es-ES": "[Juncea]\n…Ahora no creo poder entretenerte, Senekiogand.\nEstoy ocupada."
     },
     "/esHDg": {
         "en-US": "[Jungkea]\nAh, my blood sugar's low…….\nI'm sick of getting by on stockpiled rations.",
-        "pt-BR": "[Juncea]\nAh, minha glicose caiu…….\nJá estou cansada de viver de provisões estocadas.",
+        "pt-BR": "[Juncea]\nAh, minha glicose caiu.......\nJá estou cansada de viver de provisões estocadas.",
         "es-ES": "[Juncea]\nAh, me está bajando el azúcar...\nYa estoy harta de alimentarme con provisiones almacenadas."
     },
     "/usHDg": {
@@ -976,7 +976,7 @@
     },
     "A+wHDg": {
         "en-US": "Unfamiliar Box",
-        "pt-BR": "Caixa desconhecida",
+        "pt-BR": "Caixa Desconhecida",
         "es-ES": "Caja Desconocida"
     },
     "BOwHDg": {
@@ -996,7 +996,7 @@
     },
     "B+wHDg": {
         "en-US": "[{0}]\n(This is a box I haven't seen before. Something has spilled around it. It looks drinkable…. but it seems a little suspicious. Is there a <NAVI>[container]<INFO>jor_nest,20,194,0,101,0</INFO></NAVI> nearby I can transfer it into? I should look around.)",
-        "pt-BR": "[{0}]\n(É uma caixa que eu não tinha visto antes. Tem alguma coisa derramada ao redor. Parece algo para beber…. Mas parece um pouco suspeito. Será que não há algum <NAVI>[recipiente]<INFO>jor_nest,20,194,0,101,0</INFO></NAVI> para transferir isso? Vou procurar por perto.)",
+        "pt-BR": "[{0}]\n(É uma caixa que eu não tinha visto antes. Tem alguma coisa derramada ao redor. Parece algo para beber.... Mas parece um pouco suspeito. Será que não há algum <NAVI>[recipiente]<INFO>jor_nest,20,194,0,101,0</INFO></NAVI>... para transferir isso? Vou procurar por perto.)",
         "es-ES": "[{0}]\n(Es una caja que no había visto antes. Hay algo derramado alrededor. Parece una bebida. Se ve un poco sospechoso. ¿No habrá algún <NAVI>[recipiente]<INFO>jor_nest,20,194,0,101,0</INFO></NAVI> para echarlo? Busquemos por los alrededores.)"
     },
     "COwHDg": {
@@ -1006,12 +1006,12 @@
     },
     "CewHDg": {
         "en-US": "[{0}]\n(Now I just need to sneak out…, oh, I can sense someone outside. Let's slip out while pretending I don't know anything.)",
-        "pt-BR": "[{0}]\n(Agora preciso sair daqui sem ninguém ver…, Ah, sinto alguém lá fora. Vou sair fingindo que não sei de nada.)",
+        "pt-BR": "[{0}]\n(Agora preciso sair daqui sem ninguém ver..., Ah, sinto alguém lá fora. Vou sair fingindo que não sei de nada.)",
         "es-ES": "[{0}]\n(Ahora tengo que salir a escondidas. Ay, siento que hay alguien afuera. Tengo que salir fingiendo que no sé nada.)"
     },
     "CuwHDg": {
         "en-US": "Rgan : Come here. I have something to tell you.",
-        "pt-BR": "[Rgan] Tenho algo para lhe dizer, então venha aqui.",
+        "pt-BR": "Rgan: Tenho algo para lhe dizer, então venha aqui.",
         "es-ES": "Rgan: Tengo algo que decirte, ven aquí."
     },
     "C+wHDg": {
@@ -1111,7 +1111,7 @@
     },
     "HuwHDg": {
         "en-US": "[{0}]\n…D-did you call me?",
-        "pt-BR": "[{0}]\n…V-Você me chamou?",
+        "pt-BR": "[{0}]\n...V-Você me chamou?",
         "es-ES": "[{0}]\n... ¿Me hablas a mí?"
     },
     "H+wHDg": {
@@ -1141,12 +1141,12 @@
     },
     "JOwHDg": {
         "en-US": "[{0}]\n(…It won't do me any good to draw attention right now, so I should just do as I'm told.)",
-        "pt-BR": "[{0}]\n(…Agora não é bom chamar atenção, então vou fazer o que mandaram e ir até lá.)",
+        "pt-BR": "[{0}]\n(...Agora não é bom chamar atenção, então vou fazer o que mandaram e ir até lá.)",
         "es-ES": "[{0}]\n(...no me conviene llamar la atención, es mejor hacer caso.)"
     },
     "JewHDg": {
         "en-US": "[{0}]\nOkay. It's <NAVI>[Human Bagot's Laboratory]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>, right? I'll go right away.",
-        "pt-BR": "[{0}]\nEntendi. É no <NAVI>[laboratório do humano Bagot]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>, certo? Vou agora mesmo.",
+        "pt-BR": "[{0}]\nEntendi. É no <NAVI>[Laboratório de Bagot]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>, certo? Vou agora mesmo.",
         "es-ES": "[{0}]\nEntendido. En el <NAVI>[laboratorio de Bagot]<INFO>jor_nest,66,260,0,101,0</INFO></NAVI>, ¿verdad? Iré de inmediato."
     },
     "JuwHDg": {
@@ -1166,32 +1166,32 @@
     },
     "KewHDg": {
         "en-US": "[Report]\n…using the magic of the shed skin, even individuals that have already been born…\n…can be made into even more exceptional and powerful individuals…",
-        "pt-BR": "[Relatório]\n…usando o poder mágico da muda, mesmo em indivíduos já nascidos…\n…é possível criar indivíduos ainda mais excepcionais e fortes…",
+        "pt-BR": "[Relatório]\n...usando o poder mágico da muda, mesmo em indivíduos já nascidos...\n...é possível criar indivíduos ainda mais excepcionais e fortes...",
         "es-ES": "[Informe]\n...usando el poder mágico de la muda, incluso en individuos ya nacidos...\n...es posible crear individuos aún más sobresalientes y fuertes..."
     },
     "KuwHDg": {
         "en-US": "Is this similar to the experiment Jungkea was doing? I'm not sure….",
-        "pt-BR": "Isso é parecido com o experimento que Juncea estava fazendo? Não tenho certeza….",
+        "pt-BR": "Isso é parecido com o experimento que Juncea estava fazendo? Não tenho certeza....",
         "es-ES": "¿Esto se parece al experimento que hacía Juncea? No lo sé..."
     },
     "K+wHDg": {
         "en-US": "[{0}]\nLooking at the test subjects in the laboratory, I somehow get a sense of déjà vu….",
-        "pt-BR": "[{0}]\nAo observar os espécimes do laboratório, sinto uma estranha sensação de déjà-vu….",
+        "pt-BR": "[{0}]\nAo observar os espécimes do laboratório, sinto uma estranha sensação de déjà-vu....",
         "es-ES": "[{0}]\nAl observar a los sujetos de prueba del laboratorio, siento que ya había visto algo así antes..."
     },
     "LOwHDg": {
         "en-US": "[{0}]\nThat's it. The false god I encountered in Rachel…\nI can sense a similar power from them.",
-        "pt-BR": "[{0}]\nÉ isso. O falso deus que encontrei em Rachel…\nSinto um poder parecido com o dele.",
+        "pt-BR": "[{0}]\nÉ isso. A falsa Deusa que encontrei em Rachel...\nSinto um poder parecido com o dela.",
         "es-ES": "[{0}]\nAsí es. El falso dios que encontré en Rachel...\nSiento que es un poder parecido..."
     },
     "LewHDg": {
         "en-US": "[{0}]\nA large stack of documents written in a swift hand is piled up here.\nThis document tucked between them… says Top Secret. Let's read it carefully.",
-        "pt-BR": "[{0}]\nHá uma pilha de documentos escritos com pressa.\nEste documento no meio deles…, está marcado como ultrassecreto. Vou ler com atenção.",
+        "pt-BR": "[{0}]\nHá uma pilha de documentos escritos com pressa.\nEste documento no meio deles... está marcado como ultrassecreto. Vou ler com atenção.",
         "es-ES": "[{0}]\nHay una gran pila de documentos escritos con una caligrafía ágil.\nEste en especial dice que es súper secreto... hay que leerlo con cuidado."
     },
     "LuwHDg": {
         "en-US": "[Top Secret]\n…as with the experiments in Rachel, once mutation begins in a test subject, biological replacement occurs starting at the cellular level…",
-        "pt-BR": "[Ultrassecreto]\n…assim como nos experimentos em Rachel, os espécimes que começaram a sofrer mutação passam por uma substituição biológica desde o nível celular…",
+        "pt-BR": "[Ultrassecreto]\n...assim como nos experimentos em Rachel, os espécimes que começaram a sofrer mutação passam por uma substituição biológica desde o nível celular...",
         "es-ES": "[Súper Secreto]\n...al igual que en el experimento de Rachel, en donde los sujetos de prueba comenzaron a producir un reemplazo biológico desde el nivel celular, por lo que..."
     },
     "L+wHDg": {
@@ -1201,27 +1201,27 @@
     },
     "MOwHDg": {
         "en-US": "[Top Secret]\n…however, if the test subject's magical wavelength matches, there remains a slight possibility of reversing the process, though this is entirely hypothetical…",
-        "pt-BR": "[Ultrassecreto]\n…porém, se a frequência do poder mágico do espécime for compatível, ainda resta uma pequena possibilidade de reversão, mas tudo isso é apenas uma hipótese…",
+        "pt-BR": "[Ultrassecreto]\n...porém, se a frequência do poder mágico do espécime for compatível, ainda resta uma pequena possibilidade de reversão, mas tudo isso é apenas uma hipótese...",
         "es-ES": "[Súper Secreto]\n...sin embargo, si la frecuencia de poder mágico del sujeto de prueba  coincide, queda una mínima posibilidad de revertirlo, aunque todo esto no es más que una hipótesis..."
     },
     "MewHDg": {
         "en-US": "[Top Secret]\n…to reverse the process, a material with a matching magical wavelength and a caster capable of injecting suitable magic are absolutely necessary…",
-        "pt-BR": "[Ultrassecreto]\n…para realizar a reversão, são indispensáveis um material com frequência de poder mágico compatível e um conjurador capaz de injetar o poder mágico adequado…",
+        "pt-BR": "[Ultrassecreto]\n...para realizar a reversão, são indispensáveis um material com frequência de poder mágico compatível e um conjurador capaz de injetar o poder mágico adequado...",
         "es-ES": "[Súper Secreto]\n...para revertirlo, es indispensable contar con un material cuya frecuencia de poder mágico coincida y con un hechicero capaz de inyectar el poder mágico adecuado..."
     },
     "MuwHDg": {
         "en-US": "[Top Secret]\nHowever, there is no need to return the test subjects currently being used in the experiments to their original forms, so this research is of low priority…",
-        "pt-BR": "[Ultrassecreto]\nNo entanto, como não há necessidade de devolver os espécimes atualmente usados nos experimentos à forma original, esta pesquisa tem baixa prioridade…",
+        "pt-BR": "[Ultrassecreto]\nNo entanto, como não há necessidade de devolver os espécimes atualmente usados nos experimentos à forma original, esta pesquisa tem baixa prioridade...",
         "es-ES": "[Súper Secreto]\nSin embargo, como no es necesario devolver a su forma original a los sujetos de prueba utilizados actualmente en los experimentos, la importancia de esta investigación es baja, aunque..."
     },
     "M+wHDg": {
         "en-US": "[Top Secret]\nHowever, if this information were leaked to certain Rgans, the repercussions could be significant, so it is classified as Top Secret….",
-        "pt-BR": "[Ultrassecreto]\nPorém, caso isso seja revelado a certos Rgans, o impacto pode ser grande, por isso foi classificado como ultrassecreto….",
+        "pt-BR": "[Ultrassecreto]\nPorém, caso isso seja revelado a certos Rgans, o impacto pode ser grande, por isso foi classificado como ultrassecreto....",
         "es-ES": "[Súper Secreto]\nComo su divulgación entre algunos Rgan podría provocar grandes repercusiones, se clasifica como Súper Secreto..."
     },
     "NOwHDg": {
         "en-US": "[{0}]\n(Jungkea said she doesn't experiment on high-grade Rgans… Anyway…)",
-        "pt-BR": "[{0}]\n(Juncea disse que não fazia experimentos em Rgans de categoria superior… Enfim…)",
+        "pt-BR": "[{0}]\n(Juncea disse que não fazia experimentos em Rgans de categoria superior... Enfim...)",
         "es-ES": "[{0}]\n(Juncea dijo que no experimentaba con los Rgan Superiores... En fin...)"
     },
     "NewHDg": {
@@ -1231,7 +1231,7 @@
     },
     "NuwHDg": {
         "en-US": "[Jungkea]\n…What? I have nothing to say to you right now. Not now.",
-        "pt-BR": "[Juncea]\n…O quê? Não tenho nada para falar com você. Agora não.",
+        "pt-BR": "[Juncea]\n...O quê? Não tenho nada para falar com você. Agora não.",
         "es-ES": "[Juncea]\nAhora no tengo nada de que hablar contigo. Ahora no."
     },
     "N+wHDg": {
@@ -1241,12 +1241,12 @@
     },
     "OOwHDg": {
         "en-US": "^0000FFForm a party of 1 and listen to Jungkea's story.^000000 -",
-        "pt-BR": "^0000FFForme um grupo de 1 pessoa e ouça o que Juncea tem a dizer.^000000 -",
+        "pt-BR": "- ^0000FFForme um grupo de 1 pessoa e ouça o que Juncea tem a dizer.^000000 -",
         "es-ES": "^0000FFForma un grupo de 1 persona y escucha lo que Juncea tiene que decir.^000000"
     },
     "OewHDg": {
         "en-US": "Prepare to Enter Bagot's Laboratory",
-        "pt-BR": "Prepare-se para entrar no Laboratório de Bagot",
+        "pt-BR": "Reservar instância",
         "es-ES": "Preparativos para entrar a Laboratorio de Bagot"
     },
     "OuwHDg": {
@@ -1261,57 +1261,57 @@
     },
     "POwHDg": {
         "en-US": "^0000FFYou can only proceed in a party of 1.^000000 -",
-        "pt-BR": "^0000FFSó é possível prosseguir em um grupo de 1 pessoa.^000000 -",
+        "pt-BR": "- ^0000FFSó é possível prosseguir em um grupo de 1 pessoa.^000000 -",
         "es-ES": "^0000FFSolo se puede avanzar en un grupo de 1 persona.^000000"
     },
     "PewHDg": {
         "en-US": "^0000FFOnly the master of a party of 1 can proceed.^000000 -",
-        "pt-BR": "^0000FFSó o líder de um grupo de 1 pessoa pode prosseguir.^000000 -",
+        "pt-BR": "- ^0000FFSó o líder de um grupo de 1 pessoa pode prosseguir.^000000 -",
         "es-ES": "^0000FFSolo el líder de un grupo de 1 persona puede avanzar.^000000"
     },
     "PuwHDg": {
         "en-US": "^0000FFFailed to prepare for entry. Please try again.^000000 -",
-        "pt-BR": "^0000FFFalha ao preparar a entrada. Tente novamente.^000000 -",
+        "pt-BR": "- ^0000FFFalha ao preparar a entrada. Tente novamente.^000000 -",
         "es-ES": "^0000FFFalló la preparación para entrar. Inténtalo de nuevo.^000000"
     },
     "P+wHDg": {
         "en-US": "^0000FFEntry preparation has begun. Once you are ready, press the Enter Bagot's Laboratory button to enter.^000000 -",
-        "pt-BR": "^0000FFA preparação para a entrada foi iniciada. Após concluir os preparativos, pressione o botão Entrar no Laboratório de Bagot para entrar.^000000 -",
+        "pt-BR": "- ^0000FFA preparação para a entrada foi iniciada. Após concluir os preparativos, pressione o botão Entrar no Laboratório de Bagot para entrar.^000000 -",
         "es-ES": "^0000FFComenzó la preparación para entrar. Cuando termines de prepararte, presiona el botón de Entrar al Laboratorio de Bagot para ingresar.^000000"
     },
     "QOwHDg": {
         "en-US": "^0000FFThe party leader has not created the dungeon. Please check again.^000000 -",
-        "pt-BR": "^0000FFO líder do grupo não criou a masmorra. Verifique novamente.^000000 -",
+        "pt-BR": "- ^0000FFO líder do grupo não criou a instância. Verifique novamente.^000000 -",
         "es-ES": "^0000FFEl líder del grupo no creó la mazmorra. Verifícalo de nuevo.^000000"
     },
     "QewHDg": {
         "en-US": "^0000FFThe Memorial Dungeon has not been created. Please check again.^000000 -",
-        "pt-BR": "^0000FFA Masmorra Memorial não foi criada. Verifique novamente.^000000 -",
+        "pt-BR": "- ^0000FFA instância não foi criada. Verifique novamente.^000000 -",
         "es-ES": "^0000FFNo se creó la mazmorra. Verifícalo de nuevo.^000000"
     },
     "QuwHDg": {
         "en-US": "^0000FFUnknown error. Please check again.^000000 -",
-        "pt-BR": "^0000FFErro desconhecido. Verifique novamente.^000000 -",
+        "pt-BR": "- ^0000FFErro desconhecido. Verifique novamente.^000000 -",
         "es-ES": "^0000FFError desconocido. Verifícalo de nuevo.^000000"
     },
     "Q+wHDg": {
         "en-US": "^0000FFAn exception has occurred. Please check again^000000 -.",
-        "pt-BR": "^0000FFOcorreu uma situação excepcional. Verifique novamente^000000 -.",
+        "pt-BR": "- ^0000FFOcorreu uma situação excepcional. Verifique novamente^000000 -.",
         "es-ES": "^0000FFOcurrió una situación excepcional. Verifícalo de nuevo^000000"
     },
     "ROwHDg": {
         "en-US": "[Jungkea]\n…….",
-        "pt-BR": "[Juncea]\n…….",
+        "pt-BR": "[Juncea]\n.......",
         "es-ES": "[Jungkea]\n……."
     },
     "RewHDg": {
         "en-US": "[Notice]\n- Your inventory has no free space, or you are carrying nearly the maximum amount of the same item. Please organize your inventory and talk to me again. -",
-        "pt-BR": "[Aviso]\n- Não há espaço livre no inventário ou você está carRgando uma quantidade do mesmo item próxima ao limite. Organize o inventário e fale comigo novamente. -",
+        "pt-BR": "[Aviso]\n- Não há espaço livre no inventário ou você está carregando uma quantidade do mesmo item próxima ao limite. Organize o inventário e fale comigo novamente. -",
         "es-ES": "[Aviso]\nNo hay espacio disponible en el inventario o estás cerca del límite de posesión del mismo objeto. Organiza tu inventario y reinténtalo."
     },
     "RuwHDg": {
         "en-US": "[{0}]\nThere are what look like ledgers here. Should I take a look…\nThere's a lot of information, so it may take some time to find what I need.",
-        "pt-BR": "[{0}]\nParece que há alguns livros contábeis aqui. Vou dar uma olhada…\nTem muita informação, então vai levar algum tempo para encontrar o que procuro.",
+        "pt-BR": "[{0}]\nParece que há alguns livros contábeis aqui. Vou dar uma olhada...\nTem muita informação, então vai levar algum tempo para encontrar o que procuro.",
         "es-ES": "[{0}]\nHay unos objetos que parecen libros contables. ¿Los reviso?\nHay mucha información, parece que tomará algo de tiempo encontrar lo que busco."
     },
     "R+wHDg": {
@@ -1321,7 +1321,7 @@
     },
     "SOwHDg": {
         "en-US": "[{0}]\nCould I use this somehow? Maybe I should take it…",
-        "pt-BR": "[{0}]\nTalvez eu possa usar isto. Será que devo levar…?",
+        "pt-BR": "[{0}]\nTalvez eu possa usar isto. Será que devo levar...?",
         "es-ES": "[{0}]\n¿Será que esto me servirá? Mejor me lo llevo..."
     },
     "SewHDg": {
@@ -1331,7 +1331,7 @@
     },
     "SuwHDg": {
         "en-US": "[{0}]\nThere are what look like ledgers here. Should I take a look…",
-        "pt-BR": "[{0}]\nHá alguns objetos que parecem ser livros contábeis. Vou dar uma olhada…",
+        "pt-BR": "[{0}]\nHá alguns objetos que parecem ser livros contábeis. Vou dar uma olhada...",
         "es-ES": "[{0}]\nHay unos objetos que parecen libros contables. ¿Los reviso?"
     },
     "S+wHDg": {
@@ -1346,12 +1346,12 @@
     },
     "TewHDg": {
         "en-US": "[{0}]\n(Maybe I should casually linger nearby and pretend I'm just an ordinary Rgan passing by…. Fortunately, they're too busy talking among themselves to pay attention to me.)",
-        "pt-BR": "[{0}]\n(Será que devo ficar por perto tranquilamente, fingindo ser um Rgan comum que estava apenas passando…. Felizmente, estão ocupados conversando entre si e não estão prestando atenção em mim.)",
+        "pt-BR": "[{0}]\n(Será que devo ficar por perto tranquilamente, fingindo ser um Rgan comum que estava apenas passando.... Felizmente, estão ocupados conversando entre si e não estão prestando atenção em mim.)",
         "es-ES": "[{0}]\n(¿Debería merodear tranquilamente por aquí fingiendo ser un Rgan? Por suerte, están demasiado ocupados hablando entre ellos como para prestarme atención.)"
     },
     "TuwHDg": {
         "en-US": "[Rgan Guard Captain]\nAh~ Lord Jörmungandr scolded me again. Being a guard is tough, seriously.",
-        "pt-BR": "[Capitão da Guarda Rgan]\nAh~ Lorde Jormungand brigou comigo de novo. Ser da guarda é difícil mesmo.",
+        "pt-BR": "[Capitão da Guarda Rgan]\nAh~ Yugrungand brigou comigo de novo. Ser da guarda é difícil mesmo.",
         "es-ES": "[Capitán de la Guardia Rgan]\nEl señor Yugrungand volvió a regañarme. Ser parte de la guardia sí que es difícil."
     },
     "T+wHDg": {
@@ -1361,7 +1361,7 @@
     },
     "UOwHDg": {
         "en-US": "[Rgan Guard Captain]\nWell, it's not really something I should be telling you guys… It's just that there aren't enough people assigned to Lord Rasgand's residence.",
-        "pt-BR": "[Capitão da Guarda Rgan]\nBem, não é algo que eu devria contar para vocês… Ah, é que disseram que não há funcionários suficiente designados para a residência de Lorde Lasgand.",
+        "pt-BR": "[Capitão da Guarda Rgan]\nBem, não é algo que eu deveria contar para vocês... Ah, é que disseram que não há funcionários suficiente designados para a residência de Lorde Ragand.",
         "es-ES": "[Capitán de la Guardia Rgan]\nBueno, no es algo que deba contarles a ustedes... dice que hay muy poco personal asignado a la residencia de Ragand."
     },
     "UewHDg": {
@@ -1381,7 +1381,7 @@
     },
     "VOwHDg": {
         "en-US": "[Rgan Guard Captain]\nLord Rasgand seems to trust that human… but Lord Jörmungandr doesn't.",
-        "pt-BR": "[Capitão da Guarda Rgan]\nLorde Ragand parece confiar naquele humano… mas Jormungand não pensa da mesma forma.",
+        "pt-BR": "[Capitão da Guarda Rgan]\nLorde Ragand parece confiar naquele humano... mas Yugrungand não pensa da mesma forma.",
         "es-ES": "[Capitán de la Guardia Rgan]\nParece que el señor Ragand confía en ese humano… pero el señor Yugrungand no piensa igual."
     },
     "VewHDg": {
@@ -1426,7 +1426,7 @@
     },
     "XewHDg": {
         "en-US": "Jjaerorong",
-        "pt-BR": "Jjaerorong",
+        "pt-BR": "Jaerorong",
         "es-ES": "Jjaerorong"
     },
     "XuwHDg": {
@@ -1436,7 +1436,7 @@
     },
     "X+wHDg": {
         "en-US": "[Jjaerorong]\nHuh, what am I eating? Ice Snack. It's good. Want one?",
-        "pt-BR": "[Jaerorong]\nHã, quer saber o que estou comendo? Doce de Gelo. É gostoso. Quer um também?",
+        "pt-BR": "[Jaerorong]\nHã, quer saber o que estou comendo? Petisco de Gelo. É gostoso. Quer um também?",
         "es-ES": "[Jaerorong]\n¿Eh? ¿Que qué estoy comiendo? Galleta Helada. Está rica. ¿Quieres una?"
     },
     "YOwHDg": {
@@ -1471,7 +1471,7 @@
     },
     "ZuwHDg": {
         "en-US": "[{0}]\n(I can just say I took it from some wandering Windcys…. Let's bring it to <NAVI>[Jungkea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
-        "pt-BR": "[{0}]\n(Posso dizer que tirei isso dos Neventos que estavam andando por aí…. Vou levar para <NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
+        "pt-BR": "[{0}]\n(Posso dizer que tirei isso dos Neventos que estavam andando por aí.... Vou levar para <NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
         "es-ES": "[{0}]\n(Puedo decir que se lo quité a unos Neviento que andaban por ahí... Se lo voy a llevar a <NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)"
     },
     "Z+wHDg": {
@@ -1481,7 +1481,7 @@
     },
     "aOwHDg": {
         "en-US": "[Jjaerorong]\nOh, what's up? Want some more Ice Snack?",
-        "pt-BR": "[Jaerorong]\nAh, o que foi? Quer comer mais Doce Gelado?",
+        "pt-BR": "[Jaerorong]\nAh, o que foi? Quer comer mais Petisco de Gelo?",
         "es-ES": "[Jaerorong]\nOh, ¿qué pasa? ¿Quieres comer más Galleta Helada?"
     },
     "aewHDg": {
@@ -1511,7 +1511,7 @@
     },
     "buwHDg": {
         "en-US": "[Jjaerorong]\nDid Jjaerorong eat too much Ice Snack?\nI think I can feel my esophagus freezing.",
-        "pt-BR": "[Jaerorong]\nSerá que Jaerorong comeu Doce Gelado demais?\nAcho que consigo sentir meu esôfago congelando.",
+        "pt-BR": "[Jaerorong]\nSerá que Jaerorong comeu Petisco de Gelo demais?\nAcho que consigo sentir meu esôfago congelando.",
         "es-ES": "[Jaerorong]\n¿Será que comí muchas Galletas Heladas?\nSiento cómo se me congela la garganta."
     },
     "b+wHDg": {
@@ -1526,17 +1526,17 @@
     },
     "cewHDg": {
         "en-US": "[Wirorong]\nCrunch, crunch.\nAh, delicious. Ice Snack really is the best.",
-        "pt-BR": "[Wirorong]\nCroc, croc.\nAh, que delícia. Doce Gelado é mesmo o melhor.",
+        "pt-BR": "[Wirorong]\nCroc, croc.\nAh, que delícia. Petisco de Gelo é mesmo o melhor.",
         "es-ES": "[Wirorung]\n*masticando*\nQué rico, sin duda las Galletas Heladas son lo mejor."
     },
     "cuwHDg": {
         "en-US": "[Wirorong]\nCrunch, crunch, munch, munch….\nWhy are you staring at me like that? Interested in Windcy's special Ice Snack?",
-        "pt-BR": "[Wirorong]\nCroc, creck….\nPor que está me olhando assim? Tem interesse no Doce Gelado especial dos Neventos?",
+        "pt-BR": "[Wirorong]\nCroc, creck....\nPor que está me olhando assim? Tem interesse no Petisco de Gelo especial dos Neventos?",
         "es-ES": "[Wirorung]\n*masticando*\n¿Por qué me miras así? ¿Te interesan las Galletas Heladas?"
     },
     "c+wHDg": {
         "en-US": "Say you're not interested.",
-        "pt-BR": "Dizer que não tem interesse.",
+        "pt-BR": "Não tenho interesse.",
         "es-ES": "Dices que no."
     },
     "dOwHDg": {
@@ -1556,12 +1556,12 @@
     },
     "d+wHDg": {
         "en-US": "[{0}]\n(I can just say I snatched it from a wandering Windcy…. Let's take it to <NAVI>[Jungkhea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
-        "pt-BR": "[{0}]\n(Posso dizer que tirei isso dos Neventos que estavam andando por aí…. Vou levar para <NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
+        "pt-BR": "[{0}]\n(Posso dizer que tirei isso dos Neventos que estavam andando por aí.... Vou levar para <NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)",
         "es-ES": "[{0}]\n(Podría decir que se lo quité a un Neviento que andaba por ahí... Se la llevaré a<NAVI>[Juncea]<INFO>jor_nest,31,140,0,101,0</INFO></NAVI>.)"
     },
     "eOwHDg": {
         "en-US": "[Wirorong]\nCrunch, crunch, munch…\nGeez, are you going to keep staring at me?",
-        "pt-BR": "[Wirorong]\nCroc, creck…\nAh, fala sério, vai continuar me encarando?",
+        "pt-BR": "[Wirorong]\nCroc, creck...\nAh, fala sério, vai continuar me encarando?",
         "es-ES": "[Wirorung]\n*masticando*\n¿Vas a seguir mirándome?"
     },
     "eewHDg": {
@@ -1571,7 +1571,7 @@
     },
     "euwHDg": {
         "en-US": "Look away.",
-        "pt-BR": "Desviar o olhar.",
+        "pt-BR": "Ignorar.",
         "es-ES": "Desvía la mirada."
     },
     "e+wHDg": {
@@ -1596,7 +1596,7 @@
     },
     "f+wHDg": {
         "en-US": "[Wirorong]\nThis Ice Snack is amazing, right?\nIt's a recipe Professor Varmundt gave us.",
-        "pt-BR": "[Wirorong]\nEste Doce Gelado é incrível, não é?\nÉ uma receita que o professor Varmundt passou para a gente.",
+        "pt-BR": "[Wirorong]\nEste Petisco de Gelo é incrível, não é?\nÉ uma receita que o professor Varmunt passou para a gente.",
         "es-ES": "[Wirorung]\nLa Galleta Helada es increíble, ¿no?\nEs una receta que nos dio el profesor Varmunt."
     },
     "gOwHDg": {
@@ -1606,7 +1606,7 @@
     },
     "gewHDg": {
         "en-US": "[Leizi]\nStaying transformed as a Rgan really gets uncomfortable… I feel much better now that I've changed back.",
-        "pt-BR": "[Nalandro]\nFicar transformado em Rgan é sufocante mesmo… Agora que desfiz a transformação, estou me sentindo bem melhor.",
+        "pt-BR": "[Nalandro]\nFicar transformado em Rgan é sufocante mesmo... Agora que desfiz a transformação, estou me sentindo bem melhor.",
         "es-ES": "[Lazy]\nEstar transformado en Rgan es bastante incómodo... Ahora que deshice la transformación, me siento mucho mejor."
     },
     "guwHDg": {
@@ -1631,12 +1631,12 @@
     },
     "huwHDg": {
         "en-US": "[Leizi]\nReally? Then she'd have even more reason to hold a grudge.\nNow we just need to win Jungkhea over….",
-        "pt-BR": "[Nalandro]\nÉ mesmo? Então ela tem ainda mais motivos para guardar rancor.\nAgora só precisamos convencer a Juncea….",
+        "pt-BR": "[Nalandro]\nÉ mesmo? Então ela tem ainda mais motivos para guardar rancor.\nAgora só precisamos convencer a Juncea....",
         "es-ES": "[Lazy]\nEntonces tendrá más motivos para guardarle rencor.\nAhora solo falta ganarnos a Juncea..."
     },
     "h+wHDg": {
         "en-US": "[Miriam]\nThings are going well for both of you, right?\nI've heard how things are going with Leizi… but how about you, Adventurer?",
-        "pt-BR": "[Miriam]\nEstá dando tudo certo para vocês dois, não está?\nJá ouvi o que aconteceu com o Nalandro… E com você, viajante?",
+        "pt-BR": "[Miriam]\nEstá dando tudo certo para vocês dois, não está?\nJá ouvi o que aconteceu com o Nalandro... E com você, viajante?",
         "es-ES": "[Miriam]\nTodo va bien para ambos, ¿verdad?\nYa escuché lo de Lazy... ¿Y tú?"
     },
     "iOwHDg": {
@@ -1691,12 +1691,12 @@
     },
     "kuwHDg": {
         "en-US": "[Leizi]\nLet's convince Jungkhea first.\nIf persuasion doesn't work, then even by somewhat forceful means… you know what I mean, right?",
-        "pt-BR": "[Nalandro]\nVamos convencer Juncea primeiro.\nSe não conseguirmos convencê-la, teremos que usar métodos um pouco mais coercitivos… Você sabe o que quero dizer, não sabe?",
+        "pt-BR": "[Nalandro]\nVamos convencer Juncea primeiro.\nSe não conseguirmos convencê-la, teremos que usar métodos um pouco mais coercitivos... Você sabe o que quero dizer, não sabe?",
         "es-ES": "[Lazy]\nHay que convencer primero a Juncea.\nSi no la podemos convencer, debemos recurrir a acciones un poco más... cuestionables. Sabes a lo que me refiero, ¿no?"
     },
     "k+wHDg": {
         "en-US": "[Miriam]\nSo we have to bring her here one way or another.\nIf you use the Rgan Transformation Scroll, you'll attract less attention whether you persuade her or use force.",
-        "pt-BR": "[Miriam]\nEntão precisamos trazê-la para cá de qualquer jeito.\nSe usarmos o Pergaminho de Transformação em Rgan, chamaremos menos atenção, seja tentando convencê-la ou usando métodos mais coercitivos.",
+        "pt-BR": "[Miriam]\nEntão precisamos trazê-la para cá de qualquer jeito.\nSe usarmos o Disfarce de Rgan, chamaremos menos atenção, seja tentando convencê-la ou usando métodos mais coercitivos.",
         "es-ES": "[Miriam]\nEntonces tenemos que traerla de una forma u otra.\nSi usamos Pergamino de Transformación, llamaremos menos la atención. Hay que ser un poco más persuasivos."
     },
     "lOwHDg": {
@@ -1781,7 +1781,7 @@
     },
     "pOwHDg": {
         "en-US": "[Arorong]\nI prepared something for Adventurers like you.\nA thrilling mock battle against simulation-data Jungkhea.",
-        "pt-BR": "[Arorong]\nPreparei algo para aventureiros como você.\nUma emocionante batalha simulada contra os dados de simulação de Juncea.",
+        "pt-BR": "[Arorong]\nPreparei algo para viajantes como você.\nUma emocionante batalha contra os dados de simulação de Juncea.",
         "es-ES": "[Arorong]\nPreparé esto para alguien como tú.\nUn emocionante combate simulado contra Juncea de Simulación."
     },
     "pewHDg": {

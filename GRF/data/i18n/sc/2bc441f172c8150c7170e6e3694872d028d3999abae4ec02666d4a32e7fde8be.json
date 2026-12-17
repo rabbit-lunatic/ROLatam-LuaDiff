@@ -1292,7 +1292,7 @@
     "ojig": {
         "en-US": "[Hullaris]\nNow, I know that you probably\nhave things to do, but might\nI suggest that you visit the\ntown of Al De Baran? There's\na man there that can tell you\nabout the Slate of Muriniel.",
         "pt-BR": "[Hullaris]\nAgora, eu sei que você provavelmente\ntem coisas para fazer, mas será que\nsugerir que você visite a\ncidade de Al De Baran?\nHá um homem lá que pode lhe contar\nsobre o selo de Muriniel.",
-        "es-ES": "[Hullaris]\nSé que probablemente\ntengas cosas que hacer, pero ¿puedo\nsugerirte que visites el\npueblo de Aldebaran? Allí \nhay un hombre que puede contarte sobre\nla Pizarra de Muriniel."
+        "es-ES": "[Hullaris]\nSé que probablemente\ntengas cosas que hacer, pero ¿puedo\nsugerirte que visites el\npueblo de Al De Baran? Allí \nhay un hombre que puede contarte sobre\nla Pizarra de Muriniel."
     },
     "ozig": {
         "en-US": "[Hullaris]\nYou've already eaten the\nAwakening Stone, so you may\nas well obtain the other things\nthat you need to earn one of\nthe three forbidden swords.\nIt's just a thought...",
@@ -1397,7 +1397,7 @@
     "tzig": {
         "en-US": "[Nigirboran]\nLet's see... After you\nspeak to Hullaris, you\nshould go to Al De Baran\nand find someone named\n^3355FFMeteurengut^000000 to learn about\nthe Slate of Muriniel.",
         "pt-BR": "[Nigirboran]\nVamos ver... Depois que você\nfalar com Hullaris, você\ndeve ir para Al De Baran\ne encontrar alguém chamado\n^3355FFMeteurengut^000000 para saber mais sobre\no Slate of Muriniel.",
-        "es-ES": "[Nigirboran]\nVeamos... Luego de\nhablar con Hullaris,\ndeberías ir a Aldebaran\ny encontrar a una persona llamada\n^3355FFMeteurengut^000000 para saber más sobre\nla Pizarra de Muriniel."
+        "es-ES": "[Nigirboran]\nVeamos... Luego de\nhablar con Hullaris,\ndeberías ir a Al De Baran\ny encontrar a una persona llamada\n^3355FFMeteurengut^000000 para saber más sobre\nla Pizarra de Muriniel."
     },
     "uDig": {
         "en-US": "[Nigirboran]\nAnyway, I wish you\nthe best of luck in\naccomplishing your\ngoals. Godspeed...",
@@ -1427,7 +1427,7 @@
     "vTig": {
         "en-US": "[Nigirboran]\nSomewhere in ^3355FFAl De Baran^000000,\nyou'll find a man named\n^3355FFMeteurengut^000000. He should be\nable to help you learn more\nabout the Slate of Muriniel.",
         "pt-BR": "[Nigirboran]\nEm algum lugar em ^3355FFAl De Baran^000000,\nvocê encontrará um homem chamado\n^3355FFMeteurengut^000000. Ele deve ser\ncapaz de ajudá-lo a saber mais\nsobre Slate of Muriniel.",
-        "es-ES": "[Nigirboran]\nEn algún lugar de ^3355FFAldebaran^000000,\nencontrarás a un hombre llamado\n^3355FFMeteurengut^000000. Él debería ser\ncapaz de ayudarte a aprender más sobre\nla Pizarra de Muriniel."
+        "es-ES": "[Nigirboran]\nEn algún lugar de ^3355FFAl De Baran^000000,\nencontrarás a un hombre llamado\n^3355FFMeteurengut^000000. Él debería ser\ncapaz de ayudarte a aprender más sobre\nla Pizarra de Muriniel."
     },
     "vjig": {
         "en-US": "[Nigirboran]\nOh... Hello there.\nI guess you could say\nthat I'm something of\na trainer here in Comodo.\nMy name is Nigirboran.\nI know it's hard to say...",
@@ -1497,7 +1497,7 @@
     "yzig": {
         "en-US": "[Meteurengut]\nWould you please bring me\n^3355FF1 Cobweb^000000? You can obtain\nthem by slaying spiders in\nMuriniel Pass which is on the\nway to Al De Baran from here.",
         "pt-BR": "[Meteurengut]\nPoderia me trazer\n^3355FF1 Teia de aranha^000000? Você pode obtê-las\nao matar aranhas em\nMuriniel Pass, que fica no caminho\ncaminho para Al De Baran a partir daqui.",
-        "es-ES": "[Meteurengut]\n¿Podrías traerme\n^3355FF1Telaraña^000000? Puedes obtenerlas\nmatando Arañas en\nel Paso de Muriniel que queda\nde camino a Aldebaran desde aquí."
+        "es-ES": "[Meteurengut]\n¿Podrías traerme\n^3355FF1Telaraña^000000? Puedes obtenerlas\nmatando Arañas en\nel Paso de Muriniel que queda\nde camino a Al De Baran desde aquí."
     },
     "zDig": {
         "en-US": "[Meteurengut]\nI'd have asked for it\nsooner, but I need to prepare\nall of these stones, and I need\nthe freshest Cobwebs I can get.\nI'll make sure that these stones^FFFFFF  ^000000 are ready when you return.",
@@ -1757,7 +1757,7 @@
     "/zig": {
         "en-US": "[Won]\nThe first Sage that you\nmust visit is ^3355FFSage Yklah^000000\nin the city of ^3355FFJuno^000000 in the\nSchwartzwald Republic.\nYour quest to obtain a\ndoomed sword isn't over yet...",
         "pt-BR": "[Ganhou]\nO primeiro Sábio que você\ndeve visitar é ^3355FFSage Yklah^000000\nna cidade de ^3355FFJuno^000000 na\nRepública de Schwartzwald.\nSua busca para obter uma\nespada condenada ainda não acabou...",
-        "es-ES": "[Won]\nEl primer Sabio que\ndebes visitar es el ^3355FFSabio Yklah^000000\nen la ciudad de ^3355FFJuno^000000, en la\nRepública de Schwarzwald.\nTu misión para obtener una\nespada condenada aún no se acaba..."
+        "es-ES": "[Won]\nEl primer Sabio que\ndebes visitar es el ^3355FFSabio Yklah^000000\nen la ciudad de ^3355FFJuno^000000, en la\nRepública de Schwartzwald.\nTu misión para obtener una\nespada condenada aún no se acaba..."
     },
     "ADmg": {
         "en-US": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5",

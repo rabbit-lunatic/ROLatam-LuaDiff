@@ -717,12 +717,12 @@
     "73EjAQ": {
         "en-US": "[Hianna]\nThe Schwartzwald Republic\nrequested me to send some\nDancers for some party, but\nI don't have enough guards\nto protect them on their\nway over there.",
         "pt-BR": "[Hianna]\nA República de Schwartzwald\nme pediu para enviar algumas\nOdaliscas para uma festa, mas\nnão tenho guardas suficientes\npara protegê-las em seu\ncaminho até lá.",
-        "es-ES": "[Hianna]\nLa República de Schwarzwald\nme pidió que le enviara\nBailarinas para una fiesta,\npero no tengo tantos guardias\npara protegerlas en su\nviaje."
+        "es-ES": "[Hianna]\nLa República de Schwartzwald\nme pidió que le enviara\nBailarinas para una fiesta,\npero no tengo tantos guardias\npara protegerlas en su\nviaje."
     },
     "8HEjAQ": {
         "en-US": "[Hianna]\nIf you act as bodyguard\nto my Dancers on the way\nto the Schwartzwald Republic,\nI'll lend you my Megaphone\nonce you come back. So...\nHow does that sound?",
         "pt-BR": "[Hianna]\nSe você atuar como guarda-costas\npara minhas Odaliscas no caminho\npara a República de Schwartzwald,\neu emprestarei meu megafone\nquando você voltar. Então...\nO que acha disso?",
-        "es-ES": "[Hianna]\nSi haces de guardaespaldas\nde mis Bailarinas hasta\nla República de Schwarzwald,\nte presto mi Megáfono\ncuando vuelvas. Así que...\n¿Qué te parece?"
+        "es-ES": "[Hianna]\nSi haces de guardaespaldas\nde mis Bailarinas hasta\nla República de Schwartzwald,\nte presto mi Megáfono\ncuando vuelvas. Así que...\n¿Qué te parece?"
     },
     "8XEjAQ": {
         "en-US": "Sounds good.",
@@ -737,7 +737,7 @@
     "83EjAQ": {
         "en-US": "[Hianna]\nI'm glad you agree~\nOkay, the Dancers are\nwaiting at the entrance,\nso bring them over to the\nSchwartzwald Republic as\nsoon as you're ready.",
         "pt-BR": "[Hianna]\nFico feliz que você concordou.\nCerto, as Odaliscas estão\nesperando na entrada,\nportanto, leve-as para a\nRepública de Schwartzwald assim que\nvocê estiver pronto.",
-        "es-ES": "[Hianna]\nMe alegra que estés de acuerdo.\nBien, las Bailarinas están\nesperando en la entrada,\nasí que llévalas a la\nRepública de Schwarzwald\nen cuanto puedas."
+        "es-ES": "[Hianna]\nMe alegra que estés de acuerdo.\nBien, las Bailarinas están\nesperando en la entrada,\nasí que llévalas a la\nRepública de Schwartzwald\nen cuanto puedas."
     },
     "9HEjAQ": {
         "en-US": "[Hianna]\nSo... I guess you\ndidn't need that\nMegaphone as\nbadly as I thought.",
@@ -752,7 +752,7 @@
     "9nEjAQ": {
         "en-US": "[Hianna]\nWhat are you still doing\nhere? Shouldn't you be\nescorting the Dancers to\nthe Schwaltvalt Republic\nalready? Get a move on~",
         "pt-BR": "[Hianna]\nO que você ainda está fazendo\naqui? Já não deveria estar\nescoltando as Odaliscas para\na República de Schwaltvalt?\nSe apresse!",
-        "es-ES": "[Hianna]\n¿Qué haces todavía\naquí? ¿No deberías estar\nescoltando a las Bailarinas hasta\nla República de Schwarzwald\n? Muévete."
+        "es-ES": "[Hianna]\n¿Qué haces todavía\naquí? ¿No deberías estar\nescoltando a las Bailarinas hasta\nla República de Schwartzwald\n? Muévete."
     },
     "93EjAQ": {
         "en-US": "[Hianna]\nThanks for all your\nhard work. The Dancers\ntold me that you did a good\njob escorting them. Now...\nDo you have the money?",
@@ -777,7 +777,7 @@
     "+3EjAQ": {
         "en-US": "[Hianna]\nThanks for escorting\nmy Dancers over to the\nSchwartzwald Republic.\nAnything I can help\nyou with today?",
         "pt-BR": "[Hianna]\nObrigado por escoltar minhas Odaliscas até a\nRepública de Schwartzwald.\nPosso ajudar você em alguma coisa\nhoje?",
-        "es-ES": "[Hianna]\nGracias por escoltar\na mis Bailarinas hasta\nla República de Schwarzwald.\n¿Necesitas ayuda\ncon algo hoy?"
+        "es-ES": "[Hianna]\nGracias por escoltar\na mis Bailarinas hasta\nla República de Schwartzwald.\n¿Necesitas ayuda\ncon algo hoy?"
     },
     "/HEjAQ": {
         "en-US": "I'd like another Megaphone.",
@@ -882,7 +882,7 @@
     "EHIjAQ": {
         "en-US": "[Dancer]\nI've performed at many\nvenues, but this is the\nfrist time I'll be dancing\nin the Schwartzwald Republic.\nThis is also my first time on\nan airship. How exciting!",
         "pt-BR": "[Odalisca]\nJá me apresentei em muitos\nlocais, mas esta é a\nprimeira vez que estarei dançando\nna República de Schwartzwald.\nEsta também é minha primeira vez\nem um aeroplano. Que emocionante!",
-        "es-ES": "[Bailarina]\nYa actué en muchos\nlugares, pero esta es la\nprimera vez que bailaré \nen la República de Schwarzwald.\nTambién es mi primera vez en\nuna aeronave. ¡Qué emocionante!"
+        "es-ES": "[Bailarina]\nYa actué en muchos\nlugares, pero esta es la\nprimera vez que bailaré \nen la República de Schwartzwald.\nTambién es mi primera vez en\nuna aeronave. ¡Qué emocionante!"
     },
     "EXIjAQ": {
         "en-US": "[Dancer]\nTraveling is really\nthrilling... It's almost as\nfun as dancing on stage~",
@@ -892,7 +892,7 @@
     "EnIjAQ": {
         "en-US": "[Dancer]\nThis is the first time that\nthe Schwartzwald Republic\nrequested a performance\nfrom us. Isn't that amazing?\nI guess we earned a reputation\noverseas. I'll do my best!",
         "pt-BR": "[Odalisca]\nEsta é a primeira vez que a\na República de Schwartzwald\nsolicitou uma apresentação\nnossa. Isso não é incrível?\nAcho que ganhamos uma reputação\nno exterior. Farei o meu melhor!",
-        "es-ES": "[Bailarina]\nEs la primera vez que\nla República de Schwarzwald\nnos pide una\nactuación. ¿No es increíble?\nParece que ganamos reputación en\nel extranjero. ¡Lo daré todo!"
+        "es-ES": "[Bailarina]\nEs la primera vez que\nla República de Schwartzwald\nnos pide una\nactuación. ¿No es increíble?\nParece que ganamos reputación en\nel extranjero. ¡Lo daré todo!"
     },
     "E3IjAQ": {
         "en-US": "[Airship Announcement]\nWe will be arriving\nin Einbroch shortly.\nPassengers to Einbroch,\nplease get ready to land.",

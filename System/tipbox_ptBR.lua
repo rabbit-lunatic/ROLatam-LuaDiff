@@ -845,6 +845,49 @@ tbl_string = {
 			}
 		}
 	},
+	[90] = {
+		Title = "Verificar sua posição#coordenadas,minimapa",
+		Page = {
+			[1] = {
+				[1] = "Você pode saber a posição exata em que seu personagem está agora.",
+				[2] = "Confira as coordenadas na parte inferior do minimapa, ou use o comando /where para ver o mapa e as coordenadas em que você está.",
+				[3] = "",
+				[4] = "<TIPBOX>>Mapa-múndi<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[92] = {
+		Title = "Cartas#monstro,carta,álbum de cartas,soquete,encantamento",
+		Page = {
+			[1] = {
+				[1] = "Você pode obter cartas ao caçar monstros, completar missões ou abrir caixas que contenham itens.",
+				[2] = "Ao clicar duas vezes em uma carta obtida, é exibida a lista de itens em que ela pode ser equipada. Ao selecionar o item desejado, a carta é equipada a partir do soquete vazio mais à esquerda.",
+				[3] = "O equipamento deve estar desequipado, e os locais onde a carta pode ser equipada podem ser conferidos nas informações do item da carta.",
+				[4] = "",
+				[5] = "<TIPBOX>>Remoção de cartas<INFO>93</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[93] = {
+		Title = "Remoção de cartas#remoção de carta,soquete,lubrificante,silit pong,malangdo,richard",
+		Page = {
+			[1] = {
+				[1] = "Quer equipar em outro item uma carta que já foi equipada? Então não hesite, procure por mim!",
+				[2] = "",
+				[3] = "> Custo de remoção de cartas comuns",
+				[4] = "<ITEM>[Lubrificante Refinado]<INFO>25239</INFO></ITEM>",
+				[5] = "<ITEM>[Lubrificante Básico]<INFO>25238</INFO></ITEM>",
+				[6] = "Escolha um destes três para remover: os dois lubrificantes acima ou ^009999[100.000 zeny]^000000. Claro que a chance de sucesso é maior com o Lubrificante Refinado.",
+				[7] = "",
+				[8] = "> Custo de remoção de cartas de chefe",
+				[9] = "<ITEM>[Óleo Removedor Especial]<INFO>6443</INFO></ITEM>",
+				[10] = "",
+				[11] = "Para mais detalhes, consulte <NAVI>[Richard]<INFO>malangdo,220,160,0,101,0</INFO></NAVI> em Malangdo."
+			}
+		}
+	},
 	[96] = {
 		Title = "Status de Atributo#stat,status",
 		Page = {
@@ -1181,6 +1224,45 @@ tbl_string = {
 				[8] = "<TIPBOX>>Configuração de Efeitos<INFO>143</INFO></TIPBOX>",
 				[9] = "<TIPBOX>>Janela de Opções do Jogo<INFO>32</INFO></TIPBOX>",
 				[10] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[900] = {
+		Title = "Mapa-múndi#map",
+		Page = {
+			[1] = {
+				[1] = "Clique em ^4d4dff'Ver Mundo'^000000 no ícone do menu ou use o atalho ^4d4dffCtrl + `^000000 para abrir o mapa-múndi. Também é possível abri-lo pelo botão no canto inferior direito do minimapa.",
+				[2] = "^663399◈Marque a caixa de monstros no mapa-múndi ou pressione a tecla Tab para ver a distribuição de níveis dos monstros do campo.^000000",
+				[3] = "",
+				[4] = "<TIPBOX>>Mover pelo mundo<INFO>901</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Navegação<INFO>902</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Verificar sua posição<INFO>90</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[901] = {
+		Title = "Mover pelo mundo",
+		Page = {
+			[1] = {
+				[1] = "No mapa-múndi, selecione a região para onde deseja ir e use a ^4d4dffnavegação^000000 para ir diretamente, ou use um ^4d4dffbilhete de viagem mundial ou moedas específicas^000000 para se mover instantaneamente. Viagens entre cidades podem ser feitas por serviços de transporte como Kafra e dirigíveis. Você pode conferir as rotas disponíveis entre cidades no mapa-múndi.",
+				[2] = "",
+				[3] = "<TIPBOX>>Mapa-múndi<INFO>900</INFO></TIPBOX>",
+				[4] = "<TIPBOX>>Navegação<INFO>902</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[902] = {
+		Title = "Navegação#navegação,campo de caça,npc,monstro,busca",
+		Page = {
+			[1] = {
+				[1] = "Você pode selecionar diretamente no mapa-múndi a região para onde deseja ir, ou ativar a navegação no ícone do menu para receber a rota até o local desejado.",
+				[2] = "Use a busca da navegação para encontrar campos, monstros, NPCs específicos e mais.",
+				[3] = "",
+				[4] = "<TIPBOX>>Mapa-múndi<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Mover pelo mundo<INFO>901</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -1619,80 +1701,80 @@ tbl_string = {
 		}
 	},
 	[4110] = {
-		Title = "Ep17.1 Ilusão, série OS#Cor Coração Peça acessória da arma danificada",
+		Title = "Ep17.1 Ilusión, série OS#Cor Coração Peça acessória da arma danificada",
 		Page = {
 			[1] = {
-				[1] = "Ao avançar no episódio, você pode trocar os itens adquiridos <ITEM>[Arma Danificada]<INFO>25668</INFO></ITEM> e <ITEM>[Núcleo Core OS]<INFO>25723</INFO></ITEM> por diversos itens úteis na área especial de contenção, Cor.",
+				[1] = "Ao avançar no episódio, você pode trocar os itens adquiridos <ITEM>[Arma Danificada]<INFO>25668</INFO></ITEM> e <ITEM>[Núcleo COR]<INFO>25723</INFO></ITEM> por diversos itens úteis na área especial de contenção, Cor.",
 				[2] = "",
 				[3] = "^663399§ Local de Troca^000000",
 				[4] = "><NAVI>[Rebellion]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>",
 				[5] = "",
-				[6] = "^663399§ Série Ilusão^000000",
-				[7] = ">Troque por <ITEM>[Núcleo Core OS]<INFO>25723</INFO></ITEM>.",
-				[8] = "<ITEM>[Armadura de Ilusão Tipo A]<INFO>15376</INFO></ITEM>",
-				[9] = "<ITEM>[Armadura de Ilusão Tipo B]<INFO>15377</INFO></ITEM>",
-				[10] = "<ITEM>[Asa de Motor de Ilusão Tipo A]<INFO>20933</INFO></ITEM>",
-				[11] = "<ITEM>[Asa de Motor de Ilusão Tipo B]<INFO>20934</INFO></ITEM>",
-				[12] = "<ITEM>[Perna de Ilusão Tipo A]<INFO>22196</INFO></ITEM>",
-				[13] = "<ITEM>[Perna de Ilusão Tipo B]<INFO>22197</INFO></ITEM>",
-				[14] = "<ITEM>[Propulsor de Ilusão R]<INFO>32207</INFO></ITEM>",
-				[15] = "<ITEM>[Propulsor de Ilusão L]<INFO>32208</INFO></ITEM>",
-				[16] = "<ITEM>[Chip de Batalha de Ilusão R]<INFO>32209</INFO></ITEM>",
-				[17] = "<ITEM>[Chip de Batalha de Ilusão L]<INFO>32210</INFO></ITEM>",
+				[6] = "^663399§ Série Ilusión^000000",
+				[7] = ">Troque por <ITEM>[Núcleo COR]<INFO>25723</INFO></ITEM>.",
+				[8] = "<ITEM>[Colete Ilusión A]<INFO>15376</INFO></ITEM>",
+				[9] = "<ITEM>[Colete Ilusión B]<INFO>15377</INFO></ITEM>",
+				[10] = "<ITEM>[Motor Ilusión A]<INFO>20933</INFO></ITEM>",
+				[11] = "<ITEM>[Motor Ilusión B]<INFO>20934</INFO></ITEM>",
+				[12] = "<ITEM>[Perna Ilusión A]<INFO>22196</INFO></ITEM>",
+				[13] = "<ITEM>[Perna Ilusión B]<INFO>22197</INFO></ITEM>",
+				[14] = "<ITEM>[Turbina Ilusión A]<INFO>32207</INFO></ITEM>",
+				[15] = "<ITEM>[Turbina Ilusión B]<INFO>32208</INFO></ITEM>",
+				[16] = "<ITEM>[Soquete Ilusión A]<INFO>32209</INFO></ITEM>",
+				[17] = "<ITEM>[Soquete Ilusión B]<INFO>32210</INFO></ITEM>",
 				[18] = "",
 				[19] = "^663399§ Série de Armas OS^000000",
-				[20] = ">Obtenha aleatoriamente uma das armas OS ao trocar <ITEM>[Componente Misterioso]<INFO>25669</INFO></ITEM> e <ITEM>[Arma Danificada]<INFO>25668</INFO></ITEM>.",
-				[21] = "<ITEM>[Rapier Canhão-OS]<INFO>13493</INFO></ITEM>",
-				[22] = "<ITEM>[Claymore de Feixe-OS]<INFO>21047</INFO></ITEM>",
-				[23] = "<ITEM>[Cajado Rutilus-OS]<INFO>26151</INFO></ITEM>",
-				[24] = "<ITEM>[Placa de Circuito-OS]<INFO>28629</INFO></ITEM>",
+				[20] = ">Obtenha aleatoriamente uma das armas OS ao trocar <ITEM>[Chip Misterioso]<INFO>25669</INFO></ITEM> e <ITEM>[Arma Danificada]<INFO>25668</INFO></ITEM>.",
+				[21] = "<ITEM>[Rapieira-OS]<INFO>13493</INFO></ITEM>",
+				[22] = "<ITEM>[Claymore-OS]<INFO>21047</INFO></ITEM>",
+				[23] = "<ITEM>[Rutilus-OS]<INFO>26151</INFO></ITEM>",
+				[24] = "<ITEM>[Placa-Mãe-OS]<INFO>28629</INFO></ITEM>",
 				[25] = "<ITEM>[Blasti-OS]<INFO>28136</INFO></ITEM>",
-				[26] = "<ITEM>[Buraco Zafir-OS]<INFO>16088</INFO></ITEM>",
-				[27] = "<ITEM>[Arco Virtual-OS]<INFO>18178</INFO></ITEM>",
+				[26] = "<ITEM>[Safira-OS]<INFO>16088</INFO></ITEM>",
+				[27] = "<ITEM>[Virtual-OS]<INFO>18178</INFO></ITEM>",
 				[28] = "<ITEM>[MH-P89-OS]<INFO>18179</INFO></ITEM>",
-				[29] = "<ITEM>[Moishura-OS]<INFO>28038</INFO></ITEM>",
-				[30] = "<ITEM>[Punho Ardente-OS]<INFO>1862</INFO></ITEM>",
+				[29] = "<ITEM>[Meuchler-OS]<INFO>28038</INFO></ITEM>",
+				[30] = "<ITEM>[Incendiária-OS]<INFO>1862</INFO></ITEM>",
 				[31] = "<ITEM>[HR-S55-OS]<INFO>28253</INFO></ITEM>",
 				[32] = "<ITEM>[Kuroiro-OS]<INFO>28755</INFO></ITEM>",
 				[33] = "<ITEM>[AC-B44-OS]<INFO>18180</INFO></ITEM>",
-				[34] = "<ITEM>[Lança de Impulso-OS]<INFO>32019</INFO></ITEM>",
-				[35] = "<ITEM>[Electric Fox-OS]<INFO>26164</INFO></ITEM>",
+				[34] = "<ITEM>[Propulsora-OS]<INFO>32019</INFO></ITEM>",
+				[35] = "<ITEM>[Eletricauda-OS]<INFO>26164</INFO></ITEM>",
 				[36] = "<ITEM>[Ultio-OS]<INFO>16089</INFO></ITEM>",
 				[37] = "",
-				[38] = "<TIPBOX>>Aparece no Ep17.1, Ilusão<INFO>7055</INFO></TIPBOX>",
+				[38] = "<TIPBOX>>Episódio 17.1, O Aparecimento da Ilusão<INFO>7055</INFO></TIPBOX>",
 				[39] = "<TIPBOX>>Recompensa do episódio<INFO>4107</INFO></TIPBOX>",
 				[40] = "<TIPBOX>>Ver lista de dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
 	[4111] = {
-		Title = "Ep17.2 Série Automática",
+		Title = "Ep17.2 Série Automatron",
 		Page = {
 			[1] = {
-				[1] = "Você pode trocar <ITEM>[Ticket de Varmundt]<INFO>1000103</INFO></ITEM> e <ITEM>[Cor Core]<INFO>1000104</INFO></ITEM>, obtidos durante o episódio, por vários itens úteis na pousada da Mansão de Varmundt.",
+				[1] = "Você pode trocar <ITEM>[Vale Varmida]<INFO>1000103</INFO></ITEM> e <ITEM>[Pedra-Sabão Mágica]<INFO>1000104</INFO></ITEM>, obtidos durante o episódio, por vários itens úteis na pousada da Mansão de Varmundt.",
 				[2] = "",
 				[3] = "^663399§Local de Troca^000000",
-				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Troca de Armadura Automática",
+				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Troca de Colete Automatron",
 				[5] = "»<NAVI>[Yecheong]<INFO>ba_in01,87,380,0,101,0</INFO></NAVI> Troca de Módulos e Dispositivos de Modificação",
-				[6] = "»<NAVI>[Cubrain]<INFO>ba_in01,87,376,0,101,0</INFO></NAVI> Loja de Cubos de Aprimoramento",
-				[7] = "»<NAVI>[Spiera]<INFO>ba_in01,87,373,0,101,0</INFO></NAVI> Troca de Módulos Automáticos",
+				[6] = "»<NAVI>[Cubrain]<INFO>ba_in01,87,376,0,101,0</INFO></NAVI> Loja de Refinadores",
+				[7] = "»<NAVI>[Spiera]<INFO>ba_in01,87,373,0,101,0</INFO></NAVI> Troca de Módulos Automatron",
 				[8] = "",
-				[9] = "^663399§Série Automática^000000",
-				[10] = "» Requer armadura Ilusão refinada em +9.",
-				[11] = "<ITEM>[Armadura Automática Tipo A]<INFO>450127</INFO></ITEM>",
-				[12] = "<ITEM>[Armadura Automática Tipo B]<INFO>450128</INFO></ITEM>",
-				[13] = "<ITEM>[Asa de Motor Automática Tipo A]<INFO>480020</INFO></ITEM>",
-				[14] = "<ITEM>[Asa de Motor Automática Tipo B]<INFO>480021</INFO></ITEM>",
-				[15] = "<ITEM>[Perna Automática Tipo A]<INFO>470022</INFO></ITEM>",
-				[16] = "<ITEM>[Perna Automática Tipo B]<INFO>470023</INFO></ITEM>",
-				[17] = "<ITEM>[Booster Automático R]<INFO>490024</INFO></ITEM>",
-				[18] = "<ITEM>[Booster Automático L]<INFO>490025</INFO></ITEM>",
-				[19] = "<ITEM>[Chip de Batalha Automático R]<INFO>490026</INFO></ITEM>",
-				[20] = "<ITEM>[Chip de Batalha Automático L]<INFO>490027</INFO></ITEM>",
+				[9] = "^663399§Série Automatron^000000",
+				[10] = "» Requer armadura Ilusión refinada em +9.",
+				[11] = "<ITEM>[Colete Automatron A]<INFO>450127</INFO></ITEM>",
+				[12] = "<ITEM>[Colete Automatron B]<INFO>450128</INFO></ITEM>",
+				[13] = "<ITEM>[Motor Automatron A]<INFO>480020</INFO></ITEM>",
+				[14] = "<ITEM>[Motor Automatron B]<INFO>480021</INFO></ITEM>",
+				[15] = "<ITEM>[Perna Automatron A]<INFO>470022</INFO></ITEM>",
+				[16] = "<ITEM>[Perna Automatron B]<INFO>470023</INFO></ITEM>",
+				[17] = "<ITEM>[Turbina Automatron A]<INFO>490024</INFO></ITEM>",
+				[18] = "<ITEM>[Turbina Automatron B]<INFO>490025</INFO></ITEM>",
+				[19] = "<ITEM>[Soquete Automatron A]<INFO>490026</INFO></ITEM>",
+				[20] = "<ITEM>[Soquete Automatron B]<INFO>490027</INFO></ITEM>",
 				[21] = "",
 				[22] = "^663399§Outros Itens^000000",
-				[23] = "<ITEM>[Cubo de Aprimoramento Ilusão]<INFO>100251</INFO></ITEM>",
-				[24] = "<ITEM>[Cubo de Aprimoramento Automático]<INFO>100252</INFO></ITEM>",
+				[23] = "<ITEM>[Refinador de Ilusión]<INFO>100251</INFO></ITEM>",
+				[24] = "<ITEM>[Refinador de Automatron]<INFO>100252</INFO></ITEM>",
 				[25] = "",
 				[26] = "<TIPBOX>»Episódio 17.2 Legado do Sábio<INFO>7068</INFO></TIPBOX>",
 				[27] = "<TIPBOX>»Recompensas de Episódio<INFO>4107</INFO></TIPBOX>",
@@ -3968,26 +4050,32 @@ tbl_string = {
 		Page = {
 			[1] = {
 				[1] = "Reúna Cartão Comemorativo de Leitura Completa do Livro de Ilusões, Marcador do Livro de Ilusões e os pertences dos personagens para trocá-los por Minimis, bonecos automáticos dos personagens.",
-				[2] = "",
+				[2] = " ",
 				[3] = "^663399§Local de Troca^000000",
-				[4] = "><NAVI>[Trocador de Lembranças Especiais]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
-				[5] = "",
+				[4] = "<NAVI>[Lembranças Especiais]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
+				[5] = " ",
 				[6] = "^663399§Lista de Minimis^000000",
-				[7] = "<ITEM>[Visual Minimi de Agnes]<INFO>410145</INFO></ITEM>",
-				[8] = "<TIPBOX>>A Jovem Nobre de Berço de Ouro Quer Viver em Paz.<INFO>4300</INFO></TIPBOX>",
-				[9] = "",
-				[10] = "<ITEM>[Visual Minimi de Debris]<INFO>410146</INFO></ITEM>",
-				[11] = "<TIPBOX>>Como Cultivar Plantas Ornamentais com Facilidade (Prática)<INFO>4303</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "<ITEM>[Visual Minimi de Elena Bolkova]<INFO>410147</INFO></ITEM>",
-				[14] = "<TIPBOX>>Elena Bolkova, a Grande Chama<INFO>4302</INFO></TIPBOX>",
-				[15] = "",
-				[16] = "<ITEM>[Visual Minimi de Eisen Werner]<INFO>410149</INFO></ITEM>",
-				[17] = "<ITEM>[Visual Minimi da IA Borboleta]<INFO>400280</INFO></ITEM>",
-				[18] = "<TIPBOX>>Registro de Fuga de um Cientista<INFO>4301</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "<TIPBOX>>Ver Coleção de Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
-				[21] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
+				[7] = "<TIPBOX>>A Jovem Nobre de Berço<INFO>4300</INFO></TIPBOX>",
+				[8] = "<TIPBOX>de Ouro Quer Viver em Paz.<INFO>4300</INFO></TIPBOX>",
+				[9] = "<ITEM>[Visual Minimi de Agnes]<INFO>410145</INFO></ITEM>",
+				[10] = " ",
+				[11] = "<TIPBOX>>Como Cultivar Plantas<INFO>4303</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Ornamentais com<INFO>4303</INFO></TIPBOX>",
+				[13] = "<TIPBOX>Facilidade (Prática)<INFO>4303</INFO></TIPBOX>",
+				[14] = "<ITEM>[Visual Minimi de Debris]<INFO>410146</INFO></ITEM>",
+				[15] = " ",
+				[16] = "<TIPBOX>>Elena Bolkova, a Grande Chama<INFO>4302</INFO></TIPBOX>",
+				[17] = "<ITEM>[Visual Minimi de Elena Bolkova]<INFO>410147</INFO></ITEM>",
+				[18] = "<ITEM>[Visual Minimi de Elumina]<INFO>410148</INFO></ITEM>",
+				[19] = " ",
+				[20] = "<TIPBOX>>Registro de Fuga<INFO>4301</INFO></TIPBOX>",
+				[21] = "<TIPBOX>de um Cientista<INFO>4301</INFO></TIPBOX>",
+				[22] = "<ITEM>[Visual Minimi de Eisen Werner]<INFO>410149</INFO></ITEM>",
+				[23] = "<ITEM>[Visual Minimi da IA Borboleta]<INFO>400280</INFO></ITEM>",
+				[24] = " ",
+				[25] = "<TIPBOX>>Ver Coleção de<INFO>4299</INFO></TIPBOX>",
+				[26] = "<TIPBOX>Experiências Fantásticas<INFO>4299</INFO></TIPBOX>",
+				[27] = "<TIPBOX>>Ver Lista de Dicas<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -4742,7 +4830,7 @@ tbl_string = {
 		}
 	},
 	[7055] = {
-		Title = "Episódio 17.1, O Aparecimento da Ilusão#QuestEpisódio",
+		Title = "Episódio 17.1, O Aparecimento de Ilusión#QuestEpisódio",
 		Page = {
 			[1] = {
 				[1] = "A República, que aguardava silenciosamente por uma oportunidade dentro de Schwarzwald, finalmente abre suas asas!",
@@ -7183,7 +7271,7 @@ tbl_string = {
 		}
 	},
 	[9126] = {
-		Title = "Sobre a Equipe de Pesquisa das Ilusões#Ilusão",
+		Title = "Sobre a Equipe de Investigação das Ilusões#Ilusão",
 		Page = {
 			[1] = {
 				[1] = "A Equipe de Pesquisa das Ilusões, dedicada a investigar as Ilusões, finalmente foi criada.",

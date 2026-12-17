@@ -76,7 +76,7 @@
     },
     "byL3DQ": {
         "en-US": "Morurang: Sometimes frozen icicles under the rocks fall down. It'd hurt if one hit you, right?",
-        "pt-BR": "Morurang: Às vezes, os pingentes de gelo embaixo das pedras caem. Deve doer se acertar alguém, não é?",
+        "pt-BR": "Morurang: Às vezes, as estalactites embaixo das pedras caem. Deve doer se acertar alguém, não é?",
         "es-ES": "Morurang: A veces hay pedazos de hielo que se descongelan y se caen de las rocas. No les conviene que se les caiga uno en la cabeza."
     },
     "cCL3DQ": {
@@ -231,7 +231,7 @@
     },
     "jiL3DQ": {
         "en-US": "Morurang: Oh, that whole agent act?",
-        "pt-BR": "Morurang: Ah, aquela brincadeira de agente?",
+        "pt-BR": "Morurang: Ah, Gorir?",
         "es-ES": "Morurang: Ah, ¿todo eso de hacerse el agente?"
     },
     "jyL3DQ": {
@@ -436,12 +436,12 @@
     },
     "tyL3DQ": {
         "en-US": "Moruryu: When you pass under that rock, look up. There are tons of icicles.",
-        "pt-BR": "Moruryu: Quando passar embaixo daquela rocha, olhe para cima. Está cheio de pingentes de gelo.",
+        "pt-BR": "Moruryu: Quando passar embaixo daquela rocha, olhe para cima. Está cheio de estalactites.",
         "es-ES": "Moruryu: Cuando pases bajo esa roca, mira bien hacia arriba. Hay muchísimas estalactitas."
     },
     "uCL3DQ": {
         "en-US": "Moruryu: If you shout \"Wah!\" they start shaking.",
-        "pt-BR": "Moruryu: Se gritar \"Ah!\", eles começam a balançar.",
+        "pt-BR": "Moruryu: Se gritar 'Aaah!', eles começam a balançar.",
         "es-ES": "Moruryu: Si gritas fuerte, se empiezan a caer."
     },
     "uSL3DQ": {
@@ -516,7 +516,7 @@
     },
     "xyL3DQ": {
         "en-US": "Moruryu: Whoa! Those icicles look vicious. Better be careful.",
-        "pt-BR": "Moruryu: Nossa! Esses pingentes de gelo estão assustadores. É melhor tomar cuidado.",
+        "pt-BR": "Moruryu: Nossa! Essas estalactites estão assustadoras. É melhor tomar cuidado.",
         "es-ES": "Moruryu: ¡Epa! Esas estalactitas dan miedo. Habrá que tener cuidado."
     },
     "yCL3DQ": {
@@ -676,12 +676,12 @@
     },
     "5yL3DQ": {
         "en-US": "Moruryu: Is your head made of rock? How does an Windcy smash into an icicle and only the icicle breaks?",
-        "pt-BR": "Moruryu: Sua cabeça é de pedra, é? Como um Nevento bate num pingente de gelo e só o pingente quebra?",
+        "pt-BR": "Moruryu: Sua cabeça é de pedra, é? Como um Nevento bate numa estalactite e só a estalactite quebra?",
         "es-ES": "Moruryu: ¿Tienes la cabeza hecha de piedra? ¿Cómo puede ser que un Neviento se choque contra un pedazo de hielo y solo el hielo se quiebra?"
     },
     "6CL3DQ": {
         "en-US": "Porarang: The icicle was weak. I'm just strong.",
-        "pt-BR": "Porarang: O pingente é que é fraco. Eu é que sou forte.",
+        "pt-BR": "Porarang: A estalactite é que é fraca. Eu é que sou forte.",
         "es-ES": "Porarang: Es que era una estalactita débil, señor. Y yo soy fuerte, señor."
     },
     "6SL3DQ": {
@@ -751,7 +751,7 @@
     },
     "9iL3DQ": {
         "en-US": "Moruryu: I don't know what he saw or where, but every other word out of his mouth is, \"Agents! Agents!\"",
-        "pt-BR": "Moruryu: Sei lá o que ele viu por aí. Toda frase termina com \"agente isso! agente aquilo!\"",
+        "pt-BR": "Moruryu: Sei lá o que ele viu por aí. Toda frase termina com 'agente isso! agente aquilo!'",
         "es-ES": "Moruryu: No sé de dónde lo sacó, pero está todo el tiempo diciendo agentes esto, agentes lo otro."
     },
     "9yL3DQ": {
@@ -766,7 +766,7 @@
     },
     "+SL3DQ": {
         "en-US": "Poruryo: ... ... ... ... ...",
-        "pt-BR": "Poruryo: ... ... ... ... ...",
+        "pt-BR": "Poruryo: ••• ••• ••• ••• •••",
         "es-ES": "Poruryo:  ... ... ... ... ..."
     },
     "+iL3DQ": {
@@ -796,7 +796,7 @@
     },
     "/yL3DQ": {
         "en-US": "Sorur: Things like icicles could fall from above, so let's be careful.",
-        "pt-BR": "Sorur: Podem cair coisas como pingentes de gelo lá de cima, então vamos tomar cuidado.",
+        "pt-BR": "Sorur: Podem cair coisas como estalactites lá de cima, então vamos tomar cuidado.",
         "es-ES": "Sorur: Se nos pueden caer arriba de la cabeza, así que pongamos mucha atención."
     },
     "ACP3DQ": {
@@ -826,7 +826,7 @@
     },
     "BSP3DQ": {
         "en-US": "Sorur: There are lots of icicles here. Watch your head!",
-        "pt-BR": "Sorur: Tem muitos pingentes de gelo aqui. Cuidado com a cabeça!",
+        "pt-BR": "Sorur: Tem muitos estalactites aqui. Cuidado com a cabeça!",
         "es-ES": "Sorur: Aquí hay muchas estalactitas. ¡Cuidado con la cabeza!"
     },
     "BiP3DQ": {
@@ -876,12 +876,12 @@
     },
     "DyP3DQ": {
         "en-US": "Poruryo: ●●● ●●● ●●● ●●● ●●●",
-        "pt-BR": "Poruryo: ●●● ●●● ●●● ●●● ●●●",
+        "pt-BR": "Poruryo: ••• ••• ••• ••• •••",
         "es-ES": "Poruryo:  ●●● ●●● ●●● ●●● ●●●"
     },
     "ECP3DQ": {
         "en-US": "Sorur: Sargent Poruryo says he's treating us at the PX after duty!",
-        "pt-BR": "Sorur: O Sargento Poruryo disse que vai pagar o PX depois do serviço!",
+        "pt-BR": "Sorur: O Sargento Poruryo disse que vai pagar o PIX depois do serviço!",
         "es-ES": "Sorur: ¡El Sargento Poruryo dice que él invita la comida después del servicio!"
     },
     "ESP3DQ": {
@@ -906,7 +906,7 @@
     },
     "FSP3DQ": {
         "en-US": "Poruryo: ●●●!!",
-        "pt-BR": "Poruryo: ...!",
+        "pt-BR": "Poruryo: •••!",
         "es-ES": "Poruryo: ¡¿¡¡●●●!!?!"
     },
     "FiP3DQ": {
@@ -921,7 +921,7 @@
     },
     "GCP3DQ": {
         "en-US": "Poruryo: ●●●!! ●●●!! ●●●!! ●●●!! ●●●!!",
-        "pt-BR": "Poruryo: ●●●!! ●●●!! ●●●!! ●●●!!",
+        "pt-BR": "Poruryo: •••!! •••!! •••!! •••!!",
         "es-ES": "Poruryo: ¡¡●●●!! ¡¡●●●!! ¡¡●●●!! ¡¡●●●!!"
     },
     "GSP3DQ": {
@@ -951,7 +951,7 @@
     },
     "HiP3DQ": {
         "en-US": "Poruryo: ... ... ... ... ...?",
-        "pt-BR": "Poruryo: ... ... ... ... ...?",
+        "pt-BR": "Poruryo: ••• ••• ••• ••• •••?",
         "es-ES": "Poruryo:  ... ... ... ... ...?"
     },
     "HyP3DQ": {
@@ -971,7 +971,7 @@
     },
     "IiP3DQ": {
         "en-US": "Poruryo: ... ... ... ... ...!!",
-        "pt-BR": "Poruryo: ... ... ... ... ...!",
+        "pt-BR": "Poruryo: ••• ••• ••• ••• •••!",
         "es-ES": "Poruryo:  ... ... ... ... ...!!"
     },
     "IyP3DQ": {
@@ -996,7 +996,7 @@
     },
     "JyP3DQ": {
         "en-US": "Poruryo: ... ... ... ...?",
-        "pt-BR": "Poruryo: ... ... ... ...?",
+        "pt-BR": "Poruryo: ••• ••• ••• •••?",
         "es-ES": "Poruryo:  ... ... ... ...?"
     },
     "KCP3DQ": {
@@ -1026,7 +1026,7 @@
     },
     "LSP3DQ": {
         "en-US": "Poruryo: ... ... ... ...",
-        "pt-BR": "Poruryo: ... ... ... ...",
+        "pt-BR": "Poruryo: ••• ••• ••• •••",
         "es-ES": "Poruryo:  ... ... ... ..."
     },
     "LiP3DQ": {
@@ -1046,7 +1046,7 @@
     },
     "MSP3DQ": {
         "en-US": "Sorur: But wasn't it more of a complete mess than \"free-spirited\"?",
-        "pt-BR": "Sorur: Mas não está mais para uma bagunça completa do que para \"livres\"?",
+        "pt-BR": "Sorur: Mas não está mais para uma bagunça completa do que para 'livres'?",
         "es-ES": "Sorur: Más que desordenados, ¿eran un auténtico caos, no te parece?"
     },
     "MiP3DQ": {

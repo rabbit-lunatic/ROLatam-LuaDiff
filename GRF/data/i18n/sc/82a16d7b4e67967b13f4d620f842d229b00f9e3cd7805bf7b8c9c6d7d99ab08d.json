@@ -7,12 +7,12 @@
     "wQ20": {
         "en-US": "[Kafra Staff]\nYour Kafra Points\nhave reached a dangerous amount.\nYou can't use the Kafra services\nas you are right now.\nPlease visit our Al De Baran headquarters\nand exchange your Kafra Points for some items first.",
         "pt-BR": "[Equipe Kafra]\nSeus pontos Kafra\natingiram uma quantidade perigosa.\nVocê não pode usar os serviços Kafra\ndesse jeito.\nPor favor, visite nossa sede em Al De Baran\ne troque seus Pontos Kafra por alguns itens primeiro.",
-        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\nde este modo.\nVisita nuestra sede de Aldebaran\ny canjea primero tus puntos de Kafra por algunos objetos."
+        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\nde este modo.\nVisita nuestra sede de Al De Baran\ny canjea primero tus puntos de Kafra por algunos objetos."
     },
     "wg20": {
         "en-US": "[Kafra Staff]\nWelcome. Kafra is always with you.\nPlease note if you save here, you'll be saved in Al De Baran.\nHow may I help you today?",
         "pt-BR": "[Equipe da Kafra]\nBem-vindo. A Kafra está sempre com você.\nObserve que, se você salvar aqui, será salvo em Al De Baran.\nComo posso ajudá-lo hoje?",
-        "es-ES": "[Personal de Kafra]\nTe damos la bienvenida. Kafra está siempre a tu disposición.\nTen en cuenta que si guardas aquí, guardarás en Aldebaran.\n¿En qué puedo ayudarte hoy?"
+        "es-ES": "[Personal de Kafra]\nTe damos la bienvenida. Kafra está siempre a tu disposición.\nTen en cuenta que si guardas aquí, guardarás en Al De Baran.\n¿En qué puedo ayudarte hoy?"
     },
     "ww20": {
         "en-US": "Save point.",
@@ -672,7 +672,7 @@
     "Rg60": {
         "en-US": "[Prize Exchanger]\nAl De Baran Kafra Headquarters,\n    the Blacksmith Guild,\n     and the Comodo Casino.\nThe stadium, provided by Al De Baran Luina.\nThank you.",
         "pt-BR": "[Trocador de prêmios]\nSede de Al De Baran Kafra,\na Guilda dos Ferreiros,\ne o Cassino Comodo.\nO estádio, fornecido por Luina de Al De Baran.\nObrigado.",
-        "es-ES": "[Permutador de premios]\npor la sede de la Corporación Kafra en Aldebaran,\n    el gremio de Herreros,\n     y el casino de Comodo.\nEl estadio lo proporcionó Luina de Aldebaran.\nGracias."
+        "es-ES": "[Permutador de premios]\npor la sede de la Corporación Kafra en Al De Baran,\n    el gremio de Herreros,\n     y el casino de Comodo.\nEl estadio lo proporcionó Luina de Al De Baran.\nGracias."
     },
     "Rw60": {
         "en-US": "[Prize Guide]\nYou can convert your Turbo Track Points\ninto Arena Points\nand vice versa,\ndepending on\nwhat you want.",
@@ -847,7 +847,7 @@
     "aQ60": {
         "en-US": "[Usher]\nHello! Welcome to the Al De Baran Turbo Track Stadium!",
         "pt-BR": "[Usher]\nOlá! Bem-vindo ao Al De Baran Turbo Track Stadium!",
-        "es-ES": "[Usher]\n¡Hola! ¡Te doy la bienvenida al estadio Pista turbo de Aldebaran!"
+        "es-ES": "[Usher]\n¡Hola! ¡Te doy la bienvenida al estadio Pista turbo de Al De Baran!"
     },
     "ag60": {
         "en-US": "[Usher]\nPeco Pecos are not allowed in the stadium.\nBut don't worry. If you enter the stadium while on a Peco Peco, it'll be automatically removed and you'll receive a Free Ticket for Peco Ride.",
@@ -907,7 +907,7 @@
     "dQ60": {
         "en-US": "Thank you for visiting the Al De Baran Turbo Track Stadium!",
         "pt-BR": "Obrigado por visitar o Al De Baran Turbo Track Stadium!",
-        "es-ES": "¡Gracias por visitar el estadio Pista turbo de Aldebaran!"
+        "es-ES": "¡Gracias por visitar el estadio Pista turbo de Al De Baran!"
     },
     "dg60": {
         "en-US": "Sign",
@@ -917,12 +917,12 @@
     "dw60": {
         "en-US": "[Al De Baran Turbo Track]\nThis way is to the Al De Baran Turbo Track.",
         "pt-BR": "[Al De Baran Turbo Track]\nEste caminho é para a Al De Baran Turbo Track.",
-        "es-ES": "[Pista turbo de Aldebaran]\nPor aquí se llega a la Pista turbo de Aldebaran."
+        "es-ES": "[Pista turbo de Al De Baran]\nPor aquí se llega a la Pista turbo de Al De Baran."
     },
     "eA60": {
         "en-US": "[Al De Baran Turbo Track]\nThe Turbo Track is a stadium in which you can race on various tracks to reach the goal point.\nIt's filled with all kinds of interesting devices. You should come take a look.",
         "pt-BR": "[Al De Baran Turbo Track]\nO Turbo Track é um estádio no qual você pode correr em várias pistas para alcançar o ponto de chegada.\nEle está repleto de todos os tipos de dispositivos interessantes. Você deveria vir dar uma olhada.",
-        "es-ES": "[Pista turbo de Aldebaran]\nLa Pista turbo es un estadio en el que puedes competir en varios circuitos para llegar a la meta.\nEstá lleno de todo tipo de dispositivos interesantes. Deberías venir a echar un vistazo."
+        "es-ES": "[Pista turbo de Al De Baran]\nLa Pista turbo es un estadio en el que puedes competir en varios circuitos para llegar a la meta.\nEstá lleno de todo tipo de dispositivos interesantes. Deberías venir a echar un vistazo."
     },
     "eQ60": {
         "en-US": "Turbo Track Manager",

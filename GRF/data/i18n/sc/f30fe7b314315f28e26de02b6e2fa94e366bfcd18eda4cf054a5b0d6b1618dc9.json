@@ -1411,5 +1411,40 @@
         "en-US": "Amicitia Laboratory",
         "pt-BR": "Laboratório Amicitia",
         "es-ES": "Laboratorio Amicitia"
+    },
+    "iQ4D": {
+        "en-US": "Archer Village",
+        "pt-BR": "Vila dos Arqueiros",
+        "es-ES": "Aldea de los Arqueros de Payon"
+    },
+    "ig4D": {
+        "en-US": "Comodo",
+        "pt-BR": "Comodo",
+        "es-ES": "Comodo"
+    },
+    "iw4D": {
+        "en-US": "Umbala",
+        "pt-BR": "Umbala",
+        "es-ES": "Umbala"
+    },
+    "jA4D": {
+        "en-US": "Thanatos Tower",
+        "pt-BR": "Torre de Thanatos",
+        "es-ES": "Torre de Thanatos"
+    },
+    "jQ4D": {
+        "en-US": "Juperos",
+        "pt-BR": "Juperos",
+        "es-ES": "Juperos"
+    },
+    "jg4D": {
+        "en-US": "Port Malaya",
+        "pt-BR": "Port Malaya",
+        "es-ES": "Puerto Malaya"
+    },
+    "jw4D": {
+        "en-US": "Rock Ridge",
+        "pt-BR": "Rockridge",
+        "es-ES": "Rock Ridge"
     }
 }

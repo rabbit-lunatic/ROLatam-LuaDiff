@@ -62,12 +62,12 @@
     "7KdCAw": {
         "en-US": "[Vand]\nHere's our special Schwartz Beer.",
         "pt-BR": "[Vand]\nAqui está a nossa cerveja especial, Schwartz Beer.",
-        "es-ES": "[Vand]\nAquí está nuestra cerveza Schwarzwald especial."
+        "es-ES": "[Vand]\nAquí está nuestra cerveza Schwartzwald especial."
     },
     "7adCAw": {
         "en-US": "[{0}]\nSpecial Schwartz Beer, huh...\n(A deep brown liquid glitters in the pint.)",
         "pt-BR": "[{0}]\nCerveja especial Schwartz, hein...\n(Um líquido marrom escuro brilha na caneca).",
-        "es-ES": "[{0}]\nCerveza Schwarzwald especial, eh...\n(Un rico líquido marrón reluce en la pinta)."
+        "es-ES": "[{0}]\nCerveza Schwartzwald especial, eh...\n(Un rico líquido marrón reluce en la pinta)."
     },
     "7qdCAw": {
         "en-US": "[{0}]\n*Gulp!*",
@@ -1396,8 +1396,8 @@
     },
     "96hCAw": {
         "en-US": "A cool map is hung up here.\nRune-Midgard and Schwarzwald are drawn in it.\nThere is another nation left to them,\nbut the name is not familiar.\nI put my finger on the map to guess where I am,\nand my finger touched something thick.",
-        "pt-BR": "Um mapa legal está pendurado aqui.\nRune-Midgard e Schwarzwald estão desenhados nele.\nHá uma outra nação à esquerda deles,\nmas o nome não é familiar.\nColoquei meu dedo no mapa para adivinhar onde estou,\ne meu dedo tocou em algo grosso.",
-        "es-ES": "Un mapa interesante adorna la pared.\nEs de Rune-Midgard y Schwarzwald.\nHay otra nación,\npero el nombre no me suena.\nPuse mi dedo en el mapa para intentar ubicarme,\ny está un poco pegajoso."
+        "pt-BR": "Um mapa legal está pendurado aqui.\nRune-Midgard e Schwartzwald estão desenhados nele.\nHá uma outra nação à esquerda deles,\nmas o nome não é familiar.\nColoquei meu dedo no mapa para adivinhar onde estou,\ne meu dedo tocou em algo grosso.",
+        "es-ES": "Un mapa interesante adorna la pared.\nEs de Rune-Midgard y Schwartzwald.\nHay otra nación,\npero el nombre no me suena.\nPuse mi dedo en el mapa para intentar ubicarme,\ny está un poco pegajoso."
     },
     "+KhCAw": {
         "en-US": "Don't mind it.",
@@ -3791,8 +3791,8 @@
     },
     "1qpCAw": {
         "en-US": "[??????]\nOtherwise, I cannot guarantee\nyour safety.\nI'm an agent of the Schwarzwald\nIntelligence Agency.",
-        "pt-BR": "[??????]\nCaso contrário, não posso garantir\nsua segurança.\nSou um agente da Agência \nde Inteligência de Schwarzwald.",
-        "es-ES": "[¿¿¿???]\nDe lo contrario, no podré garantizar\ntu seguridad.\nTrabajo para la Agencia de Inteligencia\nde Schwarzwald."
+        "pt-BR": "[??????]\nCaso contrário, não posso garantir\nsua segurança.\nSou um agente da Agência \nde Inteligência de Schwartzwald.",
+        "es-ES": "[¿¿¿???]\nDe lo contrario, no podré garantizar\ntu seguridad.\nTrabajo para la Agencia de Inteligencia\nde Schwartzwald."
     },
     "16pCAw": {
         "en-US": "[??????]\nI was investigating Rekenber Corporation\nand Kiel Hyre Corp as they looked\nquite suspicious recently.",
@@ -3836,8 +3836,8 @@
     },
     "36pCAw": {
         "en-US": "[??????]\nI knew it.\nHeh heh...\nAh, I haven't introduced myself.\nI'm an agent of Schwarzwald,\n^0000FFMitchelle Layla^000000.\nNice to meet you.",
-        "pt-BR": "[??????]\nEu sabia.\nHeh heh...\nAh, eu não me apresentei.\nSou uma agente da Schwarzwald,\n^0000FFMitchelle Layla^000000.\nPrazer em te conhecer.",
-        "es-ES": "[¿¿¿???]\nLo sabía.\nJe, je...\nAh, no me presenté.\nSoy una agente de Schwarzwald,\nme llamo ^0000FFMitchelle Layla^000000.\nUn placer."
+        "pt-BR": "[??????]\nEu sabia.\nHeh heh...\nAh, eu não me apresentei.\nSou uma agente da Schwartzwald,\n^0000FFMitchelle Layla^000000.\nPrazer em te conhecer.",
+        "es-ES": "[¿¿¿???]\nLo sabía.\nJe, je...\nAh, no me presenté.\nSoy una agente de Schwartzwald,\nme llamo ^0000FFMitchelle Layla^000000.\nUn placer."
     },
     "4KpCAw": {
         "en-US": "[??????]\nI knew it.\nMm-hmm, silence means affirmation.\nHeh heh...",
@@ -3866,8 +3866,8 @@
     },
     "5apCAw": {
         "en-US": "[Mitchelle]\nHeh heh...\nAh, I haven't introduced myself.\nI'm an agent of Schwarzwald,\n^0000FFMitchelle Layla^000000.\nNice to meet you.",
-        "pt-BR": "[Mitchelle]\nHeh heh...\nAh, eu não me apresentei.\nSou uma agente da Schwarzwald,\n^0000FFMitchelle Layla^000000.\nPrazer em te conhecer.",
-        "es-ES": "[Mitchelle]\nJe, je...\nAh, no me presenté.\nSoy una agente de Schwarzwald,\nme llamo ^0000FFMitchelle Layla^000000.\nUn placer."
+        "pt-BR": "[Mitchelle]\nHeh heh...\nAh, eu não me apresentei.\nSou uma agente da Schwartzwald,\n^0000FFMitchelle Layla^000000.\nPrazer em te conhecer.",
+        "es-ES": "[Mitchelle]\nJe, je...\nAh, no me presenté.\nSoy una agente de Schwartzwald,\nme llamo ^0000FFMitchelle Layla^000000.\nUn placer."
     },
     "5qpCAw": {
         "en-US": "[??????]\nDo you really know nothing?\nNot everyone can have a private meeting\nwith ^FF0000Kiel Hyre^000000... This won't\nbring any disadvantages to you, so be honest\nand tell me what you know.",
@@ -3996,8 +3996,8 @@
     },
     "/6pCAw": {
         "en-US": "[??????]\nOtherwise, I cannot guarantee\nyour safety.\nI'm an agent of Schwarzwald,\nIntelligence Agency.",
-        "pt-BR": "[??????]\nCaso contrário, não posso garantir\nsua segurança.\nSou um agente da Schwarzwald,\nAgência de Inteligência.",
-        "es-ES": "[¿¿¿???]\nDe lo contrario, no podré garantizar\ntu seguridad.\nSoy una agente de Schwarzwald,\nde Schwarzwald."
+        "pt-BR": "[??????]\nCaso contrário, não posso garantir\nsua segurança.\nSou um agente da Schwartzwald,\nAgência de Inteligência.",
+        "es-ES": "[¿¿¿???]\nDe lo contrario, no podré garantizar\ntu seguridad.\nSoy una agente de Schwartzwald,\nde Schwartzwald."
     },
     "AKtCAw": {
         "en-US": "[??????]\nAlright. Now, I'll tell you\nsome of the information we have.",
@@ -5196,8 +5196,8 @@
     },
     "76tCAw": {
         "en-US": "[Kiehl]\nI'm very curious of what the president\nof Schwarzwald is thinking.",
-        "pt-BR": "[Kiehl]\nEstou muito curioso para saber o que o presidente\nde Schwarzwald está pensando.",
-        "es-ES": "[Kiehl]\nMe muero por saber lo que está pensando\nel presidente de Schwarzwald."
+        "pt-BR": "[Kiehl]\nEstou muito curioso para saber o que o presidente\nde Schwartzwald está pensando.",
+        "es-ES": "[Kiehl]\nMe muero por saber lo que está pensando\nel presidente de Schwartzwald."
     },
     "8KtCAw": {
         "en-US": "[Kiehl]\nTake care of ^0000FFMitchelle^000000, Mr. Kaizer.\nOh! Surely we'll have to treat the lady\nas gently as possible.",

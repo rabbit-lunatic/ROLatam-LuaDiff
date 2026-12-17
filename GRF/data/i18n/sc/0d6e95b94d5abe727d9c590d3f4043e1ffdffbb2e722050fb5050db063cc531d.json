@@ -122,7 +122,7 @@
     "uKaiBw": {
         "en-US": "[Nihil]\nHe doesn't go to the Schwartzwald area even though he has an airship.\n... He knows that he can be tracked.",
         "pt-BR": "[Nihil]\nEle não vai para Schwartzwald, mesmo que possua um aeroplano.\n... Ele sabe que pode ser rastreado.",
-        "es-ES": "[Nihil]\nNo va a la zona de Schwarzwald aunque tiene una aeronave.\n... Sabe que lo pueden rastrear."
+        "es-ES": "[Nihil]\nNo va a la zona de Schwartzwald aunque tiene una aeronave.\n... Sabe que lo pueden rastrear."
     },
     "uaaiBw": {
         "en-US": "[Nihil]\nSo you have to ^4D4DFFmeet Crux^000000 at ^4D4DFFLighthalzen Airport^000000. Then you have to narrow the range based upon the points that Crux has already investigated.",
@@ -237,7 +237,7 @@
     "z6aiBw": {
         "en-US": "[Crux]\nDuring the extradition procedure, I had to receive a little help from the Schwartzwald government.",
         "pt-BR": "[Crux]\nDurante a extradição, precisei receber uma ajudinha do governo de Schwartzwald.",
-        "es-ES": "[Crux]\nDurante el procedimiento de extradición, tuve que recibir un poco de ayuda al gobierno de Schwarzwald."
+        "es-ES": "[Crux]\nDurante el procedimiento de extradición, tuve que recibir un poco de ayuda al gobierno de Schwartzwald."
     },
     "0KaiBw": {
         "en-US": "[Crux]\nIt was due to my position, and I am not a free adventurer ... Lady Skia handled it quite well for me ...",
@@ -257,7 +257,7 @@
     "06aiBw": {
         "en-US": "[Crux]\nI passed some of the unimportant details of the man's confession to the Schwartz government. Also, I handed Bruno to Schwartz.",
         "pt-BR": "[Crux]\nEu repassei alguns detalhes insignificantes da confissão dele para o governo de Schwartzwald.\nAlém disso, eu entreguei Bruno para Schwartzwald.",
-        "es-ES": "[Crux]\nCompartí algunos detalles sin importancia de la confesión del hombre con el gobierno de Schwarzwald. Además, entregué a Bruno a la gente de Schwarzwald."
+        "es-ES": "[Crux]\nCompartí algunos detalles sin importancia de la confesión del hombre con el gobierno de Schwartzwald. Además, entregué a Bruno a la gente de Schwartzwald."
     },
     "1KaiBw": {
         "en-US": "[Spica]\nThat's good.\nAfter all, he would have been a burden to us even if we kept him.\nSo, the important information is ...",
@@ -272,7 +272,7 @@
     "1qaiBw": {
         "en-US": "[Nihil]\n... Considering the political situation of Schwartzwald ...",
         "pt-BR": "[Nihil]\n... Considerando o cenário político de Schwartzwald...",
-        "es-ES": "[Nihil]\n... Teniendo en cuenta la situación política de Schwarzwald..."
+        "es-ES": "[Nihil]\n... Teniendo en cuenta la situación política de Schwartzwald..."
     },
     "16aiBw": {
         "en-US": "President?",
@@ -302,12 +302,12 @@
     "3KaiBw": {
         "en-US": "[Spica]\nPrince Nihil. As you predicted, now we have to secure help from the Schwartz government.",
         "pt-BR": "[Spica]\nPríncipe Nihil. Como previu, agora precisamos da ajuda do governo de Schwartzwald.",
-        "es-ES": "[Spica]\nPríncipe Nihil, como predijo, ahora tenemos que conseguir la ayuda del gobierno de Schwarzwald."
+        "es-ES": "[Spica]\nPríncipe Nihil, como predijo, ahora tenemos que conseguir la ayuda del gobierno de Schwartzwald."
     },
     "3aaiBw": {
         "en-US": "[Spica]\nAnd the Schwartz government knows of this as a private but important matter of the royal family of Nerius. That's because Skia made up a good story when delivering Bruno to Schwartz.",
         "pt-BR": "[Spica]\nE o governo de Schwartzwald considera que esse é um assunto privado, mas de grande importância para a família real de Nerius.\nPorque a Skia inventou uma bela história quando entregou Bruno para Schwartzwald.",
-        "es-ES": "[Spica]\nY el gobierno de Schwarzwald sabe que se trata de un asunto privado pero importante de la familia real Nerius. Eso es porque Skia inventó una buena historia al entregar a Bruno a Schwarzwald."
+        "es-ES": "[Spica]\nY el gobierno de Schwartzwald sabe que se trata de un asunto privado pero importante de la familia real Nerius. Eso es porque Skia inventó una buena historia al entregar a Bruno a Schwartzwald."
     },
     "3qaiBw": {
         "en-US": "What was it?",
@@ -327,7 +327,7 @@
     "4aaiBw": {
         "en-US": "[Spica]\nTo investigate the facility, we need permission from the Schwartz government.\nOutwardly, the Nerius family is the concerned party. That's why Skia is there now.",
         "pt-BR": "[Spica]\nPara investigar a instalação, precisamos da permissão do governo de Schwartzwald.\nNas aparências, a família Nerius é a parte interessada. É por isso que Skia está lá agora.",
-        "es-ES": "[Spica]\nPara investigar la instalación, necesitamos el permiso del gobierno de Schwarzwald.\nEn apariencia, la familia Nerius es la parte interesada. Por eso Skia está allí ahora."
+        "es-ES": "[Spica]\nPara investigar la instalación, necesitamos el permiso del gobierno de Schwartzwald.\nEn apariencia, la familia Nerius es la parte interesada. Por eso Skia está allí ahora."
     },
     "4qaiBw": {
         "en-US": "[Nihil]\nWe need more help.\nCrux must report quickly. He will be busy again.\n......",
@@ -372,7 +372,7 @@
     "6qaiBw": {
         "en-US": "[Nihil]\nNow we have the big picture.\nIt depends on how the Schwartz government reacts to us.",
         "pt-BR": "[Nihil]\nAgora já compreendemos melhor a situação.\nDepende de como o governo de Schwartzwald vai reagir.",
-        "es-ES": "[Nihil]\nAhora, tenemos el panorama completo.\nDepende de cómo reaccione el gobierno de Schwarzwald en cuanto a nosotros."
+        "es-ES": "[Nihil]\nAhora, tenemos el panorama completo.\nDepende de cómo reaccione el gobierno de Schwartzwald en cuanto a nosotros."
     },
     "66aiBw": {
         "en-US": "[Spica]\nFor that issue, please trust the next leader of the Nerius family.\nThen{0}You come to ^4D4DFFJuno Airport^000000.\nWe will continue our conversation there.",
@@ -417,7 +417,7 @@
     "86aiBw": {
         "en-US": "[Nihil]\n... And there are several things I received from Schwartz after talking with them. So I will be busy for a while.",
         "pt-BR": "[Nihil]\n... E recebi várias coisas de Schwartzwald após conversar com eles. Então ficarei ocupado por um bom tempo.",
-        "es-ES": "[Nihil]\n... Y hay varias cosas que recibí de Schwarzwald después de hablar con ellos. Así que estaré ocupado durante un tiempo."
+        "es-ES": "[Nihil]\n... Y hay varias cosas que recibí de Schwartzwald después de hablar con ellos. Así que estaré ocupado durante un tiempo."
     },
     "9KaiBw": {
         "en-US": "[Nihil]\nThey like this type of cooperation.\nAnd this good relationship is likely to be maintained.",
@@ -472,7 +472,7 @@
     "/qaiBw": {
         "en-US": "[Spica]\nWell, not really.\nI got a clue about the chamberlain who gave the drink to the maid. His hometown is Schwartzwald.",
         "pt-BR": "[Spica]\nBem, na verdade não.\nEncontrei uma pista sobre o camareiro que deu a bebida à empregada. Sua terra natal é Schwartzwald.",
-        "es-ES": "[Spica]\nEn realidad, no exactamente.\nTengo una pista sobre el chambelán que le dio la bebida a la criada. Proviene de Schwarzwald."
+        "es-ES": "[Spica]\nEn realidad, no exactamente.\nTengo una pista sobre el chambelán que le dio la bebida a la criada. Proviene de Schwartzwald."
     },
     "/6aiBw": {
         "en-US": "[Spica]\nCrux has left to find that man.\nHe keeps me updated on his current location. He has now passed Juno.",
@@ -487,7 +487,7 @@
     "AaeiBw": {
         "en-US": "[Nihil]\nIf that man is from Schwartzwald, this is not going to be easy.\nIn particular, the royal family should not take an official action.\nWe cannot officially announce this situation either.",
         "pt-BR": "[Nihil]\nSe o homem é de Schwartzwald, isso não vai ser fácil.\nA família real não deve tomar uma ação oficial em particular.\nTambém não podemos anunciar oficialmente essa situação.",
-        "es-ES": "[Nihil]\nSi ese hombre es de Schwarzwald, esto no va a ser fácil.\nEn particular, la familia real no debe intervenir de manera oficial.\nNosotros tampoco podemos hacer un anuncio público al respecto."
+        "es-ES": "[Nihil]\nSi ese hombre es de Schwartzwald, esto no va a ser fácil.\nEn particular, la familia real no debe intervenir de manera oficial.\nNosotros tampoco podemos hacer un anuncio público al respecto."
     },
     "AqeiBw": {
         "en-US": "[Spica]\nThe leaders of other families already know about the chamberlain. And, they called a conference to discuss how to handle that issue.",
@@ -722,7 +722,7 @@
     "MKeiBw": {
         "en-US": "[Spica]\nPrince, didn't we finish the discussion in the conference?\nThanks to the Prince, you have gained an advantage in the trade with the Schwartzwald government.",
         "pt-BR": "[Spica]\nArquiduque, não concluímos a discussão na reunião?\nGraças ao Príncipe, você obteve uma vantagem nas negociações com o governo de Schwartzwald.",
-        "es-ES": "[Spica]\nPríncipe, ¿no terminamos la discusión en la conferencia?\nGracias al príncipe, obtuviste una ventaja en el comercio con el gobierno de Schwarzwald."
+        "es-ES": "[Spica]\nPríncipe, ¿no terminamos la discusión en la conferencia?\nGracias al príncipe, obtuviste una ventaja en el comercio con el gobierno de Schwartzwald."
     },
     "MaeiBw": {
         "en-US": "[Kronecker]\n... Right.\nAlthough Fritz and I were involved, Nihil did quite a good job in terms of domestic affairs.",
@@ -1012,7 +1012,7 @@
     "aqeiBw": {
         "en-US": "That's it. From now on, I cannot live in Schwartzwald or Rune Midgard.",
         "pt-BR": "Isso mesmo. A partir de agora, não posso viver em Schwartzwald ou Rune-Midgard.",
-        "es-ES": "Eso es todo. A partir de ahora, no puedo vivir en Schwarzwald ni en Rune-Midgarts."
+        "es-ES": "Eso es todo. A partir de ahora, no puedo vivir en Schwartzwald ni en Rune-Midgarts."
     },
     "a6eiBw": {
         "en-US": "... So I need to take some more money. Thank you for understanding.",
@@ -1277,7 +1277,7 @@
     "n6eiBw": {
         "en-US": "[Crux]\nBut the Schwartz government is positive about it.\nHowever, I don't know what kind of card the ladies showed them ...",
         "pt-BR": "[Crux]\nMas o governo de Schwartzwald tem certeza.\nContudo, não sei o que as senhoritas falaram para eles.",
-        "es-ES": "[Crux]\nPero el gobierno de Schwarzwald tiene esperanzas al respecto.\nSin embargo, no sé qué tipo de carta les habrán mostrado las señoritas..."
+        "es-ES": "[Crux]\nPero el gobierno de Schwartzwald tiene esperanzas al respecto.\nSin embargo, no sé qué tipo de carta les habrán mostrado las señoritas..."
     },
     "oKeiBw": {
         "en-US": "[Crux]\nWell, I have to take care of my task.\nThen let us go to ^4D4DFFLighthalzen^000000.",
@@ -1332,7 +1332,7 @@
     "qqeiBw": {
         "en-US": "[Spica]\nLet me introduce you this person.\nHe has been sent by the president of Schwartzwald.\nFrom now on, you will talk with him before deciding what to do.",
         "pt-BR": "[Spica]\nQuero apresentar alguém a você.\nEle foi enviado pelo presidente de Schwartzwald.\nDe agora em diante, você falará com ele antes de tomar decisões.",
-        "es-ES": "[Spica]\nDéjame presentarte a esta persona.\nLo envió el presidente de Schwarzwald.\nA partir de ahora, hablarás con él antes de decidir qué hacer."
+        "es-ES": "[Spica]\nDéjame presentarte a esta persona.\nLo envió el presidente de Schwartzwald.\nA partir de ahora, hablarás con él antes de decidir qué hacer."
     },
     "q6eiBw": {
         "en-US": "[Spica]\nTess will explain.\nLet's listen to him.",
@@ -1377,7 +1377,7 @@
     "s6eiBw": {
         "en-US": "[Tess]\n{0} I'm not sure how much you know about this. The political condition in Schwartzwald is not good.",
         "pt-BR": "[Tess]\nNão tenho certeza do quanto você sabe sobre isso, {0}.\nO cenário político de Schwartzwald não é bom.",
-        "es-ES": "[Tess]\nNo estoy seguro de cuánto sabes de esto, {0}. La situación política en Schwarzwald no es buena."
+        "es-ES": "[Tess]\nNo estoy seguro de cuánto sabes de esto, {0}. La situación política en Schwartzwald no es buena."
     },
     "tKeiBw": {
         "en-US": "[Tess]\nIf you remember the collapse of the Secret Wing, maybe you will know a lot about it.\nBut the Secret Wing was not destroyed entirely.",
@@ -1617,7 +1617,7 @@
     "46eiBw": {
         "en-US": "[Crux]\nPlease talk to the representative of the Schwartzwald government along with the lady.",
         "pt-BR": "[Crux]\nPor favor, fale com o representante do governo de Schwartzwald junto à Senhorita.",
-        "es-ES": "[Crux]\nPor favor, habla con el representante del gobierno de Schwarzwald junto con la señorita."
+        "es-ES": "[Crux]\nPor favor, habla con el representante del gobierno de Schwartzwald junto con la señorita."
     },
     "5KeiBw": {
         "en-US": "[Crux]\nThe appointed place is ^4D4DFFEinbroch train station^000000.\nAn agent named Lucky is waiting for you.\nWe have to hurry.",
@@ -2077,7 +2077,7 @@
     "P6iiBw": {
         "en-US": "[Nihil]\nOnce we sent delegates to Schwartzwald.\n... And they never came back.",
         "pt-BR": "[Nihil]\nUma vez, enviamos delegações para Schwartzwald.\n... E nunca voltaram.",
-        "es-ES": "[Nihil]\nUna vez enviamos delegados a Schwarzwald.\n... Y nunca regresaron."
+        "es-ES": "[Nihil]\nUna vez enviamos delegados a Schwartzwald.\n... Y nunca regresaron."
     },
     "QKiiBw": {
         "en-US": "........",

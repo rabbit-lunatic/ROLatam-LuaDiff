@@ -1296,8 +1296,8 @@
     },
     "Q0XTAg": {
         "en-US": "[Cougar]\n{0}\nWhat is the capital of the Republic of Schwarzwald?",
-        "pt-BR": "[Cougar]\n{0}\nQual é a capital da República de Schwarzwald?",
-        "es-ES": "[Chico puma]\n{0}\n¿Cuál es la capital de la República de Schwarzwald?"
+        "pt-BR": "[Cougar]\n{0}\nQual é a capital da República de Schwartzwald?",
+        "es-ES": "[Chico puma]\n{0}\n¿Cuál es la capital de la República de Schwartzwald?"
     },
     "REXTAg": {
         "en-US": "Juno",
@@ -1757,7 +1757,7 @@
     "n0XTAg": {
         "en-US": "[Cougar]\n{0}\nWhich monster can only be found in the Aldebaran Clock Tower Dungeon?",
         "pt-BR": "[Cougar]\n{0}\nQual monstro pode ser encontrado apenas na Torre do Relógio de Al De Baran?",
-        "es-ES": "[Chico puma]\n{0}\n¿Qué monstruo solo se puede encontrar en la Torre del Reloj de Aldebaran?"
+        "es-ES": "[Chico puma]\n{0}\n¿Qué monstruo solo se puede encontrar en la Torre del Reloj de Al De Baran?"
     },
     "oEXTAg": {
         "en-US": "Drainliar",
@@ -1806,8 +1806,8 @@
     },
     "qUXTAg": {
         "en-US": "[Cougar]\n{0}\nWhich city does not belong to the Republic of Schwarzwald?",
-        "pt-BR": "[Cougar]\n{0}\nQual cidade não pertence à República de Schwarzwald?",
-        "es-ES": "[Chico puma]\n{0}\n¿Qué ciudad no pertenece a la República de Schwarzwald?"
+        "pt-BR": "[Cougar]\n{0}\nQual cidade não pertence à República de Schwartzwald?",
+        "es-ES": "[Chico puma]\n{0}\n¿Qué ciudad no pertenece a la República de Schwartzwald?"
     },
     "qkXTAg": {
         "en-US": "Steel City Einbroch",
@@ -1827,7 +1827,7 @@
     "rUXTAg": {
         "en-US": "Border City Aldebaran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Ciudad Fronteriza Aldebaran"
+        "es-ES": "Ciudad Fronteriza Al De Baran"
     },
     "rkXTAg": {
         "en-US": "[Cougar]\n{0}\nWhich dungeon is not located near the desert city of Morroc?",

@@ -722,7 +722,7 @@
     "UNtrAw": {
         "en-US": "[Atin]\nEinbroch?\nIt's the largest industrial city in Schwartzwald.\nIt has a completely different atmosphere from Juno.",
         "pt-BR": "[Aiden]\nEinbroch?\nÉ a maior cidade industrial de Schwartzwald.\nNo entanto, possui uma atmosfera completamente diferente de Juno.",
-        "es-ES": "[Atin]\n¿Einbroch?\nEs la ciudad industrial más grande de Schwarzwald.\nTiene una atmósfera completamente diferente a la de Juno."
+        "es-ES": "[Atin]\n¿Einbroch?\nEs la ciudad industrial más grande de Schwartzwald.\nTiene una atmósfera completamente diferente a la de Juno."
     },
     "UdtrAw": {
         "en-US": "[Atin]\nSince Einbroch and Einbech are cities formed by corporations out of necessity ...\nThat can't be helped, can it?",
@@ -752,12 +752,12 @@
     "VttrAw": {
         "en-US": "[Atin]\nEinbroch is the largest industrial city in Schwartzwald.\nIt's hard to imagine when you think of Juno, but ...",
         "pt-BR": "[Atin]\nEinbroch é a maior cidade industrial de Schwartzwald.\nDifícil de imaginar quando se pensa em Juno, mas...",
-        "es-ES": "[Atin]\nEinbroch es la ciudad industrial más grande de Schwarzwald.\nEs difícil imaginarlo cuando piensas en Juno, pero..."
+        "es-ES": "[Atin]\nEinbroch es la ciudad industrial más grande de Schwartzwald.\nEs difícil imaginarlo cuando piensas en Juno, pero..."
     },
     "V9trAw": {
         "en-US": "[Atin]\nSchwartzwald also has an advanced mechanical industry.\nI guess it's because of the corporations' great influence.",
         "pt-BR": "[Aiden]\nAo contrário das magias de Juno, aqui desenvolveram a engenharia mecânica.\nTudo isso por causa da grande influência das corporações.",
-        "es-ES": "[Atin]\nSchwarzwald también cuenta con una avanzada industria mecánica.\nSupongo que se debe a la gran influencia de las corporaciones."
+        "es-ES": "[Atin]\nSchwartzwald también cuenta con una avanzada industria mecánica.\nSupongo que se debe a la gran influencia de las corporaciones."
     },
     "WNtrAw": {
         "en-US": "[Atin]\nEinbroch and Einbech were established out of necessity, and if they become useless, they will probably be neglected.",
@@ -867,17 +867,17 @@
     "bdtrAw": {
         "en-US": "[Eisen]\nThe ^4D4DFFCorporation Headquarters^000000 is also located there.\nHehe, jokingly speaking,\nSchwartzwald has two capitals.",
         "pt-BR": "[Aisen]\nÉ lá que fica a sede da ^4D4DFFCorporação Rekenber^000000.\nExiste até um senso comum.\nDe que Schwartzwald tem duas capitais.",
-        "es-ES": "[Eisen]\nTambién se encuentra allí la ^4D4DFFsede de la corporación^000000.\nJe, je, hablando en broma,\nSchwarzwald tiene dos capitales."
+        "es-ES": "[Eisen]\nTambién se encuentra allí la ^4D4DFFsede de la corporación^000000.\nJe, je, hablando en broma,\nSchwartzwald tiene dos capitales."
     },
     "bttrAw": {
         "en-US": "[Eisen]\nOne is ^4D4DFFJuno^000000, the city of sages and the place where the administration meets.\nIt's the capital of Schwartzwald and hosts the president and the administration office.",
         "pt-BR": "[Aisen]\n^4D4DFFJuno^000000, a cidade dos Sábios. Onde toda a administração pública está concentrada.\nInclusive, onde o Presidente da República trabalha.",
-        "es-ES": "[Eisen]\nUna es ^4D4DFFJuno^000000, la ciudad de los Sabios y el lugar donde se reúne el gobierno.\nEs la capital de Schwarzwald y alberga al presidente y la oficina administrativa."
+        "es-ES": "[Eisen]\nUna es ^4D4DFFJuno^000000, la ciudad de los Sabios y el lugar donde se reúne el gobierno.\nEs la capital de Schwartzwald y alberga al presidente y la oficina administrativa."
     },
     "b9trAw": {
         "en-US": "[Eisen]\nThe other city is said to contain the real power of Schwartzwald.\nIt is ^4D4DFFLighthalzen^000000, a city planned by the ^4D4DFFRekenber Corporation Headquarters^000000.",
         "pt-BR": "[Aisen]\nE outra, onde está o verdadeiro governo.\n^4D4DFFLighthalzen^000000, a cidade onde fica a ^4D4DFFCorporação Rekenber^000000.",
-        "es-ES": "[Eisen]\nLa otra ciudad es donde se dice que está el verdadero poder de Schwarzwald.\nSe trata de ^4D4DFFLighthalzen^000000, una ciudad planificada por la ^4D4DFFsede central de la corporación Rekenber^000000."
+        "es-ES": "[Eisen]\nLa otra ciudad es donde se dice que está el verdadero poder de Schwartzwald.\nSe trata de ^4D4DFFLighthalzen^000000, una ciudad planificada por la ^4D4DFFsede central de la corporación Rekenber^000000."
     },
     "cNtrAw": {
         "en-US": "[Eisen]\nMost rich people live in Lighthalzen, and almost everything is in Lighthalzen.",
@@ -897,7 +897,7 @@
     "c9trAw": {
         "en-US": "[Eisen]\nIf you're willing to participate, please talk to me again.\nPlease accept my late welcome again to Einbroch, the only industrial city in Schwartzwald.",
         "pt-BR": "[Aisen]\nSe você quiser participar, fale comigo novamente.\nComo disse antes, seja bem-vindo à Einbroch, a cidade industrial da República de Schwartzwald.",
-        "es-ES": "[Eisen]\nSi quieres participar, vuelve a hablar conmigo.\nAcepta de nuevo mi tardía bienvenida a Einbroch, la única ciudad industrial de Schwarzwald."
+        "es-ES": "[Eisen]\nSi quieres participar, vuelve a hablar conmigo.\nAcepta de nuevo mi tardía bienvenida a Einbroch, la única ciudad industrial de Schwartzwald."
     },
     "dNtrAw": {
         "en-US": "[Eisen]\n... Can I help you with anything?\nThe air is very polluted, so I recommend that you wear a mask if possible ...",
@@ -1092,7 +1092,7 @@
     "mttrAw": {
         "en-US": "[Eisen]\nThe ^4D4DFFCorporation Headquarters^000000 is also in Lighthalzen.\nHehe, jokingly speaking,\nSchwartzwald has two capitals.",
         "pt-BR": "[Aisen]\nLighthalzen é a sede da ^4D4DFFCorporação Rekenber^000000.\nExiste até um senso comum.\nDe que Schwartzwald tem duas capitais.",
-        "es-ES": "[Eisen]\nLa ^4D4DFFsede de la corporación^000000 también se encuentra en Lighthalzen.\nJe, je, hablando en broma,\nSchwarzwald tiene dos capitales."
+        "es-ES": "[Eisen]\nLa ^4D4DFFsede de la corporación^000000 también se encuentra en Lighthalzen.\nJe, je, hablando en broma,\nSchwartzwald tiene dos capitales."
     },
     "m9trAw": {
         "en-US": "[Eisen]\nOf course, in Lighthalzen, there is also a slum crammed full of impoverished people.\nIt's a city where darkness and light coexist.",

@@ -101,13 +101,13 @@
     },
     "NPoHAQ": {
         "en-US": "[Euslan]\nI know it's like searching\nfor a needle in a haystack,\nbut the only way I can think\nof finding Thierry is to ask\nthe Airship Crewmen if they\nmight know where my fiancee is.",
-        "pt-BR": "[Euslan]\nEu sei que é como procurar\numa agulha em um palheiro,\nmas a única maneira que consigo pensar\nde encontrar Thierry é perguntar\naos tripulantes do dirigível se eles\nse eles sabem onde está minha noiva.",
+        "pt-BR": "[Euslan]\nEu sei que é como procurar\numa agulha em um palheiro,\nmas a única maneira que consigo pensar\nde encontrar Thierry é perguntar\naos tripulantes do Aeroplano se eles\nse eles sabem onde está minha noiva.",
         "es-ES": "[Euslan]\nSé que es como buscar\nuna aguja en un pajar,\npero lo único que se me ocurre\npara encontrar a Thierry es preguntarles\na los tripulantes de la aeronave\nsi saben dónde está mi prometido."
     },
     "NfoHAQ": {
         "en-US": "[Euslan]\n^333333*Cough*^000000 Oh, right...\nMy fiancee was planning on\nsearching the Schwartzwald\nRepublic, so maybe the crewmen\non the Schwartzwald Republic^FFFFFF      ^000000 domestic flights might know him.",
         "pt-BR": "[Euslan]\n^333333*Cough*^000000 Oh, certo...\nMinha noiva estava planejando\nprocurar a República de Schwartzwald\nRepública Schwartzwald, então talvez os tripulantes\nda República de Schwartzwald^FFFFFF ^000000 possam conhecê-lo.",
-        "es-ES": "[Euslan]\n^333333*Cof*^000000 Ah, cierto...\nMi prometido planeaba\nir a buscar a la República de Schwarzwald,\nasí que quizá los tripulantes\nde los vuelos nacionales^FFFFFF^000000 de la República de Schwarzwald lo hayan visto."
+        "es-ES": "[Euslan]\n^333333*Cof*^000000 Ah, cierto...\nMi prometido planeaba\nir a buscar a la República de Schwartzwald,\nasí que quizá los tripulantes\nde los vuelos nacionales^FFFFFF^000000 de la República de Schwartzwald lo hayan visto."
     },
     "NvoHAQ": {
         "en-US": "[Euslan]\nIf you manage to find\nwhere Thierry might have\ngone, then please let me\nknow as soon as you can,\nokay? Thanks for cheering\nme up, {0}.",
@@ -117,7 +117,7 @@
     "N/oHAQ": {
         "en-US": "^3355FFEuslan is still patiently\nwaiting for Thierry's return.\nYou should keep your promise\nto her by asking the crewmen on\nthe Schwaltvalt Republic domestic flights about Euslan's fiancee.^000000",
         "pt-BR": "^3355FFEuslan ainda está esperando pacientemente\nesperando o retorno de Thierry.\nVocê deve manter sua promessa\na ela, perguntando aos tripulantes dos voos domésticos da\nnos voos domésticos da República de Schwaltvalt sobre a noiva de Euslan.^000000",
-        "es-ES": "^3355FFEuslan sigue esperando\npacientemente la vuelta de Thierry.\nDeberías cumplir la promesa\nque le hiciste y preguntarles a los tripulantes\nde los vuelos nacionales de la República de Schwarzwald sobre el prometido de Euslan.^000000"
+        "es-ES": "^3355FFEuslan sigue esperando\npacientemente la vuelta de Thierry.\nDeberías cumplir la promesa\nque le hiciste y preguntarles a los tripulantes\nde los vuelos nacionales de la República de Schwartzwald sobre el prometido de Euslan.^000000"
     },
     "OPoHAQ": {
         "en-US": "[Euslan]\nOh, you're back!\n^333333*Cough*^000000 Maybe it's too\nmuch to hope for, but did\nyou learn anything about\nwhere my fiancee might be?",
@@ -126,12 +126,12 @@
     },
     "OfoHAQ": {
         "en-US": "Well, I met Kaci on the Airship.",
-        "pt-BR": "Bem, eu conheci a Kaci no dirigível.",
+        "pt-BR": "Bem, eu conheci a Kaci no Aeroplano.",
         "es-ES": "Bueno, conocí a Kaci en la aeronave."
     },
     "OvoHAQ": {
         "en-US": "[Euslan]\nOh, Kaci works on the\nAirship? It's been so long\nsince I've seen her. I guess\nwe've lost touch ever since\nI've gotten sick... Still, I'm\nglad to have heard from her.",
-        "pt-BR": "[Euslan]\nOh, Kaci trabalha no\ndirigível? Já faz tanto tempo\nque eu não a vejo. Acho que\nque perdemos contato desde que\nEu fiquei doente... Mesmo assim, estou\nfeliz por ter tido notícias dela.",
+        "pt-BR": "[Euslan]\nOh, Kaci trabalha no\nAeroplano? Já faz tanto tempo\nque eu não a vejo. Acho que\nque perdemos contato desde que\nEu fiquei doente... Mesmo assim, estou\nfeliz por ter tido notícias dela.",
         "es-ES": "[Euslan]\nAh, ¿Kaci trabaja en\nla aeronave? Hace mucho\nque no la veo. Supongo que\nperdimos el contacto\ncuando me enfermé... De todas formas,\nme alegra tener noticias suyas."
     },
     "O/oHAQ": {
@@ -462,7 +462,7 @@
     "fPoHAQ": {
         "en-US": "[Thierry]\nOf course, I only told Euslan\nthat I'd be looking around the\nSchwartzwald Republic... If she\nknew I was at the Odin Shrine,\nshe'd worry too much about me.",
         "pt-BR": "[Thierry]\nClaro, eu só disse ao Euslan\nque eu estaria dando uma olhada na\nRepública de Schwartzwald... Se ela\nsoubesse que eu estava no Santuário de Odin,\nela se preocuparia demais comigo.",
-        "es-ES": "[Thierry]\nPor supuesto, a Euslan solo le dije\nque buscaría en la\nRepública de Schwarzwald... Si ella\nhubiera sabido que venía al santuario de Odín,\nse habría preocupado demasiado por mí."
+        "es-ES": "[Thierry]\nPor supuesto, a Euslan solo le dije\nque buscaría en la\nRepública de Schwartzwald... Si ella\nhubiera sabido que venía al santuario de Odín,\nse habría preocupado demasiado por mí."
     },
     "ffoHAQ": {
         "en-US": "[Thierry]\nOnce I got here, I didn't\nknow what to do, or what I was\neven looking for. Then, I ran\ninto these strange men, and\ntold them my story out of my\nfrustration over my situation.",

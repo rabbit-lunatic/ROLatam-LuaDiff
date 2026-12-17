@@ -707,7 +707,7 @@
     "rcX7": {
         "en-US": "[Fayruz]\nAh, I see. Well, while\nyou're here, why don't you\nread something? There are\nmany books that cover some\ninteresting topics, like the\nSchwartzwald economy...",
         "pt-BR": "[Fayruz]\nAh, entendo. Bem, enquanto\nestá aqui, por que não\nlê alguma coisa? Há \nmuitos livros que abordam\ntemas interessantes, como a\neconomia de Schwartzwald...",
-        "es-ES": "[Fayruz]\nAh, entiendo. Bueno, mientras\nestás aquí, ¿por qué no\nlees algo? Hay\nmuchos libros sobre\ntemas interesantes, como la\neconomía de Schwarzwald..."
+        "es-ES": "[Fayruz]\nAh, entiendo. Bueno, mientras\nestás aquí, ¿por qué no\nlees algo? Hay\nmuchos libros sobre\ntemas interesantes, como la\neconomía de Schwartzwald..."
     },
     "rsX7": {
         "en-US": "[Fayruz]\nOh, in any case, please\ndon't forget the favor I asked\nof you. If you find anything\nin Juperos that's historically\nsignificant, I'd appreciate it\nif you bring it right away.",
@@ -1097,7 +1097,7 @@
     "+8X7": {
         "en-US": "^8B6914*The Schwartzwald Adventurer*\nEdited by the Sage Historical\nResearch Community\n''The latest in modern\nadventure history of the S.R.''\nPublisher:\nAcademia Press, Co.",
         "pt-BR": "^8B6914*O Aventureiro de Schwartzwald*\nditado pela Comunidade de Pesquisa\nHistórica dos Sábios\n''As mais recentes histórias de\naventura moderna da República''\nEditora:\nEditora da Academia Ltda.",
-        "es-ES": "^8B6914*El trotamundos Schwarzwald*\nEditado por la Comunidad de\nInvestigación Histórica de Sabios\nLo último en historia\nde la aventura moderna de S.R..\nEditorial:\nPrensa Académica, Co."
+        "es-ES": "^8B6914*El trotamundos Schwartzwald*\nEditado por la Comunidad de\nInvestigación Histórica de Sabios\nLo último en historia\nde la aventura moderna de S.R..\nEditorial:\nPrensa Académica, Co."
     },
     "/MX7": {
         "en-US": "Preface",
@@ -1177,7 +1177,7 @@
     "C8b7": {
         "en-US": "^8B6914*Schwartzwald Republic History*\n*History of Ancient Economics*\n*Secrets of the Forgotten Tombs* *Juno Economy Report A.W. 792*\n*Juno Economy Report A.W. 802*\n*Juno Economy Report A.W. 822*\n*Linguistical Procedural Data*^000000",
         "pt-BR": "^8B6914*História da República de Schwartzwald*\n*História da Economia Antiga*\n*Segredos das Tumbas Esquecidas* *Relatório Econômico de Juno, 792 D.G.*\n*Relatório Econômico de Juno, 802 D.G.*\n*Relatório Econômico de Juno, 822 D.G.*\n*Dados de Pesquisa Linguística*^000000",
-        "es-ES": "^8B6914*Historia de la República de Schwarzwald*\n*Historia de la economía antigua*\n*Secretos de las tumbas olvidadas* *Informe sobre la economía de Juno, año 792 d.g.*\n*Informe sobre la economía de Juno, año 802 d.g.*\n*Informe sobre la economía de Juno año 822 d.g.*\n*Datos lingüísticos de procedimiento*^000000"
+        "es-ES": "^8B6914*Historia de la República de Schwartzwald*\n*Historia de la economía antigua*\n*Secretos de las tumbas olvidadas* *Informe sobre la economía de Juno, año 792 d.g.*\n*Informe sobre la economía de Juno, año 802 d.g.*\n*Informe sobre la economía de Juno año 822 d.g.*\n*Datos lingüísticos de procedimiento*^000000"
     },
     "DMb7": {
         "en-US": "[{0}]\n...\nEverything here just\nlooks so academic...",

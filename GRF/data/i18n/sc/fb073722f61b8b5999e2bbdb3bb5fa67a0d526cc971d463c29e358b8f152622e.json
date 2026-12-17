@@ -111,7 +111,7 @@
     },
     "ttbE": {
         "en-US": "[Hultz]\nI was about to eat that apple, but Mr. Himer of the Airship called me, saying he urgently needed help. So I helped him for a bit and looked around the Airship. Then, I found people playing a dice game using apples for their wagers.",
-        "pt-BR": "[Hultz]\nEu estava prestes a comer aquela maçã, mas o Sr. Himer, do dirigível, me ligou dizendo que precisava urgentemente de ajuda. Então, eu o ajudei um pouco e dei uma olhada no dirigível. Então, encontrei pessoas jogando dados usando maçãs para suas apostas.",
+        "pt-BR": "[Hultz]\nEu estava prestes a comer aquela maçã, mas o Sr. Himer, do Aeroplano, me ligou dizendo que precisava urgentemente de ajuda. Então, eu o ajudei um pouco e dei uma olhada no Aeroplano. Então, encontrei pessoas jogando dados usando maçãs para suas apostas.",
         "es-ES": "[Hultz]\nMe la iba a comer, pero el señor Himer me llamó desde su aeronave diciendo que necesitaba ayuda urgentemente. Así que lo ayudé un rato y eché un vistazo por la aeronave. Entonces, me encontré con gente que apostaba manzanas en un juego de dados."
     },
     "t9bE": {
@@ -141,13 +141,13 @@
     },
     "vNbE": {
         "en-US": "[Check-in Serviceroid]\nThank you for choosing Valkyrie Air.\nWould you like to board the ^336699Schwarzwald Domestic Airship^000000? The ship makes stops at Juno, Hugel, Einbroch, and Lighthalzen.",
-        "pt-BR": "[Serviço de check-in]\nObrigado por escolher a Valkyrie Air.\nGostaria de embarcar no ^336699Schwarzwald Domestic Airship^000000? O aeroplano faz paradas em Juno, Hugel, Einbroch e Lighthalzen.",
-        "es-ES": "[Androide de registro]\nGracias por elegir Aerolíneas Valkiria.\n¿Quieres abordar la ^336699aeronave nacional de Schwarzwald^000000? La aeronave hace escala en Juno, Hugel, Einbroch y Lighthalzen."
+        "pt-BR": "[Serviço de check-in]\nObrigado por escolher a Valkyrie Air.\nGostaria de embarcar no ^336699Schwartzwald Domestic Airship^000000? O aeroplano faz paradas em Juno, Hugel, Einbroch e Lighthalzen.",
+        "es-ES": "[Androide de registro]\nGracias por elegir Aerolíneas Valkiria.\n¿Quieres abordar la ^336699aeronave nacional de Schwartzwald^000000? La aeronave hace escala en Juno, Hugel, Einbroch y Lighthalzen."
     },
     "vdbE": {
         "en-US": "[Check-in Serviceroid]\nThe fare is 1,200 Zeny. You can use it for free if you have a Free Airship Ticket. Would you like to board the ^336699Schwarzwald Domestic Airship^000000?",
-        "pt-BR": "[Check-in Serviceroid]\nA tarifa é de 1.200 Zeny. Você pode usá-lo gratuitamente se tiver um Bilhete de Aeronave Gratuito. Gostaria de embarcar no aeroplano doméstico ^336699Schwarzwald^000000?",
-        "es-ES": "[Androide de registro]\nEl boleto cuesta 1200 zeny. Puedes usarlo de forma gratuita si tienes un Boleto de aeronave gratuito. ¿Quieres abordar la ^336699aeronave nacional de Schwarzwald^000000?"
+        "pt-BR": "[Check-in Serviceroid]\nA tarifa é de 1.200 Zeny. Você pode usá-lo gratuitamente se tiver um Bilhete de Aeroplano Gratuito. Gostaria de embarcar no aeroplano doméstico ^336699Schwartzwald^000000?",
+        "es-ES": "[Androide de registro]\nEl boleto cuesta 1200 zeny. Puedes usarlo de forma gratuita si tienes un Boleto de aeronave gratuito. ¿Quieres abordar la ^336699aeronave nacional de Schwartzwald^000000?"
     },
     "vtbE": {
         "en-US": "[Check-in Serviceroid]\nValkyrie Air appreciates your patronage, and we hope you have another peaceful and pleasant trip. Thank you.",
@@ -171,7 +171,7 @@
     },
     "wtbE": {
         "en-US": "[Check-in Serviceroid]\nThe fare is 1,200 Zeny. You can use it for free if you have a Free Airship Ticket. Would you like to board the ^CC3333Juno-Izlude-Rachel Shuttle Airship^000000?",
-        "pt-BR": "[Check-in Serviceroid]\nA tarifa é de 1.200 Zeny. Você pode usá-lo gratuitamente se tiver um Bilhete de Aeronave Gratuito. Gostaria de embarcar no dirigível de traslado ^CC3333Juno-Izlude-Rachel^000000?",
+        "pt-BR": "[Check-in Serviceroid]\nA tarifa é de 1.200 Zeny. Você pode usá-lo gratuitamente se tiver um Bilhete de Aeronave Gratuito. Gostaria de embarcar no Aeroplano de traslado ^CC3333Juno-Izlude-Rachel^000000?",
         "es-ES": "[Androide de registro]\nEl boleto cuesta 1200 zeny. Puedes usarlo de forma gratuita si tienes un Boleto de aeronave gratuito. ¿Quieres abordar la ^CC3333aeronave transbordadora Juno-Izlude-Rachel^000000?"
     },
     "w9bE": {
@@ -181,12 +181,12 @@
     },
     "xNbE": {
         "en-US": "This Airship is flying toward Einbroch.",
-        "pt-BR": "Este dirigível está voando em direção a Einbroch.",
+        "pt-BR": "Este Aeroplano está voando em direção a Einbroch.",
         "es-ES": "Esta aeronave está volando hacia Einbroch."
     },
     "xdbE": {
         "en-US": "This Airship is going to land at Einbroch soon.",
-        "pt-BR": "Esse dirigível aterrissará em Einbroch em breve.",
+        "pt-BR": "Esse Aeroplano aterrissará em Einbroch em breve.",
         "es-ES": "Esta aeronave aterrizará pronto en Einbroch."
     },
     "xtbE": {
@@ -196,22 +196,22 @@
     },
     "x9bE": {
         "en-US": "We are currently stopped at Einbroch. The Airship will depart soon.",
-        "pt-BR": "No momento, estamos parados em Einbroch. O dirigível partirá em breve.",
+        "pt-BR": "No momento, estamos parados em Einbroch. O Aeroplano partirá em breve.",
         "es-ES": "En este momento, estamos detenidos en Einbroch. La aeronave partirá pronto."
     },
     "yNbE": {
         "en-US": "The Airship will take off. The next stop is Lighthalzen.",
-        "pt-BR": "O dirigível vai decolar. A próxima parada é Lighthalzen.",
+        "pt-BR": "O Aeroplano vai decolar. A próxima parada é Lighthalzen.",
         "es-ES": "La aeronave despegará. La siguiente parada es Lighthalzen."
     },
     "ydbE": {
         "en-US": "This Airship is flying toward Lighthalzen.",
-        "pt-BR": "Este dirigível está voando em direção a Lighthalzen.",
+        "pt-BR": "Este Aeroplano está voando em direção a Lighthalzen.",
         "es-ES": "Esta aeronave está volando hacia Lighthalzen."
     },
     "ytbE": {
         "en-US": "This Airship is going to land at Lighthalzen soon.",
-        "pt-BR": "Esse dirigível aterrissará em Lighthalzen em breve.",
+        "pt-BR": "Esse Aeroplano aterrissará em Lighthalzen em breve.",
         "es-ES": "Esta aeronave aterrizará pronto en Lighthalzen."
     },
     "y9bE": {
@@ -221,27 +221,27 @@
     },
     "zNbE": {
         "en-US": "We are stopped at Lighthalzen. The Airship will depart soon.",
-        "pt-BR": "Estamos parados em Lighthalzen. O dirigível partirá em breve.",
+        "pt-BR": "Estamos parados em Lighthalzen. O Aeroplano partirá em breve.",
         "es-ES": "Estamos detenidos en Lighthalzen. La aeronave partirá pronto."
     },
     "zdbE": {
         "en-US": "The Airship will take off. The next stop is Einbroch.",
-        "pt-BR": "O dirigível vai decolar. A próxima parada é Einbroch.",
+        "pt-BR": "O Aeroplano vai decolar. A próxima parada é Einbroch.",
         "es-ES": "La aeronave despegará. La siguiente parada es Einbroch."
     },
     "ztbE": {
         "en-US": "The Airship will take off. The next stop is Juno.",
-        "pt-BR": "O dirigível vai decolar. A próxima parada é Juno.",
+        "pt-BR": "O Aeroplano vai decolar. A próxima parada é Juno.",
         "es-ES": "La aeronave despegará. La siguiente parada es Juno."
     },
     "z9bE": {
         "en-US": "This Airship is flying toward Juno.",
-        "pt-BR": "Este dirigível está voando em direção a Juno.",
+        "pt-BR": "Este Aeroplano está voando em direção a Juno.",
         "es-ES": "Esta aeronave está volando hacia Juno."
     },
     "0NbE": {
         "en-US": "This Airship is going to land at Juno soon.",
-        "pt-BR": "Esse dirigível aterrissará em Juno em breve.",
+        "pt-BR": "Esse Aeroplano aterrissará em Juno em breve.",
         "es-ES": "Esta aeronave aterrizará pronto en Juno."
     },
     "0dbE": {
@@ -251,22 +251,22 @@
     },
     "0tbE": {
         "en-US": "We are stopped at Juno. The Airship will depart soon.",
-        "pt-BR": "Estamos parados em Juno. O dirigível partirá em breve.",
+        "pt-BR": "Estamos parados em Juno. O Aeroplano partirá em breve.",
         "es-ES": "Estamos detenidos en Juno. La aeronave partirá pronto."
     },
     "09bE": {
         "en-US": "The Airship will take off. The next stop is Hugel.",
-        "pt-BR": "O dirigível vai decolar. A próxima parada é Hugel.",
+        "pt-BR": "O Aeroplano vai decolar. A próxima parada é Hugel.",
         "es-ES": "La aeronave despegará. La siguiente parada es Hugel."
     },
     "1NbE": {
         "en-US": "This Airship is flying toward Hugel.",
-        "pt-BR": "Este dirigível está voando em direção a Hugel.",
+        "pt-BR": "Este Aeroplano está voando em direção a Hugel.",
         "es-ES": "Esta aeronave está volando hacia Hugel."
     },
     "1dbE": {
         "en-US": "This Airship is going to land at Hugel soon.",
-        "pt-BR": "Esse dirigível aterrissará em Hugel em breve.",
+        "pt-BR": "Esse Aeroplano aterrissará em Hugel em breve.",
         "es-ES": "Esta aeronave aterrizará pronto en Hugel."
     },
     "1tbE": {
@@ -276,7 +276,7 @@
     },
     "19bE": {
         "en-US": "We are stopped at Hugel. The Airship will depart soon.",
-        "pt-BR": "Estamos parados em Hugel. O dirigível partirá em breve.",
+        "pt-BR": "Estamos parados em Hugel. O Aeroplano partirá em breve.",
         "es-ES": "Estamos detenidos en Hugel. La aeronave partirá pronto."
     }
 }

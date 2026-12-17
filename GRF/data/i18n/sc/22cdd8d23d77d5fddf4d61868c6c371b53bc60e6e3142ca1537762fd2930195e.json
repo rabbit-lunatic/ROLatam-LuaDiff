@@ -21,7 +21,7 @@
     },
     "5E3g": {
         "en-US": "[Hallen]\nHowdy, howdy~\nWelcome to the Airship.",
-        "pt-BR": "[Hallen]\nOlá, olá!\nBoas-vindas ao dirigível.",
+        "pt-BR": "[Hallen]\nOlá, olá!\nBoas-vindas ao Aeroplano.",
         "es-ES": "[Hallen]\nBuenas, buenas.\nTe damos la bienvenida a la aeronave."
     },
     "5U3g": {
@@ -111,7 +111,7 @@
     },
     "9k3g": {
         "en-US": "[Hallen]\nHey, thanks a lot, pal~\nYou can find Kaci hosting\nthe Dice game in the Airship.",
-        "pt-BR": "[Hallen]\nEi, muito obrigado, camarada~\nVocê pode encontrar a Kaci organizando\no jogo de Dados no dirigível.",
+        "pt-BR": "[Hallen]\nEi, muito obrigado, camarada~\nVocê pode encontrar a Kaci organizando\no jogo de Dados no Aeroplano.",
         "es-ES": "[Hallen]\n¡Muchas gracias, compa!\nPodrás encontrar a Kaci en la mesa\ndel juego de dados de la aeronave."
     },
     "903g": {
@@ -202,7 +202,7 @@
     "CE7g": {
         "en-US": "[Hallen]\nThe great Sage Varmunt...\nIt's a pretty well known\nlegend in the Schwartzwald\nRepublic. Anyway, for my\nproject, I wanted to learn\nmore about these Airships.",
         "pt-BR": "[Hallen]\nO grande Sábio Varmunt...\nÉ uma lenda bastante conhecida\nna República de Schwartzwald.\nDe qualquer forma, para meu\nprojeto, eu queria aprender\nmais sobre esses dirigíveis.",
-        "es-ES": "[Hallen]\nEl gran Sabio Varmunt...\nEs una leyenda\nbastante conocida en la República\nde Schwarzwald. En fin, para mi\nproyecto, quería aprender\nmás sobre estas aeronaves."
+        "es-ES": "[Hallen]\nEl gran Sabio Varmunt...\nEs una leyenda\nbastante conocida en la República\nde Schwartzwald. En fin, para mi\nproyecto, quería aprender\nmás sobre estas aeronaves."
     },
     "CU7g": {
         "en-US": "[Hallen]\nThese Airships are so huge\nand heavy, and I can scarcely\nbelieve that they can fly. How\nis it even possible? Well, if\nyou could find out for me,\nit'd be a really big help.",
@@ -211,7 +211,7 @@
     },
     "Ck7g": {
         "en-US": "[Hallen]\nHey, have you learned\nwhat makes such a big,\nheavy Airship like this fly\nfor so long in the sky?",
-        "pt-BR": "[Hallen]\nEi, você já descobriu\no que faz um dirigível tão grande,\ne pesado como este voar\npor tanto tempo no céu?",
+        "pt-BR": "[Hallen]\nEi, você já descobriu\no que faz um Aeroplano tão grande,\ne pesado como este voar\npor tanto tempo no céu?",
         "es-ES": "[Hallen]\nOye, ¿aprendiste qué es\nlo que permite que una aeronave\ntan grande y pesada como esta\npueda volar por tanto tiempo?"
     },
     "C07g": {
@@ -246,7 +246,7 @@
     },
     "EU7g": {
         "en-US": "[Hallen]\nA-awesome! So there is\nsome special magic power\nsource that helps this Airship\nfly! I knew it! Now, what was\nit called again? Ah, the\nRune Stone, right?",
-        "pt-BR": "[Hallen]\nFantástico! Então existe\nalgum poder mágico especial\nque ajuda esse dirigível a\nvoar! Eu sabia! Viu,\ncomo se chamava mesmo? Ah, é\nPedra Rúnica, certo?",
+        "pt-BR": "[Hallen]\nFantástico! Então existe\nalgum poder mágico especial\nque ajuda esse Aeroplano a\nvoar! Eu sabia! Viu,\ncomo se chamava mesmo? Ah, é\nPedra Rúnica, certo?",
         "es-ES": "[Hallen]\n¡Impresionante! ¡Existe una fuente\nde poder mágico especial\nque ayuda a la aeronave\na volar! ¡Lo sabía! Ahora, ¿cómo\nse llamaba? Ah, la\nPiedra rúnica, ¿cierto?"
     },
     "Ek7g": {
@@ -261,7 +261,7 @@
     },
     "FE7g": {
         "en-US": "[Hallen]\nYou didn't learn anything\nabout the Airship yet, huh?\nMaybe Captain Ferlock might\nknow something, or any one\nof the other Airship captains.\nHopefully, one will tell you...",
-        "pt-BR": "[Hallen]\nVocê não aprendeu nada\nsobre o dirigível, foi?\nTalvez o Capitão Ferlock\nsaiba de alguma coisa, ou qualquer um\ndos outros capitães de dirigíveis.\nCom sorte, um deles vai te dizer...",
+        "pt-BR": "[Hallen]\nVocê não aprendeu nada\nsobre o Aeroplano, foi?\nTalvez o Capitão Ferlock\nsaiba de alguma coisa, ou qualquer um\ndos outros capitães de dirigíveis.\nCom sorte, um deles vai te dizer...",
         "es-ES": "[Hallen]\nAún no aprendiste nada\nsobre la aeronave, ¿no?\nQuizás el capitán Ferlock\nsepa algo, o lo sepa alguno\nde los otros capitanes de aeronaves.\nCon suerte, alguno te lo dirá..."
     },
     "FU7g": {
@@ -306,7 +306,7 @@
     },
     "HU7g": {
         "en-US": "[Hallen]\nThanks for helping me\nout that last time. I guess\nlearning about the Rune Stone\nkinda inspired me to build an\nAirship of my own someday...",
-        "pt-BR": "[Hallen]\nObrigado por me ajudar\nda última vez. Acho que\naprender sobre a Pedra Rúnica\nmeio que me inspirou a construir um\ndirigível próprio algum dia...",
+        "pt-BR": "[Hallen]\nObrigado por me ajudar\nda última vez. Acho que\naprender sobre a Pedra Rúnica\nmeio que me inspirou a construir um\nAeroplano próprio algum dia...",
         "es-ES": "[Hallen]\nGracias por ayudarme\nla última vez. Supongo que\nque descubrir la información sobre la Piedra rúnica\nme inspiró a construir\nuna aeronave propia algún día..."
     },
     "Hk7g": {
@@ -346,7 +346,7 @@
     },
     "JU7g": {
         "en-US": "[Kaci]\nAh, I know! I'll ask\nthe Airship Captain to\nhelp you: he's got the\nlist of passengers and\ntheir destinations. Usually,\nit's confidential info, but...",
-        "pt-BR": "[Kaci]\nAh, eu sei! Vou pedir ao\ncapitão do dirigível para te ajudar.\nEle tem a lista de passageiros\ne\nseus destinos. Normalmente,\nsão informações confidenciais, mas...",
+        "pt-BR": "[Kaci]\nAh, eu sei! Vou pedir ao\ncapitão do Aeroplano para te ajudar.\nEle tem a lista de passageiros\ne\nseus destinos. Normalmente,\nsão informações confidenciais, mas...",
         "es-ES": "[Kaci]\nAh, ¡ya sé! Le pediré\nal capitán de la aeronave\nque te ayude. Tiene\nla lista de pasajeros\ny sus destinos. Por lo general\nes información confidencial, pero..."
     },
     "Jk7g": {
@@ -356,7 +356,7 @@
     },
     "J07g": {
         "en-US": "[Kaci]\nAh, go speak to the\nAirship Captain since he\nmight have the information\nregarding Thierry's current\nwhereabouts. Don't forget\nto be polite to him, okay?",
-        "pt-BR": "[Kaci]\nAh, vá falar com o\ncapitão do dirigível, pois ele\npode ter as informações\nsobre o paradeiro atual do Thierry.Não se esqueça de\ntratá-lo com educação, está bem?",
+        "pt-BR": "[Kaci]\nAh, vá falar com o\ncapitão do Aeroplano, pois ele\npode ter as informações\nsobre o paradeiro atual do Thierry.Não se esqueça de\ntratá-lo com educação, está bem?",
         "es-ES": "[Kaci]\nAh, ve a hablar con\nel capitán de la aeronave\nporque podría tener información\nsobre el paradero actual\nde Thierry. No te olvides de\nser amable con él, ¿sí?"
     },
     "KE7g": {
@@ -391,7 +391,7 @@
     },
     "Lk7g": {
         "en-US": "Ask about the Airship",
-        "pt-BR": "Perguntar sobre o dirigível",
+        "pt-BR": "Perguntar sobre o Aeroplano",
         "es-ES": "Preguntar por la aeronave."
     },
     "L07g": {
@@ -406,7 +406,7 @@
     },
     "MU7g": {
         "en-US": "[Kaci]\nWhen Captain Ferlock saw me\nhost a Dice game by coincidence\nand then hired me to work on his Airship, Hallen insisted on coming\nalong. He's stubborn like that,\nbut he's also very sweet.",
-        "pt-BR": "[Kaci]\nQuando o Capitão Ferlock me viu\norganizar um jogo de dados ao acaso\ne depois me contratou para trabalhar em seu dirigível, Hallen insistiu em vir comigo.\nEle é teimoso assim,\nmas também é muito gentil.",
+        "pt-BR": "[Kaci]\nQuando o Capitão Ferlock me viu\norganizar um jogo de dados ao acaso\ne depois me contratou para trabalhar em seu Aeroplano, Hallen insistiu em vir comigo.\nEle é teimoso assim,\nmas também é muito gentil.",
         "es-ES": "[Kaci]\nDespués de que el capitán Farlock me viera \norganizar una partida de dados un día, \nme contrató para trabajar en su aeronave y Hallen insistió\nen acompañarme. Es así de testarudo,\npero también es muy dulce."
     },
     "Mk7g": {
@@ -426,7 +426,7 @@
     },
     "NU7g": {
         "en-US": "[Kaci]\nThe Airship? It's so\nhuge and beautiful, and\nI'm always amazed that it\ncan fly so gracefully through\nthe air. I've always wanted to live someplace close to the sky...",
-        "pt-BR": "[Kaci]\nO dirigível? É tão\ngrande e lindo, e\nsempre fico impressionada com o fato de ele\npoder voar tão graciosamente pelo\no ar. Sempre quis morar num lugar próximo ao céu...",
+        "pt-BR": "[Kaci]\nO Aeroplano? É tão\ngrande e lindo, e\nsempre fico impressionada com o fato de ele\npoder voar tão graciosamente pelo\no ar. Sempre quis morar num lugar próximo ao céu...",
         "es-ES": "[Kaci]\n¿La aeronave? Es tan\ngrande y hermosa,\ny siempre me sorprende\nque pueda volar\ncon tanta gracia. Siempre quise vivir en algún lugar cerca del cielo..."
     },
     "Nk7g": {
@@ -1091,12 +1091,12 @@
     },
     "uk7g": {
         "en-US": "[Ferlock]\nExcuse me, but are\nyou an employee here?\nI've come to pick up a\nnew Rune Stone for the\nAirship. Wait, wait...\nYou look familiar...",
-        "pt-BR": "[Ferlock]\nCom licença, você\ntrabalha aqui?\nVim buscar uma\nnova Pedra Rúnica para o\ndirigível. Espera, espera...\nVocê me parece familiar...",
+        "pt-BR": "[Ferlock]\nCom licença, você\ntrabalha aqui?\nVim buscar uma\nnova Pedra Rúnica para o\nAeroplano. Espera, espera...\nVocê me parece familiar...",
         "es-ES": "[Ferlock]\nDisculpa,\n¿trabajas aquí?\nVine a buscar una\nnueva Piedra rúnica para la\naeronave. Un momento...\nMe resultas familiar..."
     },
     "u07g": {
         "en-US": "[Ferlock]\nThat's right, aren't you the\none who brought me my\nbrother's letter? Yeah, you\nwere asking me about the\nAirship's flight mechanics.\nSo you're not an employee...",
-        "pt-BR": "[Ferlock]\nÉ verdade, não foi você\nque me trouxe a carta do meu\nirmão? Sim, você\nme perguntou sobre a\nmecânica de voo do dirigível.\nEntão você não trabalha aqui...",
+        "pt-BR": "[Ferlock]\nÉ verdade, não foi você\nque me trouxe a carta do meu\nirmão? Sim, você\nme perguntou sobre a\nmecânica de voo do Aeroplano.\nEntão você não trabalha aqui...",
         "es-ES": "[Ferlock]\nSí, ¿no eres la\npersona que me trajo\nla carta de mi hermano? Sí, me preguntaste\nsobre las mecánicas\nde vuelo de la aeronave.\nAsí que no trabajas aquí..."
     },
     "vE7g": {
@@ -1106,7 +1106,7 @@
     },
     "vU7g": {
         "en-US": "[Ferlock]\nStill, you better get out\nof here. The guards patrol\nthis place regularly, so you're\nalmost sure to get caught. Hmm,\ncome and see me later at the\nAirship, alright? Now hurry!",
-        "pt-BR": "[Ferlock]\nAinda assim, é melhor você sair\ndaqui. Os guardas\npatrulham este lugar regularmente, então é\nquase certeza de que vão te pegar. Hmm,\nvenha me ver mais tarde no\ndirigível, beleza? Agora anda logo!",
+        "pt-BR": "[Ferlock]\nAinda assim, é melhor você sair\ndaqui. Os guardas\npatrulham este lugar regularmente, então é\nquase certeza de que vão te pegar. Hmm,\nvenha me ver mais tarde no\nAeroplano, beleza? Agora anda logo!",
         "es-ES": "[Ferlock]\nIgual, será mejor que\nte vayas. Los guardias patrullan\neste lugar con frecuencia,\nasí que lo más seguro es que te atrapen. Mmm,\nven a verme a la\naeronave después, ¿sí? ¡Ahora, date prisa!"
     },
     "vk7g": {
@@ -1156,12 +1156,12 @@
     },
     "x07g": {
         "en-US": "Airship Captain",
-        "pt-BR": "Capitão de Dirigível",
+        "pt-BR": "Capitão de Aeroplano",
         "es-ES": "Capitán de la aeronave"
     },
     "yE7g": {
         "en-US": "[Ferlock]\nWelcome to the Airship.\nI am your captain, Ferlock.\nNow, may I help you with\nanything today?",
-        "pt-BR": "[Ferlock]\nBoas-vindas ao dirigível.\nEu sou seu capitão, Ferlock.\nAgora, posso te ajudar com\nalguma coisa hoje?",
+        "pt-BR": "[Ferlock]\nBoas-vindas ao Aeroplano.\nEu sou seu capitão, Ferlock.\nAgora, posso te ajudar com\nalguma coisa hoje?",
         "es-ES": "[Ferlock]\nTe damos la bienvenida a la aeronave.\nSoy tu capitán, Ferlock.\n¿Puedo ayudarte\nen algo hoy?"
     },
     "yU7g": {
@@ -1171,7 +1171,7 @@
     },
     "yk7g": {
         "en-US": "[Ferlock]\nHmm, I don't know\nanybody by that name.\nI'm certain that we don't\nhave a Thierry working\non this Airship...",
-        "pt-BR": "[Ferlock]\nHumm, eu não conheço \nninguém com esse nome.\nTenho certeza de que não\ntemos um Thierry trabalhando\nneste dirigível...",
+        "pt-BR": "[Ferlock]\nHumm, eu não conheço \nninguém com esse nome.\nTenho certeza de que não\ntemos um Thierry trabalhando\nneste Aeroplano...",
         "es-ES": "[Ferlock]\nMmm, no conozco \na nadie con ese nombre.\nSeguro que no hay nadie\nque se llame Thierry\ntrabajando en la aeronave..."
     },
     "y07g": {
@@ -1191,7 +1191,7 @@
     },
     "zk7g": {
         "en-US": "[Ferlock]\nHere we are. According\nto this, he last took an\nAirship to Hugel. That's\nall that this says. Now,\nKaci tells me that his\nfiancee is looking for him?",
-        "pt-BR": "[Ferlock]\nAqui estamos. De acordo com\nisto, ele pegou um\ndirigível para Hugel. Isso\né tudo o que está registrado. Mas\na Kaci me disse que a\nnoiva dele está procurando por ele?",
+        "pt-BR": "[Ferlock]\nAqui estamos. De acordo com\nisto, ele pegou um\nAeroplano para Hugel. Isso\né tudo o que está registrado. Mas\na Kaci me disse que a\nnoiva dele está procurando por ele?",
         "es-ES": "[Ferlock]\nAquí está. Según esto,\nel último viaje\nque hizo fue a Hugel. Ese es\nel único registro.\nKaci me contó\nque lo está buscando su prometida."
     },
     "z07g": {
@@ -1321,13 +1321,13 @@
     },
     "6E7g": {
         "en-US": "[Ferlock]\nMy brother and I have been\ninvestigating this matter, but\nso far, we haven't learned very\nmuch. Now, my Airship only\nprovides domestic flights\nand hasn't been attacked.",
-        "pt-BR": "[Ferlock]\nMeu irmão e eu estamos\ninvestigando esse assunto, mas\naté agora não descobrimos\nmuito. Agora, meu dirigível só\nfaz voos domésticos\ne não foi atacado.",
+        "pt-BR": "[Ferlock]\nMeu irmão e eu estamos\ninvestigando esse assunto, mas\naté agora não descobrimos\nmuito. Agora, meu Aeroplano só\nfaz voos domésticos\ne não foi atacado.",
         "es-ES": "[Ferlock]\nMi hermano y yo estuvimos\ninvestigando el asunto,\npero, hasta ahora, no descubrimos\nmucho. Ahora, mi aeronave solo\nofrece vuelos nacionales\ny por eso no la atacan."
     },
     "6U7g": {
         "en-US": "[Ferlock]\nNow, my brother's Airship\nspecializes in international\nflights and suffers from the\nGremlin invasions, so we are\nguessing the attackers are from outside the Schwartzwald Republic.",
-        "pt-BR": "[Ferlock]\nAgora, o dirigível do meu irmão\né especializado em\nvoos internacionais e sofre com as\ninvasões de Gremlins, então\nestamos supondo que os atacantes são de fora da República de Schwartzwald.",
-        "es-ES": "[Ferlock]\nPero la aeronave de mi hermano\nse especializa en vuelos\ninternacionales y sufre de\nlas invasiones de los Duendes,\nasí que suponemos que los atacantes no pertenecen a la República de Schwarzwald."
+        "pt-BR": "[Ferlock]\nAgora, o Aeroplano do meu irmão\né especializado em\nvoos internacionais e sofre com as\ninvasões de Gremlins, então\nestamos supondo que os atacantes são de fora da República de Schwartzwald.",
+        "es-ES": "[Ferlock]\nPero la aeronave de mi hermano\nse especializa en vuelos\ninternacionales y sufre de\nlas invasiones de los Duendes,\nasí que suponemos que los atacantes no pertenecen a la República de Schwartzwald."
     },
     "6k7g": {
         "en-US": "[Ferlock]\nIn any case, that is all\nI really know. Please keep\nthis information to yourself\nand let me know if you learn anything new about this situation.",
@@ -1351,12 +1351,12 @@
     },
     "7k7g": {
         "en-US": "[Ferlock]\nHey there, welcome\naboard the Airship. I'm\nFerlock, your captain\non this flight. How can\nI be of service to you?",
-        "pt-BR": "[Ferlock]\nOlá, boas-vindas\na bordo do dirigível. Eu sou o\nFerlock, seu capitão\nneste voo. Como posso\najudar?",
+        "pt-BR": "[Ferlock]\nOlá, boas-vindas\na bordo do Aeroplano. Eu sou o\nFerlock, seu capitão\nneste voo. Como posso\najudar?",
         "es-ES": "[Ferlock]\nHola, te damos la bienvenida\na bordo de la aeronave. Soy\nFerlock, el capitán\ndel vuelo. ¿Cómo puedo\nayudarte?"
     },
     "707g": {
         "en-US": "How does this Airship fly?",
-        "pt-BR": "Como esse dirigível voa?",
+        "pt-BR": "Como esse Aeroplano voa?",
         "es-ES": "¿Cómo vuela esta aeronave?"
     },
     "8E7g": {
@@ -1366,7 +1366,7 @@
     },
     "8U7g": {
         "en-US": "[Ferlock]\nI'm sorry, but I can't\ngive you that kind of\nclassified information.\nIt's too important to the\nsecurity and safety of\nthis Airship, you see.",
-        "pt-BR": "[Ferlock]\nDesculpa, mas não posso\nte dar esse tipo de\ninformação confidencial.\nÉ muito importante para a\nsegurança e proteção deste\ndirigível, entende?",
+        "pt-BR": "[Ferlock]\nDesculpa, mas não posso\nte dar esse tipo de\ninformação confidencial.\nÉ muito importante para a\nsegurança e proteção deste\nAeroplano, entende?",
         "es-ES": "[Ferlock]\nLo siento, pero no puedo\ndarte ese tipo de\ninformación clasificada.\nEs demasiado importante para la\nseguridad y la protección de\nesta aeronave."
     },
     "8k7g": {
@@ -1406,12 +1406,12 @@
     },
     "+U7g": {
         "en-US": "[Ferlock]\nThe monsters that attack\nTarlock's Airship should\nhave them. I'd appreciate\nit if you'd help me out on\nthis, adventurer. Thanks\nin advance and good luck~",
-        "pt-BR": "[Ferlock]\nOs monstros que atacam o\nDirigível do Tarlock devem\ntê-las. Eu agradeceria\nse você me ajudasse nisso, viajante.\nTe agradeço desde logo\ne boa sorte~",
+        "pt-BR": "[Ferlock]\nOs monstros que atacam o\nAeroplano do Tarlock devem\ntê-las. Eu agradeceria\nse você me ajudasse nisso, viajante.\nTe agradeço desde logo\ne boa sorte~",
         "es-ES": "[Ferlock]\nDeberían tenerlos\nlos monstruos que atacan\nla aeronave de Tarlock. Te agradecería\nsi pudieras ayudarme con\nesto, trotamundos. Gracias\nde antemano y buena suerte."
     },
     "+k7g": {
         "en-US": "[Ferlock]\nWell, I hope that\nyou enjoy your time\nhere on the Airship\nand that you have a\nvery pleasant journey.",
-        "pt-BR": "[Ferlock]\nBom, espero\nque você aproveite seu tempo\naqui no dirigível\ne que faça uma\nviagem muito agradável.",
+        "pt-BR": "[Ferlock]\nBom, espero\nque você aproveite seu tempo\naqui no Aeroplano\ne que faça uma\nviagem muito agradável.",
         "es-ES": "[Ferlock]\nBueno, espero que\ndisfrutes del tiempo que\npases en la aeronave\ny que tengas un viaje\nmuy agradable."
     },
     "+07g": {

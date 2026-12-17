@@ -10026,3 +10026,17 @@ StateIconList[EFST_IDs.EFST_NIGHTMARE] = {
 		}
 	}
 }
+StateIconList[EFST_IDs.EFST_VR_ASPD] = {
+	haveTimeLimit = 1,
+	posTimeLimitStr = 2,
+	descript = {
+		{
+			"Increases movement speed",
+			COLOR_TITLE_BUFF
+		},
+		{"%s", COLOR_TIME},
+		{
+			"Increases movement speed"
+		}
+	}
+}

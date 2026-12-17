@@ -11,7 +11,7 @@
     },
     "gvgKDg": {
         "en-US": "[Horuru]\nA human?? Why is a human...?",
-        "pt-BR": "[Horuru]\nUm humano?! Por que um humano...?",
+        "pt-BR": "[Horuru]\nUm viajante?! Por que um viajante...?",
         "es-ES": "[Horuru]\n¿¿Un humano?? ¿Qué hace un humano...?"
     },
     "g/gKDg": {
@@ -41,12 +41,12 @@
     },
     "iPgKDg": {
         "en-US": "[Horuru]\nScouting? Ho... You must be pretty capable, then. So you're on your way to make your report?\nI'm heading that way too, so let's go together. They should have finished eating by now, so they'll probably be at the <NAVI>[Dining Hall]<INFO>icas_in,34,189,0,101,0</INFO></NAVI>.",
-        "pt-BR": "[Horuru]\nReconhecimento? Ah... Então você deve ser bem capaz, hein? Está indo fazer seu relatório, certo?\nEu também estou indo para lá, então vamos juntos. A esta hora, já devem ter terminado a refeição e estar no <NAVI>[Refeitório]<INFO>icas_in,34,189,0,101,0</INFO></NAVI>.",
+        "pt-BR": "[Horuru]\nReconhecimento? Ah... Então você deve ser bem capaz, hein? Está indo fazer seu relatório, certo?\nEu também estou indo para lá, então vamos juntos. A esta hora, já devem ter terminado a refeição e estar no <NAVI>[Salão de Refeições]<INFO>icas_in,34,189,0,101,0</INFO></NAVI>.",
         "es-ES": "[Horuru]\n¿En serio? Bueno, parece que eres hábil. Me imagino que debes ir a presentar tu informe, ¿no?\nYo también voy para allá, vamos juntos. A esta hora ya deben haber terminado de comer, así que seguramente estarán en el <NAVI>[comedor]<INFO>icas_in,34,189,0,101,0</INFO></NAVI>."
     },
     "ifgKDg": {
         "en-US": "[Horuru]\nWhat's taking you so long? Didn't you say you were going to make your report? Have you checked the <NAVI>[Dining Hall]<INFO>icas_in,34,189,0,101,0</INFO></NAVI> inside the castle? Everyone should be there by now.",
-        "pt-BR": "[Horuru]\nPor que está demorando Você não disse que ia fazer o relatório? Já foi ao <NAVI>[Refeitório]<INFO>icas_in,34,189,0,101,0</INFO></NAVI> dentro do castelo? A esta hora, todos devem estar lá.",
+        "pt-BR": "[Horuru]\nPor que está demorando Você não disse que ia fazer o relatório? Já foi ao <NAVI>[Salão de Refeições]<INFO>icas_in,34,189,0,101,0</INFO></NAVI>? A esta hora, todos devem estar lá.",
         "es-ES": "[Horuru]\n¿Qué haces? ¿No dijiste que ibas a presentar tu informe? ¿Ya fuiste al <NAVI>[comedor]<INFO>icas_in,34,189,0,101,0</INFO></NAVI> dentro del castillo? A esta hora todos deberían estar allí."
     },
     "ivgKDg": {
@@ -56,12 +56,12 @@
     },
     "i/gKDg": {
         "en-US": "We need somewhere to lay them down first.",
-        "pt-BR": "Primeiro, precisamos de um lugar para deitá-lo.",
+        "pt-BR": "Precisamos de um lugar para deitá-lo.",
         "es-ES": "Necesitamos un lugar donde acostarlo."
     },
     "jPgKDg": {
         "en-US": "[Horuru]\nMy <NAVI>[house]<INFO>icas_in,247,116,0,101,0</INFO></NAVI> is close by, so let's go there first. I happen to have some guests over as well, so I'll hear the whole story there.",
-        "pt-BR": "[Horuru]\nMinha <NAVI>[casa]<INFO>icas_in,247,116,0,101,0</INFO></NAVI> fica perto daqui, então vamos para lá primeiro. Também tenho alguns convidados lá, então ouvirei a história quando chegarmos.",
+        "pt-BR": "[Horuru]\nMinha <NAVI>[casa]<INFO>icas_in,247,116,0,101,0</INFO></NAVI>! Ela fica perto daqui, então vamos para lá primeiro. Também tenho alguns convidados lá, então ouvirei a história quando chegarmos.",
         "es-ES": "[Horuru]\nMi <NAVI>[casa]<INFO>icas_in,247,116,0,101,0</INFO></NAVI> está cerca de aquí, vamos allá. Justo tengo unos invitados, así que escucharé la historia cuando lleguemos."
     },
     "jfgKDg": {
@@ -96,7 +96,7 @@
     },
     "k/gKDg": {
         "en-US": "Do I just need to make one round through those places?",
-        "pt-BR": "Então basta dar uma volta por esses lugares e voltar?",
+        "pt-BR": "É só ir lá e voltar?",
         "es-ES": "¿Solo tengo que recorrer esos lugares una vez?"
     },
     "lPgKDg": {
@@ -146,7 +146,7 @@
     },
     "nfgKDg": {
         "en-US": "Our Juncea is such a capable human.",
-        "pt-BR": "A Juncea é muito competente, mesmo.",
+        "pt-BR": "A Juncea é muito boa.",
         "es-ES": "Nuestra señorita Juncea es una humana muy capaz."
     },
     "nvgKDg": {
@@ -271,7 +271,7 @@
     },
     "tvgKDg": {
         "en-US": "So we'll have to replace them with new ones every day.",
-        "pt-BR": "Então teremos que trocar por um novo todos os dias.",
+        "pt-BR": "Então tem que trocar todos os dias.",
         "es-ES": "Entonces habrá que cambiarlo por uno nuevo todos los días."
     },
     "t/gKDg": {
@@ -286,7 +286,7 @@
     },
     "ufgKDg": {
         "en-US": "It looks just like a clam.",
-        "pt-BR": "Parece mesmo uma concha.",
+        "pt-BR": "Parece uma concha.",
         "es-ES": "Parece una almeja."
     },
     "uvgKDg": {
@@ -296,7 +296,7 @@
     },
     "u/gKDg": {
         "en-US": "[Leizi]\nI named it! ^0000CDHigh-sensitivity Feeler^000000! Isn't it really straightforward? I put a lot of thought into making sure anyone would know what it does as soon as they heard the name.",
-        "pt-BR": "[Nalandro]\nFui eu que dei o nome! ^0000CDAntena Superpotente^000000! Não é superintuitivo? Pensei bastante para que qualquer um entendesse na hora ao ouvir.",
+        "pt-BR": "[Nalandro]\nFui eu que dei o nome! ^0000CDAntena Ultrassensível^000000! Não é superintuitivo? Pensei bastante para que qualquer um entendesse na hora ao ouvir.",
         "es-ES": "[Lazy]\n¡Yo se lo puse! ¡^0000CDAntena Superduperpotente^000000! ¿No es totalmente intuitivo? Me esforcé mucho para que cualquiera pudiera entenderlo apenas lo oyera."
     },
     "vPgKDg": {
@@ -336,12 +336,12 @@
     },
     "w/gKDg": {
         "en-US": "[Horuru]\nIt looks like you haven't finished burying all the High-sensitivity Feeler in the ^0000CDFrozen Scale Plains^000000 yet.",
-        "pt-BR": "[Horuru]\nParece que você ainda não terminou de enterrar todas as Antenas Superpotentes na ^0000CDPlanície de Escamas Congeladas^000000.",
+        "pt-BR": "[Horuru]\nParece que você ainda não terminou de enterrar todas as Antenas Ultrassensíveis na ^0000CDPlanície de Escamas Congeladas^000000.",
         "es-ES": "[Horuru]\nParece que aún no terminas de enterrar todas las Antenas Superduperpotentes en ^0000CDLlanura de Escamas Congeladas^000000."
     },
     "xPgKDg": {
         "en-US": "[Horuru]\nDid you come because you need more High-sensitivity Feeler?",
-        "pt-BR": "[Horuru]\nVeio porque precisa de mais Antenas Superpotentes?",
+        "pt-BR": "[Horuru]\nVeio porque precisa de mais Antenas Ultrassensíveis?",
         "es-ES": "[Horuru]\n¿Viniste porque necesitas más Antenas Superduperpotentes?"
     },
     "xfgKDg": {
@@ -356,7 +356,7 @@
     },
     "x/gKDg": {
         "en-US": "[Horuru]\nAll right. Please keep up the good work.",
-        "pt-BR": "[Horuru]\nEntendido. Continue o boim trabalho.",
+        "pt-BR": "[Horuru]\nEntendido. Continue o bom trabalho.",
         "es-ES": "[Horuru]\nBien. Por favor, cumple con tus tareas."
     },
     "yPgKDg": {
@@ -371,7 +371,7 @@
     },
     "yvgKDg": {
         "en-US": "[Horuru]\nIt looks like you haven't finished burying all the High-sensitivity Feeler in the ^0000CDFrozen Scale Glacier^000000 yet.",
-        "pt-BR": "[Horuru]\nParece que você ainda não terminou de enterrar todas as Antenas Superpotentes na ^0000CDGeleira de Escamas Congeladas^000000.",
+        "pt-BR": "[Horuru]\nParece que você ainda não terminou de enterrar todas as Antenas Ultrassensíveis na ^0000CDGeleira de Escamas Congeladas^000000.",
         "es-ES": "[Horuru]\nParece que aún no terminaste de enterrar todas las Antenas Superduperpotentes en el ^0000CDGlaciar de Escamas Congeladas^000000."
     },
     "y/gKDg": {
@@ -381,7 +381,7 @@
     },
     "zPgKDg": {
         "en-US": "[Horuru]\nAdventurer, did you get some rest? But what brings you here? If you're worried about burying the High-sensitivity Feeler, you don't need to be. The batteries still have plenty of charge left. You should get some more rest.",
-        "pt-BR": "[Horuru]\nViajante, conseguiu descansar um pouco? Mas por que veio me procurar? Se for sobre enterrar as Antenas Superpotentes, não precisa se preocupar. Ainda falta bastante para as baterias descarregarem. É melhor descansar mais um pouco.",
+        "pt-BR": "[Horuru]\nViajante, conseguiu descansar um pouco? Mas por que veio me procurar? Se for sobre enterrar as Antenas Ultrassensíveis, não precisa se preocupar. Ainda falta bastante para as baterias descarregarem. É melhor descansar mais um pouco.",
         "es-ES": "[Horuru]\n¿Ya descansaste? ¿Por qué viniste? Si es por enterrar las Antenas Superduperpotentes, no tienes de qué preocuparte. Aún falta mucho para que se agote la batería. Mejor descansa más."
     },
     "zfgKDg": {
@@ -396,7 +396,7 @@
     },
     "z/gKDg": {
         "en-US": "[Horuru]\nAdventurer, you're here? I'd like to replace the battery in the High-sensitivity Feeler before it runs out. Will you help again today?",
-        "pt-BR": "[Horuru]\nViajante, você chegou? Quero substituir as baterias das Antenas Superpotentes antes que descarreguem. Pode me ajudar hoje também?",
+        "pt-BR": "[Horuru]\nViajante, você chegou? Quero substituir as baterias das Antenas Ultrassensíveis antes que descarreguem. Pode me ajudar hoje também?",
         "es-ES": "[Horuru]\nHola, viniste. Quiero reemplazar la batería de la Antena Superduperpotente antes de que se agote. ¿Me puedes ayudar?"
     },
     "0PgKDg": {
@@ -461,7 +461,7 @@
     },
     "3PgKDg": {
         "en-US": "[Aurelie]\nAdventurer, you came at just the right time. They said the Windcy side would be attending as well.",
-        "pt-BR": "[Aurelie]\nViajante, você chegou na hora certa. Disseram que os Neventos também participaria.",
+        "pt-BR": "[Aurelie]\nViajante, você chegou na hora certa. Disseram que os Neventos também participariam.",
         "es-ES": "[Aurelie]\nLlegas justo a tiempo. Dijeron que los de Neviento también participarían."
     },
     "3fgKDg": {
@@ -541,7 +541,7 @@
     },
     "7PgKDg": {
         "en-US": "Come to think of it, on the way here...",
-        "pt-BR": "Falando nisso, no caminho para cá...",
+        "pt-BR": "Falando nisso...",
         "es-ES": "Ahora que lo pienso, de camino aquí..."
     },
     "7fgKDg": {
@@ -591,7 +591,7 @@
     },
     "9vgKDg": {
         "en-US": "I found them while scouting and brought them here.",
-        "pt-BR": "Eu o encontrei durante a patrulha e o trouxe para cá.",
+        "pt-BR": "Eu o encontrei e o trouxe para cá.",
         "es-ES": "Lo encontramos durante una misión de reconocimiento y lo trajimos aquí."
     },
     "9/gKDg": {
@@ -706,7 +706,7 @@
     },
     "DfkKDg": {
         "en-US": "[Leizi]\nOh, if you're worried about my safety, I'll be fine. I have an adventurer for protection.\nBesides, when has my daily life ever been safe? My everyday life is always full of danger.",
-        "pt-BR": "[Nalandro]\nAh, se é pela minha segurança, não tem problema. Tenho um membro da Guilda de Aventureiros para me proteger.\nE, aliás, nunca houve um único momento seguro na minha vida, viu? Minha rotina é sempre uma ameaça.",
+        "pt-BR": "[Nalandro]\nAh, se é pela minha segurança, não tem problema. Tenho um membro da Academia Criatura para me proteger.\nE, aliás, nunca houve um único momento seguro na minha vida, viu? Minha rotina é sempre uma ameaça.",
         "es-ES": "[Lazy]\nAh, si te preocupa mi seguridad, no pasa nada. Conozco a alguien que puede protegerme.\nAdemás, ¿alguna vez mi vida cotidiana ha sido segura? Mi día a día siempre está lleno de peligros."
     },
     "DvkKDg": {
@@ -781,7 +781,7 @@
     },
     "HPkKDg": {
         "en-US": "[Leon]\nDon't push yourselves too hard. That place is the Rgans' <NAVI>[base]<INFO>jor_back3,98,318,0,101,0</INFO></NAVI>.",
-        "pt-BR": "[Leon]\nNão se arrisquem demais. Afinal, aquele lugar é a <NAVI>[base]<INFO>jor_back3,98,318,0,101,0</INFO></NAVI> dos Rgans.",
+        "pt-BR": "[Leon]\nNão se arrisquem demais. Afinal, aquele lugar é a <NAVI>[base]<INFO>jor_back3,98,318,0,101,0</INFO></NAVI>... dos Rgans.",
         "es-ES": "[Leon]\nNo se excedan. Ese lugar es la <NAVI>[base]<INFO>jor_back3,98,318,0,101,0</INFO></NAVI> de los Rgan."
     },
     "HfkKDg": {
@@ -876,7 +876,7 @@
     },
     "L/kKDg": {
         "en-US": "[Aurelie]\nHow many Illusion members are there?",
-        "pt-BR": "[Aurelie]\nQuantos membros da Ilusión há?",
+        "pt-BR": "[Aurelie]\nQuantos membros da Ilusión existem?",
         "es-ES": "[Aurelie]\n¿Cuántos miembros de Ilusión hay?"
     },
     "MPkKDg": {
@@ -961,7 +961,7 @@
     },
     "QPkKDg": {
         "en-US": "[Horuru]\nThey're scattered around. The humans captured by airship are mainly used for experiments or forced into labor in the lower-ranking areas.",
-        "pt-BR": "[Horuru]\nEstão espalhadas por vários lugares. Os humanos capturados pela aeronave são usados principalmente em experimentos ou forçados a trabalhar nas áreas inferiores.",
+        "pt-BR": "[Horuru]\nEstão espalhadas por vários lugares. Os humanos capturados pelo aeroplano são usados principalmente em experimentos ou forçados a trabalhar nas áreas inferiores.",
         "es-ES": "[Horuru]\nEstán dispersas. A quienes capturaron con las aeronaves los usan principalmente en experimentos o los obligan a trabajar en las zonas de menor categoría."
     },
     "QfkKDg": {
@@ -991,7 +991,7 @@
     },
     "RvkKDg": {
         "en-US": "[Leizi]\nThat airship has been bothering me. Since it was made by the Great Sage Varmundt, we probably can't tamper with it that easily, right?",
-        "pt-BR": "[Nalandro]\nÉ que aquela aeronave está me incomodando. Como foi construída pelo Grande Sábio Varmundt, não deve ser algo fácil de mexer, não acha?",
+        "pt-BR": "[Nalandro]\nÉ que aquele aeroplano está me incomodando. Como foi construída pelo Grande Sábio Varmunt, não deve ser algo fácil de mexer, não acha?",
         "es-ES": "[Lazy]\nHay algo que me preocupa de la aeronave. Como fue construida por el Gran Sabio Varmunt, no creo que sea fácil manipularla, ¿no?"
     },
     "R/kKDg": {
@@ -1001,7 +1001,7 @@
     },
     "SPkKDg": {
         "en-US": "[Leizi]\nSo I wrote something down for you, Adventurer. You know the navigator who operated the airship, right?",
-        "pt-BR": "[Nalandro]\nEntão eu anotei algumas coisas para você, viajante. Sabe a navegadora que pilotava a aeronave?",
+        "pt-BR": "[Nalandro]\nEntão eu anotei algumas coisas para você, viajante. Sabe a navegadora que pilotava o Aeroplano?",
         "es-ES": "[Lazy]\nPor eso anoté algo para ti. ¿Recuerdas al navegante que pilotaba la aeronave?"
     },
     "SfkKDg": {
@@ -1021,7 +1021,7 @@
     },
     "TPkKDg": {
         "en-US": "That was the only paper I had, so I wrote it there, but it should be perfectly readable.",
-        "pt-BR": "Escrevi nesse papel porque era o único que eu tinha, mas dá para ler sem problema nenhum.",
+        "pt-BR": "Escrevi nesse papelzinho, mas dá para ler sem problema nenhum.",
         "es-ES": "Era el único papel que tenía, así que lo escribí ahí. Espero que no tengas problemas para leerlo."
     },
     "TfkKDg": {
@@ -1031,7 +1031,7 @@
     },
     "TvkKDg": {
         "en-US": "[Leizi]\nOf course I'm coming too. But I can't bring myself to touch the airship. You want me to destroy it with my own hands? I can't do that.",
-        "pt-BR": "[Nalandro]\nClaro que eu vou. Mas não consigo mexer na aeronave. Quer que eu destrua aquilo com minhas próprias mãos? Não consigo.",
+        "pt-BR": "[Nalandro]\nClaro que eu vou. Mas não consigo mexer no aeroplano. Quer que eu destrua aquilo com minhas próprias mãos? Não consigo.",
         "es-ES": "[Lazy]\nClaro que sí. Pero no puedo tocar la aeronave. ¿Quieres que la destruya? No puedo hacerlo."
     },
     "T/kKDg": {
@@ -1041,7 +1041,7 @@
     },
     "UPkKDg": {
         "en-US": "[Aurelie]\nIf we're going back to the <NAVI>[Snake's Nest]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI> and carrying out an operation by taking advantage of Illusion's goodwill... it won't be easy.",
-        "pt-BR": "[Aurelie]\nVoltar ao <NAVI>[Ninho da Serpente]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI> e usar a boa vontade da Ilusión para executar a operação... não vai ser fácil.",
+        "pt-BR": "[Aurelie]\nSe vão voltar ao <NAVI>[Ninho da Serpente]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI>, usar a boa vontade da Ilusión e executar a operação... não vai ser fácil.",
         "es-ES": "[Aurelie]\nVolver al <NAVI>[Nido de la Serpiente]<INFO>jor_nest,127,207,0,101,0</INFO></NAVI> y llevar a cabo una operación aprovechando la buena disposición de Ilusión... No va a ser fácil."
     },
     "UfkKDg": {
@@ -1061,7 +1061,7 @@
     },
     "VPkKDg": {
         "en-US": "Then we'll need to search for it.",
-        "pt-BR": "Então teremos que procurar por ela.",
+        "pt-BR": "Então teremos que procurar.",
         "es-ES": "Tendremos que buscarla."
     },
     "VfkKDg": {
@@ -1071,12 +1071,12 @@
     },
     "VvkKDg": {
         "en-US": "[Leon]\nEven if they come and go unnoticed, they won't be able to cross that barrier unless they use the airship. They can't leave this place.",
-        "pt-BR": "[Leon]\nMesmo que consigam ir e vir sem serem vistos, não poderão atravessar aquela barreira sem usar a aeronave. Não conseguirão sair daqui.",
+        "pt-BR": "[Leon]\nMesmo que consigam ir e vir sem serem vistos, não poderão atravessar aquela barreira sem usar o aeroplano. Não conseguirão sair daqui.",
         "es-ES": "[Leon]\nAunque puedan entrar y salir sin llamar la atención, no podrán atravesar esa barrera a menos que usen una aeronave. No podrán salir de este lugar."
     },
     "V/kKDg": {
         "en-US": "[Lehar]\nThey probably won't be able to use the airship. We're taking care of it.",
-        "pt-BR": "[Lehar]\nEles não poderão usar a aeronave. Nós já cuidamos disso.",
+        "pt-BR": "[Lehar]\nEles não poderão usar o aeroplano. Nós já cuidamos disso.",
         "es-ES": "[Lehar]\nY no pueden usar la aeronave. Nosotros estamos a cargo."
     },
     "WPkKDg": {
@@ -1206,7 +1206,7 @@
     },
     "cfkKDg": {
         "en-US": "[Aurelie]\nSince Rgan or the Illusions could use the <NAVI>[Airship]<INFO>jor_nest,22,254,0,101,0</INFO></NAVI> to escape, it'd be best to destroy it if possible.",
-        "pt-BR": "[Aurelie]\nComo os Rgans ou os membros da Ilusión podem escapar usando a <NAVI>[aeronave]<INFO>jor_nest,22,254,0,101,0</INFO></NAVI>, é melhor destruí-la se possível.",
+        "pt-BR": "[Aurelie]\nComo os Rgans ou os membros da Ilusión podem escapar usando o <NAVI>[aeroplano]<INFO>jor_nest,22,254,0,101,0</INFO></NAVI>, é melhor destruí-lo se possível.",
         "es-ES": "[Aurelie]\nComo los Rgan o Ilusión podrían usar la <NAVI>[aeronave]<INFO>jor_nest,22,254,0,101,0</INFO></NAVI> para escapar, será mejor destruirla si es posible."
     },
     "cvkKDg": {
@@ -1256,7 +1256,7 @@
     },
     "e/kKDg": {
         "en-US": "[Horuru]\nThank you for willingly helping. Rather than wasting time here, let's head <NAVI>[outside]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> and discuss how we'll conduct the search.",
-        "pt-BR": "[Horuru]\nAgradeço por aceitar nos ajudar de bom grado. Então, em vez de perdermos tempo aqui, vamos para <NAVI>[fora]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> para discutir como faremos a busca.",
+        "pt-BR": "[Horuru]\nAgradeço por aceitar nos ajudar de bom grado. Então, em vez de perdermos tempo aqui, vamos para <NAVI>[fora]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>. E discutir como faremos a busca.",
         "es-ES": "[Horuru]\nGracias por aceptar ayudarnos. En vez de perder el tiempo aquí, vamos <NAVI>[afuera]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> y hablemos sobre cómo realizar la búsqueda."
     },
     "fPkKDg": {
@@ -1266,7 +1266,7 @@
     },
     "ffkKDg": {
         "en-US": "[Horuru]\nThank you for helping. Rather than wasting time here, let's head <NAVI>[outside]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> and discuss how we'll conduct the search.",
-        "pt-BR": "[Horuru]\nAgradeço pela ajuda. Em vez de perdermos tempo aqui, vamos para <NAVI>[fora]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> para discutir como faremos a busca.",
+        "pt-BR": "[Horuru]\nAgradeço pela ajuda. Em vez de perdermos tempo aqui, vamos para <NAVI>[fora]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>, afim de discutir como faremos a busca.",
         "es-ES": "[Horuru]\nGracias por ayudarnos. En vez de perder el tiempo aquí, vamos <NAVI>[afuera]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> y hablemos sobre cómo realizar la búsqueda."
     },
     "fvkKDg": {
@@ -1296,7 +1296,7 @@
     },
     "g/kKDg": {
         "en-US": "[Horuru]\nWe prepared this for our human guests. Is it to your liking?",
-        "pt-BR": "[Horuru]\nPreparamos isso para os hóspedes humanos. Está do seu agrado?",
+        "pt-BR": "[Horuru]\nPreparamos isso para os viajantes. Está do seu agrado?",
         "es-ES": "[Horuru]\nLo preparamos para nuestros invitados humanos. ¿Te gusta?"
     },
     "hPkKDg": {
@@ -1306,7 +1306,7 @@
     },
     "hfkKDg": {
         "en-US": "[Leizi]\nWhen else will we ever get the chance to transform into a Rgan? Let's go, Adventurer!",
-        "pt-BR": "[Nalandro]\nQuando teremos outra chance de nos transformar em Rgans? Vamos logo, aventureiro!",
+        "pt-BR": "[Nalandro]\nQuando teremos outra chance de nos transformar em Rgans? Vamos logo, viajante!",
         "es-ES": "[Lazy]\nSi no lo hacemos ahora, ¿cuándo tendremos otra oportunidad de transformarnos en un Rgan? ¡Vamos!"
     },
     "hvkKDg": {
@@ -1446,7 +1446,7 @@
     },
     "ofkKDg": {
         "en-US": "[Vellgunde]\nI'd like to see that airship myself. I'll be heading there before long, so keep at it until then.",
-        "pt-BR": "[Vellgunde]\nEu também gostaria de ver aquela aeronave. Pretendo ir em breve, então continue se esforçando até lá.",
+        "pt-BR": "[Vellgunde]\nEu também gostaria de ver aquele aeroplano. Pretendo ir em breve, então continue se esforçando até lá.",
         "es-ES": "[Vellgunde]\nYo también quiero ver esa aeronave. Voy a ir pronto, mientras tanto tienes que esforzarte."
     },
     "ovkKDg": {
@@ -1571,7 +1571,7 @@
     },
     "uvkKDg": {
         "en-US": "[Maram]\nThat's the airship that tricked people and brought them here, right?",
-        "pt-BR": "[Maram]\nEssa é a aeronave que enganava as pessoas e as trazia até aqui, certo?",
+        "pt-BR": "[Maram]\nEssa é o aeroplano que enganava as pessoas e as trazia até aqui, certo?",
         "es-ES": "[Maram]\nEsa aeronave es la que engañaba a la gente para traerla hasta aquí, ¿verdad?"
     },
     "u/kKDg": {
@@ -1586,7 +1586,7 @@
     },
     "vfkKDg": {
         "en-US": "[Horuru]\nWe need a transformation scroll to get in. Where did I put the transformation scroll?\nIt'd be best to get one from Lunch.",
-        "pt-BR": "[Horuru]\nPrecisamos de um Pergaminho de Transformação para entrar. Onde foi que deixei o meu?\nÉ melhor pegar um com Rango.",
+        "pt-BR": "[Horuru]\nPrecisamos de um Disfarce de Rgan para entrar. Onde foi que deixei o meu?\nÉ melhor pegar um com Rango.",
         "es-ES": "[Horuru]\nNecesitamos un pergamino de transformación para entrar. ¿Dónde lo dejaste?\nVe a conseguir uno de Albor."
     },
     "vvkKDg": {
@@ -1891,7 +1891,7 @@
     },
     "+vkKDg": {
         "en-US": "[Rgan Priest]\nInstead of standing around here, let's ^0000CDtake them upstairs^000000.",
-        "pt-BR": "[Sacerdote Rgan]\nEm vez de ficarmos aqui, ^0000CDvamos levá-los para cima^000000.",
+        "pt-BR": "[Sacerdote Rgan]\nEm vez de ficarmos aqui, ^0000CDvamos levá-los para outro lugar^000000.",
         "es-ES": "[Rgan Sacerdote]\nEn vez de quedarnos aquí, ^0000CDllevémoslos arriba^000000."
     },
     "+/kKDg": {
@@ -1931,7 +1931,7 @@
     },
     "AvoKDg": {
         "en-US": "[Rgan Priest]\nCome on, let's head <NAVI>[upstairs]<INFO>jor_nest,185,49,0,101,0</INFO></NAVI>.",
-        "pt-BR": "[Sacerdote Rgan]\nVamos logo para <NAVI>[cima]<INFO>jor_nest,185,49,0,101,0</INFO></NAVI>.",
+        "pt-BR": "[Sacerdote Rgan]\nVamos logo para <NAVI>[esse lugar]<INFO>jor_nest,185,49,0,101,0</INFO></NAVI>.",
         "es-ES": "[Rgan Sacerdote]\nVamos cuanto antes <NAVI>[arriba]<INFO>jor_nest,185,49,0,101,0</INFO></NAVI>."
     },
     "A/oKDg": {
@@ -1996,7 +1996,7 @@
     },
     "D/oKDg": {
         "en-US": "I need a high-ranking eggshell.",
-        "pt-BR": "Preciso de uma casca de ovo de categoria superior.",
+        "pt-BR": "Preciso de uma casca de ovo.",
         "es-ES": "Necesito una cáscara de huevo de categoría superior."
     },
     "EPoKDg": {
@@ -2261,7 +2261,7 @@
     },
     "RPoKDg": {
         "en-US": "[Rgan Bishop]\nOh, and only deal with the humans who walk around the nest. The rest are filthy creatures. Now then, shall we <NAVI>[get moving]<INFO>jor_nest,115,187,0,101,0</INFO></NAVI> again?",
-        "pt-BR": "[Bispo Rgan]\nAh, e falem apenas com os humanos que circulam pelo ninho. Os outros são imundos. Bem, vamos <NAVI>[seguir]<INFO>jor_nest,115,187,0,101,0</INFO></NAVI> de novo?",
+        "pt-BR": "[Bispo Rgan]\nAh, e falem apenas com os humanos que circulam pelo ninho. Os outros são imundos. Bem, vamos <NAVI>[seguindo]<INFO>jor_nest,115,187,0,101,0</INFO></NAVI>?",
         "es-ES": "[Rgan Obispo]\nAh, y procuren tratar solo con los humanos que están dentro del nido. Los demás son unos inmundos. Bien, ¿qué tal si nos <NAVI>[movernos]<INFO>jor_nest,115,187,0,101,0</INFO></NAVI>?"
     },
     "RfoKDg": {
@@ -2541,7 +2541,7 @@
     },
     "fPoKDg": {
         "en-US": "[Rgan Bishop]\nDidn't you say you needed to go meet the <NAVI>[human]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>? Go on now.",
-        "pt-BR": "[Bispo Rgan]\nVocê não disse que precisava encontrar o <NAVI>[humano]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>? Vá logo.",
+        "pt-BR": "[Bispo Rgan]\nVocê não disse que precisava encontrar a <NAVI>[humana]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>? Vá logo.",
         "es-ES": "[Rgan Obispo]\n¿No dijiste que tenías que ir a ver a un <NAVI>[humano]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>? Ve rápido."
     },
     "ffoKDg": {
@@ -2556,12 +2556,12 @@
     },
     "f/oKDg": {
         "en-US": "[Bagot]\nA human I haven't seen before? I'd rather not see you in front of Bagot's laboratory.",
-        "pt-BR": "[Bagot]\nÉ um humano que nunca vi antes. Espero não vê-lo na frente do meu laboratório.",
+        "pt-BR": "[Bagot]\nAlguém que nunca vi antes? Espero não ver você na frente do meu laboratório.",
         "es-ES": "[Bagot]\nNo había visto a este humano antes. Preferiría no verlo frente al laboratorio de Bagot."
     },
     "gPoKDg": {
         "en-US": "Sarekgand",
-        "pt-BR": "Sarekgand",
+        "pt-BR": "Sarekhgand",
         "es-ES": "Sarekgand"
     },
     "gfoKDg": {
@@ -2616,12 +2616,12 @@
     },
     "i/oKDg": {
         "en-US": "[{0}]\nNot much. Other than finding out where the airship is.\nLet's exchange information after we return to the Ice Castle, not here.\nWe still need to check the airship too...",
-        "pt-BR": "[{0}]\nNão encontrei muita coisa. Só descobri a localização do dirigível.\nVamos trocar informações depois de voltar para o Castelo de Gelo, não aqui.\nTambém precisamos verificar o dirigível...",
+        "pt-BR": "[{0}]\nNão encontrei muita coisa. Só descobri a localização do aeroplano.\nVamos trocar informações depois de voltar para o Castelo de Gelo, não aqui.\nTambém precisamos verificar o aeroplano...",
         "es-ES": "[{0}]\nNo conseguí gran cosa, solo averiguar la ubicación de la aeronave.\nIntercambiemos información cuando volvamos al Castillo de Hielo, no aquí.\nTambién tenemos que revisar la aeronave..."
     },
     "jPoKDg": {
         "en-US": "[Leizi]\nYou found out where the airship is?",
-        "pt-BR": "[Nalandro]\nDescobriu a localização do dirigível?",
+        "pt-BR": "[Nalandro]\nDescobriu a localização do aeroplano?",
         "es-ES": "[Lazy]\n¿Averiguaste la ubicación de la aeronave?"
     },
     "jfoKDg": {
@@ -2656,7 +2656,7 @@
     },
     "k/oKDg": {
         "en-US": "[Leizi]\nAhh- There was a time when my dream was to become captain of an <NAVI>[airship]<INFO>jor_nest,24,252,0,101,0</INFO></NAVI>.",
-        "pt-BR": "[Nalandro]\nHouve uma época em que meu sonho era ser capitão de um <NAVI>[dirigível]<INFO>jor_nest,24,252,0,101,0</INFO></NAVI>.",
+        "pt-BR": "[Nalandro]\nHouve uma época em que meu sonho era ser capitão de um <NAVI>[aeroplano]<INFO>jor_nest,24,252,0,101,0</INFO></NAVI>.",
         "es-ES": "[Lazy]\nAhh... hubo una época en la que soñaba con ser capitán de una <NAVI>[aeronave]<INFO>jor_nest,24,252,0,101,0</INFO></NAVI>."
     },
     "lPoKDg": {
@@ -2796,17 +2796,17 @@
     },
     "r/oKDg": {
         "en-US": "[Juncea]\nI came by airship. A long time ago.",
-        "pt-BR": "[Juncea]\nVim de dirigível. Há muito tempo.",
+        "pt-BR": "[Juncea]\nVim de aeroplano. Há muito tempo.",
         "es-ES": "[Juncea]\nVine en una aeronave. Hace mucho tiempo."
     },
     "sPoKDg": {
         "en-US": "Airship? What's that?",
-        "pt-BR": "Dirigível? O que é isso?",
+        "pt-BR": "Aeroplano? O que é isso?",
         "es-ES": "¿Una aeronave? ¿Qué es eso?"
     },
     "sfoKDg": {
         "en-US": "[Juncea]\nIt's powered by the Heart of Ymir, and... ah... it's a big... ship that flies through the sky. Don't ask me what a ship is. You'll understand when you see one..\nSince you're a superior Rgan, you should at least be able to go see it.",
-        "pt-BR": "[Juncea]\nÉ movida pelo Coração de Ymir, ah... uma... embarcação grande que voa pelo céu. Não me pergunte o que é uma embarcação. Você vai entender quando vir uma...\nComo você é um Rgan superior, deve poder pelo menos ir vê-la.",
+        "pt-BR": "[Juncea]\nÉ movido pelo Coração de Ymir, ah... uma... embarcação grande que voa pelo céu. Não me pergunte o que é uma embarcação. Você vai entender quando vir uma...\nComo você é um Rgan superior, deve poder pelo menos ir vê-la.",
         "es-ES": "[Juncea]\nFunciona con el Corazón de Ymir y es... es una gran nave que vuela por el cielo. No me preguntes qué es una nave. Lo entenderás cuando veas una..\nComo eres un Rgan de rango superior, seguramente podrás ir a verla."
     },
     "svoKDg": {
@@ -3001,7 +3001,7 @@
     },
     "2PoKDg": {
         "en-US": "[Juncea]\nHurry and go get the <NAVI>[egg]<INFO>jor_dun02,263,170,0,101,0</INFO></NAVI>shell from the Serpent God's Warmth.",
-        "pt-BR": "[Juncea]\nVá logo buscar a casca do <NAVI>[ovo]<INFO>jor_dun02,263,170,0,101,0</INFO></NAVI> no Calor do Deus Serpente.",
+        "pt-BR": "[Juncea]\nVá logo buscar a casca de um ovo no <NAVI>[Interior da Serpente]<INFO>jor_dun02,263,170,0,101,0</INFO></NAVI>.",
         "es-ES": "[Juncea]\nVe rápido a Calidez del Dios Serpiente, y trae la cáscara de <NAVI>[huevo]<INFO>jor_dun02,263,170,0,101,0</INFO></NAVI>."
     },
     "2foKDg": {
@@ -3131,7 +3131,7 @@
     },
     "8voKDg": {
         "en-US": "[Juncea]\nThat's why our interests aligned with this place. Amplifying the faint traces of magical power left in this body, infusing lower-ranking eggs with magical power so higher-ranking Rgan can be born.\nAnd sending the airship beyond the barrier at their request.",
-        "pt-BR": "[Juncea]\nPor isso nossos interesses coincidiam com os daqui. Amplificar os traços de poder mágico que restou neste corpo e injetar poder mágico em ovos de nível inferior para fazer nascer Rgan de nível mais alto.\nE, a pedido deles, enviar o dirigível para além da barreira.",
+        "pt-BR": "[Juncea]\nPor isso nossos interesses coincidiam com os daqui. Amplificar os traços de poder mágico que restou neste corpo e injetar poder mágico em ovos de nível inferior para fazer nascer Rgan de nível mais alto.\nE, a pedido deles, enviar o aeroplano para além da barreira.",
         "es-ES": "[Juncea]\nPor eso nuestros intereses coincidieron. Amplificar el mínimo poder mágico que queda en este cuerpo, inyectar poder mágico en huevos inferiores para que nazcan Rgan de rango superior.\nY enviar aeronaves más allá de la barrera, según lo que se requiera."
     },
     "8/oKDg": {
@@ -3381,7 +3381,7 @@
     },
     "JPsKDg": {
         "en-US": "[Juncea]\nAll right, there's nothing else to do today, so go <NAVI>[outside]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI> and take care of whatever you need to do. See you later. Make sure you come back.\nAs soon as I finish organizing this, I need to meet Bagot and talk.",
-        "pt-BR": "[Juncea]\nCerto, não há mais nada a fazer hoje, então vá para <NAVI>[fora]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI> e cuide do que tiver que fazer. Até mais. Não deixe de voltar.\nAssim que eu terminar de organizar isto, preciso encontrar Bagot e conversar com ele.",
+        "pt-BR": "[Juncea]\nCerto, não há mais nada a fazer hoje, então vá para <NAVI>[fora]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI>. E cuide do que tiver que fazer. Até mais. Não deixe de voltar.\nAssim que eu terminar de organizar isto, preciso encontrar Bagot e conversar com ele.",
         "es-ES": "[Juncea]\nBien, hoy ya no hay nada que hacer, ve <NAVI>[afuera]<INFO>jor_nest,87,164,0,101,0</INFO></NAVI> y ocúpate de tus asuntos. Nos vemos luego.\nEn cuanto termine de ordenar esto, iré a ver a Bagot para hablar."
     },
     "JfsKDg": {
@@ -3526,7 +3526,7 @@
     },
     "QfsKDg": {
         "en-US": "The human says they need my eggshell.",
-        "pt-BR": "O humano disse que precisa da casca do meu ovo.",
+        "pt-BR": "Preciso da casca do meu ovo.",
         "es-ES": "Necesitan la cáscara de mi huevo."
     },
     "QvsKDg": {
@@ -3636,7 +3636,7 @@
     },
     "V/sKDg": {
         "en-US": "[Rgan Priest]\nDo you still have business here? Come to think of it, I heard you've been going in and out of the human <NAVI>[Laboratory]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>. So? Is it really as terrifying as the rumors say?",
-        "pt-BR": "[Sacerdote Rgan]\nAinda tem algo a fazer aqui? Agora que penso nisso, ouvi dizer que você anda entrando e saindo do <NAVI>[Laboratório]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI> dos humanos. E então? É mesmo tão assustador quanto dizem?",
+        "pt-BR": "[Sacerdote Rgan]\nAinda tem algo a fazer aqui? Agora que penso nisso, ouvi dizer que você anda entrando e saindo do <NAVI>[Laboratório dos humanos]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI>. E então? É mesmo tão assustador quanto dizem?",
         "es-ES": "[Sacerdote Rgan]\n¿Todavía tienes algo que hacer aquí? Ahora que lo pienso, escuché que entras y sales del <NAVI>[laboratorio]<INFO>jor_nest,22,141,0,101,0</INFO></NAVI> de los humanos. ¿Qué tal? ¿De verdad es tan aterrador como dicen?"
     },
     "WPsKDg": {
@@ -3656,12 +3656,12 @@
     },
     "W/sKDg": {
         "en-US": "[Leizi]\nSo this is where the airship Illusion mentioned is?",
-        "pt-BR": "[Nalandro]\nEntão este é o lugar onde fica o dirigível que Ilusión mencionou?",
+        "pt-BR": "[Nalandro]\nEntão este é o lugar onde fica o aeroplano que Ilusión mencionou?",
         "es-ES": "[Lazy]\n¿Así que aquí está la aeronave de la que habló Ilusión?"
     },
     "XPsKDg": {
         "en-US": "There are quite a few guards.",
-        "pt-BR": "Há bastante gente fazendo a guarda.",
+        "pt-BR": "Tem muitos guardas.",
         "es-ES": "Hay bastantes guardias vigilando."
     },
     "XfsKDg": {
@@ -3671,7 +3671,7 @@
     },
     "XvsKDg": {
         "en-US": "But it doesn't look like the two of us can do much here.",
-        "pt-BR": "Mas também não parece que nós dois possamos fazer alguma coisa.",
+        "pt-BR": "Não podemos fazer muita coisa.",
         "es-ES": "Pero tampoco parece que podamos hacer nada entre los dos."
     },
     "X/sKDg": {
@@ -3861,7 +3861,7 @@
     },
     "hPsKDg": {
         "en-US": "[Miriam]\nI think they're humans who were abducted by airship. They were all brought here and put to work.",
-        "pt-BR": "[Miriam]\nAcho que são humanos sequestrados pelo dirigível. Todos foram capturados e estão trabalhando aqui.",
+        "pt-BR": "[Miriam]\nAcho que são humanos sequestrados pelo Aeroplano. Todos foram capturados e estão trabalhando aqui.",
         "es-ES": "[Miriam]\nParece que son humanos secuestrados y traídos en aeronave. Todos fueron capturados y están trabajando aquí."
     },
     "hfsKDg": {
@@ -3886,7 +3886,7 @@
     },
     "ifsKDg": {
         "en-US": "We shouldn't stay here talking. Let's head back for now.",
-        "pt-BR": "Em vez de ficarmos aqui, vamos voltar primeiro.",
+        "pt-BR": "Vamos sair daqui.",
         "es-ES": "Vámonos, no hay que quedarnos."
     },
     "ivsKDg": {
@@ -3971,7 +3971,7 @@
     },
     "mvsKDg": {
         "en-US": "Why did I ever come here thinking I'd make it big...",
-        "pt-BR": "Por que eu vim parar aqui, como se fosse ganhar uma fortuna com isso...",
+        "pt-BR": "Por que eu vim parar aqui...?",
         "es-ES": "¿A qué vine? No es como si fuera a conseguir riquezas y gloria."
     },
     "m/sKDg": {
@@ -3986,7 +3986,7 @@
     },
     "nfsKDg": {
         "en-US": "Huh? Where did the High-sensitivity Feeler go? I should get it back from Horuru.",
-        "pt-BR": "Hã? Onde foi parar a Antena Superpotente? Vou ter que pedir outra ao Sr. Horuru.",
+        "pt-BR": "Hã? Onde foi parar a Antena Ultrassensível? Vou ter que pedir outra ao Sr. Horuru.",
         "es-ES": "¿Eh? ¿Dónde está la Antena Superduperpotente? Tendré que volver pedirle una a Horuru."
     },
     "nvsKDg": {
@@ -4001,7 +4001,7 @@
     },
     "oPsKDg": {
         "en-US": "Now I should go back to <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> and report.",
-        "pt-BR": "Agora é só voltar até o Sr. <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> e informar.",
+        "pt-BR": "Agora é só voltar até o Sr. <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>.",
         "es-ES": "Ahora tengo que volver con <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> e informarle."
     },
     "ofsKDg": {
@@ -4016,7 +4016,7 @@
     },
     "o/sKDg": {
         "en-US": "[{0}]\nLet's go back to <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> and report that all the feelers have been buried.",
-        "pt-BR": "[{0}]\nVamos voltar até o Sr. <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> e informar que todas as antenas foram enterradas.",
+        "pt-BR": "[{0}]\nVamos voltar informar que todas as antenas foram enterradas ao Sr. <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI>.",
         "es-ES": "[{0}]\nVolveré con <NAVI>[Horuru]<INFO>icecastle,27,126,0,101,0</INFO></NAVI> y le diré que enterré todas las antenas."
     },
     "pPsKDg": {
@@ -4251,7 +4251,7 @@
     },
     "0vsKDg": {
         "en-US": "Do you know what it says here? It says, \"Turn around and go back the way you came.\"",
-        "pt-BR": "Sabe o que está escrito aqui? \"Dê meia-volta e siga pelo caminho de onde veio.\" É isso que está escrito.",
+        "pt-BR": "Sabe o que está escrito aqui? 'Dê meia-volta e siga pelo caminho de onde veio.' É isso que está escrito.",
         "es-ES": "¿Sabes qué dice aquí? Dice: \"Da media vuelta y regresa de donde viniste\"."
     },
     "0/sKDg": {

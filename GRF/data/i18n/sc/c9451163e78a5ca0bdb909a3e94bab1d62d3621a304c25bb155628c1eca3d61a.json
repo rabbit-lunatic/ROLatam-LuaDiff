@@ -90,19 +90,19 @@
         "es-ES": "Portavoz: Si te interesa descubrir reliquias o ayudar a excavar, avísame."
     },
     "kvxdBw": {
-        "en-US": "[Secretary Lime Eveno]\nWelcome back,\n{0}. I don't know how we can survive without you.",
-        "pt-BR": "[Secretária Lenore]\nBoas-vindas de volta,\n{0}. Não sei como nós sobrevivemos sem você.",
-        "es-ES": "[Secretario Lime Evenor]\nHola otra vez,\n{0}. No sé cómo podríamos sobrevivir sin ti."
+        "en-US": "unused#1",
+        "pt-BR": "unused#1",
+        "es-ES": "unused#1"
     },
     "k/xdBw": {
-        "en-US": "[Secretary Lime Eveno]\nHave you heard?\nAn ancient site was just discovered in Juperos.\nRekenber is recruiting adventurers for the excavation of the place,",
-        "pt-BR": "[Secretária Lenore]\nFicou sabendo?\nUm local antigo foi descoberto em Juperos.\nA Rekenber está recrutando aventureiros para a escavação do local,",
-        "es-ES": "[Secretario Lime Evenor]\n¿Te enteraste?\nSe acaba de descubrir un antiguo sitio en Juperos.\nRekenber está reclutando aventureros para excavar el lugar,"
+        "en-US": "unused#2",
+        "pt-BR": "unused#2",
+        "es-ES": "unused#2"
     },
     "lPxdBw": {
-        "en-US": "[Secretary Lime Eveno]\nand we've decided to join it.\nThe Captain wants to see you about that.",
-        "pt-BR": "[Secretária Lenore]\nE nós decidimos participar.\nA Capitã quer falar com você sobre isso.",
-        "es-ES": "[Secretario Lime Evenor]\ny decidimos sumarnos.\nLa capitana quiere hablar contigo de eso."
+        "en-US": "unused#3",
+        "pt-BR": "unused#3",
+        "es-ES": "unused#3"
     },
     "lfxdBw": {
         "en-US": "I didn't know you had a captain.",
@@ -110,9 +110,9 @@
         "es-ES": "No sabía que tenían capitana."
     },
     "lvxdBw": {
-        "en-US": "[Secretary Lime Eveno]\nWhat, did you think I was running this gig alone?\nThe Mistre--I mean, the Captain is rarely excited about anything, and this is one of those rare occasions. You should meet her.",
-        "pt-BR": "[Secretária Lenore]\nO que, você achou que eu comandava tudo isso sozinho?\nA Senho... Quero dizer, a Capitã raramente se empolga, e esta é uma dessas ocasiões raras. Melhor você falar com ela.",
-        "es-ES": "[Secretario Lime Evenor]\n¿Acaso pensabas que hacía todo esto por mi cuenta?\nLa seño... digo, la capitana, rara vez se entusiasma por algo, así que esta es una ocasión excepcional. Ve a verla."
+        "en-US": "unused#4",
+        "pt-BR": "unused#4",
+        "es-ES": "unused#4"
     },
     "l/xdBw": {
         "en-US": "[Secretary Lime Evenor]\nHer office is to the far left on the second floor.",
@@ -120,9 +120,9 @@
         "es-ES": "[Secretario Lime Evenor]\nSu oficina está en el segundo piso, al fondo a la izquierda."
     },
     "mPxdBw": {
-        "en-US": "Lime Eveno",
-        "pt-BR": "Lenore",
-        "es-ES": "Lime Evenor"
+        "en-US": "unused#5",
+        "pt-BR": "unused#5",
+        "es-ES": "unused#5"
     },
     "mfxdBw": {
         "en-US": "- You are carrying too many items to proceed with the quest. -",

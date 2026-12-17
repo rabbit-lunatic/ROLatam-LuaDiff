@@ -16,12 +16,12 @@
     },
     "I38MDg": {
         "en-US": "[{0}]\nThey're an Illusion scientist, and I think they were subjected to Bagot's experiments. So I brought medicine and... H-huh? Where did the medicine go? Did I drop it somewhere?? I'll go back and get it!!",
-        "pt-BR": "[{0}]\nÉ um cientista da Ilusión. Parece que foi vítima de um experimento de Bagot. Então trouxe os medicamentos e... H-hã? Onde foram parar os medicamentos? Será que deixei cair no caminho?? Eu vou voltar lá!!",
+        "pt-BR": "[{0}]\nÉ uma cientista da Ilusión. Parece que foi vítima de um experimento de Bagot. Então trouxe os medicamentos e... H-hã? Onde foram parar os medicamentos? Será que deixei cair no caminho?? Eu vou voltar lá!!",
         "es-ES": "[{0}]\nEs de Ilusión, pero parece que Bagot le hizo experimentos. Por eso traje medicinas y... ¿En dónde están las medicinas? ¿Se me habrán caído por el camino? ¡Voy a regresar a buscarlas!"
     },
     "JH8MDg": {
         "en-US": "[Leizi]\nIs that really ^0000CDJuncea's human^000000? Why do they look like that?",
-        "pt-BR": "[Nalandro]\nNão me diga que esse é o ^0000CDhumano da Sra. Juncea^000000? Por que está desse jeito?",
+        "pt-BR": "[Nalandro]\nNão me diga que ^0000CDé a Sra. Juncea^000000? Por que está desse jeito?",
         "es-ES": "[Lazy]\nEspera, ¿esa no es ^0000CDJuncea^000000? ¿Por qué está así?"
     },
     "JX8MDg": {
@@ -31,7 +31,7 @@
     },
     "Jn8MDg": {
         "en-US": "[Leizi]\nLay them down over there for now.",
-        "pt-BR": "[Nalandro]\nPrimeiro, deite-o ali.",
+        "pt-BR": "[Nalandro]\nPrimeiro, deite-a ali.",
         "es-ES": "[Lazy]\nBueno, recuéstala ahí."
     },
     "J38MDg": {
@@ -41,12 +41,12 @@
     },
     "KH8MDg": {
         "en-US": "[Lehar]\nYou said you'd bring them out, but were you planning to leave them barely alive like this?",
-        "pt-BR": "[Lehar]\nVocê disse tiraria ele de lá. Pretendia deixá-lo assim, só respirando por um fio?",
+        "pt-BR": "[Lehar]\nVocê disse tiraria ela de lá. Pretendia deixá-la assim, só respirando por um fio?",
         "es-ES": "[Lehar]\nDijiste que la ibas a traer, pero no pensé que fuera casi agonizando."
     },
     "KX8MDg": {
         "en-US": "[Leizi]\nAh, we can talk about that later. First, change them back into human form. Then we can treat them or whatever.",
-        "pt-BR": "[Nalandro]\nAh, falamos disso depois. Primeiro, transforme-o de volta em humano. Só assim poderemos tratá-lo.",
+        "pt-BR": "[Nalandro]\nAh, falamos disso depois. Primeiro, transforme-a de volta em humana. Só assim poderemos tratá-la.",
         "es-ES": "[Lazy]\nAh, ya hablaremos de eso después. Primero devuélvela a su forma normal para poder tratarla."
     },
     "Kn8MDg": {
@@ -56,7 +56,7 @@
     },
     "K38MDg": {
         "en-US": "[Leizi]\nHey, niece, you've got divine power, right? Please heal them.",
-        "pt-BR": "[Nalandro]\nEi, sobrinho, você tem poder divino, não tem? Por favor, cure-o.",
+        "pt-BR": "[Nalandro]\nEi, sobrinho, você tem poder divino, não tem? Por favor, cure-a.",
         "es-ES": "[Lazy]\nOye, tienes poder divino, ¿no? Ayúdame con cura."
     },
     "LH8MDg": {
@@ -81,22 +81,22 @@
     },
     "MH8MDg": {
         "en-US": "[Miriam]\nSo they did this to their own comrade and tried to find and eliminate whoever was sowing discord?",
-        "pt-BR": "[Miriam]\nEntão fizeram isso com o próprio companheiro e tentaram encontrar e eliminar quem estava causando discórdia?",
+        "pt-BR": "[Miriam]\nEntão fizeram isso com a própria companheira e tentaram encontrar e eliminar quem estava causando discórdia?",
         "es-ES": "[Miriam]\nEntonces, ¿le hicieron esto a alguien de su propio equipo para eliminar la discordia?"
     },
     "MX8MDg": {
         "en-US": "[Lehar]\nBut what on earth happened to this body.... What do you even have to do to end up like this?",
-        "pt-BR": "[Lehar]\nMas esse corpo... afinal.... O que fizeram para ele ficar assim?",
+        "pt-BR": "[Lehar]\nMas esse corpo... afinal.... O que fizeram para ela ficar assim?",
         "es-ES": "[Lehar]\nPero, ¿qué le pasó? ¿Qué le hicieron para que quedara así?"
     },
     "Mn8MDg": {
         "en-US": "It seems to be related to Bagot's experiments.",
-        "pt-BR": "Parece estar relacionado aos experimentos de Bagot.",
+        "pt-BR": "Um experimento de Bagot.",
         "es-ES": "Parece tener relación con los experimentos de Bagot."
     },
     "M38MDg": {
         "en-US": "[{0}]\nSomething like the chimera that was made into a false god in Rachel.",
-        "pt-BR": "[{0}]\nÉ como uma quimera, semelhante ao falso deus criado em Rachel.",
+        "pt-BR": "[{0}]\nÉ como uma quimera, semelhante à falsa Deusa criada em Rachel.",
         "es-ES": "[{0}]\nAlgo parecido a una quimera, como el dios falso que crearon en Rachel."
     },
     "NH8MDg": {
@@ -111,17 +111,17 @@
     },
     "Nn8MDg": {
         "en-US": "We can't just charge in blindly.",
-        "pt-BR": "Não podemos simplesmente atacar sem pensar.",
+        "pt-BR": "Vamos com calma.",
         "es-ES": "No podemos hacer nada sin un plan."
     },
     "N38MDg": {
         "en-US": "[Leizi]\nHey. Juncea's human. Wake up. We have a lot to ask you.",
-        "pt-BR": "[Nalandro]\nEi. Humano da Sra. Juncea. Acorde. Temos muita coisa para perguntar.",
+        "pt-BR": "[Nalandro]\nEi. Sra. Juncea. Acorde. Temos muita coisa para perguntar.",
         "es-ES": "[Lazy]\nOye. Despierta. Tengo muchísimas cosas que preguntarte."
     },
     "OH8MDg": {
         "en-US": "Juncea's human?",
-        "pt-BR": "Humano da Sra. Juncea?",
+        "pt-BR": "Sra. Juncea?",
         "es-ES": "¿Juncea?"
     },
     "OX8MDg": {
@@ -131,7 +131,7 @@
     },
     "On8MDg": {
         "en-US": "[Leizi]\nWhat do we do now? They won't even regain consciousness.\nHow long have they been unconscious? Why haven't they returned to their original form?",
-        "pt-BR": "[Nalandro]\nE agora, o que fazemos? Ele nem consegue acordar.\nHá quanto tempo está inconsciente? E por que ainda não voltou à forma original?",
+        "pt-BR": "[Nalandro]\nE agora, o que fazemos? Ela nem consegue acordar.\nHá quanto tempo está inconsciente? E por que ainda não voltou à forma original?",
         "es-ES": "[Lazy]\n¿Y ahora qué hacemos? No despierta.\n¿Cuánto tiempo lleva inconsciente? ¿Por qué no vuelve a su forma original?"
     },
     "O38MDg": {
@@ -156,7 +156,7 @@
     },
     "P38MDg": {
         "en-US": "[Horuru]\nYou don't even know what that is! Do you think it's some kind of sauce?!",
-        "pt-BR": "[Horuru]\nVocê nem sabe do que se trata! Acha que é algum tipo de molho?!",
+        "pt-BR": "[Horuru]\nVocê nem sabe do que se trata! Acha que é algum tipo de fonte?!",
         "es-ES": "[Horuru]\n¡No sabes ni qué es! ¿Crees que es de comer o qué?"
     },
     "QH8MDg": {
@@ -196,12 +196,12 @@
     },
     "R38MDg": {
         "en-US": "[Vellgunde]\nYou need me? Let me see...\nOh, that body...? Is that the result of the Illusion scientist's experiment? They used their own colleague as experimental material?",
-        "pt-BR": "[Vellgunde]\nPrecisam de mim? O que querem que eu veja...?\nOh, esse corpo é...? É resultado de um experimento daquela cientista da Ilusión? Ela usou o próprio colega como cobaia?",
+        "pt-BR": "[Vellgunde]\nPrecisam de mim? O que querem que eu veja...?\nOh, esse corpo é...? É resultado de um experimento daquela cientista da Ilusión? Ela usou o próprio corpo como cobaia?",
         "es-ES": "[Vellgunde]\n¿Me necesitan? A ver qué es...\nOh, ¿ese cuerpo...? ¿Es resultado de los experimentos de Ilusión? ¿Usó a un compañero como material de prueba?"
     },
     "SH8MDg": {
         "en-US": "[{0}]\nYes, we need to return this person to normal, but we don't know how. Could you take a look at this...",
-        "pt-BR": "[{0}]\nSim, precisamos fazer esta pessoa voltar ao normal, mas não sabemos como. Poderia dar uma olhada...?",
+        "pt-BR": "[{0}]\nSim, precisamos fazer ela voltar ao normal, mas não sabemos como. Poderia dar uma olhada...?",
         "es-ES": "[{0}]\nSí, y tenemos que regresarla a su forma original, pero no sabemos cómo. ¿Puedes revisarla?"
     },
     "SX8MDg": {
@@ -221,7 +221,7 @@
     },
     "TH8MDg": {
         "en-US": "[Vellgunde]\nBring me ^0000CDLow-quality Rgan Magic Core^000000. As many as possible. ^0000CD20 or more^000000.",
-        "pt-BR": "[Vellgunde]\nTraga ^0000CDNúcleo Mágico de Rgan Inferior^000000. O máximo que puder. ^0000CD20 ou mais^000000.",
+        "pt-BR": "[Vellgunde]\nTraga ^0000CDNúcleo Mágico Inferior^000000. O máximo que puder. ^0000CD20 ou mais^000000.",
         "es-ES": "[Vellgunde]\nTrae ^0000CDNúcleo Mágico Inferior de Rgan^000000. Tantos como puedas. ^0000CD20 o más^000000."
     },
     "TX8MDg": {
@@ -236,7 +236,7 @@
     },
     "T38MDg": {
         "en-US": "[Horuru]\nTo think we need ^0000CDLow-quality Rgan Magic Core 20^000000 of them. The Adventurer will have some work to do. I'd go myself, but in my current condition, I can't leave the house unattended.",
-        "pt-BR": "[Horuru]\nPrecisamos de nada menos que ^0000CDNúcleo Mágico de Rgan Inferir x20^000000. O Viajante vai ter bastante trabalho. Eu gostaria de ir, mas, nas condições atuais, nem posso deixar a casa vazia.",
+        "pt-BR": "[Horuru]\nPrecisamos de nada menos que ^0000CD20x Núcleo Mágico Inferior^000000. O Viajante vai ter bastante trabalho. Eu gostaria de ir, mas, nas condições atuais, nem posso deixar a casa vazia.",
         "es-ES": "[Horuru]\nTendrás que esforzarte para conseguir ^0000CDNúcleo Mágico Inferior de Rgan x20^000000. Me gustaría ir, como está todo, no puedo dejar la casa sola."
     },
     "UH8MDg": {
@@ -261,12 +261,12 @@
     },
     "VH8MDg": {
         "en-US": "You cannot continue the conversation because you are carrying too many items.\nPlease organize your items and try again.",
-        "pt-BR": "Não é possível prosseguir com a conversa porque você está carRgando muitos itens.\nPor favor, organize seus itens e tente novamente.",
+        "pt-BR": "Não é possível prosseguir com a conversa porque você está carregando muitos itens.\nPor favor, organize seus itens e tente novamente.",
         "es-ES": "No se puede continuar la conversación porque llevas demasiados objetos.\nOrganiza tu inventario e inténtalo de nuevo."
     },
     "VX8MDg": {
         "en-US": "[Vellgunde]\nThis isn't enough. I think we'll need a good supply.\nBring me Low-quality Rgan Magic Core 20.",
-        "pt-BR": "[Vellgunde]\nIsso não é suficiente. Acho que vamos precisar de uma boa quantidade.\nTraga Núcleo Mágico de Rgan Inferior x20.",
+        "pt-BR": "[Vellgunde]\nIsso não é suficiente. Acho que vamos precisar de uma boa quantidade.\nTraga 20x Núcleo Mágico Inferior.",
         "es-ES": "[Vellgunde]\nEsto no será suficiente. Necesitamos Núcleo Mágico Inferior de Rgan x20."
     },
     "Vn8MDg": {
@@ -331,7 +331,7 @@
     },
     "Yn8MDg": {
         "en-US": "No. She's just consumed by resentment.",
-        "pt-BR": "Não. Ela está assim porque guarda um rancor profundo.",
+        "pt-BR": "Ela só acordou no susto.",
         "es-ES": "No. Dijo eso porque lo odia."
     },
     "Y38MDg": {
@@ -366,7 +366,7 @@
     },
     "aX8MDg": {
         "en-US": "You should calm down. The person you're looking for isn't here.",
-        "pt-BR": "É melhor se acalmar um pouco. A pessoa que você procura não está aqui.",
+        "pt-BR": "Acalme-se. Bagot não está aqui.",
         "es-ES": "Cálmate, no está aquí."
     },
     "an8MDg": {
@@ -576,8 +576,8 @@
     },
     "k38MDg": {
         "en-US": "[Leizi]\nOf course. I've been granted full authority by the government of the Republic of Schwarzwald, so you can trust me. Not just me, either. Everyone here represents one of the three nations.",
-        "pt-BR": "[Nalandro]\nClaro. Recebi plenos poderes do governo da República de Schwarzwald, então pode confiar em mim. E não sou só eu, todos aqui representam os três países, sabia?",
-        "es-ES": "[Lazy]\nClaro. Tengo plenos poderes delegados por el gobierno de la República de Schwarzwald, así que puedes confiar en mí. Y todos los que estamos aquí representamos a los tres reinos."
+        "pt-BR": "[Nalandro]\nClaro. Recebi plenos poderes do governo da República de Schwartzwald, então pode confiar em mim. E não sou só eu, todos aqui representam os três países, sabia?",
+        "es-ES": "[Lazy]\nClaro. Tengo plenos poderes delegados por el gobierno de la República de Schwartzwald, así que puedes confiar en mí. Y todos los que estamos aquí representamos a los tres reinos."
     },
     "lH8MDg": {
         "en-US": "[Juncea]\nYou're the ones who taught me there's no one in this world worth trusting.",
@@ -741,7 +741,7 @@
     },
     "tH8MDg": {
         "en-US": "Considering what happened in Arunafeltz...",
-        "pt-BR": "Pensando no que aconteceu em Arunafeltz...",
+        "pt-BR": "Igual em Arunafeltz...",
         "es-ES": "Si pensamos en lo que ocurrió en Arunafeltz..."
     },
     "tX8MDg": {
@@ -961,7 +961,7 @@
     },
     "4H8MDg": {
         "en-US": "Windcy Scout",
-        "pt-BR": "Reconhecimento de Nevento",
+        "pt-BR": "Nevento Escoteiro",
         "es-ES": "Neviento de Reconocimiento"
     },
     "4X8MDg": {
@@ -976,7 +976,7 @@
     },
     "438MDg": {
         "en-US": "[Windcy Scout]\nYou have to travel around here after transforming into a Rgan!",
-        "pt-BR": "[Reconhecimento de Nevento]\nNesta área, precisamos andar transformados em Rgan!",
+        "pt-BR": "[Nevento]\nNesta área, precisamos andar transformados em Rgan!",
         "es-ES": "[Neviento de Reconocimiento]\n¡A este lugar debemos desplazarnos después de transformarnos en Rgan!"
     },
     "5H8MDg": {
@@ -1526,7 +1526,7 @@
     },
     "UYAMDg": {
         "en-US": "What's going on? Why is the entrance blocked?",
-        "pt-BR": "Por que está assim? Por que a entrada está bloqueada?",
+        "pt-BR": "Por que a entrada está bloqueada?",
         "es-ES": "¿Qué pasa? ¿Por qué está bloqueada la entrada?"
     },
     "UoAMDg": {
@@ -1736,7 +1736,7 @@
     },
     "e4AMDg": {
         "en-US": "Operation Team 3 {0} and the entire party {1} will enter {2}.",
-        "pt-BR": "O Grupo de Operação 3, {0} e todo o grupo {1}, entrará em {2}.",
+        "pt-BR": "{0} e todos do grupo {1} estão entrando no Ninho Caótico.",
         "es-ES": "El Grupo de Operaciones 3, {0} y todo su grupo {1}, ingresarán a {2}."
     },
     "fIAMDg": {
@@ -1751,7 +1751,7 @@
     },
     "foAMDg": {
         "en-US": "[Lehar]\nThe party leader has not created the dungeon yet. Please request dungeon creation.",
-        "pt-BR": "[Lehar]\nO líder do grupo ainda não criou a masmorra. Solicite a criação da masmorra.",
+        "pt-BR": "[Lehar]\nO líder do grupo ainda não criou a instância. Solicite a criação da instância.",
         "es-ES": "[Lehar]\nEl líder del grupo no ha creado la mazmorra.\nSolicita la creación de la mazmorra."
     },
     "f4AMDg": {
@@ -2221,7 +2221,7 @@
     },
     "3IAMDg": {
         "en-US": "On guard! All clear! Welcome to Issgard!",
-        "pt-BR": "Em alerta! Nada de irregularl! Bem-vindo a Issgard!",
+        "pt-BR": "Em alerta! Nada de irregular! Boas-vindas à Issgard!",
         "es-ES": "¡Vigilando! ¡Sin novedades! ¡Te doy la bienvenida a Issgard!"
     },
     "3YAMDg": {

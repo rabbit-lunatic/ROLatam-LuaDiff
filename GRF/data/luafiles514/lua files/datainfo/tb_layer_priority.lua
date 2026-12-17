@@ -324,6 +324,10 @@ TB_Layer_Priority = {
 			Direction = {}
 		},
 		[ACCESSORY_IDs.ACCESSORY_C_Pool] = {Default = 403, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_Royal_Mantle] = {
+			Default = 143,
+			Direction = {}
+		},
 		[ACCESSORY_IDs.ACCESSORY_C_Cha_Ex_Twin] = {
 			Default = 143,
 			Direction = {}
@@ -727,11 +731,11 @@ TB_Layer_Priority = {
 			Default = 143,
 			Direction = {}
 		},
-		[ACCESSORY_IDs.ACCESSORY_C_Agnes_Mini] = {Default = 304, isIgnoreRiding = true},
-		[ACCESSORY_IDs.ACCESSORY_C_Debris_Mini] = {Default = 304, isIgnoreRiding = true},
-		[ACCESSORY_IDs.ACCESSORY_C_ElenaVolkova_Mini] = {Default = 304, isIgnoreRiding = true},
-		[ACCESSORY_IDs.ACCESSORY_C_Elumina_Mini] = {Default = 304, isIgnoreRiding = true},
-		[ACCESSORY_IDs.ACCESSORY_C_Berner_Mini] = {Default = 304, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_C_Agnes_Mini] = {Default = 404, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_C_Debris_Mini] = {Default = 404, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_C_ElenaVolkova_Mini] = {Default = 404, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_C_Elumina_Mini] = {Default = 404, isIgnoreRiding = true},
+		[ACCESSORY_IDs.ACCESSORY_C_Berner_Mini] = {Default = 404, isIgnoreRiding = true},
 		[ACCESSORY_IDs.ACCESSORY_Prayer_Cherry_Blossom] = {Default = 304},
 		[ACCESSORY_IDs.ACCESSORY_C_Wanderer_Curl] = {
 			Default = 143,

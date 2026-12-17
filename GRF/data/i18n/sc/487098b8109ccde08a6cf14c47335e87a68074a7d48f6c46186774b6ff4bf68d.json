@@ -832,7 +832,7 @@
     "hpCxBg": {
         "en-US": "Al De Baran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Aldebaran."
+        "es-ES": "Al De Baran."
     },
     "h5CxBg": {
         "en-US": "Alberta",
@@ -1822,7 +1822,7 @@
     "TJGxBg": {
         "en-US": "9. Choose the NPC that is not a citizen of Al De Baran.",
         "pt-BR": "9. Quem não é um morador de Al De Baran?",
-        "es-ES": "9. Elige al NPC que no es ciudadano de Aldebaran."
+        "es-ES": "9. Elige al NPC que no es ciudadano de Al De Baran."
     },
     "TZGxBg": {
         "en-US": "RS125",
@@ -2652,7 +2652,7 @@
     "8pGxBg": {
         "en-US": "[Saphien Layless]\nYou can purchase this item from the town of Al De Baran! You didn't show any effort.\nSo, I must give you - 10 points, {0}.",
         "pt-BR": "[Sapien Lylees]\nSão vendidas por mercadores em Al De Baran.\nIsto foi fácil demais para você,{0}. Menos 10 pontos.",
-        "es-ES": "[Saphien Layless]\n¡Puedes comprar este objeto en la ciudad de Aldebaran! No te esforzaste ni un poco.\nPor lo tanto, debo restarte -10puntos, {0}."
+        "es-ES": "[Saphien Layless]\n¡Puedes comprar este objeto en la ciudad de Al De Baran! No te esforzaste ni un poco.\nPor lo tanto, debo restarte -10puntos, {0}."
     },
     "85GxBg": {
         "en-US": "[Saphien Layless]\nOkay, now I am starting the class.\nListen carefully, I will not accept you dozing off in the middle of class, or any more slacking.",
@@ -2927,7 +2927,7 @@
     "KZKxBg": {
         "en-US": "Schwarzwald, where citizens live.",
         "pt-BR": "Cidadãos de Schwartzwald.",
-        "es-ES": "Schwarzwald, donde viven los ciudadanos."
+        "es-ES": "Schwartzwald, donde viven los ciudadanos."
     },
     "KpKxBg": {
         "en-US": "Prontera, the capital of Rune-Midgard.",
@@ -2947,7 +2947,7 @@
     "LZKxBg": {
         "en-US": "Schwarzwald, where citizens live.",
         "pt-BR": "Cidadãos de Schwartzwald.",
-        "es-ES": "Schwarzwald, donde viven los ciudadanos."
+        "es-ES": "Schwartzwald, donde viven los ciudadanos."
     },
     "LpKxBg": {
         "en-US": "Prontera, the capital of Rune-Midgard.",
@@ -3012,7 +3012,7 @@
     "OpKxBg": {
         "en-US": "Schwarzwald, Jotunnheim, Niflheim.",
         "pt-BR": "Schwartzwald, Jotunheim, Niflheim",
-        "es-ES": "Schwarzwald, Jotunnheim, Niflheim."
+        "es-ES": "Schwartzwald, Jotunnheim, Niflheim."
     },
     "O5KxBg": {
         "en-US": "Midgard, Jotunnheim, Naffleheim.",
@@ -3032,7 +3032,7 @@
     "PpKxBg": {
         "en-US": "Schwarzwald, Jotunnheim, Niflheim.",
         "pt-BR": "Schwartzwald, Jotunheim, Niflheim",
-        "es-ES": "Schwarzwald, Jotunnheim, Niflheim."
+        "es-ES": "Schwartzwald, Jotunnheim, Niflheim."
     },
     "P5KxBg": {
         "en-US": "Midgard, Jotunnheim, Naffleheim.",

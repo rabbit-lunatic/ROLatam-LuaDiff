@@ -37,7 +37,7 @@
     "5yi/Cg": {
         "en-US": "[Prontera: Capital of the]\n[Rune-Midgarts Kingdom]\nFrom Prontera, ^666699Izlude^000000 is located to the Southeast, ^006600Payon^000000 to the far South, ^993300Geffen^000000 to the far West, and ^003366Al De Baran^000000 to the far North. Enjoy your time in Prontera.",
         "pt-BR": "[Prontera: Capital do Reino de Rune-Midgard]\n[Reino de Rune-Midgard]\nDe Prontera, ^666699Izlude^000000 fica a sudeste, ^006600Payon^000000 no extremo sul, ^993300Geffen^000000 no extremo oeste e ^003366Al De Baran^000000 no extremo norte. Aproveite seu tempo em Prontera.",
-        "es-ES": "[Prontera: la capital del\nreino de Rune-Midgarts]\nDesde Prontera, ^666699Izlude^000000 se encuentra al sudeste, ^006600Payon^000000 en el extremo sur, ^993300Geffen^000000 en el extremo oeste y ^003366Aldebaran^000000 en el extremo norte. Disfruta de tu estadía en Prontera."
+        "es-ES": "[Prontera: la capital del\nreino de Rune-Midgarts]\nDesde Prontera, ^666699Izlude^000000 se encuentra al sudeste, ^006600Payon^000000 en el extremo sur, ^993300Geffen^000000 en el extremo oeste y ^003366Al De Baran^000000 en el extremo norte. Disfruta de tu estadía en Prontera."
     },
     "6Ci/Cg": {
         "en-US": "[Geffen: The City of Magic]\nWelcome to Geffen, the City of Magic. Geffen is well known for its various legends related to magic.",
@@ -197,22 +197,22 @@
     "Bym/Cg": {
         "en-US": "[Al De Baran: The Border City]\nWelcome to Al De Baran, the border city of the Rune-Midgarts Kingdom. Al De Baran's beautiful canals and majestic Clock Tower are a source of pride for its citizens.",
         "pt-BR": "[Al De Baran: A cidade fronteiriça]\nBem-vindo a Al De Baran, a cidade fronteiriça do Reino de Rune-Midgard. Os belos canais de Al De Baran e a majestosa Torre do Relógio são motivo de orgulho para seus cidadãos.",
-        "es-ES": "[Aldebaran: la ciudad fronteriza]\nTe damos la bienvenida a Aldebaran, la ciudad fronteriza del reino de Rune-Midgarts. Los bellos canales de Aldebaran y la majestuosa Torre del reloj son motivo de orgullo para sus ciudadanos."
+        "es-ES": "[Al De Baran: la ciudad fronteriza]\nTe damos la bienvenida a Al De Baran, la ciudad fronteriza del reino de Rune-Midgarts. Los bellos canales de Al De Baran y la majestuosa Torre del reloj son motivo de orgullo para sus ciudadanos."
     },
     "CCm/Cg": {
         "en-US": "[Al De Baran: The Border City]\nAdventurers can explore the Clock Tower located in the city's center. Other notable places are the Kafra Corporation Headquarters, and the Alchemist Guild which provides the Alchemist job change.",
         "pt-BR": "[Al De Baran: A cidade fronteiriça]\nOs aventureiros podem explorar a Torre do Relógio localizada no centro da cidade. Outros lugares notáveis são a sede da Corporação Kafra e a Alquimista Guild, que oferece a Mudança de Classe de Alquimista.",
-        "es-ES": "[Aldebaran: la ciudad fronteriza]\nLos trotamundos pueden explorar la Torre del reloj, que se ubica en el centro de la ciudad. Otros lugares notables son la sede central de la Corporación Kafra y el gremio de Alquimistas, que ofrece el cambio de clase a Alquimista."
+        "es-ES": "[Al De Baran: la ciudad fronteriza]\nLos trotamundos pueden explorar la Torre del reloj, que se ubica en el centro de la ciudad. Otros lugares notables son la sede central de la Corporación Kafra y el gremio de Alquimistas, que ofrece el cambio de clase a Alquimista."
     },
     "CSm/Cg": {
         "en-US": "[Al De Baran: The Border City]\nThere is a fully trained Santa Claus somewhere in Al De Baran who can send you to the magical town of ^0033CCLutie^000000. If you're interested in seeing it for yourself, you must seek Santa Claus.",
         "pt-BR": "[Al De Baran: A cidade fronteiriça]\nHá um Papai Noel totalmente treinado em algum lugar de Al De Baran que pode enviá-lo para a cidade mágica de ^0033CCLutie^000000. Se estiver interessado em vê-la por si mesmo, deve procurar o Papai Noel.",
-        "es-ES": "[Aldebaran: la ciudad fronteriza]\nEn algún lugar de Aldebaran hay un Santa Claus totalmente entrenado que puede enviarte al pueblo mágico de ^0033CCLutie^000000. Si quieres verlo con tus propios ojos, busca a Santa."
+        "es-ES": "[Al De Baran: la ciudad fronteriza]\nEn algún lugar de Al De Baran hay un Santa Claus totalmente entrenado que puede enviarte al pueblo mágico de ^0033CCLutie^000000. Si quieres verlo con tus propios ojos, busca a Santa."
     },
     "Cim/Cg": {
         "en-US": "[Al De Baran: The Border City]\nFrom this city, ^0099CCJuno^000000 is located to the North, and ^3355FFProntera^000000 is located to the South.",
         "pt-BR": "[Al De Baran: a cidade fronteiriça]\nA partir dessa cidade, ^0099CCJuno^000000 está localizada ao norte e ^3355FFProntera^000000 está localizada ao sul.",
-        "es-ES": "[Aldebaran: la ciudad fronteriza]\nDesde esta ciudad, ^0099CCJuno^000000 se encuentra al norte y ^3355FFProntera^000000, al sur."
+        "es-ES": "[Al De Baran: la ciudad fronteriza]\nDesde esta ciudad, ^0099CCJuno^000000 se encuentra al norte y ^3355FFProntera^000000, al sur."
     },
     "Cym/Cg": {
         "en-US": "[Lutie: The Winter Town]\nWelcome to Lutie, the town of year round snowfall. This town's main industry... is toy manufacturing!",
@@ -282,32 +282,32 @@
     "GCm/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nWelcome to Juno, the City of Sages. Juno is kept aloft in the air by the power of the Ymir Heart Pieces.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nBem-vindo a Juno, a Cidade dos Sábios. Juno é mantida no ar pelo poder dos pedaços de coração de Ymir.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nTe damos la bienvenida a Juno, la ciudad de los Sabios. Juno está suspendida en el aire gracias al poder de las Piezas del corazón de Ymir."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nTe damos la bienvenida a Juno, la ciudad de los Sabios. Juno está suspendida en el aire gracias al poder de las Piezas del corazón de Ymir."
     },
     "GSm/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nThose interested in becoming Sages should visit the Sage Castle for more information on the Sage job and its requirements.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nOs interessados em se tornar Sábios devem visitar o Castelo dos Sábios para obter mais informações sobre o cargo de Sábio e seus requisitos.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nQuienes quieran convertirse en Sabios deben visitar el Castillo de Sabios para obtener más información sobre esta clase y sus requisitos."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nQuienes quieran convertirse en Sabios deben visitar el Castillo de Sabios para obtener más información sobre esta clase y sus requisitos."
     },
     "Gim/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nOther notable places include the Monster Museum, Magic Academy\nand the Juno Library.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nOutros locais notáveis incluem o Museu dos Monstros, a Academia de Magia\ne a Biblioteca de Juno.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nOtros lugares destacados son el Museo de monstruos, la Academia de Magia\ny la Biblioteca de Juno."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nOtros lugares destacados son el Museo de monstruos, la Academia de Magia\ny la Biblioteca de Juno."
     },
     "Gym/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nSomewhere around Juno, there is information regarding secret access to the world where adventurers may be reborn with newfound strength.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nEm algum lugar ao redor de Juno, há informações sobre o acesso secreto ao mundo onde os aventureiros podem renascer com uma nova força.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nEn algún lugar de Juno hay información sobre un acceso secreto al mundo en el que los trotamundos pueden renacer con nuevas fuerzas."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nEn algún lugar de Juno hay información sobre un acceso secreto al mundo en el que los trotamundos pueden renacer con nuevas fuerzas."
     },
     "HCm/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nTo the Southeast of Juno lies ^660000Nogg Road^000000, the Lava Dungeon. Nogg Road is infamous for its aggressive creatures, so be careful.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nA sudeste de Juno fica ^660000Nogg Road^000000, a Lava Dungeon. A Nogg Road é famosa por suas criaturas agressivas, portanto, tenha cuidado.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nAl sudeste de Juno se encuentra la ^660000Carretera Nogg^000000 y la Mazmorra Magma. La Carretera Nogg es conocida por sus criaturas agresivas, así que ten cuidado."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nAl sudeste de Juno se encuentra la ^660000Carretera Nogg^000000 y la Mazmorra Magma. La Carretera Nogg es conocida por sus criaturas agresivas, así que ten cuidado."
     },
     "HSm/Cg": {
         "en-US": "[Juno: Capital of]\n[The Schubaltzwald Republic]\nFrom Juno, ^003366Al De Baran^000000, a city of the Rune-Midgarts Kingdom, is located to the South.",
         "pt-BR": "[Juno: Capital de]\n[República de Schubaltzwald]\nDe Juno, ^003366Al De Baran^000000, uma cidade do Reino de Rune-Midgard, está localizada ao sul.",
-        "es-ES": "[Juno: la capital de\nla República de Schwarzwald]\nDesde Juno, al sur se encuentra ^003366Aldebaran^000000, una ciudad del reino de Rune-Midgarts."
+        "es-ES": "[Juno: la capital de\nla República de Schwartzwald]\nDesde Juno, al sur se encuentra ^003366Al De Baran^000000, una ciudad del reino de Rune-Midgarts."
     },
     "Him/Cg": {
         "en-US": "[Lava Dungeon: Nogg Road]\n^CC0000Caution!^000000\nNogg Road is filled with very dangerous creatures. Only well-experienced adventurers\nshould consider entering.",

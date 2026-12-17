@@ -828,6 +828,49 @@ tbl_string = {
 			}
 		}
 	},
+	[90] = {
+		Title = "Verificar tu posición#coordenadas,minimapa",
+		Page = {
+			[1] = {
+				[1] = "Puedes saber la posición exacta en la que se encuentra tu personaje.",
+				[2] = "Consulta las coordenadas en la parte inferior del minimapa, o usa el comando /where para ver el mapa y las coordenadas en las que estás.",
+				[3] = "",
+				[4] = "<TIPBOX>>Mapa mundial<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[92] = {
+		Title = "Cartas#monstruo,carta,álbum de cartas,ranura,encantamiento",
+		Page = {
+			[1] = {
+				[1] = "Puedes obtener cartas cazando monstruos, completando misiones o abriendo cajas que contengan objetos.",
+				[2] = "Al hacer doble clic en una carta obtenida, se muestra la lista de objetos en los que se puede equipar. Al seleccionar el objeto, la carta se equipa empezando por la ranura vacía situada más a la izquierda.",
+				[3] = "El equipo no debe estar puesto, y las ubicaciones en las que se puede equipar la carta se pueden consultar en la información del objeto de la carta.",
+				[4] = "",
+				[5] = "<TIPBOX>>Extracción de cartas<INFO>93</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[93] = {
+		Title = "Extracción de cartas#extracción de cartas,ranura,lubricante,sale fácil,malangdo,richard",
+		Page = {
+			[1] = {
+				[1] = "¿Quieres equipar en otro objeto una carta que ya está equipada? ¡Entonces no lo dudes y búscame!",
+				[2] = "",
+				[3] = "> Costo de extracción de cartas comunes",
+				[4] = "<ITEM>[Lubricante Premium]<INFO>25239</INFO></ITEM>",
+				[5] = "<ITEM>[Lubricante Común]<INFO>25238</INFO></ITEM>",
+				[6] = "Elige uno de estos tres para extraer: los dos lubricantes anteriores o ^009999[100.000 zeny]^000000. Por supuesto, el Lubricante Premium tiene la mayor probabilidad de éxito.",
+				[7] = "",
+				[8] = "> Costo de extracción de cartas de jefe",
+				[9] = "<ITEM>[Botella de Sale Fácil]<INFO>6443</INFO></ITEM>",
+				[10] = "",
+				[11] = "Para más detalles, consulta con <NAVI>[Richard]<INFO>malangdo,220,160,0,101,0</INFO></NAVI> en Malangdo."
+			}
+		}
+	},
 	[96] = {
 		Title = "Estado de Rasgo#stat,status",
 		Page = {
@@ -1164,6 +1207,45 @@ tbl_string = {
 				[8] = "<TIPBOX>>Configuración de Efectos<INFO>143</INFO></TIPBOX>",
 				[9] = "<TIPBOX>>Ventana de Opciones del Juego<INFO>32</INFO></TIPBOX>",
 				[10] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[900] = {
+		Title = "Mapa mundial#map",
+		Page = {
+			[1] = {
+				[1] = "Haz clic en ^4d4dff'Ver mundo'^000000 en el icono del menú o usa el atajo ^4d4dffCtrl + `^000000 para ver el mapa mundial. También puedes abrirlo con el botón de la esquina inferior derecha del minimapa.",
+				[2] = "^663399◈Marca la casilla de monstruos en el mapa mundial o pulsa la tecla Tab para ver la distribución de niveles de los monstruos del campo.^000000",
+				[3] = "",
+				[4] = "<TIPBOX>>Moverse por el mundo<INFO>901</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Navegación<INFO>902</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Verificar tu posición<INFO>90</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[901] = {
+		Title = "Moverse por el mundo",
+		Page = {
+			[1] = {
+				[1] = "En el mapa mundial, selecciona la región a la que quieres ir y usa la ^4d4dffnavegación^000000 para ir directamente, o usa un ^4d4dffboleto de viaje mundial o monedas específicas^000000 para moverte al instante. Los viajes entre ciudades se realizan mediante servicios de transporte como Kafra y dirigibles. Puedes consultar las rutas disponibles entre ciudades en el mapa mundial.",
+				[2] = "",
+				[3] = "<TIPBOX>>Mapa mundial<INFO>900</INFO></TIPBOX>",
+				[4] = "<TIPBOX>>Navegación<INFO>902</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[902] = {
+		Title = "Navegación#navegación,zona de caza,npc,mob,monstruo,búsqueda",
+		Page = {
+			[1] = {
+				[1] = "Puedes seleccionar directamente en el mapa mundial la región a la que quieres ir, o activar la navegación desde el icono del menú para recibir la ruta hasta el lugar deseado.",
+				[2] = "Usa la búsqueda de la navegación para encontrar campos, monstruos, NPC específicos y más.",
+				[3] = "",
+				[4] = "<TIPBOX>>Mapa mundial<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Moverse por el mundo<INFO>901</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -1639,10 +1721,10 @@ tbl_string = {
 		}
 	},
 	[4111] = {
-		Title = "Ep17.2 Serie Automática",
+		Title = "Ep17.2 Serie Automatron",
 		Page = {
 			[1] = {
-				[1] = "Puedes cambiar <ITEM>[Ticket de Varmundt]<INFO>1000103</INFO></ITEM> y <ITEM>[Cor Core]<INFO>1000104</INFO></ITEM>, obtenidos durante el episodio, por varios objetos útiles en la posada de la Mansión de Varmundt.",
+				[1] = "Puedes cambiar <ITEM>[Vale Varmida]<INFO>1000103</INFO></ITEM> y <ITEM>[Piedra Jabón Mágica]<INFO>1000104</INFO></ITEM>, obtenidos durante el episodio, por varios objetos útiles en la posada de la Mansión de Varmundt.",
 				[2] = "",
 				[3] = "^663399§Lugar de Intercambio^000000",
 				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Intercambio de Armadura Automática",
@@ -3938,26 +4020,33 @@ tbl_string = {
 		Page = {
 			[1] = {
 				[1] = "Puedes reunir Tarjeta conmemorativa de lectura completa del Libro de Ilusiones, Marcapáginas del Libro de Ilusiones y las pertenencias de los personajes para canjearlos por Minimis, autómatas con la apariencia de los personajes.",
-				[2] = "",
+				[2] = " ",
 				[3] = "^663399§Lugar de canje^000000",
-				[4] = "><NAVI>[Encargado de canje de recuerdos especiales]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
-				[5] = "",
+				[4] = "<NAVI>[recuerdos especiales]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
+				[5] = " ",
 				[6] = "^663399§Lista de Minimis^000000",
-				[7] = "<ITEM>[[Disfraz] Minimi de Agnes]<INFO>410145</INFO></ITEM>",
-				[8] = "<TIPBOX>>La joven noble de cuna privilegiada quiere vivir en paz<INFO>4300</INFO></TIPBOX>",
-				[9] = "",
-				[10] = "<ITEM>[[Disfraz] Minimi de Debris]<INFO>410146</INFO></ITEM>",
-				[11] = "<TIPBOX>>Plantas ornamentales fáciles de cultivar para todos (Guía práctica)<INFO>4303</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "<ITEM>[[Disfraz] Minimi de Elena Bolkova]<INFO>410147</INFO></ITEM>",
-				[14] = "<TIPBOX>>Elena Bolkova, la Gran Llama<INFO>4302</INFO></TIPBOX>",
-				[15] = "",
-				[16] = "<ITEM>[[Disfraz] Minimi de Eisen Werner]<INFO>410149</INFO></ITEM>",
-				[17] = "<ITEM>[[Disfraz] Minimi de IA Navi]<INFO>400280</INFO></ITEM>",
-				[18] = "<TIPBOX>>Registro de escape de cierto científico<INFO>4301</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "<TIPBOX>>Ver Colección de Experiencias de Ilusión<INFO>4299</INFO></TIPBOX>",
-				[21] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
+				[7] = "<TIPBOX>>La joven noble de<INFO>4300</INFO></TIPBOX>",
+				[8] = "<TIPBOX>cuna privilegiada<INFO>4300</INFO></TIPBOX>",
+				[9] = "<TIPBOX>quiere vivir en paz<INFO>4300</INFO></TIPBOX>",
+				[10] = "<ITEM>[[Disfraz] Minimi de Agnes]<INFO>410145</INFO></ITEM>",
+				[11] = " ",
+				[12] = "<TIPBOX>>Plantas ornamentales<INFO>4303</INFO></TIPBOX>",
+				[13] = "<TIPBOX>fáciles de cultivar para<INFO>4303</INFO></TIPBOX>",
+				[14] = "<TIPBOX>todos (Guía práctica)<INFO>4303</INFO></TIPBOX>",
+				[15] = "<ITEM>[[Disfraz] Minimi de Debris]<INFO>410146</INFO></ITEM>",
+				[16] = " ",
+				[17] = "<TIPBOX>>Elena Bolkova, la Gran Llama<INFO>4302</INFO></TIPBOX>",
+				[18] = "<ITEM>[[Disfraz] Minimi de Elena Bolkova]<INFO>410147</INFO></ITEM>",
+				[19] = "<ITEM>[[Disfraz] Minimi de Elumina]<INFO>410148</INFO></ITEM>",
+				[20] = " ",
+				[21] = "<TIPBOX>>Registro de escape<INFO>4301</INFO></TIPBOX>",
+				[22] = "<TIPBOX>de cierto científico<INFO>4301</INFO></TIPBOX>",
+				[23] = "<ITEM>[[Disfraz] Minimi de Eisen Werner]<INFO>410149</INFO></ITEM>",
+				[24] = "<ITEM>[[Disfraz] Minimi de IA Navi]<INFO>400280</INFO></ITEM>",
+				[25] = " ",
+				[26] = "<TIPBOX>>Ver Colección de<INFO>4299</INFO></TIPBOX>",
+				[27] = "<TIPBOX>Experiencias de Ilusión<INFO>4299</INFO></TIPBOX>",
+				[28] = "<TIPBOX>>Ver lista de consejos<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -4712,7 +4801,7 @@ tbl_string = {
 		}
 	},
 	[7055] = {
-		Title = "Aparición del Episodio 17.1, Ilusión#episodio de misión",
+		Title = "Episodio 17.1, La aparición de Ilusión #QuestEpisodio",
 		Page = {
 			[1] = {
 				[1] = "¡El gobierno republicano, que aguardaba en silencio su oportunidad dentro de Schwarzwald, finalmente despliega sus alas!",
@@ -6233,15 +6322,15 @@ tbl_string = {
 				[1] = "Un lugar que no es aquí ni ahora, pero aun así es real y existente. Desde este lado puedes ver el otro, pero quienes están del otro lado no pueden ver este sitio. A estos espacios interdimensionales se les llama Ilusiones.",
 				[2] = "Las Ilusiones generalmente no tienen penalidad de nivel para tasas de drop o experiencia, y son tierras dimensionales donde siempre se puede encontrar <ITEM>[Piedra Fantasma]<INFO>25271</INFO></ITEM>.",
 				[3] = "",
-				[4] = "<TIPBOX>• Ilusión de Moonlight<INFO>9086</INFO></TIPBOX>",
+				[4] = "<TIPBOX>• Ilusión de la Luna<INFO>9086</INFO></TIPBOX>",
 				[5] = "<TIPBOX>• Ilusión del Vampiro<INFO>9087</INFO></TIPBOX>",
-				[6] = "<TIPBOX>• Ilusión del Gélido<INFO>9088</INFO></TIPBOX>",
+				[6] = "<TIPBOX>• Ilusión del Hielo<INFO>9088</INFO></TIPBOX>",
 				[7] = "<TIPBOX>• Ilusión de Gu Yanggong<INFO>9089</INFO></TIPBOX>",
 				[8] = "<TIPBOX>• Ilusión del Oso de Peluche<INFO>9090</INFO></TIPBOX>",
 				[9] = "<TIPBOX>• Ilusión de Luanda<INFO>9091</INFO></TIPBOX>",
 				[10] = "<TIPBOX>• Ilusión del Laberinto<INFO>9092</INFO></TIPBOX>",
 				[11] = "<TIPBOX>• Ilusión Submarina<INFO>9093</INFO></TIPBOX>",
-				[12] = "<TIPBOX>• Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX>",
+				[12] = "<TIPBOX>• Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX>",
 				[13] = "",
 				[14] = "• Sobre el Equipo de Investigación de Ilusiones",
 				[15] = "El Equipo de Investigación de Ilusiones, especializado en estudiar Ilusiones, da la bienvenida a los aventureros que desean explorarlas.",
@@ -6254,7 +6343,7 @@ tbl_string = {
 		}
 	},
 	[9086] = {
-		Title = "Ilusión de Moonlight",
+		Title = "Ilusión de la Luna",
 		Page = {
 			[1] = {
 				[1] = "Parece que algo salió mal durante un ritual de purificación que se celebra regularmente en Payon.",
@@ -6265,14 +6354,14 @@ tbl_string = {
 				[6] = "<NAVI>[Anciano de Payon Sanyul]<INFO>payon,164,229,0,101,0</INFO></NAVI>",
 				[7] = "",
 				[8] = "» Equipo de Investigación de Ilusiones: misión de caza",
-				[9] = "<TIPBOX>Q Ilusión de Moonlight: Cacería de 100 Monstruos (100)<INFO>9127</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Ilusión de la Luna: Cacería de 100 Monstruos (100)<INFO>9127</INFO></TIPBOX>",
 				[10] = "",
 				[11] = "» Misiones diarias disponibles tras completar la misión principal",
 				[12] = "<TIPBOX>Q ¡Detén al archimago! (100)<INFO>9094</INFO></TIPBOX>",
 				[13] = "<TIPBOX>Q Sin piedad para las ilusiones (100)<INFO>9095</INFO></TIPBOX>",
 				[14] = "<TIPBOX>Q En honor a los antepasados (100)<INFO>9096</INFO></TIPBOX>",
 				[15] = "",
-				[16] = "Usa <ITEM>[Piedra Ilusoria]<INFO>25271</INFO></ITEM> y otros objetos obtenidos en Ilusión de Moonlight para canjear ciertos equipos por versiones más poderosas.",
+				[16] = "Usa <ITEM>[Piedra Ilusoria]<INFO>25271</INFO></ITEM> y otros objetos obtenidos en Ilusión de la Luna para canjear ciertos equipos por versiones más poderosas.",
 				[17] = "El equipo que quieras canjear debe estar refinado a +9 o más. Se perderán las mejoras, las cartas insertadas y sus efectos.",
 				[18] = "^663399» Lugar de canje^000000",
 				[19] = "» <NAVI>[Joyero]<INFO>pay_d03_i,160,45,0,101,0</INFO></NAVI>",
@@ -6350,7 +6439,7 @@ tbl_string = {
 		}
 	},
 	[9088] = {
-		Title = "Ilusión del Gélido",
+		Title = "Ilusión del Hielo",
 		Page = {
 			[1] = {
 				[1] = "Una misteriosa grieta apareció de repente en el segundo piso de la Cueva de Hielo, cerca de Rachel.",
@@ -6361,13 +6450,13 @@ tbl_string = {
 				[6] = "<NAVI>[Jace]<INFO>ice_d03_i,155,43,0,101,0</INFO></NAVI>",
 				[7] = "",
 				[8] = "» Equipo de Investigación de Ilusiones: misión de caza",
-				[9] = "<TIPBOX>Q Ilusión del Gélido: Cacería de 100 Monstruos (120)<INFO>9129</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Ilusión del Hielo: Cacería de 100 Monstruos (120)<INFO>9129</INFO></TIPBOX>",
 				[10] = "",
 				[11] = "» Misiones diarias disponibles tras completar la misión principal",
 				[12] = "Ø Esta misión se puede repetir a diario.",
 				[13] = "Los objetivos de caza del PNJ pueden variar ligeramente.",
 				[14] = "",
-				[15] = "Usa <ITEM>[Piedra Ilusoria]<INFO>25271</INFO></ITEM> y otros objetos obtenidos en Ilusión del Gélido para canjear ciertos equipos por versiones más poderosas.",
+				[15] = "Usa <ITEM>[Piedra Ilusoria]<INFO>25271</INFO></ITEM> y otros objetos obtenidos en Ilusión del Hielo para canjear ciertos equipos por versiones más poderosas.",
 				[16] = "El equipo que quieras canjear debe estar refinado a +9 o más. Se perderán las mejoras, las cartas insertadas y sus efectos.",
 				[17] = "^663399» Lugar de canje^000000",
 				[18] = "» <NAVI>[Investigador de Piedras Ilusorias]<INFO>ice_dun02,153,18,0,101,0</INFO></NAVI>",
@@ -6388,7 +6477,7 @@ tbl_string = {
 		}
 	},
 	[9089] = {
-		Title = "Ilusión de Gu Yanggong",
+		Title = "Ilusión de la Tortuga",
 		Page = {
 			[1] = {
 				[1] = "Un caballero de Alberta pide ayuda. Su amigo arqueólogo desapareció de repente mientras examinaba un fragmento de caparazón de tortuga que había encontrado por casualidad.",
@@ -6429,7 +6518,7 @@ tbl_string = {
 		}
 	},
 	[9090] = {
-		Title = "Ilusión del Oso de Peluche",
+		Title = "Ilusión del Osito",
 		Page = {
 			[1] = {
 				[1] = "Un joven enfermizo de Einbroch busca a su amigo, que salió por trabajo y aún no ha regresado.",
@@ -7564,7 +7653,7 @@ tbl_string = {
 		}
 	},
 	[9157] = {
-		Title = "Ilusión de los Gemelos",
+		Title = "Ilusión de las Gemelas",
 		Page = {
 			[1] = {
 				[1] = "Un espacio desconocido descubierto en algún lugar del 2º piso del Hormiguero.",
@@ -7575,7 +7664,7 @@ tbl_string = {
 				[6] = "<NAVI>[Mirko]<INFO>anthell02,177,190,0,101,0</INFO></NAVI>",
 				[7] = "",
 				[8] = "• Misión de Subyugación del Equipo de Investigación de Ilusiones",
-				[9] = "<TIPBOX>Q Derrotar 100 monstruos de la Ilusión de los Gemelos (160)<INFO>10088</INFO></TIPBOX>",
+				[9] = "<TIPBOX>Q Derrotar 100 monstruos de la Ilusión de las Gemelas (160)<INFO>10088</INFO></TIPBOX>",
 				[10] = "",
 				[11] = "• Misiones diarias disponibles tras completar la misión principal",
 				[12] = "<TIPBOX>Q Estudio Geológico (160)<INFO>9158</INFO></TIPBOX>",
@@ -7583,7 +7672,7 @@ tbl_string = {
 				[14] = "<TIPBOX>Q Cosas Idénticas (160)<INFO>9160</INFO></TIPBOX>",
 				[15] = "<TIPBOX>Q Memorias Compartidas (160)<INFO>9161</INFO></TIPBOX>",
 				[16] = "",
-				[17] = "Mientras avanzas por la Ilusión de los Gemelos, podrás usar la <ITEM>[Piedra Ilusional]<INFO>25271</INFO></ITEM> y otros objetos obtenidos allí como materiales para intercambiar ciertos equipos por versiones de mayor rendimiento.",
+				[17] = "Mientras avanzas por la Ilusión de las Gemelas, podrás usar la <ITEM>[Piedra Ilusional]<INFO>25271</INFO></ITEM> y otros objetos obtenidos allí como materiales para intercambiar ciertos equipos por versiones de mayor rendimiento.",
 				[18] = "El equipo que se desea intercambiar debe estar refinado a +9 o más, y cualquier mejora previa, cartas u opciones desaparecerán.",
 				[19] = "^663399• Lugar de Intercambio^000000",
 				[20] = "• <NAVI>[Fromm]<INFO>ant_d02_i,175,186,0,101,0</INFO></NAVI>",
@@ -7628,7 +7717,7 @@ tbl_string = {
 				[2] = "",
 				[3] = "<NAVI>[Mirko]<INFO>anthell02,177,190,0,101,0</INFO></NAVI>",
 				[4] = "",
-				[5] = "<TIPBOX>• Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX> Completado",
+				[5] = "<TIPBOX>• Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX> Completado",
 				[6] = "^663399• Nivel 160 o superior^000000",
 				[7] = "",
 				[8] = "<TIPBOX>• Página Anterior<INFO>9093</INFO></TIPBOX>",
@@ -7644,7 +7733,7 @@ tbl_string = {
 				[2] = "",
 				[3] = "<NAVI>[Mirko]<INFO>anthell02,177,190,0,101,0</INFO></NAVI>",
 				[4] = "",
-				[5] = "<TIPBOX>• Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX> Completado",
+				[5] = "<TIPBOX>• Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX> Completado",
 				[6] = "^663399• Nivel 160 o superior^000000",
 				[7] = "",
 				[8] = "<TIPBOX>• Página Anterior<INFO>9093</INFO></TIPBOX>",
@@ -7660,7 +7749,7 @@ tbl_string = {
 				[2] = "",
 				[3] = "<NAVI>[Mirko]<INFO>anthell02,177,190,0,101,0</INFO></NAVI>",
 				[4] = "",
-				[5] = "<TIPBOX>• Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX> Completado",
+				[5] = "<TIPBOX>• Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX> Completado",
 				[6] = "^663399• Nivel 160 o superior^000000",
 				[7] = "",
 				[8] = "<TIPBOX>• Página Anterior<INFO>9093</INFO></TIPBOX>",
@@ -7676,7 +7765,7 @@ tbl_string = {
 				[2] = "",
 				[3] = "<NAVI>[Mirko]<INFO>anthell02,177,190,0,101,0</INFO></NAVI>",
 				[4] = "",
-				[5] = "<TIPBOX>• Ilusión de los Gemelos<INFO>9157</INFO></TIPBOX> Completado",
+				[5] = "<TIPBOX>• Ilusión de las Gemelas<INFO>9157</INFO></TIPBOX> Completado",
 				[6] = "^663399• Nivel 160 o superior^000000",
 				[7] = "",
 				[8] = "<TIPBOX>• Página Anterior<INFO>9093</INFO></TIPBOX>",
@@ -8194,7 +8283,7 @@ tbl_string = {
 		}
 	},
 	[10088] = {
-		Title = "Q Derrota 100 Monstruos de la Ilusión de los Gemelos (160)",
+		Title = "Q Derrota 100 Monstruos de la Ilusión de las Gemelas (160)",
 		Page = {
 			[1] = {
 				[1] = "Seshin, que confiaba en su capacidad para explorar Ilusiones, está en problemas tras encontrar enemigos más fuertes de lo esperado.",

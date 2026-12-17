@@ -252,7 +252,7 @@
     "UkLwAg": {
         "en-US": "[Information staff]\nTo the southeast is the Free international flight Aka,<NAVI>Airship<INFO>izlude,206,75,</INFO></NAVI>.\nFrom there you can fly to  the Capital of the republic of Schwarzwald -^8B4513Juno^000000, and the capital of Arunafeltz -^8B4513 Rachel^000000.\nDo you need additional directions?",
         "pt-BR": "[Guia da Cidade]\nIndo ao Sul, o <NAVI>[Aeroplano Internacional]<INFO>izlude,206,75,</INFO></NAVI>\nconecta Juno, a Capital da República Schwartzwald\ncom Rachel, a Capital de Arunafeltz.\nPrecisa de algo mais?",
-        "es-ES": "[Personal de información]\nAl sureste se encuentra el transporte internacional gratuito, también conocido como<NAVI>Aeronave<INFO>izlude,206,75,</INFO></NAVI>.\nDesde allí puedes volar a^8B4513Juno^000000, la capital de la República de Schwarzwald, y a^8B4513 Rachel^000000, la capital de Arunafeltz.\n¿Necesitas que te diga a dónde ir?"
+        "es-ES": "[Personal de información]\nAl sureste se encuentra el transporte internacional gratuito, también conocido como<NAVI>Aeronave<INFO>izlude,206,75,</INFO></NAVI>.\nDesde allí puedes volar a^8B4513Juno^000000, la capital de la República de Schwartzwald, y a^8B4513 Rachel^000000, la capital de Arunafeltz.\n¿Necesitas que te diga a dónde ir?"
     },
     "U0LwAg": {
         "en-US": "[Information staff]\n<NAVI>[Arena]<INFO>izlude,213,161,</INFO></NAVI>\nlocated in the east is\nfor testing out your battle ability.\nIt's an excellent place.\nI will mark the location\non the mini map.\nDo you need additional directions?",
@@ -357,7 +357,7 @@
     "Z0LwAg": {
         "en-US": "===Information for free route===\nTx_01044\nIzlude - Juno - Rachel\nTx_01046\nTravellers bound for either the ^4D4DFFSchwarzwalt Republic^000000 or ^4D4DFFArunafeltz^000000 may board the free airship here.",
         "pt-BR": "===Informações para rota livre===\nIzlude - Juno - Rachel\nPassageiros que desejam ir à ^4D4DFFRepública de Schwartzwald^000000 ou a ^4D4DFFArunafeltz^000000, por favor embarcar no Aeroplano.",
-        "es-ES": "===Información sobre la ruta gratuita===\nIzlude - Juno - Rachel\nLos viajeros con destino a la ^4D4DFFRepública de Schwarzwald^000000 o ^4D4DFFArunafeltz^000000 pueden subir a la aeronave aquí sin costo."
+        "es-ES": "#ERROR!"
     },
     "aELwAg": {
         "en-US": "Except the signboard of the free airship, nothing can be found.",
@@ -487,12 +487,12 @@
     "gULwAg": {
         "en-US": "===Information for free airship route===\nTx_01127\nIzlude - Juno - Rachel\nTx_01129\nTravellers bound for either the ^4D4DFFSchwarzwalt Republic^000000 or ^4D4DFFArunafeltz^000000 may board the free airship here.",
         "pt-BR": "===Informações para rota livre===\nIzlude - Juno - Rachel\nPassageiros que desejam ir à ^4D4DFFRepública de Schwartzwald^000000 ou a ^4D4DFFArunafeltz^000000, por favor embarcar no Aeroplano.",
-        "es-ES": "===Información sobre la ruta gratuita===\nIzlude - Juno - Rachel\nLos viajeros con destino a la ^4D4DFFRepública de Schwarzwald^000000 o ^4D4DFFArunafeltz^000000 pueden subir a la aeronave aquí sin costo."
+        "es-ES": "#ERROR!"
     },
     "gkLwAg": {
         "en-US": "===Information for non fair base route===\nTx_01132\nIzlude - Juno - Rachel\nTx_01134\nTravellers bound for either the ^4D4DFFSchwarzwalt Republic^000000 or ^4D4DFFArunafeltz^000000 may board the free airship here.",
         "pt-BR": "===Informações para rota livre===\nIzlude - Juno - Rachel\nPassageiros que desejam ir à ^4D4DFFRepública de Schwartzwald^000000 ou a ^4D4DFFArunafeltz^000000, por favor embarcar no Aeroplano.",
-        "es-ES": "===Información sobre la ruta gratuita===\nIzlude - Juno - Rachel\nLos viajeros con destino a la ^4D4DFFRepública de Schwarzwald^000000 o ^4D4DFFArunafeltz^000000 pueden subir a la aeronave aquí sin costo."
+        "es-ES": "#ERROR!"
     },
     "g0LwAg": {
         "en-US": "Arena",
@@ -2322,7 +2322,7 @@
     "8EPwAg": {
         "en-US": "Travellers bound for either the ^4D4DFFSchwarzwalt Republic^000000 or ^4D4DFFArunafeltz^000000 may board the free airship here.",
         "pt-BR": "Passageiros que desejam ir à ^4D4DFFRepública de Schwartzwald^000000 ou a ^4D4DFFArunafeltz^000000, por favor embarcar no Aeroplano.",
-        "es-ES": "Los viajeros con destino a la ^4D4DFFRepública de Schwarzwald^000000 o ^4D4DFFArunafeltz^000000 pueden subir a la aeronave aquí sin costo."
+        "es-ES": "Los viajeros con destino a la ^4D4DFFRepública de Schwartzwald^000000 o ^4D4DFFArunafeltz^000000 pueden subir a la aeronave aquí sin costo."
     },
     "8UPwAg": {
         "en-US": "===Information for free airship route===",

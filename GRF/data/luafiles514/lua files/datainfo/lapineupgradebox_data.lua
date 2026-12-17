@@ -12889,7 +12889,34 @@ tblLapineUpgradeBox_data = {
 				},
 				{"MV_B_Whip", 580010},
 				{"SP_B_Fox", 550050},
-				{"GB_B_Fox", 550051}
+				{"GB_B_Fox", 550051},
+				{
+					"RS_B_Violin",
+					570024
+				},
+				{"RS_B_Whip", 580024},
+				{"ML_B_Book", 540039},
+				{"SS_B_Book", 540040},
+				{
+					"FCH_B_Huuma",
+					650017
+				},
+				{"SN_B_Huuma", 650018},
+				{
+					"DF_B_Revolver",
+					800008
+				},
+				{
+					"FR_B_Gatling",
+					830007
+				},
+				{"ES_B_Staff", 550052},
+				{"EC_B_Staff", 550053},
+				{
+					"SN_B_Dagger",
+					510069
+				},
+				{"SN_B_Wand", 550079}
 			}
 		},
 		E_ILL_Up = {
@@ -22436,6 +22463,39 @@ tblLapineUpgradeBox_data = {
 				{
 					"S_Speed_Master_Pendant",
 					1270284
+				}
+			}
+		},
+		E_Auto_Up = {
+			ItemID = 101455,
+			NeedRefineMin = 0,
+			NeedRefineMax = 10,
+			NeedOptionNumMin = 0,
+			NotSocketEnchantItem = false,
+			TargetItems = {
+				{
+					"E_Auto_Armor_A",
+					450218
+				},
+				{
+					"E_Auto_Armor_B",
+					450219
+				},
+				{
+					"E_Auto_Engine_A",
+					480185
+				},
+				{
+					"E_Auto_Engine_B",
+					480186
+				},
+				{
+					"E_Auto_Leg_A",
+					470125
+				},
+				{
+					"E_Auto_Leg_B",
+					470126
 				}
 			}
 		}

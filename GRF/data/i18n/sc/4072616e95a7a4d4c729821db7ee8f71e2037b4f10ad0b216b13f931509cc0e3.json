@@ -46,12 +46,12 @@
     },
     "aYwPDg": {
         "en-US": "Is something bothering you?",
-        "pt-BR": "Algo está incomodando você?",
+        "pt-BR": "Algo incomoda você?",
         "es-ES": "¿Hay algo que te preocupe?"
     },
     "aowPDg": {
         "en-US": "[Leon]\nThe barrier was created to completely separate Midgard from Issgard.\nMore precisely, it was meant to isolate the Rgan....",
-        "pt-BR": "[Leon]\nA barreira foi criada para separar completamente Midgard de Isgard.\nMais precisamente, para isolar os Rgan...",
+        "pt-BR": "[Leon]\nA barreira foi criada para separar completamente Midgard de Issgard.\nMais precisamente, para isolar os Rgan...",
         "es-ES": "[Leon]\nLa barrera se creó para separar por completo Midgard de Issgard.\nMás precisamente, su propósito era aislar a los Rgan..."
     },
     "a4wPDg": {
@@ -111,7 +111,7 @@
     },
     "dowPDg": {
         "en-US": "[Miriam]\nI understand what Leon means.\nAdventurer, shall we work out a detailed plan, then?",
-        "pt-BR": "[Miriam]\nEntendi bem a intenção do Sr. Leon.\nAventureiro, então vamos elaborar um plano mais concreto?",
+        "pt-BR": "[Miriam]\nEntendi bem a intenção do Sr. Leon.\nViajante, então vamos elaborar um plano mais concreto?",
         "es-ES": "[Miriam]\nEntiendo lo que quieres decir, Leon.\nAventurero, ¿qué te parece si elaboramos un plan detallado?"
     },
     "d4wPDg": {
@@ -236,7 +236,7 @@
     },
     "j4wPDg": {
         "en-US": "[Maram]\nThe people we rescued are warming themselves up.\nI'll take them back by airship.",
-        "pt-BR": "[Maram]\nAs pessoas que resgatamos estão se aquecendo.\nEu vou levá-las de dirigível.",
+        "pt-BR": "[Maram]\nAs pessoas que resgatamos estão se aquecendo.\nEu vou levá-las através do aeroplano.",
         "es-ES": "[Maram]\nLas personas rescatadas se están calentando.\nYo las llevaré de regreso en la aeronave."
     },
     "kIwPDg": {
@@ -246,7 +246,7 @@
     },
     "kYwPDg": {
         "en-US": "[Maram]\nHmm. Anyway, Leizi and I will calm them down and send them home.\nYou've worked hard too, Adventurer. Get some rest.",
-        "pt-BR": "[Maram]\nHum. De qualquer forma, eu e o Sr. Nalandro vamos acalmá-las e mandá-las de volta para casa.\nVocê também trabalhou bastante, aventureiro. Descanse um pouco.",
+        "pt-BR": "[Maram]\nHum. De qualquer forma, eu e o Sr. Nalandro vamos acalmá-las e mandá-las de volta para casa.\nVocê também trabalhou bastante, viajante. Descanse um pouco.",
         "es-ES": "[Maram]\nMmm. En fin, Lazy y yo nos encargaremos de tranquilizarlos y llevarlos de vuelta a casa.\nTú también trabajaste mucho, aventurero. Descansa un poco."
     },
     "kowPDg": {
@@ -261,7 +261,7 @@
     },
     "lIwPDg": {
         "en-US": "Rescued Stranded Person",
-        "pt-BR": "Pessoa resgatada",
+        "pt-BR": "Pessoa Resgatada",
         "es-ES": "Persona Rescatada"
     },
     "lYwPDg": {
@@ -271,7 +271,7 @@
     },
     "lowPDg": {
         "en-US": "Th.. thank you, thank you for saving me. Ugh.. I thought I was going to freeze to death.",
-        "pt-BR": "O... obrigado por me salvar. Muito obrigado. Ugh... Achei que fosse morrer congelado.",
+        "pt-BR": "Ah... agradeço por me salvar. Gratidão. Ugh... Achei que fosse morrer nesse frio.",
         "es-ES": "Mu... muchas gracias por salvarme. ¡Uf...! ¡Creí que iba a morir congelado!"
     },
     "l4wPDg": {
@@ -286,7 +286,7 @@
     },
     "mYwPDg": {
         "en-US": "There is a pit dug among the snowdrifts.",
-        "pt-BR": "Há um buraco cavado entre os montes de neve.",
+        "pt-BR": "Há um buraco cavado aqui.",
         "es-ES": "Hay un pozo excavado entre los montículos de nieve."
     },
     "mowPDg": {
@@ -296,7 +296,7 @@
     },
     "m4wPDg": {
         "en-US": "Cover it up carefully.",
-        "pt-BR": "Cobrir bem.",
+        "pt-BR": "Cobrir cuidadosamente.",
         "es-ES": "Volver a cubrirlo bien."
     },
     "nIwPDg": {
@@ -306,7 +306,7 @@
     },
     "nYwPDg": {
         "en-US": "The snowdrift was carefully covered up.",
-        "pt-BR": "O monte de neve foi bem coberto.",
+        "pt-BR": "O monte de neve foi coberto.",
         "es-ES": "El montículo de nieve quedó bien cubierto."
     },
     "nowPDg": {
@@ -331,7 +331,7 @@
     },
     "oowPDg": {
         "en-US": "[Mimirgand]\nHarsh environments naturally demand harsh methods of survival.\nWe are the ones who inherited the magic of the great Jormungand.",
-        "pt-BR": "[Mimirgand]\nEm um ambiente severo, é natural que existam formas severas de sobreviver.\nNós somos aqueles que herdaram o poder mágico do grande Jormungand.",
+        "pt-BR": "[Mimirgand]\nEm um ambiente inóspito, é natural que existam formas de sobreviver.\nNós somos aqueles que herdaram o poder mágico do grande Jormungand.",
         "es-ES": "[Mimirgand]\nEn un entorno hostil, es natural que se necesiten métodos de supervivencia igualmente duros.\nSomos quienes heredamos la magia del grandioso Jormungand."
     },
     "o4wPDg": {
@@ -356,7 +356,7 @@
     },
     "p4wPDg": {
         "en-US": "[Mimirgand]\nYes. That is Issgard.\nWe took root in the blood of Lord Rasgand, the last Rgan protected by Jormungand,\nand we grow through the magic of the body Jormungand left behind.",
-        "pt-BR": "[Mimirgand]\nSim. Esse lugar é Isgard.\nNós criamos raízes com o sangue de Ragand, o último Rgan protegido por Jormungand,\ne crescemos com o poder mágico do corpo que Jormungand deixou para trás.",
+        "pt-BR": "[Mimirgand]\nSim. Esse lugar é Issgard.\nNós criamos raízes com o sangue de Ragand, o último Rgan protegido por Jormungand,\ne crescemos com o poder mágico do corpo que Jormungand deixou para trás.",
         "es-ES": "[Mimirgand]\nAsí es. Eso es Issgard.\nEchamos raíces en la sangre del señor Ragand, el último Rgan protegido por Jormungand,\ny crecemos gracias a la magia del cuerpo que Jormungand nos dejó."
     },
     "qIwPDg": {
@@ -406,7 +406,7 @@
     },
     "sYwPDg": {
         "en-US": "Isn't that killing our own kind?",
-        "pt-BR": "Isso não seria matar os próprios semelhantes?",
+        "pt-BR": "Matar os próprios semelhantes?",
         "es-ES": "¿Eso no sería matar a los de nuestra propia especie?"
     },
     "sowPDg": {
@@ -426,12 +426,12 @@
     },
     "tYwPDg": {
         "en-US": "[Mimirgand]\nI mean the lowly creatures infesting that place.\n^4D4DFFPrimitive Rgan, Lowest Rgan^000000 are the sins and vermin.",
-        "pt-BR": "[Mimirgand]\nEstou falando daqueles seres inferiores que infestam aquele lugar.\nOs ^4D4DFFRgan Primitivo, Rgan de Nível Mais Baixo^000000 são pecadores e vermes.",
+        "pt-BR": "[Mimirgand]\nEstou falando daqueles seres inferiores que infestam aquele lugar.\nOs ^4D4DFFRgans Primitivos e Rgan Ínfimos^000000 são pecadores e vermes.",
         "es-ES": "[Mimirgand]\nMe refiero a esos seres inferiores que infestan ese lugar.\nLos ^4D4DFFRgan Primitivos y los Rgan Ínfimos^000000 son pecadores y alimañas."
     },
     "towPDg": {
         "en-US": "[Mimirgand]\nYour task is to dispose of them and recover ^4D4DFFLow-quality Rgan Magic Core^000000, 10 in total.",
-        "pt-BR": "[Mimirgand]\nSua tarefa é eliminar essas criaturas e recuperar 10 ^4D4DFFNúcleo Mágico Inferior de Rgan^000000.",
+        "pt-BR": "[Mimirgand]\nSua tarefa é eliminar essas criaturas e recuperar 10 ^4D4DFFNúcleo Mágico Inferior^000000.",
         "es-ES": "[Mimirgand]\nTu tarea consiste en eliminarlos y recuperar 10 ^4D4DFFNúcleos Mágicos de Rgan Inferior^000000."
     },
     "t4wPDg": {
@@ -506,7 +506,7 @@
     },
     "xYwPDg": {
         "en-US": "[Mimirgand]\nReclaiming the magic held by sins is also our duty.\nBring back ^4D4DFFLow-quality Rgan Magic Core^000000, 10 in total.",
-        "pt-BR": "[Mimirgand]\nRecuperar o poder mágico carregado pelos pecadores também é nosso dever.\nTraga 10 ^4D4DFFNúcleo Mágico Inferior de Rgan^000000.",
+        "pt-BR": "[Mimirgand]\nRecuperar o poder mágico carregado pelos pecadores também é nosso dever.\nTraga 10 ^4D4DFFNúcleo Mágico Inferior^000000.",
         "es-ES": "[Mimirgand]\nRecuperar la magia contenida en los pecados también es nuestro deber.\nTrae 10 ^4D4DFFNúcleo Mágico Rgan Inferior^000000."
     },
     "xowPDg": {
@@ -526,7 +526,7 @@
     },
     "yYwPDg": {
         "en-US": "[Mimirgand]\nBring back ^4D4DFFLow-quality Rgan Magic Core^000000 30.\nThat is our sacred duty, is it not?",
-        "pt-BR": "[Mimirgand]\nTraga 30 ^4D4DFFNúcleo Mágico Inferior de Rgan^000000.\nAfinal, esse é o nosso dever sagrado.",
+        "pt-BR": "[Mimirgand]\nTraga 30 ^4D4DFFNúcleo Mágico Inferior^000000.\nAfinal, esse é o nosso dever sagrado.",
         "es-ES": "[Mimirgand]\nVe y recoge 30 ^4D4DFFNúcleo Mágico Inferior de Rgan^000000.\nEse es nuestro deber sagrado."
     },
     "yowPDg": {
@@ -546,7 +546,7 @@
     },
     "zYwPDg": {
         "en-US": "[Mimirgand]\nI mean dispose of the vermin crawling around the Snake's Warmth and reclaim their magic.\nWe can't just stand by and watch the workers go hungry, can we?",
-        "pt-BR": "[Mimirgand]\nEstou dizendo para eliminar os vermes que rastejam pelo Calor da Serpente e recuperar o poder mágico.\nNão podemos deixar aqueles que trabalham passarem fome.",
+        "pt-BR": "[Mimirgand]\nEstou dizendo para eliminar os vermes que rastejam pelo Interior da Serpente e recuperar o poder mágico.\nNão podemos deixar aqueles que trabalham passarem fome.",
         "es-ES": "[Mimirgand]\nMe refiero a que elimines a las alimañas que se arrastran por la Calidez de la Serpiente y recuperes su magia.\nNo podemos quedarnos de brazos cruzados viendo cómo los trabajadores pasan hambre, ¿verdad?"
     },
     "zowPDg": {
@@ -581,7 +581,7 @@
     },
     "1IwPDg": {
         "en-US": "[Berbergand]\nWhat are you staring at?\nMimirgand is calling for you over there.",
-        "pt-BR": "[Berbergand]\nO que está olhando?\nO Sr. Mimirgand está chamando você ali.",
+        "pt-BR": "[Berbergand]\nO que está olhando?\nMimirgand está chamando você ali.",
         "es-ES": "[Berbergand]\n¿Qué tanto miras?\nMimirgand te está llamando allá."
     },
     "1YwPDg": {
@@ -596,7 +596,7 @@
     },
     "14wPDg": {
         "en-US": "[Berbergand]\nShiny Calapi!\nFluorescent liquid to use as dye!\nRound, round bellflowers!\nAnd even shells perfect for weaving...!",
-        "pt-BR": "[Berbergand]\nUm Calapi bem brilhante!\nLíquido fluorescente para usar como corante!\nFlores de sino bem redondinhas!\nE até cascas ótimas para tecelagem...!",
+        "pt-BR": "[Berbergand]\nUm Calapy bem brilhante!\nLíquido Fluorescente para usar como corante!\nIsca de Flor-Sino bem redondinhas!\nE até tentáculos ótimos para tecelagem...!",
         "es-ES": "[Berbergand]\n¡Calapi relucientes!\n¡Líquido fluorescente para usar como tinte!\n¡Campanillas redondas y bonitas!\n¡Y hasta caparazones perfectos para tejer...!"
     },
     "2IwPDg": {
@@ -611,12 +611,12 @@
     },
     "2owPDg": {
         "en-US": "[Berbergand]\nHmm? Want me to list the materials again? Listen carefully.\nCalamaring's Calapi 10\nLimacina's fluorescent liquid 10\nUnfrost Flower's Bait Bell Flower 10\nIce Wigglers' Thin Tough Shell 10",
-        "pt-BR": "[Berbergand]\nHm? Quer que eu repita os materiais? Preste atenção.\nCalapi de Calamaring 10 unidades\nLíquido fluorescente de Limacina 10 unidades\nFlor-Isca de Bolhas de Garoupa Glaciflor 10 unidades\nCasca Fina e Resistente de Palha de Gelo 10 unidades",
+        "pt-BR": "[Berbergand]\nHm? Quer que eu repita os materiais? Preste atenção.\n10x Calapy, de Calamaring\n10x Líquido Fluorescente, de Limacina\n10x Isca de Flor-Sino, de Garoupa Glaciflor\n10x Tentáculo Fino, de Minhogelix",
         "es-ES": "[Berbergand]\n¿Mmm? ¿Quieres que te repita los materiales? Escucha con atención.\nCalapi de Calamaring: 10\nLíquido fluorescente de Limacina: 10\nFlor Campanilla de Cebo de Glacidonte Gélido: 10\nCaparazón fino y resistente de Gusanieves: 10"
     },
     "24wPDg": {
         "en-US": "[Berbergand]\nYou can find all of them in both the glacier and plains areas.\nDon't tell me that's too difficult?\nSomeone like you should have no trouble. If you get them for me, I'll give you the Snow Flower Petal I've saved up.\nTempting, isn't it?",
-        "pt-BR": "[Berbergand]\nDá para encontrar todos eles tanto na geleira quanto nas planícies.\nNão me diga que é difícil?\nPara alguém como você, deve ser tranquilo. Se conseguir, eu lhe dou as Pétalas de Flor de Neve que guardei.\nTentador, não é?",
+        "pt-BR": "[Berbergand]\nDá para encontrar todos eles tanto na geleira quanto nas planícies.\nNão me diga que é difícil?\nPara alguém como você, deve ser tranquilo. Se conseguir, eu lhe dou as Pétalas de Flor Invernal que guardei.\nTentador, não é?",
         "es-ES": "[Berbergand]\nPuedes encontrar todos estos materiales tanto en la zona del glaciar como en la de las llanuras.\nNo me digas que es demasiado difícil.\nAlguien como tú no debería tener ningún problema. Si me los consigues, te daré los Pétalos de Flor Invernal que he estado guardando.\nTentador, ¿verdad?"
     },
     "3IwPDg": {
@@ -636,7 +636,7 @@
     },
     "34wPDg": {
         "en-US": "[Berbergand]\nI made Mimirgand's accessories too, you know?\nJormungand's scale garments are pretty, but adding coral decorations makes them even more splendid.",
-        "pt-BR": "[Berbergand]\nFui eu quem fez os acessórios do Sr. Mimirgand. Sabia?\nAs vestes de escamas do Sr. Jormungand também são bonitas, mas ficam ainda mais vistosas com adornos de coral.",
+        "pt-BR": "[Berbergand]\nFui eu quem fez os acessórios de Mimirgand. Sabia?\nAs vestes de escamas do Sr. Jormungand também são bonitas, mas ficam ainda mais vistosas com adornos de coral.",
         "es-ES": "[Berbergand]\nYo también hice los accesorios de Mimirgand, ¿lo sabías?\nLas vestiduras de escamas de Jormungand son bonitas, pero con adornos de coral quedan aún más espléndidas."
     },
     "4IwPDg": {
@@ -661,7 +661,7 @@
     },
     "5IwPDg": {
         "en-US": "[Berbergand]\nCalamaring's Calapi 10\nLimacina's fluorescent liquid 10\nUnfrost Flower's Bait Bell Flower 10\nIce Wigglers' Thin Tough Shell 10",
-        "pt-BR": "[Berbergand]\nCalapi de Calamaring 10 unidades\nLíquido fluorescente de Limacina 10 unidades\nFlor-Isca de Bolhas de Garoupa Glaciflor 10 unidades\nCasca Fina e Resistente de Palha de Gelo 10 unidades",
+        "pt-BR": "[Berbergand]\n10x Calapy, de Calamaring\n10x Líquido Fluorescente, de Limacina\n10x Isca de Flor-Sino, de Garoupa Glaciflor\n10x Tentáculo Fino, de Minhogelix",
         "es-ES": "[Berbergand]\nCalapi de Calamaring: 10\nLíquido fluorescente de Limacina: 10\nFlor Campanilla de Cebo de Glacidonte Gélido: 10\nCaparazón fino y resistente de Gusanieves: 10"
     },
     "5YwPDg": {
@@ -771,7 +771,7 @@
     },
     "+owPDg": {
         "en-US": "[Windcy Soldier]\nGot some business at the barracks?\nThe room on the left is for the patrol, and Vellgunde is in the room on the right.\nA human called Maram is selling things too.\nThey had a lot of interesting stuff.",
-        "pt-BR": "[Soldado Nevento]\nTem algum assunto no quartel?\nA sala à esquerda do quartel é da patrulha, e o Sr. Vellgunde fica na sala à direita.\nUm humano chamado Maram também está fazendo comércio por aqui.\nTem um monte de coisas interessantes.",
+        "pt-BR": "[Soldado Nevento]\nTem algum assunto no quartel?\nA sala à esquerda do quartel é da patrulha, e a Sra. Vellgunde fica na sala à direita.\nUm humano chamado Maram também está fazendo comércio por aqui.\nTem um monte de coisas interessantes.",
         "es-ES": "[Soldado Neviento]\n¿Tienes algún asunto en el cuartel?\nLa patrulla está en la habitación de la izquierda, y el señor Vellgunde está en la de la derecha.\nTambién hay un humano llamado Maram que comercia aquí.\nTiene muchas cosas curiosas."
     },
     "+4wPDg": {
@@ -811,7 +811,7 @@
     },
     "Ao0PDg": {
         "en-US": "[Ttoruru]\nYou know, Lord Varmundt used to visit often long ago.\nWe have lodging and a dining hall for humans that were built back then.",
-        "pt-BR": "[Torur]\nAntigamente, o Sr. Varmundt vinha nos visitar com frequência.\nNaquela época, construíram alojamentos e um refeitório exclusivos para humanos.",
+        "pt-BR": "[Torur]\nAntigamente, o Sr. Varmunt vinha nos visitar com frequência.\nNaquela época, construíram alojamentos e um refeitório exclusivos para humanos.",
         "es-ES": "[Toruru]\nHace mucho tiempo, el señor Varmundt venía a visitarnos a menudo.\nEn aquel entonces construyeron un alojamiento y un comedor exclusivos para humanos."
     },
     "A40PDg": {
@@ -836,7 +836,7 @@
     },
     "B40PDg": {
         "en-US": "I'm fine, I'm fine.",
-        "pt-BR": "Está tudo bem, está tudo bem.",
+        "pt-BR": "Não, tô de boa.",
         "es-ES": "Estoy bien, estoy bien."
     },
     "CI0PDg": {
@@ -846,12 +846,12 @@
     },
     "CY0PDg": {
         "en-US": "[Sharyara]\nIf you ever feel like you're going to slip on the way, just tell me.\nI'm the Ice Castle's express-delivery Windcy, you know.\nSending one human flying is nothing.",
-        "pt-BR": "[Syaryara]\nSe achar que vai escorregar no caminho, é só falar.\nEu sou um Nevento do serviço expresso do Castelo de Gelo.\nMandar um humano voando para lá não é nada para mim.",
+        "pt-BR": "[Syaryara]\nSe achar que vai escorregar no caminho, é só falar.\nEu sou um Nevento do serviço expresso do Castelo de Gelo.\nMandar alguém voando para lá não é nada para mim.",
         "es-ES": "[Sharyara]\nSi crees que vas a resbalarte por el camino, avísame.\nSoy el Neviento de entregas exprés del Castillo de Hielo.\n¡Lanzar a un humano por los aires no es nada para mí!"
     },
     "Co0PDg": {
         "en-US": "[Sharyara]\nWatch out for the ice, okay?\nIt's suuuper slippery~!",
-        "pt-BR": "[Syaryara]\nCuidado com o gelo, viu?\nÉ muito escorregadio?",
+        "pt-BR": "[Syaryara]\nCuidado com o gelo, viu?\nÉ muito escorregadio!",
         "es-ES": "[Sharyara]\nTen cuidado con el hielo, ¿sí?\n¡Es muuuy resbaloso!"
     },
     "C40PDg": {

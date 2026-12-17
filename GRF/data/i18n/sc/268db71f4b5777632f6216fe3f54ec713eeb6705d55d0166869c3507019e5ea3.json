@@ -581,7 +581,7 @@
     },
     "FIcB": {
         "en-US": "Giearth",
-        "pt-BR": "Gierath",
+        "pt-BR": "Giearth",
         "es-ES": "Giearth"
     },
     "FYcB": {
@@ -2665,7 +2665,7 @@
         "es-ES": "Lude"
     },
     "tYgB": {
-        "en-US": "Heirozoist",
+        "en-US": "Hylozoist",
         "pt-BR": "Poltergeist",
         "es-ES": "Hylozoist"
     },
@@ -12586,7 +12586,7 @@
     },
     "dZAB": {
         "en-US": "Hot-water Marc",
-        "pt-BR": "Cavalo-Marinho Escaldado",
+        "pt-BR": "Marc Escaldado",
         "es-ES": "Marc de agua caliente"
     },
     "dpAB": {
@@ -13020,7 +13020,7 @@
         "es-ES": "Lucánido"
     },
     "zJAB": {
-        "en-US": "Heirozoist",
+        "en-US": "Hylozoist",
         "pt-BR": "Poltergeist",
         "es-ES": "Hylozoist"
     },
@@ -15268,12 +15268,12 @@
     },
     "jpIB": {
         "en-US": "Suspicious Storage Stone",
-        "pt-BR": "Pedra de Armazenamento Suspeita",
+        "pt-BR": "Pedra Suspeita",
         "es-ES": "Piedra de Almacenamiento Sospechosa"
     },
     "j5IB": {
         "en-US": "Very Suspicious Storage Stone",
-        "pt-BR": "Pedra de Armazenamento Muito Suspeita",
+        "pt-BR": "Pedra Muito Suspeita",
         "es-ES": "Piedra de Almacenamiento Muy Sospechosa"
     },
     "kJIB": {
@@ -15308,7 +15308,7 @@
     },
     "lpIB": {
         "en-US": "Royal Guard Knight",
-        "pt-BR": "Cavaleiro da Guarda Real",
+        "pt-BR": "Guarda Real",
         "es-ES": "Caballero de la Guardia Real"
     },
     "l5IB": {
@@ -15323,12 +15323,12 @@
     },
     "mZIB": {
         "en-US": "Royal Guard",
-        "pt-BR": "Guardião Real",
+        "pt-BR": "Guardiã Real",
         "es-ES": "Guardia Real"
     },
     "mpIB": {
         "en-US": "Archbishop",
-        "pt-BR": "Arcebispo",
+        "pt-BR": "Arcebispa",
         "es-ES": "Arzobispo"
     },
     "m5IB": {
@@ -15338,17 +15338,17 @@
     },
     "nJIB": {
         "en-US": "Guillotine Cross",
-        "pt-BR": "Sicário",
+        "pt-BR": "Sicária",
         "es-ES": "Cortador de Cruces"
     },
     "nZIB": {
         "en-US": "Shadow Chaser",
-        "pt-BR": "Renegado",
+        "pt-BR": "Renegada",
         "es-ES": "Perseguidor de sombras"
     },
     "npIB": {
         "en-US": "Warlock",
-        "pt-BR": "Arcano",
+        "pt-BR": "Arcana",
         "es-ES": "Brujo"
     },
     "n5IB": {
@@ -15357,8 +15357,8 @@
         "es-ES": "Levi"
     },
     "oJIB": {
-        "en-US": "Levi's Doppelganger",
-        "pt-BR": "Cópia de Levi",
+        "en-US": "Levi's Copy",
+        "pt-BR": "Clone de Levi",
         "es-ES": "Doble de Levi"
     },
     "oZIB": {

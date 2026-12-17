@@ -7,7 +7,7 @@
     "AfmGAg": {
         "en-US": "[Munster]\nMy family used to live in Geffen. So I guess it was natural that we studied forging and eventually became Blacksmiths. Then, we finally moved to this town,\nAl De Baran.",
         "pt-BR": "[Munster]\nMinha família morava em Geffen. Então, acho que era natural que estudássemos forja e acabássemos nos tornando ferreiros. Depois, finalmente nos mudamos para esta cidade,\nAl De Baran.",
-        "es-ES": "[Munster]\nMi familia vivía en Geffen. Así que supongo que era natural que estudiáramos cómo forjar y, con el tiempo, nos convirtiéramos en Herreros. Entonces, finalmente, nos mudamos a este pueblo,\nAldebaran."
+        "es-ES": "[Munster]\nMi familia vivía en Geffen. Así que supongo que era natural que estudiáramos cómo forjar y, con el tiempo, nos convirtiéramos en Herreros. Entonces, finalmente, nos mudamos a este pueblo,\nAl De Baran."
     },
     "AvmGAg": {
         "en-US": "About ^3355FFItem Upgrade^000000",
@@ -42,7 +42,7 @@
     "CPmGAg": {
         "en-US": "[Munster]\nHmm...\nIf you get a chance, try to visit my father's workshop here in Al de Baran. If I may say so, he's a pretty talented Blacksmith.",
         "pt-BR": "[Munster]\nHmm...\nSe tiver uma chance, tente visitar a oficina do meu pai aqui em Al de Baran. Se me permite dizer, ele é um ferreiro muito talentoso.",
-        "es-ES": "[Munster]\nMmm...\nSi tienes la oportunidad, intenta visitar el taller de mi padre aquí en Aldebaran. Si me permites decirlo, es un Herrero muy talentoso."
+        "es-ES": "[Munster]\nMmm...\nSi tienes la oportunidad, intenta visitar el taller de mi padre aquí en Al De Baran. Si me permites decirlo, es un Herrero muy talentoso."
     },
     "CfmGAg": {
         "en-US": "Smithing Guy",
@@ -82,7 +82,7 @@
     "EPmGAg": {
         "en-US": "[Quatro]\nThis Blacksmith's family lives here, since his wife is sick and weak. Because of her condition, she needs to take medicinal herbs that grow near Al de Baran.",
         "pt-BR": "[Quatro]\nA família desse ferreiro mora aqui, pois sua esposa está doente e fraca. Por causa de sua condição, ela precisa tomar ervas medicinais que crescem perto de Al de Baran.",
-        "es-ES": "[Quatro]\nLa familia de este Herrero vive aquí, ya que su mujer está enferma y débil. Debido a su estado, necesita consumir hierbas medicinales que crecen cerca de Aldebaran."
+        "es-ES": "[Quatro]\nLa familia de este Herrero vive aquí, ya que su mujer está enferma y débil. Debido a su estado, necesita consumir hierbas medicinales que crecen cerca de Al De Baran."
     },
     "EfmGAg": {
         "en-US": "[Quatro]\nThey also have a dutiful son who's always helping out with the family business. I'm sure that kid will grow up to become a good Blacksmith like his father.",
@@ -147,7 +147,7 @@
     "HfmGAg": {
         "en-US": "[Panama]\nAl De Baran is known world wide as the City of Canals. The waterways really add a sophisticated, romantic touch to our fair city.",
         "pt-BR": "[Panamá]\nAl De Baran é conhecida mundialmente como a Cidade dos Canais. Os canais realmente dão um toque sofisticado e romântico à nossa bela cidade.",
-        "es-ES": "[Panama]\nAldebaran es conocida en todo el mundo como la ciudad de los canales. Los canales le dan un toque sofisticado y romántico a nuestra bella ciudad."
+        "es-ES": "[Panama]\nAl De Baran es conocida en todo el mundo como la ciudad de los canales. Los canales le dan un toque sofisticado y romántico a nuestra bella ciudad."
     },
     "HvmGAg": {
         "en-US": "About the Canals",
@@ -167,7 +167,7 @@
     "IfmGAg": {
         "en-US": "[Panama]\nI have that you will enjoy your stay in Al De Baran.",
         "pt-BR": "[Panamá]\nTenho certeza de que você aproveitará sua estadia em Al De Baran.",
-        "es-ES": "[Panama]\nSé que disfrutarás de tu estadía Aldebaran."
+        "es-ES": "[Panama]\nSé que disfrutarás de tu estadía Al De Baran."
     },
     "IvmGAg": {
         "en-US": "Forest Guy",
@@ -337,7 +337,7 @@
     "Q/mGAg": {
         "en-US": "[Chemirre]\nAlchemists, one of the 2nd Jobs, are able to create items out of several materials using knowledge from the ancient age of Al De Baran.",
         "pt-BR": "[Chemirre]\nOs alquimistas, profissão de classe 2, são capazes de criar itens a partir de vários materiais usando o conhecimento da antiga era de Al De Baran.",
-        "es-ES": "[Chemirre]\nLos Alquimistas, una de las segundas Clases, pueden crear objetos a partir de diversos materiales usando conocimientos de la era antigua de Aldebaran."
+        "es-ES": "[Chemirre]\nLos Alquimistas, una de las segundas Clases, pueden crear objetos a partir de diversos materiales usando conocimientos de la era antigua de Al De Baran."
     },
     "RPmGAg": {
         "en-US": "About Alchemy in Payon",
@@ -362,12 +362,12 @@
     "SPmGAg": {
         "en-US": "[Chemirre]\nThese Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.",
         "pt-BR": "[Chemirre]\nEsses alquimistas de Payon eram capazes de criar ouro a partir de diferentes materiais. No entanto, a alquimia de Payon nunca avançou tanto quanto a Alquimia em Al De Baran.",
-        "es-ES": "[Chemirre]\nLos Alquimistas de Payon podían crear Oro a partir de distintos materiales. Sin embargo, la alquimia de Payon nunca avanzó tanto como la de Aldebaran."
+        "es-ES": "[Chemirre]\nLos Alquimistas de Payon podían crear Oro a partir de distintos materiales. Sin embargo, la alquimia de Payon nunca avanzó tanto como la de Al De Baran."
     },
     "SfmGAg": {
         "en-US": "[Chemirre]\nMaterials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.",
         "pt-BR": "[Chemirre]\nOs materiais para a alquimia em Payon eram escassos e o interesse por esse campo acabou diminuindo. Agora, só é possível estudar alquimia aqui em Al De Baran.",
-        "es-ES": "[Chemirre]\nLos materiales para la alquimia en Payon eran escasos y el interés por ese campo decayó con el tiempo. Ahora solo puedes estudiar alquimia aquí, en Aldebaran."
+        "es-ES": "[Chemirre]\nLos materiales para la alquimia en Payon eran escasos y el interés por ese campo decayó con el tiempo. Ahora solo puedes estudiar alquimia aquí, en Al De Baran."
     },
     "SvmGAg": {
         "en-US": "[Chemirre]\nStill, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...",
@@ -422,7 +422,7 @@
     "VPmGAg": {
         "en-US": "[Chemirre]\nYou can talk about Rune Midgard's alchemy\nwithout talking about the Al De Baran Alchemist Guild!\nLong Live Alchemists!",
         "pt-BR": "[Chemirre]\nNão se pode falar sobre a alquimia de Rune-Midgard\nsem falar sobre a Guilda de Alquimistas de Al De Baran!\nVida longa aos alquimistas!",
-        "es-ES": "[Chemirre]\nNo puedes hablar sobre la alquimia del reino de Rune-Midgard\nsin hablar del gremio de Alquimistas de Aldebaran!\n¡Larga vida a los Alquimistas!"
+        "es-ES": "[Chemirre]\nNo puedes hablar sobre la alquimia del reino de Rune-Midgard\nsin hablar del gremio de Alquimistas de Al De Baran!\n¡Larga vida a los Alquimistas!"
     },
     "VfmGAg": {
         "en-US": "Little Kid",
@@ -537,7 +537,7 @@
     "a/mGAg": {
         "en-US": "[RS125]\nI may have a machine heart and I may disturb you with loud noises from the heart,\nthat will never stop me from running for future of Al De Baran.",
         "pt-BR": "[RS125]\nPosso ter um coração de máquina e incomodá-lo com ruídos altos vindos do coração,\nisso nunca me impedirá de concorrer ao futuro de Al De Baran.",
-        "es-ES": "[RS125]\nQuizá tenga un corazón mecánico y te moleste con los fuertes ruidos que emite,\npero eso nunca me impedirá postularme para el futuro de Aldebaran."
+        "es-ES": "[RS125]\nQuizá tenga un corazón mecánico y te moleste con los fuertes ruidos que emite,\npero eso nunca me impedirá postularme para el futuro de Al De Baran."
     },
     "bPmGAg": {
         "en-US": "Listen to his story.",
@@ -547,12 +547,12 @@
     "bfmGAg": {
         "en-US": "[RS125]\nIt's been 3 years already.\nMy brother 996 used to be a short track athlete in the Al De Baran city field team.\nBack then, people gave him a nickname, 'Al De Baran's Pco Peco',\nfor his amazingly fast legs...",
         "pt-BR": "[RS125]\nJá se passaram 3 anos.\nMeu irmão 996 costumava ser um atleta de pista curta na equipe de campo da cidade de Al De Baran.\nNaquela época, as pessoas lhe davam o apelido de ''Pco Peco de Al De Baran'',\npor suas pernas incrivelmente rápidas...",
-        "es-ES": "[RS125]\nYa pasaron 3años.\nMi hermano,996, era un atleta de pista corta en el equipo de campo de la ciudad de Aldebaran.\nPor aquel entonces, la gente lo apodaba el Peco Peco de Aldebaran,\npor sus piernas increíblemente rápidas..."
+        "es-ES": "[RS125]\nYa pasaron 3años.\nMi hermano,996, era un atleta de pista corta en el equipo de campo de la ciudad de Al De Baran.\nPor aquel entonces, la gente lo apodaba el Peco Peco de Al De Baran,\npor sus piernas increíblemente rápidas..."
     },
     "bvmGAg": {
         "en-US": "[RS125]\nHe became so popular for his exciting play,\nso everytime when the 'Al De Baran Turbo Track' was held once every 4 years,\nmany people from all over the continent came to this city only to see my brother.\nI was his manager at the time and I was so stressed out because of his fans.",
         "pt-BR": "[RS125]\nEle se tornou muito popular por seu jogo emocionante,\npor isso, sempre que o ''Al De Baran Turbo Track'' era realizado, uma vez a cada 4 anos,\nmuitas pessoas de todo o continente vinham para esta cidade apenas para ver meu irmão.\nNa época, eu era o empresário dele e ficava muito estressado por causa dos fãs.",
-        "es-ES": "[RS125]\nSe hizo muy popular por su emocionante forma de jugar,\npor lo que, cada 4años, cada vez que se celebraba la Pista turbo de Aldebaran,\nmucha gente de todo el continente venía a esta ciudad solo para verlo a él.\nYo era su representante en aquel momento y estaba muy estresado por culpa de sus seguidores."
+        "es-ES": "[RS125]\nSe hizo muy popular por su emocionante forma de jugar,\npor lo que, cada 4años, cada vez que se celebraba la Pista turbo de Al De Baran,\nmucha gente de todo el continente venía a esta ciudad solo para verlo a él.\nYo era su representante en aquel momento y estaba muy estresado por culpa de sus seguidores."
     },
     "b/mGAg": {
         "en-US": "[RS125]\nHowever, there is nothing last forever...\nOne day, a girl from Payon beat my brother from a game.",
@@ -567,7 +567,7 @@
     "cfmGAg": {
         "en-US": "[RS125]\nI am my brother's only hope and the future of Al De Baran!\nPlease wish me luck, I will beat her, 'Breezy Havana' from Payon!",
         "pt-BR": "[RS125]\nSou a única esperança do meu irmão e o futuro de Al De Baran!\nDesejem-me sorte, eu vou vencê-la, 'Havana Brisa-Leve' de Payon!",
-        "es-ES": "[RS125]\n¡Soy la única esperanza de mi hermano y del futuro de Aldebaran!\nDeséame suerte; yo venceré a Breezy Havana de Payon."
+        "es-ES": "[RS125]\n¡Soy la única esperanza de mi hermano y del futuro de Al De Baran!\nDeséame suerte; yo venceré a Breezy Havana de Payon."
     },
     "cvmGAg": {
         "en-US": "[RS125]\nI want to travel around the world one of thesedays.\nIf I can see the ocean from the port of Alberta, it must be so wonderful.\nAfter the next year's athletic competition, I will go on a round-the-world tour with my brother.",
@@ -687,7 +687,7 @@
     "ifmGAg": {
         "en-US": "[Master]\nThe Kafra Corporation Headquarters is located here in Al De Baran.\nDo you know\nwhat that means?",
         "pt-BR": "[Mestre]\nA sede da Corporação Kafra está localizada aqui em Al De Baran.\nVocê sabe o que\no que isso significa?",
-        "es-ES": "[Maestro]\nLa sede central de la Corporación Kafra se encuentra aquí, en Aldebaran.\n¿Sabes\nlo que eso significa?"
+        "es-ES": "[Maestro]\nLa sede central de la Corporación Kafra se encuentra aquí, en Al De Baran.\n¿Sabes\nlo que eso significa?"
     },
     "ivmGAg": {
         "en-US": "[Master]\nThat means those cute Kafra Employees come here for their lunch breaks! Isn't that great?!",
@@ -1002,7 +1002,7 @@
     "yPmGAg": {
         "en-US": "[Kafra Jasmine]\nThank you for coming all the way to visit us at the Kafra Corporation Headquarters here in Al De Baran!",
         "pt-BR": "[Kafra Jasmine]\nObrigada por ter vindo até aqui para nos visitar na sede da Corporação Kafra, aqui em Al De Baran!",
-        "es-ES": "[Jazmín de Kafra]\n¡Gracias por visitarnos en la sede central de la Corporación Kafra de Aldebaran!"
+        "es-ES": "[Jazmín de Kafra]\n¡Gracias por visitarnos en la sede central de la Corporación Kafra de Al De Baran!"
     },
     "yfmGAg": {
         "en-US": "[Kafra Jasmine]\nThe Kafra Service is always behind our customers with a dependable reputation that has been established over five thousand, eight hundred years...",
@@ -1167,7 +1167,7 @@
     "6fmGAg": {
         "en-US": "[Kafra Roxie]\nAs for Super Novices, well, we're really not supposed to rent carts to them since the Super Novice Society in Al De Baran doesn't have a contract with us.",
         "pt-BR": "[Kafra Roxie]\nQuanto aos supernoviços, bem, não devemos alugar carrinhos para eles, já que a Sociedade de Super Noviços em Al De Baran não tem contrato conosco.",
-        "es-ES": "[Roxie de Kafra]\nEn cuanto a los Superprincipiantes, bueno, en realidad, no se supone que les alquilemos carros, ya que la Sociedad de Superprincipiantes de Aldebaran no tiene contrato con nosotros."
+        "es-ES": "[Roxie de Kafra]\nEn cuanto a los Superprincipiantes, bueno, en realidad, no se supone que les alquilemos carros, ya que la Sociedad de Superprincipiantes de Al De Baran no tiene contrato con nosotros."
     },
     "6vmGAg": {
         "en-US": "[Kafra Roxie]\nIf a Kafra Employee rented a Cart to a Super Novice, she'd probably get in big trouble with Leilah...",
@@ -1222,7 +1222,7 @@
     "9PmGAg": {
         "en-US": "[Sylvia]\nI came all the way here from Prontera because I heard the Kafra Main Office was somewhere here in Al De Baran.",
         "pt-BR": "[Sylvia]\nVim de Prontera até aqui porque ouvi dizer que o escritório central da Kafra ficava em algum lugar aqui em Al De Baran.",
-        "es-ES": "[Sylvia]\nVine hasta aquí desde Prontera porque oí que la sede central de Kafra estaba en algún lugar de Aldebaran."
+        "es-ES": "[Sylvia]\nVine hasta aquí desde Prontera porque oí que la sede central de Kafra estaba en algún lugar de Al De Baran."
     },
     "9fmGAg": {
         "en-US": "[Sylvia]\nIt shouldn't be that hard to find, but I'm awful at following directions. I always get lost, no matter how hard I try!",
@@ -1277,7 +1277,7 @@
     "//mGAg": {
         "en-US": "[Issei]\nAl De Baran is such a wonderful place with its romantic canals and classic architecture. I love nothing more than to stroll through this city with my beautiful girlfriend.",
         "pt-BR": "[Issei]\nAl De Baran é um lugar maravilhoso com seus canais românticos e arquitetura clássica. Não há nada que eu mais goste do que passear por essa cidade com minha linda namorada.",
-        "es-ES": "[Issei]\nAldebaran es un lugar maravilloso con sus canales románticos y su arquitectura clásica. No hay nada que me guste más que pasear por la ciudad con mi bella novia."
+        "es-ES": "[Issei]\nAl De Baran es un lugar maravilloso con sus canales románticos y su arquitectura clásica. No hay nada que me guste más que pasear por la ciudad con mi bella novia."
     },
     "APqGAg": {
         "en-US": "You have a girlfriend?",
@@ -1327,7 +1327,7 @@
     "CfqGAg": {
         "en-US": "[Joo Jahk]\nThe tempature here in Al De Baran is very cool, probably because of the waterways. Do you think the water in the canals is drinkable?",
         "pt-BR": "[Joo Jahk]\nA temperatura aqui em Al De Baran é muito fria, provavelmente por causa dos canais. Você acha que a água dos canais é potável?",
-        "es-ES": "[Joo Jahk]\nLa temperatura aquí, en Aldebaran, es bastante fría, probablemente, debido a los canales de agua. ¿Crees que los canales tengan agua potable?"
+        "es-ES": "[Joo Jahk]\nLa temperatura aquí, en Al De Baran, es bastante fría, probablemente, debido a los canales de agua. ¿Crees que los canales tengan agua potable?"
     },
     "CvqGAg": {
         "en-US": "[Joo Jahk]\nWell, it's too late for me, since I already drank some. Still, I'm a little worried...",
@@ -1362,7 +1362,7 @@
     "EPqGAg": {
         "en-US": "[Gavin]\nWelcome!\nThe town of\nAl De Baran\nwelcomes you!",
         "pt-BR": "[Gavin]\nBem-vindo!\nA cidade de\nAl De Baran\nlhe dá as boas-vindas!",
-        "es-ES": "[Gavin]\n¡Te doy la bienvenida!\n¡El pueblo de\nAldebaran\nte da la bienvenida!"
+        "es-ES": "[Gavin]\n¡Te doy la bienvenida!\n¡El pueblo de\nAl De Baran\nte da la bienvenida!"
     },
     "EfqGAg": {
         "en-US": "[Gavin]\nWell, that might be an exaggeration. After all, it's just me that's welcoming you.\nHey there!",
@@ -1447,12 +1447,12 @@
     "IfqGAg": {
         "en-US": "[Al De Baran Guard]\nI'm just an ordinary guard\nthat you could find in any other city. I don't think I even have a name...",
         "pt-BR": "[Guarda de Al De Baran]\nSou apenas um guarda comum\nque você poderia encontrar em qualquer outra cidade. Acho que nem mesmo tenho um nome...",
-        "es-ES": "[Guardia de Aldebaran]\nSolo soy un guardia ordinario\nque podrías encontrar en cualquier otra ciudad. Creo que ni siquiera tengo un nombre..."
+        "es-ES": "[Guardia de Al De Baran]\nSolo soy un guardia ordinario\nque podrías encontrar en cualquier otra ciudad. Creo que ni siquiera tengo un nombre..."
     },
     "IvqGAg": {
         "en-US": "[Al De Baran Guard]\nI am in charge of the Service Guides from the Al De Baran Garrison. Let me guide you\nthrough our town!",
         "pt-BR": "[Guarda de Al De Baran]\nEstou encarregado dos Guias de Serviço da Guarnição Al De Baran. Deixe-me guiá-lo\npela nossa cidade!",
-        "es-ES": "[Guardia de Aldebaran]\nEstoy a cargo de los Guías de servicio de la Guarnición de Aldebaran. ¡Déjame guiarte por nuestra ciudad!"
+        "es-ES": "[Guardia de Al De Baran]\nEstoy a cargo de los Guías de servicio de la Guarnición de Al De Baran. ¡Déjame guiarte por nuestra ciudad!"
     },
     "I/qGAg": {
         "en-US": "Get Location Guide.",
@@ -1472,17 +1472,17 @@
     "JvqGAg": {
         "en-US": "[Al De Baran Guard]\nWe are sworn to protect Al De Baran! May the forces of evil always be crushed by the\nrighteous fist of good!",
         "pt-BR": "[Guarda de Al De Baran]\nJuramos proteger Al De Baran! Que as forças do mal sejam sempre esmagadas pelo punho\npunho justo do bem!",
-        "es-ES": "[Guardia de Aldebaran]\n¡Hemos jurado proteger Aldebaran! ¡Que las fuerzas del mal caigan siempre ante el justo puño del bien!"
+        "es-ES": "[Guardia de Al De Baran]\n¡Hemos jurado proteger Al De Baran! ¡Que las fuerzas del mal caigan siempre ante el justo puño del bien!"
     },
     "J/qGAg": {
         "en-US": "[Al De Baran Guard]\nI'm just an\nordinary guard,\nthe kind you can\nfind in any other city.",
         "pt-BR": "[Guarda de Al De Baran]\nEu sou apenas um\nguarda comum,\ndo tipo que você pode\nencontrar em qualquer outra cidade.",
-        "es-ES": "[Guardia de Aldebaran]\nSolo soy un\nguardia ordinario,\ndel tipo que puedes\nencontrar en cualquier otra ciudad."
+        "es-ES": "[Guardia de Al De Baran]\nSolo soy un\nguardia ordinario,\ndel tipo que puedes\nencontrar en cualquier otra ciudad."
     },
     "KPqGAg": {
         "en-US": "[Al De Baran Guard]\nWhen I'm not too busy\nprotecting the Al De Baran\npopulace, I'm here giving directions to adventurers\nlike yourself.",
         "pt-BR": "[Guarda de Al De Baran]\nQuando não estou muito ocupado\nprotegendo a população de Al De Baran\npopulação, estou aqui dando instruções para aventureiros\ncomo você.",
-        "es-ES": "[Guardia de Aldebaran]\nCuando no estoy ocupado\nprotegiendo a la población de Aldebaran,\nvengo aquí para dar indicaciones a los trotamundos\ncomo tú."
+        "es-ES": "[Guardia de Al De Baran]\nCuando no estoy ocupado\nprotegiendo a la población de Al De Baran,\nvengo aquí para dar indicaciones a los trotamundos\ncomo tú."
     },
     "KfqGAg": {
         "en-US": "Kafra Main Office",
@@ -1552,7 +1552,7 @@
     "NvqGAg": {
         "en-US": "[Al De Baran Guard]\nWe are sworn to\nprotect Al De Baran!\nMay the forces of good\nalways prevail over evil~",
         "pt-BR": "[Guarda de Al De Baran]\nNós juramos\nproteger Al De Baran!\nQue as forças do bem\nsempre prevaleçam sobre o mal~",
-        "es-ES": "[Guardia de Aldebaran]\n¡Hemos jurado\nproteger Aldebaran!\nQue las fuerzas del bien\nsiempre prevalezcan sobre el mal."
+        "es-ES": "[Guardia de Al De Baran]\n¡Hemos jurado\nproteger Al De Baran!\nQue las fuerzas del bien\nsiempre prevalezcan sobre el mal."
     },
     "N/qGAg": {
         "en-US": "Bell Keeper",
@@ -1607,7 +1607,7 @@
     "QfqGAg": {
         "en-US": "[Rilim]\nWelcome to Al De Baran Inn.\nHow may I help you?",
         "pt-BR": "[Rilim]\nBem-vindo à Pousada Al De Baran.\nEm que posso ajudar?",
-        "es-ES": "[Rilim]\nTe damos la bienvenida a la Posada de Aldebaran.\n¿En qué puedo ayudarte?"
+        "es-ES": "[Rilim]\nTe damos la bienvenida a la Posada de Al De Baran.\n¿En qué puedo ayudarte?"
     },
     "QvqGAg": {
         "en-US": "Save Point",

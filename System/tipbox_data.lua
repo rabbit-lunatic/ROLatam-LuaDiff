@@ -501,6 +501,61 @@ tbl_data = {
 		Image = "유저인터페이스\\tipbox\\tip00006",
 		Imgcoord = {Position = 5, Size = 100}
 	},
+	[90] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00090",
+		Imgcoord = {Position = 5, Size = 100},
+		PageEX = {
+			[1] = {
+				DistX = 0,
+				DistY = 0,
+				EffectNum = 0,
+				MoveTime = 0,
+				StartX = 130,
+				StartY = 165,
+				Twinkle = 1
+			},
+			[2] = {
+				DistX = 0,
+				DistY = 0,
+				EffectNum = 0,
+				MoveTime = 0,
+				StartX = 30,
+				StartY = 225,
+				Twinkle = 1
+			},
+			[3] = {
+				DistX = 0,
+				DistY = 0,
+				EffectNum = 0,
+				MoveTime = 0,
+				StartX = 200,
+				StartY = 265,
+				Twinkle = 1
+			}
+		}
+	},
+	[92] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00092",
+		Imgcoord = {Position = 5, Size = 100},
+		PageEX = {
+			[1] = {
+				DistX = 0,
+				DistY = 0,
+				EffectNum = 0,
+				MoveTime = 0,
+				StartX = 40,
+				StartY = 160,
+				Twinkle = 1
+			}
+		}
+	},
+	[93] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00093",
+		Imgcoord = {Position = 5, Size = 100}
+	},
 	[96] = {
 		Search = 1,
 		Image = "유저인터페이스\\tipbox\\tip00096",
@@ -599,6 +654,21 @@ tbl_data = {
 	[115] = {
 		Search = 1,
 		Image = "유저인터페이스\\tipbox\\tip00115",
+		Imgcoord = {Position = 5, Size = 100}
+	},
+	[900] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00900",
+		Imgcoord = {Position = 5, Size = 100}
+	},
+	[901] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00901",
+		Imgcoord = {Position = 5, Size = 100}
+	},
+	[902] = {
+		Search = 1,
+		Image = "유저인터페이스\\tipbox\\tip00902",
 		Imgcoord = {Position = 5, Size = 100}
 	},
 	[1000] = {

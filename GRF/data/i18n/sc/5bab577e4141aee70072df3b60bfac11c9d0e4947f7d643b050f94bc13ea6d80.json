@@ -976,12 +976,12 @@
     },
     "g2+P": {
         "en-US": "[Elenore]\nGossip...?\nWell, I've heard that they're opening a new Airship Service\nin Juno!",
-        "pt-BR": "[Elenore]\nFofoca...?\nBem, soube que estão abrindo um novo Serviço de Aeronaves\nem Juno!",
+        "pt-BR": "[Elenore]\nFofoca...?\nBem, soube que estão abrindo um novo Serviço de Aeroplano\nem Juno!",
         "es-ES": "[Elenore]\n¿Chismes...?\nBueno, escuché que vuelve a abrir el Servicio de aeronaves\nen Juno."
     },
     "hG+P": {
         "en-US": "[Elenore]\nOr at least, they're planning to. The airship isn't really ready to take off just yet. In the meantime, there's some weird customer representative over there who's offering a teleport service.",
-        "pt-BR": "[Elenore]\nOu, pelo menos, essa era a ideia. O dirigível ainda não está pronto para decolar. Enquanto isso, há um estranho representante comercial ali que está oferecendo serviços de teletransporte.",
+        "pt-BR": "[Elenore]\nOu, pelo menos, essa era a ideia. O Aeroplano ainda não está pronto para decolar. Enquanto isso, há um estranho representante comercial ali que está oferecendo serviços de teletransporte.",
         "es-ES": "[Elenore]\nO al menos eso planean. La aeronave aún no está lista para despegar. Mientras tanto, hay un extraño representante de clientes que ofrece un servicio de teletransporte."
     },
     "hW+P": {
@@ -1347,12 +1347,12 @@
     "zW+P": {
         "en-US": "[Hans Hadenheim]\nThis Geffen sure is strange. But it was worth it to travel here all the way from the Schubaltzwald Republic.",
         "pt-BR": "[Hans Hadenheim]\nEsta Geffen é muito estranha. Mas valeu a pena viajar da República de Schubaltzwald até aqui.",
-        "es-ES": "[Hans Hadenheim]\nGeffen sí que es extraño. Pero valió la pena viajar hasta aquí desde la República de Schwarzwald."
+        "es-ES": "[Hans Hadenheim]\nGeffen sí que es extraño. Pero valió la pena viajar hasta aquí desde la República de Schwartzwald."
     },
     "zm+P": {
         "en-US": "Schubaltzwald Republic?",
         "pt-BR": "República de Schubaltzwald?",
-        "es-ES": "¿República de Schwarzwald?"
+        "es-ES": "¿República de Schwartzwald?"
     },
     "z2+P": {
         "en-US": "So, why are you traveling?",
@@ -1362,7 +1362,7 @@
     "0G+P": {
         "en-US": "[Hans Hadenheim]\nYou...\nDon't know the\nSchubaltzwald Republic?",
         "pt-BR": "[Hans Hadenheim]\nVocê...\nnão conhece a\nRepública de Schubaltzwald?",
-        "es-ES": "[Hans Hadenheim]\n¿Tú...\nconoces la\nRepública de Schwarzwald?"
+        "es-ES": "[Hans Hadenheim]\n¿Tú...\nconoces la\nRepública de Schwartzwald?"
     },
     "0W+P": {
         "en-US": "[Hans Hadenheim]\nYou know, ally of the Rune-Midgard Kingdom. Um... Our capital city is Juno?",

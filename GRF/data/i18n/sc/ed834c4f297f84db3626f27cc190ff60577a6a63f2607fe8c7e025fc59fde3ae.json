@@ -72,7 +72,7 @@
     "DmCuCg": {
         "en-US": "[Kafra Employee]\nYour Kafra Points\nhave reached a dangerous amount.\nYou can't use the Kafra services\nas you are right now.\nPlease visit our Al De Baran headquarters\nand exchange your Kafra Points for some items first.",
         "pt-BR": "[Funcionária Kafra].\nSeus pontos Kafra\natingiram uma quantidade perigosa.\nVocê não pode usar os serviços da Kafra\ncomo está fazendo agora.\nPor favor, visite nossa sede em Al De Baran\ne troque seus Pontos Kafra por alguns itens primeiro.",
-        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\ncomo estás ahora.\nVisita nuestra sede de Aldebaran\ny canjea primero tus puntos de Kafra por algunos objetos."
+        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\ncomo estás ahora.\nVisita nuestra sede de Al De Baran\ny canjea primero tus puntos de Kafra por algunos objetos."
     },
     "D2CuCg": {
         "en-US": "[Kafra Employee]\nWelcome. Kafra is always with you.\nHow may I help you today?",
@@ -242,7 +242,7 @@
     "MGCuCg": {
         "en-US": "Al De Baran -> 120 Z",
         "pt-BR": "Al De Baran » 120 Z",
-        "es-ES": "Aldebaran » 120 zeny"
+        "es-ES": "Al De Baran » 120 zeny"
     },
     "MWCuCg": {
         "en-US": "Dead Pit -> 170 Z",
@@ -282,7 +282,7 @@
     "OGCuCg": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.\nFor now, I'll let you save your point here.",
         "pt-BR": "[Kafra Leliah]\nSe você quiser usar esse serviço específico, dirija-se ao\no Centro de Serviços Kafra localizado em qualquer lugar do mundo, incluindo este Al De Baran.\nPor enquanto, vou deixá-lo guardar seu ponto aqui.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran.\nPor ahora, dejaré que establezcas este punto de guardado aquí."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran.\nPor ahora, dejaré que establezcas este punto de guardado aquí."
     },
     "OWCuCg": {
         "en-US": "[Kafra Leliah]\n. . . . .\nYou first must increase your Novice Job Level to 6\nor learn the Basic Skill.",
@@ -297,12 +297,12 @@
     "O2CuCg": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.\nFor now, I'll let you open the storage here.",
         "pt-BR": "[Kafra Leliah]\nSe você quiser usar esse serviço específico, dirija-se ao\no Centro de Serviços Kafra localizado em qualquer lugar do mundo, incluindo este Al De Baran.\nPor enquanto, vou deixá-lo abrir o depósito aqui.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran.\nPor ahora, te dejaré abrir el almacén aquí."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran.\nPor ahora, te dejaré abrir el almacén aquí."
     },
     "PGCuCg": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.",
         "pt-BR": "[Kafra Leliah]\nSe você quiser usar esse serviço específico, dirija-se ao\no Centro de Serviços Kafra localizado em qualquer lugar do mundo, incluindo este Al De Baran.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran."
     },
     "PWCuCg": {
         "en-US": "[Kafra Leliah]\n''Quit,'' you say?\nThat's an excellent choice, customer.\nHo ho ho.",
@@ -761,8 +761,8 @@
     },
     "mGCuCg": {
         "en-US": "[Kafra Employee]\nKafra's Schwarzwald branch,\nin accordance with the treaty\nbetween the Rune-Midgarts Kingdom\n'and the Schwarzwald Republic,'\ndoes not provide\na ^FF0000teleportation service within Schwarzwald^000000.",
-        "pt-BR": "[Empregado da Kafra]\nFilial da Kafra em Schwarzwald,\nde acordo com o tratado\nentre o Reino de Rune-Midgard\ne a República de Schwarzwald,\nnão fornece\num serviço de teletransporte em Schwarzwald^000000.",
-        "es-ES": "[Personal de Kafra]\nLa sucursal de Kafra en Schwarzwald,\nde conformidad con el tratado\nentre el reino de Rune-Midgarts\ny la República de Schwarzwald,\nno proporciona\nun ^FF0000servicio de teletransporte dentro de Schwarzwald^000000."
+        "pt-BR": "[Empregado da Kafra]\nFilial da Kafra em Schwartzwald,\nde acordo com o tratado\nentre o Reino de Rune-Midgard\ne a República de Schwartzwald,\nnão fornece\num serviço de teletransporte em Schwartzwald^000000.",
+        "es-ES": "[Personal de Kafra]\nLa sucursal de Kafra en Schwartzwald,\nde conformidad con el tratado\nentre el reino de Rune-Midgarts\ny la República de Schwartzwald,\nno proporciona\nun ^FF0000servicio de teletransporte dentro de Schwartzwald^000000."
     },
     "mWCuCg": {
         "en-US": "[Kafra Employee]\nIf you'd like to move to a different area,\nplease use the Airship service.",

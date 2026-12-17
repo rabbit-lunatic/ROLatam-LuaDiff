@@ -22,7 +22,7 @@
     "BEjoAQ": {
         "en-US": "^FF0000[Notice]^000000\n^FF0000Exchange one random item with one Kachua's Secret Key.^000000\n^FF0000The item exchanged above cannot be withdrawn, nor can it be exchanged to Kachua's Secret Key.^000000",
         "pt-BR": "^FF0000[Aviso]^000000\n^FF0000Você receberá 1 item aleatório.^000000\n^FF0000A Chave da Kachua não será restituída.^000000",
-        "es-ES": "^FF0000[Aviso]^000000\n^FF0000Intercambia un objeto al azar con una Llave Secreta de Kachua. ^000000\n^FF0000El ítem intercambiado arriba no puede ser retirado, ni puede ser intercambiado a la Llave Secreta de Kachua.^000000"
+        "es-ES": "^FF0000[Aviso]^000000\n^FF0000Intercambia un objeto al azar con una Llave Secreta de Kachua. ^000000\n^FF0000el objeto intercambiado arriba no puede ser retirado, ni puede ser intercambiado a la Llave Secreta de Kachua.^000000"
     },
     "BUjoAQ": {
         "en-US": "Keep going.",

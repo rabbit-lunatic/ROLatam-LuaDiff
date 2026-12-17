@@ -1,32 +1,32 @@
 {
     "QCAUDg": {
         "en-US": "Airship Wyloh",
-        "pt-BR": "Aeronave Wailho",
+        "pt-BR": "Aeroplano Wile(1)",
         "es-ES": "Aeronave Wyloh"
     },
     "QSAUDg": {
         "en-US": "Delete Cooldown",
-        "pt-BR": "Remover recarga",
+        "pt-BR": "Remover Recarga",
         "es-ES": "Eliminar Tiempo de Espera"
     },
     "QiAUDg": {
         "en-US": "Scenario Check Setup",
-        "pt-BR": "Configuração para verificação de cenário",
+        "pt-BR": "Check de Cenário",
         "es-ES": "Configuración para Verificar el Escenario"
     },
     "QyAUDg": {
         "en-US": "Delete Hunting",
-        "pt-BR": "Remover caça",
+        "pt-BR": "Remover Caça",
         "es-ES": "Eliminar Cacería"
     },
     "RCAUDg": {
         "en-US": "Delete Prerequisite/Cooldown/Hunting",
-        "pt-BR": "Remover pré-requisito/recarga/caça",
+        "pt-BR": "Remover Requisitos/Recarga/Caça",
         "es-ES": "Eliminar Requisitos Previos, Tiempo de Espera y Cacería"
     },
     "RSAUDg": {
         "en-US": "^0000FFThere doesn't seem to be any entrance leading into the airship. It looks like the only way to infiltrate it is by using the rope that seems to be securing the airship.^000000",
-        "pt-BR": "^0000FFNão parece haver nenhuma entrada que leve à aeronave. Parece que a única forma de se infiltrar é usando a corda que aparentemente serve para prender a aeronave.^000000",
+        "pt-BR": "^0000FFO aeroplano não parece ter entrada. Parece que a única forma de se infiltrar é usando a corda.^000000",
         "es-ES": "^0000FFNo se ve ninguna entrada que conduzca a la aeronave. Al parecer, la única forma de infiltrarse es usando la cuerda que sirve para sujetarla.^000000"
     },
     "RiAUDg": {
@@ -36,22 +36,22 @@
     },
     "RyAUDg": {
         "en-US": "^0000FFYour Base Lv is not high enough to use this.^000000",
-        "pt-BR": "^0000FFVocê não tem o Nv. De Base necessário para usar isto.^000000",
+        "pt-BR": "^0000FFVocê não tem nível de base necessário.^000000",
         "es-ES": "^0000FFTu nivel base no es lo suficientemente alto para usar esto.^000000"
     },
     "SCAUDg": {
         "en-US": "^0000FFA rope that seems to have been used to secure the airship is lying here.^000000",
-        "pt-BR": "^0000FFHá uma corda no chão que parece ter sido usada para prender a aeronave.^000000",
+        "pt-BR": "^0000FFHá uma corda no chão que parece ter sido usada para prender o aeroplano.^000000",
         "es-ES": "^0000FFAquí hay una cuerda que parece haberse usado para sujetar la aeronave.^000000"
     },
     "SSAUDg": {
         "en-US": "Airship Destruction Operation",
-        "pt-BR": "Operação de destruição da aeronave",
+        "pt-BR": "Operação de destruição da aeroplano",
         "es-ES": "Operación de Destrucción de la Aeronave"
     },
     "SiAUDg": {
         "en-US": "Attach the rope to the airship.",
-        "pt-BR": "Prender a corda à aeronave.",
+        "pt-BR": "Desembaralhar a corda",
         "es-ES": "Enganchar la cuerda a la aeronave."
     },
     "SyAUDg": {
@@ -61,17 +61,17 @@
     },
     "TCAUDg": {
         "en-US": "^0000FFIt seems there is still some time before the airship is repaired and ready to move. Let's wait until the airship starts moving.^000000",
-        "pt-BR": "^0000FFParece que ainda falta algum tempo para a aeronave ser reparada e voltar a se mover. Vamos esperar até ela começar a se mover.^000000",
+        "pt-BR": "^0000FFParece que ainda falta algum tempo para o aeroplano ser reparado e voltar a se mover. Vamos esperar até ele começar a se mover.^000000",
         "es-ES": "^0000FFParece que aún falta un tiempo para que reparen la aeronave y pueda ponerse en marcha. Esperemos hasta que empiece a moverse.^000000"
     },
     "TSAUDg": {
         "en-US": "^0000FFIt looks like the airship has started operating. Now let's go in and destroy it again.^000000",
-        "pt-BR": "^0000FFParece que a aeronave começou a funcionar. Agora vamos entrar de novo para destruí-la.^000000",
+        "pt-BR": "^0000FFParece que o aeroplano começou a funcionar. Agora vamos entrar de novo para destruí-lo.^000000",
         "es-ES": "^0000FFParece que la aeronave ha comenzado a funcionar. Entremos de nuevo para destruirla.^000000"
     },
     "TiAUDg": {
         "en-US": "Near the rope, unfold the note that Leizi gave you.",
-        "pt-BR": "Perto da corda, abre o bilhete entregue por Nalandro",
+        "pt-BR": "Abrir o bilhete de Nalandro",
         "es-ES": "Cerca de la cuerda, abre la nota que te entregó Lazy."
     },
     "TyAUDg": {
@@ -81,7 +81,7 @@
     },
     "UCAUDg": {
         "en-US": "Unfold the back of the note and examine it closely.",
-        "pt-BR": "Abre também o verso do bilhete e examina com atenção",
+        "pt-BR": "Ver o verso do bilhete",
         "es-ES": "Despliega también el reverso de la nota y examínalo con atención."
     },
     "USAUDg": {
@@ -96,27 +96,27 @@
     },
     "UyAUDg": {
         "en-US": "[Leizi]\nOh, looks like you found the important passages. I didn't have time to write everything out in detail, so I hope you'll understand, my friend.",
-        "pt-BR": "[Nalandro]\nOh, parece que você encontrou os trechos importantes. Espero que entenda, amigo, que eu não tive tempo para escrever tudo em detalhes.",
+        "pt-BR": "[Nalandro]\nOh, parece que você encontrou os trechos importantes. Espero que entenda, viajante, que eu não tive tempo para escrever tudo em detalhes.",
         "es-ES": "[Lazy]\nOh, parece que encontraste los pasajes importantes. No tuve tiempo de escribirlo todo con detalle, así que espero que lo entiendas."
     },
     "VCAUDg": {
         "en-US": "[Leizi]\nI'll get straight to the point. You know that airship Illusion is using like it belongs to them? You can't destroy it.",
-        "pt-BR": "[Nalandro]\nVou direto ao ponto. Sabe aquela aeronave que a Illusión usa como se fosse dela? Não dá para destruí-la.",
+        "pt-BR": "[Nalandro]\nVou direto ao ponto. Sabe aquele aeroplano que a Ilusión usa como se fosse dela? Não dá para destruí-la.",
         "es-ES": "[Lazy]\nIré directo al grano. ¿Conoces esa aeronave que Ilusión usa como si fuera suya? No puedes destruirla."
     },
     "VSAUDg": {
         "en-US": "Try piecing together the other sentences among the scribbles.",
-        "pt-BR": "Tenta combinar outras frases entre os rabiscos.",
+        "pt-BR": "Tentar decifrar os rabiscos",
         "es-ES": "Intenta reconstruir las otras frases entre los garabatos."
     },
     "ViAUDg": {
         "en-US": "[Leizi]\nAh, that's from Saenggangi's consultation. Apparently, the one moving and controlling that airship isn't human.",
-        "pt-BR": "[Nalandro]\nAh, isso veio da análise de Ginger. Quem move e controla aquela aeronave não é humano.",
+        "pt-BR": "[Nalandro]\nAh, isso veio da análise da Ginger. Quem move e controla aquele aeroplano não é humano.",
         "es-ES": "[Lazy]\nAh, eso forma parte del análisis de Ginger. Dice que quien mueve y controla esa aeronave no es humano."
     },
     "VyAUDg": {
         "en-US": "Examine another slightly discolored section of the text.",
-        "pt-BR": "Examina uma frase em outra parte que está um pouco desbotada.",
+        "pt-BR": "Entender essa letra feia",
         "es-ES": "Examina otra sección del texto que está ligeramente descolorida."
     },
     "WCAUDg": {
@@ -126,12 +126,12 @@
     },
     "WSAUDg": {
         "en-US": "[Leizi]\nDo you get it? The thing powering that airship is like a bomb capable of generating infinite energy.",
-        "pt-BR": "[Nalandro]\nEntendeu? Aquilo que move a aeronave é como uma bomba capaz de gerar energia infinitamente.",
+        "pt-BR": "[Nalandro]\nEntendeu? Aquilo que move o aeroplano é como uma bomba capaz de gerar energia infinitamente.",
         "es-ES": "[Lazy]\n¿Lo entiendes? Lo que hace funcionar esa aeronave es como una bomba capaz de generar energía infinita."
     },
     "WiAUDg": {
         "en-US": "Look below the section where the lunch expenses were calculated.",
-        "pt-BR": "Examina a parte abaixo do cálculo do preço do almoço.",
+        "pt-BR": "Ler nota de rodapé",
         "es-ES": "Examina la parte que está debajo de donde se calcularon los gastos del almuerzo."
     },
     "WyAUDg": {
@@ -141,7 +141,7 @@
     },
     "XCAUDg": {
         "en-US": "Examine the final section that hasn't been fully unfolded.",
-        "pt-BR": "Examina a última parte que ainda não foi totalmente aberta.",
+        "pt-BR": "Ler as letras minúsculas",
         "es-ES": "Examina la última sección, que aún no se ha desplegado por completo."
     },
     "XSAUDg": {
@@ -151,42 +151,42 @@
     },
     "XiAUDg": {
         "en-US": "[Leizi]\nVarmundt probably never imagined that an AI-powered airship would become a live bomb. I'm guessing that's why no more of the same model were produced.",
-        "pt-BR": "[Nalandro]\nProvavelmente nem Varmundt imaginava que uma aeronave com inteligência artificial acabaria se tornando uma bomba ativa. Acho que foi por isso que nenhum outro modelo igual foi produzido.",
+        "pt-BR": "[Nalandro]\nProvavelmente nem Varmunt imaginava que um aeroplano com inteligência artificial acabaria se tornando uma bomba ativa. Acho que foi por isso que nenhum outro modelo igual foi produzido.",
         "es-ES": "[Lazy]\nProbablemente, Varmunt nunca imaginó que una aeronave impulsada por inteligencia artificial pudiera convertirse en una bomba activa. Supongo que por eso no se fabricaron más unidades del mismo modelo."
     },
     "XyAUDg": {
         "en-US": "[Leizi]\nSaenggangi said, ^0000FF[This is Master's sore spot. I don't really understand what that means, though]^000000.",
-        "pt-BR": "[Nalandro]\nGinger disse ^0000FF[que isso era o ponto fraco do mestre. Não entendi muito bem o que quis dizer com isso]^000000.",
+        "pt-BR": "[Nalandro]\nGinger disse: ^0000FF[isso era o ponto fraco do mestre. Não entendi muito bem o que quis dizer com isso]^000000.",
         "es-ES": "[Lazy]\nGinger dijo: ^0000FF[Este es el punto débil de mi maestro. Aunque no entiendo muy bien qué significa]^000000."
     },
     "YCAUDg": {
         "en-US": "[Leizi]\nDestroying it would be a problem, and even if we did, it'd obviously just repair itself. So there's only one option left. Stir things up inside just enough to keep the airship from operating, then scram!",
-        "pt-BR": "[Nalandro]\nSeria um problema destruí-la, e mesmo se destruíssemos, é óbvio que ela seria restaurada. Então só resta uma opção. Bagunçar o interior o bastante para impedir a aeronave de operar e, zás! Dar o fora.",
+        "pt-BR": "[Nalandro]\nSeria um problema destruí-la, e mesmo se destruíssemos, é óbvio que ela seria restaurada. Então só resta uma opção. Bagunçar o interior o bastante para impedir o aeroplano de operar e aí! Dar o fora.",
         "es-ES": "[Lazy]\nDestruirla sería un problema, y aunque lo hiciéramos, es obvio que se repararía. Entonces solo queda una opción. Revolver el interior lo suficiente como para que la aeronave no pueda operar y, ¡zas!, escapar."
     },
     "YSAUDg": {
         "en-US": "[Leizi]\nI bet the look on your face right now is priceless. Anyway, I was worried you might actually try to destroy the airship for real, so consider this some friendly advice. You'd better be grateful!",
-        "pt-BR": "[Nalandro]\nSua expressão agora deve estar impagável. Enfim, achei que você poderia acabar tentando destruir a aeronave de verdade, então resolvi dar este conselho por precaução. Pode me agradecer!",
+        "pt-BR": "[Nalandro]\nSua expressão agora deve estar impagável. Enfim, achei que você poderia acabar tentando destruir o aeroplano de verdade, então resolvi dar este conselho por precaução. Pode me agradecer!",
         "es-ES": "[Lazy]\nMe encantaría ver tu expresión ahora mismo. En fin, te lo advertí por si de verdad pensabas destruir la aeronave, ¡así que deberías agradecérmelo!"
     },
     "YiAUDg": {
         "en-US": "[Leizi]\nThen good luck! If we both make it out alive, maybe we'll see each other again!",
-        "pt-BR": "[Nalandro]\nEntão, boa sorte! Se continuar vivo, a gente se vê de novo!",
+        "pt-BR": "[Nalandro]\nEntão, boa sorte! Se sair com vida, a gente se vê de novo!",
         "es-ES": "[Lazy]\n¡Entonces te deseo buena suerte! ¡Si seguimos con vida, nos veremos otra vez!"
     },
     "YyAUDg": {
         "en-US": "It looks like an infiltration rope has been pulled taut and secured to the airship.",
-        "pt-BR": "Parece que a corda de infiltração está bem esticada e presa à aeronave.",
+        "pt-BR": "Parece que a corda está bem esticada e presa ao aeroplano.",
         "es-ES": "Parece que la cuerda de infiltración está bien tensada y enganchada a la aeronave."
     },
     "ZCAUDg": {
         "en-US": "Enter using the rope",
-        "pt-BR": "Entrar usando a corda",
+        "pt-BR": "Subir pela corda",
         "es-ES": "Entrar usando la cuerda"
     },
     "ZSAUDg": {
         "en-US": "^0000FFIt's a rope with a grappling hook attached. It seems to have been used to secure the airship.^000000",
-        "pt-BR": "^0000FFÉ uma corda com um gancho. Parece ter sido usada para prender a aeronave.^000000",
+        "pt-BR": "^0000FFÉ uma corda com um gancho. Parece ter sido usada para prender o aeroplano.^000000",
         "es-ES": "^0000FFEs una cuerda con un gancho. Parece que se usaba para sujetar la aeronave.^000000"
     },
     "ZiAUDg": {

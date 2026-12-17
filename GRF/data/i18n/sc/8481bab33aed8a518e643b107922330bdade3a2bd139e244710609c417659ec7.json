@@ -11,7 +11,7 @@
     },
     "Qrb7DQ": {
         "en-US": "[Juncea]\nAh, you're here. Senekiogand. Welcome.",
-        "pt-BR": "[Juncea]\nAh, você veio. Senekiogand. Que bom que veio.",
+        "pt-BR": "[Juncea]\nAh, você veio. Senekiogand. Que bom.",
         "es-ES": "[Juncea]\nAh, llegaste, Senekiogand. Bienvenido."
     },
     "Q7b7DQ": {
@@ -56,7 +56,7 @@
     },
     "S7b7DQ": {
         "en-US": "[Juncea]\nDo you really think the great… Lord Bagot would fall for such a shallow… little scheme…?",
-        "pt-BR": "[Juncea]\nVocê acha que o grande… senhor Bagot cairia num truque… tão barato…?",
+        "pt-BR": "[Juncea]\nVocê acha que o grande... senhor Bagot cairia num truque... tão barato...?",
         "es-ES": "[Juncea]\n¿De verdad creíste que el gran Bagot caería en un truco tan... barato?"
     },
     "TLb7DQ": {
@@ -66,12 +66,12 @@
     },
     "Tbb7DQ": {
         "en-US": "[Juncea]\nYes…, he already… sees right through you…….",
-        "pt-BR": "[Juncea]\nIsso… ele já sabe… de todas as suas intenções…",
+        "pt-BR": "[Juncea]\nIsso... ele já sabe... de todas as suas intenções...",
         "es-ES": "[Juncea]\nSí… Él ya conoce…Todas tus verdaderas intenciones..."
     },
     "Trb7DQ": {
         "en-US": "[Juncea]\nHe also knows… that you're trying to use me… Juncea.",
-        "pt-BR": "[Juncea]\nEle também sabe… que você está tentando usar esta Juncea...",
+        "pt-BR": "[Juncea]\nEle também sabe... que você está tentando usar esta Juncea...",
         "es-ES": "[Juncea]\nTambién sabe que tú intentas... \nUtilizar a esta Juncea."
     },
     "T7b7DQ": {
@@ -81,37 +81,37 @@
     },
     "ULb7DQ": {
         "en-US": "[Juncea]\nI… Who am I? Where is this……",
-        "pt-BR": "[Juncea]\nEu… quem sou eu? Onde estou……",
+        "pt-BR": "[Juncea]\nEu... quem sou eu? Onde estou......",
         "es-ES": "[Juncea]\nYo… ¿Quién soy yo? Este lugar..."
     },
     "Ubb7DQ": {
         "en-US": "[{0}]\n(Juncea is acting strange… Did Bagot do something after all?)",
-        "pt-BR": "[{0}]\n(Juncea está estranha… então foi mesmo Bagot que fez alguma coisa?)",
+        "pt-BR": "[{0}]\n(Juncea está estranha... então foi mesmo Bagot que fez alguma coisa?)",
         "es-ES": "[{0}]\n(Juncea está rara… ¿Será que Bagot realmente le hizo algo?)."
     },
     "Urb7DQ": {
         "en-US": "[Juncea]\nStruggle all you want… you're already in the palm of Lord Bagot's hand.",
-        "pt-BR": "[Juncea]\nNão adianta lutar… vocês já estão na palma da mão do senhor Bagot.",
+        "pt-BR": "[Juncea]\nNão adianta lutar... vocês já estão na palma da mão do senhor Bagot.",
         "es-ES": "[Juncea]\nPor más que lo intenten… Bagot ya los tiene en la palma de la mano ."
     },
     "U7b7DQ": {
         "en-US": "[Juncea]\nI'll… take care of you here…!",
-        "pt-BR": "[Juncea]\nVou acabar… com você aqui mesmo…!",
+        "pt-BR": "[Juncea]\nVou acabar... com você aqui mesmo...!",
         "es-ES": "[Juncea]\nAquí mismo… ¡Acabaré contigo!"
     },
     "VLb7DQ": {
         "en-US": "[{0}]\n(…There's no time to ask anyone for help! I'll have to handle this somehow on my own!)",
-        "pt-BR": "[{0}]\n(…Não há tempo para pedir ajuda a ninguém! Vou ter que dar um jeito sozinho!)",
+        "pt-BR": "[{0}]\n(...Não há tempo para pedir ajuda a ninguém! Vou ter que dar um jeito sozinho!)",
         "es-ES": "[{0}]\n(No hay tiempo para pedir ayuda a nadie ¡Tendré que arreglármelas por mi cuenta!)."
     },
     "Vbb7DQ": {
         "en-US": "[Juncea]\nAah… Aaaaaagh!",
-        "pt-BR": "[Juncea]\nAah… Aaaaaagh!",
+        "pt-BR": "[Juncea]\nAah... Aaaaaagh!",
         "es-ES": "[Juncea]\nAh… ¡Agh!"
     },
     "Vrb7DQ": {
         "en-US": "[Juncea]\nEverything is… according to… Lord Bagot's will…!",
-        "pt-BR": "[Juncea]\nTudo é… a vontade… do senhor Bagot…!",
+        "pt-BR": "[Juncea]\nTudo é... a vontade... do senhor Bagot...!",
         "es-ES": "[Juncea]\nTodo…según la voluntad… ¡Del señor Bagot…!"
     },
     "V7b7DQ": {
@@ -121,17 +121,17 @@
     },
     "WLb7DQ": {
         "en-US": "[Juncea]\nI'll punish you… according to his will!",
-        "pt-BR": "[Juncea]\nVou punir você… conforme a vontade dele!",
+        "pt-BR": "[Juncea]\nVou punir você... conforme a vontade dele!",
         "es-ES": "[Juncea]\n¡Te castigaré... según su voluntad!"
     },
     "Wbb7DQ": {
         "en-US": "[{0}]\n(I finally subdued Juncea. She's unconscious…)",
-        "pt-BR": "[{0}]\n(Finalmente consegui contê-la. Juncea perdeu a consciência…)",
+        "pt-BR": "[{0}]\n(Finalmente consegui contê-la. Juncea perdeu a consciência...)",
         "es-ES": "[{0}]\n(Por poco logré reducirla. Juncea perdió el conocimiento)."
     },
     "Wrb7DQ": {
         "en-US": "[{0}]\n(Bagot… What did you do to Juncea? She's completely turned into a monster!)",
-        "pt-BR": "[{0}]\n(Bagot… o que você fez com Juncea? Ela acabou se transformando completamente em um monstro?)",
+        "pt-BR": "[{0}]\n(Bagot... o que você fez com Juncea? Ela acabou se transformando completamente em um monstro?)",
         "es-ES": "[{0}]\n(Bagot… ¿qué le hiciste a Juncea? ¡Se convirtió completamente en un monstruo!)"
     },
     "W7b7DQ": {
@@ -141,17 +141,17 @@
     },
     "XLb7DQ": {
         "en-US": "Bagot : Oh my, perhaps using Juncea as the vessel was not enough after all.",
-        "pt-BR": "Bagot : Ora, parece que usar Juncea como receptáculo realmente não foi suficiente.",
+        "pt-BR": "Bagot: Ora, parece que usar Juncea como receptáculo realmente não foi suficiente.",
         "es-ES": "[Bagot] Oh...Usar a Juncea como recipiente no fue suficiente después de todo."
     },
     "Xbb7DQ": {
         "en-US": "[{0}]\n(I'll use the Rgan Transformation Scroll on Juncea too, just as planned…)",
-        "pt-BR": "[{0}]\n(Vou usar também em Juncea o Pergaminho de Transformação em Rgan, como planejado…)",
+        "pt-BR": "[{0}]\n(Vou usar também em Juncea o Pergaminho de Transformação em Rgan, como planejado...)",
         "es-ES": "[{0}]\n(También usaré con Juncea el Pergamino de Transformación en Rgan, tal como estaba planeado)."
     },
     "Xrb7DQ": {
         "en-US": "Bagot : This time, Bagot's prediction was wrong.",
-        "pt-BR": "Bagot : Desta vez, a previsão de Bagot estava errada.",
+        "pt-BR": "Bagot: Desta vez, a previsão de Bagot estava errada.",
         "es-ES": "[Bagot] Esta vez, la predicción de Bagot fue equivocada."
     },
     "X7b7DQ": {
@@ -161,22 +161,22 @@
     },
     "YLb7DQ": {
         "en-US": "Bagot : Still, to think there was a scroll like that… I knew you were deceiving Bagot, but the existence of something like that is quite interesting.",
-        "pt-BR": "Bagot : Aliás, então existia um pergaminho desses… Eu sabia que estavam enganando Bagot, mas a existência de algo assim é interessante.",
+        "pt-BR": "Bagot: Aliás, então existia um pergaminho desses... Eu sabia que estavam enganando Bagot, mas a existência de algo assim é interessante.",
         "es-ES": "[Bagot] Pero quién diría que existía un pergamino así… Sabía que estaban engañando a Bagot, pero es interesante que exista algo como eso."
     },
     "Ybb7DQ": {
         "en-US": "[{0}]\n(I thought I heard something… I must have imagined it, right?)",
-        "pt-BR": "[{0}]\n(Acho que ouvi alguma coisa… devo ter imaginado.)",
+        "pt-BR": "[{0}]\n(Acho que ouvi alguma coisa... devo ter imaginado.)",
         "es-ES": "[{0}]\n(Me pareció escuchar algo… ¿Habré oído mal?)"
     },
     "Yrb7DQ": {
         "en-US": "Bagot : Hehe.",
-        "pt-BR": "Bagot : Hehe.",
+        "pt-BR": "Bagot: Hehe.",
         "es-ES": "[Bagot]  Je, je."
     },
     "Y7b7DQ": {
         "en-US": "[{0}]\n(Something seems wrong… Let's go out and come back in.)",
-        "pt-BR": "[{0}]\n(Parece que algo deu errado… vou sair e entrar de novo.)",
+        "pt-BR": "[{0}]\n(Parece que algo deu errado... vou sair e entrar de novo.)",
         "es-ES": "[{0}]\n(Parece que algo salió mal… Salgamos y volvamos a entrar.)"
     },
     "ZLb7DQ": {

@@ -243,5 +243,130 @@
         "en-US": ">Master Windhawk Shadow Equipment",
         "pt-BR": ">Equipamentos Sombrios Magistrais dos Falcões",
         "es-ES": ">Equipo Sombrío Magistral Cazavientos"
+    },
+    "8UsyDQ": {
+        "en-US": ">POW Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio POD",
+        "es-ES": ">Equipo Sombrío POD"
+    },
+    "8ksyDQ": {
+        "en-US": ">CRT Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio CRV",
+        "es-ES": ">Equipo Sombrío CRE"
+    },
+    "80syDQ": {
+        "en-US": ">CON Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio CON",
+        "es-ES": ">Equipo Sombrío CON"
+    },
+    "9EsyDQ": {
+        "en-US": ">STA Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio STA",
+        "es-ES": ">Equipo Sombrío VIG"
+    },
+    "9UsyDQ": {
+        "en-US": ">SPL Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio FEI",
+        "es-ES": ">Equipo Sombrío HEC"
+    },
+    "9ksyDQ": {
+        "en-US": ">CON Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio CON",
+        "es-ES": ">Equipo Sombrío CON"
+    },
+    "90syDQ": {
+        "en-US": ">WIS Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio SAB",
+        "es-ES": ">Equipo Sombrío SAB"
+    },
+    "+EsyDQ": {
+        "en-US": ">Talent Shadow Equipment",
+        "pt-BR": ">Equipamento Sombrio de Talento",
+        "es-ES": ">Equipo Sombrío de Talento"
+    },
+    "+UsyDQ": {
+        "en-US": ">Guardian's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Guardiões",
+        "es-ES": ">Equipo Sombrío Magistral de los Guardianes"
+    },
+    "+ksyDQ": {
+        "en-US": ">Ascetic's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Ascetas",
+        "es-ES": ">Equipo Sombrío Magistral de los Ascetas"
+    },
+    "+0syDQ": {
+        "en-US": ">Dragon Knight's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Cavaleiros Draconianos",
+        "es-ES": ">Equipo Sombrío Magistral de los Caballeros Dragón"
+    },
+    "/EsyDQ": {
+        "en-US": ">Shadow Cross' Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Executores",
+        "es-ES": ">Equipo Sombrío Magistral de los Ejecutores"
+    },
+    "/UsyDQ": {
+        "en-US": ">Abyss Chaser's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Abissais",
+        "es-ES": ">Equipo Sombrío Magistral de los Abisales"
+    },
+    "/ksyDQ": {
+        "en-US": ">Inquisitor's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Inquisidores",
+        "es-ES": ">Equipo Sombrío Magistral de los Inquisidores"
+    },
+    "/0syDQ": {
+        "en-US": ">Meister's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Mecânicos",
+        "es-ES": ">Equipo Sombrío Magistral de los Mecánicos"
+    },
+    "AEwyDQ": {
+        "en-US": ">Biolo's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Cientistas",
+        "es-ES": ">Equipo Sombrío Magistral de los Biólogos"
+    },
+    "AUwyDQ": {
+        "en-US": ">Maestro & Diva's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Maestros & Divas",
+        "es-ES": ">Equipo Sombrío Magistral de los Maestros & Divas"
+    },
+    "AkwyDQ": {
+        "en-US": ">Arch Mage's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Arcanos",
+        "es-ES": ">Equipo Sombrío Magistral de los Arcanos"
+    },
+    "A0wyDQ": {
+        "en-US": ">Elemental Master's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Elementalistas",
+        "es-ES": ">Equipo Sombrío Magistral de los Elementalistas"
+    },
+    "BEwyDQ": {
+        "en-US": ">Night Watch's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Guerrilheiros",
+        "es-ES": ">Equipo Sombrío Magistral de los Guerrilleros"
+    },
+    "BUwyDQ": {
+        "en-US": ">Spirit Handler's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Animistas",
+        "es-ES": ">Equipo Sombrío Magistral de los Animistas"
+    },
+    "BkwyDQ": {
+        "en-US": ">Oriental Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais Orientais",
+        "es-ES": ">Equipo Sombrío Magistral Oriental"
+    },
+    "B0wyDQ": {
+        "en-US": ">Sky Emperor's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Mestres Celestiais",
+        "es-ES": ">Equipo Sombrío Magistral de los Emperadores Celestiales"
+    },
+    "CEwyDQ": {
+        "en-US": ">Hyper Novice's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais dos Hiperaprendizes",
+        "es-ES": ">Equipo Sombrío Magistral de los Hiperprincipiantes"
+    },
+    "CUwyDQ": {
+        "en-US": ">Alitea's Masterful Shadow Equipment",
+        "pt-BR": ">Equipamentos Sombrios Magistrais de Alitea",
+        "es-ES": ">Equipo Sombrío Magistral de Alitea"
     }
 }

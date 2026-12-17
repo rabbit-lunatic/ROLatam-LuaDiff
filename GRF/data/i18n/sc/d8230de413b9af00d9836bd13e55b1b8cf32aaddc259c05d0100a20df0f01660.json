@@ -127,7 +127,7 @@
     "OaEH": {
         "en-US": "[Benjamin]\nMy Mammi said that she's fallen in love with a book written by ^FF0000'Oliver Hilpert'^000000 of Schwartzwald: ^FF0000'The Crow of the Fate,'^000000 but I didn't have a chance of even looking at it!",
         "pt-BR": "[Benjamin]\nMinha Mammi disse que se apaixonou por um livro escrito por ^FF0000'Oliver Hilpert'^000000 de Schwartzwald: ^FF0000'O Corvo do Destino'^000000, mas nem tive chance de dar uma olhada nele",
-        "es-ES": "[Benjamin]\nMi Mammi dijo que se había enamorado de un libro titulado ^FF0000El cuervo del destino^000000, escrito por un tal ^FF0000Oliver Hilpert^000000 de Schwarzwald, ¡pero no he tenido la oportunidad de hojearlo siquiera!"
+        "es-ES": "[Benjamin]\nMi Mammi dijo que se había enamorado de un libro titulado ^FF0000El cuervo del destino^000000, escrito por un tal ^FF0000Oliver Hilpert^000000 de Schwartzwald, ¡pero no he tenido la oportunidad de hojearlo siquiera!"
     },
     "OqEH": {
         "en-US": "^660000The Crow of the Fate^000000?",
@@ -277,7 +277,7 @@
     "V6EH": {
         "en-US": "[{0}]\nAhchoo! Thanks to you, I couldn't find it from the library. So I travelled all the way up to Schwartzwald... Ahchoo!",
         "pt-BR": "[{0}]\nAtchim! Não consegui encontrá-lo na biblioteca. Tive que ir até Schwartzwald... Atchim!",
-        "es-ES": "[{0}]\n¡Achís! Por tu culpa, no pude encontrarlo en la biblioteca. Así que tuve que ir hasta Schwarzwald... ¡Achís!"
+        "es-ES": "[{0}]\n¡Achís! Por tu culpa, no pude encontrarlo en la biblioteca. Así que tuve que ir hasta Schwartzwald... ¡Achís!"
     },
     "WKEH": {
         "en-US": "^660000Feeling angry at him, you exaggerate a fit of sneezing which you have had for quite a while.^000000",
@@ -287,12 +287,12 @@
     "WaEH": {
         "en-US": "[Benjamin]\nOh... you did?\nHehehe, you're more reliable than I thought. Thanks for the book... Wait, does that mean I have to go up to Schwartzwald to return this? Man!",
         "pt-BR": "[Benjamin]\nOh... é mesmo?\nHehehe, você é mais confiável do que pensei. Obrigado pelo livro... Espere, isso quer dizer que tenho que ir até Schwartzwald para devolvê-lo? Puxa!",
-        "es-ES": "[Benjamin]\n¿Eh? ¿Lo lograste?\nJe, je, je, eres más confiable de lo que pensé. Gracias por el libro. Espera, entonces, ¿tengo que subir hasta Schwarzwald para devolverlo? Oh, no..."
+        "es-ES": "[Benjamin]\n¿Eh? ¿Lo lograste?\nJe, je, je, eres más confiable de lo que pensé. Gracias por el libro. Espera, entonces, ¿tengo que subir hasta Schwartzwald para devolverlo? Oh, no..."
     },
     "WqEH": {
         "en-US": "[Benjamin]\n...No, I can do anything as long as it's for Mammi. Heh heh, you're a kind adventurer. Thanks.\nWas it cold up there? I guess it is since Schwartzwald is located up north from here.",
         "pt-BR": "[Benjamin]\n...Tudo bem, posso fazer qualquer coisa pela Mammi. Hehe, você é um grande viajante. Obrigado.\nPassou frio por lá? Deve ter passado, Schwartzwald fica bem ao norte.",
-        "es-ES": "[Benjamin]\n¡No! Haré lo que sea por Mammi. Je, je, eres muy amable, trotamundos. Gracias.\n¿Hacía frío allí? Supongo que sí, ya que Schwarzwald se encuentra hacia el norte."
+        "es-ES": "[Benjamin]\n¡No! Haré lo que sea por Mammi. Je, je, eres muy amable, trotamundos. Gracias.\n¿Hacía frío allí? Supongo que sí, ya que Schwartzwald se encuentra hacia el norte."
     },
     "W6EH": {
         "en-US": "[{0}]\n..................",
@@ -617,7 +617,7 @@
     "m6EH": {
         "en-US": "[Curator Guys]\nHaha... But I have bad news for you.\nThe book has become so popular that you can't even find it from Schwartzwald, the author's country.",
         "pt-BR": "[Bibliotecário]\nHaha... Mas tenho más notícias para você.\nO livro se tornou tão popular que nem mesmo em Schwartzwald, a terra natal do autor, é possível encontrá-lo.",
-        "es-ES": "[Curadores]\nJa, ja... Pero tengo malas noticias.\nEl libro se volvió tan popular que ni siquiera se puede encontrar en Schwarzwald, el país del autor."
+        "es-ES": "[Curadores]\nJa, ja... Pero tengo malas noticias.\nEl libro se volvió tan popular que ni siquiera se puede encontrar en Schwartzwald, el país del autor."
     },
     "nKEH": {
         "en-US": "[Curator Guys]\nWe tried to get a hold of the book, but it was too late. It'll take a while for the next editon to be published, so why don't you read a different book for now?",
@@ -627,7 +627,7 @@
     "naEH": {
         "en-US": "[Curator Guys]\nIf you are not busy and really want to read the book, I have a suggestion: try Juno Library.\nYou can find every book published in Schwartzwald from that library. Chances are, you'll find it there.",
         "pt-BR": "[Bibliotecário]\nSe não estiver ocupado e quiser mesmo ler o livro, tenho uma sugestão: tente na Biblioteca de Juno.\nEla tem um exemplar de cada livro publicado em Schwartzwald. Você deve encontrar esse livro lá.",
-        "es-ES": "[Curadores]\nPero... si tienes un poco de tiempo y realmente deseas leer el libro, te sugiero buscarlo en la biblioteca de Juno.\nEn esa biblioteca, encontrarás todos los libros publicados en Schwarzwald. Si tienes suerte, estará disponible allí."
+        "es-ES": "[Curadores]\nPero... si tienes un poco de tiempo y realmente deseas leer el libro, te sugiero buscarlo en la biblioteca de Juno.\nEn esa biblioteca, encontrarás todos los libros publicados en Schwartzwald. Si tienes suerte, estará disponible allí."
     },
     "nqEH": {
         "en-US": "[Curator Guys]\nWell, Juno is quite far from here, but if you're really enthusiastic about reading such a popular book, it should be worthwile.",
@@ -1017,7 +1017,7 @@
     "66EH": {
         "en-US": "^660000It was an indescribable dream: a burning laboratory in an unknown place in Schwartzwald.\nYou try to think hard, but can't figure out what the dream meant.^000000",
         "pt-BR": "^660000Era um sonho indescritível: um laboratório em chamas, em algum lugar desconhecido de Schwartzwald.\nVocê tenta se concentrar, mas não entende o que o sonho significa.^000000",
-        "es-ES": "^660000Era un sueño difícil de explicar: un laboratorio en llamas en un lugar desconocido de Schwarzwald.\nLo piensas un buen rato, pero no consigues descifrar el significado del sueño.^000000"
+        "es-ES": "^660000Era un sueño difícil de explicar: un laboratorio en llamas en un lugar desconocido de Schwartzwald.\nLo piensas un buen rato, pero no consigues descifrar el significado del sueño.^000000"
     },
     "7KEH": {
         "en-US": "^660000You carefully open the book again, but nothing happens.^000000",
@@ -1152,7 +1152,7 @@
     "BqIH": {
         "en-US": "A recently acclaimed young author,\nJean Cadoc's new series 'Please Save My Water' has been ranked at the top for the most checked-out book in libraries.\n'Please Save My Water' is about a girl called Ujer who was blessed by Mother Nature.\nHer father left a will on his deathbed to 'protect the water' against the evil,\nand she is fighting against a group of evil villains that are contaminating nature so that she can purify the water.\nThis book will be soon selected as an essential academic book of the Schwartzwald Republic for promoting morality and\npromoting environmental protection throughout the nation.",
         "pt-BR": "A nova série da aclamada e jovem autora Jean Cadoc,\n'Salve Minha Água', chegou ao primeiro lugar em vendas e retiradas em bibliotecas.\n'Salve Minha Água' conta a história de Ujer,\numa garota abençoada pela Mãe Natureza.\nSeu pai, ao morrer, a encarregou de 'proteger a água' contra o mal,\ne ela luta contra um grupo de vilões que\ncontaminam a natureza, para que ela possa purificar a água.\nEste livro deve ser selecionado como um livro acadêmico essencial\npela República de Schwartzwald, por\npromover a moralidade e a proteção ambiental.",
-        "es-ES": "¡Protege mi agua! es una nueva y aclamada novela\npublicada por un joven y prometedor autor, Jean Cadoc, y se ha situado a la cabeza de los libros más pedidos en las bibliotecas.\nLa novela ¡Protege mi agua! se centra en Ujer, una niña bendecida por la madre naturaleza.\nDespués de que su padre le encomendara la misión de proteger el agua contra el mal en su lecho de muerte,\nUjer se ve envuelta en una lucha contra malvados villanos que intentan contaminar el agua y evitar que pueda purificarla.\nSe espera que el libro sea seleccionado como una obra de lectura fundamental en el sistema educativo de la República de Schwarzwald\npor promover las buenas costumbres y la protección del medioambiente."
+        "es-ES": "¡Protege mi agua! es una nueva y aclamada novela\npublicada por un joven y prometedor autor, Jean Cadoc, y se ha situado a la cabeza de los libros más pedidos en las bibliotecas.\nLa novela ¡Protege mi agua! se centra en Ujer, una niña bendecida por la madre naturaleza.\nDespués de que su padre le encomendara la misión de proteger el agua contra el mal en su lecho de muerte,\nUjer se ve envuelta en una lucha contra malvados villanos que intentan contaminar el agua y evitar que pueda purificarla.\nSe espera que el libro sea seleccionado como una obra de lectura fundamental en el sistema educativo de la República de Schwartzwald\npor promover las buenas costumbres y la protección del medioambiente."
     },
     "B6IH": {
         "en-US": "Einbech Mine Collapsed (2)",
@@ -1882,7 +1882,7 @@
     "mKIH": {
         "en-US": "^660000Suddenly a flash of light stings your eyes. A few seconds later, you open your eyes and find that you are somewhere in Schwartzwald.^000000",
         "pt-BR": "^660000De repente, um clarão de luz atinge seus olhos. Alguns segundos depois, você os abre e descobre que está em algum lugar de Schwartzwald.^000000",
-        "es-ES": "^660000De pronto, un destello atraviesa tus ojos. Unos segundos después, abres los ojos y descubres que estás en algún lugar de Schwarzwald.^000000"
+        "es-ES": "^660000De pronto, un destello atraviesa tus ojos. Unos segundos después, abres los ojos y descubres que estás en algún lugar de Schwartzwald.^000000"
     },
     "maIH": {
         "en-US": "^660000You aren't alone: you can now clearly see the man and woman who escaped the laboratory.^000000",

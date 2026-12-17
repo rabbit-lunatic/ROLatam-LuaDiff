@@ -1,57 +1,57 @@
 {
     "QFUgDg": {
         "en-US": "Completion Card Exchange Agent",
-        "pt-BR": "Trocador de Cartões Comemorativos de Leitura Completa",
+        "pt-BR": "Negociante de Cartões",
         "es-ES": "Encargado de canje de tarjetas conmemorativas de lectura completa"
     },
     "QVUgDg": {
-        "en-US": "[Exchange Agent]\nHello!\nAre you enjoying Fantasy Book?\nCollect <ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> to exchange them for various items.",
-        "pt-BR": "[Funcionário]\nOlá.\nEstá se divertindo com o Livro de Ilusões?\nVocê pode juntar <ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> e trocar por vários itens.",
-        "es-ES": "[Encargado]\n¡Hola!\n¿Estás disfrutando de Libro de Ilusiones?\nPuedes reunir <ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> y canjearlas por diversos objetos."
+        "en-US": "[Exchange Agent]\nHello!\nAre you enjoying Fantasy Book?\nCollect <ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> to exchange them for various items.",
+        "pt-BR": "[Negociante]\nOlá.\nEstá se divertindo com os Livros Fantáticos?\nVocê pode juntar <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>.",
+        "es-ES": "[Encargado]\n¡Hola!\n¿Estás disfrutando de Libro de Ilusiones?\nPuedes reunir <ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> y canjearlas por diversos objetos."
     },
     "QlUgDg": {
         "en-US": "View Exchange Items.",
-        "pt-BR": "Ver itens disponíveis para troca.",
+        "pt-BR": "Trocar Cartão Fantástico.",
         "es-ES": "Ver los objetos disponibles para canje."
     },
     "Q1UgDg": {
         "en-US": "Thank you.",
-        "pt-BR": "Obrigado.",
+        "pt-BR": "Agradeço, mas não.",
         "es-ES": "Gracias."
     },
     "RFUgDg": {
         "en-US": "[Exchange Agent]\nWe've prepared some useful items for you.",
-        "pt-BR": "[Funcionário]\nPreparamos vários itens úteis para você.",
+        "pt-BR": "[Negociante]\nPreparamos vários itens úteis para você.",
         "es-ES": "[Encargado]\nEstos son los objetos útiles que preparamos para ustedes."
     },
     "RVUgDg": {
         "en-US": "[Exchange Agent]\nYou can also exchange them for special souvenirs, so be sure to check those out, too.",
-        "pt-BR": "[Funcionário]\nTambém é possível trocar por lembranças especiais. Não deixe de conferir!",
+        "pt-BR": "[Negociante]\nTambém é possível trocar por lembranças especiais. Não deixe de conferir!",
         "es-ES": "[Encargado]\nTambién puedes canjear recuerdos especiales, ¡así que no olvides echarles un vistazo!"
     },
     "RlUgDg": {
         "en-US": "Special Souvenir Exchange Agent",
-        "pt-BR": "Trocador de Lembranças Especiais",
+        "pt-BR": "Negociante de Lembrancinhas",
         "es-ES": "Encargado de canje de recuerdos especiales"
     },
     "R1UgDg": {
         "en-US": "[Exchange Agent]\nHello!\nAre you enjoying Fantasy Book?\nBy experiencing Fantasy Book, you can obtain belongings of characters from the stories, right?",
-        "pt-BR": "[Funcionário]\nOlá.\nEstá se divertindo com o Livro de Ilusões?\nAo vivenciar as histórias do Livro de Ilusões, você pode obter os pertences dos personagens, não é?",
+        "pt-BR": "[Negociante]\nOlá.\nEstá se divertindo com os Livros Fantásticos?\nAo vivenciar as histórias do Livro Fantástico, você pode obter os pertences dos personagens, sabia?",
         "es-ES": "[Encargado]\n¡Hola!\n¿Estás disfrutando de Libro de Ilusiones?\nAl vivir las historias de Libro de Ilusiones, puedes conseguir las pertenencias de sus personajes, ¿verdad?"
     },
     "SFUgDg": {
-        "en-US": "[Exchange Agent]\nHow about some adorable dolls you can obtain by exchanging <ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>, <ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM>, and various characters' belongings?",
-        "pt-BR": "[Funcionário]\nQue tal trocar <ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM>, <ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> e os pertences dos personagens por bonequinhos adoráveis?",
-        "es-ES": "[Encargado]\n¿Qué te parecen las adorables muñecas que puedes conseguir a cambio de <ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM>, <ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> y las pertenencias de cada personaje?"
+        "en-US": "[Exchange Agent]\nHow about some adorable dolls you can obtain by exchanging <ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM>, <ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM>, and various characters' belongings?",
+        "pt-BR": "[Negociante]\nQue tal trocar <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>, <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\ne os pertences dos personagens por bonequinhos adoráveis?",
+        "es-ES": "[Encargado]\n¿Qué te parecen las adorables muñecas que puedes conseguir a cambio de <ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM>, <ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> y las pertenencias de cada personaje?"
     },
     "SVUgDg": {
         "en-US": "[Exchange Agent]\nWe also have \"Protagonist Buff\" merchandise that makes you feel like the protagonist is always by your side, cheering you on.",
-        "pt-BR": "[Funcionário]\nTambém temos produtos de 'Bônus do Protagonista' que fazem você sentir que o protagonista está sempre ao seu lado, torcendo por você.",
+        "pt-BR": "[Negociante]\nTambém temos produtos de 'Bônus do Protagonista' que fazem você sentir que o protagonista está sempre ao seu lado, torcendo por você.",
         "es-ES": "[Encargado]\nTambién tenemos artículos especiales de \"Mejora del protagonista\" que te harán sentir que el protagonista siempre está a tu lado para animarte."
     },
     "SlUgDg": {
         "en-US": "[Exchange Agent]\nHere's your chance to show everyone you're the biggest fan of this genre! Show your love for your favorite characters!",
-        "pt-BR": "[Funcionário]\nEsta é sua chance de mostrar a todos que você é o maior fã do gênero! Mostre seu amor pelos personagens!",
+        "pt-BR": "[Negociante]\nEsta é sua chance de mostrar a todos que você é fã do gênero! Mostre seu amor pelos personagens!",
         "es-ES": "[Encargado]\n¡Es tu oportunidad de demostrar que eres el mayor fanático de este género! ¡Demuestra cuánto quieres a tus personajes favoritos!"
     },
     "S1UgDg": {
@@ -60,54 +60,54 @@
         "es-ES": "Ver las miniaturas."
     },
     "TFUgDg": {
-        "en-US": "Protagonist Buff Merchandise",
-        "pt-BR": "Produtos de Bônus do Protagonista",
-        "es-ES": "Artículos de Mejora del protagonista"
+        "en-US": "Main Character Buff Merchandise",
+        "pt-BR": "Ver Bônus do Protagonista.",
+        "es-ES": "Ver bonificación del protagonista."
     },
     "TVUgDg": {
         "en-US": "[Exchange Agent]\nI'm so happy to show you these adorable Mini-Mes!",
-        "pt-BR": "[Funcionário]\nÉ um prazer apresentar estas miniaturas adoráveis a vocês.",
+        "pt-BR": "[Negociante]\nÉ um prazer apresentar estas miniaturas adoráveis a vocês.",
         "es-ES": "[Encargado]\nMe alegra mucho poder mostrarles estas adorables miniaturas."
     },
     "TlUgDg": {
-        "en-US": "[Exchange Agent]\nWould you like a Protagonist Buff from your favorite book?\nYou can exchange Completion Card, bookmarks, and characters' belongings for one.",
-        "pt-BR": "[Funcionário]\nQuer receber o Bônus do Protagonista do seu livro favorito?\nVocê pode trocar o Cartão Comemorativo de Leitura Completa, marcadores de página e itens pessoais dos personagens por ele.",
+        "en-US": "[Exchange Agent]\nWould you like a Main Character Buff from your favorite book?\nYou can exchange Completion Card, bookmarks, and characters' belongings for one.",
+        "pt-BR": "[Negociante]\nQuer receber o Bônus do Protagonista do seu livro favorito?\nVocê pode trocar o Cartão Fantástico, Marcador Fantástico e itens pessoais dos personagens por ele.",
         "es-ES": "[Encargado]\n¿Quieres obtener la mejora del protagonista de tu libro favorito?\nPuedes conseguirla reuniendo Tarjeta conmemorativa de lectura completa, marcapáginas y objetos personales de los personajes para canjearlos."
     },
     "T1UgDg": {
         "en-US": "[Exchange Agent]\nThese are ^4D4DFFbuff items that can be used for 10 days^000000.\nEach book provides a different buff, so please keep that in mind when using them.",
-        "pt-BR": "[Funcionário]\nÉ um ^4D4DFFitem de bônus que pode ser usado por 10 dias^000000.\nCada livro oferece um bônus diferente, então tenha cuidado ao usar.",
+        "pt-BR": "[Negociante]\nÉ um ^4D4DFFitem de aluguel que pode ser usado por 10 dias^000000.\nCada livro oferece um bônus diferente, então tenha cuidado ao usar.",
         "es-ES": "[Encargado]\nEs un ^4D4DFFobjeto de mejora que puede usarse durante 10 días^000000.\nLas mejoras varían según el libro, así que tenlo en cuenta al usarlas."
     },
     "UFUgDg": {
         "en-US": "[Exchange Agent]\nHowever, you're carrying too many items right now.\nCould you clear some space in your inventory and come back?",
-        "pt-BR": "[Funcionário]\nMas parece que você está carregando itens demais.\nPode organizar seu inventário e voltar depois?",
+        "pt-BR": "[Negociante]\nMas parece que você está carregando itens demais.\nPode organizar seu inventário e voltar depois?",
         "es-ES": "[Encargado]\nPero ahora llevas demasiados objetos contigo.\n¿Podrías organizar tu inventario y volver después?"
     },
     "UVUgDg": {
-        "en-US": "Wealthy Young Lady's Buff Card",
-        "pt-BR": "Cartão de Bônus da Jovem Herdeira Rica",
-        "es-ES": "Tarjeta de mejora de la señorita adinerada"
+        "en-US": "[VR] Cientist Card",
+        "pt-BR": "[VR] Carta da Herdeira",
+        "es-ES": "[VR] Carta de la Heredera"
     },
     "UlUgDg": {
-        "en-US": "A Scientist's Buff Card",
-        "pt-BR": "Cartão de Bônus de um Cientista",
-        "es-ES": "Tarjeta de mejora de cierto científico"
+        "en-US": "[VR] Rebel Card",
+        "pt-BR": "[VR] Carta do Cientista",
+        "es-ES": "[VR] Carta del Científico"
     },
     "U1UgDg": {
-        "en-US": "Fiery Captain's Buff Card",
-        "pt-BR": "Cartão de Bônus da Capitã Ardente",
-        "es-ES": "Tarjeta de mejora de la capitana apasionada"
+        "en-US": "[VR] Botanist Card",
+        "pt-BR": "[VR] Carta da Rebelde",
+        "es-ES": "[VR] Carta de la Rebelde"
     },
     "VFUgDg": {
-        "en-US": "Plant Enthusiast's Buff Card",
-        "pt-BR": "Cartão de Bônus do Entusiasta de Plantas",
-        "es-ES": "Tarjeta de mejora del amante de las plantas"
+        "en-US": "[VR] Botanist Card",
+        "pt-BR": "[VR] Carta do Botânico",
+        "es-ES": "[VR] Carta del Botánico"
     },
     "VVUgDg": {
-        "en-US": "[Exchange Agent]\nYou've selected the Wealthy Young Lady's Buff Card from <ITEM>[Fantasy Book 001]<INFO>101522</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Four-Leaf Clover Bookmark]<INFO>1000932</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
-        "pt-BR": "[Funcionário]\nVocê selecionou o Cartão de Bônus da Jovem Herdeira Rica de <ITEM>[Livro de Ilusões 001]<INFO>101522</INFO></ITEM>.\nOs materiais necessários para a troca são:\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcador de Trevo de Quatro Folhas]<INFO>1000932</INFO></ITEM> 20 unidades\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
-        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de la señorita adinerada de <ITEM>[Libro de Ilusiones 001]<INFO>101522</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas de trébol de cuatro hojas]<INFO>1000932</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
+        "en-US": "[Exchange Agent]\nYou've selected the Wealthy Young Lady's Buff Card from <ITEM>[Fantasy Book 001]<INFO>101522</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Four-Leaf Clover Bookmark]<INFO>1000932</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
+        "pt-BR": "[Negociante]\nVocê selecionou a <ITEM>[Carta da Herdeira]<INFO>101522</INFO></ITEM>.\nOs materiais necessários para a troca são:\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Marca-Página de Trevos]<INFO>1000932</INFO></ITEM>\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
+        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de la señorita adinerada de <ITEM>[Libro de Ilusiones 001]<INFO>101522</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas de trébol de cuatro hojas]<INFO>1000932</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
     },
     "VlUgDg": {
         "en-US": "I'll exchange them.",
@@ -121,13 +121,13 @@
     },
     "WFUgDg": {
         "en-US": "[Exchange Agent]\nI hope this will be helpful to you, dear reader.\nPlease note that it can be used for 10 days from the moment of exchange.\nHere's your Wealthy Young Lady's Buff Card.",
-        "pt-BR": "[Funcionário]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está seu Cartão de Bônus da Jovem Herdeira Rica.",
+        "pt-BR": "[Negociante]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está a sua Carta da Herdeira.",
         "es-ES": "[Encargado]\nEspero que te sea de ayuda.\nRecuerda que puedes usarla durante 10 días a partir del momento del canje.\nAquí tienes la Tarjeta de mejora de la señorita adinerada que solicitaste."
     },
     "WVUgDg": {
-        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Four-Leaf Clover Bookmark]<INFO>1000932</INFO></ITEM> 20",
-        "pt-BR": "[Funcionário]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcador de Trevo de Quatro Folhas]<INFO>1000932</INFO></ITEM> 20 unidades.",
-        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas de trébol de cuatro hojas]<INFO>1000932</INFO></ITEM> 20 unidades."
+        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Four-Leaf Clover Bookmark]<INFO>1000932</INFO></ITEM> 20",
+        "pt-BR": "[Negociante]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Marca-Página de Trevos]<INFO>1000932</INFO></ITEM>",
+        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas de trébol de cuatro hojas]<INFO>1000932</INFO></ITEM> 20 unidades."
     },
     "WlUgDg": {
         "en-US": "[Exchange Agent]\nOf course. Take your time deciding.",
@@ -135,93 +135,93 @@
         "es-ES": "[Encargado]\nPor supuesto. Elige con cuidado."
     },
     "W1UgDg": {
-        "en-US": "[Exchange Agent]\nYou've selected A Scientist's Buff Card from <ITEM>[Fantasy Book 002]<INFO>101523</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[White Handkerchief]<INFO>1000998</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
-        "pt-BR": "[Funcionário]\nVocê selecionou o Cartão de Bônus de um Cientista de <ITEM>[Livro de Ilusões 002]<INFO>101523</INFO></ITEM>.\nOs materiais necessários para a troca são:\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Lenço Branco]<INFO>1000998</INFO></ITEM> 20 unidades\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
-        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de cierto científico de <ITEM>[Libro de Ilusiones 002]<INFO>101523</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Pañuelo blanco]<INFO>1000998</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
+        "en-US": "[Exchange Agent]\nYou've selected A Scientist's Buff Card from <ITEM>[Fantasy Book 002]<INFO>101523</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[White Handkerchief]<INFO>1000998</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
+        "pt-BR": "[Negociante]\nVocê selecionou a <ITEM>[Carta do Cientista]<INFO>101523</INFO></ITEM>.\nOs materiais necessários para a troca são:\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Lenço Branco]<INFO>1000998</INFO></ITEM>\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
+        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de cierto científico de <ITEM>[Libro de Ilusiones 002]<INFO>101523</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Pañuelo Blanco]<INFO>1000998</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
     },
     "XFUgDg": {
         "en-US": "[Exchange Agent]\nI hope this will be helpful to you, dear reader.\nPlease note that it can be used for 10 days from the moment of exchange.\nHere's your A Scientist's Buff Card.",
-        "pt-BR": "[Funcionário]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está seu Cartão de Bônus de um Cientista.",
+        "pt-BR": "[Negociante]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está a sua Carta do Cientista.",
         "es-ES": "[Encargado]\nEspero que te sea de ayuda.\nRecuerda que puedes usarla durante 10 días a partir del momento del canje.\nAquí tienes la Tarjeta de mejora de cierto científico que solicitaste."
     },
     "XVUgDg": {
-        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[White Handkerchief]<INFO>1000998</INFO></ITEM> 20",
-        "pt-BR": "[Funcionário]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Lenço Branco]<INFO>1000998</INFO></ITEM> 20 unidades.",
-        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Pañuelo blanco]<INFO>1000998</INFO></ITEM> 20 unidades."
+        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[White Handkerchief]<INFO>1000998</INFO></ITEM> 20",
+        "pt-BR": "[Negociante]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Lenço Branco]<INFO>1000998</INFO></ITEM>",
+        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Pañuelo Blanco]<INFO>1000998</INFO></ITEM> 20 unidades."
     },
     "XlUgDg": {
-        "en-US": "[Exchange Agent]\nYou've selected the Fiery Captain's Buff Card from <ITEM>[Fantasy Book 003]<INFO>101524</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Reading Record]<INFO>1000927</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
-        "pt-BR": "[Funcionário]\nVocê selecionou o Cartão de Bônus da Capitã Ardente de <ITEM>[Livro de Ilusões 003]<INFO>101524</INFO></ITEM>.\nOs materiais necessários para a troca são:\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de Leitura]<INFO>1000927</INFO></ITEM> 20 unidades\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
-        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de la capitana apasionada de <ITEM>[Libro de Ilusiones 003]<INFO>101524</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de lectura]<INFO>1000927</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
+        "en-US": "[Exchange Agent]\nYou've selected the Fiery Captain's Buff Card from <ITEM>[Fantasy Book 003]<INFO>101524</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Reading Record]<INFO>1000927</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
+        "pt-BR": "[Negociante]\nVocê selecionou a <ITEM>[Carta da Rebelde]<INFO>101524</INFO></ITEM>.\nOs materiais necessários para a troca são:\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Registro de Leitura]<INFO>1000927</INFO></ITEM>\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
+        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora de la capitana apasionada de <ITEM>[Libro de Ilusiones 003]<INFO>101524</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de Lectura]<INFO>1000927</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
     },
     "X1UgDg": {
         "en-US": "[Exchange Agent]\nI hope this will be helpful to you, dear reader.\nPlease note that it can be used for 10 days from the moment of exchange.\nHere's your Fiery Captain's Buff Card.",
-        "pt-BR": "[Funcionário]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está seu Cartão de Bônus da Capitã Ardente.",
+        "pt-BR": "[Negociante]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está a sua Carta da Rebelde.",
         "es-ES": "[Encargado]\nEspero que te sea de ayuda.\nRecuerda que puedes usarla durante 10 días a partir del momento del canje.\nAquí tienes la Tarjeta de mejora de la capitana apasionada que solicitaste."
     },
     "YFUgDg": {
-        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Reading Record]<INFO>1000927</INFO></ITEM> 20",
-        "pt-BR": "[Funcionário]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de Leitura]<INFO>1000927</INFO></ITEM> 20 unidades.",
-        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de lectura]<INFO>1000927</INFO></ITEM> 20 unidades."
+        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Reading Record]<INFO>1000927</INFO></ITEM> 20",
+        "pt-BR": "[Negociante]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Registro de Leitura]<INFO>1000927</INFO></ITEM>",
+        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Registro de Lectura]<INFO>1000927</INFO></ITEM> 20 unidades."
     },
     "YVUgDg": {
-        "en-US": "[Exchange Agent]\nYou've selected the Plant Enthusiast's Buff Card from <ITEM>[Fantasy Book 004]<INFO>101525</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Mini Cannon Kit]<INFO>1000931</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
-        "pt-BR": "[Funcionário]\nVocê selecionou o Cartão de Bônus do Entusiasta de Plantas de <ITEM>[Livro de Ilusões 004]<INFO>101525</INFO></ITEM>.\nOs materiais necessários para a troca são:\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de Mini Canhão]<INFO>1000931</INFO></ITEM> 20 unidades\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
-        "es-ES": "[Encargado]\nElegiste la Tarjeta de mejora del amante de las plantas de <ITEM>[Libro de Ilusiones 004]<INFO>101525</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de mini cañón]<INFO>1000931</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
+        "en-US": "[Exchange Agent]\nYou've selected the Plant Enthusiast's Buff Card from <ITEM>[Fantasy Book 004]<INFO>101525</INFO></ITEM>.\nThe required exchange materials are as follows:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Mini Cannon Kit]<INFO>1000931</INFO></ITEM> 20\nWould you like to exchange them? The item can be used for 10 days from the moment of exchange.",
+        "pt-BR": "[Negociante]\nVocê selecionou a <ITEM>[Carta do Botânico]<INFO>101525</INFO></ITEM>.\nOs materiais necessários para a troca são:\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Kit de Mini Canhão]<INFO>1000931</INFO></ITEM>\nDeseja realizar a troca? O item pode ser usado por 10 dias a partir do momento da troca.",
+        "es-ES": "[Encargado]\nElegiste <ITEM>[Carta del Botánico]<INFO>101525</INFO></ITEM>.\nLos materiales necesarios para el canje son los siguientes:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de mini cañón]<INFO>1000931</INFO></ITEM> 20 unidades\n¿Quieres realizar el canje? Podrás usarla durante 10 días a partir del momento del canje."
     },
     "YlUgDg": {
         "en-US": "[Exchange Agent]\nI hope this will be helpful to you, dear reader.\nPlease note that it can be used for 10 days from the moment of exchange.\nHere's your Plant Enthusiast's Buff Card.",
-        "pt-BR": "[Funcionário]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está seu Cartão de Bônus do Entusiasta de Plantas.",
+        "pt-BR": "[Negociante]\nEspero que seja útil para você, leitor.\nO item pode ser usado por 10 dias a partir do momento da troca. Lembre-se disso.\nAqui está a sua Carta do Botânico.",
         "es-ES": "[Encargado]\nEspero que te sea de ayuda.\nRecuerda que puedes usarla durante 10 días a partir del momento del canje.\nAquí tienes la Tarjeta de mejora del amante de las plantas que solicitaste."
     },
     "Y1UgDg": {
-        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Book Completion Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Book Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Mini Cannon Kit]<INFO>1000931</INFO></ITEM> 20",
-        "pt-BR": "[Funcionário]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n<ITEM>[Cartão Comemorativo de Leitura Completa do Livro de Ilusões]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcador do Livro de Ilusões]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de Mini Canhão]<INFO>1000931</INFO></ITEM> 20 unidades.",
-        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta conmemorativa de lectura completa del Libro de Ilusiones]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas del Libro de Ilusiones]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de mini cañón]<INFO>1000931</INFO></ITEM> 20 unidades."
+        "en-US": "[Exchange Agent]\nIt looks like you don't have enough exchange materials.\nLet me remind you what you need:\n<ITEM>[Fantasy Reading Card]<INFO>1000925</INFO></ITEM> 10\n<ITEM>[Fantasy Bookmark]<INFO>1000924</INFO></ITEM> 10\n<ITEM>[Mini Cannon Kit]<INFO>1000931</INFO></ITEM> 20",
+        "pt-BR": "[Negociante]\nParece que você não tem materiais suficientes para a troca.\nVou informar novamente os itens necessários.\n10x <ITEM>[Cartão Fantástico]<INFO>1000925</INFO></ITEM>\n10x <ITEM>[Marcador Fantástico]<INFO>1000924</INFO></ITEM>\n20x <ITEM>[Kit de Mini Canhão]<INFO>1000931</INFO></ITEM>",
+        "es-ES": "[Encargado]\nParece que no tienes suficientes materiales para el canje.\nTe recordaré los materiales necesarios:\n<ITEM>[Tarjeta Fantástica]<INFO>1000925</INFO></ITEM> 10 unidades\n<ITEM>[Marcapáginas Fantástico]<INFO>1000924</INFO></ITEM> 10 unidades\n<ITEM>[Kit de mini cañón]<INFO>1000931</INFO></ITEM> 20 unidades."
     },
     "ZFUgDg": {
         "en-US": "[Exchange Agent]\nWe also have exchange items exclusive to Completion Card, so be sure to check those out, too.",
-        "pt-BR": "[Funcionário]\nTambém temos itens disponíveis exclusivamente para troca por Cartão Comemorativo de Leitura Completa. Não deixe de conferir!",
+        "pt-BR": "[Negociante]\nTambém temos itens disponíveis exclusivamente para troca por Cartão Fantástico. Não deixe de conferir!",
         "es-ES": "[Encargado]\nTambién tenemos objetos exclusivos que puedes canjear por Tarjeta conmemorativa de lectura completa, así que no olvides echarles un vistazo."
     },
     "ZVUgDg": {
         "en-US": "Fantasy Book Manager",
-        "pt-BR": "Administrador do Livro de Ilusões",
-        "es-ES": "Administrador del Libro de Ilusiones"
+        "pt-BR": "Gerente Fantástico",
+        "es-ES": "Administrador Fantástico"
     },
     "ZlUgDg": {
         "en-US": "[Fantasy Book Manager]\nI'm so glad Fantasy Book came along.\nEven a low-ranking mage like me has something to do now!",
-        "pt-BR": "[Administrador do Livro de Ilusões]\nNem imagina como estou feliz com a chegada do Livro de Ilusões.\nAgora até um mago de nível baixo como eu tem trabalho, não é?",
+        "pt-BR": "[Gerente Fantástico]\nNem imagina como estou feliz com a chegada dos Livros Fantásticos.\nAgora até um mago de nível baixo como eu tem trabalho, não é?",
         "es-ES": "[Administrador del Libro de Ilusiones]\n¡No sabes cuánto me alegra que exista el Libro de Ilusiones!\nGracias a eso, hasta los magos de bajo rango como yo tenemos trabajo."
     },
     "Z1UgDg": {
         "en-US": "[Fantasy Book Manager]\nEven the Magic Tower in Geffen supports Fantasy Book so that low-ranking mages like me can find work.",
-        "pt-BR": "[Administrador do Livro de Ilusões]\nA Torre dos Magos de Geffen também apoia o Livro de Ilusões para que magos de nível baixo como eu possam conseguir emprego.",
+        "pt-BR": "[Gerente Fantástico]\nA Torre dos Magos de Geffen também apoia o Livro Fantástico para que magos de nível baixo como eu possam conseguir emprego.",
         "es-ES": "[Administrador del Libro de Ilusiones]\nIncluso la Torre de Magia de Geffen apoya al Libro de Ilusiones para que los magos de bajo rango como yo podamos conseguir trabajo."
     },
     "aFUgDg": {
         "en-US": "[Fantasy Book Manager]\nPlease let us know if you find any Fantasy Book that aren't working.\nThey can stop functioning if they run out of magical energy.",
-        "pt-BR": "[Administrador do Livro de Ilusões]\nSe encontrar algum Livro de Ilusões que não esteja funcionando, avise.\nEle pode parar de funcionar se ficar sem energia mágica.",
+        "pt-BR": "[Gerente Fantástico]\nSe encontrar algum Livro Fantástico que não esteja funcionando, avise.\nEle pode parar de funcionar se ficar sem energia mágica.",
         "es-ES": "[Administrador del Libro de Ilusiones]\nAvísame si encuentras algún Libro de Ilusiones que no funcione.\nPuede dejar de funcionar si se queda sin energía mágica."
     },
     "aVUgDg": {
         "en-US": "[Fantasy Book Manager]\nWe recharge their magical energy regularly, so that shouldn't happen.",
-        "pt-BR": "[Administrador do Livro de Ilusões]\nMas isso não deve acontecer, pois recarregamos a energia mágica regularmente.",
+        "pt-BR": "[Gerente Fantástico]\nMas isso não deve acontecer, pois recarregamos a energia mágica regularmente.",
         "es-ES": "[Administrador del Libro de Ilusiones]\nAunque eso no debería pasar, porque recargamos su energía mágica periódicamente."
     },
     "alUgDg": {
         "en-US": "Librarian Seoa",
-        "pt-BR": "Bibliotecária Seo-ah",
+        "pt-BR": "Bibliotecária Selena",
         "es-ES": "Bibliotecaria Seoah"
     },
     "a1UgDg": {
         "en-US": "[Librarian Seoa]\nWith the library expansion, we've rearranged some of our existing books.",
-        "pt-BR": "[Bibliotecária Seo-ah]\nCom a ampliação da biblioteca, a disposição dos livros antigos mudou um pouco.",
+        "pt-BR": "[Bibliotecária Selena]\nCom a ampliação da biblioteca, a disposição dos livros antigos mudou um pouco.",
         "es-ES": "[Bibliotecaria Seoah]\nTras la ampliación de la biblioteca, hemos cambiado un poco la ubicación de los libros que ya teníamos."
     },
     "bFUgDg": {
         "en-US": "[Librarian Seoa]\nThe existing crafting recipes and monster encyclopedias have been moved to the bookshelves on the 2nd floor.",
-        "pt-BR": "[Bibliotecária Seo-ah]\nAs receitas de fabricação e os catálogos de monstros foram transferidos para as estantes do 2º andar.",
+        "pt-BR": "[Bibliotecária Selena]\nAs receitas de fabricação e os catálogos de monstros foram transferidos para as estantes do 2º andar.",
         "es-ES": "[Bibliotecaria Seoah]\nLas recetas de fabricación y los bestiarios que ya teníamos se encuentran ahora en los estantes del 2.º piso. Tenlo en cuenta."
     },
     "bVUgDg": {
@@ -236,7 +236,7 @@
     },
     "b1UgDg": {
         "en-US": "[Librarian Naomi]\nYou'll find Fantasy Book on the central display stands on the 1st floor of the library.",
-        "pt-BR": "[Bibliotecária Naomi]\nOs Livros de Ilusões ficam disponíveis no suporte central do 1º andar da biblioteca.",
+        "pt-BR": "[Bibliotecária Naomi]\nOs Livros Fantásticos ficam disponíveis no suporte central do 1º andar da biblioteca.",
         "es-ES": "[Bibliotecaria Naomi]\nLos Libros de Ilusiones se encuentran en los atriles centrales del 1.er piso de la biblioteca. Tenlo en cuenta."
     },
     "cFUgDg": {
@@ -251,17 +251,17 @@
     },
     "clUgDg": {
         "en-US": "About Fantasy Book",
-        "pt-BR": "Sobre o Livro de Ilusões",
+        "pt-BR": "Sobre os Livros Fantásticos",
         "es-ES": "Acerca del Libro de Ilusiones"
     },
     "c1UgDg": {
         "en-US": "How to Experience Fantasy Book",
-        "pt-BR": "Como vivenciar o Livro de Ilusões",
+        "pt-BR": "Como vivenciar os Livros",
         "es-ES": "Cómo vivir las historias del Libro de Ilusiones"
     },
     "dFUgDg": {
         "en-US": "[Librarian Melanie]\nFantasy Book, or more precisely, Fantasy Experience Books, are storybooks that let you experience virtual adventures.",
-        "pt-BR": "[Bibliotecária Melanie]\nO Livro de Ilusões, mais precisamente uma coletânea de experiências ilusórias, é um livro de histórias que permite vivenciar experiências virtuais.",
+        "pt-BR": "[Bibliotecária Melanie]\nO Livro Fantástico, mais precisamente uma coletânea de experiências fantásticas, é um livro de histórias que permite vivenciar experiências de Viagem Realista.",
         "es-ES": "[Bibliotecaria Melanie]\nEl Libro de Ilusiones, cuyo nombre completo es Libro de Experiencias Ilusorias, es un libro de historias que permite vivir experiencias virtuales."
     },
     "dVUgDg": {
@@ -276,12 +276,12 @@
     },
     "d1UgDg": {
         "en-US": "[Librarian Melanie]\nThat's what Fantasy Book is all about.\nIsn't it amazing to have storybooks you can experience firsthand?\nFind a story featuring your favorite character and join them on their journey.",
-        "pt-BR": "[Bibliotecária Melanie]\nE assim surgiu o Livro de Ilusões.\nNão é incrível poder vivenciar as histórias dos livros?\nEncontre a história do seu personagem favorito e acompanhe sua jornada.",
+        "pt-BR": "[Bibliotecária Melanie]\nE assim surgiu o Livro Fantástico.\nNão é incrível poder vivenciar as histórias dos livros?\nEncontre a história do seu personagem favorito e acompanhe sua jornada.",
         "es-ES": "[Bibliotecaria Melanie]\nAsí nació el Libro de Ilusiones.\n¿No es increíble poder vivir las historias de los libros en primera persona?\nBusca la historia de tu personaje favorito y acompáñalo en su aventura."
     },
     "eFUgDg": {
         "en-US": "[Librarian Melanie]\nSimply read the Fantasy Book displayed on the bookshelves in the center of the library.\nCheck the titles, and if one catches your interest, follow the instructions to experience the story.",
-        "pt-BR": "[Bibliotecária Melanie]\nBasta ler o Livro de Ilusões disponível na estante central da biblioteca.\nConfira o título e, se gostar, siga as instruções para vivenciar a história.",
+        "pt-BR": "[Bibliotecária Melanie]\nBasta ler o Livro Fantástico disponível na estante central da biblioteca.\nConfira o título e, se gostar, siga as instruções para vivenciar a história.",
         "es-ES": "[Bibliotecaria Melanie]\nSolo tienes que leer el Libro de Ilusiones que se encuentra en el atril central de la biblioteca.\nSi te gusta el título, sigue las instrucciones para vivir la experiencia."
     },
     "eVUgDg": {
@@ -291,12 +291,12 @@
     },
     "elUgDg": {
         "en-US": "Upcoming Releases",
-        "pt-BR": "Próximos Lançamentos",
+        "pt-BR": "Próx. Lançamentos",
         "es-ES": "Próximas publicaciones"
     },
     "e1UgDg": {
         "en-US": "^4D4DFF☆Coming This Summer!☆^000000",
-        "pt-BR": "^4D4DFF☆Lançamento previsto para o verão!☆^000000",
+        "pt-BR": "^4D4DFF¤ Previsto para o Verão ¤^000000",
         "es-ES": "^4D4DFF☆¡Próximamente en verano!☆^000000"
     },
     "fFUgDg": {
@@ -306,7 +306,7 @@
     },
     "fVUgDg": {
         "en-US": "Compiled by St. Capitolina Abbey",
-        "pt-BR": "Compilado pelo Mosteiro de Santa Capitolina",
+        "pt-BR": "Compilado pela Abadia de Santa Capitolina",
         "es-ES": "Compilado por el Monasterio de Santa Capitolina"
     },
     "flUgDg": {
@@ -331,12 +331,12 @@
     },
     "glUgDg": {
         "en-US": "<FONT SIZE = 15><B>Raising an Angeling</B></FONT>\n<FONT SIZE = 13><B>~Dreaming Poring~</B></FONT>",
-        "pt-BR": "<FONT SIZE = 15><B>Criando um Angeling</B></FONT>\n<FONT SIZE = 13><B>~Poring Sonhador~</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>Diário de Angeling</B></FONT>\n<FONT SIZE = 13><B>~Um Poring Sonhador~</B></FONT>",
         "es-ES": "<FONT SIZE = 15><B>Criando a un Angeling</B></FONT>\n<FONT SIZE = 13><B>~El Poring soñador~</B></FONT>"
     },
     "g1UgDg": {
         "en-US": "Written by Nilem",
-        "pt-BR": "Escrito por Nirem",
+        "pt-BR": "Escrito por Nillem",
         "es-ES": "Escrito por Nilem"
     },
     "hFUgDg": {

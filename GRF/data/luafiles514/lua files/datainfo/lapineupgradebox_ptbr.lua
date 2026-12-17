@@ -391,16 +391,16 @@ tblLapineUpgradeBox_string = {
 			NeedSource_String = "Ilusão do Vampiro"
 		},
 		Sakray_Fury = {
-			NeedSource_String = "Arma Pænitentia"
+			NeedSource_String = "Arma Paenitentia"
 		},
 		Sakray_Fury2 = {
-			NeedSource_String = "Arma Pænitentia"
+			NeedSource_String = "Arma Paenitentia"
 		},
 		Sakray_Regret = {
-			NeedSource_String = "Arma Pænitentia"
+			NeedSource_String = "Arma Paenitentia"
 		},
 		Sakray_Regret2 = {
-			NeedSource_String = "Arma Pænitentia"
+			NeedSource_String = "Arma Paenitentia"
 		},
 		Shadow_9_Refine_Hammer = {
 			NeedSource_String = "Equip. Sombrio"
@@ -506,6 +506,9 @@ tblLapineUpgradeBox_string = {
 		},
 		Vampire_Box_IL = {
 			NeedSource_String = "Ilusão do Vampiro"
+		},
+		E_Auto_Up = {
+			NeedSource_String = "Equipamento Automatron de Apoio"
 		}
 	}
 }

@@ -436,6 +436,8 @@ MsgStrID = {
 	MSI_PARTY_BOOKING_LIST = "/recruit : Open or close party recruit list window.",
 	MSI_PARTY_BOOKING_MAKE = "/organize 'Party name': Organize a new party.",
 	MSI_PARTY_BOOKING_REQURT = "/partyrecruit : Open or close party recruit window.",
+	MSI_PENALTY_DEBUFF_REMOVE_NPC_ON = "The NPC to remove the debuff marked on the minimap must be found by traveling to it yourself. When using teleportation, the location guide disappears.",
+	MSI_PENALTY_MAKE_PARTY = "While under a report penalty, joining or creating a party is prohibited, as is gaining experience from monsters and obtaining items.",
 	MSI_PRIVATE_CHAT = "Pessoal",
 	MSI_PVPINFO = "/pvpinfo : You can check your PVP Record and Score.",
 	MSI_Q = "/q : Leaves a Chat Room",
@@ -459,7 +461,5 @@ MsgStrID = {
 	MSI_ST_CHAT = "General Message",
 	MSI_WHERE = "/where: Display current loaction",
 	MSI_WHO = "/w or /who: Shows the number of current players connected.",
-	MSI_WINDOW = "/window : The window will stick to another when moving windows. On Off",
-	MSI_PENALTY_MAKE_PARTY = "While under a report penalty, joining or creating a party is prohibited, as is gaining experience from monsters and obtaining items.",
-	MSI_PENALTY_DEBUFF_REMOVE_NPC_ON = "The NPC to remove the debuff marked on the minimap must be found by traveling to it yourself. When using teleportation, the location guide disappears."
+	MSI_WINDOW = "/window : The window will stick to another when moving windows. On Off"
 }

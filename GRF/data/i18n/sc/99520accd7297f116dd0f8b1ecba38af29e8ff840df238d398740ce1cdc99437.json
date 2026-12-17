@@ -382,7 +382,7 @@
     "7C/FAQ": {
         "en-US": "[Masha]\nGood. Today's request is\nto go to the ^4D4DFFinn in Al De Baran^000000\nand deliver this ^4D4DFFSlightly Old Box^000000\nto the ^4D4DFFSheep^000000 working there.\nThat's your job.",
         "pt-BR": "[Masha]\nLegal! Para a tarefa de hoje...\nNa ^4D4DFFEstalagem de Al De Baran^000000,\na ^4D4DFFOvelhinha^000000 está trabalhando duro.\nPegue essa ^4D4DFFCaixa Desgastada^000000\ne leve-a para a Ovelhinha, por favor!",
-        "es-ES": "[Masha]\nBien. La solicitud de hoy es\nir a la ^4D4DFFposada en Aldebaran^000000\ny entregar esta ^4D4DFFCaja ligeramente vieja^000000\na las ^4D4DFFovejas^000000 que trabajan allí.\nEse es tu trabajo."
+        "es-ES": "[Masha]\nBien. La solicitud de hoy es\nir a la ^4D4DFFposada en Al De Baran^000000\ny entregar esta ^4D4DFFCaja ligeramente vieja^000000\na las ^4D4DFFovejas^000000 que trabajan allí.\nEse es tu trabajo."
     },
     "7S/FAQ": {
         "en-US": "[Masha]\nGood. Today's request is\ngo to ^4D4DFFthe spot next to the Kafra Employee in the north of Morroc^000000\nand deliver this ^4D4DFFSlightly Old Box^000000\nto the ^4D4DFFSheep^000000 working there.\nThat's your job.",
@@ -427,7 +427,7 @@
     "9S/FAQ": {
         "en-US": "[Masha]\nGood. Today's request is\nto go to ^4D4DFF^000000,\nto go to ^4D4DFFAl De Baran Clock Tower Floor 1^000000,\nkill 10 ^4D4DFFRidewords^000000 there and return,\nthen report the various changes you've seen\nto the ^4D4DFFSheep^000000 next to me.",
         "pt-BR": "[Masha]\nLegal! \nPara a tarefa de hoje...\nNo ^4D4DFFtérreo da Torre do Relógio^000000\nderrote 10 ^4D4DFFRideword^000000. Quando voltar,\nvocê pode falar com essa ^4D4DFFOvelhinha^000000 ao meu lado\npara testar todos os tipos de transformações.",
-        "es-ES": "[Masha]\nBien. La solicitud de hoy es\nir a ^4D4DFF^000000,\nir al ^4D4DFFpiso 1 de la Torre del reloj de Aldebaran^000000,\nmatar a 10^4D4DFFRideword^000000 allí y volver, y\nluego, informa sobre los diversos cambios que viste\na la ^4D4DFFoveja^000000 que está a mi lado."
+        "es-ES": "[Masha]\nBien. La solicitud de hoy es\nir a ^4D4DFF^000000,\nir al ^4D4DFFpiso 1 de la Torre del reloj de Al De Baran^000000,\nmatar a 10^4D4DFFRideword^000000 allí y volver, y\nluego, informa sobre los diversos cambios que viste\na la ^4D4DFFoveja^000000 que está a mi lado."
     },
     "9i/FAQ": {
         "en-US": "[Masha]\nGood. Today's request is\nto go to ^4D4DFFMorroc Sphinx Dungeon Floor 3^000000 and\nretrieve the ^4D4DFFSlightly Old Box^000000\nfrom ^4D4DFFMurian^000000, who's there on some long-term investigation.\nThat's your job.",
@@ -527,7 +527,7 @@
     "CTDFAQ": {
         "en-US": "[Masha]\nEh? Where's your Receipt?\nDid you throw it away on your way back?\nIt can be re-issued, so go to Al De Baran\nand ask the Sheep employee in the inn\nto re-issue your Receipt.",
         "pt-BR": "[Masha]\nO recibo...? Cadê ele?\nVocê perdeu por aí?\nPode ser emitido de novo em Al De Baran.\nVá até a Ovelhinha na Estalagem\npara receber um de volta.",
-        "es-ES": "[Masha]\n¿Eh? ¿Dónde está tu recibo?\n¿Lo tiraste al volver?\nSe puede emitir de nuevo; solo debes ir a Aldebaran\ny pedirle al empleado oveja en la posada\nque vuelva a emitir tu recibo."
+        "es-ES": "[Masha]\n¿Eh? ¿Dónde está tu recibo?\n¿Lo tiraste al volver?\nSe puede emitir de nuevo; solo debes ir a Al De Baran\ny pedirle al empleado oveja en la posada\nque vuelva a emitir tu recibo."
     },
     "CjDFAQ": {
         "en-US": "[Masha]\nEh? Where's your Receipt?\nDid you throw it away on your way back?\nIt can be re-issued, so go to Morroc\nand talk to the Sheep employee next to the Kafra Center\nto re-issue your Receipt.",

@@ -662,7 +662,7 @@
     "pLHyCQ": {
         "en-US": "[Shorty]\nHowever, it is said that ^0000CDZonda Staff^000000 are offering those services at Schwarzwald or Arunafeltz area, so you should not look for Kafra employees there.",
         "pt-BR": "[Baixinho]\nNo entanto, diz-se que ^0000CDFuncionário Zonda^000000 está oferecendo esses serviços na área de Schwartzwald ou Arunafeltz, portanto, você não deve procurar Funcionárias Kafra lá.",
-        "es-ES": "[Peque]\nSin embargo, se dice que ^0000CDZonda Staff^000000 están ofreciendo esos servicios en la zona de Schwarzwald o Arunafeltz, por lo que no deberías buscar empleados de Kafra allí."
+        "es-ES": "[Peque]\nSin embargo, se dice que ^0000CDZonda Staff^000000 están ofreciendo esos servicios en la zona de Schwartzwald o Arunafeltz, por lo que no deberías buscar empleados de Kafra allí."
     },
     "pbHyCQ": {
         "en-US": "[Shorty]\nPal, I have somewhere to go for a moment. Lena, whom we met before at Criatura Academy must have told Margarita that I was here.",
@@ -1057,7 +1057,7 @@
     "87HyCQ": {
         "en-US": "[Shorty]\nBut, since Morroc is where the Eden group is located, wouldn't it be okay to walk there yourself?",
         "pt-BR": "[Baixinho]\nMas, como Morroc é onde o Grupo do Éden está localizado, não seria bom ir até lá você mesmo?",
-        "es-ES": "[Peque]\nPero, ya que Morroc es donde se encuentra el grupo Edén, ¿no estaría bien ir andando hasta allí tú mismo?"
+        "es-ES": "[Peque]\nPero, ya que Morroc es donde se encuentra el Grupo del Edén, ¿no estaría bien ir andando hasta allí tú mismo?"
     },
     "9LHyCQ": {
         "en-US": "[Shorty]\nHere is the location, <NAVI>[Morroc Eden Group]<INFO>Morroc,206,285,000,0,</INFO></NAVI>.",
@@ -1247,7 +1247,7 @@
     "GbLyCQ": {
         "en-US": "[Shorty]\nIt is said that if you ride an airship, you can freely travel between Midgard, Arunafeltz, and Schwarzwald, but I think flying in the sky is the coolest thing.",
         "pt-BR": "[Baixinho]\nDizem que se você andar em um Aeroplano, poderá viajar livremente entre Midgard, Arunafeltz e Schwartzwald, mas acho que voar no céu é a coisa mais legal.",
-        "es-ES": "[Peque]\nSe dice que si montas en un dirigible, puedes viajar libremente entre Midgard, Arunafeltz y Schwarzwald, pero yo creo que volar por el cielo es lo más guay."
+        "es-ES": "[Peque]\nSe dice que si montas en un dirigible, puedes viajar libremente entre Midgard, Arunafeltz y Schwartzwald, pero yo creo que volar por el cielo es lo más guay."
     },
     "GrLyCQ": {
         "en-US": "[Shorty]\nIn Rune Midgard, it is said that there is an ^0000CDairport in Izlude^000000. I should have boarded the airship instead of going on an adventure when I disembarked at Izlude dock!",
@@ -2102,7 +2102,7 @@
     "xLLyCQ": {
         "en-US": "[Shorty]\n^0000CDMidgard Continent^000000 is said to have the greatest influence from the three kingdoms of Arunafeltz, Schwarzwald, and Rune-Midgard. Each continent can be easily accessed by airship.",
         "pt-BR": "[Baixinho]\n^0000CDDiz-se que o Continente de Midgard^000000 tem a maior influência dos três reinos de Arunafeltz, Schwartzwald e Rune-Midgard. Cada continente pode ser facilmente acessado por Aeroplano.",
-        "es-ES": "[Peque]\n^0000CDSe dice que el continente de Midgard^000000 tiene la mayor influencia de los tres reinos de Arunafeltz, Schwarzwald y Rune-Midgard. Se puede acceder fácilmente a cada continente en dirigible."
+        "es-ES": "[Peque]\n^0000CDSe dice que el continente de Midgard^000000 tiene la mayor influencia de los tres reinos de Arunafeltz, Schwartzwald y Rune-Midgard. Se puede acceder fácilmente a cada continente en dirigible."
     },
     "xbLyCQ": {
         "en-US": "[Shorty]\n^0000CDRune Midgard^000000 is a kingdom ruled by seven royal families, and magical powers prevail.",
@@ -2112,7 +2112,7 @@
     "xrLyCQ": {
         "en-US": "[Shorty]\nThe capital is Prontera, the satellite city of Izlude, Geffen where wizards gather, Payon to the east, Alberta the main port, Aldebaran where the clock tower is located, and Morroc.",
         "pt-BR": "[Baixinho]\nA capital é Prontera, a cidade satélite de Izlude, Geffen, onde os magos se reúnem, Payon a leste, Alberta, o porto principal, Al De Baran, onde fica a torre do relógio, e Morroc.",
-        "es-ES": "[Peque]\nLa capital es Prontera, la ciudad satélite Izlude, Geffen donde se reúnen los magos, Payon al este, Alberta el puerto principal, Aldebaran donde se encuentra la torre del reloj, y Morroc."
+        "es-ES": "[Peque]\nLa capital es Prontera, la ciudad satélite Izlude, Geffen donde se reúnen los magos, Payon al este, Alberta el puerto principal, Al De Baran donde se encuentra la torre del reloj, y Morroc."
     },
     "x7LyCQ": {
         "en-US": "[Shorty]\nWe met in Izlude, in the Kingdom of Rune-Midgard. Don't you remember? Also Payon, where Salty is, and Pharos, where I left. They're all in Rune-Midgards.",
@@ -2132,7 +2132,7 @@
     "yrLyCQ": {
         "en-US": "[Shorty]\n^0000CDSchwarzwald^000000 Republic. As you can tell from the name, there is a president. The capital, Juno, is floating in the air, so it would be a good idea to go there once. It must be spectacular.",
         "pt-BR": "[Baixinho]\nRepública ^0000CDSchwartzwald(0). Como você pode ver pelo nome, há um presidente. A capital, Juno, está flutuando no ar, portanto, seria uma boa ideia ir até lá uma vez. Deve ser espetacular.",
-        "es-ES": "[Peque]\n^0000CDSchwarzwald^000000 República. Como se puede deducir del nombre, hay un presidente. La capital, Yuno, está flotando en el aire, así que sería una buena idea ir allí una vez. Debe ser espectacular."
+        "es-ES": "[Peque]\n^0000CDSchwartzwald^000000 República. Como se puede deducir del nombre, hay un presidente. La capital, Yuno, está flotando en el aire, así que sería una buena idea ir allí una vez. Debe ser espectacular."
     },
     "y7LyCQ": {
         "en-US": "[Shorty]\nAnd there is Lighthalzen, where the headquarters of the huge company Reckenberg is located, the mining town of Einbroch and Einbech, where there are mines, and the country town of Hugel.",
@@ -2202,7 +2202,7 @@
     "2LLyCQ": {
         "en-US": "[Shorty]\nUh, I know this place. They said they would send it to you if you went through the area east of Morroc or if you talked to the Cathand agent of the Eden group.",
         "pt-BR": "[Baixinho]\nEu conheço esse lugar. Eles disseram que o enviariam para você se você passasse pela área a leste de Morroc ou se falasse com o agente Pata de Gato do Grupo do Éden.",
-        "es-ES": "[Peque]\nConozco este lugar. Dijeron que te lo enviarían si pasabas por la zona al este de Morroc o si hablabas con el agente Cathand del grupo Edén."
+        "es-ES": "[Peque]\nConozco este lugar. Dijeron que te lo enviarían si pasabas por la zona al este de Morroc o si hablabas con el agente Cathand del Grupo del Edén."
     },
     "2bLyCQ": {
         "en-US": "[Shorty]\nThey say you can meet people you can't see anywhere else.",
@@ -2247,7 +2247,7 @@
     "4bLyCQ": {
         "en-US": "[Shorty]\nFrom what I heard, ^0000CDArunafeltz^000000 is also noisy, so if you're looking for adventure, it might be a good idea to go there. Really! If you get a chance, try visiting the Presidential Residence in Schwarzwald.",
         "pt-BR": "[Baixinho]\nPelo que ouvi, ^0000CDArunafeltz^000000 também é barulhento, portanto, se estiver procurando por aventura, pode ser uma boa ideia ir para lá. De verdade! Se tiver uma chance, tente visitar a Residência Presidencial em Schwartzwald.",
-        "es-ES": "[Peque]\nPor lo que he oído, ^0000CDArunafeltz^000000 también es ruidoso, así que si buscas aventuras, quizá sea buena idea ir allí. De verdad. Si tienes oportunidad, intenta visitar la Residencia Presidencial de Schwarzwald."
+        "es-ES": "[Peque]\nPor lo que he oído, ^0000CDArunafeltz^000000 también es ruidoso, así que si buscas aventuras, quizá sea buena idea ir allí. De verdad. Si tienes oportunidad, intenta visitar la Residencia Presidencial de Schwartzwald."
     },
     "4rLyCQ": {
         "en-US": "[Shorty]\nIf you want to know more about the quest and recent events,\nYou might want to check out the official website.\nSeriously.",
@@ -2282,7 +2282,7 @@
     "6LLyCQ": {
         "en-US": "[Shorty]\nIt must be the egg festival season! Round eggs! I have round eggs too! They say you can see the egg festival if you go to Juno in Schwarzwald. We're going to the egg festival, right? Right?",
         "pt-BR": "[Baixinho]\nDeve ser a época do festival do ovo! Ovos redondos! Eu também tenho ovos redondos! Dizem que você pode ver o festival do ovo se for a Juno em Schwartzwald. Estamos indo para o festival do ovo, certo? Não é?",
-        "es-ES": "[Peque]\n¡Debe ser la temporada del festival del huevo! ¡Huevos redondos! ¡Yo también tengo huevos redondos! Dicen que puedes ver el festival del huevo si vas a Juno en Schwarzwald. Vamos al festival del huevo, ¿verdad? ¿Verdad?"
+        "es-ES": "[Peque]\n¡Debe ser la temporada del festival del huevo! ¡Huevos redondos! ¡Yo también tengo huevos redondos! Dicen que puedes ver el festival del huevo si vas a Juno en Schwartzwald. Vamos al festival del huevo, ¿verdad? ¿Verdad?"
     },
     "6bLyCQ": {
         "en-US": "[Shorty]\nFlowers... A spring flower festival where flowers fall like rain... Have you ever seen flower petals falling? Prontera will be in full bloom... It must be pretty~ Don't you want to go too?",
@@ -3392,7 +3392,7 @@
     "xrPyCQ": {
         "en-US": "[Shorty]\nAre you a super novice? You can raise it in various ways depending on which direction you want to grow.\nYou can go to <NAVI>[Aldebaran : Tzerero]<INFO>aldebaran,114,63,000,0,</INFO></NAVI> for more information.",
         "pt-BR": "[Baixinho]\nVocê é um Superaprendiz? Você pode criá-lo de várias maneiras, dependendo da direção em que deseja crescer.\nVocê pode ir para <NAVI>[Al De Baran : Tzerero]<INFO>aldebaran,114,63,000,0,</INFO></NAVI> para obter mais informações.",
-        "es-ES": "[Peque]\n¿Eres superprincipiante? Puedes subirlo de varias formas dependiendo de la dirección en la que quieras crecer.\nPuedes ir a <NAVI>[Aldebaran : Tzerero]<INFO>aldebaran,114,63,000,0,</INFO></NAVI> para más información."
+        "es-ES": "[Peque]\n¿Eres superprincipiante? Puedes subirlo de varias formas dependiendo de la dirección en la que quieras crecer.\nPuedes ir a <NAVI>[Al De Baran : Tzerero]<INFO>aldebaran,114,63,000,0,</INFO></NAVI> para más información."
     },
     "x7PyCQ": {
         "en-US": "[Shorty]\nWell? Now, don't you know everything?",
@@ -3502,7 +3502,7 @@
     "3LPyCQ": {
         "en-US": "[Shorty]\nHave you joined the Eden group? Let's ask ^0000CD<Sprakki>^000000 on the first floor of the Academy.",
         "pt-BR": "[Baixinho]\nVocê entrou para o Grupo do Éden? Vamos perguntar a ^0000CD<Sprakki>^000000 no primeiro andar da Academia.",
-        "es-ES": "[Peque]\n¿Te has unido al grupo Edén? Preguntemos a ^0000CD<Sprakki>^000000 en el primer piso de la Academia."
+        "es-ES": "[Peque]\n¿Te has unido al Grupo del Edén? Preguntemos a ^0000CD<Sprakki>^000000 en el primer piso de la Academia."
     },
     "3bPyCQ": {
         "en-US": "[Shorty]\nWhen you are ready to receive the request, Talk to ^0000CD<Sprakki>^000000.",
@@ -3717,7 +3717,7 @@
     "B7TyCQ": {
         "en-US": "[Shorty]\nIt must be happy egg festival season! A round egg! I'm round too! It is said that you can see the egg festival if you go to Juno in Schwarzwald. Are we going to the egg festival? Right?",
         "pt-BR": "[Baixinho]\nDeve ser a época do festival do ovo feliz! Um ovo redondo! Eu também sou redondo! Dizem que você pode ver o festival do ovo se for a Juno, em Schwartzwald. Estamos indo para o festival do ovo? Não é?",
-        "es-ES": "[Peque]\n¡Debe ser la temporada del festival del huevo feliz! ¡Un huevo redondo! ¡Yo también soy redondo! Se dice que puedes ver el festival del huevo si vas a Juno en Schwarzwald. ¿Vamos al festival del huevo? ¿Verdad?"
+        "es-ES": "[Peque]\n¡Debe ser la temporada del festival del huevo feliz! ¡Un huevo redondo! ¡Yo también soy redondo! Se dice que puedes ver el festival del huevo si vas a Juno en Schwartzwald. ¿Vamos al festival del huevo? ¿Verdad?"
     },
     "CLTyCQ": {
         "en-US": "[Shorty]\nFlowers... A spring flower festival where flowers fall like rain... Have you ever seen petals falling from the sun? Prontera will be in full bloom.. It will be pretty. Do you want to go too?",

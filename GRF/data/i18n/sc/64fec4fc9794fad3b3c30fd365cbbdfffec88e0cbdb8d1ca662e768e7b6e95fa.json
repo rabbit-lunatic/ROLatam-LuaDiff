@@ -196,8 +196,8 @@
     },
     "B/Z2DQ": {
         "en-US": "Iris: To get from here to Schwarzwald, we have to pass through the Magic City Geffen, right?",
-        "pt-BR": "Iris: para ir daqui até Schwarzwald, precisamos passar obrigatoriamente pela cidade mágica de Geffen, certo?",
-        "es-ES": "Iris: ¿Quieres decir que, para ir de aquí a Schwarzwald, hay que pasar obligatoriamente por la ciudad mágica de Geffen?"
+        "pt-BR": "Iris: para ir daqui até Schwartzwald, precisamos passar obrigatoriamente pela cidade mágica de Geffen, certo?",
+        "es-ES": "Iris: ¿Quieres decir que, para ir de aquí a Schwartzwald, hay que pasar obligatoriamente por la ciudad mágica de Geffen?"
     },
     "CPZ2DQ": {
         "en-US": "Lydia: Yes...",
@@ -206,12 +206,12 @@
     },
     "CfZ2DQ": {
         "en-US": "Lydia: The Mjolnir Mountains, which are known to be treacherous, lie between Prontera and Schwarzwald...",
-        "pt-BR": "Lydia: Entre Prontera e Schwarzwald ficam as montanhas de Mjolnir, famosas por serem perigosas...",
-        "es-ES": "Lydia: Entre Prontera y Schwarzwald se encuentran las montañas Mjolnir, famosas por lo escarpadas que son..."
+        "pt-BR": "Lydia: Entre Prontera e Schwartzwald ficam as montanhas de Mjolnir, famosas por serem perigosas...",
+        "es-ES": "Lydia: Entre Prontera y Schwartzwald se encuentran las montañas Mjolnir, famosas por lo escarpadas que son..."
     },
     "CvZ2DQ": {
         "en-US": "Seth: The mountain terrain is extremely rough. And with rapids flowing through the valleys, unless you take an airship,",
-        "pt-BR": "Seth: O terreno é muito acidentado, e ainda há correntezas fortes nos vales. A menos que peguemos uma aeronave.",
+        "pt-BR": "Seth: O terreno é muito acidentado, e ainda há correntezas fortes nos vales. A menos que peguemos um aeroplano.",
         "es-ES": "Seth: El terreno es muy accidentado. Y, con los torrentes que corren por los valles, a menos que tomemos una aeronave..."
     },
     "C/Z2DQ": {
@@ -501,7 +501,7 @@
     },
     "RPZ2DQ": {
         "en-US": "[Captain Ferlock]\nOf course. What do you take me, Ferlock, the great airship captain who is nothing without his sense of responsibility, for? As soon as we reached the ground, I sent out rescue workers.",
-        "pt-BR": "[Capitão Ferlock]\nÉ claro. Por quem você me toma, o grande capitão Ferlock da aeronave, que praticamente é a própria responsabilidade? Assim que chegamos ao solo, enviei equipes de resgate.",
+        "pt-BR": "[Capitão Ferlock]\nÉ claro. Por quem você me toma, o grande capitão Ferlock do aeroplano, que praticamente é a própria responsabilidade? Assim que chegamos ao solo, enviei equipes de resgate.",
         "es-ES": "[Capitán Ferlock]\nPor supuesto. ¿Por quién me tomas, al gran capitán del aeronave Ferlock, que sin responsabilidad no sería nada? En cuanto aterrizamos, envié equipos de rescate."
     },
     "RfZ2DQ": {
@@ -606,7 +606,7 @@
     },
     "WfZ2DQ": {
         "en-US": "[Captain Ferlock]\nWhat?! It was blown up along with the airship?",
-        "pt-BR": "[Capitão Ferlock]\nO quê?! Explodiu junto com a aeronave?",
+        "pt-BR": "[Capitão Ferlock]\nO quê?! Explodiu junto com o aeroplano?",
         "es-ES": "[Capitán Ferlock]\n¿¡Qué?! ¿¡Explotó en pedazos junto con el dirigible?!"
     },
     "WvZ2DQ": {
@@ -726,7 +726,7 @@
     },
     "cfZ2DQ": {
         "en-US": "[Graduate Student]\nIn the middle of the crash, the professor and seniors spotted the cavern and jumped off the airship, then excitedly went down, calling it a new discovery.",
-        "pt-BR": "[Pós-graduando]\nBem no meio da queda, o professor e os veteranos descobriram uma cavidade e pularam da aeronave, animados dizendo que era uma nova descoberta.",
+        "pt-BR": "[Pós-graduando]\nBem no meio da queda, o professor e os veteranos descobriram uma cavidade e pularam do aeroplano, animados dizendo que era uma nova descoberta.",
         "es-ES": "[Estudiante de posgrado]\nEn plena caída, el profesor y los veteranos descubrieron una cavidad, saltaron de la aeronave y bajaron entusiasmados diciendo que era un nuevo hallazgo."
     },
     "cvZ2DQ": {
@@ -881,7 +881,7 @@
     },
     "kPZ2DQ": {
         "en-US": "[Startled Resident]\nWhat in the world is going on? Did you see that just now too?",
-        "pt-BR": "[Morador assustado]\nO que foi isso? Você também acabou de ver?",
+        "pt-BR": "[Morador Assustado]\nO que foi isso? Você também acabou de ver?",
         "es-ES": "[Habitante sobresaltado]\n¿Qué ha pasado aquí? ¿Tú también lo has visto hace un momento?"
     },
     "kfZ2DQ": {
@@ -891,32 +891,32 @@
     },
     "kvZ2DQ": {
         "en-US": "[Startled Resident]\nWhat? Did you not come from that fallen ship?",
-        "pt-BR": "[Morador assustado]\nO quê? Você não veio naquele navio que caiu?",
+        "pt-BR": "[Morador Assustado]\nO quê? Você não veio naquele navio que caiu?",
         "es-ES": "[Habitante sobresaltado]\n¿Qué dices? ¿No has venido porque esa nave se cayó?"
     },
     "k/Z2DQ": {
         "en-US": "[Startled Resident]\nA huge ship fell from the sky. Is that the airship? Or something? Anyway, that, is it not?",
-        "pt-BR": "[Morador assustado]\nUm navio enorme caiu do céu. É aquela tal aeronave? Ou algo assim? De todo modo, não é isso?",
+        "pt-BR": "[Morador Assustado]\nUm navio enorme caiu do céu. É aquele tal aeroplano? Ou algo assim? De todo modo, não é isso?",
         "es-ES": "[Habitante sobresaltado]\nDel cielo cayó una nave enorme. ¿Eso es la aeronave esa? ¿O cómo se llamaba? En cualquier caso, ¿no es eso?"
     },
     "lPZ2DQ": {
         "en-US": "[Startled Resident]\nWith a ship that big, there must have been a lot of people on board, so I wonder if many of them were hurt.",
-        "pt-BR": "[Morador assustado]\nSe um navio tão grande assim caiu, deve haver muita gente a bordo. Será que não se feriram muito?",
+        "pt-BR": "[Morador Assustado]\nSe um navio tão grande assim caiu, deve haver muita gente a bordo. Será que não se feriram muito?",
         "es-ES": "[Habitante sobresaltado]\nSi es una nave tan grande, debía de haber mucha gente a bordo. No sé si habrá muchos heridos."
     },
     "lfZ2DQ": {
         "en-US": "[Startled Resident]\nThere was a huge explosion sound, and I am too scared to go, so should brave people not go and help?",
-        "pt-BR": "[Morador assustado]\nEu ouvi um estrondo enorme de explosão e fiquei com medo de ir até lá. Pessoas corajosas não deveriam ir ajudar?",
+        "pt-BR": "[Morador Assustado]\nEu ouvi um estrondo enorme de explosão e fiquei com medo de ir até lá. Pessoas corajosas não deveriam ir ajudar?",
         "es-ES": "[Habitante sobresaltado]\nSe oyó una gran explosión. Yo tengo demasiado miedo para ir, así que ¿no deberían ir personas valientes a ayudar?"
     },
     "lvZ2DQ": {
         "en-US": "[Startled Resident]\nAh! Ah!! Come to think of it, after I heard the explosion, it looked like a small ship also fell toward 11 o'clock.",
-        "pt-BR": "[Morador assustado]\nAh! Ah!! Pensando bem, depois que ouvi o som da explosão, parece que um pequeno navio também caiu na direção das 11 horas.",
+        "pt-BR": "[Morador Assustado]\nAh! Ah!! Pensando bem, depois que ouvi o som da explosão, parece que um pequeno navio também caiu na direção das 11 horas.",
         "es-ES": "[Habitante sobresaltado]\n¡Ah! ¡Ah! Ahora que lo pienso, después de oírse la explosión, me pareció que una nave pequeña también caía hacia las 11 en punto."
     },
     "l/Z2DQ": {
         "en-US": "[Startled Resident]\nShips falling from the sky... This truly is a frightening world.",
-        "pt-BR": "[Morador assustado]\nNavios caindo do céu... que mundo realmente assustador..",
+        "pt-BR": "[Morador Assustado]\nNavios caindo do céu... que mundo realmente assustador..",
         "es-ES": "[Habitante sobresaltado]\nCaen naves del cielo... Qué mundo tan aterrador, de verdad..."
     },
     "mPZ2DQ": {
@@ -951,17 +951,17 @@
     },
     "nvZ2DQ": {
         "en-US": "Airship Restaurant Manager",
-        "pt-BR": "Gerente do restaurante da aeronave",
+        "pt-BR": "Gerente do Restaurante",
         "es-ES": "Gerente del restaurante de la aeronave"
     },
     "n/Z2DQ": {
         "en-US": "[Airship Restaurant Manager]\nAhem, ahem...\nI was going to share the fate of the ship, which was like part of my own body... but I alone survived...",
-        "pt-BR": "[Gerente do restaurante da aeronave]\nHmm, hmm..\nEu tentei compartilhar o destino do navio, que era como parte de mim... mas só eu sobrevivi...",
+        "pt-BR": "[Gerente do Restaurante]\nHmm, hmm..\nEu tentei compartilhar o destino do navio, que era como parte de mim... mas só eu sobrevivi...",
         "es-ES": "[Gerente del restaurante de la aeronave]\nHmm, hmm...\nPensaba compartir el destino de la nave, que era como mi propio cuerpo... Pero solo yo he sobrevivido..."
     },
     "oPZ2DQ": {
         "en-US": "[Airship Restaurant Manager]\nAm I unemployed now?",
-        "pt-BR": "[Gerente do restaurante da aeronave]\nSerá que agora estou desempregado?",
+        "pt-BR": "[Gerente do Restaurante]\nSerá que agora estou desempregado?",
         "es-ES": "[Gerente del restaurante de la aeronave]\n¿Ahora estoy en paro?"
     },
     "ofZ2DQ": {

@@ -1,11 +1,11 @@
 tb_cashshop_banner = {
 	[1] = {
 		"00_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/es/news/event/102?type=ACTIVE"
+		"https://ro.gnjoyamericas.com/es/event/dec26roulette"
 	},
 	[2] = {
 		"01_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/es/event/nov26roulette"
+		"https://ro.gnjoyamericas.com/es/news/notice/464"
 	},
 	[3] = {
 		"02_Cashshop_Banner.bmp",
@@ -17,18 +17,10 @@ tb_cashshop_banner = {
 	},
 	[5] = {
 		"04_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/es/news/event/103?type=ACTIVE"
+		"https://ro.gnjoyamericas.com/es/news/notice/433"
 	},
 	[6] = {
 		"05_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/es/news/notice/443"
-	},
-	[7] = {
-		"06_Cashshop_Banner.bmp",
-		"https://ro.gnjoyamericas.com/es/news/notice/433"
-	},
-	[8] = {
-		"07_Cashshop_Banner.bmp",
 		"https://ro.gnjoyamericas.com/es/news/event/92?type=ACTIVE"
 	}
 }

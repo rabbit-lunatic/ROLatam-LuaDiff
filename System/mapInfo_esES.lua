@@ -228,9 +228,9 @@ mapTbl_string = {
 		}
 	},
 	["1@ge_sn.rsw"] = {
-		displayName = "Torneo Nocturno",
+		displayName = "Arena Nocturna",
 		signName = {
-			mainTitle = "Torneo Nocturno"
+			mainTitle = "Arena Nocturna"
 		}
 	},
 	["1@ge_st.rsw"] = {
@@ -601,9 +601,9 @@ mapTbl_string = {
 		}
 	},
 	["1@tre.rsw"] = {
-		displayName = "Barco hundido sospechoso",
+		displayName = "Barco Hundido",
 		signName = {
-			mainTitle = "Barco hundido sospechoso"
+			mainTitle = "Barco Hundido"
 		}
 	},
 	["1@uns.rsw"] = {
@@ -613,31 +613,31 @@ mapTbl_string = {
 		}
 	},
 	["1@vrcas.rsw"] = {
-		displayName = "Libro de Ilusiones - Palacio Lilium",
+		displayName = "Libros Fantásticos - Palacio Lilium",
 		signName = {
 			mainTitle = "Palacio Lilium",
-			subTitle = "Libro de Ilusiones - 001"
+			subTitle = "Libro Fantástico - 001"
 		}
 	},
 	["1@vrev.rsw"] = {
-		displayName = "Libro de Ilusiones - Laboratorio Secreto de Amicitia",
+		displayName = "Libros Fantásticos - Laboratorio Secreto de Amicitia",
 		signName = {
 			mainTitle = "Laboratorio Secreto de Amicitia",
-			subTitle = "Libro de Ilusiones - 003"
+			subTitle = "Libro Fantástico - 003"
 		}
 	},
 	["1@vrgen.rsw"] = {
-		displayName = "Libro de Ilusiones - Instituto de Investigación Genética",
+		displayName = "Libros Fantásticos - Instituto de Investigación Genética",
 		signName = {
 			mainTitle = "Instituto de Investigación Genética",
-			subTitle = "Libro de Ilusiones - 004"
+			subTitle = "Libro Fantástico - 004"
 		}
 	},
 	["1@vrsn.rsw"] = {
 		displayName = "La base secreta del Dr. Eggman",
 		signName = {
 			mainTitle = "Base secreta",
-			subTitle = "Libros fantásticos - Sonic"
+			subTitle = "Libros Fantásticos - Sonic"
 		}
 	},
 	["1@xm_d.rsw"] = {
@@ -775,9 +775,9 @@ mapTbl_string = {
 		}
 	},
 	["5@tower.rsw"] = {
-		displayName = "ÿltima planta de la Torre infinita",
+		displayName = "Última planta de la Torre infinita",
 		signName = {
-			mainTitle = "ÿltima planta de la Torre infinita"
+			mainTitle = "Última planta de la Torre infinita"
 		}
 	},
 	["6@thts.rsw"] = {
@@ -925,47 +925,47 @@ mapTbl_string = {
 		displayName = "Centro de cambio de clase a Alquimista"
 	},
 	["alde_dun01.rsw"] = {
-		displayName = "Torre del reloj de Aldebaran, piso subterráneo 1",
+		displayName = "Torre del reloj de Al De Baran, piso subterráneo 1",
 		signName = {
 			mainTitle = "Torre del reloj, piso subterráneo 1",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["alde_dun02.rsw"] = {
-		displayName = "Torre del reloj de Aldebaran, piso subterráneo 2",
+		displayName = "Torre del reloj de Al De Baran, piso subterráneo 2",
 		signName = {
 			mainTitle = "Torre del reloj, piso subterráneo 2",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["alde_dun03.rsw"] = {
-		displayName = "Torre del reloj de Aldebaran, piso subterráneo 3",
+		displayName = "Torre del reloj de Al De Baran, piso subterráneo 3",
 		signName = {
 			mainTitle = "Torre del reloj, piso subterráneo 3",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["alde_dun04.rsw"] = {
-		displayName = "Torre del reloj de Aldebaran, piso subterráneo 4",
+		displayName = "Torre del reloj de Al De Baran, piso subterráneo 4",
 		signName = {
 			mainTitle = "Torre del reloj, piso subterráneo 4",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["alde_gld.rsw"] = {
-		displayName = "Luina, la ciudad satélite de Aldebaran",
+		displayName = "Luina, la ciudad satélite de Al De Baran",
 		signName = {
 			mainTitle = "Luina",
-			subTitle = "Ciudad satélite de Aldebaran"
+			subTitle = "Ciudad satélite de Al De Baran"
 		}
 	},
 	["aldeba_in.rsw"] = {
-		displayName = "Interior de Aldebaran"
+		displayName = "Interior de Al De Baran"
 	},
 	["aldebaran.rsw"] = {
-		displayName = "Aldebaran, la ciudad fronteriza",
+		displayName = "Al De Baran, la ciudad fronteriza",
 		signName = {
-			mainTitle = "Aldebaran",
+			mainTitle = "Al De Baran",
 			subTitle = "Ciudad fronteriza en el reino de Rune-Midgarts"
 		}
 	},
@@ -1393,17 +1393,17 @@ mapTbl_string = {
 		}
 	},
 	["c_tower1.rsw"] = {
-		displayName = "Torre del Reloj de Aldebaran, piso 1",
+		displayName = "Torre del Reloj de Al De Baran, piso 1",
 		signName = {
 			mainTitle = "Torre del Reloj, piso 1",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["c_tower2.rsw"] = {
-		displayName = "Torre del Reloj de Aldebaran, piso 2",
+		displayName = "Torre del Reloj de Al De Baran, piso 2",
 		signName = {
 			mainTitle = "Torre del Reloj, piso 2",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["c_tower2_.rsw"] = {
@@ -1414,10 +1414,10 @@ mapTbl_string = {
 		}
 	},
 	["c_tower3.rsw"] = {
-		displayName = "Torre del Reloj de Aldebaran, piso 3",
+		displayName = "Torre del Reloj de Al De Baran, piso 3",
 		signName = {
 			mainTitle = "Torre del Reloj, piso 3",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["c_tower3_.rsw"] = {
@@ -1428,10 +1428,10 @@ mapTbl_string = {
 		}
 	},
 	["c_tower4.rsw"] = {
-		displayName = "Torre del Reloj de Aldebaran, piso 4",
+		displayName = "Torre del Reloj de Al De Baran, piso 4",
 		signName = {
 			mainTitle = "Torre del Reloj, piso 4",
-			subTitle = "Aldebaran"
+			subTitle = "Al De Baran"
 		}
 	},
 	["cave.rsw"] = {
@@ -1781,14 +1781,14 @@ mapTbl_string = {
 		displayName = "Einbech, la aldea minera",
 		signName = {
 			mainTitle = "Einbech",
-			subTitle = "Aldea minera, República de Schwarzwald"
+			subTitle = "Aldea minera, República de Schwartzwald"
 		}
 	},
 	["einbroch.rsw"] = {
 		displayName = "Einbroch, la ciudad industrial",
 		signName = {
 			mainTitle = "Einbroch",
-			subTitle = "Ciudad industrial, República de Schwarzwald"
+			subTitle = "Ciudad industrial, República de Schwartzwald"
 		}
 	},
 	["evt_bomb.rsw"] = {
@@ -2421,7 +2421,7 @@ mapTbl_string = {
 		displayName = "Hugel, la pintoresca aldea jardín",
 		signName = {
 			mainTitle = "Hugel",
-			subTitle = "Aldea jardín, República de Schwarzwald"
+			subTitle = "Aldea jardín, República de Schwartzwald"
 		}
 	},
 	["hunter_1-1.rsw"] = {
@@ -3192,7 +3192,7 @@ mapTbl_string = {
 		displayName = "Lighthalzen, la ciudad corporativa",
 		signName = {
 			mainTitle = "Lighthalzen",
-			subTitle = "Ciudad corporativa, República de Schwarzwald"
+			subTitle = "Ciudad corporativa, República de Schwartzwald"
 		}
 	},
 	["lou_dun01.rsw"] = {
@@ -3417,23 +3417,23 @@ mapTbl_string = {
 		displayName = "Interior del puesto de las Fuerzas Aliadas de Midgard"
 	},
 	["mjo_dun01.rsw"] = {
-		displayName = "Fosa abandonada de Mjolnir, piso 1",
+		displayName = "Mina Abandonada, piso 1",
 		signName = {
-			mainTitle = "Fosa abandonada, piso 1",
+			mainTitle = "Mina Abandonada, piso 1",
 			subTitle = "Lado norte del Monte Mjolnir"
 		}
 	},
 	["mjo_dun02.rsw"] = {
-		displayName = "Fosa abandonada de Mjolnir, piso 2",
+		displayName = "Mina Abandonada, piso 2",
 		signName = {
-			mainTitle = "Fosa abandonada, piso 2",
+			mainTitle = "Mina Abandonada, piso 2",
 			subTitle = "Lado norte del Monte Mjolnir"
 		}
 	},
 	["mjo_dun03.rsw"] = {
-		displayName = "Fosa abandonada de Mjolnir, piso 3",
+		displayName = "Mina Abandonada, piso 3",
 		signName = {
-			mainTitle = "Fosa abandonada, piso 3",
+			mainTitle = "Mina Abandonada, piso 3",
 			subTitle = "Lado norte del Monte Mjolnir"
 		}
 	},
@@ -6194,6 +6194,20 @@ mapTbl_string = {
 			mainTitle = "Pasillo de los espectros, piso 4"
 		}
 	},
+	["vr_cas.rsw"] = {
+		displayName = "Libros Fantásticos - Palacio Lilium",
+		signName = {
+			mainTitle = "Palacio Lilium",
+			subTitle = "Libro Fantástico - 001"
+		}
+	},
+	["vr_gen.rsw"] = {
+		displayName = "Libros Fantásticos - Instituto de Investigación Genética",
+		signName = {
+			mainTitle = "Instituto de Investigación Genética",
+			subTitle = "Libro Fantástico - 004"
+		}
+	},
 	["wizard_1-1.rsw"] = {
 		displayName = "Centro de cambio de clase a Hechicero"
 	},
@@ -6271,16 +6285,16 @@ mapTbl_string = {
 		}
 	},
 	["yuno.rsw"] = {
-		displayName = "Juno, capital de la República de Schwarzwald",
+		displayName = "Juno, capital de la República de Schwartzwald",
 		signName = {
 			mainTitle = "Juno",
-			subTitle = "Capital de la República de Schwarzwald"
+			subTitle = "Capital de la República de Schwartzwald"
 		}
 	},
 	["yuno_fild01.rsw"] = {
-		displayName = "Punto de control fronterizo de Schwarzwald",
+		displayName = "Punto de control fronterizo de Schwartzwald",
 		signName = {
-			mainTitle = "Punto de control fronterizo de Schwarzwald"
+			mainTitle = "Punto de control fronterizo de Schwartzwald"
 		}
 	},
 	["yuno_fild02.rsw"] = {
@@ -6321,9 +6335,9 @@ mapTbl_string = {
 		}
 	},
 	["yuno_fild09.rsw"] = {
-		displayName = "Campamento de guardias de Schwarzwald",
+		displayName = "Campamento de guardias de Schwartzwald",
 		signName = {
-			mainTitle = "Campamento de guardias de Schwarzwald"
+			mainTitle = "Campamento de guardias de Schwartzwald"
 		}
 	},
 	["yuno_fild11.rsw"] = {
@@ -6333,9 +6347,9 @@ mapTbl_string = {
 		}
 	},
 	["yuno_fild12.rsw"] = {
-		displayName = "Punto de control fronterizo de Schwarzwald",
+		displayName = "Punto de control fronterizo de Schwartzwald",
 		signName = {
-			mainTitle = "Punto de control fronterizo de Schwarzwald"
+			mainTitle = "Punto de control fronterizo de Schwartzwald"
 		}
 	},
 	["yuno_in01.rsw"] = {
@@ -6360,9 +6374,9 @@ mapTbl_string = {
 		}
 	},
 	["yuno_pre.rsw"] = {
-		displayName = "Edificios gubernamentales de Schwarzwald",
+		displayName = "Edificios gubernamentales de Schwartzwald",
 		signName = {
-			mainTitle = "Edificios gubernamentales de Schwarzwald"
+			mainTitle = "Edificios gubernamentales de Schwartzwald"
 		}
 	},
 	["z_agit.rsw"] = {

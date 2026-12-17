@@ -1,7 +1,7 @@
 {
     "4HEJDg": {
         "en-US": "Huh?! Is that young man...?",
-        "pt-BR": "Hã?! Aquele rapaz é…?",
+        "pt-BR": "Hã?! Aquele rapaz é...?",
         "es-ES": "¡¿Eh?! ¿Ese joven es...?"
     },
     "4XEJDg": {
@@ -16,7 +16,7 @@
     },
     "43EJDg": {
         "en-US": "^4D4DFF!-Warning-!^000000\n^4D4DFFYour inventory does not have enough free space, or you are carrying close to the maximum amount of the same item.^000000\n^4D4DFFPlease use Kafra or Zonda storage services to organize your inventory.^000000",
-        "pt-BR": "^4D4DFF!-Atenção-!^000000\n^4D4DFFNão há espaço livre no inventário ou você está carRgando uma quantidade próxima do limite do mesmo item.^000000\n^4D4DFFUse o serviço de Armazém da Kafra ou da Zonda para organizar seus itens.^000000",
+        "pt-BR": "^4D4DFF!-Atenção-!^000000\n^4D4DFFNão há espaço livre no inventário ou você está carregando uma quantidade próxima do limite do mesmo item.^000000\n^4D4DFFUse o serviço de Armazém da Kafra ou da Zonda para organizar seus itens.^000000",
         "es-ES": "^4D4DFF!-ADVERTENCIA-!^000000\n^4D4DFFNo tienes suficiente espacio en el inventario o posees una cantidad de un mismo objeto cercana al límite.^000000\n^4D4DFFUsa el servicio de almacén de Kafra o Zonda para organizar tu inventario.^000000"
     },
     "5HEJDg": {
@@ -31,7 +31,7 @@
     },
     "5nEJDg": {
         "en-US": "[Mysterious Young Man]\nOh! Friend... You're my first friend. Friend.. I like having a friend.",
-        "pt-BR": "[Jovem Misterioso]\nOh! Amigo… É a primeira vez que alguém me chama assim. Amigo.. Eu gosto de amigo.",
+        "pt-BR": "[Jovem Misterioso]\nOh! Amigo... É a primeira vez que alguém me chama assim. Amigo.. Eu gosto de amigo.",
         "es-ES": "[Joven Misterioso]\nNunca había tenido un acompañante, alguien de quien ser amigo."
     },
     "53EJDg": {
@@ -101,7 +101,7 @@
     },
     "9HEJDg": {
         "en-US": "[Lunch]\nA lot of test subjects were abandoned or disposed of in the process, but I came here with the scientists aboard an airship.",
-        "pt-BR": "[Rango]\nNesse processo, muitos espécimes foram abandonados ou descartados, mas eu vim até aqui de dirigível com os cientistas.",
+        "pt-BR": "[Rango]\nNesse processo, muitos espécimes foram abandonados ou descartados, mas eu vim até aqui de Aeroplano com os cientistas.",
         "es-ES": "[Albor]\nDurante ese proceso, muchos sujetos de prueba fueron abandonados o desechados, pero yo vine hasta aquí en una aeronave junto con los científicos."
     },
     "9XEJDg": {
@@ -111,7 +111,7 @@
     },
     "9nEJDg": {
         "en-US": "[Lunch]\nHard? Being abandoned or disposed of is pretty common. I'll continue.",
-        "pt-BR": "[Rango]\nDifícil? Ser abandonado ou descartado é algo comum. Vou continuar.",
+        "pt-BR": "[Rango]\nDifícil? Ser abandonado ou descartado é algo comum. Vou continuar a história.",
         "es-ES": "[Albor]\nNo fue para tanto. Que nos abandonen o desechen es algo bastante común. Continuaré."
     },
     "93EJDg": {
@@ -191,7 +191,7 @@
     },
     "BnIJDg": {
         "en-US": "[Lunch]\nIf you give me a few materials. About Low-quality Rgan Magic Core 2 and 2,000 Zeny?",
-        "pt-BR": "[Rango]\nSe você me der alguns materiais. Talvez uns 2 Núcleos Mágicos Inferiores de Rgan e 2 mil Zeny?",
+        "pt-BR": "[Rango]\nSe você me der alguns materiais. Talvez uns 2 Núcleos Mágicos Inferiores e 2.000 Zeny?",
         "es-ES": "[Albor]\nSi me das Núcleo Mágico Inferior de Rgan x2  2,000 Zeny."
     },
     "B3IJDg": {
@@ -256,7 +256,7 @@
     },
     "E3IJDg": {
         "en-US": "Operator Check-Admin Mode",
-        "pt-BR": "Verificação do operador-Modo administrador",
+        "pt-BR": "GM identificado",
         "es-ES": "Verificación del Operador Modo administrador"
     },
     "FHIJDg": {
@@ -351,12 +351,12 @@
     },
     "JnIJDg": {
         "en-US": "Grrr-gle-",
-        "pt-BR": "Ron- ron-",
+        "pt-BR": "Grr",
         "es-ES": "*gruñido*"
     },
     "J3IJDg": {
         "en-US": "Lunch: Oh!",
-        "pt-BR": "[Rango] Oh!",
+        "pt-BR": "Rango: Oh!",
         "es-ES": "Albor: ¡Oh!"
     },
     "KHIJDg": {
@@ -376,12 +376,12 @@
     },
     "K3IJDg": {
         "en-US": "Thank you for bringing me an energy source. You'll be blessed.",
-        "pt-BR": "Obrigado por cuidar da minha fonte de energia. Você será recompensado por isso.",
+        "pt-BR": "Obrigado por cuidar da minha fonte de energia. Lhe darei uma recompensa por isso.",
         "es-ES": "Gracias por traerme una fuente de energía. Tendrás una buena recompensa."
     },
     "LHIJDg": {
         "en-US": "Lunch: {0}",
-        "pt-BR": "[Rango] {0}",
+        "pt-BR": "Rango: {0}",
         "es-ES": "Albor: {0}"
     },
     "LXIJDg": {
@@ -391,7 +391,7 @@
     },
     "LnIJDg": {
         "en-US": "^777777[In Progress] Bring Lunch a meal.^000000",
-        "pt-BR": "^777777[Em andamento] Levar comida para Rango.^000000",
+        "pt-BR": "^777777[Em curso] Levar comida para Rango.^000000",
         "es-ES": "^777777[En curso] Llevarle comida a Albor.^000000"
     },
     "L3IJDg": {
@@ -401,12 +401,12 @@
     },
     "MHIJDg": {
         "en-US": "Lunch: - - · · · - - - - · - - · - · - · · · - - · · · · · - · -",
-        "pt-BR": "[Rango] - - · · · - - - - · - - · - · - · · · - - · · · · · - · -",
+        "pt-BR": "Rango: - - · · · - - - - · - - · - · - · · · - - · · · · · - · -",
         "es-ES": "Albor: - - · · · - - - - · - - · - · - · · · - - · · · · · - · -"
     },
     "MXIJDg": {
         "en-US": "Lunch: Ah! Rgan?!",
-        "pt-BR": "[Rango] Ah! Um Rgan?!",
+        "pt-BR": "Rango: Ah! Um Rgan?!",
         "es-ES": "Albor: ¡Ah! ¡¿Un Rgan?!"
     },
     "MnIJDg": {
@@ -416,12 +416,12 @@
     },
     "M3IJDg": {
         "en-US": "Lunch: Ah.. what a relief. Hehe, you're here?",
-        "pt-BR": "[Rango] Ah.. que alívio. Hehe, você chegou?",
+        "pt-BR": "Rango: Ah.. que alívio. Hehe, você chegou!",
         "es-ES": "Albor: Ah, qué alivio. Je, je."
     },
     "NHIJDg": {
         "en-US": "Lunch: Oh! You're here?",
-        "pt-BR": "[Rango] Ah! Você chegou?",
+        "pt-BR": "Rango: Ah! Você chegou!",
         "es-ES": "Albor: ¡Ah! ¿Ya llegaste?"
     },
     "NXIJDg": {
@@ -431,7 +431,7 @@
     },
     "NnIJDg": {
         "en-US": "I'd like to make a transformation scroll..",
-        "pt-BR": "Quero fazer um pergaminho de transformação...",
+        "pt-BR": "Quero fazer um Disfrace de Rgan",
         "es-ES": "Quiero hacer un pergamino de transformación..."
     },
     "N3IJDg": {
@@ -441,172 +441,172 @@
     },
     "OHIJDg": {
         "en-US": "Lunch: Hehe, I'll make them for you. How many do you need?",
-        "pt-BR": "[Rango] Hehe, eu faço para você. Quantos precisa?",
+        "pt-BR": "Rango: Hehe, eu faço para você. Quantos precisa?",
         "es-ES": "Albor: Je, je, claro. ¿Cuántos necesitas?"
     },
     "OXIJDg": {
         "en-US": "Lunch: I heard that other living creatures eat 3 meals a day..",
-        "pt-BR": "[Rango] Ouvi dizer que outras criaturas fazem 3 refeições por dia..",
+        "pt-BR": "Rango: Ouvi dizer que outras criaturas fazem 3 refeições por dia...",
         "es-ES": "Albor: Escuché que los seres vivos comen tres veces al día..."
     },
     "OnIJDg": {
         "en-US": "Lunch: But I'm a highly efficient test subject.",
-        "pt-BR": "[Rango] Mas eu sou um espécime eficiente.",
+        "pt-BR": "Rango: Mas eu sou um espécime eficiente.",
         "es-ES": "Albor: Pero yo soy un sujeto de prueba muy suficiente."
     },
     "O3IJDg": {
         "en-US": "Lunch: Taking in an energy source 1 time a day is enough for me. I appreciate the thought.",
-        "pt-BR": "[Rango] Consumir uma fonte de energia 1 vez por dia é suficiente para mim. Agradeço a intenção.",
+        "pt-BR": "Rango: Consumir uma fonte de energia 1 vez por dia é suficiente para mim. Agradeço a intenção.",
         "es-ES": "Albor: Para mí, consumir una fuente de energía 1 vez al día es suficiente. Aprecio la intención."
     },
     "PHIJDg": {
         "en-US": "Lunch: Do you have the Broken Liquor Jar I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Jarro de Saquê que eu pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Jarro de Saquê que eu pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Jarra de Licor Rota que te pedí?"
     },
     "PXIJDg": {
         "en-US": "Lunch: Do you have the Cloud Crumb I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Jarro de Nuvem que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Jarro de Nuvem que pedi?",
         "es-ES": "Albor: ¿Aún no tienes los Recortes de Nube que te pedí?"
     },
     "PnIJDg": {
         "en-US": "Lunch: Do you have the Straw Basket I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Cesto de Palha que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Cesto de Palha que pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Cesta de Paja que te pedí?"
     },
     "P3IJDg": {
         "en-US": "Lunch: Do you have the Denture from Dragon Mask I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu a Dentadura da Máscara do Dragão que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu a Dentadura da Máscara do Dragão que pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Dentadura de Máscara de Dragón que te pedí?"
     },
     "QHIJDg": {
         "en-US": "Lunch: Do you have the Yaga's Pestle I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Pilão Yaga que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Pilão Yaga que pedi?",
         "es-ES": "Albor: ¿Aún no tienes el Mortero de Yaga que te pedí?"
     },
     "QXIJDg": {
         "en-US": "Lunch: Do you have the Leopard Skin I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu a Pele de Leopardo que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu a Pele de Leopardo que pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Piel de Leopardo que te pedí?"
     },
     "QnIJDg": {
         "en-US": "Lunch: Do you have the Cendrawasih Feather I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu a Pena de Cendrawish que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu a Pena de Cendrawish que pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Pluma de Cendrawasih que te pedí?"
     },
     "Q3IJDg": {
         "en-US": "Lunch: Do you have the Jejellopy I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Jejellopy que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Jejellopy que pedi?",
         "es-ES": "Albor: ¿Aún no tienes el Jejellopy que te pedí?"
     },
     "RHIJDg": {
         "en-US": "Lunch: Do you have the Brown Rat Tail I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu a Cauda de Gabiru que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu a Cauda de Gabiru que pedi?",
         "es-ES": "Albor: ¿Aún no tienes la Cola de Rata Marrón que te pedí?"
     },
     "RXIJDg": {
         "en-US": "Lunch: Do you have the Piece of Bamboo I asked for yet?",
-        "pt-BR": "[Rango] Ainda não conseguiu o Pedaço de Bambu que pedi?",
+        "pt-BR": "Rango: Ainda não conseguiu o Pedaço de Bambu que pedi?",
         "es-ES": "Albor: ¿Aún no tienes el Trozo de Bambú que te pedí?"
     },
     "RnIJDg": {
         "en-US": "Lunch: ERROR.. ERROR..",
-        "pt-BR": "[Rango] ERRO... ERRO...",
+        "pt-BR": "Rango: ERRO... ERRO...",
         "es-ES": "Albor: ERROR.. ERROR.."
     },
     "R3IJDg": {
         "en-US": "Lunch: A quest check error has occurred.",
-        "pt-BR": "[Rango] Ocorreu um erro na verificação da missão.",
+        "pt-BR": "Rango: Ocorreu um erro na verificação da missão.",
         "es-ES": "Albor: Se produjo un error al verificar la misión."
     },
     "SHIJDg": {
         "en-US": "Lunch: Running code to resolve the error.",
-        "pt-BR": "[Rango] Executando o código para corrigir o erro.",
+        "pt-BR": "Rango: Executando o código para corrigir o erro.",
         "es-ES": "Albor: Ejecutaré el código para resolver el error."
     },
     "SXIJDg": {
         "en-US": "Lunch: Execution complete.",
-        "pt-BR": "[Rango] Execução concluída.",
+        "pt-BR": "Rango: Execução concluída.",
         "es-ES": "Albor: Ejecución completada."
     },
     "SnIJDg": {
         "en-US": "Lunch: If the same issue occurs after retrying, please contact the manufacturer.",
-        "pt-BR": "[Rango] Se o mesmo problema ocorrer novamente após tentar outra vez, entre em contato com o fabricante.",
+        "pt-BR": "Rango: Se o mesmo problema ocorrer novamente após tentar outra vez, entre em contato com o fabricante.",
         "es-ES": "Albor: Si el mismo problema ocurre después de volver a intentarlo, comuníquese con el fabricante."
     },
     "S3IJDg": {
         "en-US": "Lunch: If I switch to energy-saving mode, I can easily last 1 year, but some data may be lost..",
-        "pt-BR": "[Rango] Se eu entrar no modo de economia de energia, consigo durar tranquilamente 1 ano, mas alguns dados podem ser perdidos...",
+        "pt-BR": "Rango: Se eu entrar no modo de economia de energia, consigo durar tranquilamente 1 ano, mas alguns dados podem ser perdidos...",
         "es-ES": "Albor: Si cambio al modo de ahorro de energía, podría durar 1 año sin problemas, pero podrían perderse algunos datos..."
     },
     "THIJDg": {
         "en-US": "Lunch: So I don't really want to do that.",
-        "pt-BR": "[Rango] Então, eu não quero fazer isso.",
+        "pt-BR": "Rango: Então, eu não quero fazer isso.",
         "es-ES": "Albor: No tengo muchas ganas de hacerlo."
     },
     "TXIJDg": {
         "en-US": "Lunch: Right now.. Broken Liquor Jar seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Jarro de Saquê tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Jarro de Saquê tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Jarra de Licor Rota tiene la mejor eficiencia de conversión de energía."
     },
     "TnIJDg": {
         "en-US": "Lunch: Right now.. Cloud Crumb seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Jarro de Nuvem tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Jarro de Nuvem tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Recortes de Nube tiene la mejor eficiencia de conversión de energía."
     },
     "T3IJDg": {
         "en-US": "Lunch: Right now.. Straw Basket seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Cesto de Palha tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Cesto de Palha tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Cesta de Paja tiene la mejor eficiencia de conversión de energía."
     },
     "UHIJDg": {
         "en-US": "Lunch: Right now.. Denture from Dragon Mask seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Dentadura da Máscara do Dragão tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Dentadura da Máscara do Dragão tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Dentadura de Máscara de Dragón tiene la mejor eficiencia de conversión de energía."
     },
     "UXIJDg": {
         "en-US": "Lunch: Right now.. Yaga's Pestle seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Pilão Yaga tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Pilão Yaga tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que El Mortero de Yaga tiene la mejor eficiencia de conversión de energía."
     },
     "UnIJDg": {
         "en-US": "Lunch: Right now.. Leopard Skin seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Pele de Leopardo tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Pele de Leopardo tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Piel de Leopardo tiene la mejor eficiencia de conversión de energía."
     },
     "U3IJDg": {
         "en-US": "Lunch: Right now.. Cendrawasih Feather seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Pena de Cendrawish tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Pena de Cendrawish tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Pluma de Cendrawasih tiene la mejor eficiencia de conversión de energía."
     },
     "VHIJDg": {
         "en-US": "Lunch: Right now.. Jejellopy seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Jejellopy tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Jejellopy tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Jejellopy tiene la mejor eficiencia de conversión de energía."
     },
     "VXIJDg": {
         "en-US": "Lunch: Right now.. Brown Rat Tail seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Cauda de Gabiru tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Cauda de Gabiru tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Cola de Rata Marrón tiene la mejor eficiencia de conversión de energía."
     },
     "VnIJDg": {
         "en-US": "Lunch: Right now.. Piece of Bamboo seems to have the best energy conversion efficiency.",
-        "pt-BR": "[Rango] Agora... Acho que Pedaço de Bambu tem a melhor eficiência de conversão de energia.",
+        "pt-BR": "Rango: Agora... Acho que Pedaço de Bambu tem a melhor eficiência de conversão de energia.",
         "es-ES": "Albor: Ahora mismo parece que Trozo de Bambú tiene la mejor eficiencia de conversión de energía."
     },
     "V3IJDg": {
         "en-US": "Lunch: An error occurred while selecting the Lunch menu.",
-        "pt-BR": "[Rango] Ocorreu um erro ao selecionar o menu de Rango.",
+        "pt-BR": "Rango: Ocorreu um erro ao selecionar o menu de Rango.",
         "es-ES": "Albor: Se produjo un error al seleccionar el menú de Albor."
     },
     "WHIJDg": {
         "en-US": "Lunch: And a quantity of about 10 should be enough.",
-        "pt-BR": "[Rango] E acho que uma quantidade de cerca de 10 unidades será suficiente.",
+        "pt-BR": "Rango: E acho que uma quantidade de cerca de 10 unidades será suficiente.",
         "es-ES": "Albor: Creo que con 10 será suficiente."
     },
     "WXIJDg": {
         "en-US": "I'll bring them.",
-        "pt-BR": "Vou buscar.",
+        "pt-BR": "Vou trazer.",
         "es-ES": "Claro que sí."
     },
     "WnIJDg": {
@@ -621,17 +621,17 @@
     },
     "XHIJDg": {
         "en-US": "Lunch: Then I'll wait.",
-        "pt-BR": "[Rango] Então, vou esperar.",
+        "pt-BR": "Rango: Então, vou esperar.",
         "es-ES": "Albor: Entonces esperaré."
     },
     "XXIJDg": {
         "en-US": "Lunch: Oh! You seem busy.",
-        "pt-BR": "[Rango] Oh! Parece que você tem outras coisas para fazer.",
+        "pt-BR": "Rango: Oh! Parece que você tem outras coisas para fazer.",
         "es-ES": "Albor: Parece que tienes cosas que hacer."
     },
     "XnIJDg": {
         "en-US": "Lunch: Then I'll try to find a way to secure an energy source on my own.",
-        "pt-BR": "[Rango] Então, vou procurar por conta própria uma forma de conseguir uma fonte de energia.",
+        "pt-BR": "Rango: Então, vou procurar por conta própria uma forma de conseguir uma fonte de energia.",
         "es-ES": "Albor: Yo también intentaré encontrar una forma de conseguir una fuente de energía por mi cuenta."
     },
     "X3IJDg": {
@@ -641,12 +641,12 @@
     },
     "YHIJDg": {
         "en-US": "Lunch: I'm not sure. I don't know much about them either. I've only watched them from a distance..",
-        "pt-BR": "[Rango] Bem, eu também não sei direito. Só observei de longe..",
+        "pt-BR": "Rango: Bem, eu também não sei direito. Só observei de longe..",
         "es-ES": "Albor: No sabría decirte. Yo tampoco sé mucho, solo los vi de lejos."
     },
     "YXIJDg": {
         "en-US": "Lunch: Oh! Come to think of it, something interesting happened when I escaped.",
-        "pt-BR": "[Rango] Oh! Pensando bem, aconteceu algo interessante quando eu escapei.",
+        "pt-BR": "Rango: Oh! Pensando bem, aconteceu algo interessante quando eu escapei.",
         "es-ES": "Albor: ¡Oh! Ahora que lo pienso, pasó algo interesante cuando escapé."
     },
     "YnIJDg": {
@@ -656,17 +656,17 @@
     },
     "Y3IJDg": {
         "en-US": "Lunch: My transformation wore off while I was escaping, so I'd half given up, thinking I was definitely going to get caught again..",
-        "pt-BR": "[Rango] No meio da fuga, minha transformação se desfez, então eu já estava quase desistindo, achando que seria capturado de novo sem ter como escapar..",
+        "pt-BR": "Rango: No meio da fuga, minha transformação se desfez, então eu já estava quase desistindo, achando que seria capturado de novo sem ter como escapar..",
         "es-ES": "Albor: A mitad de la fuga, se deshizo mi transformación y ya estaba medio resignado a que me atraparan otra vez..."
     },
     "ZHIJDg": {
         "en-US": "Lunch: But the Rgans saw me and just walked right past.",
-        "pt-BR": "[Rango] Os Rgans olharam para mim e simplesmente passaram direto.",
+        "pt-BR": "Rango: Os Rgans olharam para mim e simplesmente passaram direto.",
         "es-ES": "Albor: Pero los Rgan me vieron y se siguieron de largo."
     },
     "ZXIJDg": {
         "en-US": "Lunch: Maybe I panicked and my torso stretched out, so they mistook me for one of their own?",
-        "pt-BR": "[Rango] Será que, por eu ter ficado nervoso e meu corpo ter se alongado, eles me confundiram com um deles?",
+        "pt-BR": "Rango: Será que, por eu ter ficado nervoso e meu corpo ter se alongado, eles me confundiram com um deles?",
         "es-ES": "Albor: ¿Será que, por los nervios, se me alargó la cintura y me confundieron con uno de los suyos?"
     },
     "ZnIJDg": {
@@ -676,7 +676,7 @@
     },
     "Z3IJDg": {
         "en-US": "Lunch: Oh! You remember? Yes, that's right. Though now I have the wonderful name Lunch.",
-        "pt-BR": "[Rango] Ah! Você se lembra? Sim, isso mesmo. Mas agora tenho um nome bem bonito: Rango.",
+        "pt-BR": "Rango: Ah! Você se lembra? Sim, isso mesmo. Mas agora tenho um nome bem bonito: Rango.",
         "es-ES": "Albor: ¡Oh! ¿Te acuerdas? Es correcto, pero ahora me llamo \"Albor\"."
     },
     "aHIJDg": {
@@ -686,32 +686,32 @@
     },
     "aXIJDg": {
         "en-US": "Lunch: Oh! I can see why you'd think that. But.. no.",
-        "pt-BR": "[Rango] Ah! Faz sentido achar isso. Mas.. não.",
+        "pt-BR": "Rango: Ah! Faz sentido achar isso. Mas.. não.",
         "es-ES": "Albor: ¡Oh! Podría parecerlo. Pero no."
     },
     "anIJDg": {
         "en-US": "Lunch: The scientists may look a little obsessed with experiments, but the ones who actually conduct them are..",
-        "pt-BR": "[Rango] Os cientistas até parecem meio obcecados por experimentos, mas quem realmente realiza os experimentos..",
+        "pt-BR": "Rango: Os cientistas até parecem meio obcecados por experimentos, mas quem realmente realiza os experimentos..",
         "es-ES": "Albor: Puede parecer que los científicos están un poco obsesionados con los experimentos, pero quienes realmente los realizan son..."
     },
     "a3IJDg": {
         "en-US": "Lunch: The people working under them. What were they called again? Grand Academy students? I think it was something like that..",
-        "pt-BR": "[Rango] São as pessoas que trabalham sob as ordens deles. Como chamavam eles mesmo? Alunos da Grande Academia? Acho que era algo assim...",
+        "pt-BR": "Rango: São as pessoas que trabalham sob as ordens deles. Como chamavam eles mesmo? Alunos da Grande Academia? Acho que era algo assim...",
         "es-ES": "Albor: Las personas que trabajan bajo sus órdenes. ¿Cómo se llamaban? ¿Estudiantes de la Gran Academia? Creo que era algo así..."
     },
     "bHIJDg": {
         "en-US": "Lunch: Speaking of Grand Academy students, that reminds me of something interesting.",
-        "pt-BR": "[Rango] Falando em alunos da Grande Academia, lembrei de uma coisa interessante.",
+        "pt-BR": "Rango: Falando em alunos da Grande Academia, lembrei de uma coisa interessante.",
         "es-ES": "Albor: Ahora que hablo de los estudiantes de la Gran Academia, recuerdo algo curioso."
     },
     "bXIJDg": {
         "en-US": "Lunch: I'm sure there were five Grand Academy students and three scientists at the laboratory.",
-        "pt-BR": "[Rango] Tenho certeza de que havia cinco alunos da Grande Academia e três cientistas no laboratório.",
+        "pt-BR": "Rango: Tenho certeza de que havia cinco alunos da Grande Academia e três cientistas no laboratório.",
         "es-ES": "Albor: Estoy seguro de que en el laboratorio había cinco estudiantes de la Gran Academia y tres científicos."
     },
     "bnIJDg": {
         "en-US": "Lunch: But the official documents said the laboratory had a total staff of 3.",
-        "pt-BR": "[Rango] Mas, nos documentos oficiais, o número total de pessoas no laboratório era 3.",
+        "pt-BR": "Rango: Mas, nos documentos oficiais, o número total de pessoas no laboratório era 3.",
         "es-ES": "Albor: Pero en los documentos oficiales decía que el personal total del laboratorio era de 3 personas."
     },
     "b3IJDg": {
@@ -721,12 +721,12 @@
     },
     "cHIJDg": {
         "en-US": "Lunch: Well.. I'm not really sure either..",
-        "pt-BR": "[Rango] Bem... Isso eu também não sei direito..",
+        "pt-BR": "Rango: Bem... Isso eu também não sei direito..",
         "es-ES": "Albor: No lo sé, tampoco lo tengo claro."
     },
     "cXIJDg": {
         "en-US": "Lunch: Come to think of it, Adventurer, you're close with the Windcys from Ice Castle, right?",
-        "pt-BR": "[Rango] Pensando bem, viajante, você tem amizade com os Neventos do Castelo de Gelo, não é?",
+        "pt-BR": "Rango: Pensando bem, viajante, você tem amizade com os Neventos do Castelo de Gelo, não é?",
         "es-ES": "Albor: Ahora que lo pienso, tú te llevas bien con los Neviento del Castillo de Hielo, ¿verdad?"
     },
     "cnIJDg": {
@@ -736,7 +736,7 @@
     },
     "c3IJDg": {
         "en-US": "Lunch: I'm jealous. The Windcys are cute, so I'd like to get to know them too..",
-        "pt-BR": "[Rango] Que inveja. Os Neventos são tão fofos que eu queria fazer amizade com eles..",
+        "pt-BR": "Rango: Que inveja. Os Neventos são tão fofos que eu queria fazer amizade com eles..",
         "es-ES": "Albor: Qué envidia. Los Neviento son lindos y me gustaría hacerme amigo de ellos..."
     },
     "dHIJDg": {
@@ -746,12 +746,12 @@
     },
     "dXIJDg": {
         "en-US": "Lunch: Ice Castle has relatively abundant resources, so I've tried a few times to move there.",
-        "pt-BR": "[Rango] A região do Castelo de Gelo tem recursos relativamente abundantes, então tentei me mudar para lá algumas vezes.",
+        "pt-BR": "Rango: A região do Castelo de Gelo tem recursos relativamente abundantes, então tentei me mudar para lá algumas vezes.",
         "es-ES": "Albor: Como por la zona del Castillo de Hielo hay relativamente más recursos, intenté varias veces mudarme para allá."
     },
     "dnIJDg": {
         "en-US": "Lunch: But maybe because my torso sometimes stretches out, they mistake me for a Rgan and attack me.",
-        "pt-BR": "[Rango] Mas acho que, como meu corpo se alonga de vez em quando, eles me confundem com um Rgan e acabam me atacando.",
+        "pt-BR": "Rango: Mas acho que, como meu corpo se alonga de vez em quando, eles me confundem com um Rgan e acabam me atacando.",
         "es-ES": "Albor: Pero quizá porque a veces se me alarga la cintura, me confunden con un Rgan y me atacan."
     },
     "d3IJDg": {
@@ -766,22 +766,22 @@
     },
     "eXIJDg": {
         "en-US": "Lunch: Hehe, my original model, #000001, probably had a similar ability too. It just never manifested.",
-        "pt-BR": "[Rango] Hehe, acho que meu primeiro modelo, #000001, também tinha uma habilidade parecida, só que ela nunca chegou a se manifestar.",
+        "pt-BR": "Rango: Hehe, acho que meu primeiro modelo, #000001, também tinha uma habilidade parecida, só que ela nunca chegou a se manifestar.",
         "es-ES": "Albor: Je, je. Mi El modelo #000001, probablemente también tenía una habilidad parecida, solo que nunca llegó a manifestarse."
     },
     "enIJDg": {
         "en-US": "Lunch: For example, I can communicate with locals like Miss Limacina, Miss Unfrost Flower, and Ice Gangu..",
-        "pt-BR": "[Rango] Por exemplo, consigo me comunicar com moradores daqui, como a srta. Limacina, a srta. Garoupa Glaciflor e o sr. Escaragélido...",
+        "pt-BR": "Rango: Por exemplo, consigo me comunicar com moradores daqui, como a srta. Limacina, a srta. Garoupa Glaciflor e o sr. Escaragélido...",
         "es-ES": "Albor: Por ejemplo, puedo comunicarme con habitantes de esta zona como la señorita Limacina, su hermano Glacidonte Gélido  o el hermano mayor Escaragélido..."
     },
     "e3IJDg": {
         "en-US": "Lunch: I can even communicate with beings that Adventurers consider monsters.",
-        "pt-BR": "[Rango] Também consigo me comunicar com seres que os aventureiros consideram monstros.",
+        "pt-BR": "Rango: Também consigo me comunicar com seres que os aventureiros consideram monstros.",
         "es-ES": "Albor: También puedo comunicarme con quienes algunos consideran monstruos."
     },
     "fHIJDg": {
         "en-US": "Lunch: Well, I can communicate with them, but things like interpreting for others are a bit difficult.",
-        "pt-BR": "[Rango] Bem, consigo me comunicar, mas fazer algo como interpretar ou traduzir já é um pouco difícil.",
+        "pt-BR": "Rango: Bem, consigo me comunicar, mas fazer algo como interpretar ou traduzir já é um pouco difícil.",
         "es-ES": "Albor: Bueno, puedo comunicarme con ellos, aunque hacer de intérprete y cosas así ya es un poco difícil."
     },
     "fXIJDg": {
@@ -791,47 +791,47 @@
     },
     "fnIJDg": {
         "en-US": "Lunch: Huh?! Is it cold? Well, I was made to withstand cold temperatures, so I'm fine, but..",
-        "pt-BR": "[Rango] Hã?! Está frio? Bem, eu fui criado para suportar bem o frio, então para mim está tudo bem..",
+        "pt-BR": "Rango: Hã?! Está frio? Bem, eu fui criado para suportar bem o frio, então para mim está tudo bem..",
         "es-ES": "Albor: ¡¿Eh?! ¿Hace frío? Bueno, yo fui creado como un sujeto de prueba resistente al frío, así que estoy bien..."
     },
     "f3IJDg": {
         "en-US": "Lunch: When I see Adventurers passing through here, some of them walk around with their stomachs completely exposed..",
-        "pt-BR": "[Rango] Vendo os aventureiros que passam por aqui, tem até gente andando com a barriga toda de fora..",
+        "pt-BR": "Rango: Vendo os aventureiros que passam por aqui, tem até gente andando com a barriga toda de fora..",
         "es-ES": "Albor: Es que, veo pasar aventureros que hasta traen el abdomen descubierto."
     },
     "gHIJDg": {
         "en-US": "Lunch: So I thought it wasn't cold.. I guess it actually is.",
-        "pt-BR": "[Rango] Achei que não estivesse frio... Então estava frio mesmo.",
+        "pt-BR": "Rango: Achei que não estivesse frio... Então estava frio mesmo.",
         "es-ES": "Albor: Pensé que no hacía frío, pero sí hace..."
     },
     "gXIJDg": {
         "en-US": "Lunch: I didn't know. I still have a lot to learn.",
-        "pt-BR": "[Rango] Eu não sabia. Ainda tenho muito o que aprender.",
+        "pt-BR": "Rango: Eu não sabia. Ainda tenho muito o que aprender.",
         "es-ES": "Albor: No lo sabía. Definitivamente todavía tengo mucho que aprender."
     },
     "gnIJDg": {
         "en-US": "How do you make a Rgan Transformation Scroll?",
-        "pt-BR": "Como se faz o Pergaminho de Transformação em Rgan?",
+        "pt-BR": "Como se faz o Disfarce de Rgan?",
         "es-ES": "¿Cómo se fabrica Pergamino de Transformación en Rgan?"
     },
     "g3IJDg": {
         "en-US": "Lunch: Ah! That? It's not difficult. You need an object imbued with the magic of whatever you want to transform into..",
-        "pt-BR": "[Rango] Ah. os pergaminhos? Não é difícil. Primeiro, precisa de um objeto que contenha a magia do alvo em que você quer se transformar..",
+        "pt-BR": "Rango: Ah. os pergaminhos? Não é difícil. Primeiro, precisa de um objeto que contenha a magia do alvo em que você quer se transformar..",
         "es-ES": "Albor: ¡Ah! Eso. No es difícil. Se necesita un objeto que contenga el poder mágico del objetivo de la transformación..."
     },
     "hHIJDg": {
         "en-US": "Lunch: Since you're transforming into a Rgan, I put two Low-quality Rgan Magic Core in my mouth..",
-        "pt-BR": "[Rango] Como é para se transformar em Rgan, coloco dois Núcleos Mágicos Inferiores de Rgan na boca...",
+        "pt-BR": "Rango: Como é para se transformar em Rgan, coloco dois Núcleos Mágicos Inferiores na boca...",
         "es-ES": "Albor: Como se trata de transformarse en un Rgan, pongo Núcleo Mágico Inferior de Rgan x2 en mi boca..."
     },
     "hXIJDg": {
         "en-US": "Lunch: Then I chew them up and bleh- them out, and the magic cores dissolve in my saliva and get all thick and gooey.",
-        "pt-BR": "[Rango] Mastigo bem e depois faço blegh-, aí os núcleos mágicos se dissolvem na minha saliva e ficam bem viscosos.",
+        "pt-BR": "Rango: Mastigo bem e depois faço blegh-, aí os núcleos mágicos se dissolvem na minha saliva e ficam bem viscosos.",
         "es-ES": "Albor: Los mastico un poco y luego hago ¡puaj! Entonces, los núcleos mágicos se disuelven con mi saliva y quedan bien espesos."
     },
     "hnIJDg": {
         "en-US": "Lunch: Then I smear that all over a sheet of paper to make it.",
-        "pt-BR": "[Rango] Depois, espalho isso bem no papel para fazer o pergaminho.",
+        "pt-BR": "Rango: Depois, espalho isso bem no papel para fazer o pergaminho.",
         "es-ES": "Albor: Después unto esa mezcla por todo un papel y así lo preparo."
     },
     "h3IJDg": {
@@ -841,22 +841,22 @@
     },
     "iHIJDg": {
         "en-US": "Why do you charge Zeny when making a Rgan Transformation Scroll?",
-        "pt-BR": "Por que você cobra Zeny para fazer um Pergaminho de Transformação em Rgan?",
+        "pt-BR": "Por que você cobra Zeny para fazer um Disfarce de Rgan?",
         "es-ES": "¿Por qué cobras Zeny al fabricar el Pergamino de Transformación en Rgan?"
     },
     "iXIJDg": {
         "en-US": "Lunch: There's no grand reason. I once heard an Illusion scientist say something.",
-        "pt-BR": "[Rango] Não é por nenhum motivo especial. Uma vez ouvi um cientista da Ilusión dizer uma coisa.",
+        "pt-BR": "Rango: Não é por nenhum motivo especial. Uma vez ouvi um cientista da Ilusión dizer uma coisa.",
         "es-ES": "Albor: No hay una razón muy importante. Hace tiempo escuché algo que dijo un científico de Ilusión."
     },
     "inIJDg": {
         "en-US": "Lunch: Most problems that come up in life can be solved with Zeny.",
-        "pt-BR": "[Rango] Quase todos os problemas que surgem na vida de um ser vivo podem ser resolvidos com Zeny.",
+        "pt-BR": "Rango: Quase todos os problemas que surgem na vida de um ser vivo podem ser resolvidos com Zeny.",
         "es-ES": "Albor: La mayoría de los problemas que surgen al vivir pueden resolverse con Zeny."
     },
     "i3IJDg": {
         "en-US": "Lunch: And if the problem isn't solved, ask yourself whether you have enough Zeny! That's what they said..",
-        "pt-BR": "[Rango] E, se o problema não for resolvido, pense se não está faltando Zeny! Foi isso que ele disse...",
+        "pt-BR": "Rango: E, se o problema não for resolvido, pense se não está faltando Zeny! Foi isso que ele disse...",
         "es-ES": "Albor: \"¡Si el problema no se resuelve, pregúntate si no te falta Zeny!\". Eso dijo..."
     },
     "jHIJDg": {
@@ -866,7 +866,7 @@
     },
     "jXIJDg": {
         "en-US": "Lunch: Someday, I'm going to live in a mansion in Prontera.",
-        "pt-BR": "[Rango] Um dia vou morar em uma grande mansão em Prontera.",
+        "pt-BR": "Rango: Um dia vou morar em uma grande mansão em Prontera.",
         "es-ES": "Albor: Algún día viviré en una gran mansión de Prontera."
     },
     "jnIJDg": {
@@ -881,17 +881,17 @@
     },
     "kHIJDg": {
         "en-US": "Lunch: Hmm.. other abilities.. Ah!",
-        "pt-BR": "[Rango] Hmm.. Outra habilidade.. Ah!",
+        "pt-BR": "Rango: Hmm.. Outra habilidade.. Ah!",
         "es-ES": "Albor: Mmm... otra habilidad... ¡Ah!"
     },
     "kXIJDg": {
         "en-US": "Lunch: I can make my torso longer. Before, it only stretched when I got startled or something.",
-        "pt-BR": "[Rango] Eu consigo alongar meu corpo. Antes, ele só se alongava quando eu ficava nervoso ou algo assim.",
+        "pt-BR": "Rango: Eu consigo alongar meu corpo. Antes, ele só se alongava quando eu ficava nervoso ou algo assim.",
         "es-ES": "Albor: Puedo alargar la cintura. Antes solo se me alargaba cuando me sorprendía o algo así."
     },
     "knIJDg": {
         "en-US": "Lunch: Maybe because I've been getting startled a lot lately, I've learned to control it freely.",
-        "pt-BR": "[Rango] Talvez porque ultimamente eu tenha passado por muitas situações assim, agora consigo controlar isso livremente.",
+        "pt-BR": "Rango: Talvez porque ultimamente eu tenha passado por muitas situações assim, agora consigo controlar isso livremente.",
         "es-ES": "Albor: Quizá porque últimamente me sorprendo muy seguido, ahora puedo controlarla a voluntad."
     },
     "k3IJDg": {
@@ -901,12 +901,12 @@
     },
     "lHIJDg": {
         "en-US": "Lunch: Hehe, thank you.",
-        "pt-BR": "[Rango] Hehe, obrigado.",
+        "pt-BR": "Rango: Hehe, obrigado.",
         "es-ES": "Albor: Je, je. Gracias."
     },
     "lXIJDg": {
         "en-US": "Lunch: Oh! Adventurer, you've been to Prontera, right? What kind of place is Prontera?",
-        "pt-BR": "[Rango] Ah! Viajante, você já esteve em Prontera, não é? Como é lá?",
+        "pt-BR": "Rango: Ah! Viajante, você já esteve em Prontera, não é? Como é lá?",
         "es-ES": "Albor: ¡Ah, cierto! Tú has estado en Prontera, ¿verdad? ¿Cómo es?"
     },
     "lnIJDg": {
@@ -916,7 +916,7 @@
     },
     "l3IJDg": {
         "en-US": "Lunch: Wow, a fountain! I've never seen one before. That's the thing where water comes shooting out, right?",
-        "pt-BR": "[Rango] Uau, uma fonte! Eu nunca vi uma. É aquela coisa de onde fica saindo água, não é?",
+        "pt-BR": "Rango: Uau, uma fonte! Eu nunca vi uma. É aquela coisa de onde fica saindo água, não é?",
         "es-ES": "Albor: ¡Guau, una fuente! Nunca he visto una. Es de esas de las que sale agua, ¿no?"
     },
     "mHIJDg": {
@@ -926,7 +926,7 @@
     },
     "mXIJDg": {
         "en-US": "Lunch: Can you drink that water?",
-        "pt-BR": "[Rango] Dá para beber aquela água?",
+        "pt-BR": "Rango: Dá para beber aquela água?",
         "es-ES": "Albor: ¿Esa agua se puede beber?"
     },
     "mnIJDg": {
@@ -936,12 +936,12 @@
     },
     "m3IJDg": {
         "en-US": "Lunch: Wow, if I live in Prontera someday, I should live near the fountain.",
-        "pt-BR": "[Rango] Uau, quando eu morar em Prontera, vou querer ficar perto da fonte.",
+        "pt-BR": "Rango: Uau, quando eu morar em Prontera, vou querer ficar perto da fonte.",
         "es-ES": "Albor: ¡Guau! Cuando viva en Prontera, tendré que vivir cerca de la fuente."
     },
     "nHIJDg": {
         "en-US": "Lunch: Then I'd never have to worry about water.",
-        "pt-BR": "[Rango] Assim, nunca vou precisar me preocupar com água.",
+        "pt-BR": "Rango: Assim, nunca vou precisar me preocupar com água.",
         "es-ES": "Albor: Y así nunca tendré que preocuparme por el agua."
     },
     "nXIJDg": {
@@ -961,7 +961,7 @@
     },
     "oHIJDg": {
         "en-US": "Lunch: A menu error has occurred.",
-        "pt-BR": "[Rango] Ocorreu um erro no menu.",
+        "pt-BR": "Rango: Ocorreu um erro no menu.",
         "es-ES": "Albor: Se produjo un error en el menú."
     }
 }

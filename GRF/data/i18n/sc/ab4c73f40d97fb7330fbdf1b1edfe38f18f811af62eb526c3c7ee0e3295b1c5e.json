@@ -542,7 +542,7 @@
     "jC8UAQ": {
         "en-US": "[{0}]\nAn imitation of Ymir's\nHeart? I think I know of\na famous scientist from the\nSchwartzwald Republic that\nwas working on that! Let's\nsee, his name was...",
         "pt-BR": "[{0}]\nUma réplica do\nCoração de Ymir? Acho que sei de\num cientista famoso da\nRepública de Schwartzwald que\nestava trabalhando nisso!\nVejamos, o nome dele era...",
-        "es-ES": "[{0}]\n¿Imitar el\nCorazón de Ymir? ¡Creo que conozco a\nun científico famoso de la\nRepública de Schwarzwald que\nestaba trabajando con eso! A\nver, se llamaba..."
+        "es-ES": "[{0}]\n¿Imitar el\nCorazón de Ymir? ¡Creo que conozco a\nun científico famoso de la\nRepública de Schwartzwald que\nestaba trabajando con eso! A\nver, se llamaba..."
     },
     "jS8UAQ": {
         "en-US": "Varmunt",
@@ -567,7 +567,7 @@
     "kS8UAQ": {
         "en-US": "[High Priest Zhed]\nI'm not sure what happened\nto Varmunt. All I know was that\nsomething serious happened\nin the Schwartzwald Republic,\nand that he disappeared in\nthe fiasco. It's strange...",
         "pt-BR": "[Sumo Sacerdote Zhed]\nNão tenho certeza do que aconteceu\ncom Varmunt. Tudo o que sei é que\naconteceu algo muito sério\nna República de Schwartzwald,\ne que ele acabou desaparecendo. É estranho...",
-        "es-ES": "[Sumo sacerdote Zhed]\nNo sé bien qué le pasó \na Varmunt. Solo sé que\nocurrió algo grave\nen la República de Schwarzwald,\ny que él desapareció en\nmedio del escándalo. Qué raro..."
+        "es-ES": "[Sumo sacerdote Zhed]\nNo sé bien qué le pasó \na Varmunt. Solo sé que\nocurrió algo grave\nen la República de Schwartzwald,\ny que él desapareció en\nmedio del escándalo. Qué raro..."
     },
     "ki8UAQ": {
         "en-US": "[High Priest Zhed]\nAlthough the working\nYmir's Heart imitation that\nVarmunt had created was broken\ninto pieces, other scientists\nmanaged to mostly reproduce^FFFFFF       ^000000 his work with unstable Ymir Hearts.",
@@ -592,7 +592,7 @@
     "li8UAQ": {
         "en-US": "[High Priest Zhed]\nSo basically, the moderates\nare trying to recreate Ymir's\nHeart at research centers\nin the Holy Ground and the\nSchwartzwald Republic.",
         "pt-BR": "[Sumo Sacerdote Zhed]\nEntão, basicamente, os moderados\nestão tentando recriar o\nCoração de Ymir em centros de pesquisa\nno Solo Sagrado e na\nRepública de Schwartzwald.",
-        "es-ES": "[Sumo sacerdote Zhed]\nAsí que, básicamente, la facción moderada\nestá tratando de emular el Corazón de Ymir\nen los centros de investigación\nde Suelo sagrado y en la\nRepública de Schwarzwald."
+        "es-ES": "[Sumo sacerdote Zhed]\nAsí que, básicamente, la facción moderada\nestá tratando de emular el Corazón de Ymir\nen los centros de investigación\nde Suelo sagrado y en la\nRepública de Schwartzwald."
     },
     "ly8UAQ": {
         "en-US": "[High Priest Zhed]\nThe hard-liners are\ntraining soldiers and\nstoring up military supplies\nand weapons in their camp\nin Thor Volcano. However,\nI don't know any more details.",
@@ -602,7 +602,7 @@
     "mC8UAQ": {
         "en-US": "[{0}]\nThis doesn't look good.\nI mean, if they're gearing\nup to take the Ymir Heart\nPieces by force, it'll be war\nagainst the Schwalzvalt Republic^FFFFFF  ^000000 and the Rune-Midgard Kingdom!",
         "pt-BR": "[{0}]\nIsso não parece bom.\nSe eles estão se preparando\npara tomar os pedaços do Coração de Ymir à força, vai acontecer uma guerra.\n\nentre a República de Schwalzvalt^FFFFFF ^000000 e o Reino de Rune-Midgard!",
-        "es-ES": "[{0}]\nEsto no tiene buena pinta.\nO sea, si se están armando\npara conseguir las piezas del Corazón de Ymir\npor la fuerza, ¡habrá una guerra\ncontra la República de Schwarzwald^FFFFFF^000000 y el reino de Rune-Midgard!"
+        "es-ES": "[{0}]\nEsto no tiene buena pinta.\nO sea, si se están armando\npara conseguir las piezas del Corazón de Ymir\npor la fuerza, ¡habrá una guerra\ncontra la República de Schwartzwald^FFFFFF^000000 y el reino de Rune-Midgard!"
     },
     "mS8UAQ": {
         "en-US": "[High Priest Zhed]\nSeeing as I'm part of the\nmoderate faction, as well as\nrecently demoted, I just don't\nhave access to much information\nabout the hard-liners. However,\nthere may still be hope yet...",
@@ -982,7 +982,7 @@
     "5C8UAQ": {
         "en-US": "[High Priest Zhed]\nHmm... This explains why\nshe and some other high\npriests started being absent\nfrom their offices. Many of\nthem were invited over to\nthe Schwartzwald Republic...",
         "pt-BR": "[Sumo Sacerdote Zhed]\nHumm... Isso explica por que\nela e alguns outros sumos sacerdotes\ncomeçaram a se ausentar\nde suas salas. Muitos\ndeles foram convidados para ir\na República de Schwartzwald...",
-        "es-ES": "[Sumo sacerdote Zhed]\nMmm... Con razón\nella y otros sumos\nsacerdotes empezaron a ausentarse\nde sus oficinas. Muchos\nrecibieron invitación de la\nla República de Schwarzwald..."
+        "es-ES": "[Sumo sacerdote Zhed]\nMmm... Con razón\nella y otros sumos\nsacerdotes empezaron a ausentarse\nde sus oficinas. Muchos\nrecibieron invitación de la\nla República de Schwartzwald..."
     },
     "5S8UAQ": {
         "en-US": "[High Priest Zhed]\nRegardless, I know for\na fact that war is never\na solution. It only brings\ndeath and destruction.",
@@ -1052,12 +1052,12 @@
     "8i8UAQ": {
         "en-US": "[High Priest Zhed]\nI'm glad that everything\nturned out great. Your\nhelp was truly a blessing.\nAlthoug Schwartzwald will\ncontinue their plans without\nus, we've slowed them down.",
         "pt-BR": "[Sumo Sacerdote Zhed]\nFico feliz que deu tudo certo.\n. Sua\najuda foi realmente uma bênção.\nEmbora Schwartzwald vá\ncontinuar seus planos sem\nnossa ajuda, pelo menos conseguimos atrasá-los.",
-        "es-ES": "[Sumo sacerdote Zhed]\nMe alegro de que todo\nhaya salido muy bien. Tu\nayuda fue toda una bendición.\nAunque Schwarzwald\navanzará con sus planes sin\nnuestra participación, los atrasamos."
+        "es-ES": "[Sumo sacerdote Zhed]\nMe alegro de que todo\nhaya salido muy bien. Tu\nayuda fue toda una bendición.\nAunque Schwartzwald\navanzará con sus planes sin\nnuestra participación, los atrasamos."
     },
     "8y8UAQ": {
         "en-US": "[High Priest Zhed]\nYes, without our support,\nSchwartzwald won't have\nany excuse to continue\ntheir dangerous research\nfor a little while, at least.",
         "pt-BR": "[Sumo Sacerdote Zhed]\nSim, sem o nosso apoio,\nSchwartzwald não terá\nnenhuma desculpa para continuar\nsuas pesquisas perigosas.\nPelo menos por um tempo.",
-        "es-ES": "[Sumo sacerdote Zhed]\nSí, sin nuestro apoyo,\nSchwarzwald no tendrá\nexcusa para continuar\ncon su peligrosa investigación,\nal menos por un tiempo."
+        "es-ES": "[Sumo sacerdote Zhed]\nSí, sin nuestro apoyo,\nSchwartzwald no tendrá\nexcusa para continuar\ncon su peligrosa investigación,\nal menos por un tiempo."
     },
     "9C8UAQ": {
         "en-US": "[High Priest Zhed]\nThor Volcano Camp\nshould close down soon,\nnow that we no longer\nhave any use for it.",

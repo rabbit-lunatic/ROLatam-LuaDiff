@@ -1,12 +1,12 @@
 {
     "gMP+DQ": {
         "en-US": "[Windcy Search Party]\nAdventurer! Are you entering now?\nOnce you begin the search operation, you'll need to give it everything you've got. Things over there are somewhat chaotic.",
-        "pt-BR": "[Equipe de Busca Nevento]\nAventureiro! Vai entrar agora?\nSe iniciar a operação de busca agora, terá que dar tudo de si. A situação do outro lado está um pouco caótica.",
+        "pt-BR": "[Patrulheiro Nevento]\nViajante! Vai entrar agora?\nSe iniciar a operação agora, terá que dar tudo de si. A situação do outro lado está um pouco caótica.",
         "es-ES": "[Equipo de búsqueda de Neviento]\nOye, ¿vas a entrar ahora?\nSi inicias la operación de búsqueda ahora, tendrás que darlo todo. La situación del otro lado está algo caótica."
     },
     "gcP+DQ": {
         "en-US": "^FF0000※ Once you begin the search operation, you will not be able to enter the existing Warmth of the Serpent God 2F map until the operation is complete.^000000",
-        "pt-BR": "^FF0000※ Ao iniciar a operação de busca, você não poderá entrar no mapa existente do 2º andar do Calor do Deus Serpente até o fim da operação.^000000",
+        "pt-BR": "^FF0000• Ao iniciar, você não poderá entrar no mapa existente do 2º andar do Interior da Serpente até o fim da operação.^000000",
         "es-ES": "^FF0000Al iniciar la operación de búsqueda, no podrás entrar al mapa \"Calidez del Dios Serpiente, Piso 2\" hasta el fin de la operación.^000000"
     },
     "gsP+DQ": {
@@ -16,22 +16,22 @@
     },
     "g8P+DQ": {
         "en-US": "I need time to prepare.",
-        "pt-BR": "Preciso de tempo para me preparar.",
+        "pt-BR": "Preciso de um tempo.",
         "es-ES": "Necesito tiempo para prepararme."
     },
     "hMP+DQ": {
         "en-US": "[Windcy Search Party]\nGood luck!",
-        "pt-BR": "[Equipe de Busca de Neventos]\nBoa sorte!",
+        "pt-BR": "[Patrulheiro Nevento]\nBoa sorte!",
         "es-ES": "[Equipo de búsqueda de Neviento]\n¡Buena suerte!"
     },
     "hcP+DQ": {
         "en-US": "[Windcy Search Party]\nUnderstood. Then make sure you're fully prepared before entering!",
-        "pt-BR": "[Equipe de Busca de Neventos]\nCerto. Então prepare-se bem antes de entrar!",
+        "pt-BR": "[Patrulheiro Nevento]\nCerto. Então prepare-se antes de entrar!",
         "es-ES": "[Equipo de búsqueda de Neviento]\nSí. ¡Entonces prepárese bien antes de entrar!"
     },
     "hsP+DQ": {
         "en-US": "Windcy Search Party",
-        "pt-BR": "Equipe de Busca de Neventos",
+        "pt-BR": "Patrulheiro Nevento",
         "es-ES": "Equipo de búsqueda de Neviento"
     }
 }

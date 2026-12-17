@@ -4553,6 +4553,536 @@ tbl = {
 			group = 6
 		}
 	},
+	[12111] = {
+		{
+			id = 529,
+			prob = 10,
+			name = "Bala",
+			group = 1
+		},
+		{
+			id = 530,
+			prob = 10,
+			name = "Bengala Doce",
+			group = 1
+		},
+		{
+			id = 531,
+			prob = 10,
+			name = "Suco de Maçã",
+			group = 1
+		},
+		{
+			id = 532,
+			prob = 10,
+			name = "Suco de Banana",
+			group = 1
+		},
+		{
+			id = 533,
+			prob = 10,
+			name = "Suco de Uva",
+			group = 1
+		},
+		{
+			id = 534,
+			prob = 10,
+			name = "Suco de Cenoura",
+			group = 1
+		},
+		{
+			id = 536,
+			prob = 10,
+			name = "Sorvete",
+			group = 1
+		},
+		{
+			id = 538,
+			prob = 10,
+			name = "Biscoito de Gengibre",
+			group = 1
+		},
+		{
+			id = 607,
+			prob = 10,
+			name = "Fruto de Yggdrasil",
+			group = 1
+		},
+		{
+			id = 544,
+			prob = 10,
+			name = "Peixe Cru",
+			group = 1
+		},
+		{
+			id = 548,
+			prob = 10,
+			name = "Queijo",
+			group = 1
+		},
+		{
+			id = 549,
+			prob = 10,
+			name = "Batata-doce Assada",
+			group = 1
+		},
+		{
+			id = 550,
+			prob = 10,
+			name = "Bolinhos de Arroz",
+			group = 1
+		},
+		{
+			id = 551,
+			prob = 10,
+			name = "Sushi",
+			group = 1
+		},
+		{
+			id = 553,
+			prob = 10,
+			name = "Pão de Carne",
+			group = 1
+		},
+		{
+			id = 554,
+			prob = 10,
+			name = "Mochi",
+			group = 1
+		},
+		{
+			id = 555,
+			prob = 10,
+			name = "Bolinho de Arroz",
+			group = 1
+		},
+		{
+			id = 608,
+			prob = 10,
+			name = "Semente de Yggdrasil",
+			group = 1
+		},
+		{
+			id = 557,
+			prob = 10,
+			name = "Fatia de Bolo de Arroz",
+			group = 1
+		},
+		{
+			id = 558,
+			prob = 10,
+			name = "Chocolate",
+			group = 1
+		},
+		{
+			id = 559,
+			prob = 10,
+			name = "Chocolate Caseiro",
+			group = 1
+		},
+		{
+			id = 560,
+			prob = 10,
+			name = "Chocolate Branco Caseiro",
+			group = 1
+		},
+		{
+			id = 561,
+			prob = 10,
+			name = "Chocolate Branco",
+			group = 1
+		},
+		{
+			id = 564,
+			prob = 10,
+			name = "Bolinho de Arroz",
+			group = 1
+		},
+		{
+			id = 566,
+			prob = 10,
+			name = "Sopa Tailandesa",
+			group = 1
+		},
+		{
+			id = 567,
+			prob = 10,
+			name = "Camarão",
+			group = 1
+		},
+		{
+			id = 663,
+			prob = 10,
+			name = "Bolo de Arroz Coreano",
+			group = 1
+		},
+		{
+			id = 576,
+			prob = 10,
+			name = "Fruta Espinhosa",
+			group = 1
+		},
+		{
+			id = 512,
+			prob = 10,
+			name = "Maçã",
+			group = 1
+		},
+		{
+			id = 513,
+			prob = 10,
+			name = "Banana",
+			group = 1
+		},
+		{
+			id = 514,
+			prob = 10,
+			name = "Uvas",
+			group = 1
+		},
+		{
+			id = 515,
+			prob = 10,
+			name = "Cenoura",
+			group = 1
+		},
+		{
+			id = 516,
+			prob = 10,
+			name = "Batata-doce",
+			group = 1
+		},
+		{
+			id = 517,
+			prob = 10,
+			name = "Carne",
+			group = 1
+		},
+		{
+			id = 518,
+			prob = 10,
+			name = "Mel",
+			group = 1
+		},
+		{
+			id = 669,
+			prob = 10,
+			name = "Sopa de Arroz",
+			group = 1
+		},
+		{
+			id = 520,
+			prob = 10,
+			name = "Folha de Hinalle",
+			group = 1
+		},
+		{
+			id = 521,
+			prob = 10,
+			name = "Folha de Aloe",
+			group = 1
+		},
+		{
+			id = 522,
+			prob = 10,
+			name = "Mastela",
+			group = 1
+		},
+		{
+			id = 526,
+			prob = 10,
+			name = "Geleia Real",
+			group = 1
+		},
+		{
+			id = 519,
+			prob = 10,
+			name = "Leite",
+			group = 1
+		},
+		{
+			id = 568,
+			prob = 10,
+			name = "Limão",
+			group = 1
+		},
+		{
+			id = 556,
+			prob = 10,
+			name = "",
+			group = 1
+		},
+		{
+			id = 539,
+			prob = 10,
+			name = "Pedaço de Bolo",
+			group = 1
+		},
+		{
+			id = 529,
+			prob = 10,
+			name = "Bala",
+			group = 2
+		},
+		{
+			id = 530,
+			prob = 10,
+			name = "Bengala Doce",
+			group = 2
+		},
+		{
+			id = 531,
+			prob = 10,
+			name = "Suco de Maçã",
+			group = 2
+		},
+		{
+			id = 532,
+			prob = 10,
+			name = "Suco de Banana",
+			group = 2
+		},
+		{
+			id = 533,
+			prob = 10,
+			name = "Suco de Uva",
+			group = 2
+		},
+		{
+			id = 534,
+			prob = 10,
+			name = "Suco de Cenoura",
+			group = 2
+		},
+		{
+			id = 536,
+			prob = 10,
+			name = "Sorvete",
+			group = 2
+		},
+		{
+			id = 538,
+			prob = 10,
+			name = "Biscoito de Gengibre",
+			group = 2
+		},
+		{
+			id = 607,
+			prob = 10,
+			name = "Fruto de Yggdrasil",
+			group = 2
+		},
+		{
+			id = 544,
+			prob = 10,
+			name = "Peixe Cru",
+			group = 2
+		},
+		{
+			id = 548,
+			prob = 10,
+			name = "Queijo",
+			group = 2
+		},
+		{
+			id = 549,
+			prob = 10,
+			name = "Batata-doce Assada",
+			group = 2
+		},
+		{
+			id = 550,
+			prob = 10,
+			name = "Bolinhos de Arroz",
+			group = 2
+		},
+		{
+			id = 551,
+			prob = 10,
+			name = "Sushi",
+			group = 2
+		},
+		{
+			id = 553,
+			prob = 10,
+			name = "Pão de Carne",
+			group = 2
+		},
+		{
+			id = 554,
+			prob = 10,
+			name = "Mochi",
+			group = 2
+		},
+		{
+			id = 555,
+			prob = 10,
+			name = "Bolinho de Arroz",
+			group = 2
+		},
+		{
+			id = 608,
+			prob = 10,
+			name = "Semente de Yggdrasil",
+			group = 2
+		},
+		{
+			id = 557,
+			prob = 10,
+			name = "Fatia de Bolo de Arroz",
+			group = 2
+		},
+		{
+			id = 558,
+			prob = 10,
+			name = "Chocolate",
+			group = 2
+		},
+		{
+			id = 559,
+			prob = 10,
+			name = "Chocolate Caseiro",
+			group = 2
+		},
+		{
+			id = 560,
+			prob = 10,
+			name = "Chocolate Branco Caseiro",
+			group = 2
+		},
+		{
+			id = 561,
+			prob = 10,
+			name = "Chocolate Branco",
+			group = 2
+		},
+		{
+			id = 564,
+			prob = 10,
+			name = "Bolinho de Arroz",
+			group = 2
+		},
+		{
+			id = 566,
+			prob = 10,
+			name = "Sopa Tailandesa",
+			group = 2
+		},
+		{
+			id = 567,
+			prob = 10,
+			name = "Camarão",
+			group = 2
+		},
+		{
+			id = 663,
+			prob = 10,
+			name = "Bolo de Arroz Coreano",
+			group = 2
+		},
+		{
+			id = 576,
+			prob = 10,
+			name = "Fruta Espinhosa",
+			group = 2
+		},
+		{
+			id = 512,
+			prob = 10,
+			name = "Maçã",
+			group = 2
+		},
+		{
+			id = 513,
+			prob = 10,
+			name = "Banana",
+			group = 2
+		},
+		{
+			id = 514,
+			prob = 10,
+			name = "Uvas",
+			group = 2
+		},
+		{
+			id = 515,
+			prob = 10,
+			name = "Cenoura",
+			group = 2
+		},
+		{
+			id = 516,
+			prob = 10,
+			name = "Batata-doce",
+			group = 2
+		},
+		{
+			id = 517,
+			prob = 10,
+			name = "Carne",
+			group = 2
+		},
+		{
+			id = 518,
+			prob = 10,
+			name = "Mel",
+			group = 2
+		},
+		{
+			id = 669,
+			prob = 10,
+			name = "Sopa de Arroz",
+			group = 2
+		},
+		{
+			id = 520,
+			prob = 10,
+			name = "Folha de Hinalle",
+			group = 2
+		},
+		{
+			id = 521,
+			prob = 10,
+			name = "Folha de Aloe",
+			group = 2
+		},
+		{
+			id = 522,
+			prob = 10,
+			name = "Mastela",
+			group = 2
+		},
+		{
+			id = 526,
+			prob = 10,
+			name = "Geleia Real",
+			group = 2
+		},
+		{
+			id = 519,
+			prob = 10,
+			name = "Leite",
+			group = 2
+		},
+		{
+			id = 568,
+			prob = 10,
+			name = "Limão",
+			group = 2
+		},
+		{
+			id = 556,
+			prob = 10,
+			name = "",
+			group = 2
+		},
+		{
+			id = 539,
+			prob = 10,
+			name = "Pedaço de Bolo",
+			group = 2
+		}
+	},
 	[12152] = {
 		{
 			id = 12107,
@@ -14245,7 +14775,7 @@ tbl = {
 		{
 			id = 14587,
 			prob = 1,
-			name = "Pergaminho de Consertar Armas 5",
+			name = "[Evento] Pergaminho de Consertar Armas 5",
 			group = 0
 		},
 		{
@@ -15455,7 +15985,7 @@ tbl = {
 		{
 			id = 14587,
 			prob = 1,
-			name = "Pergaminho de Consertar Armas 10",
+			name = "[Evento] Pergaminho de Consertar Armas 10",
 			group = 0
 		},
 		{
@@ -22161,7 +22691,7 @@ tbl = {
 		{
 			id = 14908,
 			prob = 1,
-			name = "[Evento] Bolinho Songpyeon 30",
+			name = "[Evento] Bolo de Arroz Coreano 30",
 			group = 0
 		},
 		{
@@ -22187,7 +22717,7 @@ tbl = {
 		{
 			id = 14908,
 			prob = 1,
-			name = "[Evento] Bolinho Songpyeon 40",
+			name = "[Evento] Bolo de Arroz Coreano 40",
 			group = 0
 		},
 		{
@@ -22219,7 +22749,7 @@ tbl = {
 		{
 			id = 14908,
 			prob = 1,
-			name = "[Evento] Bolinho Songpyeon 50",
+			name = "[Evento] Bolo de Arroz Coreano 50",
 			group = 0
 		},
 		{
@@ -22435,7 +22965,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 208,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 1
 		},
 		{
@@ -22531,7 +23061,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 208,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 2
 		},
 		{
@@ -22627,7 +23157,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 208,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 3
 		},
 		{
@@ -22723,7 +23253,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 208,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 4
 		},
 		{
@@ -22819,7 +23349,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 208,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 5
 		},
 		{
@@ -30843,7 +31373,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 300,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 1
 		},
 		{
@@ -31043,7 +31573,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 200,
-			name = "[Evento] Docinho Dasik 12",
+			name = "[Evento] Massa de Gergelim 12",
 			group = 1
 		},
 		{
@@ -31533,7 +32063,7 @@ tbl = {
 		{
 			id = 22551,
 			prob = 6,
-			name = "[Evento] Docinho Dasik",
+			name = "[Evento] Massa de Gergelim",
 			group = 6
 		},
 		{
@@ -40961,7 +41491,7 @@ tbl = {
 		{
 			id = 10013,
 			prob = 10,
-			name = "Mochila",
+			name = "Mochila de Poring",
 			group = 1
 		},
 		{
@@ -40991,7 +41521,7 @@ tbl = {
 		{
 			id = 10018,
 			prob = 10,
-			name = "Coroa de Macaco",
+			name = "Coroa de Yoyo",
 			group = 1
 		},
 		{
@@ -41003,7 +41533,7 @@ tbl = {
 		{
 			id = 10020,
 			prob = 10,
-			name = "Espada chinesa",
+			name = "Espada Chinesa",
 			group = 1
 		},
 		{
@@ -41345,7 +41875,7 @@ tbl = {
 		{
 			id = 10013,
 			prob = 10,
-			name = "Mochila",
+			name = "Mochila de Poring",
 			group = 2
 		},
 		{
@@ -41375,7 +41905,7 @@ tbl = {
 		{
 			id = 10018,
 			prob = 10,
-			name = "Coroa de Macaco",
+			name = "Coroa de Yoyo",
 			group = 2
 		},
 		{
@@ -41387,7 +41917,7 @@ tbl = {
 		{
 			id = 10020,
 			prob = 10,
-			name = "Espada chinesa",
+			name = "Espada Chinesa",
 			group = 2
 		},
 		{
@@ -41729,7 +42259,7 @@ tbl = {
 		{
 			id = 10013,
 			prob = 10,
-			name = "Mochila",
+			name = "Mochila de Poring",
 			group = 3
 		},
 		{
@@ -41759,7 +42289,7 @@ tbl = {
 		{
 			id = 10018,
 			prob = 10,
-			name = "Coroa de Macaco",
+			name = "Coroa de Yoyo",
 			group = 3
 		},
 		{
@@ -41771,7 +42301,7 @@ tbl = {
 		{
 			id = 10020,
 			prob = 10,
-			name = "Espada chinesa",
+			name = "Espada Chinesa",
 			group = 3
 		},
 		{
@@ -49519,13 +50049,13 @@ tbl = {
 		{
 			id = 14908,
 			prob = 1100,
-			name = "[Evento] Bolinho Songpyeon 5",
+			name = "[Evento] Bolo de Arroz Coreano 5",
 			group = 6
 		},
 		{
 			id = 22551,
 			prob = 1100,
-			name = "[Evento] Docinho Dasik 2",
+			name = "[Evento] Massa de Gergelim 2",
 			group = 6
 		},
 		{
@@ -54089,11 +54619,287 @@ tbl = {
 			group = 0
 		}
 	},
+	[101460] = {
+		{
+			id = 20439,
+			prob = 100,
+			name = "[Visual] Brilho do Sol",
+			group = 6
+		},
+		{
+			id = 20607,
+			prob = 1000,
+			name = "[Visual] Voo de Baldur",
+			group = 6
+		},
+		{
+			id = 20613,
+			prob = 250,
+			name = "[Visual] Asa Aracnídea",
+			group = 6
+		},
+		{
+			id = 480069,
+			prob = 250,
+			name = "[Visual] Asas Esvoaçantes de Arcanjo",
+			group = 6
+		},
+		{
+			id = 480056,
+			prob = 250,
+			name = "[Visual] Asas Esvoaçantes das Trevas",
+			group = 6
+		},
+		{
+			id = 480058,
+			prob = 250,
+			name = "[Visual] Asas Áureas de Arcanjo",
+			group = 6
+		},
+		{
+			id = 420150,
+			prob = 700,
+			name = "[Visual] Peruca Duas Cores",
+			group = 6
+		},
+		{
+			id = 420034,
+			prob = 700,
+			name = "[Visual] Cabelo Ondulado (Loiro)",
+			group = 6
+		},
+		{
+			id = 420035,
+			prob = 700,
+			name = "[Visual] Cabelo Ondulado (Prata)",
+			group = 6
+		},
+		{
+			id = 31922,
+			prob = 700,
+			name = "[Visual] Cabelo Semi-Longo (Prata)",
+			group = 6
+		},
+		{
+			id = 31933,
+			prob = 700,
+			name = "[Visual] Peruca de Miyabi (Rosa)",
+			group = 6
+		},
+		{
+			id = 31407,
+			prob = 700,
+			name = "[Visual] Peruca de Alice (Rosa)",
+			group = 6
+		},
+		{
+			id = 31921,
+			prob = 700,
+			name = "[Visual] Mechas Onduladas (Rosa)",
+			group = 6
+		},
+		{
+			id = 31856,
+			prob = 1000,
+			name = "[Visual] Peruca da Corte (Loiro)",
+			group = 6
+		},
+		{
+			id = 400259,
+			prob = 1000,
+			name = "[Visual] Tiara de Nota Musical",
+			group = 6
+		},
+		{
+			id = 400182,
+			prob = 1000,
+			name = "[Visual] Doram Curioso",
+			group = 6
+		}
+	},
 	[101461] = {
 		{
 			id = 22997,
 			prob = 1,
 			name = "[Aluguel] Pergaminho de Ganância (1)",
+			group = 0
+		}
+	},
+	[101476] = {
+		{
+			id = 20613,
+			prob = 50,
+			name = "[Visual] Asa Aracnídea",
+			group = 6
+		},
+		{
+			id = 420150,
+			prob = 50,
+			name = "[Visual] Peruca Duas Cores",
+			group = 6
+		},
+		{
+			id = 400259,
+			prob = 50,
+			name = "[Visual] Tiara de Nota Musical",
+			group = 6
+		},
+		{
+			id = 400182,
+			prob = 50,
+			name = "[Visual] Doram Curioso",
+			group = 6
+		},
+		{
+			id = 31088,
+			prob = 50,
+			name = "[Visual] Cartola do Comilão",
+			group = 6
+		},
+		{
+			id = 410054,
+			prob = 50,
+			name = "[Visual] Laçarote Vermelho",
+			group = 6
+		},
+		{
+			id = 20413,
+			prob = 50,
+			name = "[Visual] Tiara de Piamette (Marrom)",
+			group = 6
+		},
+		{
+			id = 31585,
+			prob = 50,
+			name = "[Visual] Cachecol de Drops",
+			group = 6
+		},
+		{
+			id = 31545,
+			prob = 50,
+			name = "[Visual] Cachecol do Eremes (Azul)",
+			group = 6
+		},
+		{
+			id = 31853,
+			prob = 50,
+			name = "[Visual] Máscara de Zumbi",
+			group = 6
+		},
+		{
+			id = 31932,
+			prob = 50,
+			name = "[Visual] Gravata-Paletó",
+			group = 6
+		},
+		{
+			id = 31846,
+			prob = 50,
+			name = "[Visual] Penteado Duplo Laço",
+			group = 6
+		},
+		{
+			id = 31728,
+			prob = 50,
+			name = "[Visual] Chapéu da Noviça",
+			group = 6
+		},
+		{
+			id = 19688,
+			prob = 50,
+			name = "[Visual] Tiara de Flores Silvestres",
+			group = 6
+		},
+		{
+			id = 31844,
+			prob = 50,
+			name = "[Visual] Lenço de Rosto (Preto)",
+			group = 6
+		},
+		{
+			id = 31388,
+			prob = 50,
+			name = "[Visual] Jardim do Éden",
+			group = 6
+		},
+		{
+			id = 31438,
+			prob = 50,
+			name = "[Visual] Capa Angelical",
+			group = 6
+		},
+		{
+			id = 31720,
+			prob = 50,
+			name = "[Visual] Cabeça de Vesper",
+			group = 6
+		},
+		{
+			id = 31669,
+			prob = 50,
+			name = "[Visual] Máscara de Sussurro Verde",
+			group = 6
+		},
+		{
+			id = 31461,
+			prob = 50,
+			name = "[Visual] Brincos de Poring Azul",
+			group = 6
+		},
+		{
+			id = 20196,
+			prob = 50,
+			name = "Gorro de Leopardo",
+			group = 6
+		},
+		{
+			id = 20198,
+			prob = 50,
+			name = "[Visual] Orelhas Peludinhas",
+			group = 6
+		},
+		{
+			id = 20040,
+			prob = 50,
+			name = "[Visual] Coroa de Donzela",
+			group = 6
+		}
+	},
+	[101538] = {
+		{
+			id = 100337,
+			prob = 0,
+			name = "Sino de Apoio",
+			group = 0
+		},
+		{
+			id = 100029,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.1)",
+			group = 0
+		},
+		{
+			id = 101458,
+			prob = 0,
+			name = "Visual de Apoio Selecionável",
+			group = 0
+		},
+		{
+			id = 101459,
+			prob = 0,
+			name = "Mochila de Apoio Selecionável",
+			group = 0
+		},
+		{
+			id = 1000967,
+			prob = 0,
+			name = "Ticket de Reset (Atributos) 5",
+			group = 0
+		},
+		{
+			id = 1000983,
+			prob = 0,
+			name = "Ticket de Reset (Habilidades) 5",
 			group = 0
 		}
 	},
@@ -54407,6 +55213,14 @@ tbl = {
 			prob = 10,
 			name = "+10 Escudo Sombrio Pontual",
 			group = 6
+		}
+	},
+	[101589] = {
+		{
+			id = 12622,
+			prob = 1,
+			name = "Rédea",
+			group = 0
 		}
 	},
 	[101653] = {
@@ -56020,6 +56834,80 @@ tbl = {
 			id = 101809,
 			prob = 10,
 			name = "Caixa de Escudo da Recarga",
+			group = 6
+		}
+	},
+	[102125] = {
+		{
+			id = 101389,
+			prob = 10,
+			name = "Martelo de Refino da Fé",
+			group = 6
+		},
+		{
+			id = 101390,
+			prob = 10,
+			name = "Martelo de Refino do Relógio",
+			group = 6
+		},
+		{
+			id = 101364,
+			prob = 10,
+			name = "Martelo de Refino OSAD",
+			group = 6
+		},
+		{
+			id = 101363,
+			prob = 10,
+			name = "Martelo de Refino COR",
+			group = 6
+		},
+		{
+			id = 101306,
+			prob = 10,
+			name = "Martelo de Refino Paenitentia",
+			group = 6
+		},
+		{
+			id = 101307,
+			prob = 10,
+			name = "Martelo de Refino da Ecosfera",
+			group = 6
+		},
+		{
+			id = 101259,
+			prob = 10,
+			name = "Martelo de Refino dos Elmos",
+			group = 6
+		},
+		{
+			id = 101077,
+			prob = 10,
+			name = "Martelo de Refino Vivatus",
+			group = 6
+		},
+		{
+			id = 102072,
+			prob = 10,
+			name = "Martelo de Refino Celestial",
+			group = 6
+		},
+		{
+			id = 102073,
+			prob = 10,
+			name = "Martelo de Refino Infernal",
+			group = 6
+		},
+		{
+			id = 102075,
+			prob = 10,
+			name = "Martelo de Refino Ambivalente (Coroa)",
+			group = 6
+		},
+		{
+			id = 102482,
+			prob = 10,
+			name = "Martelo de Refino Ambivalente (Bota)",
 			group = 6
 		}
 	},
@@ -60791,7 +61679,7 @@ tbl = {
 		{
 			id = 31189,
 			prob = 800,
-			name = "[Visual] Ombreira Felina Vermelha",
+			name = "[Visual] Sobrepeliz Felina Vermelha",
 			group = 6
 		},
 		{
@@ -60803,7 +61691,7 @@ tbl = {
 		{
 			id = 410051,
 			prob = 800,
-			name = "[Visual] Mini Geada",
+			name = "[Visual] Neve Cintilante",
 			group = 6
 		},
 		{
@@ -71501,7 +72389,7 @@ tbl = {
 		{
 			id = 19434,
 			prob = 0,
-			name = "Pingu Voador",
+			name = "Cupido Voador",
 			group = 0
 		}
 	},
@@ -81155,7 +82043,7 @@ tbl = {
 		{
 			id = 480393,
 			prob = 10,
-			name = "Brilho da Lua Minguante",
+			name = "[Visual] Brilho da Lua Minguante",
 			group = 0
 		}
 	},
@@ -83693,7 +84581,7 @@ tbl = {
 		{
 			id = 19434,
 			prob = 70,
-			name = "Pingu Voador",
+			name = "Cupido Voador",
 			group = 6
 		},
 		{
@@ -83947,7 +84835,7 @@ tbl = {
 		{
 			id = 19434,
 			prob = 70,
-			name = "Pingu Voador",
+			name = "Cupido Voador",
 			group = 6
 		},
 		{
@@ -89677,7 +90565,7 @@ tbl = {
 		{
 			id = 6635,
 			prob = 0,
-			name = "Bênção do Ferreiro",
+			name = "Bênção do Ferreiro 10",
 			group = 0
 		},
 		{
@@ -90627,15 +91515,15 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 6878,
+			id = 6876,
 			prob = 0,
-			name = "Pergaminho de Armadura +15",
+			name = "Pergaminho de Armadura +13",
 			group = 0
 		},
 		{
-			id = 6872,
+			id = 6870,
 			prob = 0,
-			name = "Pergaminho de Arma +15",
+			name = "Pergaminho de Arma +13",
 			group = 0
 		},
 		{
@@ -90649,7 +91537,7 @@ tbl = {
 		{
 			id = 6635,
 			prob = 0,
-			name = "Bênção do Ferreiro 50",
+			name = "Bênção do Ferreiro 25",
 			group = 0
 		},
 		{
@@ -90679,15 +91567,15 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 6878,
+			id = 6239,
 			prob = 0,
-			name = "Pergaminho de Armadura +15",
+			name = "Pergaminho de Armadura +11",
 			group = 0
 		},
 		{
-			id = 6872,
+			id = 6238,
 			prob = 0,
-			name = "Pergaminho de Arma +15",
+			name = "Pergaminho de Arma +11",
 			group = 0
 		},
 		{
@@ -91323,7 +92211,7 @@ tbl = {
 		{
 			id = 480055,
 			prob = 0,
-			name = "Visual] Asas Esvoaçantes de Rudra",
+			name = "[Visual] Asas Esvoaçantes de Rudra",
 			group = 0
 		}
 	},
@@ -91386,8 +92274,2134 @@ tbl = {
 	[108669] = {
 		{
 			id = 9610,
-			prob = 0,
+			prob = 1,
 			name = "[Evento] Água Milagrosa 5",
+			group = 0
+		}
+	},
+	[108779] = {
+		{
+			id = 104178,
+			prob = 0,
+			name = "[Evento] Caixa VIP",
+			group = 0
+		},
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Evento] Manual & Chiclete 10",
+			group = 0
+		},
+		{
+			id = 103050,
+			prob = 0,
+			name = "[Evento] Manual Kafra (1 dia) 3",
+			group = 0
+		}
+	},
+	[108780] = {
+		{
+			id = 14799,
+			prob = 0,
+			name = "Manual de Mascar (7 dias) 4",
+			group = 0
+		},
+		{
+			id = 102454,
+			prob = 0,
+			name = "[Evento] Poção Umgolesoh 100",
+			group = 0
+		},
+		{
+			id = 102455,
+			prob = 0,
+			name = "[Evento] Poção Total de Vida 100",
+			group = 0
+		}
+	},
+	[108781] = {
+		{
+			id = 6230,
+			prob = 0,
+			name = "Pergaminho de Arma +7",
+			group = 0
+		},
+		{
+			id = 6234,
+			prob = 0,
+			name = "Pergaminho de Armadura +7",
+			group = 0
+		},
+		{
+			id = 12710,
+			prob = 0,
+			name = "Pudim de Guyak 40",
+			group = 0
+		},
+		{
+			id = 6635,
+			prob = 0,
+			name = "Bênção do Ferreiro 3",
+			group = 0
+		}
+	},
+	[108783] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupom da Kachua",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Evento] Elixir Rubro 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Produtos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Pílula de Combate 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Poção de Ouro 3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bênção de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual & Chiclete",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poção Menor de Mana 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Evento] Poção Menor de Vida 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitado] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bênção do Ferreiro (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Caixa de Martelos de Refino",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Caixa de Âmagos Sombrios",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Envelope de Encantos",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caixa de Martelos Sombrios",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Cubo Sombrio Talentoso",
+			group = 6
+		},
+		{
+			id = 24864,
+			prob = 500,
+			name = "Malha Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24865,
+			prob = 400,
+			name = "Greva Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24866,
+			prob = 400,
+			name = "Brinco Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24867,
+			prob = 400,
+			name = "Colar Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24804,
+			prob = 400,
+			name = "Malha Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24805,
+			prob = 300,
+			name = "Greva Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24806,
+			prob = 300,
+			name = "Brinco Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24807,
+			prob = 300,
+			name = "Colar Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 400381,
+			prob = 200,
+			name = "Coroa Ambivalente Cientista [1]",
+			group = 6
+		},
+		{
+			id = 400377,
+			prob = 200,
+			name = "Coroa Ambivalente Elemental [1]",
+			group = 6
+		},
+		{
+			id = 400379,
+			prob = 200,
+			name = "Coroa Ambivalente Inquisidora [1]",
+			group = 6
+		},
+		{
+			id = 470210,
+			prob = 200,
+			name = "Bota Ambivalente Cientista [1]",
+			group = 6
+		},
+		{
+			id = 470213,
+			prob = 200,
+			name = "Bota Ambivalente Elemental [1]",
+			group = 6
+		},
+		{
+			id = 470208,
+			prob = 200,
+			name = "Bota Ambivalente Inquisidora [1]",
+			group = 6
+		},
+		{
+			id = 410795,
+			prob = 80,
+			name = "Presilha-Relógio Mágica [1]",
+			group = 6
+		},
+		{
+			id = 410796,
+			prob = 80,
+			name = "Presilha-Relógio Física [1]",
+			group = 6
+		},
+		{
+			id = 570036,
+			prob = 70,
+			name = "Violino Infernal [2]",
+			group = 6
+		},
+		{
+			id = 580037,
+			prob = 70,
+			name = "Azorrague Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550116,
+			prob = 70,
+			name = "Cauda de Gato Celestial [2]",
+			group = 6
+		},
+		{
+			id = 840021,
+			prob = 70,
+			name = "Bombardeiro Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Âmago Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caixa de Sombrios Aleatórios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Envelope de Alto Refino",
+			group = 6
+		},
+		{
+			id = 450613,
+			prob = 5,
+			name = "Traje Natalino [1]",
+			group = 6
+		},
+		{
+			id = 481038,
+			prob = 5,
+			name = "Manto de Kades [1]",
+			group = 6
+		}
+	},
+	[108784] = {
+		{
+			id = 1000274,
+			prob = 0,
+			name = "Cupom da Kachua",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1400,
+			name = "[Evento] Elixir Rubro 3",
+			group = 6
+		},
+		{
+			id = 23312,
+			prob = 1400,
+			name = "Maleta de Produtos Químicos 2",
+			group = 6
+		},
+		{
+			id = 12792,
+			prob = 1400,
+			name = "Super Pílula de Combate 2",
+			group = 6
+		},
+		{
+			id = 12684,
+			prob = 1400,
+			name = "Poção de Ouro 3",
+			group = 6
+		},
+		{
+			id = 23047,
+			prob = 1400,
+			name = "[Evento] Bênção de Tyr 3",
+			group = 6
+		},
+		{
+			id = 22979,
+			prob = 950,
+			name = "[Evento] Manual & Chiclete",
+			group = 6
+		},
+		{
+			id = 23012,
+			prob = 950,
+			name = "[Evento] Poção Menor de Mana 2",
+			group = 6
+		},
+		{
+			id = 12516,
+			prob = 950,
+			name = "[Evento] Poção Menor de Vida 2",
+			group = 6
+		},
+		{
+			id = 102803,
+			prob = 950,
+			name = "Estimulante 2",
+			group = 6
+		},
+		{
+			id = 6833,
+			prob = 950,
+			name = "[Limitado] Amuleto de Siegfried 3",
+			group = 6
+		},
+		{
+			id = 101047,
+			prob = 600,
+			name = "Bênção do Ferreiro (3)",
+			group = 6
+		},
+		{
+			id = 102125,
+			prob = 600,
+			name = "Caixa de Martelos de Refino",
+			group = 6
+		},
+		{
+			id = 102485,
+			prob = 600,
+			name = "Caixa de Âmagos Sombrios",
+			group = 6
+		},
+		{
+			id = 101399,
+			prob = 600,
+			name = "Envelope de Encantos",
+			group = 6
+		},
+		{
+			id = 101048,
+			prob = 600,
+			name = "Caixa de Martelos Sombrios",
+			group = 6
+		},
+		{
+			id = 108314,
+			prob = 500,
+			name = "Cubo Sombrio Talentoso",
+			group = 6
+		},
+		{
+			id = 24864,
+			prob = 500,
+			name = "Malha Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24865,
+			prob = 400,
+			name = "Greva Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24866,
+			prob = 400,
+			name = "Brinco Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24867,
+			prob = 400,
+			name = "Colar Magistral dos Ascetas",
+			group = 6
+		},
+		{
+			id = 24804,
+			prob = 400,
+			name = "Malha Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24805,
+			prob = 300,
+			name = "Greva Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24806,
+			prob = 300,
+			name = "Brinco Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 24807,
+			prob = 300,
+			name = "Colar Magistral dos Guardiões",
+			group = 6
+		},
+		{
+			id = 400381,
+			prob = 200,
+			name = "Coroa Ambivalente Cientista [1]",
+			group = 6
+		},
+		{
+			id = 400377,
+			prob = 200,
+			name = "Coroa Ambivalente Elemental [1]",
+			group = 6
+		},
+		{
+			id = 400379,
+			prob = 200,
+			name = "Coroa Ambivalente Inquisidora [1]",
+			group = 6
+		},
+		{
+			id = 470210,
+			prob = 200,
+			name = "Bota Ambivalente Cientista [1]",
+			group = 6
+		},
+		{
+			id = 470213,
+			prob = 200,
+			name = "Bota Ambivalente Elemental [1]",
+			group = 6
+		},
+		{
+			id = 470208,
+			prob = 200,
+			name = "Bota Ambivalente Inquisidora [1]",
+			group = 6
+		},
+		{
+			id = 410795,
+			prob = 80,
+			name = "Presilha-Relógio Mágica [1]",
+			group = 6
+		},
+		{
+			id = 410796,
+			prob = 80,
+			name = "Presilha-Relógio Física [1]",
+			group = 6
+		},
+		{
+			id = 570036,
+			prob = 70,
+			name = "Violino Infernal [2]",
+			group = 6
+		},
+		{
+			id = 580037,
+			prob = 70,
+			name = "Azorrague Infernal [2]",
+			group = 6
+		},
+		{
+			id = 550116,
+			prob = 70,
+			name = "Cauda de Gato Celestial [2]",
+			group = 6
+		},
+		{
+			id = 840021,
+			prob = 70,
+			name = "Bombardeiro Celestial [2]",
+			group = 6
+		},
+		{
+			id = 7925,
+			prob = 45,
+			name = "Âmago Dimensional",
+			group = 6
+		},
+		{
+			id = 102123,
+			prob = 45,
+			name = "Caixa de Sombrios Aleatórios",
+			group = 6
+		},
+		{
+			id = 100750,
+			prob = 10,
+			name = "Envelope de Alto Refino",
+			group = 6
+		},
+		{
+			id = 450613,
+			prob = 5,
+			name = "Traje Natalino [1]",
+			group = 6
+		},
+		{
+			id = 481038,
+			prob = 5,
+			name = "Manto de Kades [1]",
+			group = 6
+		}
+	},
+	[108785] = {
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado",
+			group = 0
+		}
+	},
+	[108791] = {
+		{
+			id = 108830,
+			prob = 0,
+			name = "Pacote Mega Evolução",
+			group = 0
+		}
+	},
+	[108792] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "MiauMiau 100",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 0,
+			name = "Baú de Pedras Visuais 26 2",
+			group = 0
+		},
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado 6",
+			group = 0
+		}
+	},
+	[108793] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "MiauMiau 200",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 0,
+			name = "Baú de Pedras Visuais 26 4",
+			group = 0
+		},
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado 12",
+			group = 0
+		}
+	},
+	[108794] = {
+		{
+			id = 6909,
+			prob = 0,
+			name = "MiauMiau 300",
+			group = 0
+		},
+		{
+			id = 101271,
+			prob = 0,
+			name = "Baú de Pedras Visuais 26 6",
+			group = 0
+		},
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado 18",
+			group = 0
+		}
+	},
+	[108795] = {
+		{
+			id = 200585,
+			prob = 0,
+			name = "Combo Kafra VIP",
+			group = 0
+		},
+		{
+			id = 17921,
+			prob = 0,
+			name = "Caixa da Kafra",
+			group = 0
+		},
+		{
+			id = 17920,
+			prob = 0,
+			name = "Caixa do Ambulante",
+			group = 0
+		}
+	},
+	[108796] = {
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Evento] Manual & Chiclete 5",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 0,
+			name = "Grimório de Combate 10",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 0,
+			name = "[Evento] Tomo de Batalha 2",
+			group = 0
+		},
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado 11",
+			group = 0
+		}
+	},
+	[108797] = {
+		{
+			id = 22979,
+			prob = 0,
+			name = "[Evento] Manual & Chiclete 10",
+			group = 0
+		},
+		{
+			id = 14533,
+			prob = 0,
+			name = "Grimório de Combate 20",
+			group = 0
+		},
+		{
+			id = 100081,
+			prob = 0,
+			name = "[Evento] Tomo de Batalha 4",
+			group = 0
+		},
+		{
+			id = 108784,
+			prob = 0,
+			name = "[Evento] Artefato Oval Congelado 22",
+			group = 0
+		}
+	},
+	[108830] = {
+		{
+			id = 100337,
+			prob = 0,
+			name = "Sino de Apoio",
+			group = 0
+		},
+		{
+			id = 108831,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.1)",
+			group = 0
+		},
+		{
+			id = 101458,
+			prob = 0,
+			name = "Visual de Apoio Selecionável",
+			group = 0
+		},
+		{
+			id = 101459,
+			prob = 0,
+			name = "Mochila de Apoio Selecionável",
+			group = 0
+		},
+		{
+			id = 1000967,
+			prob = 0,
+			name = "Ticket de Reset (Atributos) 5",
+			group = 0
+		},
+		{
+			id = 1000983,
+			prob = 0,
+			name = "Ticket de Reset (Habilidades) 5",
+			group = 0
+		}
+	},
+	[108831] = {
+		{
+			id = 11567,
+			prob = 1,
+			name = "[Evento] Poção de Aprendiz 200",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 1,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 12324,
+			prob = 1,
+			name = "Asa de Borboleta de Iniciante 30",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 1,
+			name = "[Evento] Kit de Poção Azul 2",
+			group = 0
+		},
+		{
+			id = 12325,
+			prob = 1,
+			name = "Lupa de Iniciante 30",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 1,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 13079,
+			prob = 1,
+			name = "Punhal Metálico [1]",
+			group = 0
+		},
+		{
+			id = 100045,
+			prob = 1,
+			name = "Baú Vanguardista",
+			group = 0
+		},
+		{
+			id = 108832,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.10)",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 1,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 100054,
+			prob = 1,
+			name = "Caixa de Sombrios Transcendentes",
+			group = 0
+		}
+	},
+	[108832] = {
+		{
+			id = 23504,
+			prob = 0,
+			name = "[Evento] Kit de Poção Laranja 4",
+			group = 0
+		},
+		{
+			id = 100087,
+			prob = 0,
+			name = "[Evento] Caixa de Rédea (30 dias)",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 3",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 0,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 0,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 4",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108833,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.20)",
+			group = 0
+		},
+		{
+			id = 101454,
+			prob = 0,
+			name = "Arma Metálica Selecionável",
+			group = 0
+		}
+	},
+	[108833] = {
+		{
+			id = 23504,
+			prob = 0,
+			name = "[Evento] Kit de Poção Laranja 8",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 4",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 0,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 0,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 8",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108834,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.30)",
+			group = 0
+		}
+	},
+	[108834] = {
+		{
+			id = 23504,
+			prob = 1,
+			name = "[Evento] Kit de Poção Laranja 8",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 1,
+			name = "[Evento] Kit de Poção Azul 4",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 1,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 1,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 12",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108835,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.40)",
+			group = 0
+		}
+	},
+	[108835] = {
+		{
+			id = 23505,
+			prob = 0,
+			name = "[Evento] Kit de Poção Amarela 4",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 5",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 0,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 0,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 16",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108836,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.50)",
+			group = 0
+		}
+	},
+	[108836] = {
+		{
+			id = 23505,
+			prob = 0,
+			name = "[Evento] Kit de Poção Amarela 4",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 5",
+			group = 0
+		},
+		{
+			id = 12004,
+			prob = 0,
+			name = "Aljava Comum 5",
+			group = 0
+		},
+		{
+			id = 12149,
+			prob = 0,
+			name = "Cartucho Comum 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 20",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108837,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.60)",
+			group = 0
+		}
+	},
+	[108837] = {
+		{
+			id = 23505,
+			prob = 1,
+			name = "[Evento] Kit de Poção Amarela 8",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 1,
+			name = "[Evento] Kit de Poção Azul 6",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 24",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108838,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.70)",
+			group = 0
+		}
+	},
+	[108838] = {
+		{
+			id = 23506,
+			prob = 0,
+			name = "[Evento] Kit de Poção Branca 4",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 7",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 0,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 9587,
+			prob = 0,
+			name = "[Evento] Poções de Vida [20]",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 28",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108839,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.80)",
+			group = 0
+		}
+	},
+	[108839] = {
+		{
+			id = 23506,
+			prob = 0,
+			name = "[Evento] Kit de Poção Branca 8",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 0,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 0,
+			name = "[Evento] Kit de Poção Azul 8",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 0,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 0,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 0,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 1000989,
+			prob = 0,
+			name = "Saltador de Níveis (80~89) 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 32",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108840,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.90)",
+			group = 0
+		}
+	},
+	[108840] = {
+		{
+			id = 23506,
+			prob = 1,
+			name = "[Evento] Kit de Poção Branca 8",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 1,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 1,
+			name = "[Evento] Kit de Poção Azul 8",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 36",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 10",
+			group = 0
+		},
+		{
+			id = 108841,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.100)",
+			group = 0
+		},
+		{
+			id = 1000990,
+			prob = 1,
+			name = "Ticket de Evolução (90~98) 3",
+			group = 0
+		},
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20]",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		}
+	},
+	[108841] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20]",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20]",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 1,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 100087,
+			prob = 1,
+			name = "[Evento] Caixa de Rédea (30 dias)",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 1,
+			name = "Manual de Reforço 3",
+			group = 0
+		},
+		{
+			id = 1000283,
+			prob = 1,
+			name = "[Evento] Passe do Episódio 16",
+			group = 0
+		},
+		{
+			id = 19404,
+			prob = 1,
+			name = "Tiara de Rideword [1]",
+			group = 0
+		},
+		{
+			id = 1000253,
+			prob = 1,
+			name = "Ticket de Armas de Apoio",
+			group = 0
+		},
+		{
+			id = 101423,
+			prob = 1,
+			name = "Caixa de Armaduras Booster",
+			group = 0
+		},
+		{
+			id = 100340,
+			prob = 1,
+			name = "Refinador de Apoio +13",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 40",
+			group = 0
+		},
+		{
+			id = 108842,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.110)",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		}
+	},
+	[108842] = {
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 9539,
+			prob = 1,
+			name = "[Evento] Kit de Poção Azul 10",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 1,
+			name = "Manual de Reforço 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 46",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108843,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.120)",
+			group = 0
+		}
+	},
+	[108843] = {
+		{
+			id = 9587,
+			prob = 0,
+			name = "[Evento] Poções de Vida [20] 2",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 0,
+			name = "[Evento] Caixa de Defesa [20] 2",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 0,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 0,
+			name = "[Evento] Elixir Rubro 40",
+			group = 0
+		},
+		{
+			id = 25791,
+			prob = 0,
+			name = "[Evento] Expansor de Inventário 3",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 0,
+			name = "Manual de Reforço 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 52",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108844,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.130)",
+			group = 0
+		}
+	},
+	[108844] = {
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 1,
+			name = "Manual de Reforço 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 58",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108845,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.140)",
+			group = 0
+		}
+	},
+	[108845] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 2",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 2",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 40",
+			group = 0
+		},
+		{
+			id = 25791,
+			prob = 1,
+			name = "[Evento] Expansor de Inventário 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 64",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108846,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.150)",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 0,
+			name = "Manual de Reforço 3",
+			group = 0
+		}
+	},
+	[108846] = {
+		{
+			id = 23899,
+			prob = 0,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 0,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 0,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101474,
+			prob = 0,
+			name = "Manual de Reforço 3",
+			group = 0
+		},
+		{
+			id = 1000991,
+			prob = 0,
+			name = "Saltador de Níveis (150~169) 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 0,
+			name = "Moeda de Apoio 70",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 0,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108847,
+			prob = 0,
+			name = "Caixa Evolutiva (Nv.160)",
+			group = 0
+		}
+	},
+	[108847] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 60",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 60",
+			group = 0
+		},
+		{
+			id = 25791,
+			prob = 1,
+			name = "[Evento] Expansor de Inventário 3",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 76",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108848,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.170)",
+			group = 0
+		}
+	},
+	[108848] = {
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000992,
+			prob = 1,
+			name = "Saltador de Níveis (170~189) 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 82",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108849,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.180)",
+			group = 0
+		}
+	},
+	[108849] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 60",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 60",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 88",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108850,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.190)",
+			group = 0
+		}
+	},
+	[108850] = {
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 94",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 20",
+			group = 0
+		},
+		{
+			id = 108851,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.200)",
+			group = 0
+		}
+	},
+	[108851] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 1,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 100087,
+			prob = 1,
+			name = "[Evento] Caixa de Rédea (30 dias)",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 100",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 30",
+			group = 0
+		},
+		{
+			id = 108852,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.210)",
+			group = 0
+		}
+	},
+	[108852] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 23582,
+			prob = 1,
+			name = "[Conquista] Cx. Asa de Mosca (7 dias)",
+			group = 0
+		},
+		{
+			id = 100087,
+			prob = 1,
+			name = "[Evento] Caixa de Rédea (30 dias)",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 110",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 30",
+			group = 0
+		},
+		{
+			id = 108853,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.220)",
+			group = 0
+		}
+	},
+	[108853] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 120",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 30",
+			group = 0
+		},
+		{
+			id = 108854,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.230)",
+			group = 0
+		}
+	},
+	[108854] = {
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 3",
+			group = 0
+		},
+		{
+			id = 1000993,
+			prob = 1,
+			name = "Saltador de Níveis (230~239) 3",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 130",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 30",
+			group = 0
+		},
+		{
+			id = 108855,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.240)",
+			group = 0
+		}
+	},
+	[108855] = {
+		{
+			id = 9587,
+			prob = 1,
+			name = "[Evento] Poções de Vida [20] 3",
+			group = 0
+		},
+		{
+			id = 9588,
+			prob = 1,
+			name = "[Evento] Caixa de Defesa [20] 3",
+			group = 0
+		},
+		{
+			id = 23012,
+			prob = 1,
+			name = "[Evento] Poção Menor de Mana 40",
+			group = 0
+		},
+		{
+			id = 100061,
+			prob = 1,
+			name = "[Evento] Elixir Rubro 20",
+			group = 0
+		},
+		{
+			id = 23899,
+			prob = 1,
+			name = "[Evento] Bolinho Divino 5",
+			group = 0
+		},
+		{
+			id = 23898,
+			prob = 1,
+			name = "[Evento] Poção Ilimitada 5",
+			group = 0
+		},
+		{
+			id = 100333,
+			prob = 1,
+			name = "[Evento] Poção Infinita 5",
+			group = 0
+		},
+		{
+			id = 101475,
+			prob = 1,
+			name = "Manual de Combate Avançado Booster 5",
+			group = 0
+		},
+		{
+			id = 1000254,
+			prob = 1,
+			name = "Moeda de Apoio 140",
+			group = 0
+		},
+		{
+			id = 25464,
+			prob = 1,
+			name = "Passaporte 30",
+			group = 0
+		},
+		{
+			id = 108856,
+			prob = 1,
+			name = "Caixa Evolutiva (Nv.250)",
+			group = 0
+		}
+	},
+	[108856] = {
+		{
+			id = 1000984,
+			prob = 1,
+			name = "[Apoio] Certificado de Missão 3",
 			group = 0
 		}
 	},
@@ -91497,13 +94511,13 @@ tbl = {
 		{
 			id = 1001474,
 			prob = 5000,
-			name = "Anel 8",
+			name = " 8",
 			group = 0
 		},
 		{
 			id = 1001549,
 			prob = 5000,
-			name = "Emblema Sonic 8",
+			name = " 8",
 			group = 0
 		}
 	},
@@ -91511,13 +94525,13 @@ tbl = {
 		{
 			id = 1001474,
 			prob = 5000,
-			name = "Anel 8",
+			name = " 8",
 			group = 0
 		},
 		{
 			id = 1001549,
 			prob = 5000,
-			name = "Emblema Sonic 8",
+			name = " 8",
 			group = 0
 		},
 		{
@@ -91531,13 +94545,13 @@ tbl = {
 		{
 			id = 1001474,
 			prob = 5000,
-			name = "Anel 8",
+			name = " 8",
 			group = 0
 		},
 		{
 			id = 1001549,
 			prob = 5000,
-			name = "Emblema Sonic 8",
+			name = " 8",
 			group = 0
 		},
 		{
@@ -91859,9 +94873,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal 11",
+			name = "Bolsa de Artefato Congelado 11",
 			group = 0
 		}
 	},
@@ -91873,9 +94887,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal",
+			name = "Bolsa de Artefato Congelado",
 			group = 0
 		}
 	},
@@ -91999,9 +95013,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal 11",
+			name = "Bolsa de Artefato Congelado 11",
 			group = 0
 		}
 	},
@@ -92013,9 +95027,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal",
+			name = "Bolsa de Artefato Congelado",
 			group = 0
 		}
 	},
@@ -92093,9 +95107,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal 11",
+			name = "Bolsa de Artefato Congelado 11",
 			group = 0
 		}
 	},
@@ -92107,9 +95121,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal",
+			name = "Bolsa de Artefato Congelado",
 			group = 0
 		}
 	},
@@ -92591,9 +95605,9 @@ tbl = {
 			group = 0
 		},
 		{
-			id = 108644,
+			id = 108785,
 			prob = 1,
-			name = "Bolsa de Artefato Invernal 11",
+			name = "Bolsa de Artefato Congelado 11",
 			group = 0
 		}
 	},

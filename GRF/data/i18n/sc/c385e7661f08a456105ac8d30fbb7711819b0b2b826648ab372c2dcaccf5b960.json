@@ -72,7 +72,7 @@
     "zma0AQ": {
         "en-US": "[Kafra Employee]\nYour Kafra Points\nhave reached a dangerous amount.\nYou can't use the Kafra services\nas you are right now.\nPlease visit our Al De Baran headquarters\nand exchange your Kafra Points for some items first.",
         "pt-BR": "[Funcionária Kafra]\nSeus Pontos Kafra ultrapassaram\na capacidade permitida.\nVocê não pode usar nossos serviços.\nSugerimos que dirija-se ao\nQuartel das Kafras em Al De Baran­\ne troque seus Pontos Kafra.",
-        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\ncomo estás ahora.\nVisita nuestra sede de Aldebaran\ny canjea primero tus puntos de Kafra por algunos objetos."
+        "es-ES": "[Personal de Kafra]\nTus puntos de Kafra\nalcanzaron una cantidad peligrosa.\nNo puedes usar los servicios de Kafra\ncomo estás ahora.\nVisita nuestra sede de Al De Baran\ny canjea primero tus puntos de Kafra por algunos objetos."
     },
     "z2a0AQ": {
         "en-US": "[Kafra Employee]\nWelcome. Kafra is always with you.\nHow may I help you today?",
@@ -272,7 +272,7 @@
     "9ma0AQ": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.\nFor now, I'll let you save your point here.",
         "pt-BR": "[Kafra Sofia]\nPara outros serviços, por favor, \nFale com outras funcionárias espalhadas por Midgard.\n... de toda forma, seu ponto foi salvo.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran.\nPor ahora, dejaré que establezcas este punto de guardado aquí."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran.\nPor ahora, dejaré que establezcas este punto de guardado aquí."
     },
     "92a0AQ": {
         "en-US": "[Kafra Leliah]\n. . . . .\nYou first must increase your Novice Job Level to 6\nor learn the Basic Skill.",
@@ -287,12 +287,12 @@
     "+Wa0AQ": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.\nFor now, I'll let you open the storage here.",
         "pt-BR": "[Kafra Sofia]\nPara outros serviços, por favor, \nFale com outras funcionárias espalhadas por Midgard.\n... entretanto, atenderei ao seu pedido.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran.\nPor ahora, te dejaré abrir el almacén aquí."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran.\nPor ahora, te dejaré abrir el almacén aquí."
     },
     "+ma0AQ": {
         "en-US": "[Kafra Leliah]\nIf you'd like to use this specific service, please go to\nthe Kafra Service Center located everywhere in the world, including this Al De Baran.",
         "pt-BR": "[Kafra Sofia]\nPara outros serviços, por favor, \nFale com outras funcionárias espalhadas por Midgard.",
-        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Aldebaran."
+        "es-ES": "[Leliah de Kafra]\nSi deseas usar este servicio específico, dirígete a algún centro de servicio de Kafra, que se encuentran por todo el mundo, incluso aquí en Al De Baran."
     },
     "+2a0AQ": {
         "en-US": "[Kafra Leliah]\n''Quit,'' you say?\nThat's an excellent choice, customer.\nHo ho ho.",
@@ -752,7 +752,7 @@
     "Vme0AQ": {
         "en-US": "[Kafra Employee]\nKafra's Schwarzwald branch,\nin accordance with the treaty\nbetween the Rune-Midgard Kingdom\n'and the Schwarzwald Republic,'\ndoes not provide\na ^FF0000teleportation service within Schwarzwald^000000.",
         "pt-BR": "[Funcionária Kafra]\nNosso serviço Kafra em Schwartzwald\nnão oferece teleporte\nem virtude da\n'^FF0000Restrição Federal de Teleporte^000000'\nAssinada pelos Empresários dos Aeroplanos\ne pela República de Schwartzwald.",
-        "es-ES": "[Personal de Kafra]\nLa sucursal de Kafra en Schwarzwald,\nde conformidad con el tratado\nentre el reino de Rune-Midgard\ny la República de Schwarzwald,\nno proporciona\nun ^FF0000servicio de teletransporte dentro de Schwarzwald^000000."
+        "es-ES": "[Personal de Kafra]\nLa sucursal de Kafra en Schwartzwald,\nde conformidad con el tratado\nentre el reino de Rune-Midgard\ny la República de Schwartzwald,\nno proporciona\nun ^FF0000servicio de teletransporte dentro de Schwartzwald^000000."
     },
     "V2e0AQ": {
         "en-US": "[Kafra Employee]\nIf you'd like to move to a different area,\nplease use the Airship service.",

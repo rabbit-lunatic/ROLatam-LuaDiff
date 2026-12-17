@@ -72,7 +72,7 @@
     "bq4K": {
         "en-US": "[Manager]\nIf we'd had the initiative over Schwartzwald, we could take advantage over them! But we lost the opportunity.",
         "pt-BR": "[Coordenador]\nSe tivéssemos tomado a iniciativa antes de Schwartzwald, teríamos vantagem sobre eles, mas perdemos a chance. Pro inferno!",
-        "es-ES": "[Administrador]\n¡Si hubiésemos tomado la iniciativa sobre Schwarzwald, podríamos haber tenido ventaja sobre ellos! Pero perdimos la oportunidad."
+        "es-ES": "[Administrador]\n¡Si hubiésemos tomado la iniciativa sobre Schwartzwald, podríamos haber tenido ventaja sobre ellos! Pero perdimos la oportunidad."
     },
     "b64K": {
         "en-US": "[Manager]\nThough we are allied with them, that's nothing more than a formality.\nWe will take advantage over them.",
@@ -107,7 +107,7 @@
     "da4K": {
         "en-US": "[Manager]\nSo, everything is going well?\nYou're allied with Schwartzwald?\nThey will join with you.\nI know this.",
         "pt-BR": "[Coordenador]\nEntão, está tudo indo bem?\nVocê está junto com os de Schwartzwald,\neles podem brincar com você.\nEu os conheço.",
-        "es-ES": "[Administrador]\nEntonces, ¿todo va bien?\n¿Estás en alianza con Schwarzwald?\nSe unirán a ti.\nLo sé."
+        "es-ES": "[Administrador]\nEntonces, ¿todo va bien?\n¿Estás en alianza con Schwartzwald?\nSe unirán a ti.\nLo sé."
     },
     "dq4K": {
         "en-US": "[Manager]\nHm....ok.",
@@ -132,7 +132,7 @@
     "eq4K": {
         "en-US": "[Manager]\nThe Schwartzwald... they are all snobs. I know what they did. They'll try to get what they can with little or no work. I know their dirty tricks.",
         "pt-BR": "[Coordenador]\nOs de Schwartzwald são todos esnobes. Sei o que eles fizeram. Eles conseguem o que querem sem nenhum esforço. Conheço os truques sujos deles.",
-        "es-ES": "[Administrador]\nLos de Schwarzwald... son todos unos arrogantes. Sé lo que hicieron. Intentarán conseguir lo que puedan con el menor esfuerzo. Conozco sus trucos sucios."
+        "es-ES": "[Administrador]\nLos de Schwartzwald... son todos unos arrogantes. Sé lo que hicieron. Intentarán conseguir lo que puedan con el menor esfuerzo. Conozco sus trucos sucios."
     },
     "e64K": {
         "en-US": "[Manager]\nWe shouldn't lose anything to them, no way! We are not as powerful as most of them.",
@@ -167,7 +167,7 @@
     "ga4K": {
         "en-US": "[Member of Alliance]\nIf we have absolute power, we wouldn't have to get along with Schwartzwald and Arunafeltz.",
         "pt-BR": "[Membro da Aliança]\nSe tivéssemos esse poder antes, não nos aliaríamos a Schwartzwald e Arunafeltz.",
-        "es-ES": "[Miembro de la Alianza]\nSi tuviéramos el poder absoluto, no tendríamos que llevarnos bien con Schwarzwald y Arunafeltz."
+        "es-ES": "[Miembro de la Alianza]\nSi tuviéramos el poder absoluto, no tendríamos que llevarnos bien con Schwartzwald y Arunafeltz."
     },
     "gq4K": {
         "en-US": "[Member of Alliance]\nI don't know when Satan Morroc will attack us, and whether we're powerful enough to detect him.",
@@ -197,7 +197,7 @@
     "h64K": {
         "en-US": "[Recruiter]\nWhy have you come again?\nYou'd better go to Schwartzwald to register.",
         "pt-BR": "[Recrutador]\nPor que voltou?\nNão é melhor ir a Schwartzwald e se alistar?",
-        "es-ES": "[Reclutador]\n¿Por qué volviste?\nSerá mejor que vayas a Schwarzwald para registrarte."
+        "es-ES": "[Reclutador]\n¿Por qué volviste?\nSerá mejor que vayas a Schwartzwald para registrarte."
     },
     "iK4K": {
         "en-US": "[Recruiter]\nWhat? You came to here to convey a story? Go ahead.",
@@ -872,7 +872,7 @@
     "Dq8K": {
         "en-US": "[Sikaiz]\nAll done.\nGo to the field Officer of Schwartzwald here in Lighthalzen.",
         "pt-BR": "[Sikaiz]\nTudo pronto.\nVocê pode ir ao campo de Schwartzwald.",
-        "es-ES": "[Sikaiz]\nTodo listo.\nVe con el oficial de campo de Schwarzwald aquí en Lighthalzen."
+        "es-ES": "[Sikaiz]\nTodo listo.\nVe con el oficial de campo de Schwartzwald aquí en Lighthalzen."
     },
     "D68K": {
         "en-US": "[Sikaiz]\nOnly thing left for you is to go to the Officer to say that you are leaving now.",
@@ -987,7 +987,7 @@
     "Ja8K": {
         "en-US": "[Sikaiz]\nThe adventurers for Ash-vacuum! The alliance for the three kingdoms! Rune-Midgard, Schwartzwald, Arunafeltz!\nThree kingdoms united for one thing!",
         "pt-BR": "[Sikaiz]\nAventureiros para Ash Vacuum! A aliança dos três reinos!\nRune-Midgard, Schwartzwald e Arunafeltz Os três reinos unidos por um objetivo.",
-        "es-ES": "[Sikaiz]\n¡Los trotamundos de Ash Vacuum! ¡La Alianza de los tres reinos! ¡Rune-Midgard, Schwarzwald, Arunafeltz!\n¡Tres reinos unidos por una sola cosa!"
+        "es-ES": "[Sikaiz]\n¡Los trotamundos de Ash Vacuum! ¡La Alianza de los tres reinos! ¡Rune-Midgard, Schwartzwald, Arunafeltz!\n¡Tres reinos unidos por una sola cosa!"
     },
     "Jq8K": {
         "en-US": "[Sikaiz]\nFrankly, there's a Dimensional Rift in the Sograt desert, so they can inspect it themselves, but it's not that good of a place to inspect the rift's magic well.",
@@ -997,7 +997,7 @@
     "J68K": {
         "en-US": "[Sikaiz]\nWe are a little bit better in magic, but not that much developed in science as compared with Schwartzwald, and not as wise compared with Arunafeltz.",
         "pt-BR": "[Sikaiz]\nSomos um pouco melhores em Magia, mas não temos uma Ciência tão desenvolvida quanto a de Schwartzwald, nem estamos tão ricos quanto Arunafeltz.",
-        "es-ES": "[Sikaiz]\nSomos un poco mejores en magia, pero no tan destacados en ciencia como Schwarzwald y no tan sabios como Arunafeltz."
+        "es-ES": "[Sikaiz]\nSomos un poco mejores en magia, pero no tan destacados en ciencia como Schwartzwald y no tan sabios como Arunafeltz."
     },
     "KK8K": {
         "en-US": "[Sikaiz]\nSo we need to get help from other countries, because the Ash-vacuum is quite a profitable place. That is why we made the Alliance to get into the Ash-Vacuum.",
@@ -1027,7 +1027,7 @@
     "La8K": {
         "en-US": "[Sikaiz]\nThough I belong to Schwartzwald, I need to balance the three kingdoms, as a leader... so I can't support my kingdom too much over the others.",
         "pt-BR": "[Sikaiz]\nEmbora eu seja de Schwartzwald, preciso manter o equilíbrio entre os três reinos como líder da aliança... por isso, não posso dar todo o apoio ao meu reino.",
-        "es-ES": "[Sikaiz]\nAunque pertenezco a Schwarzwald, necesito equilibrar los tres reinos, como líder... así que no puedo apoyar demasiado a mi reino en comparación con los otros."
+        "es-ES": "[Sikaiz]\nAunque pertenezco a Schwartzwald, necesito equilibrar los tres reinos, como líder... así que no puedo apoyar demasiado a mi reino en comparación con los otros."
     },
     "Lq8K": {
         "en-US": "[Sikaiz]\nAnyway, I believe that my friend can assist me well.\nThough he is from another kingdom, he's supported me thus far.",
@@ -1042,7 +1042,7 @@
     "MK8K": {
         "en-US": "[Sikaiz]\nHe is a kind of manager for Schwartzwald and he is the main contact point of the kingdom's people, since he's quite closely in communication with them.",
         "pt-BR": "[Sikaiz]\nEle é um gerente para Schwartzwald na aliança. É o principal ponto de contato do reino, já que tem fortes laços com o governo.",
-        "es-ES": "[Sikaiz]\nEs como un administrador de Schwarzwald y es el principal punto de contacto con el pueblo del reino, ya que mantiene una comunicación bastante estrecha con este."
+        "es-ES": "[Sikaiz]\nEs como un administrador de Schwartzwald y es el principal punto de contacto con el pueblo del reino, ya que mantiene una comunicación bastante estrecha con este."
     },
     "Ma8K": {
         "en-US": "[Sikaiz]\nThat's enough talk about the three kingdoms. Now, let's move on to the next stories.",

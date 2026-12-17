@@ -438,6 +438,8 @@ MsgStrID = {
 	MSI_PARTY_BOOKING_LIST = "/recruit : Abrir o cerrar la ventana de listas de reclutamiento de grupos.",
 	MSI_PARTY_BOOKING_MAKE = "/organizar 'Nombre del grupo': Organiza un nuevo grupo.",
 	MSI_PARTY_BOOKING_REQURT = "/partyrecruit : Abrir o cerrar la ventana de reclutamiento de grupos.",
+	MSI_PENALTY_DEBUFF_REMOVE_NPC_ON = "El NPC para eliminar la penalización (debuff) indicado en el minimapa debe encontrarse desplazándose hasta allí directamente. Al teletransportarte, la guía de ubicación desaparece.",
+	MSI_PENALTY_MAKE_PARTY = "Con una penalización por denuncia activa, se prohíbe unirse o crear una party, así como obtener experiencia de los monstruos y conseguir ítems.",
 	MSI_PRIVATE_CHAT = "Pessoal",
 	MSI_PVPINFO = "/pvpinfo : Puedes comprobar tu récord y puntuación JcJ.",
 	MSI_Q = "/q : Abandonar una sala de chat",
@@ -461,7 +463,5 @@ MsgStrID = {
 	MSI_ST_CHAT = "Mensaje general",
 	MSI_WHERE = "/where: Mostrar la ubicación actual",
 	MSI_WHO = "/w o /who: Muestra el número de jugadores conectados actualmente.",
-	MSI_WINDOW = "/window : La ventana se pegará a otras al moverlas. Activado Desactivado",
-	MSI_PENALTY_MAKE_PARTY = "Con una penalización por denuncia activa, se prohíbe unirse o crear una party, así como obtener experiencia de los monstruos y conseguir ítems.",
-	MSI_PENALTY_DEBUFF_REMOVE_NPC_ON = "El NPC para eliminar la penalización (debuff) indicado en el minimapa debe encontrarse desplazándose hasta allí directamente. Al teletransportarte, la guía de ubicación desaparece."
+	MSI_WINDOW = "/window : La ventana se pegará a otras al moverlas. Activado Desactivado"
 }

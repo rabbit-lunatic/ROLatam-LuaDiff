@@ -8833,7 +8833,7 @@ StateIconList_string = {
 	[EFST_IDs.EFST_STAR_BURST] = {
 		descript = {
 			{
-				"Colapso Estelar"
+				"Alvo Estelar"
 			},
 			{"%s"},
 			{

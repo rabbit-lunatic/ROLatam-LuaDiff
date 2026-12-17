@@ -252,7 +252,7 @@
     "0lbfBg": {
         "en-US": "[Guide]\nYou can get to ^8B4513Juno^000000,\nthe capital of the Schwartzwald Republic, and\n^8B4513Rachel^000000, the capital of Arunafeltz via the <NAVI>[International Airship]<INFO>izlude_a,206,75,0,000,0</INFO></NAVI> to the southeast.\nDo you need anything else?",
         "pt-BR": "[Guia]\nVocê pode chegar a ^8B4513Juno^000000,\na capital da República de Schwartzwald, e\n^8B4513Rachel^000000, a capital de Arunafeltz, pelo <NAVI>[Aeroplano Internacional]<INFO>izlude_a,206,75,0,000,0</INFO></NAVI> a sudeste.\nVocê precisa de mais alguma coisa?",
-        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwarzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_a 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
+        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwartzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_a 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
     },
     "01bfBg": {
         "en-US": "[Guide]\nGo to the <NAVI>[Arena]<INFO>izlude_a,213,161,0,000,0</INFO></NAVI>\nto the east if you want to\ncheck your combat skills.\nI will mark the location\non your minimap.\nDo you need anything else?",
@@ -351,7 +351,7 @@
     },
     "5lbfBg": {
         "en-US": "==== Airship Route Info ====",
-        "pt-BR": "==== Informações sobre a rota do dirigível ====",
+        "pt-BR": "#ERROR!",
         "es-ES": "-Información de la ruta de la aeronave.-"
     },
     "51bfBg": {
@@ -362,7 +362,7 @@
     "6FbfBg": {
         "en-US": "Please take the airship here if you want to go to ^4D4DFFThe Schwartzwald Republic^000000 or ^4D4DFFArunafeltz^000000.",
         "pt-BR": "Por favor, pegue o Aeroplano aqui se quiser ir para ^4D4DFFA República de Schwartzwald^000000 ou ^4D4DFFArunafeltz^000000.",
-        "es-ES": "Si quieres ir a la ^4D4DFFRepública de Schwarzwald^000000 o a ^4D4DFFArunafeltz^000000, usa esta aeronave."
+        "es-ES": "Si quieres ir a la ^4D4DFFRepública de Schwartzwald^000000 o a ^4D4DFFArunafeltz^000000, usa esta aeronave."
     },
     "6VbfBg": {
         "en-US": "There's nothing special other than the notice.",
@@ -2197,7 +2197,7 @@
     "V1jfBg": {
         "en-US": "[Guide]\nYou can get to ^8B4513Juno^000000,\nthe capital of the Schwartzwald Republic, and\n^8B4513Rachel^000000, the capital of Arunafeltz via the <NAVI>[International Airship]<INFO>izlude_b,206,75,0,000,0</INFO></NAVI> to the southeast.\nDo you need anything else?",
         "pt-BR": "[Guia]\nVocê pode chegar a ^8B4513Juno^000000,\na capital da República de Schwartzwald, e\n^8B4513Rachel^000000, a capital de Arunafeltz, pelo <NAVI>[Aeroplano Internacional]<INFO>izlude_b,206,75,0,000,0</INFO></NAVI> a sudeste.\nVocê precisa de mais alguma coisa?",
-        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwarzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_b 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
+        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwartzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_b 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
     },
     "WFjfBg": {
         "en-US": "[Guide]\nGo to the <NAVI>[Arena]<INFO>izlude_b,213,161,0,000,0</INFO></NAVI>\nto the east if you want to\ncheck your combat skills.\nI will mark the location\non your minimap.\nDo you need anything else?",
@@ -2267,7 +2267,7 @@
     "ZVjfBg": {
         "en-US": "[Guide]\nYou can get to ^8B4513Juno^000000,\nthe capital of the Schwartzwald Republic, and\n^8B4513Rachel^000000, the capital of Arunafeltz via the <NAVI>[International Airship]<INFO>izlude_c,206,75,0,000,0</INFO></NAVI> to the southeast.\nDo you need anything else?",
         "pt-BR": "[Guia]\nVocê pode chegar a ^8B4513Juno^000000,\na capital da República de Schwartzwald, e\n^8B4513Rachel^000000, a capital de Arunafeltz, pelo <NAVI>[Aeroplano Internacional]<INFO>izlude_c,206,75,0,000,0</INFO></NAVI> a sudeste.\nVocê precisa de mais alguma coisa?",
-        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwarzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_c 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
+        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwartzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_c 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
     },
     "ZljfBg": {
         "en-US": "[Guide]\nGo to the <NAVI>[Arena]<INFO>izlude_c,213,161,0,000,0</INFO></NAVI>\nto the east if you want to\ncheck your combat skills.\nI will mark the location\non your minimap.\nDo you need anything else?",
@@ -2337,7 +2337,7 @@
     "c1jfBg": {
         "en-US": "[Guide]\nYou can get to ^8B4513Juno^000000,\nthe capital of the Schwartzwald Republic, and\n^8B4513Rachel^000000, the capital of Arunafeltz via the <NAVI>[International Airship]<INFO>izlude_d,206,75,0,000,0</INFO></NAVI> to the southeast.\nDo you need anything else?",
         "pt-BR": "[Guia]\nVocê pode chegar a ^8B4513Juno^000000,\na capital da República de Schwartzwald, e\n^8B4513Rachel^000000, a capital de Arunafeltz, pelo <NAVI>[Aeroplano Internacional]<INFO>izlude_d,206,75,0,000,0</INFO></NAVI> a sudeste.\nVocê precisa de mais alguma coisa?",
-        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwarzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_d 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
+        "es-ES": "[Guía]\nPuedes llegar hasta ^8B4513Juno^000000,\nque es la capital de la República de Schwartzwald, y hasta\n^8B4513Rachel^000000, que es la capital de Arunafeltz, usando la <NAVI>[aeronave internacional]<INFO>izlude_d 206, 75, 0, 000, 0</INFO></NAVI> que está al sureste.\n¿Necesitas algo más?"
     },
     "dFjfBg": {
         "en-US": "[Guide]\nGo to the <NAVI>[Arena]<INFO>izlude_d,213,161,0,000,0</INFO></NAVI>\nto the east if you want to\ncheck your combat skills.\nI will mark the location\non your minimap.\nDo you need anything else?",

@@ -1,37 +1,37 @@
 {
     "wNABDg": {
         "en-US": "Butterfly Merchant",
-        "pt-BR": "Mercador de Asas",
+        "pt-BR": "Comerciante de Asas",
         "es-ES": "Mercader de Alas"
     },
     "wdABDg": {
         "en-US": "[Butterfly Merchant]\n... ... ... ... ...\nDo you need a wing to travel to the Military Base?",
-        "pt-BR": "[Mercador de Asas]\n... ... ... ... ...\nPrecisa de uma Asa de Teletransporte para a Base Militar?",
+        "pt-BR": "[Comerciante de Asas]\n...\nPrecisa de Teleporte para a Base Militar?",
         "es-ES": "[Mercader de Alas]\n... ... ... ... ...\n¿Necesita un Ala de teletransporte a la Base Militar?"
     },
     "wtABDg": {
         "en-US": "[Butterfly Merchant]\nOh, good to see you.\nI'm selling wings to travel to Cor in the Border Area. Interested?",
-        "pt-BR": "[Mercador de Asas]\nOra, que bom vê-lo.\nEstou vendendo Asas de Teletransporte para Cor, a Região Fronteiriça. Tem interesse?",
+        "pt-BR": "[Comerciante de Asas]\nOra, que bom ver você.\nEstou vendendo Asas de Borboleta para o Distrito COR. Tem interesse?",
         "es-ES": "[Mercader de Alas]\nAh, qué gusto verte.\nVendo Alas de teletransporte a Cor, la Zona Fronteriza. ¿Te interesa?"
     },
     "w9ABDg": {
         "en-US": "[Butterfly Merchant]\nI'm sorry. You need to register as a customer before you can purchase butterflies.",
-        "pt-BR": "[Mercador de Asas]\nDesculpe. Para comprar asas, é necessário se registrar como cliente.",
+        "pt-BR": "[Comerciante de Asas]\nDesculpe. Para comprar asas, é necessário se registrar como cliente.",
         "es-ES": "[Mercader de Alas]\nLo siento. Para comprar alas, debes registrarte como cliente."
     },
     "xNABDg": {
         "en-US": "[Butterfly Merchant]\nWelcome.\nDo you need a wing to travel to Varmundt's Mansion?",
-        "pt-BR": "[Mercador de Asas]\nSeja bem-vindo.\nPrecisa de uma Asa de Teletransporte para a Mansão de Varmunt?",
+        "pt-BR": "[Comerciante de Asas]\nBoas-vindas.\nPrecisa de uma Asa de Borboleta para a Mansão de Varmunt?",
         "es-ES": "[Mercader de Alas]\n¡Te doy la bienvenida, es un placer!\n¿Necesitas un Ala de teletransporte a la Mansión Varmunt?"
     },
     "xdABDg": {
         "en-US": "[Butterfly Merchant]\nI'm sorry, but I only sell butterflies to those qualified enough to attend the ^4D4DFFGeneral Meeting^000000.",
-        "pt-BR": "[Mercador de Asas]\nDesculpe, mas só vendo asas para quem tem qualificação suficiente para participar da ^4D4DFFReunião Geral^000000.",
+        "pt-BR": "[Comerciante de Asas]\nDesculpe, mas só vendo asas para quem tem qualificação suficiente para participar da ^4D4DFFReunião Geral^000000.",
         "es-ES": "[Mercader de Alas]\nLo siento, pero solo vendo alas a quienes tengan el nivel suficiente para asistir a la ^4D4DFFGran Conferencia^000000."
     },
     "xtABDg": {
         "en-US": "[Butterfly Merchant]\nHello.\nI'm selling wings to travel to Gray Wolf Village.",
-        "pt-BR": "[Mercador de Asas]\nOlá.\nEstou vendendo Asas de Teletransporte para a Aldeia do Lobo Cinzento.",
+        "pt-BR": "[Comerciante de Asas]\nOlá.\nEstou vendendo Asas de Borboleta para a Aldeia do Lobo Cinzento.",
         "es-ES": "[Mercader de Alas]\nHola.\nVendo Alas de teletransporte a la Aldea de los Lobos Grises."
     }
 }

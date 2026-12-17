@@ -6,47 +6,47 @@
     },
     "IUoADg": {
         "en-US": "<Ice Castle Guide>",
-        "pt-BR": "<Guia do Castelo de Gelo>",
+        "pt-BR": "Guia do Castelo de Gelo",
         "es-ES": "<Guía de Castillo de Hielo>"
     },
     "IkoADg": {
         "en-US": "[Koraryo]\nSnow here, ice there, everywhere you look.\nWelcome, outsider, to the Ice Castle,\na place filled with nothing but snow and ice!\nI, ^D78700Silky Well-Balanced Thomas Joy^000000,\nam in charge of guiding you around the castle, so ask me whatever you want to know.",
-        "pt-BR": "[Koraryo]\nNeve por aqui, gelo por ali, por toda parte!\nBoas-vindas ao Castelo de Gelo, forasteiro,\num lugar repleto apenas de neve e gelo!\nEu, ^D78700Koraryo, muito bem-vestido^000000,\nsou responsável por guiar você pelo castelo. Então, pergunte o que quiser saber.",
+        "pt-BR": "[Koraryo]\nNeve por aqui, gelo por ali, por toda parte!\nBoas-vindas ao Castelo de Gelo, viajante,\num lugar repleto apenas de neve e gelo!\nEu, ^D78700Koraryo, o elegante^000000,\nsou responsável por guiar você pelo castelo. Então, pergunte o que quiser saber.",
         "es-ES": "[Koraryo]\nNieve por aquí, hielo por allá, ¡por todas partes!\n¡Te doy la bienvenida al Castillo de Hielo, un lugar repleto de nieve y hielo!\nYo, el ^D78700sedosamente bien vestido Koraryo^000000, estoy a cargo de guiarte por el castillo, así que pregunta lo que quieras."
     },
     "I0oADg": {
         "en-US": "[Koraryo]\nClick the ^B9062F[location name]^000000 you're curious about, and I'll kindly guide you there using ^B9062FNavigation^000000.",
-        "pt-BR": "[Koraryo]\nClique no ^B9062F[nome do local]^000000 que deseja conhecer, e terei prazer em guiá-lo até lá usando a ^B9062FNavegação^000000.",
+        "pt-BR": "[Koraryo]\nClique no ^B9062F[nome do local]^000000 que deseja conhecer, e terei prazer em te guiar até lá usando a ^B9062FNavegação^000000.",
         "es-ES": "[Koraryo]\nSi haces clic en el ^B9062F[nombre del punto de interés]^000000 que quieras consultar, te guiaré amablemente mediante la ^B9062Fnavegación^000000."
     },
     "JEoADg": {
         "en-US": "[ I c e C a s t l e ]",
-        "pt-BR": "[ C a s t e l o d e G e l o ]",
+        "pt-BR": "[Castelo de Gelo]",
         "es-ES": "[ C a s t i l l o  d e  H i e l o ]"
     },
     "JUoADg": {
         "en-US": "[ B a r r a c k s ]",
-        "pt-BR": "[ Quartel ]",
+        "pt-BR": "[Quartel da Patrulha]",
         "es-ES": "[ C u a r t e l ]"
     },
     "JkoADg": {
         "en-US": "[ Vellgunde L a b o r a t o r y ]",
-        "pt-BR": "[ Laboratório de Vellgunde ]",
+        "pt-BR": "[Laboratório de Vellgunde]",
         "es-ES": "[ L a b o r a t o r i o  d e  Vellgunde ]"
     },
     "J0oADg": {
         "en-US": "[ D i n i n g H a l l ]",
-        "pt-BR": "[ R e f e i t ó r i o ]",
+        "pt-BR": "[Taverna]",
         "es-ES": "[ C o m  e d o r ]"
     },
     "KEoADg": {
         "en-US": "[ L o d g i n g ]",
-        "pt-BR": "[ Hospedaria ]",
+        "pt-BR": "[Estalagem]",
         "es-ES": "[ A l o j a m i e n t o ]"
     },
     "KUoADg": {
         "en-US": "Clear Mini-Map Markers",
-        "pt-BR": "Remover Marcadores do Minimapa",
+        "pt-BR": "Remover marcadores do minimapa",
         "es-ES": "Borrar marca del minimapa"
     },
     "KkoADg": {
@@ -56,27 +56,27 @@
     },
     "K0oADg": {
         "en-US": "[Koraryo]\n<NAVI>[Ice Castle]<INFO>icecastle,213,174,0,101,0</INFO></NAVI>\n↑Click this and I'll guide you there. You might be wondering exactly where you're headed, so I'll mark it on the mini-map too!\nNeed directions somewhere else?",
-        "pt-BR": "[Koraryo]\n<NAVI>[Castelo de Gelo]<INFO>icecastle,213,174,0,101,0</INFO></NAVI>\nClique aqui e guiarei você até lá. Talvez você queira saber exatamente para onde está indo, então também marcarei o local no minimapa!\nPrecisa de orientação para outro lugar?",
+        "pt-BR": "[Koraryo]\n<NAVI>[Castelo de Gelo]<INFO>icecastle,213,174,0,101,0</INFO></NAVI>\nFica no local apontado no seu minimapa!\nPrecisa de orientação para outro lugar?",
         "es-ES": "[Koraryo]\n<NAVI>[Castillo de Hielo]<INFO>icecastle,213,174,0,101,0</INFO></NAVI>\nSi haces clic aquí, te guiaré hasta allí. ¡Y como quizá quieras saber dónde está el lugar al que vas, también lo marcaré en el minimapa!\n¿Necesitas indicaciones para otro lugar?"
     },
     "LEoADg": {
         "en-US": "[Koraryo]\n<NAVI>[Barracks]<INFO>icecastle,186,222,0,101,0</INFO></NAVI>\n↑Click this and I'll guide you there. You might be wondering exactly where you're headed, so I'll mark it on the mini-map too!\nNeed directions somewhere else?",
-        "pt-BR": "[Koraryo]\n<NAVI>[Quarte]<INFO>icecastle,186,222,0,101,0</INFO></NAVI>\nClique aqui e guiarei você até lá. Talvez você queira saber exatamente para onde está indo, então também marcarei o local no minimapa!\nPrecisa de orientação para outro lugar?",
+        "pt-BR": "[Koraryo]\n<NAVI>[Quarte]<INFO>icecastle,186,222,0,101,0</INFO></NAVI>\nFica no local apontado no seu minimapa!\nPrecisa de orientação para outro lugar?",
         "es-ES": "[Koraryo]\n<NAVI>[Cuartel]<INFO>icecastle,186,222,0,101,0</INFO></NAVI>\nSi haces clic aquí, te guiaré hasta allí. ¡Y como quizá quieras saber dónde está el lugar al que vas, también lo marcaré en el minimapa!\n¿Necesitas indicaciones para otro lugar?"
     },
     "LUoADg": {
         "en-US": "[Koraryo]\n<NAVI>[Vellgunde Laboratory]<INFO>icas_in,167,61,0,101,0</INFO></NAVI>\n↑Click this and I'll guide you there. I hear someone named Maram sells various things adventurers need in Vellgunde's laboratory.\nNeed directions somewhere else?",
-        "pt-BR": "[Koraryo]\n<NAVI>[Laboratório de Vellgunde]<INFO>icas_in,167,61,0,101,0</INFO></NAVI>\nClique aqui e guiarei você até lá. Ouvi dizer que alguém chamado Maram vende vários itens necessários para os aventureiros nesse laboratório.\nPrecisa de orientação para outro lugar?",
+        "pt-BR": "[Koraryo]\n<NAVI>[Laboratório de Vellgunde]<INFO>icas_in,167,61,0,101,0</INFO></NAVI>\nOuvi dizer que alguém chamado Maram vende vários itens necessários para os aventureiros nesse laboratório.\nPrecisa de orientação para outro lugar?",
         "es-ES": "[Koraryo]\n<NAVI>[Laboratorio de Vellgunde]<INFO>icas_in,167,61,0,101,0</INFO></NAVI>\nSi haces clic aquí, te guiaré hasta allí. Dicen que en el laboratorio de Vellgunde, alguien llamado Maram vende varias cosas útiles para los aventureros.\n¿Necesitas indicaciones para otro lugar?"
     },
     "LkoADg": {
         "en-US": "[Koraryo]\n<NAVI>[Dining Hall]<INFO>icecastle,124,171,0,101,0</INFO></NAVI>\n↑Click this and I'll guide you there. The dining hall also runs a daycare for the Windcy who work there. Don't go taking the kids home just because they're cute!!\nNeed directions somewhere else?",
-        "pt-BR": "[Koraryo]\n<NAVI>[Refeitório]<INFO>icecastle,124,171,0,101,0</INFO></NAVI>\nClique aqui e guiarei você até lá. O refeitório também mantém uma creche para os Neventos que trabalham lá. Não vá levar as crianças para casa só porque são fofinhas!!\nPrecisa de orientação para outro lugar?",
+        "pt-BR": "[Taverna]\n<NAVI>[Refeitório]<INFO>icecastle,124,171,0,101,0</INFO></NAVI>\nA taverna também mantém uma creche para os Neventos que trabalham lá. Não vá levar as crianças para casa só porque são fofinhas!!\nPrecisa de orientação para outro lugar?",
         "es-ES": "[Koraryo]\n<NAVI>[Comedor]<INFO>icecastle,124,171,0,101,0</INFO></NAVI>\nSi haces clic aquí, te guiaré hasta allí. En el comedor también funciona una guardería para los Nevientos, que trabajan allí. ¡No se te ocurre llevarte a los bebés nada más porque son adorables!\n¿Necesitas indicaciones para otro lugar?"
     },
     "L0oADg": {
         "en-US": "[Koraryo]\n<NAVI>[Lodging]<INFO>icecastle,64,224,0,101,0</INFO></NAVI>\n↑Click this and I'll guide you there. Oh, right! If you want to stay the night, ask the owner of the house on the roof whether lodging is available.\nNeed directions somewhere else?",
-        "pt-BR": "[Koraryo]\n<NAVI>[Hospedaria]<INFO>icecastle,64,224,0,101,0</INFO></NAVI>\nClique aqui e guiarei você até lá. Ah, é mesmo! Se quiser passar a noite, pergunte ao dono da casa no telhado se há vagas disponíveis.\nPrecisa de orientação para outro lugar?",
+        "pt-BR": "[Koraryo]\n<NAVI>[Estalagem]<INFO>icecastle,64,224,0,101,0</INFO></NAVI>\nAh, é mesmo! Se quiser passar a noite, pergunte ao dono se há vagas disponíveis. Ele está no topo do telhado.\nPrecisa de orientação para outro lugar?",
         "es-ES": "[Koraryo]\n<NAVI>[Alojamiento]<INFO>icecastle,64,224,0,101,0</INFO></NAVI>\nSi haces clic aquí, te guiaré hasta allí. ¡Ah, cierto! Si quieres pasar la noche, pregúntale al dueño de la casa sobre el techo si tiene alojamiento disponible.\n¿Necesitas indicaciones para otro lugar?"
     },
     "MEoADg": {
@@ -86,7 +86,7 @@
     },
     "MUoADg": {
         "en-US": "[Koraryo]\nOutsiders don't have much fur, so you must be cold. Don't wander around and catch a cold; stay inside a warm building.",
-        "pt-BR": "[Koraryo]\nOs forasteiros têm pouca pelagem, então devem sentir frio. Não fique andando por aí e acabe pegando um resfriado; fique dentro de um lugar quentinho.",
+        "pt-BR": "[Koraryo]\nOs forasteiros têm pouca pelagem, então devem sentir frio. Não fique andando por aí! Vai acabar pegando um resfriado; fique dentro de um lugar quentinho.",
         "es-ES": "[Koraryo]\nLos que vienen de fuera tienen poco pelo, así que deben tener frío. No deberían de andar por ahí como si nada o van a acabar resfriados. Quédense dentro de un lugar calientito."
     },
     "MkoADg": {
@@ -96,27 +96,27 @@
     },
     "M0oADg": {
         "en-US": "<Feather Lodging>",
-        "pt-BR": "<Hospedaria das Penas>",
+        "pt-BR": "Hospedaria das Penas",
         "es-ES": "<Alojamiento Pluma>"
     },
     "NEoADg": {
         "en-US": "Orarang: Huh?! An outsider!!",
-        "pt-BR": "Orarang: Ah?! Um forasteiro!!",
+        "pt-BR": "Orarang: Ah?! Viajante!!",
         "es-ES": "Orarang: ¿Ah? ¡Tú no eres de aquí!"
     },
     "NUoADg": {
         "en-US": "[Feather Lodging Orarang]\nWelcome to Feather Lodging.\nI was told to charge outsiders something called Zeny, right? Resting costs 5,000z!!",
-        "pt-BR": "[Orarang da Hospedaria das Penas]\nBem-vindo. Esta é a Hospedaria das Penas.\nDisseram que devo cobrar uma coisa chamada Zeny dos forasteiros, certo? Para descansar, são 5.000z!!",
+        "pt-BR": "[Orarang]\nBoas-vindas. Esta é a Hospedaria das Penas.\nDisseram que devo cobrar uma coisa chamada Zeny dos forasteiros, certo? Para descansar, são 5.000z!!",
         "es-ES": "[Orarang del Alojamiento Pluma]\nTe doy la bienvenida. Este es el Alojamiento Pluma.\nMe dijeron que a quienes no son de aquí les cobrara en algo llamado \"zeny\", ¿verdad? ¡El descanso cuesta 5,000z!"
     },
     "NkoADg": {
         "en-US": "Save.",
-        "pt-BR": "Salvar.",
+        "pt-BR": "Salvar Ponto de Retorno",
         "es-ES": "Guardar."
     },
     "N0oADg": {
         "en-US": "Rest - 5000z",
-        "pt-BR": "Descansar - 5.000z",
+        "pt-BR": "Descansar » 5.000z",
         "es-ES": "Descansar - 5,000z"
     },
     "OEoADg": {
@@ -126,42 +126,42 @@
     },
     "OUoADg": {
         "en-US": "[Feather Lodging Orarang]\nThink of Ice Castle as your own home and rest comfortably~",
-        "pt-BR": "[Orarang da Hospedaria das Penas]\nSinta-se em casa no Castelo de Gelo e descanse à vontade.",
+        "pt-BR": "[Orarang]\nSinta-se em casa no Castelo de Gelo e descanse à vontade.",
         "es-ES": "[Orarang del Alojamiento Pluma]\nEl Castillo de Hielo es tu hogar y descansa cómodamente."
     },
     "OkoADg": {
         "en-US": "[Feather Lodging Orarang]\nSleep warm and snug~",
-        "pt-BR": "[Orarang da Hospedaria das Penas]\nDurma bem e quentinho.",
+        "pt-BR": "[Orarang]\nDurma bem em um local quentinho.",
         "es-ES": "[Orarang del Alojamiento Pluma]\nDuerme cálidamente."
     },
     "O0oADg": {
         "en-US": "[Feather Lodging Orarang]\nSir, this is a problem if you don't have any money.",
-        "pt-BR": "[Orarang da Hospedaria das Penas]\nHóspede, se não tem dinheiro, fica difícil.",
+        "pt-BR": "[Orarang]\nHóspede, se não tem dinheiro, fica difícil.",
         "es-ES": "[Orarang del Alojamiento Pluma]\nOye, no puedes venir aquí sin dinero."
     },
     "PEoADg": {
         "en-US": "[Feather Lodging Orarang]\nHmph~ Fine, then don't!",
-        "pt-BR": "[Orarang da Hospedaria das Penas]\nHum! Se não quiser, tudo bem!",
+        "pt-BR": "[Orarang]\nHum! Se não quiser, tudo bem!",
         "es-ES": "[Orarang del Alojamiento Pluma]\nSi no quieres, está bien."
     },
     "PUoADg": {
         "en-US": "Storaaage",
-        "pt-BR": "Armazééém",
+        "pt-BR": "Armazém",
         "es-ES": "Almaaacén"
     },
     "PkoADg": {
         "en-US": "It's a frozen jar with a strange name.",
-        "pt-BR": "É um jarro congelado com um nome estranho.",
+        "pt-BR": "É um jarro congelado com um poder estranho.",
         "es-ES": "Es una vasija completamente congelada con un nombre extraño."
     },
     "P0oADg": {
         "en-US": "Storaaage?",
-        "pt-BR": "Armazééém?",
+        "pt-BR": "Armazém?",
         "es-ES": "¿\"Almaaacén\"?"
     },
     "QEoADg": {
         "en-US": "It's a frozen jar with a strange name. A pile of loose change and a note from the lodging owner are attached to it.\nStorage costs^9400D6 500 Zeny^000000. Leave it beside the jar, and I'll collect it later~\nFeather Lodging Orarang",
-        "pt-BR": "É um jarro congelado com um nome estranho. Tem moedas empilhadas e um bilhete da dona da hospedaria.\nO armazém custa^9400D6 500 Zeny^000000. Deixe ao lado que depois eu pego.\nOrarang da Hospedaria das Penas",
+        "pt-BR": "É um jarro congelado com um poder estranho. Tem moedas empilhadas e um bilhete do dono da estalagem.\nO armazém custa ^9400D6500 Zeny^000000. Deixe ao lado que depois eu pego.\nOrarang, Hospedaria das Penas",
         "es-ES": "Es una vasija completamente congelada con un nombre extraño. Tiene unas monedas apiladas y una nota del dueño del alojamiento.\nEl almacén cuesta^9400D6 500 zeny^000000. Déjalo al lado y luego lo recogeré.\nOrarang del Alojamiento Pluma"
     },
     "QUoADg": {
@@ -221,12 +221,12 @@
     },
     "TEoADg": {
         "en-US": "[Koraryo]\nSnow here, ice there, everywhere you look.\nWelcome, outsider, to the Ice Castle,\na place filled with nothing but snow and ice!\nI, ^B47096Silky Well-Balanced Thomas Joy^000000,\nam in charge of guiding you around the castle, so ask me whatever you want to know.",
-        "pt-BR": "[Koraryo]\nNeve por aqui, gelo por ali, por toda parte!\nBoas-vindas ao Castelo de Gelo, forasteiro,\num lugar repleto apenas de neve e gelo!\nEu, ^B47096Koraryo, muito bem-vestido^000000,\nsou responsável por guiar você pelo castelo. Então, pergunte o que quiser saber.",
+        "pt-BR": "[Koraryo]\nNeve por aqui, gelo por ali, por toda parte!\nBoas-vindas ao Castelo de Gelo, viajante,\num lugar repleto apenas de neve e gelo!\nEu, ^B47096Koraryo, o elegante^000000,\nsou responsável por guiar você pelo castelo. Então, pergunte o que quiser saber.",
         "es-ES": "[Koraryo]\nNieve por aquí, hielo por allá, ¡por todas partes!\n¡Te doy la bienvenida al Castillo de Hielo, un lugar repleto de nieve y hielo!\nYo, el ^B47096sedosamente bien vestido Koraryo^000000, estoy a cargo de guiarte por el castillo, así que pregunta lo que quieras."
     },
     "TUoADg": {
         "en-US": "It's a frozen jar with a strange name. A pile of loose change and a note from the lodging owner are attached to it.\nStorage costs^389DD4 500 Zeny^000000. Leave it beside the jar, and I'll collect it later~\nFeather Lodging Orarang",
-        "pt-BR": "É um jarro congelado com um nome estranho. Tem moedas empilhadas e um bilhete da dona da hospedaria.\nO armazém custa^389DD4 500 Zeny^000000. Deixe ao lado que depois eu pego.\nOrarang da Hospedaria das Penas",
+        "pt-BR": "É um jarro congelado com um poder estranho. Tem moedas empilhadas e um bilhete do dono da estalagem.\nO armazém custa ^389DD4500 Zeny^000000. Deixe ao lado que depois eu pego.\nOrarang, Hospedaria das Penas",
         "es-ES": "Es una vasija completamente congelada con un nombre extraño. Tiene unas monedas apiladas y una nota del dueño del alojamiento.\nEl almacén cuesta^389DD4 500 zeny^000000. Déjalo al lado y luego lo recogeré.\nOrarang del Alojamiento Pluma"
     }
 }

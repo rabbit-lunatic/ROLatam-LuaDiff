@@ -157,7 +157,7 @@
     "H4F8Bw": {
         "en-US": "[Maximilian]\nPlease bring Helmut. He must be in the ^0000CDcheckpoint near the border with Schwartzwald^000000. He is responsible for the patrol party.\nPlease.",
         "pt-BR": "[Maximilian]\nPor favor, traga Helmut. Ele deve estar no ^0000CDposto de controle perto da fronteira, com Schwartzwald^000000. Ele é responsável pelo grupo de patrulha.\nPor favor.",
-        "es-ES": "[Maximilian]\nPor favor, trae a Helmut. Debe estar en el ^0000CDpunto de control cerca de la frontera con Schwarzwald^000000. Él se encarga de la patrulla.\nPor favor."
+        "es-ES": "[Maximilian]\nPor favor, trae a Helmut. Debe estar en el ^0000CDpunto de control cerca de la frontera con Schwartzwald^000000. Él se encarga de la patrulla.\nPor favor."
     },
     "IIF8Bw": {
         "en-US": "[Maximilian]\nWelcome adventurer. Did you have a safe travel?",
@@ -1417,7 +1417,7 @@
     "G4J8Bw": {
         "en-US": "[Maximilian]\nYes. He must be in the ^0000CDcheckpoint near the border with Schwartzwald^000000. He is responsible for the patrol party.",
         "pt-BR": "[Maximilian]\nSim. Ele deve estar no ^0000CDposto de controle perto da fronteira, com Schwartzwald^000000. Ele é responsável pelo grupo de patrulha.",
-        "es-ES": "[Maximilian]\nSí. Debe estar en el ^0000CDpunto de control cerca de la frontera con Schwarzwald^000000. Él se encarga de la patrulla."
+        "es-ES": "[Maximilian]\nSí. Debe estar en el ^0000CDpunto de control cerca de la frontera con Schwartzwald^000000. Él se encarga de la patrulla."
     },
     "HIJ8Bw": {
         "en-US": "[Maximilian]\nAnd when you come back, use this. You can return to Prontera instantly.",

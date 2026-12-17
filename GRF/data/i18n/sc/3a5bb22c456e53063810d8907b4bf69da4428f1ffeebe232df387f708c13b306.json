@@ -11,7 +11,7 @@
     },
     "YlcDDg": {
         "en-US": "You cannot continue the conversation because you are carrying too many items or are at risk of exceeding the maximum item limit.\nPlease organize your inventory and try again. -",
-        "pt-BR": "Não é possível prosseguir com a conversa porque você possui itens demais ou corre o risco de ultrapassar o limite de itens carregados.\nOrganize seu inventário e tente novamente. -",
+        "pt-BR": "Não é possível prosseguir com a conversa porque você possui itens demais ou corre o risco de ultrapassar o limite de itens carregados.\nOrganize seu inventário e tente novamente.",
         "es-ES": "No es posible continuar con la conversación porque tienes demasiados objetos o corres el riesgo de superar el límite de objetos cargados.\nOrganiza tu inventario y vuelve a intentarlo"
     },
     "Y1cDDg": {
@@ -21,7 +21,7 @@
     },
     "ZFcDDg": {
         "en-US": "Voglinde : Haven't you seen Lehar?",
-        "pt-BR": "Voglinde : Você não viu Lehar?",
+        "pt-BR": "Voglinde: Você não viu Lehar?",
         "es-ES": "Voglinde: ¿No has visto a Lehar?"
     },
     "ZVcDDg": {
@@ -61,12 +61,12 @@
     },
     "bFcDDg": {
         "en-US": "[Voglinde]\nIt's nothing major, but you know when you came here on the airship?\nWas there a ^E5555ECardinal with hair this long and a really strange-looking bag^000000 among the people riding with you?",
-        "pt-BR": "[Voglinde]\nNão é nada de mais, mas lembra quando você veio para cá de aeronave?\nEntre as pessoas que vieram com você, não tinha um ^E5555ECardeal com o cabelo comprido e carregando uma bolsa muito estranha^000000?",
+        "pt-BR": "[Voglinde]\nNão é nada de mais, mas lembra quando você veio para cá de aeroplano?\nEntre as pessoas que vieram com você, não tinha uma ^E5555ECardeal de cabelo longo^000000?",
         "es-ES": "[Voglinde]\nNo es nada del otro mundo, pero ¿sabes cuando viniste en la aeronave? Entre las personas que vinieron contigo, ¿no había ningún^E5555ECardenal con el cabello así de largo y una bolsa extraña^000000?"
     },
     "bVcDDg": {
         "en-US": "Voglinde : The bag is... kind of hard to describe.",
-        "pt-BR": "Voglinde: A bolsa é meio... estranha.",
+        "pt-BR": "Voglinde: Com muitas... bagagens.",
         "es-ES": "Voglinde: La bolsa es... peculiar."
     },
     "blcDDg": {
@@ -96,17 +96,17 @@
     },
     "c1cDDg": {
         "en-US": "[Voglinde]\nUgh...\nThis is such a headache.\nWe finally got approval for support, and now they've disappeared.",
-        "pt-BR": "[Voglinde]\nAi…\nQue dor de cabeça!\nDepois de finalmente conseguirmos a autorização para o apoio, a pessoa desaparece.",
+        "pt-BR": "[Voglinde]\nAi...\nQue dor de cabeça!\nDepois de finalmente conseguirmos a autorização para o apoio, a pessoa desaparece.",
         "es-ES": "[Voglinde]\nUf...\nQué dolor de cabeza.\nApenas conseguimos la autorización para recibir apoyo y ahora desaparece."
     },
     "dFcDDg": {
         "en-US": "Voglinde : Just thinking about everything I went through to get that approval!!!",
-        "pt-BR": "Voglinde: Só de pensar no trabalho que tive para conseguir essa autorização, eu...",
+        "pt-BR": "Voglinde: Só de pensar no trabalho que tive...",
         "es-ES": "Voglinde: ¡Solo de pensar en el trabajo que me costó conseguir esa autorización!"
     },
     "dVcDDg": {
         "en-US": "[Voglinde]\nLehar disappeared as soon as we finished talking too, so I have no idea where they went...\nThis really isn't the time to be standing around...\nHmm...",
-        "pt-BR": "[Voglinde]\nLehar também sumiu assim que terminamos de conversar, e não faço ideia de onde foi…\nNão é hora de ficar aqui parada…\nHmm…",
+        "pt-BR": "[Voglinde]\nLehar também sumiu assim que terminamos de conversar, e não faço ideia de onde foi...\nNão é hora de ficar aqui parada...\nHmm...",
         "es-ES": "[Voglinde]\nLehar también desapareció en cuanto terminamos de hablar y no tengo idea de adónde fue...\nNo es momento para quedarse aquí sin hacer nada...\nMmm..."
     },
     "dlcDDg": {
@@ -121,7 +121,7 @@
     },
     "eFcDDg": {
         "en-US": "[Voglinde]\nYou remember the ^E5555Epeople who were on the airship with you^000000, right?\nCould you ask them if they've seen a ^E5555ECardinal wearing blue clothes, with hair this long and a veil^000000?",
-        "pt-BR": "[Voglinde]\nVocê se lembra das ^E5555Epessoas que vieram com você na aeronave^000000, certo?\nPode perguntar a elas se viram um ^E5555ECardeal usando roupas azuis, com o cabelo deste tamanho e um véu^000000?",
+        "pt-BR": "[Voglinde]\nVocê se lembra das ^E5555Epessoas que vieram com você no aeroplano^000000, certo?\nPode perguntar a elas se viram uma ^E5555ECardeal com o cabelo deste tamanho e um véu^000000?",
         "es-ES": "[Voglinde]\nNo es nada complicado. ¿Recuerdas a ^E5555Elos que viajaron contigo en la aeronave^000000?\n¿Podrías preguntarles si vieron a algún ^E5555ECardenal con ropa azul y el cabello así de largo y un velo^000000?"
     },
     "eVcDDg": {
@@ -136,7 +136,7 @@
     },
     "e1cDDg": {
         "en-US": "[Voglinde]\nOh my.\n{0}, you're back?\nYou must've had a rough time out there in the cold.",
-        "pt-BR": "[Voglinde]\nOra.\n{0}, chegou?\nDeve ter passado frio lá fora.",
+        "pt-BR": "[Voglinde]\nOra.\n{0}, já chegou?\nDeve ter passado frio lá fora.",
         "es-ES": "[Voglinde]\nOh.\n{0}, ¿ya llegaste?\nDebió ser difícil con tanto frío."
     },
     "fFcDDg": {
@@ -151,7 +151,7 @@
     },
     "flcDDg": {
         "en-US": "Tell the truth.",
-        "pt-BR": "Conta a verdade.",
+        "pt-BR": "Contar a verdade.",
         "es-ES": "Dime la verdad."
     },
     "f1cDDg": {
@@ -186,7 +186,7 @@
     },
     "hVcDDg": {
         "en-US": "[Voglinde]\nUgh...\n...\nSweetie.\nCould I ask you for one more favor?",
-        "pt-BR": "[Voglinde]\nAi…\n…\nMeu bem.\nSua tia pode pedir mais um favor?",
+        "pt-BR": "[Voglinde]\nAi...\n...\nMeu bem.\nSua tia pode pedir mais um favor?",
         "es-ES": "[Voglinde]\nAy…\n…\nCariño.\n¿Tu tía puede pedirte otro favor?"
     },
     "hlcDDg": {
@@ -212,11 +212,11 @@
     "ilcDDg": {
         "en-US": "[Voglinde]\nI'll talk to Mr. ^E5555EHellock^000000 about getting you back to Midgard.\nHe should be able to take you as far as ^E5555EAl De Baran^000000.\nYou can make it to ^E5555EProntera^000000 on your own, right?",
         "pt-BR": "[Voglinde]\nVou falar com o Sr. ^E5555EHellock^000000 para que ele leve você de volta a Midgard.\nEle deve conseguir levar até ^E5555EAl De Baran^000000.\nDe lá, você consegue chegar a ^E5555EProntera^000000 por conta própria, certo?",
-        "es-ES": "[Voglinde]\nHablaré con el señor ^E5555EHellock^000000 para que puedas ir hasta Midgard.\nProbablemente pueda llevarte hasta ^E5555EAldebaran^000000.\nPuedes llegar por tu cuenta hasta ^E5555EProntera^000000, ¿no?"
+        "es-ES": "[Voglinde]\nHablaré con el señor ^E5555EHellock^000000 para que puedas ir hasta Midgard.\nProbablemente pueda llevarte hasta ^E5555EAl De Baran^000000.\nPuedes llegar por tu cuenta hasta ^E5555EProntera^000000, ¿no?"
     },
     "i1cDDg": {
         "en-US": "[Voglinde]\nThere's someone named Ellis working as a ^E5555ECopy Officer in Prontera^000000.\nShe should be somewhere ^E5555Enear Prontera Cathedral^000000.\nTell her I sent you and say <B>Saint</B>. She'll know what you mean.",
-        "pt-BR": "[Voglinde]\nTem uma pessoa chamada Alice que trabalha como ^E5555EOficial de Cópia em Prontera^000000.\nEla deve estar em algum lugar ^E5555Eperto da Catedral de Prontera^000000.\nDiga que eu mandei você e fale <B>Santa</B>. Ela vai entender.",
+        "pt-BR": "[Voglinde]\nTem uma pessoa chamada Alice que trabalha como ^E5555ENoviça em Prontera^000000.\nEla deve estar em algum lugar ^E5555Eperto da Catedral de Prontera^000000.\nDiga que eu mandei você e fale da <B>Santa</B>. Ela vai entender.",
         "es-ES": "[Voglinde]\nEn ^E5555EProntera hay alguien llamada Ellis que trabaja como Oficial de Copias^000000.\nSeguramente estará ^E5555Ecerca de la Catedral de Prontera^000000.\nDile que yo te envié y menciona <B>Santa</B>. Ella va a entender."
     },
     "jFcDDg": {
@@ -226,7 +226,7 @@
     },
     "jVcDDg": {
         "en-US": "[Lehar]\n<FONT SIZE = 14>Auntie, if that's the case, then I'll go back and—!</FONT>",
-        "pt-BR": "[Lehar]\n<FONT SIZE = 14>Tia, se é isso, então eu volto e…!</FONT>",
+        "pt-BR": "[Lehar]\n<FONT SIZE = 14>Tia, se é isso, então eu volto e...!</FONT>",
         "es-ES": "[Lehar]\n<FONT SIZE = 14>¡Tía, si se trata de eso, puedo volver yo!</FONT>"
     },
     "jlcDDg": {
@@ -236,7 +236,7 @@
     },
     "j1cDDg": {
         "en-US": "[Voglinde]\nYou... need to have a word with me.\nFollow me.",
-        "pt-BR": "[Voglinde]\nVocê… venha falar comigo um instante.\nMe acompanhe.",
+        "pt-BR": "[Voglinde]\nVocê... venha falar comigo um instante.\nMe acompanhe.",
         "es-ES": "[Voglinde]\nTú… ven a hablar conmigo.\nSígueme."
     },
     "kFcDDg": {
@@ -271,7 +271,7 @@
     },
     "llcDDg": {
         "en-US": "[Voglinde]\nI'm counting on you, sweetie.\nYou remember where Mr. ^E5555EHellock^000000 got off the airship earlier, right?\nThere's a ^E5555Estrange-looking hut^000000 there.\nHe should be resting inside.",
-        "pt-BR": "[Voglinde]\nEntão conto com você, meu bem.\nO Sr. ^E5555EHellock^000000 está onde vocês desceram da aeronave antes, certo?\nLá tem uma ^E5555Ecabana de aparência estranha^000000.\nEle deve estar descansando por lá.",
+        "pt-BR": "[Voglinde]\nEntão conto com você, meu bem.\nO Sr. ^E5555EHellock^000000 está onde vocês desceram do aeroplano antes, certo?\nLá tem um ^E5555Eaparelho de academia^000000.\nEle deve estar descansando por lá.",
         "es-ES": "[Voglinde]\nEntonces, cariño, cuento contigo.\nEl señor ^E5555EHellock^000000 está donde bajamos de la aeronave hace un rato, ¿verdad?\nAllí hay una ^E5555Ecabaña de aspecto extraño^000000.\nSeguro está descansando ahí."
     },
     "l1cDDg": {
@@ -311,12 +311,12 @@
     },
     "nlcDDg": {
         "en-US": "[Maram]\nRachel... no, leaving the Midgard continent and coming all the way to a place like this gives me such mixed feelings.",
-        "pt-BR": "[Maram]\nRachel... Não, sair do continente de Midgard e acabar vindo até um lugar como este me deixa com uma sensação meio estranha.",
+        "pt-BR": "[Maram]\nNão... sair do continente de Midgard e acabar vindo até um lugar como este me deixa com uma sensação meio estranha.",
         "es-ES": "[Maram]\nRachel… no, haber dejado Midgard y haber venido hasta un lugar como este me hace sentir de una forma bastante extraña."
     },
     "n1cDDg": {
         "en-US": "Maram : It's so cold here that even Gray Wolf Village doesn't compare.",
-        "pt-BR": "Maram: Aqui é tão frio que nem dá para comparar com a Aldeia do Lobo Cinzento.",
+        "pt-BR": "Maram: Aqui é tão frio que nem dá para comparar com a Aldeia.",
         "es-ES": "Maram: Aquí hace muchísimo más frío que en la Aldea del Lobo Gris."
     },
     "oFcDDg": {
@@ -326,7 +326,7 @@
     },
     "oVcDDg": {
         "en-US": "[Maram]\nAh... I'm not complaining about my lot in life or anything. I just feel a little strange, so don't worry about it.",
-        "pt-BR": "[Maram]\nAh… não estou reclamando da vida nem nada disso. Só estou me sentindo um pouco estranho, então não se preocupe.",
+        "pt-BR": "[Maram]\nAh... não estou reclamando da vida nem nada disso. Só estou me sentindo um pouco estranho, então não se preocupe.",
         "es-ES": "[Maram]\nAh… no es que me esté lamentando de mi situación. Solo me siento un poco extraña, no hay de qué preocuparse."
     },
     "olcDDg": {
@@ -336,17 +336,17 @@
     },
     "o1cDDg": {
         "en-US": "Ask about the Cardinal.",
-        "pt-BR": "Perguntar sobre o Cardeal.",
+        "pt-BR": "Perguntar sobre a Cardeal.",
         "es-ES": "Preguntar por el Cardenal."
     },
     "pFcDDg": {
         "en-US": "[Maram]\nI'm not sure?\nWas there someone like that?",
-        "pt-BR": "[Maram]\nNão sei…\nTinha alguém assim?",
+        "pt-BR": "[Maram]\nNão sei...\nTinha alguém assim?",
         "es-ES": "[Maram]\nAy, no sé...\n¿Había alguien así?"
     },
     "pVcDDg": {
         "en-US": "[Maram]\nIf they were on the airship with us, there's no way I wouldn't have seen them...\nIt's not like there were that many people aboard.",
-        "pt-BR": "[Maram]\nSe essa pessoa veio na mesma aeronave, seria difícil não a ver.\nNão tinha tanta gente assim.",
+        "pt-BR": "[Maram]\nSe essa pessoa veio no mesmo aeroplano, seria difícil não a ver.\nNão tinha tanta gente assim.",
         "es-ES": "[Maram]\nSi hubiera viajado con nosotros en la aeronave, sería raro que no lo hubiera visto…\nNo éramos muchas personas."
     },
     "plcDDg": {
@@ -356,7 +356,7 @@
     },
     "p1cDDg": {
         "en-US": "[Maram]\nI suppose we might not have crossed paths if they stayed in the cabin.\nBut I don't think I saw them when we boarded or got off the airship either.",
-        "pt-BR": "[Maram]\nSe essa pessoa ficou na cabine, talvez não tenhamos nos encontrado.\nMas acho que também não a vi quando entramos ou saímos da aeronave.",
+        "pt-BR": "[Maram]\nSe essa pessoa ficou na cabine, talvez não tenhamos nos encontrado.\nMas acho que também não a vi quando entramos ou saímos do aeroplano.",
         "es-ES": "[Maram]\nSi estuvo en la cabina, puede que no nos hayamos cruzado.\nPero tampoco recuerdo haberlo visto al subir ni al bajar de la aeronave."
     },
     "qFcDDg": {
@@ -371,7 +371,7 @@
     },
     "qlcDDg": {
         "en-US": "[Maram]\nIf you mean Lehar, I think I saw him heading outside a little while ago...",
-        "pt-BR": "[Maram]\nLehar? Acho que ele saiu há pouco…",
+        "pt-BR": "[Maram]\nLehar? Acho que ele saiu há pouco...",
         "es-ES": "[Maram]\n¿El señor Lehar? Creo que salió hace un momento…"
     },
     "q1cDDg": {
@@ -386,7 +386,7 @@
     },
     "rVcDDg": {
         "en-US": "[Lehar]\nYou mean the ^E5555ECardinal with long hair, blue clothes, and a veil^000000, right?\nYou even greeted each other on the airship.",
-        "pt-BR": "[Lehar]\nVocê está falando do Cardeal^E5555E de ^000000cabelo comprido, roupa azul e véu, certo?\nVocês até se cumprimentaram na aeronave.",
+        "pt-BR": "[Lehar]\nVocê está falando de um ^E5555ECardeal de cabelo comprido^000000, certo?\nVocês até se cumprimentaram na aeroplano.",
         "es-ES": "[Lehar]\nHablan del ^E5555ECardenal de cabello largo, ropa azul y velo^000000, ¿verdad?\nHasta lo saludaron en la aeronave."
     },
     "rlcDDg": {
@@ -421,27 +421,27 @@
     },
     "tFcDDg": {
         "en-US": "[Lehar]\nPerfect timing.\nThe ^E5555ECardinal with long hair, blue clothes, and a veil!! ^000000.",
-        "pt-BR": "[Lehar]\nNa hora certa.\nO ^E5555ECardeal de cabelo comprido, roupas azuis e véu ^000000!",
+        "pt-BR": "[Lehar]\nNa hora certa.\nA ^E5555ECardeal de cabelo comprido^000000!",
         "es-ES": "[Lehar]\nJusto a tiempo.\n¡^E5555EEl Cardenal de cabello largo, ropa azul y velo^000000!"
     },
     "tVcDDg": {
         "en-US": "[Maram]\nHuh...?",
-        "pt-BR": "[Maram]\nHã…?",
+        "pt-BR": "[Maram]\nHã...?",
         "es-ES": "[Maram]\n¿Ah…?"
     },
     "tlcDDg": {
         "en-US": "[Miriam]\nWhat?\nI'm... not a Cardinal.",
-        "pt-BR": "[Miriam]\nO quê?\nEu… não sou Cardeal.",
+        "pt-BR": "[Miriam]\nO quê?\nEu... não sou uma Cardeal.",
         "es-ES": "[Miriam]\n¿Qué?\nPero yo no soy Cardenal."
     },
     "t1cDDg": {
         "en-US": "[Lehar]\n...Huh?",
-        "pt-BR": "[Lehar]\n…Hã?",
+        "pt-BR": "[Lehar]\n...Hã?",
         "es-ES": "[Lehar]\n¿...Eh?"
     },
     "uFcDDg": {
         "en-US": "Sweat began pouring from Lehar's forehead like rain. -",
-        "pt-BR": "O suor começou a escorrer da testa de Lehar como uma chuva torrencial. -",
+        "pt-BR": "- O suor começou a escorrer da testa de Lehar como uma chuva torrencial. -",
         "es-ES": "De la frente de Lehar empezó a brotar sudor como una cascada."
     },
     "uVcDDg": {
@@ -451,7 +451,7 @@
     },
     "ulcDDg": {
         "en-US": "Miriam : The sweat!!!!!",
-        "pt-BR": "Miriam: O suor!!!!!",
+        "pt-BR": "Miriam: Você está suando!!!!!",
         "es-ES": "Miriam: ¡El sudor!"
     },
     "u1cDDg": {
@@ -461,7 +461,7 @@
     },
     "vFcDDg": {
         "en-US": "Lehar : That top-secret...",
-        "pt-BR": "Lehar: Aquele assunto ultrassecreto…",
+        "pt-BR": "Lehar: Aquele assunto ultrassecreto...",
         "es-ES": "Lehar: Ese asunto ultrasecreto…"
     },
     "vVcDDg": {
@@ -471,12 +471,12 @@
     },
     "vlcDDg": {
         "en-US": "[Lehar]\nOh...",
-        "pt-BR": "[Lehar]\nAh…",
+        "pt-BR": "[Lehar]\nAh...",
         "es-ES": "[Lehar]\nAh…"
     },
     "v1cDDg": {
         "en-US": "[Lehar]\nI think I may have gotten the wrong idea...\nAh, I'm totally scr...\n...",
-        "pt-BR": "[Lehar]\nAcho que eu me enganei…\nAh, agora ferrou t…\n…",
+        "pt-BR": "[Lehar]\nAcho que eu me enganei...\nAh, agora ferrou tudo...\n...",
         "es-ES": "[Lehar]\nCreo que… me equivoqué…\nAh, está arruin...\n…"
     },
     "wFcDDg": {
@@ -496,7 +496,7 @@
     },
     "w1cDDg": {
         "en-US": "[Lehar]\n<FONT SIZE = 16><B>She's really going to kill me!</FONT></B>\n{0}!!!!",
-        "pt-BR": "[Lehar]\n<FONT SIZE = 16><B>Ela vai mesmo me matar!</FONT></B>\n{0}!!!!",
+        "pt-BR": "[Lehar]\n<FONT SIZE = 16><B>Ela vai me matar!</FONT></B>\n{0}!!!!",
         "es-ES": "[Lehar]\n<FONT SIZE = 16><B>¡De verdad me va a matar!</FONT></B>\n¡{0}!"
     },
     "xFcDDg": {
@@ -521,12 +521,12 @@
     },
     "yFcDDg": {
         "en-US": "[Hellock]\nIs it just you going, {0}?\nThat's way too light... Maybe I should load up a few sandbags too...",
-        "pt-BR": "[Hellock]\nSó você vai, {0}?\nEstá leve demais… Será que devo colocar alguns sacos de areia também…",
+        "pt-BR": "[Hellock]\nSó você vai, {0}?\nEstá leve demais... Será que devo colocar alguns sacos de areia também...",
         "es-ES": "[Hellock]\n¿Solo vas tú, {0}?\nEs demasiado ligero… tal vez deba cargar unos sacos de arena..."
     },
     "yVcDDg": {
         "en-US": "Hellock : If I just run, I'll lose muscle...",
-        "pt-BR": "Hellock: Se eu só correr, vou perder massa muscular…",
+        "pt-BR": "Hellock: Consigo carregar muito mais peso...",
         "es-ES": "Hellock: Si solo corro, voy a perder masa muscular…"
     },
     "ylcDDg": {
@@ -536,18 +536,18 @@
     },
     "y1cDDg": {
         "en-US": "What about the airship?",
-        "pt-BR": "E a aeronave?",
+        "pt-BR": "E o aeroplano?",
         "es-ES": "¿Y la aeronave?"
     },
     "zFcDDg": {
         "en-US": "[Hellock]\nThe airship can only go toward Varmundt's Mansion.\nThat's not something we can decide on our own...",
-        "pt-BR": "[Hellock]\nA aeronave só pode ir na direção da Mansão de Varmunt.\nIsso não é algo que podemos decidir por conta própria…",
+        "pt-BR": "[Hellock]\nO aeroplano só pode ir na direção da Mansão de Varmunt.\nIsso não é algo que podemos mudar...",
         "es-ES": "[Hellock]\nLa aeronave solo puede ir hacia la Mansión Varmunt.\nNo es algo que podamos decidir por nuestra cuenta…"
     },
     "zVcDDg": {
         "en-US": "[Hellock]\nDon't worry, I'll carry the sled myself all the way to ^E5555EAl De Baran^000000.\nMy broad shoulders will keep it firmly secured.\nHahaha!!!",
-        "pt-BR": "[Hellock]\nPara ^E5555EAl De Baran^000000, eu mesmo carrego o trenó, então não se preocupe.\nMeus ombros largos vão mantê-lo bem firme.\nHahaha!!!",
-        "es-ES": "[Hellock]\nPara ir a ^E5555EAldebaran^000000 yo mismo cargaré el trineo.\nMis hombros lo mantendrán bien firme. ¡Ja, ja, ja!"
+        "pt-BR": "[Hellock]\nPara ^E5555EAl De Baran^000000, eu mesmo carrego o trenó, então não se preocupe.\nMeus ombros largos vão manter você bem firme.\nHahaha!!!",
+        "es-ES": "[Hellock]\nPara ir a ^E5555EAl De Baran^000000 yo mismo cargaré el trineo.\nMis hombros lo mantendrán bien firme. ¡Ja, ja, ja!"
     },
     "zlcDDg": {
         "en-US": "Hellock : And I get a workout too! Isn't that killing two birds with one stone!",
@@ -581,27 +581,27 @@
     },
     "1FcDDg": {
         "en-US": "[Hellock]\nUghhh...\nO-Oh man...!!",
-        "pt-BR": "[Hellock]\nUgh…\nAi… ai…!!",
+        "pt-BR": "[Hellock]\nUgh...\nAi... ai...!!",
         "es-ES": "[Hellock]\nUgh…\n¡A… ay…!"
     },
     "1VcDDg": {
         "en-US": "[Hellock]\nHello!!!!\nAre you heading to Al De Baran again today?",
         "pt-BR": "[Hellock]\nOlá!!!!\nVai para Al De Baran hoje também?",
-        "es-ES": "[Hellock]\n¡Hola!\n¿Hoy también vas a Aldebaran?"
+        "es-ES": "[Hellock]\n¡Hola!\n¿Hoy también vas a Al De Baran?"
     },
     "1lcDDg": {
         "en-US": "[Hellock]\nHello!!!!\nLet's see... Are you heading to ^E5555EVarmundt's Mansion^000000, by any chance?",
-        "pt-BR": "[Hellock]\nOlá!!!!\nDeixe-me ver… por acaso vai para a ^E5555EMansão de Varmunt^000000?",
+        "pt-BR": "[Hellock]\nOlá!!!!\nDeixe-me ver... por acaso vai para a ^E5555EMansão de Varmunt^000000?",
         "es-ES": "[Hellock]\n¡¡Hola!\nA ver… ¿vas a la ^E5555EMansión Varmunt^000000?"
     },
     "11cDDg": {
         "en-US": "[Hellock]\nIt's not under my jurisdiction... but would you like me to send you to a friend who can help?",
-        "pt-BR": "[Hellock]\nNão é da minha responsabilidade… mas quer que eu leve você até um amigo que possa ajudar?",
+        "pt-BR": "[Hellock]\nNão é da minha responsabilidade... mas quer que eu leve você até um amigo que possa ajudar?",
         "es-ES": "[Hellock]\nNo es exactamente mi responsabilidad… ¿Quieres que te diga quién te puede ayudar?"
     },
     "2FcDDg": {
         "en-US": "[Hellock]\nHello.\nAdventurer, nice weather, isn't it?",
-        "pt-BR": "[Hellock]\nOlá.\nAventureiro, o tempo está ótimo, não acha?",
+        "pt-BR": "[Hellock]\nOlá.\nViajante, o tempo está ótimo, não acha?",
         "es-ES": "[Hellock]\nHola.\nHace muy buen clima, ¿verdad?"
     },
     "2VcDDg": {
@@ -612,21 +612,21 @@
     "2lcDDg": {
         "en-US": "[Hellock]\nI can't go as far as Prontera because of various agreements, so I'll wait here.\nWhen you're finished, come back to ^E5555EAl De Baran^000000.",
         "pt-BR": "[Hellock]\nPor causa de vários acordos, não posso ir até Prontera, então vou esperar aqui.\nQuando terminar o que precisa fazer, volte para ^E5555EAl De Baran^000000.",
-        "es-ES": "[Hellock]\nDebido a varios acuerdos, no puedo ir hasta Prontera, así que esperaré aquí.\nCuando termines tus pendientes, vuelve a ^E5555EAldebaran^000000."
+        "es-ES": "[Hellock]\nDebido a varios acuerdos, no puedo ir hasta Prontera, así que esperaré aquí.\nCuando termines tus pendientes, vuelve a ^E5555EAl De Baran^000000."
     },
     "21cDDg": {
         "en-US": "Hellock : Since I'm in Midgard, I should pick up that new soy protein powder!",
-        "pt-BR": "Hellock: Já que estou em Midgard, vou aproveitar para comprar aquele novo suplemento de proteína de soja!",
+        "pt-BR": "Hellock: Já que estou em Midgard, vou aproveitar para comprar Wei Protein!",
         "es-ES": "Hellock: ¡Ya que estoy en Midgard, aprovecharé para comprar el nuevo polvo de proteína de soya!"
     },
     "3FcDDg": {
         "en-US": "[Hellock]\nHave you finished everything you needed to do in Prontera?\nWhen you're done, come to ^E5555EAl De Baran^000000.",
         "pt-BR": "[Hellock]\nJá terminou tudo o que precisava fazer em Prontera?\nQuando terminar, venha para ^E5555EAl De Baran^000000.",
-        "es-ES": "[Hellock]\n¿Ya terminaste tus pendientes en Prontera?\nCuando termines, ve a ^E5555EAldebaran^000000."
+        "es-ES": "[Hellock]\n¿Ya terminaste tus pendientes en Prontera?\nCuando termines, ve a ^E5555EAl De Baran^000000."
     },
     "3VcDDg": {
         "en-US": "[Hellock]\nYou're here.\nThen let's head right... Wait... I think there are more people than Voglinde mentioned...\nWasn't just one Cardinal supposed to be coming with you?",
-        "pt-BR": "[Hellock]\nChegou.\nEntão vamos direto… espere… parece que tem mais gente do que a Sra. Voglinde mencionou…\nNão era só um Cardeal que viria junto?",
+        "pt-BR": "[Hellock]\nChegou.\nEntão vamos direto... espere... parece que tem mais gente do que a Sra. Voglinde mencionou...\nNão era só uma Cardeal que viria junto?",
         "es-ES": "[Hellock]\nLlegaste.\nEntonces vámonos… un segundo… parece que hay más personas de las que mencionó la señora Voglinde…\n¿No iba a venir solo un Cardenal con nosotros?"
     },
     "3lcDDg": {
@@ -641,17 +641,17 @@
     },
     "4FcDDg": {
         "en-US": "[Hellock]\nThen we're off...\nUrrrghhh!!!!",
-        "pt-BR": "[Hellock]\nEntão, lá vamos nós…\nUaaaargh!!!!",
+        "pt-BR": "[Hellock]\nEntão, lá vamos nós...\nUaaaargh!!!!",
         "es-ES": "[Hellock]\n¡Vámonos, pues!\n¡Uaaaaaagh!"
     },
     "4VcDDg": {
         "en-US": "[Hellock]\nGhh...\nM-My ba...",
-        "pt-BR": "[Hellock]\nArgh…\nMeus… meus ombr…",
+        "pt-BR": "[Hellock]\nArgh...\nMeus... meus ombr...",
         "es-ES": "[Hellock]\nUgh…\nMi… mi cintu…"
     },
     "4lcDDg": {
         "en-US": "[Hellock]\nO-Oh man...",
-        "pt-BR": "[Hellock]\nAi… ai…",
+        "pt-BR": "[Hellock]\nAi... ai...",
         "es-ES": "[Hellock]\nA… ay…"
     },
     "41cDDg": {
@@ -661,12 +661,12 @@
     },
     "5FcDDg": {
         "en-US": "Copy Officer",
-        "pt-BR": "Oficial de Cópias",
+        "pt-BR": "Noviça Alice",
         "es-ES": "Oficial de Copias"
     },
     "5VcDDg": {
         "en-US": "[Copy Officer Alice]\nOh!\nHello.\nWhat brings you here?",
-        "pt-BR": "[Oficial de Cópias Alice]\nAh!\nOlá.\nEm que posso ajudar?",
+        "pt-BR": "[Noviça Alice]\nAh!\nOlá.\nEm que posso ajudar?",
         "es-ES": "[Oficial de Copias Alice]\n¡Oh!\nHola.\n¿Cómo te ayudo?"
     },
     "5lcDDg": {
@@ -681,7 +681,7 @@
     },
     "6FcDDg": {
         "en-US": "[Copy Officer Alice]\nVoglinde?\n...",
-        "pt-BR": "[Oficial de Cópias Alice]\nA Sra. Voglinde?\n…",
+        "pt-BR": "[Noviça Alice]\nA Sra. Voglinde?\n...",
         "es-ES": "[Oficial de Copias Alice]\n¿La señora Voglinde?\n..."
     },
     "6VcDDg": {
@@ -691,12 +691,12 @@
     },
     "6lcDDg": {
         "en-US": "[Copy Officer Alice]\nIf you know that much, then there's no need to keep it hidden.",
-        "pt-BR": "[Oficial de Cópias Alice]\nSe você já sabe até isso, não há necessidade de esconder.",
+        "pt-BR": "[Noviça Alice]\nSe você já sabe até isso, não há necessidade de esconder.",
         "es-ES": "[Oficial de Copias Alice]\nSi ya sabes eso, supongo que no hace falta ocultarlo."
     },
     "61cDDg": {
         "en-US": "[Copy Officer Alice]\nIf you mean her, Lehar was looking for her, so I sent her to the meeting place. Did something happen again?",
-        "pt-BR": "[Oficial de Cópias Alice]\nSe está falando daquela pessoa, Lehar estava procurando por ela, então a enviei ao local combinado. Aconteceu alguma coisa de novo?",
+        "pt-BR": "[Noviça Alice]\nSe está falando daquela pessoa, Lehar estava procurando por ela, então a enviei ao local combinado. Aconteceu alguma coisa de novo?",
         "es-ES": "[Oficial de Copias Alice]\nSi hablas de ella, el señor Lehar la estaba buscando, así que la mandé a verlo. ¿Pasó algo más?"
     },
     "7FcDDg": {
@@ -706,7 +706,7 @@
     },
     "7VcDDg": {
         "en-US": "[Copy Officer Alice]\n<FONT SIZE = 16><B>What?!</FONT></B>\nNo...\nThis isn't something that can just end with \"she disappeared\"!!!",
-        "pt-BR": "[Oficial de Cópias Alice]\n<FONT SIZE = 16><B>O quê?!</FONT></B>\nNão…\nNão dá para simplesmente dizer que ela desapareceu e deixar por isso mesmo!",
+        "pt-BR": "[Noviça Alice]\n<FONT SIZE = 16><B>O quê?!</FONT></B>\nNão...\nNão dá para simplesmente dizer que ela desapareceu e deixar por isso mesmo!",
         "es-ES": "[Oficial de Copias Alice]\n<FONT SIZE = 16><B>¡¿Qué?!</FONT></B>\nNo...\n¡No puede desaparecer así nada más!"
     },
     "7lcDDg": {
@@ -716,22 +716,22 @@
     },
     "71cDDg": {
         "en-US": "[Copy Officer Alice]\nIf you're taking her somewhere, you can't take your eyes off her until you arrive...\nNo... what on earth was Lehar thinking...\n...No...",
-        "pt-BR": "[Oficial de Cópias Alice]\nSe você vai levar aquela pessoa a algum lugar, não pode tirar os olhos dela até chegar ao destino...\nNão... O que será que deu na cabeça do Lehar...\n...Não...",
+        "pt-BR": "[Noviça Alice]\nSe você vai levar aquela pessoa a algum lugar, não pode tirar os olhos dela até chegar ao destino...\nNão... O que será que deu na cabeça do Lehar...?\n...Não...",
         "es-ES": "[Oficial de Copias Alice]\nSi la llevas a un lugar, no puedes quitarle los ojos de encima.\n¿Y al final qué hizo el señor Lehar?\n...ay, no."
     },
     "8FcDDg": {
         "en-US": "[Copy Officer Alice]\nLet's go to her ^E5555Elodging^000000 first.\nShe's not the type to wander around, so she may have gone back there.\nIf she's not there, then we're really... in trouble.",
-        "pt-BR": "[Oficial de Cópias Alice]\nVamos primeiro até a ^E5555Ehospedagem^000000 dela.\nEla não é de ficar andando por aí, então pode ter voltado para lá.\nSe ela não estiver lá, aí sim estaremos em apuros.",
+        "pt-BR": "[Noviça Alice]\nVamos primeiro até o ^E5555Equarto^000000 dela.\nEla não é de ficar andando por aí, então pode ter voltado para lá.\nSe ela não estiver lá, aí sim estaremos em apuros.",
         "es-ES": "[Oficial de Copias Alice]\nPrimero hay que ir a su ^E5555Ealojamiento^000000.\nNo es de las que andan de un lado a otro, tal vez volvió.\nY si no está, sí tendremos un problema."
     },
     "8VcDDg": {
         "en-US": "[Copy Officer Alice]\nThis is no time to stand around. You should get ready and head to ^E5555EIssgard^000000 right away.",
-        "pt-BR": "[Oficial de Cópias Alice]\nNão é hora de ficar parado. Prepare-se e parta logo para ^E5555EIssgard^000000.",
+        "pt-BR": "[Noviça Alice]\nNão é hora de ficar em pé aí. Prepare-se e parta logo para ^E5555EIssgard^000000.",
         "es-ES": "[Oficial de Copias Alice]\nNo es momento de no hacer nada. Tienes que prepararte e ir a ^E5555EIssgard^000000, ¿no crees?"
     },
     "8lcDDg": {
         "en-US": "[Copy Officer Alice]\nOh!\nWelcome to Prontera Cathedral.\nOdin always welcomes you with open arms.",
-        "pt-BR": "[Oficial de Cópias Alice]\nAh!\nBoas-vindas à Catedral de Prontera.\nOdin está sempre de braços abertos para receber você.",
+        "pt-BR": "[Noviça Alice]\nAh!\nBoas-vindas à Catedral de Prontera.\nOdin está sempre de braços abertos para receber você.",
         "es-ES": "[Oficial de Copias Alice]\n¡Oh!\nTe doy la bienvenida a la Catedral de Prontera.\nOdín siempre te recibe con los brazos abiertos."
     },
     "81cDDg": {
@@ -741,12 +741,12 @@
     },
     "9FcDDg": {
         "en-US": "[Copy Officer Alice]\nOh!\nHer bag is here, so she must be here too, right?",
-        "pt-BR": "[Oficial de Cópias Alice]\nAh!\nA mala está aqui, então ela também deve estar por aqui, não é?",
+        "pt-BR": "[Noviça Alice]\nAh!\nA mala está aqui, então ela também deve estar por aqui, não é?",
         "es-ES": "[Oficial de Copias Alice]\n¡Oh!\nSi la bolsa está aquí, significa que ella también, ¿no?"
     },
     "9VcDDg": {
         "en-US": "Alice : Whew... That nearly took ten years off my life.",
-        "pt-BR": "Alice: Ufa… Que susto!",
+        "pt-BR": "Alice: Ufa... Que susto!",
         "es-ES": "Alice: Ay, qué susto me llevé."
     },
     "9lcDDg": {
@@ -756,52 +756,52 @@
     },
     "91cDDg": {
         "en-US": "[Copy Officer Alice]\nWhy are you here?\nDidn't Lehar come to pick you up?",
-        "pt-BR": "[Oficial de Cópias Alice]\nPor que está aqui?\nLehar não veio buscar você?",
+        "pt-BR": "[Noviça Alice]\nPor que está aqui?\nLehar não veio buscar você?",
         "es-ES": "[Oficial de Copias Alice]\n¿Por qué estás aquí?\n¿El señor Lehar no vino a buscarte?"
     },
     "+FcDDg": {
         "en-US": "[Saint]\nLehar?\nUh... when I went to the meeting place, Lehar wasn't there, and someone just gave me a letter.",
-        "pt-BR": "[Santa]\nLehar?\nAh… quando fui ao local combinado, Lehar não estava lá, e alguém só me entregou uma carta.",
+        "pt-BR": "[Santa]\nLehar?\nAh... quando fui ao local combinado, Lehar não estava lá, e alguém só me entregou uma carta.",
         "es-ES": "[Santa]\n¿Lehar?\nEh… cuando fui al lugar de encuentro, Lehar no estaba y alguien solo me entregó una carta."
     },
     "+VcDDg": {
         "en-US": "[Copy Officer Alice]\nA... letter...?",
-        "pt-BR": "[Oficial de Cópias Alice]\nUma… carta…?",
+        "pt-BR": "[Noviça Alice]\nUma... carta...?",
         "es-ES": "[Oficial de Copias Alice]\n¿Una… carta…?"
     },
     "+lcDDg": {
         "en-US": "[Friederike]\nIt said to come to Varmundt's Mansion.",
-        "pt-BR": "[Friederike]\nEstava escrito para eu ir até a Mansão de Varmundt.",
+        "pt-BR": "[Friederike]\nEstava escrito para eu ir até a Mansão de Varmunt.",
         "es-ES": "[Friederike]\nDecía que fuera a la Mansión de Varmundt."
     },
     "+1cDDg": {
         "en-US": "[Copy Officer Alice]\nBut why are you still here?\nYou didn't go?",
-        "pt-BR": "[Oficial de Cópias Alice]\nEntão por que você está aqui?\nNão foi?",
+        "pt-BR": "[Noviça Alice]\nEntão por que você está aqui?\nNão foi pra lá?",
         "es-ES": "[Oficial de Copias Alice]\nEntonces, ¿por qué estás aquí?\n¿No fuiste?"
     },
     "/FcDDg": {
         "en-US": "[Copy Officer Alice]\nMore importantly, isn't Varmundt's Mansion really far away?\nThey told you to go all the way there by yourself?",
-        "pt-BR": "[Oficial de Cópias Alice]\nMas, pensando bem, a Mansão de Varmunt não fica muito longe?\nMandaram você ir até lá sozinha?",
+        "pt-BR": "[Noviça Alice]\nMas, pensando bem, a Mansão de Varmunt não fica muito longe?\nMandaram você ir até lá sozinha?",
         "es-ES": "[Oficial de Copias Alice]\nPero, más importante, ¿la Mansión Varmunt no está lejísimos?\n¿Te dijo que fueras hasta allá tú sola?"
     },
     "/VcDDg": {
         "en-US": "[Saint]\nI did go...\nBut no one was there, so I got bored and looked around Varmundt's Mansion...\nI waited for a long time, but no one came, so I went home.",
-        "pt-BR": "[Santa]\nEu fui…\nMas não tinha ninguém, então fiquei entediada e fui dar uma olhada pela Mansão de Varmunt…\nEsperei um tempão, mas ninguém apareceu, então voltei para casa.",
+        "pt-BR": "[Santa]\nEu fui...\nMas não tinha ninguém, então fiquei entediada e fui dar uma olhada pela Mansão de Varmunt...\nEsperei um tempão, mas ninguém apareceu, então voltei para casa.",
         "es-ES": "[Santa]\nSí fui...\nPero no había nadie, así que me aburrí y estuve recorriendo la Mansión Varmunt...\nEsperé un buen rato, pero como no llegó nadie, regresé a casa."
     },
     "/lcDDg": {
         "en-US": "[Copy Officer Alice]\nWhy would they call someone there and then not show up!.",
-        "pt-BR": "[Oficial de Cópias Alice]\nPor que chamar alguém para depois nem aparecer?!",
+        "pt-BR": "[Noviça Alice]\nPor que chamar alguém para depois nem aparecer?!",
         "es-ES": "[Oficial de Copias Alice]\n¡¿Por qué cita a alguien y luego no aparece?!"
     },
     "/1cDDg": {
         "en-US": "[Copy Officer Alice]\n...",
-        "pt-BR": "[Oficial de Cópias Alice]\n…",
+        "pt-BR": "[Noviça Alice]\n...",
         "es-ES": "[Oficial de Copias Alice]\n..."
     },
     "AFgDDg": {
         "en-US": "[Copy Officer Alice]\nAnyway, we shouldn't just stand around here...\n{0} came to get you, so go with them.\nVoglinde is waiting for you.",
-        "pt-BR": "[Oficial de Cópias Alice]\nEnfim, não podemos ficar aqui desse jeito…\n{0} veio buscar você, então vá junto.\nA Sra. Voglinde está esperando.",
+        "pt-BR": "[Noviça Alice]\nEnfim, não podemos ficar aqui desse jeito...\n{0} veio buscar você, então vá junto.\nA Sra. Voglinde está esperando.",
         "es-ES": "[Oficial de Copias Alice]\nEn fin, no podemos quedarnos así...\n{0} vino a buscarte, así que ve con él.\nVoglinde te está esperando."
     },
     "AVgDDg": {
@@ -816,22 +816,22 @@
     },
     "A1gDDg": {
         "en-US": "[Copy Officer Alice]\nLuggage?????\nThen keep packing for a bit.\nI'll go find someone to carry it.",
-        "pt-BR": "[Oficial de Cópias Alice]\nBagagem?????\nEntão termine de arrumar as coisas.\nVou procurar alguém para carregá-las.",
+        "pt-BR": "[Noviça Alice]\nBagagem?????\nEntão termine de arrumar as coisas.\nVou procurar alguém para carregá-las.",
         "es-ES": "[Oficial de Copias Alice]\n¿Equipaje?\nOrganiza tus cosas, entonces.\nVoy a buscar a alguien que cargue el equipaje."
     },
     "BFgDDg": {
         "en-US": "[Copy Officer Alice]\n{0}, I'm sorry, but could you keep an eye on her while she packs?\nI'll be right back.",
-        "pt-BR": "[Oficial de Cópias Alice]\n{0}, desculpe, mas poderia ficar de olho enquanto ela arruma a bagagem?\nVolto logo.",
+        "pt-BR": "[Noviça Alice]\n{0}, desculpe, mas poderia ficar de olho enquanto ela arruma a bagagem?\nVolto logo.",
         "es-ES": "[Oficial de Copias Alice]\n{0}, ¿podrías vigilarla un momento mientras prepara su equipaje?\nYa vuelvo."
     },
     "BVgDDg": {
         "en-US": "While waiting for Alice, let's talk to the Saint. -",
-        "pt-BR": "Enquanto esperamos por Alice, vamos conversar com Santa. -",
+        "pt-BR": "- Enquanto esperamos por Alice, vamos conversar com a Santa. -",
         "es-ES": "Hablemos con Santa mientras esperamos a Alice."
     },
     "BlgDDg": {
         "en-US": "[Copy Officer Alice]\nWhy are there even more bags now...\nYou're not actually planning to take everything here, are you?",
-        "pt-BR": "[Oficial de Cópias Alice]\nMas por que tem ainda mais malas agora…\nNão está pensando em levar tudo o que está aqui, está?",
+        "pt-BR": "[Noviça Alice]\nMas por que tem ainda mais malas agora...\nNão está pensando em levar tudo o que está aqui, está?",
         "es-ES": "[Oficial de Copias Alice]\nPero ¿por qué hay más bolsas ahora...?\nNo estarás pensando en llevarte todo lo que hay aquí, ¿verdad?"
     },
     "B1gDDg": {
@@ -841,7 +841,7 @@
     },
     "CFgDDg": {
         "en-US": "[Copy Officer Alice]\nOf course not!\nTake only what you absolutely need!",
-        "pt-BR": "[Oficial de Cópias Alice]\nClaro que não!\nLeve só o que for realmente necessário!",
+        "pt-BR": "[Noviça Alice]\nClaro que não!\nLeve só o que for realmente necessário!",
         "es-ES": "[Oficial de Copias Alice]\n¡Claro que no!\n¡Lleva lo que de verdad sea necesario!"
     },
     "CVgDDg": {
@@ -851,22 +851,22 @@
     },
     "ClgDDg": {
         "en-US": "[Copy Officer Alice]\n{0}, please don't look at me like that.\nShe may not look it, but she's really skilled...\nHer skills are...\nreally...\ntruly...",
-        "pt-BR": "[Oficial de Cópias Alice]\n{0}, não me olhe assim.\nApesar das aparências, ela é realmente muito habilidosa…\nA habilidade…\nÉ realmente…\nDe verdade…",
+        "pt-BR": "[Noviça Alice]\n{0}, não me olhe assim.\nApesar das aparências, ela é realmente muito habilidosa...\nA habilidade...\né realmente...\nmuito boa...",
         "es-ES": "[Oficial de Copias Alice]\n{0}, no me mires así.\nAunque no lo parezca, de verdad es muy hábil...\nSu habilidad...\nDe verdad...\nEn serio..."
     },
     "C1gDDg": {
         "en-US": "[Copy Officer Alice]\nThis won't do.\nIf we don't open them and check, she'll really take all of this to Issgard.",
-        "pt-BR": "[Oficial de Cópias Alice]\nNão vai dar.\nSe não abrirmos e conferirmos, ela vai acabar levando tudo isso para Issgard.",
+        "pt-BR": "[Noviça Alice]\nNão vai dar.\nSe não abrirmos e conferirmos mala por mala, ela vai acabar levando tudo isso para Issgard.",
         "es-ES": "[Oficial de Copias Alice]\nEsto no puede seguir así.\nSi no las abrimos y revisamos, va a llevar todo eso a Issgard."
     },
     "DFgDDg": {
         "en-US": "[Copy Officer Alice]\nShall we see what's inside the bags and cut down as much as we can?",
-        "pt-BR": "[Oficial de Cópias Alice]\nQue tal vermos o que tem nas malas e reduzirmos o máximo possível?",
+        "pt-BR": "[Noviça Alice]\nQue tal vermos o que tem nas malas e reduzirmos o máximo possível?",
         "es-ES": "[Oficial de Copias Alice]\n¿Qué tal si revisamos qué tanto trae y reducimos lo más que se pueda?"
     },
     "DVgDDg": {
         "en-US": "There is a Travel Bag. -",
-        "pt-BR": "Tem uma Mala de Viagem.",
+        "pt-BR": "- Uma mala de viagem -",
         "es-ES": "Hay una Bolsa de viaje."
     },
     "DlgDDg": {
@@ -901,12 +901,12 @@
     },
     "FFgDDg": {
         "en-US": "[Friederike]\nSo, {0}, Voglinde sent you here, right?\nIs Issgard really that cold?",
-        "pt-BR": "[Friederike]\nMas foi a Sra. Voglinde que mandou você, {0}, até aqui, não foi?\nFaz muito frio em Issgard?",
+        "pt-BR": "[Friederike]\nMas foi a Sra. Voglinde que mandou você até aqui, não foi {0}?\nFaz muito frio em Issgard?",
         "es-ES": "[Friederike]\nPero {0}, Voglinde te envió aquí, ¿no?\n¿Hace mucho frío en Issgard?"
     },
     "FVgDDg": {
         "en-US": "It's cold.",
-        "pt-BR": "Faz frio.",
+        "pt-BR": "Faz bastante frio.",
         "es-ES": "Hace frío."
     },
     "FlgDDg": {
@@ -941,12 +941,12 @@
     },
     "HFgDDg": {
         "en-US": "[Copy Officer Alice]\nThis won't do.\nIf we don't open these and check, she'll really take all of this to Issgard.",
-        "pt-BR": "[Oficial de Cópias Alice]\nNão vai dar.\nSe não abrirmos e conferirmos, ela vai acabar levando tudo isso para Issgard.",
+        "pt-BR": "[Noviça Alice]\nNão vai dar.\nSe não abrirmos e conferirmos, ela vai acabar levando tudo isso para Issgard.",
         "es-ES": "[Oficial de Copias Alice]\nEsto no va a funcionar.\nSi no lo abrimos y revisamos, de verdad se llevará todo esto a Issgard."
     },
     "HVgDDg": {
         "en-US": "The bag is packed with thick coats. -",
-        "pt-BR": "A mala está cheia de casacos grossos. -",
+        "pt-BR": "- A mala está cheia de casacos grossos. -",
         "es-ES": "Dentro de la bolsa hay un montón de abrigos gruesos."
     },
     "HlgDDg": {
@@ -956,7 +956,7 @@
     },
     "H1gDDg": {
         "en-US": "[Copy Officer Alice]\nFair enough.\nNext!",
-        "pt-BR": "[Oficial de Cópias Alice]\nIsso é verdade.\nEntão, próxima mala!",
+        "pt-BR": "[Noviça Alice]\nIsso é verdade.\nEntão, próxima mala!",
         "es-ES": "[Oficial de Copias Alice]\nEso es cierto.\nA ver, la siguiente."
     },
     "IFgDDg": {
@@ -966,22 +966,22 @@
     },
     "IVgDDg": {
         "en-US": "[Copy Officer Alice]\nThere were coats in the other bag too.",
-        "pt-BR": "[Oficial de Cópias Alice]\nJá tinha casacos na outra mala.",
+        "pt-BR": "[Noviça Alice]\nJá tinha casacos na outra mala.",
         "es-ES": "[Oficial de Copias Alice]\nYa había abrigos en otra bolsa."
     },
     "IlgDDg": {
         "en-US": "[Friederike]\nBut...",
-        "pt-BR": "[Friederike]\nMas…",
+        "pt-BR": "[Friederike]\nMas...",
         "es-ES": "[Friederike]\nPero..."
     },
     "I1gDDg": {
         "en-US": "[Copy Officer Alice]\nYou're not even going to go outside because it's cold anyway.\nJust take that first bag!\nNext!",
-        "pt-BR": "[Oficial de Cópias Alice]\nDe qualquer forma, você nem vai sair porque vai reclamar que está frio.\nLeve só aquela mala de antes!\nEntão, próxima!",
+        "pt-BR": "[Noviça Alice]\nDe qualquer forma, você nem vai sair porque vai reclamar que está frio.\nLeve só aquela mala de antes!\nEntão, próxima!",
         "es-ES": "[Oficial de Copias Alice]\nIgual no vas a salir con tanto frío.\n¡Lleva solo la otra bolsa!\nA ver, la siguiente."
     },
     "JFgDDg": {
         "en-US": "There's a teddy bear inside the bag.-",
-        "pt-BR": "Tem um ursinho de pelúcia nesta mala.",
+        "pt-BR": "- Tem um ursinho de pelúcia nesta mala -",
         "es-ES": "Dentro hay un oso de peluche."
     },
     "JVgDDg": {
@@ -991,7 +991,7 @@
     },
     "JlgDDg": {
         "en-US": "[Copy Officer Alice]\nThen this is the only doll you're taking.",
-        "pt-BR": "[Oficial de Cópias Alice]\nEntão só pode levar esta boneca.",
+        "pt-BR": "[Noviça Alice]\nEntão só pode levar esta boneca.",
         "es-ES": "[Oficial de Copias Alice]\nSolo puedes llevar un peluche."
     },
     "J1gDDg": {
@@ -1001,17 +1001,17 @@
     },
     "KFgDDg": {
         "en-US": "[Copy Officer Alice]\nNext!",
-        "pt-BR": "[Oficial de Cópias Alice]\nEntão, próxima!",
+        "pt-BR": "[Noviça Alice]\nEntão, próxima!",
         "es-ES": "[Oficial de Copias Alice]\n¡Siguiente!"
     },
     "KVgDDg": {
         "en-US": "There are snacks inside the bag. -",
-        "pt-BR": "Tem doces nesta mala.",
+        "pt-BR": "- Tem doces nesta mala -",
         "es-ES": "Dentro de la bolsa hay bocadillos."
     },
     "KlgDDg": {
         "en-US": "[Copy Officer Alice]\nThese might be hard to find in Issgard, so you can take them.\nNext!",
-        "pt-BR": "[Oficial de Cópias Alice]\nTalvez seja difícil conseguir isso em Issgard, então pode levar.\nEntão, próxima!",
+        "pt-BR": "[Noviça Alice]\nTalvez seja difícil conseguir isso em Issgard, então pode levar.\nEntão, próxima!",
         "es-ES": "[Oficial de Copias Alice]\nTal vez sea difícil conseguirlos en Issgard, puedes llevarlos.\n¡Siguiente!"
     },
     "K1gDDg": {
@@ -1021,27 +1021,27 @@
     },
     "LFgDDg": {
         "en-US": "[Copy Officer Alice]\nWhere did you even get something like this?",
-        "pt-BR": "[Oficial de Cópias Alice]\nOnde conseguiu uma coisa dessas?",
+        "pt-BR": "[Noviça Alice]\nOnde conseguiu uma coisa dessas?",
         "es-ES": "[Oficial de Copias Alice]\n¿De dónde sacaste algo así?"
     },
     "LVgDDg": {
         "en-US": "[Friederike]\nAlpha gave it to me as a present when I visited the mansion this time.",
-        "pt-BR": "[Friederike]\nAlpha me deu isso de presente quando fui à mansão.",
+        "pt-BR": "[Friederike]\nA gerente Alpha me deu isso de presente quando fui à mansão.",
         "es-ES": "[Friederike]\nAlpha me la regaló cuando fui a la mansión."
     },
     "LlgDDg": {
         "en-US": "[Copy Officer Alice]\nAnyway, you can look at this again after you get back from Issgard.",
-        "pt-BR": "[Oficial de Cópias Alice]\nEnfim, isto pode ficar aqui até sua volta de Issgard.",
+        "pt-BR": "[Noviça Alice]\nEnfim, isto pode ficar aqui até sua volta de Issgard.",
         "es-ES": "[Oficial de Copias Alice]\nY puede quedarse aquí hasta que regreses de Issgard."
     },
     "L1gDDg": {
         "en-US": "[Friederike]\nAww...",
-        "pt-BR": "[Friederike]\nBuá…",
+        "pt-BR": "[Friederike]\nBuá...",
         "es-ES": "[Friederike]\nAy..."
     },
     "MFgDDg": {
         "en-US": "[Copy Officer Alice]\nThis should be enough luggage!",
-        "pt-BR": "[Oficial de Cópias Alice]\nEssa quantidade de bagagem já é suficiente!",
+        "pt-BR": "[Noviça Alice]\nEssa quantidade de bagagem já é suficiente!",
         "es-ES": "[Oficial de Copias Alice]\n¡Con esto será suficiente!"
     },
     "MVgDDg": {
@@ -1051,12 +1051,12 @@
     },
     "MlgDDg": {
         "en-US": "[Copy Officer Alice]\nWhew!\nEven after cutting it down this much, there's still all this.\nWe might not have enough people to carry it...",
-        "pt-BR": "[Oficial de Cópias Alice]\nUfa!\nMesmo reduzindo o máximo possível, ainda ficou tudo isso.\nAcho que vão faltar carregadores…",
+        "pt-BR": "[Noviça Alice]\nUfa!\nMesmo reduzindo o máximo possível, ainda ficou tudo isso.\nAcho que vão faltar carregadores...",
         "es-ES": "[Oficial de Copias Alice]\n¡Uf!\nAunque dejamos muchas cosas, todavía quedó todo esto...\nNecesitaremos más cargadores..."
     },
     "M1gDDg": {
         "en-US": "[Dew]\nYo~!\nMark, you here!\nOh!\n{0}'s here too?\nWanna check out that new fried Poring place in the shopping district?",
-        "pt-BR": "[Du]\nE aí!\nMark, você está aí?!\nOh!\n{0} também está aqui?\nQuer ir à nova loja de Poring frito que abriu no shopping?",
+        "pt-BR": "[Du]\nE aí!\nMark, você está aí?!\nOh!\n{0} também está aqui?\nQuer ir à nova loja de Poring frito que abriu no bazar?",
         "es-ES": "[Du]\n¡Hola!\n¿Mark está por aquí?\n¡Oh!\n¿{0} también está aquí?\n¿Quieren ir a la nueva tienda de Poring frito que abrieron en la zona comercial?"
     },
     "NFgDDg": {
@@ -1066,12 +1066,12 @@
     },
     "NVgDDg": {
         "en-US": "[Copy Officer Alice]\nO~~~h my!\nDew!\nMagi!\nMr. Alp!",
-        "pt-BR": "[Oficial de Cópias Alice]\nAhhhh!\nDu!\nMaggi!\nSr. Alp!",
+        "pt-BR": "[Noviça Alice]\nAhhhh!\nDu!\nMaggi!\nSr. Alp!",
         "es-ES": "[Oficial de Copias Alice]\n¡Ay, Dios mío...!\n¡Du!\n¡Magi!\n¡Señor Alp!"
     },
     "NlgDDg": {
         "en-US": "[Copy Officer Alice]\nPerfect timing!\nI'll buy you some fried Poring, so could you help me carry this luggage?",
-        "pt-BR": "[Oficial de Cópias Alice]\nAhhh, que bom que chegaram!\nVou pagar uns Porings fritos para vocês se me ajudarem a carregar a bagagem!",
+        "pt-BR": "[Noviça Alice]\nAhhh, que bom que chegaram!\nVou pagar uns Porings fritos para vocês se me ajudarem a carregar a bagagem!",
         "es-ES": "[Oficial de Copias Alice]\n¡Llegaron justo a tiempo!\nYo les invito Poring frito, ¿me ayudan a llevar este equipaje?"
     },
     "N1gDDg": {
@@ -1081,17 +1081,17 @@
     },
     "OFgDDg": {
         "en-US": "[Mark]\nSis!\nThat's...\nUrk...",
-        "pt-BR": "[Mark]\nNossa!\nIsso…\nUgh…",
+        "pt-BR": "[Mark]\nNossa!\nIsso...\nUgh...",
         "es-ES": "[Mark]\n¡Sí!\nA ver...\nUgh..."
     },
     "OVgDDg": {
         "en-US": "[Copy Officer Alice]\nQuiet...",
-        "pt-BR": "[Oficial de Cópias Alice]\nEspere aí…",
+        "pt-BR": "[Noviça Alice]\nEspere aí...",
         "es-ES": "[Oficial de Copias Alice]\nUn segundo..."
     },
     "OlgDDg": {
         "en-US": "[Copy Officer Alice]\nOf course!\nI'll buy you as much as you want.",
-        "pt-BR": "[Oficial de Cópias Alice]\nClaro!\nEu compro o quanto você quiser comer.",
+        "pt-BR": "[Noviça Alice]\nClaro!\nEu compro o quanto você quiser comer.",
         "es-ES": "[Oficial de Copias Alice]\n¡Claro!\nTe compraré todo lo que quieras comer."
     },
     "O1gDDg": {
@@ -1101,8 +1101,8 @@
     },
     "PFgDDg": {
         "en-US": "[Copy Officer Alice]\nThen, {0}, I'll send you to Al De Baran.\nPlease be careful on your way.\nAnd please take good care of Friederike.",
-        "pt-BR": "[Oficial de Cópias Alice]\nEntão, {0}, vou mandar você a Al De Baran.\nPor favor, tenha cuidado.\nE cuide bem da Friederike também.",
-        "es-ES": "[Oficial de Copias Alice]\nEntonces, {0}, te voy a mandar a Aldebaran.\nPor favor, ten mucho cuidado.\nCuida bien de Friederike."
+        "pt-BR": "[Noviça Alice]\nEntão, {0}, vou mandar você a Al De Baran.\nPor favor, tenha cuidado.\nE cuide bem da Friederike também.",
+        "es-ES": "[Oficial de Copias Alice]\nEntonces, {0}, te voy a mandar a Al De Baran.\nPor favor, ten mucho cuidado.\nCuida bien de Friederike."
     },
     "PVgDDg": {
         "en-US": "Travel.",
@@ -1122,16 +1122,16 @@
     "QFgDDg": {
         "en-US": "[Dew]\nHuh? Al De Baran???",
         "pt-BR": "[Du]\nHã? Al De Baran???",
-        "es-ES": "[Du]\n¿Eh? ¿Aldebaran?"
+        "es-ES": "[Du]\n¿Eh? ¿Al De Baran?"
     },
     "QVgDDg": {
         "en-US": "[Copy Officer Alice]\nHave a safe trip~\nAnd make sure you listen to Voglinde.",
-        "pt-BR": "[Oficial de Cópias Alice]\nVá com cuidado.\nE escute a Sra. Voglinde.",
+        "pt-BR": "[Noviça Alice]\nVá com cuidado.\nE escute a Sra. Voglinde.",
         "es-ES": "[Oficial de Copias Alice]\n¡Con cuidado!\nY haz caso a Voglinde."
     },
     "QlgDDg": {
         "en-US": "[Copy Officer Alice]\nLet me know when you're ready.",
-        "pt-BR": "[Oficial de Cópias Alice]\nMe avise quando estiver pronto.",
+        "pt-BR": "[Noviça Alice]\nMe avise quando estiver com tudo pronto.",
         "es-ES": "[Oficial de Copias Alice]\nMe avisas, entonces."
     },
     "Q1gDDg": {
@@ -1141,7 +1141,7 @@
     },
     "RFgDDg": {
         "en-US": "[Lehar]\nAh!\n{0}, you're finally here!\nAnd the Saint...",
-        "pt-BR": "[Lehar]\nAh!\n{0}, finalmente chegou!\nE a Santa…",
+        "pt-BR": "[Lehar]\nAh!\n{0}, finalmente chegou!\nE a Santa...",
         "es-ES": "[Lehar]\n¡Ah!\n¡{0}, por fin llegaste!\n¿Y la Santa...?"
     },
     "RVgDDg": {
@@ -1216,7 +1216,7 @@
     },
     "U1gDDg": {
         "en-US": "[Mark]\nA-Ah... Greetings!\nYour Highness!!!",
-        "pt-BR": "[Mark]\nAh… olá!\nVossa Alteza!",
+        "pt-BR": "[Mark]\nAh... olá!\nVossa Alteza!",
         "es-ES": "[Mark]\n¡Ah... hola!\n¡Su Alteza!"
     },
     "VFgDDg": {
@@ -1271,7 +1271,7 @@
     },
     "XlgDDg": {
         "en-US": "[Voglinde]\nOh dear!\nLook at the time!\nI really have to get going.\nI'll leave ^E5555ELehar^000000 in your hands.\nI'm counting on you.",
-        "pt-BR": "[Voglinde]\nOra, essa!\nOlhem só as horas!\nPreciso mesmo ir.\nDeixo o ^E5555ELehar^000000 aos seus cuidados.\nConto com você.",
+        "pt-BR": "[Voglinde]\nOra, essa!\nOlhem só as horas!\nPreciso mesmo ir.\nDeixarei o ^E5555ELehar^000000 aos seus cuidados.\nConto com você.",
         "es-ES": "[Voglinde]\n¡Ay!\n¡Pero miren qué hora es!\nDe verdad tengo que irme enseguida.\nTe encargo lo que sigue con ^E5555ELehar^000000.\nConfío en ti."
     },
     "X1gDDg": {
@@ -1281,7 +1281,7 @@
     },
     "YFgDDg": {
         "en-US": "[Lehar]\nHuh...? Yes!",
-        "pt-BR": "[Lehar]\nHã…? Sim!",
+        "pt-BR": "[Lehar]\nHã...? Sim!",
         "es-ES": "[Lehar]\n¿Sí...? ¡Sí!"
     },
     "YVgDDg": {
@@ -1321,7 +1321,7 @@
     },
     "aFgDDg": {
         "en-US": "[Mark]\nI found a pit filled with ^E5555EPoison^000000. I think Tamarin fell into it, and that's why he ended up like that.\nIf we don't purify it, there could be more victims.\nMr. Surr's magic core was shattered too.",
-        "pt-BR": "[Mark]\nEncontramos um poço cheio de ^E5555EVeneno^000000.\nAcho que Tamarin caiu lá e acabou daquele jeito.\nSe não purificarmos o lugar, pode haver outra vítima.\nParece que o núcleo mágico de Surr também foi destruído.",
+        "pt-BR": "[Mark]\nEncontramos um ^E5555Epoço cheio de veneno^000000.\nAcho que Tamarin caiu lá e acabou daquele jeito.\nSe não purificarmos o lugar, pode haver outra vítima.\nParece que o núcleo mágico também foi destruído.",
         "es-ES": "[Mark]\nEncontré un pozo lleno de ^E5555EVeneno^000000. Creo que Tamarin cayó ahí y por eso terminó así.\nSi no lo purificamos, seguramente habrá más víctimas.\nDicen que hasta el núcleo mágico del señor Surr se rompió."
     },
     "aVgDDg": {
@@ -1331,7 +1331,7 @@
     },
     "algDDg": {
         "en-US": "[Friederike]\nIf it was enough to shatter a magic core, just falling in could kill someone.\nI don't want anyone getting hurt…\nLet's go check it out.",
-        "pt-BR": "[Friederike]\nSe foi suficiente para destruir um núcleo mágico, só cair lá dentro já poderia matar alguém.\nNão quero que ninguém se machuque…\nVamos dar uma olhada.",
+        "pt-BR": "[Friederike]\nSe foi suficiente para destruir um núcleo mágico, só cair lá dentro já poderia matar alguém.\nNão quero que ninguém se machuque...\nVamos dar uma olhada.",
         "es-ES": "[Friederike]\nSi fue suficiente para romper un núcleo mágico, cualquiera podría morir con solo caer ahí.\nNo quiero que nadie salga herido...\nVamos rápido."
     },
     "a1gDDg": {
@@ -1346,7 +1346,7 @@
     },
     "bVgDDg": {
         "en-US": "[Lehar]\nSo, what was it like inside?\nDepending on how dangerous it is, we may need to report it to Auntie right away…",
-        "pt-BR": "[Lehar]\nEntão, como é lá dentro?\nDependendo do nível de perigo, talvez precisemos informar minha tia imediatamente…",
+        "pt-BR": "[Lehar]\nEntão, como é lá dentro?\nDependendo do nível de perigo, talvez precisemos informar minha tia imediatamente...",
         "es-ES": "[Lehar]\nEntonces, ¿cómo está la parte de adentro?\nDependiendo de qué tan peligroso sea, tendré que informárselo a mi tía..."
     },
     "blgDDg": {
@@ -1356,12 +1356,12 @@
     },
     "b1gDDg": {
         "en-US": "[Lehar]\n<FONT SIZE = 16>Auntie!</FONT>\nHow did you…",
-        "pt-BR": "[Lehar]\n<FONT SIZE = 16>Tia!</FONT>\nComo a senhora…",
+        "pt-BR": "[Lehar]\n<FONT SIZE = 16>Tia!</FONT>\nComo a senhora...",
         "es-ES": "[Lehar]\n<FONT SIZE = 16>¡Tía!</FONT>\n¿Cómo...?"
     },
     "cFgDDg": {
         "en-US": "[Voglinde]\nFriederike came by and wouldn't stop bragging about how you ^E5555Epurified the rotten pit^000000.\nSo I came to see what all the fuss was about.",
-        "pt-BR": "[Voglinde]\nFriederike veio até mim toda orgulhosa dizendo que vocês tinham ^E5555Epurificado o poço apodrecido^000000.\nEntão vim conferir o que estava acontecendo.",
+        "pt-BR": "[Voglinde]\nFriederike veio até mim toda orgulhosa dizendo que vocês tinham ^E5555Epurificado o poço abandonado^000000.\nEntão vim conferir o que estava acontecendo.",
         "es-ES": "[Voglinde]\nFriederike vino presumiendo muchísimo de que habían ^E5555Epurificado el pozo podrido^000000.\nAsí que vine a ver qué había pasado."
     },
     "cVgDDg": {
@@ -1396,12 +1396,12 @@
     },
     "d1gDDg": {
         "en-US": "[Surr]\n<FONT SIZE = 14><B>The Rgans moved unnaturally and were grotesquely twisted.</FONT></B>\n<FONT SIZE = 14><B>The monsters had strange colors too… and there were some I'd never seen outside!</FONT></B>",
-        "pt-BR": "[Surr]\n<FONT SIZE = 14><B>Os Rgans se moviam de forma estranha e tinham os corpos grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Os monstros também tinham cores estranhas… e havia alguns que nunca tinha visto fora daquele lugar!</FONT></B>",
+        "pt-BR": "[Surr]\n<FONT SIZE = 14><B>Os Rgans se moviam de forma estranha e tinham os corpos grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Os monstros também tinham cores estranhas... e havia alguns que nunca tinha visto fora daquele lugar!</FONT></B>",
         "es-ES": "[Surr]\n<FONT SIZE = 14><B>Los Rgan tenían movimientos poco naturales y sus cuerpos estaban grotescamente retorcidos.</FONT></B>\n<FONT SIZE = 14><B>Los monstruos también tenían colores extraños... ¡y había algunos que nunca había visto afuera!</FONT></B>"
     },
     "eFgDDg": {
         "en-US": "[Voglinde]\nGrotesquely twisted Rgan, huh…\nThen that place… may have formed naturally, but we can't rule out the possibility that it's a ^E5555Edumping ground for the Rgans^000000.",
-        "pt-BR": "[Voglinde]\nRgans grotescamente retorcidos? Hum...\nEntão, aquele lugar… pode ter se formado naturalmente, mas não podemos descartar a possibilidade de ser um ^E5555Elocal de descarte de Rgans^000000.",
+        "pt-BR": "[Voglinde]\nRgans grotescamente retorcidos? Hum...\nEntão, aquele lugar... pode ter se formado naturalmente, mas não podemos descartar a possibilidade de ser um ^E5555Elocal de descarte de Rgans^000000.",
         "es-ES": "[Voglinde]\nUn Rgan grotescamente retorcido…\nEntonces ese lugar… podría haberse formado de manera natural, pero tampoco podemos descartar la posibilidad de que sea el ^E5555Ebasurero de los Rgan^000000."
     },
     "eVgDDg": {
@@ -1421,7 +1421,7 @@
     },
     "fFgDDg": {
         "en-US": "[Voglinde]\nOh… you did?\nTh-the smell is really awful.",
-        "pt-BR": "[Voglinde]\nAh… é mesmo?\nO cheiro é realmente horrível.",
+        "pt-BR": "[Voglinde]\nAh... é mesmo?\nO cheiro é realmente horrível.",
         "es-ES": "[Voglinde]\nAh... ¿sí?\nAy, huele horrible."
     },
     "fVgDDg": {
@@ -1446,7 +1446,7 @@
     },
     "gVgDDg": {
         "en-US": "[Voglinde]\nWell, it may seem a little strange by our standards, but to them, a Rgan is nothing more or less than a ^E5555Ebug^000000.",
-        "pt-BR": "[Voglinde]\nBem, pode parecer um pouco estranho para nós, mas, para eles, um Rgan não passa de um ^E5555Einseto^000000.",
+        "pt-BR": "[Voglinde]\nBem, pode parecer um pouco estranho para nós, mas para eles, um Rgan não passa de um ^E5555Einseto^000000.",
         "es-ES": "[Voglinde]\nBueno, para nosotros puede parecer un poco extraño, pero para ellos los Rgan no son más que simples ^E5555Einsectos^000000."
     },
     "glgDDg": {
@@ -1466,12 +1466,12 @@
     },
     "hVgDDg": {
         "en-US": "[Surr]\nWith Tamarin down too, if I don't push myself, we'll ^E5555Erun out of food^000000.",
-        "pt-BR": "[Surr]\nCom Tamarin também fora do combate, se eu não me esforçar ^E5555Eao máximo, nossa comida vai acabar^000000.",
+        "pt-BR": "[Surr]\nCom Tamarin também fora do combate, se eu não me esforçar ao máximo, ^E5555Enossa comida vai acabar^000000.",
         "es-ES": "[Surr]\nComo Tamarin también está fuera de combate, si no me esfuerzo, ^E5555Ese nos acabarán los alimentos^000000."
     },
     "hlgDDg": {
         "en-US": "[Lehar]\nI understand how you feel, but…",
-        "pt-BR": "[Lehar]\nEu entendo como você se sente, mas…",
+        "pt-BR": "[Lehar]\nEu entendo como você se sente, mas...",
         "es-ES": "[Lehar]\nEntiendo cómo te sientes, pero..."
     },
     "h1gDDg": {
@@ -1481,7 +1481,7 @@
     },
     "iFgDDg": {
         "en-US": "[Surr]\nYeah…\nAll right.",
-        "pt-BR": "[Surr]\nÉ…\nTudo bem.",
+        "pt-BR": "[Surr]\nÉ...\nTudo bem.",
         "es-ES": "[Surr]\nSí...\nEstá bien."
     },
     "iVgDDg": {
@@ -1491,12 +1491,12 @@
     },
     "ilgDDg": {
         "en-US": "[Voglinde]\nWell, I'm busy, so I'll be going…\nMake sure you all get some rest.",
-        "pt-BR": "[Voglinde]\nBem, estou ocupada, então vou indo…\nDescansem bem.",
+        "pt-BR": "[Voglinde]\nBem, estou ocupada, então vou indo...\nDescansem bem.",
         "es-ES": "[Voglinde]\nBueno, estoy ocupada, así que me retiro...\nDescansen bien."
     },
     "i1gDDg": {
         "en-US": "[Lehar]\nI wish Auntie would get some rest too instead of only worrying about us…\nI'm worried about her.",
-        "pt-BR": "[Lehar]\nQueria que minha Tia também descansasse um pouco, em vez de se preocupar só conosco…\nFico preocupada com ela.",
+        "pt-BR": "[Lehar]\nQueria que minha Tia também descansasse um pouco, em vez de se preocupar só conosco...\nFico preocupada com ela.",
         "es-ES": "[Lehar]\nOjalá no se preocupara tanto por nosotros y descansara un poco.\nMe preocupa."
     },
     "jFgDDg": {
@@ -1511,12 +1511,12 @@
     },
     "jlgDDg": {
         "en-US": "[Friederike]\nOnce the magic cores are purified, ^E5555EVellgunde^000000…\nUm… she explained it to me, but it's not really an area I know much about…",
-        "pt-BR": "[Friederike]\nQuando o núcleo mágico é purificado, a Sra. ^E5555EVellgunde^000000…\nHum… Ela me explicou, mas é uma área que eu não conheço muito bem…",
+        "pt-BR": "[Friederike]\nQuando o núcleo mágico é purificado, a Sra. ^E5555EVellgunde^000000...\nHum... Ela me explicou, mas é uma área que eu não conheço muito bem...",
         "es-ES": "[Friederike]\nCuando se purifica el núcleo mágico, la señora ^E5555EVellgunde^000000 lo...\nMmm... me lo explicó, pero no es un tema que conozca muy bien..."
     },
     "j1gDDg": {
         "en-US": "Friederike : Something about doing this and that…",
-        "pt-BR": "Friederike: Algo sobre fazer isso e aquilo…",
+        "pt-BR": "Friederike: Algo sobre fazer isso e aquilo...",
         "es-ES": "Friederike: Algo así y asá..."
     },
     "kFgDDg": {
@@ -1526,12 +1526,12 @@
     },
     "kVgDDg": {
         "en-US": "[Friederike]\nThen those crystals are used for all sorts of things.\nLike cooking food or lighting up rooms……",
-        "pt-BR": "[Friederike]\nDepois, esses cristais são usados para diversas coisas.\nComo preparar alimentos ou iluminar os cômodos…",
+        "pt-BR": "[Friederike]\nDepois, esses cristais são usados para diversas coisas.\nComo preparar alimentos ou iluminar os cômodos...",
         "es-ES": "[Friederike]\nY esos cristales se usan para muchas cosas.\nPara preparar comida, iluminar las habitaciones..."
     },
     "klgDDg": {
         "en-US": "Friederike : Or attaching them to diving suits…",
-        "pt-BR": "Friederike: Ou colocá-los em trajes de mergulho…",
+        "pt-BR": "Friederike: Ou colocar Neventos em trajes de mergulho...",
         "es-ES": "Friederike: O colocarlos en los trajes de buceo..."
     },
     "k1gDDg": {
@@ -1541,7 +1541,7 @@
     },
     "lFgDDg": {
         "en-US": "[Friederike]\nLady Voglinde said those may be little things people take for granted in resource-rich places like Rune-Midgarts, but",
-        "pt-BR": "[Friederike]\nA Sra. Voglinde disse que, em lugares ricos em recursos como Rune-Midgard, essas coisas são simples e fazem parte do dia a dia, mas…",
+        "pt-BR": "[Friederike]\nA Sra. Voglinde disse que, em lugares ricos em recursos como Rune-Midgard, essas coisas são simples e fazem parte do dia a dia, mas...",
         "es-ES": "[Friederike]\nLa señora Voglinde dijo que, en lugares con abundantes recursos como Rune-Midgard, son cosas pequeñas de las que se puede disfrutar con normalidad, pero..."
     },
     "lVgDDg": {
@@ -1556,7 +1556,7 @@
     },
     "l1gDDg": {
         "en-US": "[Friederike]\nSo from now on, instead of Lord Leon or Lady Aurelie, I, who specialize in purification, will!\nBe purifying the magic cores!",
-        "pt-BR": "[Friederike]\nEntão, de agora em diante, em vez do Sr. Leon ou da Sra. Aurelie, eu, que sou especialista em purificação, vou\npurificar os núcleos mágicos!",
+        "pt-BR": "[Friederike]\nEntão, de agora em diante, em vez do Sr. Leon ou da Sra. Aurelie, eu, que sou especialista em purificação, vou purificar os núcleos mágicos!",
         "es-ES": "[Friederike]\nAsí que, de ahora en adelante, en lugar del señor Leon y la señorita Aurelie, ¡yo me encargaré de purificar los núcleos mágicos!"
     },
     "mFgDDg": {
@@ -1576,12 +1576,12 @@
     },
     "m1gDDg": {
         "en-US": "[Friederike]\nOrdinary magic cores come from ^E5555Elow-grade Rgan^000000.\nThey're dirty and difficult to process…\nThey smell, and they contaminate the ground around them too…",
-        "pt-BR": "[Friederike]\nOs Núcleos Mágicos comuns vêm de ^E5555ERgan Inferior^000000.\nEles são sujos e difíceis de processar…\nAlém de terem mau cheiro, também contaminam o solo ao redor…",
+        "pt-BR": "[Friederike]\nOs Núcleos Mágicos comuns vêm de ^E5555ERgan Inferior^000000.\nEles são sujos e difíceis de processar...\nAlém de terem mau cheiro, também contaminam o solo ao redor...",
         "es-ES": "[Friederike]\nLos núcleos mágicos comunes se obtienen de Rgan ^E5555Ede bajo rango^000000.\nEstán sucios y son difíciles de procesar...\nHuelen mal y también contaminan la tierra a su alrededor..."
     },
     "nFgDDg": {
         "en-US": "[Friederike]\nSo I'm testing how much purification effect there is when someone receives my blessing of purification and obtains a ^E5555ELow-quality Rgan Magic Core^000000.",
-        "pt-BR": "[Friederike]\nPor isso, estou testando o efeito purificador da minha bênção de purificação sobre quem obtém um ^E5555ENúcleo Mágico Inferior de Rgan^000000.",
+        "pt-BR": "[Friederike]\nPor isso, estou testando o efeito purificador da minha bênção de purificação sobre quem obtém um ^E5555ENúcleo Mágico Inferior^000000.",
         "es-ES": "[Friederike]\nAsí que estoy investigando cuánto efecto de purificación se obtiene al conseguir un ^E5555ENúcleo Mágico Inferior de Regan^000000 después de recibir mi bendición de purificación."
     },
     "nVgDDg": {
@@ -1621,7 +1621,7 @@
     },
     "pFgDDg": {
         "en-US": "Purify low-quality magic cores.",
-        "pt-BR": "Purificar núcleos mágicos de baixa qualidade.",
+        "pt-BR": "Purificar Núcleos Mágicos.",
         "es-ES": "Purificar núcleos mágicos inferiores."
     },
     "pVgDDg": {
@@ -1631,7 +1631,7 @@
     },
     "plgDDg": {
         "en-US": "[Friederike]\nThen please defeat ^E5555EPrimitive Rgan^000000 or ^E5555ELowest Rgan^000000, ^E5555E10 or more of each^000000, and bring me ^E5555ERgan Magic Core^000000, ^E5555E10 or more^000000.",
-        "pt-BR": "[Friederike]\nEntão, derrote ^E5555ERgan Primitivo^000000 ou ^E5555ERgan Inferior^000000, ^E5555Epelo menos 10 de cada^000000, e traga para mim ^E5555ENúcleo Mágico de Rgan^000000, ^E5555Epelo menos 10^000000.",
+        "pt-BR": "[Friederike]\nEntão, derrote ^E5555E10x Rgan Primitivo^000000 ou ^E5555E10x Rgan Inferior^000000 e traga para mim ^E5555E10x Núcleo Mágico de Rgan^000000.",
         "es-ES": "[Friederike]\nEntonces, derrota ^E5555Eal menos 10 de cada uno^000000, ya sean ^E5555ERgan primitivo^000000 o ^E5555ERgan de nivel ínfimo^000000, y tráeme ^E5555ENúcleo Mágico de Rgan^000000, ^E5555Eal menos 10^000000."
     },
     "p1gDDg": {
@@ -1651,7 +1651,7 @@
     },
     "qlgDDg": {
         "en-US": "[Friederike]\nIf I purify ^E5555ELow-quality Rgan Magic Core^000000 and gather the magic core fragments together!!!\nThey become a very useful ^E5555EPurified Magic Core^000000!",
-        "pt-BR": "[Friederike]\nSe purificar ^E5555ENúcleo Mágico Inferior de Rgan^000000 e juntar os fragmentos resultantes, eles se transformarão em um ^E5555ENúcleo Mágico Purificado^000000 muito útil!",
+        "pt-BR": "[Friederike]\nSe purificar ^E5555ENúcleo Mágico Inferior^000000 e juntar os fragmentos resultantes, eles se transformarão em um ^E5555ENúcleo Mágico Purificado^000000 muito útil!",
         "es-ES": "[Friederike]\nSi purificas un ^E5555ENúcleo Mágico Inferior de Rgan^000000 y juntas bien los fragmentos del núcleo mágico, \n¡Se convertirán en un muy útil ^E5555ENúcleo Mágico Purificado^000000!"
     },
     "q1gDDg": {
@@ -1661,12 +1661,12 @@
     },
     "rFgDDg": {
         "en-US": "[Friederike]\nHuh…\nYou need at least ^E5555E10^000000 ^E5555ELow-quality Rgan Magic Core^000000 to make anything useful.",
-        "pt-BR": "[Friederike]\nHã…\nVocê precisa de pelo menos ^E5555E10^000000 ^E5555ENúcleo Mágico Inferior de Rgan^000000 para criar algo útil.",
+        "pt-BR": "[Friederike]\nHã...\nVocê precisa de pelo menos ^E5555E10x Núcleo Mágico Inferior^000000 para criar algo útil.",
         "es-ES": "[Friederike]\nVaya...\nNecesitas al menos ^E5555E10^000000 ^E5555ENúcleo Mágico Inferior de Rgan^000000 para poder crear algo útil."
     },
     "rVgDDg": {
         "en-US": "[Friederike]\nTheir magic power is just too weak…",
-        "pt-BR": "[Friederike]\nO poder mágico deles é fraco demais…",
+        "pt-BR": "[Friederike]\nO poder mágico deles é fraco demais...",
         "es-ES": "[Friederike]\nEs que su poder mágico es demasiado débil..."
     },
     "rlgDDg": {
@@ -1676,7 +1676,7 @@
     },
     "r1gDDg": {
         "en-US": "[Lehar]\nThen, Lady Friederike, you can stay in this room.\nIf you need anything, just call me…\nIt's all right for the people who came with you to stay here too, right?\nLady Friederike?",
-        "pt-BR": "[Lehar]\nEntão, Srta. Friederike, pode ficar neste quarto.\nSe precisar de alguma coisa, é só me chamar…\nAs pessoas que vieram com você também podem ficar aqui, não é?\nSrta. Friederike?",
+        "pt-BR": "[Lehar]\nEntão, Srta. Friederike, pode ficar neste quarto.\nSe precisar de alguma coisa, é só me chamar...\nAs pessoas que vieram com você também podem ficar aqui, não é?\nSrta. Friederike?",
         "es-ES": "[Lehar]\nEntonces, señorita Friederike, puedes quedarte en esta habitación.\nSi necesitas algo, llámame...\nNo hay problema con que las personas que vinieron contigo también se queden aquí, ¿verdad?\n¿Señorita Friederike?"
     },
     "sFgDDg": {
@@ -1686,7 +1686,7 @@
     },
     "sVgDDg": {
         "en-US": "[Lehar]\nLater, I'll…",
-        "pt-BR": "[Lehar]\nDepois eu…",
+        "pt-BR": "[Lehar]\nDepois eu...",
         "es-ES": "[Lehar]\nMás tarde yo..."
     },
     "slgDDg": {
@@ -1696,7 +1696,7 @@
     },
     "s1gDDg": {
         "en-US": "[???]\nOh!\nAre you the guests from Midgard?\nSorry for barging in like this.\nIt's urgent…",
-        "pt-BR": "[???]\nAh!\nVocês são os visitantes de Midgard?\nDesculpem por aparecer assim, sem avisar.\nÉ uma emergência…",
+        "pt-BR": "[???]\nAh!\nVocês são os visitantes de Midgard?\nDesculpem por aparecer assim, sem avisar.\nÉ uma emergência...",
         "es-ES": "[???]\n¡Ah!\n¿Son los visitantes que vinieron de Midgard?\nPerdón por entrar de repente.\nEs urgente..."
     },
     "tFgDDg": {
@@ -1706,7 +1706,7 @@
     },
     "tVgDDg": {
         "en-US": "[Surr]\nOh! Well…\nDo you happen to have any ^E5555EPurified Magic Core^000000 left?\nA little while ago, while we were hunting, a friend fell into a ^E5555Epit^000000. There must have been water inside, because they got completely soaked and haven't woken up.",
-        "pt-BR": "[Surr]\nAh! Bem…\nPor acaso, vocês ainda têm algum ^E5555ENúcleo Mágico Purificado^000000?\nHá pouco, enquanto caçávamos, um amigo caiu em um ^E5555Epoço^000000. Deve ter água lá dentro, porque ele ficou completamente encharcado e ainda não acordou.",
+        "pt-BR": "[Surr]\nAh! Bem...\nPor acaso, vocês ainda têm algum ^E5555ENúcleo Mágico Purificado^000000?\nHá pouco, enquanto caçávamos, um amigo caiu em um ^E5555Epoço^000000. Deve ter água lá dentro, porque ele ficou completamente encharcado e ainda não acordou.",
         "es-ES": "[Surr]\n¡Ah! Bueno...\n¿Te queda algún ^E5555ENúcleo Mágico Purificado^000000?\nHace un rato, mientras cazábamos, un amigo cayó en un ^E5555Epozo^000000. Parece que había agua adentro y quedó empapado y todavía no despierta."
     },
     "tlgDDg": {
@@ -1716,12 +1716,12 @@
     },
     "t1gDDg": {
         "en-US": "[Surr]\nI do have some ^E5555Elow-quality magic cores^000000 from Rgan…\nBut ^E5555Ewithout purification, they're just useless stones^000000…",
-        "pt-BR": "[Surr]\nTenho alguns ^E5555ENúcleos Mágicos Inferiores de Rgan^000000…\nMas, ^E5555Esem purificação, eles são apenas pedras inúteis^000000…",
+        "pt-BR": "[Surr]\nTenho alguns ^E5555ENúcleos Mágicos Inferiores de Rgan^000000...\nMas, ^E5555Esem purificação, eles são apenas pedras inúteis^000000...",
         "es-ES": "[Surr]\nTengo algunos ^E5555Enúcleos mágicos inferiores^000000 de Rgan…\nPero ^E5555Esin purificarlos no son más que piedras inútiles^000000…"
     },
     "uFgDDg": {
         "en-US": "[Lehar]\nOh no!\nI hope your friend is all right…\nThis is serious!",
-        "pt-BR": "[Lehar]\nAh, não!\nEspero que seu amigo fique bem…\nIsso é grave!",
+        "pt-BR": "[Lehar]\nAh, não!\nEspero que seu amigo fique bem...\nIsso é grave!",
         "es-ES": "[Lehar]\n¡Qué terrible!\nEspero que tu amigo esté bien…\n¡Esto es grave!"
     },
     "uVgDDg": {
@@ -1761,7 +1761,7 @@
     },
     "wFgDDg": {
         "en-US": "[Friederike]\nWhat's that filthy thing?\nI have to purify that?\nI don't want to touch it…",
-        "pt-BR": "[Friederike]\nQue coisa imunda é essa?\nTenho que purificar isso?\nNão quero nem tocar…",
+        "pt-BR": "[Friederike]\nQue coisa imunda é essa?\nTenho que purificar isso?\nNão quero nem tocar...",
         "es-ES": "[Friederike]\n¿Qué es esa cosa sucia?\n¿Tengo que purificar eso?\nNo quiero tocarlo…"
     },
     "wVgDDg": {
@@ -1771,7 +1771,7 @@
     },
     "wlgDDg": {
         "en-US": "[Friederike]\nAww…\nI just have to purify it, right?",
-        "pt-BR": "[Friederike]\nAh…\nÉ só purificar, certo?",
+        "pt-BR": "[Friederike]\nAh...\nÉ só purificar, certo?",
         "es-ES": "[Friederike]\nAy…\nSolo tengo que purificarlo, ¿verdad?"
     },
     "w1gDDg": {
@@ -1781,7 +1781,7 @@
     },
     "xFgDDg": {
         "en-US": "[Friederike]\nBut it feels gross to touch…",
-        "pt-BR": "[Friederike]\nMas é nojento tocar nisso…",
+        "pt-BR": "[Friederike]\nMas é nojento tocar nisso...",
         "es-ES": "[Friederike]\nPero se siente horrible al tocarlo…"
     },
     "xVgDDg": {
@@ -1791,7 +1791,7 @@
     },
     "xlgDDg": {
         "en-US": "[Lehar]\nSigh…\nI expected as much, but you made it look almost disappointingly easy.",
-        "pt-BR": "[Lehar]\nAh…\nEu já esperava, mas você fez parecer fácil demais.",
+        "pt-BR": "[Lehar]\nAh...\nEu já esperava, mas você fez parecer fácil demais.",
         "es-ES": "[Lehar]\nAh…\nEsperaba que lo hicieras, pero no así."
     },
     "x1gDDg": {
@@ -1821,7 +1821,7 @@
     },
     "zFgDDg": {
         "en-US": "[Friederike]\nHehe…",
-        "pt-BR": "[Friederike]\nHehe…",
+        "pt-BR": "[Friederike]\nHehe...",
         "es-ES": "[Friederike]\nJe, je…"
     },
     "zVgDDg": {
@@ -1836,7 +1836,7 @@
     },
     "z1gDDg": {
         "en-US": "[Lehar]\nUgh… What is this?\nThis strange smell…",
-        "pt-BR": "[Lehar]\nEca… O que é isso?\nQue cheiro estranho…",
+        "pt-BR": "[Lehar]\nEca... O que é isso?\nQue cheiro estranho...",
         "es-ES": "[Lehar]\nUgh… ¿Qué es esto?\nEse olor tan raro..."
     },
     "0FgDDg": {
@@ -1851,12 +1851,12 @@
     },
     "0lgDDg": {
         "en-US": "[Friederike]\nYou keep making me do weird things…\nIt stinks…",
-        "pt-BR": "[Friederike]\nSó me pede para fazer coisas estranhas…\nQue fedor…",
+        "pt-BR": "[Friederike]\nVocê só pede coisas estranhas...\nQue fedor...",
         "es-ES": "[Friederike]\nSiempre tengo que hacer cosas raras...\nAy, apesta."
     },
     "01gDDg": {
         "en-US": "[???]\nUgh…",
-        "pt-BR": "[???]\nUgh…",
+        "pt-BR": "[???]\nUgh...",
         "es-ES": "[???]\nUgh…"
     },
     "1FgDDg": {
@@ -1871,12 +1871,12 @@
     },
     "1lgDDg": {
         "en-US": "[Surr]\nThank you.\nLord Lehar!\nLady Fri…derike…?",
-        "pt-BR": "[Surr]\nObrigado.\nSr. Lehar!\nSrta. Fri…ederike…?",
+        "pt-BR": "[Surr]\nObrigado.\nSr. Lehar!\nSrta. Fri...ederike...?",
         "es-ES": "[Surr]\nGracias.\n¡Señor Lehar!\n¿Señorita Fri…ederike…?"
     },
     "11gDDg": {
         "en-US": "[Tamarin]\nUghhh!\nI nearly died…",
-        "pt-BR": "[Tamarin]\nUghhh!\nPor pouco não morri…",
+        "pt-BR": "[Tamarin]\nUghhh!\nPor pouco não morri...",
         "es-ES": "[Tamarin]\nAy...\nCasi me muero…"
     },
     "2FgDDg": {
@@ -1911,7 +1911,7 @@
     },
     "3lgDDg": {
         "en-US": "[Surr]\nWhew…\nIt was a truly awful pit.",
-        "pt-BR": "[Surr]\nUfa…\nAquele poço era realmente horrível.",
+        "pt-BR": "[Surr]\nUfa...\nAquele poço era realmente horrível.",
         "es-ES": "[Surr]\nAy, era un pozo terrible..."
     },
     "31gDDg": {
@@ -1971,12 +1971,12 @@
     },
     "6lgDDg": {
         "en-US": "A Place Worth Abandoning (1)-220lv",
-        "pt-BR": "Um Lugar que Merece Ser Abandonado (1) - Nv. 220",
+        "pt-BR": "[Nv.220] Um Lugar Abandonado I",
         "es-ES": "Un Lugar Digno de Ser Abandonado (1) Nv. 220"
     },
     "61gDDg": {
         "en-US": "A Place Worth Abandoning (2)-240lv",
-        "pt-BR": "Um Lugar que Merece Ser Abandonado (2) - Nv. 240",
+        "pt-BR": "[Nv.240] Um Lugar Abandonado II",
         "es-ES": "Un Lugar Digno de Ser Abandonado (2) Nv. 240"
     },
     "7FgDDg": {
@@ -2001,7 +2001,7 @@
     },
     "8FgDDg": {
         "en-US": "[Surr]\nAt ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
-        "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 1^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
+        "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros no 1º andar do Poço Abandonado^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
         "es-ES": "[Surr]\nEn ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne Congelada^000000, unas ^E5555E20^000000."
     },
     "8VgDDg": {
@@ -2021,7 +2021,7 @@
     },
     "9FgDDg": {
         "en-US": "[Surr]\nThen at ^E5555EAbandoned Pit 1F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
-        "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 1^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
+        "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros no 1º andar do Poço Abandonado^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
         "es-ES": "[Surr]\nEntonces, en ^E5555EPozo Abandonado, Piso 1^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "9VgDDg": {
@@ -2031,12 +2031,12 @@
     },
     "9lgDDg": {
         "en-US": "[Surr]\nAt ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
-        "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 2^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
+        "pt-BR": "[Surr]\nDerrote cerca de ^E5555E40 monstros no 2º andar do Poço Abandonado^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
         "es-ES": "[Surr]\nEn ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "91gDDg": {
         "en-US": "[Surr]\nThen at ^E5555EAbandoned Pit 2F^000000, defeat monsters, ^E5555Eabout 40^000000, and bring me ^E5555EFrozen Meat^000000, ^E5555Eabout 20^000000.",
-        "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros^000000 no ^E5555EPoço Abandonado - Andar 2^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
+        "pt-BR": "[Surr]\nEntão, derrote cerca de ^E5555E40 monstros no 2º andar do Poço Abandonado^000000 e traga cerca de ^E5555E20 Carnes Congeladas^000000 para mim.",
         "es-ES": "[Surr]\nEntonces, en ^E5555EPozo Abandonado, Piso 2^000000, derroten monstruos, unos ^E5555E40^000000, y tráiganme ^E5555ECarne congelada^000000, unas ^E5555E20^000000."
     },
     "+FgDDg": {
@@ -2046,7 +2046,7 @@
     },
     "+VgDDg": {
         "en-US": "[Surr]\n^E5555EAlp^000000 went ahead to investigate again today, but doing it alone takes a long time and is dangerous, so please go ask if there's anything you can help with.",
-        "pt-BR": "[Surr]\nHoje também, o Sr. ^E5555EAlp^000000 foi investigar primeiro, mas fazer isso sozinho demora muito e é perigoso, então vá até lá e pergunte se há algo em que possa ajudar.",
+        "pt-BR": "[Surr]\nHoje, o Sr. ^E5555EAlp^000000 foi investigar primeiro, mas fazer isso sozinho demora muito e é perigoso, então vá até lá e pergunte se há algo em que possa ajudar.",
         "es-ES": "[Surr]\nHoy también el señor ^E5555EAlp^000000 fue primero a investigar, pero hacerlo solo lleva mucho tiempo y es peligroso, así que ve a preguntarle si necesita ayuda."
     },
     "+lgDDg": {
@@ -2056,7 +2056,7 @@
     },
     "+1gDDg": {
         "en-US": "[Surr]\nIt looks like the investigation still isn't finished…",
-        "pt-BR": "[Surr]\nParece que a investigação ainda não terminou…",
+        "pt-BR": "[Surr]\nParece que a investigação ainda não terminou...",
         "es-ES": "[Surr]\nParece que la investigación todavía no ha terminado…"
     },
     "/FgDDg": {
@@ -2076,17 +2076,17 @@
     },
     "/1gDDg": {
         "en-US": "[Tamarin]\nIt's a long story…",
-        "pt-BR": "[Tamarin]\nÉ uma longa história…",
+        "pt-BR": "[Tamarin]\nÉ uma longa história...",
         "es-ES": "[Tamarin]\nEs una larga historia…"
     },
     "AFkDDg": {
         "en-US": "[Tamarin]\nSo…\nIt happened when I was working at Varmundt's Mansion.\nI heard that the underground waterway had broken again and went to repair it, when suddenly ^E5555EIllusions^000000 appeared and attacked me.",
-        "pt-BR": "[Tamarin]\nEntão…\nIsso aconteceu quando eu trabalhava na Mansão de Varmunt.\nFiquei sabendo que o canal subterrâneo tinha se rompido de novo e fui consertá-lo, mas, de repente, uns ^E5555EIlusión^000000 apareceram e me atacaram.",
+        "pt-BR": "[Tamarin]\nEntão...\nIsso aconteceu quando eu trabalhava na Mansão de Varmunt.\nFiquei sabendo que o canal subterrâneo tinha se rompido de novo e fui consertá-lo, mas, de repente, uns membros da ^E5555EIlusión^000000 apareceram e me atacaram.",
         "es-ES": "[Tamarin]\nVerás…\nFue cuando trabajaba en la Mansión Varmunt.\nRecibí un informe de que el canal subterráneo se había roto otra vez y fui a repararlo, pero de repente apareció ^E5555EIlusión^000000 y me atacaron."
     },
     "AVkDDg": {
         "en-US": "[Tamarin]\nI think they put me aboard something like an ^E5555Eairship^000000…\nWhen I came to, I was in a place like a ^E5555Ecave reeking of rot^000000.",
-        "pt-BR": "[Tamarin]\nAcho que me colocaram em algo parecido com uma ^E5555Eaeronave^000000…\nQuando recobrei a consciência, estava em um lugar parecido com uma ^E5555Ecaverna tomada por um cheiro de podridão^000000.",
+        "pt-BR": "[Tamarin]\nAcho que me colocaram em algo parecido com um ^E5555Eaeroplano^000000...\nQuando recobrei a consciência, estava em um lugar parecido com uma ^E5555Ecaverna tomada por um cheiro de podridão^000000.",
         "es-ES": "[Tamarin]\nCreo que me subieron a algo parecido a una ^E5555Eaeronave^000000…\nCuando recuperé el conocimiento, estaba en un lugar parecido a una ^E5555Ecueva impregnada de un hedor a podrido^000000."
     },
     "AlkDDg": {
@@ -2106,7 +2106,7 @@
     },
     "BVkDDg": {
         "en-US": "[Tamarin]\nNo, what part of me looks like an Ice Wind?\nNo wonder you kept giving me feathers because you felt sorry for me…",
-        "pt-BR": "[Tamarin]\nNão, em que parte de mim eu pareço um Nevento?\nAgora entendo por que ficavam com pena de mim e me dando penas…",
+        "pt-BR": "[Tamarin]\nNão, em que parte de mim eu pareço um Nevento?\nAgora entendo por que ficavam com pena de mim e me dando penas...",
         "es-ES": "[Tamarin]\n¿Por qué sería un Neviento?\nCon razón no dejabas de darme plumas y decirme que daba lástima."
     },
     "BlkDDg": {
@@ -2126,7 +2126,7 @@
     },
     "CVkDDg": {
         "en-US": "[Tamarin]\nI was just hunting Limacina like usual…\nThen the ground suddenly gave way and I fell in.",
-        "pt-BR": "[Tamarin]\nEu só estava caçando Limacina como sempre…\nDe repente, o chão cedeu e eu caí.",
+        "pt-BR": "[Tamarin]\nEu só estava caçando Limacina como sempre...\nDe repente, o chão cedeu e eu caí.",
         "es-ES": "[Tamarin]\nSolo estaba cazando Limacina, como siempre…\nDe repente, el suelo cedió y caí."
     },
     "ClkDDg": {
@@ -2136,12 +2136,12 @@
     },
     "C1kDDg": {
         "en-US": "[Lehar]\nHmm…\nIsn't that dangerous?",
-        "pt-BR": "[Lehar]\nHum…\nIsso não é perigoso?",
+        "pt-BR": "[Lehar]\nHum...\nIsso não é perigoso?",
         "es-ES": "[Lehar]\nMmm…\n¿Eso no es peligroso?"
     },
     "DFkDDg": {
         "en-US": "[Tamarin]\nIt is.\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.\nBecause of that, the trapped Limacina got loose and attacked me.",
-        "pt-BR": "[Tamarin]\nÉ verdade.\nPensando bem, a ^E5555Earmadilha que examinei antes de cair no poço também estava danificada^000000.\nPor causa disso, o Limacina que estava preso conseguiu escapar e me atacou.",
+        "pt-BR": "[Tamarin]\nÉ verdade.\nPensando bem, a ^E5555Earmadilha que preparei antes de cair no poço também estava danificada^000000.\nPor causa disso, o Limacina que estava preso conseguiu escapar e me atacou.",
         "es-ES": "[Tamarin]\nSí, parece que sí.\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer.\nPor eso, el Limacina logró soltarse y me atacó."
     },
     "DVkDDg": {
@@ -2151,7 +2151,7 @@
     },
     "DlkDDg": {
         "en-US": "[Tamarin]\nThat's not it… There were signs that someone had deliberately broken it.",
-        "pt-BR": "[Tamarin]\nNão é isso… Havia sinais de que alguém tinha danificado de propósito.",
+        "pt-BR": "[Tamarin]\nNão é isso... Havia sinais de que alguém tinha danificado de propósito.",
         "es-ES": "[Tamarin]\nNo es eso… Había señales de que alguien la había dañado a propósito."
     },
     "D1kDDg": {
@@ -2191,12 +2191,12 @@
     },
     "FlkDDg": {
         "en-US": "[Surr]\nThen, if you find anything while ^E5555Einvestigating the traps^000000, come to the northwest of Frozen Scale Plains.",
-        "pt-BR": "[Surr]\nEntão, se encontrarem alguma coisa enquanto ^E5555Einvestigam as armadilhas^000000, venham para o noroeste de Planície de Escamas Congeladas.",
+        "pt-BR": "[Surr]\nEntão, se encontrarem alguma coisa enquanto ^E5555Einvestigam as armadilhas^000000, venham para o noroeste da Planície de Escamas Congeladas.",
         "es-ES": "[Surr]\nEntonces, mientras ^E5555Erevisan las trampas^000000, si encuentran algo, vengan al noroeste de Llanura de Escamas Congeladas."
     },
     "F1kDDg": {
         "en-US": "[Tamarin]\nCome to think of it, the ^E5555Etrap I checked before falling into the pit was broken^000000 too.",
-        "pt-BR": "[Tamarin]\nPensando bem, acho que a ^E5555Earmadilha que examinei antes de cair no buraco também estava danificada^000000.",
+        "pt-BR": "[Tamarin]\nPensando bem, acho que a ^E5555Earmadilha que preparei antes de cair no buraco também estava danificada^000000.",
         "es-ES": "[Tamarin]\nAhora que lo pienso, creo que la ^E5555Etrampa también estaba dañada^000000 cuando la revisé antes de caer en el Poso."
     },
     "GFkDDg": {
@@ -2206,7 +2206,7 @@
     },
     "GVkDDg": {
         "en-US": "[Tamarin]\nUgh… Oh man…\nMy stomach feels queasy…\nAnd my feet are tingling…",
-        "pt-BR": "[Tamarin]\nAh… ai…\nEstou enjoado…\nE meus pés estão formigando…",
+        "pt-BR": "[Tamarin]\nAh... ai...\nEstou enjoado...\nE meus pés estão formigando...",
         "es-ES": "[Tamarin]\nAh… ay…\nTengo náuseas…\nSiento cómo me hormiguean los pies…"
     },
     "GlkDDg": {
@@ -2221,7 +2221,7 @@
     },
     "HFkDDg": {
         "en-US": "[Tamarin]\nLady Friederike says I should just be glad I didn't die, but…",
-        "pt-BR": "[Tamarin]\nA Srta. Friederike diz que eu deveria estar feliz por não ter morrido, mas…",
+        "pt-BR": "[Tamarin]\nA Srta. Friederike diz que eu deveria estar feliz por não ter morrido, mas...",
         "es-ES": "[Tamarin]\nLa señorita Friederike dice que es una suerte que no se haya muerto, pero..."
     },
     "HVkDDg": {
@@ -2271,7 +2271,7 @@
     },
     "JlkDDg": {
         "en-US": "[Tamarin]\nThen hunt monsters at ^E5555EFrozen Scale Plains^000000, ^E5555E20 or more^000000, and obtain ^E5555EFrozen Meat^000000, ^E5555E10 or more^000000.",
-        "pt-BR": "[Tamarin]\nEntão, cace pelo menos ^E5555E20 monstros^000000 nas ^E5555EPlanícies das Escamas Congeladas^000000 e obtenha pelo menos ^E5555E10 Carnes Congeladas^000000.",
+        "pt-BR": "[Tamarin]\nEntão, cace pelo menos ^E5555E20 monstros^000000 nas ^E5555EPlanícies de Escamas Congeladas^000000 e obtenha pelo menos ^E5555E10 Carnes Congeladas^000000.",
         "es-ES": "[Tamarin]\nEntonces, en ^E5555ELlanura de Escamas Congeladas^000000, caza monstruos, al menos ^E5555E20^000000, y consigue ^E5555ECarne Congelada^000000, al menos ^E5555E10^000000."
     },
     "J1kDDg": {
@@ -2426,7 +2426,7 @@
     },
     "RVkDDg": {
         "en-US": "[Surr]\nI think the best option right now is to go to Ice Castle and bring ^E5555EFriederike^000000 here.",
-        "pt-BR": "[Surr]\nAcho melhor irmos agora ao Castelo de Gelo buscar  ^E5555EFriederike^000000.",
+        "pt-BR": "[Surr]\nAcho melhor irmos agora ao Castelo de Gelo buscar ^E5555EFriederike^000000.",
         "es-ES": "[Surr]\nCreo que lo mejor es ir al Castillo de Hielo y traer a ^E5555EFriederike^000000."
     },
     "RlkDDg": {
@@ -2446,7 +2446,7 @@
     },
     "SVkDDg": {
         "en-US": "[Surr]\nSigh...\nWe may have discovered something terrible...",
-        "pt-BR": "[Surr]\nAh!\nTalvez tenhamos descoberto algo terrível…",
+        "pt-BR": "[Surr]\nAh!\nTalvez tenhamos descoberto algo terrível...",
         "es-ES": "[Surr]\nAh…\nPuede que hayamos descubierto algo terrible…"
     },
     "SlkDDg": {
@@ -2471,7 +2471,7 @@
     },
     "TlkDDg": {
         "en-US": "[Friederike]\nIt's cold...",
-        "pt-BR": "[Friederike]\nQue frio…",
+        "pt-BR": "[Friederike]\nQue frio...",
         "es-ES": "[Friederike]\nQué frío…"
     },
     "T1kDDg": {
@@ -2496,7 +2496,7 @@
     },
     "U1kDDg": {
         "en-US": "[Friederike]\nThen I'll teleport back.",
-        "pt-BR": "[Friederike]\nEntão vou voltar por teletransporte.",
+        "pt-BR": "[Friederike]\nEntão vou voltar por teleporte.",
         "es-ES": "[Friederike]\nVolveré por teletransporte."
     },
     "VFkDDg": {
@@ -2521,7 +2521,7 @@
     },
     "WFkDDg": {
         "en-US": "While Surr investigates, defeat nearby monsters, ^E5555E10 in total, so they don't come any closer, and collect Frozen Meat, 3 in total^000000.",
-        "pt-BR": "Enquanto Surr investiga, derrote ^E5555E10 monstros nas proximidades para impedir que se aproximem e colete ^E5555ECarne Congelada^000000 x3.",
+        "pt-BR": "Enquanto Surr investiga, derrote ^E5555E10 monstros nas proximidades para impedir que se aproximem e colete 3x ^E5555ECarne Congelada^000000.",
         "es-ES": "Mientras Surr investiga, elimina ^E5555E10 monstruos de los alrededores y recolecta Carne Congelada x3^000000 para evitar que se acerquen."
     },
     "WVkDDg": {
@@ -2551,7 +2551,7 @@
     },
     "XlkDDg": {
         "en-US": "[Alp]\nYou're here...\nThen I'll investigate this area, so you check somewhere else.",
-        "pt-BR": "[Alp]\nVocê chegou…\nEntão vou investigar este lado. Investigue outro lugar.",
+        "pt-BR": "[Alp]\nVocê chegou...\nEntão vou investigar este lado. Investigue outro lugar.",
         "es-ES": "[Alp]\nLlegaste…\nEntonces yo investigaré esta zona y tú revisa otro lugar."
     },
     "X1kDDg": {
@@ -2566,7 +2566,7 @@
     },
     "YVkDDg": {
         "en-US": "[Alp]\n...Ugh.\nWhat a horrible place.",
-        "pt-BR": "[Alp]\n…Urgh.\nQue lugar horrível!",
+        "pt-BR": "[Alp]\n...Urgh.\nQue lugar horrível!",
         "es-ES": "[Alp]\n…Ugh.\nQué lugar tan horrible."
     },
     "YlkDDg": {
@@ -2586,7 +2586,7 @@
     },
     "ZVkDDg": {
         "en-US": "[Alp]\nHmm...\nIt seems to be a type of decaying Poison...\nThough I can't tell whether it occurred naturally or was created deliberately...",
-        "pt-BR": "[Alp]\nHmm…\nParece ser um tipo de Veneno de decomposição…\nMas não sei dizer se surgiu naturalmente ou se foi criado artificialmente…",
+        "pt-BR": "[Alp]\nHmm...\nParece ser um tipo de Veneno de decomposição...\nMas não sei dizer se surgiu naturalmente ou se foi criado artificialmente...",
         "es-ES": "[Alp]\nMmm…\nParece ser una especie de Veneno putrefacto…\nAunque no sé si surgió de forma natural o si alguien lo hizo..."
     },
     "ZlkDDg": {
@@ -2636,7 +2636,7 @@
     },
     "b1kDDg": {
         "en-US": "[Mark]\nHere it is.\nYou see it, right?\nThis passage...",
-        "pt-BR": "[Mark]\nÉ aqui.\nEstão vendo?\nEsta passagem…",
+        "pt-BR": "[Mark]\nÉ aqui.\nEstão vendo?\nEsta passagem...",
         "es-ES": "[Mark]\nEs aquí.\n¿Lo ven?\nEste pasadizo..."
     },
     "cFkDDg": {
@@ -2671,12 +2671,12 @@
     },
     "dlkDDg": {
         "en-US": "[Alp]\n...",
-        "pt-BR": "[Alp]\n…",
+        "pt-BR": "[Alp]\n...",
         "es-ES": "[Alp]\n..."
     },
     "d1kDDg": {
         "en-US": "[Surr]\nIf this really is the end, that's a relief at least...",
-        "pt-BR": "[Surr]\nSe este for mesmo o fim, pelo menos é um alívio…",
+        "pt-BR": "[Surr]\nSe este for mesmo o fim, pelo menos é um alívio...",
         "es-ES": "[Surr]\nSi esto es todo, al menos es un alivio…"
     },
     "eFkDDg": {
@@ -2701,7 +2701,7 @@
     },
     "fFkDDg": {
         "en-US": "[{0}]\nI hope it holds up...",
-        "pt-BR": "[{0}]\nEspero que aguente bem…",
+        "pt-BR": "[{0}]\nEspero que aguente bem...",
         "es-ES": "[{0}]\nEspero que aguante bien..."
     },
     "fVkDDg": {
@@ -2731,7 +2731,7 @@
     },
     "glkDDg": {
         "en-US": "There are traces that look like something gnawed on this...",
-        "pt-BR": "Parece que algo roeu isto aqui…",
+        "pt-BR": "Parece que algo roeu isto aqui...",
         "es-ES": "Parece que alguien mordisqueó esto..."
     },
     "g1kDDg": {
@@ -2746,7 +2746,7 @@
     },
     "hVkDDg": {
         "en-US": "Ugh... It's sticky...",
-        "pt-BR": "Argh... É pegajoso…",
+        "pt-BR": "Argh... É pegajoso...",
         "es-ES": "Ugh… Está pegajoso…"
     },
     "hlkDDg": {
@@ -2761,17 +2761,17 @@
     },
     "iFkDDg": {
         "en-US": "I feel like I'm going to throw up...",
-        "pt-BR": "Acho que vou vomitar…",
+        "pt-BR": "Acho que vou vomitar...",
         "es-ES": "Siento que voy a vomitar…"
     },
     "iVkDDg": {
         "en-US": "There are traces like something used to be here...",
-        "pt-BR": "Parece que havia alguma coisa aqui…",
+        "pt-BR": "Parece que havia alguma coisa aqui...",
         "es-ES": "Parece que aquí había alguna cosa..."
     },
     "ilkDDg": {
         "en-US": "It's completely rotten...",
-        "pt-BR": "Está completamente podre…",
+        "pt-BR": "Está completamente podre...",
         "es-ES": "Está todo podrido..."
     },
     "i1kDDg": {

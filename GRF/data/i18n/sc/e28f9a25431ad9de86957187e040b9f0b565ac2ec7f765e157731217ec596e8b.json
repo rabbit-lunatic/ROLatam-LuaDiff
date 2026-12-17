@@ -577,7 +577,7 @@
     "ExmWBg": {
         "en-US": "Al De Baran - Yggdrasil Leaf",
         "pt-BR": "Al De Baran - Folha de Yggdrasil",
-        "es-ES": "Aldebaran: Hoja de Yggdrasil."
+        "es-ES": "Al De Baran: Hoja de Yggdrasil."
     },
     "FBmWBg": {
         "en-US": "Alberta - Hammer",
@@ -587,7 +587,7 @@
     "FRmWBg": {
         "en-US": "Al De Baran - Hammer",
         "pt-BR": "Al De Baran - Martelo",
-        "es-ES": "Aldebaran: Martillo."
+        "es-ES": "Al De Baran: Martillo."
     },
     "FhmWBg": {
         "en-US": "[Geschupenschte]\n2. How much Zeny\nis one Jellopy worth?",
@@ -1887,7 +1887,7 @@
     "GRqWBg": {
         "en-US": "Al De Baran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Aldebaran."
+        "es-ES": "Al De Baran."
     },
     "GhqWBg": {
         "en-US": "Izlude",
@@ -2042,12 +2042,12 @@
     "OBqWBg": {
         "en-US": "[Blacksmith Guildsman]\nI thank you for coming this far to visit our guild. However, I regret to inform you that Blacksmith Guild has been\nmoved to ^3131FF'Einbroch' in Schwartzwald Republic^000000.",
         "pt-BR": "[Mestre Ferreiro]\nEu agradeço por ter vindo de tão longe para visitar a guilda. Porém, eu lamento informar que a Guilda dos Ferreiros\nse mudou para ^3131FF'Einbroch', na República de Schwartzwald^000000.",
-        "es-ES": "[Herrera del gremio]\nTe agradezco que hayas venido hasta aquí para visitar nuestro gremio. Sin embargo, lamento informarte que el gremio de Herreros\nse trasladó a ^3131FFEinbroch en la República de Schwarzwald^000000."
+        "es-ES": "[Herrera del gremio]\nTe agradezco que hayas venido hasta aquí para visitar nuestro gremio. Sin embargo, lamento informarte que el gremio de Herreros\nse trasladó a ^3131FFEinbroch en la República de Schwartzwald^000000."
     },
     "ORqWBg": {
         "en-US": "[Blacksmith Guildsman]\nYou can travel to Schwartzwald Republic by using the airship.\nI can provide you a teleport service to Izlude, where you can use the airship.\nWould you like to move to Izlude immediately?",
         "pt-BR": "[Mestre Ferreiro]\nVocê pode viajar para a República de Schwartzwald usando o aeroplano.\nEu posso fornecer um serviço de teletransporte até Izlude, onde você pode usar o Aeroplano.\nVocê gostaria de ir para Izlude imediatamente?",
-        "es-ES": "[Herrera del gremio]\nPuedes viajar a la República de Schwarzwald utilizando la aeronave.\nPuedo proporcionarte un servicio de teletransporte a Izlude, donde podrás usar la aeronave.\n¿Te gustaría trasladarte a Izlude de inmediato?"
+        "es-ES": "[Herrera del gremio]\nPuedes viajar a la República de Schwartzwald utilizando la aeronave.\nPuedo proporcionarte un servicio de teletransporte a Izlude, donde podrás usar la aeronave.\n¿Te gustaría trasladarte a Izlude de inmediato?"
     },
     "OhqWBg": {
         "en-US": "How to go to Einbroch",
@@ -2077,12 +2077,12 @@
     "PxqWBg": {
         "en-US": "[Blacksmith Guildsman]\nUnlike Rune-Midgard Kingdom, Schwalitzvalt Repiblic has 'the airship' instead of teleport services to move between towns.",
         "pt-BR": "[Mestre Ferreiro]\nAo contrário do reino de Rune-Midgard, a República de Schwartzwald usa o Aeroplano, em vez de serviços de teletransporte, para ir de uma cidade a outra.",
-        "es-ES": "[Herrera del gremio]\nA diferencia del reino de Rune-Midgard, la República de Schwarzwald dispone de la aeronave en lugar de los servicios de teletransporte para desplazarse entre ciudades."
+        "es-ES": "[Herrera del gremio]\nA diferencia del reino de Rune-Midgard, la República de Schwartzwald dispone de la aeronave en lugar de los servicios de teletransporte para desplazarse entre ciudades."
     },
     "QBqWBg": {
         "en-US": "[Blacksmith Guildsman]\nIn ^3131FF'Izlude'^000000, you can use ^3131FF'the international airship'^000000 which travels between ^3131FFIzlude and Juno in Schwartzwald Republic^000000.",
         "pt-BR": "[Mestre Ferreiro]\nEm ^3131FF'Izlude'^000000, você pode usar ^3131FF'o aeroplano internacional'^000000, que viaja entre ^3131FFIzlude e Juno na República de Schwartzwald^000000.",
-        "es-ES": "[Herrera del gremio]\nEn ^3131FFIzlude^000000, puedes utilizar ^3131FFla aeronave internacional^000000 que viaja entre ^3131FFIzlude y Juno en la República de Schwarzwald^000000."
+        "es-ES": "[Herrera del gremio]\nEn ^3131FFIzlude^000000, puedes utilizar ^3131FFla aeronave internacional^000000 que viaja entre ^3131FFIzlude y Juno en la República de Schwartzwald^000000."
     },
     "QRqWBg": {
         "en-US": "[Blacksmith Guildsman]\nTake the airship, and go to Juno. Then from Juno, you need to take ^3131FFthe domestic airship^000000 to go to Einbroch.\nRemember, you are ^3131FFnot going outside of the airport^000000 upon transit from the international to the domestic airship.",

@@ -51,8 +51,8 @@
     },
     "ClpiAg": {
         "en-US": "1. I, the King of the Rune-Midgard Kingdom,\n     under treaty with the Schwarzwald Republic,\n    hereby declare that this castle\n    does not have an official owner.",
-        "pt-BR": "1. Eu, o Rei do Reino de Rune-Midgard,\nsob tratado com a República de Schwarzwald,\ndeclaro que este castelo\nnão tem um proprietário oficial.",
-        "es-ES": "1. Yo, el rey del reino de Rune-Midgard,\n     en virtud de un tratado con la República de Schwarzwald,\n    declaro que este castillo\n    no le pertenece oficialmente a nadie."
+        "pt-BR": "1. Eu, o Rei do Reino de Rune-Midgard,\nsob tratado com a República de Schwartzwald,\ndeclaro que este castelo\nnão tem um proprietário oficial.",
+        "es-ES": "1. Yo, el rey del reino de Rune-Midgard,\n     en virtud de un tratado con la República de Schwartzwald,\n    declaro que este castillo\n    no le pertenece oficialmente a nadie."
     },
     "C1piAg": {
         "en-US": "2. The one who overcomes the dreadful challenges\n    lurking in this castle\n    and destroys the Emperium,\n    I will name you\n    as owner of this castle.",
@@ -61,8 +61,8 @@
     },
     "DFpiAg": {
         "en-US": "1. I, the King of the Rune-Midgard Kingdom,\n     under treaty with the Schwarzwald Republic,\n    hereby name ^FF0000{0}^000000 guild\n    as the official owner of this castle.",
-        "pt-BR": "1. Eu, o Rei do Reino de Rune-Midgard,\nsob tratado com a República de Schwarzwald,\npelo presente nomeio a guilda ^FF0000{0}^000000\ncomo a proprietária oficial deste castelo.",
-        "es-ES": "1. Yo, el rey del reino de Rune-Midgard,\n     en virtud de un tratado con la República de Schwarzwald,\n    nombro al gremio ^FF0000{0}^000000\n    dueño oficial de este castillo."
+        "pt-BR": "1. Eu, o Rei do Reino de Rune-Midgard,\nsob tratado com a República de Schwartzwald,\npelo presente nomeio a guilda ^FF0000{0}^000000\ncomo a proprietária oficial deste castelo.",
+        "es-ES": "1. Yo, el rey del reino de Rune-Midgard,\n     en virtud de un tratado con la República de Schwartzwald,\n    nombro al gremio ^FF0000{0}^000000\n    dueño oficial de este castillo."
     },
     "DVpiAg": {
         "en-US": "2. The master of ^FF0000{0}^000000 guild is\n    ^FF0000{1}^000000. Anyone who objects\n    to this decision may raise their sword\n    and challenge that right to ownership.",
@@ -172,7 +172,7 @@
     "IlpiAg": {
         "en-US": "Al De Baran: 200 Z",
         "pt-BR": "Al De Baran: 200 Z",
-        "es-ES": "Aldebaran (200 zeny)."
+        "es-ES": "Al De Baran (200 zeny)."
     },
     "I1piAg": {
         "en-US": "Cancel.",

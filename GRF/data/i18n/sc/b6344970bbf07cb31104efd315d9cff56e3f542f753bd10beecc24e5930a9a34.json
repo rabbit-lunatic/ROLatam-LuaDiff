@@ -46,7 +46,7 @@
     },
     "iS0XDg": {
         "en-US": "^FF0000Admin Only^000000",
-        "pt-BR": "^FF0000Para administradores^000000",
+        "pt-BR": "^FF0000Para GM^000000",
         "es-ES": "^FF0000Solo para administradores^000000"
     },
     "ii0XDg": {
@@ -66,7 +66,7 @@
     },
     "jS0XDg": {
         "en-US": "Press this switch when the core switches to ranged mode and becomes uncontrollable.",
-        "pt-BR": "Quando o núcleo mudar para o modo de longo alcance e ficar fora de controle, pressione aqui.",
+        "pt-BR": "Quando Aquila estiver no [Modo Remoto], pressione este botão.",
         "es-ES": "Cuando el núcleo cambie al modo de largo alcance y quede fuera de control, presiona aquí."
     },
     "ji0XDg": {
@@ -106,7 +106,7 @@
     },
     "lS0XDg": {
         "en-US": "I'll just leave.",
-        "pt-BR": "Vou simplesmente voltar",
+        "pt-BR": "Então, eu vou voltar.",
         "es-ES": "Me retiraré."
     },
     "li0XDg": {
@@ -116,17 +116,17 @@
     },
     "ly0XDg": {
         "en-US": "[Aquila]\nYou made the right choice.",
-        "pt-BR": "[Aquila]\nFez uma boa escolha.",
+        "pt-BR": "[Aquila]\nFez uma sábia escolha.",
         "es-ES": "[Aquila]\nHas tomado una buena decisión."
     },
     "mC0XDg": {
         "en-US": "Suspicious Storage Stone",
-        "pt-BR": "Pedra de armazenamento suspeita",
+        "pt-BR": "Pedra Suspeita",
         "es-ES": "Piedra de almacenamiento sospechosa."
     },
     "mS0XDg": {
         "en-US": "Highly Suspicious Storage Stone",
-        "pt-BR": "Pedra de armazenamento muito suspeita",
+        "pt-BR": "Pedra Muito Suspeita",
         "es-ES": "Piedra de almacenamiento muy sospechosa."
     },
     "mi0XDg": {
@@ -136,32 +136,32 @@
     },
     "my0XDg": {
         "en-US": "Green Aether charging complete. Until fully stabilized, the core's Def will be disabled for 5 seconds. Handle the core with caution.",
-        "pt-BR": "Recarga de éter verde concluída. Até que esteja completamente estabilizado, a DEF do núcleo desaparecerá por 5 segundos. Tenha cuidado ao manusear o núcleo.",
+        "pt-BR": "Éter Verde ativado. O Modo Defesa desaparecerá por 5 segundos.",
         "es-ES": "Carga de éter verde completada. Durante 5 segundos, hasta que se estabilice por completo, la DEF del núcleo desaparecerá. Ten cuidado al manipular el núcleo."
     },
     "nC0XDg": {
         "en-US": "Green Aether is insufficient due to prolonged operation. Defense Mode will be activated until Aether is supplied.",
-        "pt-BR": "O éter verde está insuficiente devido ao funcionamento prolongado. Entrando no modo de defesa até que o éter seja fornecido.",
+        "pt-BR": "Éter Verde enfraquecido. Entrando em Modo Defesa até um novo Éter surgir.",
         "es-ES": "El éter verde es insuficiente debido al funcionamiento prolongado. Se activará el modo de defensa hasta que se suministre éter."
     },
     "nS0XDg": {
         "en-US": "Yellow Aether has been supplied to the core normally, clearing the overload state.",
-        "pt-BR": "O éter amarelo foi fornecido normalmente ao núcleo, removendo o estado de sobrecarga.",
+        "pt-BR": "Éter Amarelo ativado. O Modo Sobrecarga foi removido.",
         "es-ES": "El éter amarillo se suministra correctamente al núcleo y se desactiva el estado de sobrecarga."
     },
     "ni0XDg": {
         "en-US": "The core's Yellow Aether has been depleted due to prolonged operation. Recharge it immediately. The core will switch to Overload Mode due to Aether depletion.",
-        "pt-BR": "O éter amarelo do núcleo se esgotou devido ao funcionamento prolongado. Recarregue-o imediatamente. Devido ao esgotamento do éter, o núcleo entrará no modo de sobrecarga.",
+        "pt-BR": "Éter Amarelo esgotado. Entrando em Modo Amarelo até um novo Éter surgir.",
         "es-ES": "El éter amarillo del núcleo se agotó debido al funcionamiento prolongado. Recárgalo de inmediato. Debido al agotamiento del éter, el núcleo cambiará al modo de sobrecarga."
     },
     "ny0XDg": {
         "en-US": "Automatic protection process activated. Brace for impact.",
-        "pt-BR": "Processo de proteção automática ativado. Prepare-se para o impacto.",
+        "pt-BR": "Ativando protocolo: DOR MÁXIMA!!",
         "es-ES": "Proceso de protección automática activado. Prepárate para el impacto."
     },
     "oC0XDg": {
         "en-US": "{0} seconds until the next Max Pain",
-        "pt-BR": "Até a próxima Dor Máxima: {0} segundos",
+        "pt-BR": "Próxima Dor Máxima: {0} segundos",
         "es-ES": "Faltan {0} segundos para la próxima Dolor Máxima."
     },
     "oS0XDg": {
@@ -171,12 +171,12 @@
     },
     "oi0XDg": {
         "en-US": "Ranged Mode",
-        "pt-BR": "Modo de longo alcance",
+        "pt-BR": "Modo Remoto",
         "es-ES": "Modo de largo alcance."
     },
     "oy0XDg": {
         "en-US": "Melee Mode",
-        "pt-BR": "Modo de curto alcance",
+        "pt-BR": "Modo Normal",
         "es-ES": "Modo de corto alcance."
     }
 }

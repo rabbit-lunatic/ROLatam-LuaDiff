@@ -6,17 +6,17 @@
     },
     "Ad4EDg": {
         "en-US": "<Eagle Patrol>",
-        "pt-BR": "<Patrulha da Águia>",
+        "pt-BR": "< Patrulha da Águia >",
         "es-ES": "<Patrulla del Águila>"
     },
     "At4EDg": {
         "en-US": "^4D4DFF!-Caution-!^000000\n^4D4DFFYour inventory does not have enough free space, or you are carrying nearly the maximum amount of the same item.^000000\n^4D4DFFPlease organize your inventory using Kafra or Zonda Storage Service.^000000",
-        "pt-BR": "^4D4DFF!-Atenção-!^000000\n^4D4DFFNão há espaço livre no inventário ou você está carregando uma quantidade próxima do limite do mesmo item.^000000\n^4D4DFFOrganize seus itens usando o serviço de armazenamento da Kafra ou da Zonda.^000000",
+        "pt-BR": "^4D4DFF• Atenção •^000000\n^4D4DFFNão há espaço livre no inventário ou você está carregando uma quantidade próxima do limite do mesmo item.^000000\n^4D4DFFOrganize seus itens e volte novamente.^000000",
         "es-ES": "^4D4DFF!-ADVERTENCIA-!^000000\n^4D4DFFNo hay suficiente espacio en el inventario o tienes casi la cantidad máxima permitida del mismo objeto.^000000\n^4D4DFFUsa el servicio de almacén de Kafra o Zonda para organizarlo.^000000"
     },
     "A94EDg": {
         "en-US": "Operator Check",
-        "pt-BR": "Verificação do Operador",
+        "pt-BR": "GM identificado",
         "es-ES": "Verificación del administrador"
     },
     "BN4EDg": {
@@ -71,7 +71,7 @@
     },
     "Dt4EDg": {
         "en-US": "Patrol Captain: Come to think of it, is it about time to head out on patrol? Let me know when you're ready.",
-        "pt-BR": "Capitão da Patrulha: Na verdade, já está na hora de sair em patrulha, não? Avise-me quando estiver pronto.",
+        "pt-BR": "Capitão da Patrulha: Na verdade, já está na hora de sair em patrulha, não? Avise-me quando estiver ok.",
         "es-ES": "Capitán de Patrulla: Ahora que lo pienso, ¿ya es hora de salir a patrullar? Avísame si así es."
     },
     "D94EDg": {
@@ -101,7 +101,7 @@
     },
     "FN4EDg": {
         "en-US": "Horiryu: Huh?! Are those the adventurers who were newly assigned to the Ice Castle?",
-        "pt-BR": "Horiryu: Hã?! Aqueles são os aventureiros que disseram que foram enviados como reforço para o Castelo de Gelo?",
+        "pt-BR": "Horiryu: Hã?! Os aventureiros disseram que foram enviados como reforço para o Castelo de Gelo?",
         "es-ES": "Horiryu: ¿Esos de ahí son los aventureros que se incorporaron hace poco al Castillo de Hielo?"
     },
     "Fd4EDg": {
@@ -141,7 +141,7 @@
     },
     "HN4EDg": {
         "en-US": "[Eagle Patrol Application Form]\nYou're not a Rgan, right?\nYou're in good health, right?\nYou have peace of mind, right?\nIf you don't have anything urgent to do, you'll participate in patrols every day, right?\n----\nIf you agree to the above, please sign.",
-        "pt-BR": "[Formulário de Inscrição para a Patrulha da Águia]\nVocê não é um Rgan, certo?\nEstá com a saúde em dia?\nEstá com tempo livre?\nSe não tiver nenhum compromisso urgente, participará da patrulha todos os dias, certo?\n----\nSe concordar com o conteúdo acima, assine.",
+        "pt-BR": "[Formulário de Inscrição]\nVocê não é um Rgan, certo?\nEstá com a saúde em dia?\nEstá com tempo livre?\nSe não tiver nenhum compromisso urgente, participará da patrulha todos os dias, certo?\n----\nSe concordar com o conteúdo acima, assine.",
         "es-ES": "[Documentos de inscripción a la Patrulla del Águila]\nNo eres un Rgan, ¿no?\n¿Estás en buen estado físico?\n¿Tienes tiempo de sobra?\nSi no tienes nada urgente, participarás en la patrulla todos los días, ¿verdad?\n----\nSi estás de acuerdo con lo anterior, firma."
     },
     "Hd4EDg": {
@@ -151,22 +151,22 @@
     },
     "Ht4EDg": {
         "en-US": "[Patrol Captain]\nHave you been practicing? That's quite an impressive signature. I'll add your name as an honorary member of the Eagle Patrol.",
-        "pt-BR": "[Capitão da Patrulha]\nVocê costuma praticar? Sua assinatura ficou muito elegante. Vou registrar seu nome como membro honorário da Patrulha da Águia.",
+        "pt-BR": "[Capitão da Patrulha]\nVocê costuma praticar caligrafia? Sua assinatura ficou muito elegante. Vou registrar seu nome como membro honorário da Patrulha da Águia.",
         "es-ES": "[Capitán de Patrulla]\n¿Practicaste tu firma? Es muy elegante. Te registraré como miembro honorario de la Patrulla del Águila."
     },
     "H94EDg": {
         "en-US": "[Patrol Captain]\nYou can go alone or with companions. Form a party, and let me know when you're ready to head out on patrol.",
-        "pt-BR": "[Capitão da Patrulha]\nPode ir sozinho ou com seus companheiros. Forme um grupo e, quando estiver pronto para sair em patrulha, fale comigo.",
+        "pt-BR": "[Capitão da Patrulha]\nPode ir só ou com seus companheiros. Forme um grupo e, quando estiver com tudo pronto para sair em patrulha, fale comigo.",
         "es-ES": "[Capitán de Patrulla]\nPuedes ir por tu cuenta o con compañeros. Forma un grupo y avísame cuando quieras salir a patrullar."
     },
     "IN4EDg": {
         "en-US": "[Patrol Captain]\nThis is your first patrol, right? You won't be going alone, and you'll be with the patrol members, so there's no need to be afraid.",
-        "pt-BR": "[Capitão da Patrulha]\nEsta é sua primeira patrulha, certo? Você não vai sozinho, estará acompanhado dos membros da patrulha, então não precisa ter medo.",
+        "pt-BR": "[Capitão da Patrulha]\nEsta é sua primeira patrulha, certo? Você não vai só, estará com membros da patrulha, então não precisa ter medo.",
         "es-ES": "[Capitán de Patrulla]\nVas a patrullar por primera vez, ¿no? No te dejaré a solas, vas a ir con otros miembros de la patrulla, no te preocupes."
     },
     "Id4EDg": {
         "en-US": "Report the patrol headcount.",
-        "pt-BR": "Informar o número de participantes da patrulha.",
+        "pt-BR": "Preparar-se para a patrulha.",
         "es-ES": "Informar el número de patrulleros."
     },
     "It4EDg": {
@@ -176,12 +176,12 @@
     },
     "I94EDg": {
         "en-US": "Ask to wait a moment.",
-        "pt-BR": "Pedir para esperar um momento.",
+        "pt-BR": "Esperar um momento.",
         "es-ES": "Pedir que espere un momento."
     },
     "JN4EDg": {
         "en-US": "[Patrol Captain]\nThere's no rush with the patrol, so take your time. If you're really busy, you can just send the patrol members.",
-        "pt-BR": "[Capitão da Patrulha]\nA patrulha não é urgente, então vá com calma. Se estiver muito ocupado, pode mandar apenas os membros.",
+        "pt-BR": "[Capitão da Patrulha]\nA patrulha não é urgente, então vá com calma. Se estiver sem tempo, pode mandar apenas os membros.",
         "es-ES": "[Capitán de Patrulla]\nLa patrulla no es urgente, tómate tu tiempo. Si no tienes tiempo, puedes enviar a los miembros."
     },
     "Jd4EDg": {
@@ -206,7 +206,7 @@
     },
     "Kd4EDg": {
         "en-US": "[Patrol Captain]\nYou're a diligent one. I wouldn't recommend it, but if you want to join another party and go, well... I won't stop you.",
-        "pt-BR": "[Capitão da Patrulha]\nVocê é bem dedicado. Não recomendo, mas, se quiser ir com outro grupo, bem... não vou impedir.",
+        "pt-BR": "[Capitão da Patrulha]\nVocê tem muita dedicação. Não recomendo, mas, se quiser ir com outro grupo, bem... não vou impedir.",
         "es-ES": "[Capitán de Patrulla]\nQué persona tan dedicada. No lo recomiendo, pero si quieres unirte a otro grupo para ir, bueno… no te detendré."
     },
     "Kt4EDg": {
@@ -256,12 +256,12 @@
     },
     "M94EDg": {
         "en-US": "[Patrol Captain]\nDidn't I tell you to form a party even if you're going alone? Did I forget? Well, I've said it now, so go form a party.",
-        "pt-BR": "[Capitão da Patrulha]\nEu não disse que você deveria formar um grupo mesmo que fosse sozinho? Será que esqueci? Bem, estou dizendo agora, então vá formar um grupo.",
+        "pt-BR": "[Capitão da Patrulha]\nEu não disse que você deveria formar um grupo mesmo que fosse só? Será que esqueci? Bem, estou dizendo agora, então vá formar um grupo.",
         "es-ES": "[Capitán de Patrulla]\n¿No dije aunque no vayas con alguien  tienes que formar un grupo? ¿No? Bueno, ya sabes. Forma un grupo."
     },
     "NN4EDg": {
         "en-US": "{0}: We're heading out on patrol.",
-        "pt-BR": "{0}: Estamos saindo em patrulha.",
+        "pt-BR": "{0}: Estou saindo em patrulha.",
         "es-ES": "{0}: Saldré de patrulla."
     },
     "Nd4EDg": {
@@ -361,7 +361,7 @@
     },
     "SN4EDg": {
         "en-US": "[{0}]\nIs Dried Ice Gangu really that good? I didn't think much of it...",
-        "pt-BR": "[{0}]\nEsse Ice Gangu desidratado é tão gostoso assim? Não achei grande coisa...",
+        "pt-BR": "[{0}]\nEsse Escaragélido Seco é tão gostoso assim? Não achei grande coisa...",
         "es-ES": "[{0}]\n¿De verdad es rico el Ice Gangu seco? A mí no me gustó mucho…"
     },
     "Sd4EDg": {
@@ -571,52 +571,52 @@
     },
     "ct4EDg": {
         "en-US": "[Supply Officer Gorir]\nWhat kind of idiots are leaving food on Frozen Scale Hill and attracting bugs?",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nQue idiota está deixando comida na Colina de Escamas Congeladas e atraindo insetos?",
+        "pt-BR": "[Gorir]\nQue idiota está deixando comida na Colina de Escamas Congeladas e atraindo insetos?",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Qué clase de tontos dejan comida en la Colina de Escamas Congeladas para atraer insectos?"
     },
     "c94EDg": {
         "en-US": "[Supply Officer Gorir]\nHm? Who are you?\nAh! Are you the adventurer who recently wandered in here? My sharp eyes will be watching you, so you'd better not try anything funny.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nHum? Quem é você?\nAh! Você é o aventureiro que chegou aqui recentemente? Vou ficar de olho em você, então é melhor não tentar fazer nenhuma besteira.",
+        "pt-BR": "[Gorir]\nHum? Quem é você?\nAh! Você é o aventureiro que chegou aqui recentemente? Vou ficar de olho em você, então é melhor não tentar fazer nenhuma besteira.",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Eh? ¿Y tú quién eres?\n¡Ah! ¿Eres quien llegó hace poco? Te estaré vigilando de cerca, no hagas nada extraño."
     },
     "dN4EDg": {
         "en-US": "[Supply Officer Gorir]\nAww, how did you end up all the way out in this freezing place? It's so cold here that you could get frostbite if you're not careful, so go stay somewhere warm.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nOra, ora, como você veio parar num lugar tão frio? Aqui faz tanto frio que você pode até sofrer queimaduras de frio se não tomar cuidado. Vá ficar em algum lugar quentinho.",
+        "pt-BR": "[Gorir]\nOra, ora, como você veio parar num lugar tão frio? Aqui faz tanto frio que você pode até sofrer queimaduras de frio se não tomar cuidado. Vá ficar em algum lugar quentinho.",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Cómo terminaste llegando hasta este lugar tan frío? Hace tanto frío que podrías congelarte si te descuidas. Mejor quédate en un lugar calentito."
     },
     "dd4EDg": {
         "en-US": "Supply Officer Gorir: Ah! You startled me.",
-        "pt-BR": "Oficial de Suprimentos Gorir: Ah! Que susto!",
+        "pt-BR": "Gorir: Ah! Que susto!",
         "es-ES": "Oficial de Suministros Gorir: ¡Ah! ¡Qué susto!"
     },
     "dt4EDg": {
         "en-US": "Supply Officer Gorir: Hm? A Rgan here?",
-        "pt-BR": "Oficial de Suprimentos Gorir: Hm? Um Rgan aqui?",
+        "pt-BR": "Gorir: Hm? Um Rgan aqui?",
         "es-ES": "Oficial de Suministros Gorir: ¿Eh? ¿Un Rgan aquí?"
     },
     "d94EDg": {
         "en-US": "Supply Officer Gorir: ... ... ...",
-        "pt-BR": "Oficial de Suprimentos Gorir: ... ... ...",
+        "pt-BR": "Gorir: ... ... ...",
         "es-ES": "Oficial de Suministros Gorir: ... ... ..."
     },
     "eN4EDg": {
         "en-US": "Supply Officer Gorir: So you're the agent who can transform into a Rgan. Well, I suppose an agent should be capable of at least that much.",
-        "pt-BR": "Oficial de Suprimentos Gorir: Então você é o agente que consegue se transformar em Rgan. Bom, um agente tem que ser capaz de fazer pelo menos isso.",
+        "pt-BR": "Gorir: Então você é o agente que consegue se transformar em Rgan. Bom, um agente tem que ser capaz de fazer pelo menos isso.",
         "es-ES": "Oficial de Suministros Gorir: Ah, eres tú quien se puede transformar en Rgan. Claro, siendo agente, podrías hacer eso."
     },
     "ed4EDg": {
         "en-US": "Supply Officer Gorir: I've got a feeling... I've got a feeling...",
-        "pt-BR": "Oficial de Suprimentos Gorir: Estou sentindo... Estou sentindo...",
+        "pt-BR": "Gorir: Estou sentindo... Estou sentindo...",
         "es-ES": "Oficial de Suministros Gorir: Tengo un presentimiento... ya lo veo venir..."
     },
     "et4EDg": {
         "en-US": "[Supply Officer Gorir]\nWe recently received a report that an unidentified individual has been leaving food for the wildlife on Frozen Scale Hill.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nRecebemos recentemente uma denúncia de que alguém não identificado está deixando comida para os animais selvagens na Colina de Escamas Congeladas.",
+        "pt-BR": "[Gorir]\nRecebemos recentemente uma denúncia de que alguém não identificado está deixando comida para os animais selvagens na Colina de Escamas Congeladas.",
         "es-ES": "[Oficial de Suministros Gorir]\nHace poco recibimos información de que una entidad no identificada está dejando comida para los animales salvajes de la Colina de Escamas Congeladas."
     },
     "e94EDg": {
         "en-US": "[Supply Officer Gorir]\nIf left unchecked, this could cause various problems, such as attracting bugs.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nSe isso não for controlado, poderá causar vários problemas, como atrair insetos.",
+        "pt-BR": "[Gorir]\nSe isso não for controlado, poderá causar vários problemas, como atrair insetos.",
         "es-ES": "[Oficial de Suministros Gorir]\nSi dejamos que esto continúe, podría causar varios problemas, como atraer insectos."
     },
     "fN4EDg": {
@@ -626,7 +626,7 @@
     },
     "fd4EDg": {
         "en-US": "[Supply Officer Gorir]\nYou might feed them out of sympathy, and at first glance it may seem like a kind thing to do, but if those actions add up, they could destroy the ecosystem. It's a very dangerous thing to do.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nVocê pode até dar comida a eles por compaixão e, à primeira vista, isso pode parecer uma boa ação. Mas essas atitudes podem destruir o ecossistema. É algo muito perigoso.",
+        "pt-BR": "[Gorir]\nVocê pode até dar comida a eles por compaixão e, à primeira vista, isso pode parecer uma boa ação. Mas essas atitudes podem destruir o ecossistema. É algo muito perigoso.",
         "es-ES": "[Oficial de Suministros Gorir]\nPuede que alguien les deje comida por compasión y que, a simple vista, parezca una buena acción, pero podrían destruir el ecosistema.\nEs algo muy peligroso."
     },
     "ft4EDg": {
@@ -636,12 +636,12 @@
     },
     "f94EDg": {
         "en-US": "[Supply Officer Gorir]\nHm? Just when I needed one, here's an agent with nothing to do. Agent! I have a mission for you.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nHm? Um agente desocupado bem na hora em que eu precisava de um. Tenho uma missão para você.",
+        "pt-BR": "[Gorir]\nHm? Um agente desocupado bem na hora em que eu precisava de um. Tenho uma missão para você.",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Eh? Justo cuando lo necesitaba, alguien desocupado.\n¡Agente! Te asignaré una misión."
     },
     "gN4EDg": {
         "en-US": "[Supply Officer Gorir]\nRetrieve the food that an unidentified individual left on Frozen Scale Hill!",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nRecupere a comida que alguém deixou na Colina de Escamas Congeladas!",
+        "pt-BR": "[Gorir]\nRecupere a comida que alguém deixou na Colina de Escamas Congeladas!",
         "es-ES": "[Oficial de Suministros Gorir]\n¡Recupera la comida que esa entidad no identificada dejó en la Colina de Escamas Congeladas!"
     },
     "gd4EDg": {
@@ -666,32 +666,32 @@
     },
     "hd4EDg": {
         "en-US": "[Supply Officer Gorir]\nAn agent doesn't get to refuse in the first place.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nPara um agente, a opção de recusar simplesmente não existe.",
+        "pt-BR": "[Gorir]\nPara um agente, a opção de recusar simplesmente não existe.",
         "es-ES": "[Oficial de Suministros Gorir]\nPara un agente, la palabra \"rechazar\" no existe."
     },
     "ht4EDg": {
         "en-US": "[Supply Officer Gorir]\nAgent! I'm always grateful for your Sacrifice.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nAgente! Agradeço sua dedicação.",
+        "pt-BR": "[Gorir]\nAgente! Agradeço sua dedicação.",
         "es-ES": "[Oficial de Suministros Gorir]\n¡Agente! Agradezco tu devoción."
     },
     "h94EDg": {
         "en-US": "[Supply Officer Gorir]\nKeep the retrieval mission top secret... You could handle it during a patrol mission, or while passing through Frozen Scale Hill on your own...",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nA missão de recuperação é ultrassecreta... Você pode cuidar disso durante uma patrulha ou quando estiver passando pela Colina das Escamas Congeladas por conta própria...",
+        "pt-BR": "[Gorir]\nA missão de recuperação é ultrassecreta... Você pode cuidar disso durante uma patrulha ou quando estiver passando pela Colina das Escamas Congeladas por conta própria...",
         "es-ES": "[Oficial de Suministros Gorir]\nLa misión es ultrasecreta.. Puedes encargarte durante un patrullaje o cuando vayas de paso..."
     },
     "iN4EDg": {
         "en-US": "[Supply Officer Gorir]\nI'll leave it entirely up to you to decide when to take care of it.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nDeixo totalmente a seu critério decidir quando cumprir a missão.",
+        "pt-BR": "[Gorir]\nDeixo totalmente a seu critério decidir quando cumprir a missão.",
         "es-ES": "[Oficial de Suministros Gorir]\nDejaré en tus manos en qué momento quieras hacerlo."
     },
     "id4EDg": {
         "en-US": "[Supply Officer Gorir]\nGood luck, Agent!",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nBoa sorte!",
+        "pt-BR": "[Gorir]\nBoa sorte!",
         "es-ES": "[Oficial de Suministros Gorir]\n¡Buena suerte!"
     },
     "it4EDg": {
         "en-US": "[Supply Officer Gorir]\nWe've received another report that someone left food out again. Will you join us this time too, Agent?",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nRecebemos outra denúncia de que alguém deixou comida lá novamente. Vai nos ajudar desta vez também?",
+        "pt-BR": "[Gorir]\nRecebemos outra denúncia de que alguém deixou comida lá novamente. Vai nos ajudar desta vez também?",
         "es-ES": "[Oficial de Suministros Gorir]\nRecibimos información de que alguien volvió a dejar comida. ¿Te unes a nosotros?"
     },
     "i94EDg": {
@@ -706,72 +706,72 @@
     },
     "jd4EDg": {
         "en-US": "[Supply Officer Gorir]\nI'll leave everything about this mission in your hands again. Good luck, Agent!",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nDesta vez também, deixarei tudo relacionado à missão em suas mãos. Boa sorte!",
+        "pt-BR": "[Gorir]\nDesta vez também, deixarei tudo relacionado à missão em suas mãos. Boa sorte!",
         "es-ES": "[Oficial de Suministros Gorir]\nVoy a dejarlo todo en tus manos.\n¡Buena suerte, agente!"
     },
     "jt4EDg": {
         "en-US": "[Supply Officer Gorir]\nWhat! False information? I almost made a serious mistake. I'll investigate further before assigning the mission.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nO quê?! Informação falsa? Por pouco não cometi um erro grave! Vou investigar melhor antes de designar a missão.",
+        "pt-BR": "[Gorir]\nO quê?! Informação falsa? Por pouco não cometi um erro grave! Vou investigar melhor antes de designar a missão.",
         "es-ES": "[Oficial de Suministros Gorir]\n¡¿Qué?! ¿Información falsa? Estuve a punto de cometer un error. Voy a investigar más antes de asignarte la misión."
     },
     "j94EDg": {
         "en-US": "[Supply Officer Gorir]\nAhaha... The weather sure is warm today. Have a good day, adventurer...",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nAhaha... O clima está tão agradável hoje! Tenha um bom dia, aventureiro!",
+        "pt-BR": "[Gorir]\nAhaha... O clima está tão agradável hoje! Tenha um bom dia, viajante!",
         "es-ES": "[Oficial de Suministros Gorir]\nQué cálido está el clima hoy. ¡Que tengas un buen día!"
     },
     "kN4EDg": {
         "en-US": "Supply Officer Gorir seems to be desperately pretending not to know me. Is there some kind of rule about pretending not to know each other when we're not on a mission?",
-        "pt-BR": "Parece que o Oficial de Suprimentos Gorir está se esforçando ao máximo para fingir que não me conhece. Será que existe alguma regra que nos obriga a fingir que não nos conhecemos quando não estamos em missão?",
+        "pt-BR": "Parece que o Gorir está se esforçando ao máximo para fingir que não me conhece. Será que existe alguma regra que nos obriga a fingir que não nos conhecemos quando não estamos em missão?",
         "es-ES": "El Oficial de Suministros Gorir parece estar esforzándose desesperadamente por fingir que no me conoce. ¿Existirá alguna regla de fingir que no nos conocemos cuando no hay una misión?"
     },
     "kd4EDg": {
         "en-US": "[Supply Officer Gorir]\nI've got a feeling... I've got a feeling...",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nEstou tendo um pressentimento... Estou tendo um pressentimento...",
+        "pt-BR": "[Gorir]\nEstou tendo um pressentimento... Estou tendo um pressentimento...",
         "es-ES": "[Oficial de Suministros Gorir]\nTengo un presentimiento... lo siento venir..."
     },
     "kt4EDg": {
         "en-US": "[Supply Officer Gorir]\nI'll leave everything about this mission entirely in your hands.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nDeixo tudo o que diz respeito a esta missão inteiramente nas suas mãos.",
+        "pt-BR": "[Gorir]\nDeixo tudo o que diz respeito a esta missão inteiramente nas suas mãos.",
         "es-ES": "[Oficial de Suministros Gorir]\nDejaré todo lo que tenga que ver con esta misión en tus manos."
     },
     "k94EDg": {
         "en-US": "[Supply Officer Gorir]\nAh! Call it advice or don't, but the mindset of people who go so far as to do something they're told not to do just to hide something is obvious!",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nAh! Considere isso um conselho ou não, mas é óbvio o que se passa na cabeça de quem faz o que foi proibido só para esconder alguma coisa!",
+        "pt-BR": "[Gorir]\nAh! Considere isso um conselho ou não, mas é óbvio o que se passa na cabeça de quem faz o que foi proibido só para esconder alguma coisa!",
         "es-ES": "[Oficial de Suministros Gorir]\nPuedes tomarlo como un consejo o no. ¡Es obvio cómo piensan los que hacen cosas que saben que no pueden hacer!"
     },
     "lN4EDg": {
         "en-US": "[Supply Officer Gorir]\nThey probably thought, \"No one will see it if I hide it this well,\" and left it somewhere painfully obvious. Good luck, Agent!",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nProvavelmente pensaram: \"Se eu esconder bem assim, ninguém vai ver\", e acabaram deixando tudo num lugar descaradamente óbvio. Boa sorte!",
+        "pt-BR": "[Gorir]\nProvavelmente pensaram: \"Se eu esconder bem assim, ninguém vai ver\", e acabaram deixando tudo num lugar descaradamente óbvio. Boa sorte!",
         "es-ES": "[Oficial de Suministros Gorir]\nSeguro lo escondieron en un lugar obvio pensando que nadie se daría cuenta. Buena suerte."
     },
     "ld4EDg": {
         "en-US": "[Supply Officer Gorir]\nYou're back? Good, Agent! You retrieved the item, of course, right?",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nVoltou? Muito bem! É claro que recuperou o objeto, não é?",
+        "pt-BR": "[Gorir]\nVoltou? Muito bem! É claro que recuperou o objeto, não é?",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Ya regresaste? ¡Bien! Recuperaste el objeto, ¿verdad?"
     },
     "lt4EDg": {
         "en-US": "[Supply Officer Gorir]\nIs that what you're holding now? Hm... That's food from yesterday's rations. Hiding this away... whoever this unidentified person is, they're pretty clever.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nÉ isso que está segurando? Hm... É a comida que foi servida ontem. Esconder isso... Seja quem for essa entidade não identificada, ela é bem esperta.",
+        "pt-BR": "[Gorir]\nÉ isso que está segurando? Hm... É a comida que foi servida ontem. Esconder isso... Seja quem for essa entidade não identificada, ela é bem esperta.",
         "es-ES": "[Oficial de Suministros Gorir]\n¿Eso que tienes en las manos es el objeto? Es la comida que dejaron ayer. Esconde eso... esa entidad sí que es hábil."
     },
     "l94EDg": {
         "en-US": "[Supply Officer Gorir]\nThis is a reward for your Sacrifice and consideration, Agent. Of course, you weren't expecting anything like this. I know exactly how you feel...",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nEsta é uma recompensa pela sua dedicação e consideração. Claro que você não esperava receber nada em troca. Sei bem o que está sentindo...",
+        "pt-BR": "[Gorir]\nEsta é uma recompensa pela sua dedicação e consideração. Claro que você não esperava receber nada em troca. Sei bem o que está sentindo...",
         "es-ES": "[Oficial de Suministros Gorir]\nEsta es una recompensa por tu devoción y consideración. Claro que tú no esperabas algo así. Sé muy bien cómo te sientes..."
     },
     "mN4EDg": {
         "en-US": "[Supply Officer Gorir]\nStill, think of it as a small token from me so I can ask for your help again tomorrow.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nMas considere isso apenas um pequeno gesto meu para poder contar com você amanhã também.",
+        "pt-BR": "[Gorir]\nMas considere isso apenas um pequeno gesto meu para poder contar com você amanhã também.",
         "es-ES": "[Oficial de Suministros Gorir]\nConsidéralo como una pequeña muestra de mi gratitud para poder pedirte ayuda mañana también."
     },
     "md4EDg": {
         "en-US": "[Supply Officer Gorir]\nBut why are you empty-handed? Looks like you misunderstood something, Agent. That can happen during a mission. I'll wait.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nMas por que está de mãos vazias? Parece que você entendeu algo errado. Isso pode acontecer durante uma missão. Vou esperar.",
+        "pt-BR": "[Gorir]\nMas por que está de mãos vazias? Parece que você entendeu algo errado. Isso pode acontecer durante uma missão. Vou esperar.",
         "es-ES": "[Oficial de Suministros Gorir]\n ¿Por qué tienes las manos vacías? Parece que hubo algún malentendido. Puede pasar durante una misión. Te esperaré."
     },
     "mt4EDg": {
         "en-US": "[Supply Officer Gorir]\nDo Not Feed quest error occurred.\nIf the same issue occurs after retrying, please take a screenshot and report it.",
-        "pt-BR": "[Oficial de Suprimentos Gorir]\nOcorreu um erro na missão. Se o problema persistir após tentar novamente, tire uma captura de tela e relate o ocorrido.",
+        "pt-BR": "[Gorir]\nOcorreu um erro na missão. Se o problema persistir após tentar novamente, tire uma captura de tela e relate o ocorrido.",
         "es-ES": "[Oficial de Suministros Gorir]\nSe produjo un error en la misión No alimentar.\nSi el problema persiste, toma una captura de pantalla y repórtalo."
     },
     "m94EDg": {
@@ -791,12 +791,12 @@
     },
     "nt4EDg": {
         "en-US": "It looks like the 「^888888Something^000000」 is lightly covered with dirt. It seems to be moving... this is dirt, right?",
-        "pt-BR": "Parece que o 「^888888Algo^000000」 está levemente coberto de terra. Parece estar se mexendo... Isso é terra mesmo, não é?",
+        "pt-BR": "Parece que ^888888algo^000000 está levemente coberto de terra. Parece estar se mexendo... Isso é terra mesmo, não é?",
         "es-ES": "Parece que ^888888Algo^000000  está ligeramente cubierto de tierra. Se mueve... sí es tierra, ¿no?"
     },
     "n94EDg": {
         "en-US": "Uncover it.",
-        "pt-BR": "Ver o que há embaixo.",
+        "pt-BR": "Descobrir.",
         "es-ES": "Revisar."
     },
     "oN4EDg": {
@@ -806,7 +806,7 @@
     },
     "od4EDg": {
         "en-US": "Right! Something scary might come out of the 「Something」, so let's just leave it alone.",
-        "pt-BR": "Isso mesmo! Pode sair alguma coisa assustadora de「Algo」, então é melhor deixar quieto.",
+        "pt-BR": "É... pode sair alguma coisa assustadora disso aí, então é melhor deixar quieto.",
         "es-ES": "¡Sí! Podría salir algún Algo aterrador es mejor dejarlo como está."
     },
     "ot4EDg": {
@@ -1181,7 +1181,7 @@
     },
     "7N4EDg": {
         "en-US": "[Private Horiryu]\nWill you give me this {0}?",
-        "pt-BR": "[Soldado de 1ª Classe Horiryu]\nVocê me daria esta {0}?",
+        "pt-BR": "[Soldado de 1ª Classe Horiryu]\nVocê me daria a {0}?",
         "es-ES": "[Soldado Horiryu]\n¿Me darías esta {0}?"
     },
     "7d4EDg": {
@@ -1246,7 +1246,7 @@
     },
     "+d4EDg": {
         "en-US": "[Private Horiryu]\nHmm... This feather? Is it a tail feather from something that lives in a humid place? It's flashy enough to make me want it, but... I'd rate its warmth as low.",
-        "pt-BR": "[Soldado de primeira classe Horiryu]\nHum... E esta pena? Será que é uma pena da cauda de alguma criatura que vive em lugares úmidos? É tão vistosa que dá vontade de ficar com ela... Mas, em termos de calor, eu diria que é de nível baixo.",
+        "pt-BR": "[Soldado de 1ª Classe Horiryu]\nHum... E esta pena? Será que é uma pena da cauda de alguma criatura que vive em lugares úmidos? É tão vistosa que dá vontade de ficar com ela... Mas, em termos de calor, eu diria que é de nível baixo.",
         "es-ES": "[Soldado de primera clase Horiryu]\nHmm.. ¿Y esta pluma? ¿Será una pluma de la cola de alguna criatura que vive en lugares húmedos? Es llamativa y me dan ganas de quedármela, pero.. en cuanto a nivel de calidez, diría que es de grado bajo."
     },
     "+t4EDg": {
@@ -1256,7 +1256,7 @@
     },
     "+94EDg": {
         "en-US": "[Private Horiryu]\nHmm... This feather? Is it from something that lives in the desert? I'd rate its warmth as medium.",
-        "pt-BR": "[Soldado de primeira classe Horiryu]\nHum... E esta pena? Será que é de alguma criatura que vive no deserto? Em termos de calor, eu diria que é de nível médio.",
+        "pt-BR": "[Soldado de 1ª Classe Horiryu]\nHum... E esta pena? Será que é de alguma criatura que vive no deserto? Em termos de calor, eu diria que é de nível médio.",
         "es-ES": "[Soldado de primera clase Horiryu]\nHmm.. ¿Y esta pluma? ¿Será de alguna criatura que vive en el desierto? En cuanto a nivel de calidez, diría que es de grado medio."
     },
     "/N4EDg": {

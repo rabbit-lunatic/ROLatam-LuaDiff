@@ -1,4 +1,4 @@
-Config = {StartDate = 20261110, EndDate = 20261207}
+Config = {StartDate = 20261208, EndDate = 20270104}
 Reward = {
 	{
 		1,

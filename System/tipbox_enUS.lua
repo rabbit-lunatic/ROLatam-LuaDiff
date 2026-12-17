@@ -828,6 +828,49 @@ tbl_string = {
 			}
 		}
 	},
+	[90] = {
+		Title = "Check Your Position#coordinates,minimap",
+		Page = {
+			[1] = {
+				[1] = "You can find out exactly where your character currently is.",
+				[2] = "Check the coordinates at the bottom of the minimap, or use the /where command to see the map and coordinates where you are.",
+				[3] = "",
+				[4] = "<TIPBOX>>World Map<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[92] = {
+		Title = "Cards#monster,card,card album,socket,enchant",
+		Page = {
+			[1] = {
+				[1] = "You can obtain cards by hunting monsters, completing quests, or opening boxes that contain items.",
+				[2] = "Double-click an obtained card to see the list of items it can be equipped to. Select the item and the card will be socketed starting from the leftmost empty slot.",
+				[3] = "The equipment must be unequipped, and the locations where a card can be equipped can be checked in the card's item information.",
+				[4] = "",
+				[5] = "<TIPBOX>>Card Removal<INFO>93</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[93] = {
+		Title = "Card Removal#card removal,socket,lubricant,silit pong,malangdo,richard",
+		Page = {
+			[1] = {
+				[1] = "Want to equip a card that is already socketed onto another item? Then don't hesitate and come find me!",
+				[2] = "",
+				[3] = "> Common card removal cost",
+				[4] = "<ITEM>[Premium Lubricant]<INFO>25239</INFO></ITEM>",
+				[5] = "<ITEM>[Regular Lubricant]<INFO>25238</INFO></ITEM>",
+				[6] = "Choose one of these three to remove: the two lubricants above or ^009999[100,000 zeny]^000000. Of course, the Premium Lubricant gives the best success chance.",
+				[7] = "",
+				[8] = "> Boss card removal cost",
+				[9] = "<ITEM>[Silit Pong Bottle]<INFO>6443</INFO></ITEM>",
+				[10] = "",
+				[11] = "For details, consult <NAVI>[Richard]<INFO>malangdo,220,160,0,101,0</INFO></NAVI> in Malangdo."
+			}
+		}
+	},
 	[96] = {
 		Title = "Trait Status#stat,status",
 		Page = {
@@ -1164,6 +1207,45 @@ tbl_string = {
 				[8] = "<TIPBOX>>Effect Settings<INFO>143</INFO></TIPBOX>",
 				[9] = "<TIPBOX>>Game Options Window<INFO>32</INFO></TIPBOX>",
 				[10] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[900] = {
+		Title = "World Map#map",
+		Page = {
+			[1] = {
+				[1] = "Click ^4d4dff'View World'^000000 in the menu icon or use the shortcut ^4d4dffCtrl + `^000000 to see the world map. You can also open it with the button at the bottom right of the minimap.",
+				[2] = "^663399◈Check the monster box on the world map or press the Tab key to see the monster level distribution of the field.^000000",
+				[3] = "",
+				[4] = "<TIPBOX>>World Move<INFO>901</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>Navigation<INFO>902</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>Check Your Position<INFO>90</INFO></TIPBOX>",
+				[7] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[901] = {
+		Title = "World Move",
+		Page = {
+			[1] = {
+				[1] = "On the world map, select the region you want to go to and use ^4d4dffNavigation^000000 to travel directly, or use a ^4d4dffWorld Move Ticket or specific currency^000000 to move instantly. Travel between cities is available through transport services such as Kafra and airships. You can check available routes between cities on the world map.",
+				[2] = "",
+				[3] = "<TIPBOX>>World Map<INFO>900</INFO></TIPBOX>",
+				[4] = "<TIPBOX>>Navigation<INFO>902</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
+			}
+		}
+	},
+	[902] = {
+		Title = "Navigation#navigation,hunting ground,npc,mob,monster,search",
+		Page = {
+			[1] = {
+				[1] = "You can select the region you want to go to directly on the world map, or activate Navigation from the menu icon to get route guidance to the place you want to go.",
+				[2] = "Use the Navigation search to find fields, monsters, specific NPCs and more.",
+				[3] = "",
+				[4] = "<TIPBOX>>World Map<INFO>900</INFO></TIPBOX>",
+				[5] = "<TIPBOX>>World Move<INFO>901</INFO></TIPBOX>",
+				[6] = "<TIPBOX>>View Tip List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -1639,10 +1721,10 @@ tbl_string = {
 		}
 	},
 	[4111] = {
-		Title = "Ep17.2 Automatic Series",
+		Title = "Ep17.2 Automatron Series",
 		Page = {
 			[1] = {
-				[1] = "You can exchange <ITEM>[Varmundt Ticket]<INFO>1000103</INFO></ITEM> and <ITEM>[Cor Core]<INFO>1000104</INFO></ITEM>, obtained while progressing through the episode, for various useful items at the Varmundt Mansion inn.",
+				[1] = "You can exchange <ITEM>[Varmeal Ticket]<INFO>1000103</INFO></ITEM> and <ITEM>[Magic Soapstone]<INFO>1000104</INFO></ITEM>, obtained while progressing through the episode, for various useful items at the Varmundt Mansion inn.",
 				[2] = "",
 				[3] = "^663399§Exchange Location^000000",
 				[4] = "»<NAVI>[Yeoncheong]<INFO>ba_in01,87,383,0,101,0</INFO></NAVI> Automatic Armor Exchange",
@@ -3938,26 +4020,31 @@ tbl_string = {
 		Page = {
 			[1] = {
 				[1] = "Collect Fantasy Book Completion Card, Fantasy Book Bookmark, and the characters' belongings to exchange them for Minimi character automata.",
-				[2] = "",
+				[2] = " ",
 				[3] = "^663399§Exchange Location^000000",
-				[4] = "><NAVI>[Special Souvenir Exchange Agent]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
-				[5] = "",
+				[4] = "<NAVI>[Exchange Agent]<INFO>prt_elib,29,46,0,101,0</INFO></NAVI>",
+				[5] = " ",
 				[6] = "^663399§Minimi List^000000",
-				[7] = "<ITEM>[Costume Agnes Minimi]<INFO>410145</INFO></ITEM>",
-				[8] = "<TIPBOX>>The Golden-Spoon Young Lady Wants to Live Quietly.<INFO>4300</INFO></TIPBOX>",
-				[9] = "",
-				[10] = "<ITEM>[Costume Debris Minimi]<INFO>410146</INFO></ITEM>",
-				[11] = "<TIPBOX>>Easy Ornamental Plant Growing for Everyone (Practical Edition)<INFO>4303</INFO></TIPBOX>",
-				[12] = "",
-				[13] = "<ITEM>[Costume Elena Bolkova Minimi]<INFO>410147</INFO></ITEM>",
-				[14] = "<TIPBOX>>Elena Bolkova, The Great Flame<INFO>4302</INFO></TIPBOX>",
-				[15] = "",
-				[16] = "<ITEM>[Costume Eisen Werner Minimi]<INFO>410149</INFO></ITEM>",
-				[17] = "<ITEM>[Costume AI Navi Minimi]<INFO>400280</INFO></ITEM>",
-				[18] = "<TIPBOX>>A Scientist's Escape Record<INFO>4301</INFO></TIPBOX>",
-				[19] = "",
-				[20] = "<TIPBOX>>View Fantasy Experience Collection<INFO>4299</INFO></TIPBOX>",
-				[21] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
+				[7] = "<TIPBOX>>The Golden-Spoon Young<INFO>4300</INFO></TIPBOX>",
+				[8] = "<TIPBOX>Lady Wants to Live Quietly.<INFO>4300</INFO></TIPBOX>",
+				[9] = "<ITEM>[Costume Agnes Minimi]<INFO>410145</INFO></ITEM>",
+				[10] = " ",
+				[11] = "<TIPBOX>>Easy Ornamental Plant<INFO>4303</INFO></TIPBOX>",
+				[12] = "<TIPBOX>Growing for Everyone<INFO>4303</INFO></TIPBOX>",
+				[13] = "<TIPBOX>(Practical Edition)<INFO>4303</INFO></TIPBOX>",
+				[14] = "<ITEM>[Costume Debris Minimi]<INFO>410146</INFO></ITEM>",
+				[15] = " ",
+				[16] = "<TIPBOX>>Elena Bolkova, The Great Flame<INFO>4302</INFO></TIPBOX>",
+				[17] = "<ITEM>[Costume Elena Bolkova Minimi]<INFO>410147</INFO></ITEM>",
+				[18] = "<ITEM>[Costume Elumina Minimi]<INFO>410148</INFO></ITEM>",
+				[19] = " ",
+				[20] = "<TIPBOX>>A Scientist's Escape Record<INFO>4301</INFO></TIPBOX>",
+				[21] = "<ITEM>[Costume Eisen Werner Minimi]<INFO>410149</INFO></ITEM>",
+				[22] = "<ITEM>[Costume AI Navi Minimi]<INFO>400280</INFO></ITEM>",
+				[23] = " ",
+				[24] = "<TIPBOX>>View Fantasy<INFO>4299</INFO></TIPBOX>",
+				[25] = "<TIPBOX>Experience Collection<INFO>4299</INFO></TIPBOX>",
+				[26] = "<TIPBOX>>View Tips List<INFO>1000</INFO></TIPBOX>"
 			}
 		}
 	},
@@ -7157,7 +7244,7 @@ tbl_string = {
 		}
 	},
 	[9126] = {
-		Title = "About the Illusion Research Team#Illusion",
+		Title = "About the Illusion Investigation Team#Illusion",
 		Page = {
 			[1] = {
 				[1] = "The Illusion Research Team, dedicated to investigating Illusions, has finally been established.",

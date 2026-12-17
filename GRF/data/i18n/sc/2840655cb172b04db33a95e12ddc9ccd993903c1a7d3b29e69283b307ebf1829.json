@@ -1,0 +1,62 @@
+{
+    "4EU6Dg": {
+        "en-US": "test_showimage",
+        "pt-BR": "test_showimage",
+        "es-ES": "test_showimage"
+    },
+    "4UU6Dg": {
+        "en-US": "choose one",
+        "pt-BR": "choose one",
+        "es-ES": "choose one"
+    },
+    "4kU6Dg": {
+        "en-US": "test1",
+        "pt-BR": "test1",
+        "es-ES": "test1"
+    },
+    "40U6Dg": {
+        "en-US": "test2",
+        "pt-BR": "test2",
+        "es-ES": "test2"
+    },
+    "5EU6Dg": {
+        "en-US": "clear image",
+        "pt-BR": "clear image",
+        "es-ES": "clear image"
+    },
+    "5UU6Dg": {
+        "en-US": "Fantasy Book-001",
+        "pt-BR": "Fantasy Book-001",
+        "es-ES": "Fantasy Book-001"
+    },
+    "5kU6Dg": {
+        "en-US": "<FONT SIZE = 15><B>The Lady Born with a Silver Spoon</B></FONT>\n<FONT SIZE = 15><B>Wants to Live in Peace</B></FONT>",
+        "pt-BR": "<FONT SIZE = 15><B>The Lady Born with a Silver Spoon</B></FONT>\n<FONT SIZE = 15><B>Wants to Live in Peace</B></FONT>",
+        "es-ES": "<FONT SIZE = 15><B>The Lady Born with a Silver Spoon</B></FONT>\n<FONT SIZE = 15><B>Wants to Live in Peace</B></FONT>"
+    },
+    "50U6Dg": {
+        "en-US": "By Spica Nerius",
+        "pt-BR": "By Spica Nerius",
+        "es-ES": "By Spica Nerius"
+    },
+    "6EU6Dg": {
+        "en-US": "^4D4DFF#royalcourt #plotdriven #mystery^000000",
+        "pt-BR": "^4D4DFF#royalcourt #plotdriven #mystery^000000",
+        "es-ES": "^4D4DFF#royalcourt #plotdriven #mystery^000000"
+    },
+    "6UU6Dg": {
+        "en-US": "[Ink]\nHi! You were in the middle of reading <The Lady Born with a Silver Spoon Wants to Live in Peace>. Would you like to continue reading?",
+        "pt-BR": "[Ink]\nHi! You were in the middle of reading <The Lady Born with a Silver Spoon Wants to Live in Peace>. Would you like to continue reading?",
+        "es-ES": "[Ink]\nHi! You were in the middle of reading <The Lady Born with a Silver Spoon Wants to Live in Peace>. Would you like to continue reading?"
+    },
+    "6kU6Dg": {
+        "en-US": "image off",
+        "pt-BR": "image off",
+        "es-ES": "image off"
+    },
+    "60U6Dg": {
+        "en-US": "clear image",
+        "pt-BR": "clear image",
+        "es-ES": "clear image"
+    }
+}

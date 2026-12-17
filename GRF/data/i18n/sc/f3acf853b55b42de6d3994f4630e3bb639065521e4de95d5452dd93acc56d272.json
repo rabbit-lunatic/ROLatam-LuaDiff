@@ -7,12 +7,12 @@
     "ASChBw": {
         "en-US": "[Someone crazy about Juno]\nYuno~ Visit Juno~ If you were born as a human, go to Juno~ If you have come to Schwartzwald, go to Juno~ If you are breathing, go to Juno~",
         "pt-BR": "[Alguém louco por Juno]\nJuno! Visite Juno! Se você nasceu um ser humano, vá para Juno! Se você veio de Schwartzwald, vá para Juno! Se você respira, vá para Juno!",
-        "es-ES": "[Alguien que adora Juno]\nJuno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwarzwald, ve a Juno~. Si respiras, ve a Juno~."
+        "es-ES": "[Alguien que adora Juno]\nJuno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwartzwald, ve a Juno~. Si respiras, ve a Juno~."
     },
     "AiChBw": {
         "en-US": "[???]\nJuno~ Visit Juno~ If you were born as a human, go to Juno~ If you have come to Schwartzwald, go to Juno~ If you are breathing, go to Juno~",
         "pt-BR": "[???]\nJuno! Visite Juno! Se você nasceu um ser humano, vá para Juno! Se você veio de Schwartzwald, vá para Juno! Se respira, vá para Juno!",
-        "es-ES": "[¿¿¿???]\nJuno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwarzwald, ve a Juno~. Si respiras, ve a Juno~."
+        "es-ES": "[¿¿¿???]\nJuno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwartzwald, ve a Juno~. Si respiras, ve a Juno~."
     },
     "AyChBw": {
         "en-US": "[{0}]\nThey told me to meet the agent of the Secret Wings. Could it be that person? Well, by no means...",
@@ -217,7 +217,7 @@
     "KyChBw": {
         "en-US": "[Leizi]\nHave you heard of the mercenary revolt in Schwartzwald?",
         "pt-BR": "[Nalandro]\nVocê já ouviu falar da Rebelião Mercenária em Schwartzwald?",
-        "es-ES": "[Lazy]\n¿Has oído hablar de la revuelta de los mercenarios en Schwarzwald?"
+        "es-ES": "[Lazy]\n¿Has oído hablar de la revuelta de los mercenarios en Schwartzwald?"
     },
     "LCChBw": {
         "en-US": "[Leizi]\nTo tell you briefly, the mercenaries were used as a garrison of the republic. But as the republic developed a Guardian, they were about to be abandoned. Then the mercenaries rose in revolt and were nearly annihilated.",
@@ -562,7 +562,7 @@
     "cCChBw": {
         "en-US": "Juno~ Visit Juno~ If you were born as a human, go to Juno~ If you have come to Schwartzwald, go to Juno~ If you are breathing, go to Juno~",
         "pt-BR": "Visite Juno! Se você respira, vá para Juno!",
-        "es-ES": "Juno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwarzwald, ve a Juno~. Si respiras, ve a Juno~."
+        "es-ES": "Juno~. Visita Juno~. Si naciste como humano, ve a Juno~. Si viniste a Schwartzwald, ve a Juno~. Si respiras, ve a Juno~."
     },
     "cSChBw": {
         "en-US": "[{0}]\nDon't they normally choose a resort like Comodo for golden years?",
@@ -2367,7 +2367,7 @@
     "2SGhBw": {
         "en-US": "[Leizi]\nThis person is an adventurer who settled various problems of the continent, including Schwartzwald. The adventurer is currently under the protection of Rune Midgard Kingdom, {0}.",
         "pt-BR": "[Nalandro]\nEssa pessoa é um viajante que resolveu diversos problemas do continente, incluindo Schwartzwald. Ela está sob a proteção do Reino de Rune-Midgard no momento, {0}",
-        "es-ES": "[Lazy]\nEsta persona es un trotamundos que solucionó varios problemas del continente, incluido Schwarzwald. El trotamundos actualmente tiene la protección del reino de Rune-Midgarts, {0}"
+        "es-ES": "[Lazy]\nEsta persona es un trotamundos que solucionó varios problemas del continente, incluido Schwartzwald. El trotamundos actualmente tiene la protección del reino de Rune-Midgarts, {0}"
     },
     "2iGhBw": {
         "en-US": "{0}? You must be that person in the royal palace in Rune Midgard...",
@@ -2702,7 +2702,7 @@
     "HCKhBw": {
         "en-US": "[Leizi]\nWith the cooperation of Schwartzwald President and Rune Midgard Kingdom, you can now use the power of the adventurer.",
         "pt-BR": "[Nalandro]\nCom a cooperação entre o Presidente de Schwartzwald e o Reino de Rune-Midgard, agora você tem o poder de um aventureiro.",
-        "es-ES": "[Lazy]\nCon la cooperación del presidente de Schwarzwald y del reino de Rune-Midgarts, ahora pueden contar con el poder del trotamundos."
+        "es-ES": "[Lazy]\nCon la cooperación del presidente de Schwartzwald y del reino de Rune-Midgarts, ahora pueden contar con el poder del trotamundos."
     },
     "HSKhBw": {
         "en-US": "Although you don't trust me, please trust the adventurer!",
@@ -2877,7 +2877,7 @@
     "PyKhBw": {
         "en-US": "[Leizi]\nIf this works well. you'll be free to work in Schwartzwald and Rune Midgard.",
         "pt-BR": "[Nalandro]\nSe tudo correr bem, vocês serão livres para trabalhar em Schwartzwald e Rune-Midgard.",
-        "es-ES": "[Lazy]\nSi esto sale bien, podrás trabajar en Schwarzwald y Rune-Midgarts."
+        "es-ES": "[Lazy]\nSi esto sale bien, podrás trabajar en Schwartzwald y Rune-Midgarts."
     },
     "QCKhBw": {
         "en-US": "[Leizi]\nLook at this place. It's just a tiny shop. Can you call it headquarters? Don't you want to reclaim your glory?",

@@ -328,9 +328,9 @@ mapTbl_string = {
 		}
 	},
 	["1@jorchs.rsw"] = {
-		displayName = "Ninho da Serpente Caótico",
+		displayName = "Ninho Caótico da Serpente",
 		signName = {
-			mainTitle = "Ninho da Serpente Caótico"
+			mainTitle = "Ninho Caótico"
 		}
 	},
 	["1@jorlab.rsw"] = {
@@ -525,9 +525,9 @@ mapTbl_string = {
 		}
 	},
 	["1@spa2.rsw"] = {
-		displayName = "Túmulo do Arrependimento",
+		displayName = "Mausoléu das Mágoas",
 		signName = {
-			mainTitle = "Túmulo do Arrependimento"
+			mainTitle = "Mausoléu das Mágoas"
 		}
 	},
 	["1@sthb.rsw"] = {
@@ -602,24 +602,24 @@ mapTbl_string = {
 		signName = {mainTitle = "Sala Final"}
 	},
 	["1@vrcas.rsw"] = {
-		displayName = "Livro de Ilusões - Palácio Lilium",
+		displayName = "Livros Fantásticos - Palácio Lilium",
 		signName = {
 			mainTitle = "Palácio Lilium",
-			subTitle = "Livro de Ilusões - 001"
+			subTitle = "Livro Fantástico - 001"
 		}
 	},
 	["1@vrev.rsw"] = {
-		displayName = "Livro de Ilusões - Laboratório Secreto de Amicitia",
+		displayName = "Livros Fantásticos - Laboratório Secreto",
 		signName = {
-			mainTitle = "Laboratório Secreto de Amicitia",
-			subTitle = "Livro de Ilusões - 003"
+			mainTitle = "Laboratório Secreto",
+			subTitle = "Livro Fantástico - 003"
 		}
 	},
 	["1@vrgen.rsw"] = {
-		displayName = "Livro de Ilusões - Laboratório de Genetic",
+		displayName = "Livros Fantásticos - Guilda dos Bioquímicos",
 		signName = {
-			mainTitle = "Laboratório de Genetic",
-			subTitle = "Livro de Ilusões - 004"
+			mainTitle = "Guilda dos Bioquímicos",
+			subTitle = "Livro Fantástico - 004"
 		}
 	},
 	["1@vrsn.rsw"] = {
@@ -1253,6 +1253,9 @@ mapTbl_string = {
 		signName = {
 			mainTitle = "Usina Mágica II"
 		}
+	},
+	["ba_void.rsw"] = {
+		displayName = "Mansão Destruída"
 	},
 	["bat_a01.rsw"] = {
 		displayName = "Desfiladeiro Tierra",
@@ -2494,7 +2497,7 @@ mapTbl_string = {
 	["icas_in.rsw"] = {
 		displayName = "Interior do Castelo de Gelo",
 		signName = {
-			mainTitle = "Interior do Castelo de Gelo"
+			mainTitle = "Interior de Issgard"
 		}
 	},
 	["ice_d03_i.rsw"] = {
@@ -2529,10 +2532,10 @@ mapTbl_string = {
 		}
 	},
 	["icecastle.rsw"] = {
-		displayName = "Castelo de Gelo de Isgard",
+		displayName = "Castelo de Gelo de Issgard",
 		signName = {
 			mainTitle = "Castelo de Gelo",
-			subTitle = "Isgard"
+			subTitle = "Issgard"
 		}
 	},
 	["in_hunter.rsw"] = {
@@ -2930,64 +2933,64 @@ mapTbl_string = {
 		displayName = "Teste dos Bruxos"
 	},
 	["jor_ab01.rsw"] = {
-		displayName = "Poço Abandonado 1º Andar",
+		displayName = "Poço Abandonado (1)",
 		signName = {
-			mainTitle = "Poço Abandonado 1º Andar"
+			mainTitle = "Poço Abandonado (1)"
 		}
 	},
 	["jor_ab02.rsw"] = {
-		displayName = "Poço Abandonado 2º Andar",
+		displayName = "Poço Abandonado (2)",
 		signName = {
-			mainTitle = "Poço Abandonado 2º Andar"
+			mainTitle = "Poço Abandonado (2)"
 		}
 	},
 	["jor_back1.rsw"] = {
 		displayName = "Colina de Escamas Congeladas",
 		signName = {
-			mainTitle = "Colina de Escamas Congeladas"
+			mainTitle = "Colina Congelada"
 		}
 	},
 	["jor_back2.rsw"] = {
 		displayName = "Planície de Escamas Congeladas",
 		signName = {
-			mainTitle = "Planície de Escamas Congeladas"
+			mainTitle = "Planície Congelada"
 		}
 	},
 	["jor_back3.rsw"] = {
 		displayName = "Geleira de Escamas Congeladas",
 		signName = {
-			mainTitle = "Geleira de Escamas Congeladas"
+			mainTitle = "Escamas Congeladas"
 		}
 	},
 	["jor_dun01.rsw"] = {
-		displayName = "Calor do Deus Serpente 1º Andar",
+		displayName = "Interior da Serpente (1)",
 		signName = {
-			mainTitle = "Calor do Deus Serpente 1º Andar"
+			mainTitle = "Interior da Serpente (1)"
 		}
 	},
 	["jor_dun02.rsw"] = {
-		displayName = "Calor do Deus Serpente 2º Andar",
+		displayName = "Interior da Serpente (2)",
 		signName = {
-			mainTitle = "Calor do Deus Serpente 2º Andar"
+			mainTitle = "Interior da Serpente (2)"
 		}
 	},
 	["jor_dun03.rsw"] = {
 		displayName = "Interior do Ninho da Serpente",
 		signName = {
-			mainTitle = "Interior do Ninho da Serpente"
+			mainTitle = "Interior do Ninho"
 		}
 	},
 	["jor_nest.rsw"] = {
 		displayName = "Ninho da Serpente",
 		signName = {
 			mainTitle = "Ninho da Serpente",
-			subTitle = "Esconderijo dos Regan"
+			subTitle = "Esconderijo dos Rgan"
 		}
 	},
 	["jor_que.rsw"] = {
-		displayName = "Calor Abandonado do Deus Serpente",
+		displayName = "Interior do Ninho Abandonado",
 		signName = {
-			mainTitle = "Calor Abandonado do Deus Serpente"
+			mainTitle = "Ninho Abandonado"
 		}
 	},
 	["jor_tail.rsw"] = {
@@ -6278,6 +6281,20 @@ mapTbl_string = {
 		displayName = "Arena Fantasma (4)",
 		signName = {
 			mainTitle = "Arena Fantasma (4)"
+		}
+	},
+	["vr_cas.rsw"] = {
+		displayName = "Livros Fantásticos - Palácio Lilium",
+		signName = {
+			mainTitle = "Palácio Lilium",
+			subTitle = "Livro Fantástico - 001"
+		}
+	},
+	["vr_gen.rsw"] = {
+		displayName = "Livros Fantásticos - Laboratório de Genetic",
+		signName = {
+			mainTitle = "Laboratório Secreto",
+			subTitle = "Livro Fantástico - 004"
 		}
 	},
 	["wizard_1-1.rsw"] = {

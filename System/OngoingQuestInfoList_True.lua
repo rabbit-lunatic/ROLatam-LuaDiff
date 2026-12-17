@@ -43173,25 +43173,25 @@ QuestInfoList = {
 		Summary = "Colete 10x Floco Mágico de Neve e 1x Cenoura."
 	},
 	[14854] = {
-		Title = "A Sensação de Frio Persiste",
+		Title = "[Espera] Criação do Buquê de Flores de Neve",
 		Description = {
 			"O efeito do Floco Mágico de Neve permanece. Volte depois do amanhecer."
 		},
-		Summary = "Em espera"
+		Summary = "Reinicia às 04:00"
 	},
 	[14855] = {
-		Title = "Sobrevivendo ao Inverno Quente",
+		Title = "Doação de Algodão",
 		Description = {
 			"Enfeites de neve para crianças de regiões quentes! Roupas quentes de algodão para crianças de regiões frias! Doe 10x Algodão Quentinho."
 		},
 		Summary = "Doe 10x Algodão Quentinho."
 	},
 	[14856] = {
-		Title = "Embalando Algodão",
+		Title = "[Espera] Doação de Algodão",
 		Description = {
 			"O Algodão Quentinho está sendo embrulhado. Parece que só terminarão ao amanhecer, portanto, volte depois desse horário."
 		},
-		Summary = "Em espera"
+		Summary = "Reinicia às 04:00"
 	},
 	[14857] = {
 		Title = "Soletrando",
@@ -43234,11 +43234,11 @@ QuestInfoList = {
 		Summary = "Colete os Cartões que formam: FLOWER."
 	},
 	[14861] = {
-		Title = "A troca de cartões é feita uma vez por dia",
+		Title = "[Espera] Soletrando",
 		Description = {
 			"A troca de cartões do alfabeto é feita uma vez por dia. Está bem? Por favor, volte depois do amanhecer."
 		},
-		Summary = "Em espera"
+		Summary = "Reinicia às 04:00"
 	},
 	[14958] = {
 		Title = "O guardião da caverna Nyail",
@@ -47666,7 +47666,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, a Grande Chama - Primeira Leitura",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Começou a ler ?Elena Bolkova, a Grande Chama? de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> pela primeira vez. Termine a leitura e encontre Ink, a Fada do Índice."
+			"Começou a ler [Elena Bolkova, a Grande Chama] de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> pela primeira vez. Termine a leitura e encontre Ink, a Fada do Índice."
 		},
 		Summary = "Primeira leitura de Livro de Ilusões concluída"
 	},
@@ -47674,7 +47674,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, a Grande Chama - Em espera",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"?Elena Bolkova, a Grande Chama? de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> só pode ser lido uma vez por dia. Mesmo que queira lê-lo novamente, será preciso esperar um pouco mais."
+			"[Elena Bolkova, a Grande Chama] de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI> só pode ser lido uma vez por dia. Mesmo que queira lê-lo novamente, será preciso esperar um pouco mais."
 		},
 		Summary = "Reinicia às 04h",
 		CoolTimeQuest = 1
@@ -47683,7 +47683,7 @@ QuestInfoList = {
 		Title = "Elena Bolkova, a Grande Chama",
 		IconName = "ico_vr.bmp",
 		Description = {
-			"Começou a ler ?Elena Bolkova, a Grande Chama? de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Termine a leitura e encontre Ink, a Fada do Índice."
+			"Começou a ler [Elena Bolkova, a Grande Chama] de <NAVI>[Livro de Ilusões]<INFO>prt_elib,54,53,0,101,0</INFO></NAVI>. Termine a leitura e encontre Ink, a Fada do Índice."
 		},
 		Summary = "Leitura de Livro de Ilusões concluída"
 	},
@@ -48896,7 +48896,7 @@ QuestInfoList = {
 			"Você só pode trocar cartões uma vez por dia, entendeu? Então, volte depois do amanhecer!",
 			"- <NAVI>[Twinkle]<INFO>aldebaran,217,212,0,101,0</INFO></NAVI>"
 		},
-		Summary = "Reinicia às 4h da manhã.",
+		Summary = "Reinicia às 04:00",
 		CoolTimeQuest = 1
 	},
 	[17396] = {
@@ -49920,7 +49920,7 @@ QuestInfoList = {
 		Title = "Concurso de Bonecos de Neve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Ajude os participantes do <NAVI>[Concurso]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> com seus Bonecos de Neve."
+			"Ajude os participantes do [<NAVI>Concurso<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>] com seus Bonecos de Neve."
 		},
 		Summary = "Fale com Krem."
 	},
@@ -49928,7 +49928,7 @@ QuestInfoList = {
 		Title = "Concurso de Bonecos de Neve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Encontre Sally <NAVI>[nesse lugar]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI> e converse com ela."
+			"Encontre Sally <NAVI>[nesse lugar]<INFO>aldebaran,179,159,0,101,0</INFO></NAVI>, e converse com ela."
 		},
 		Summary = "Fale com Sally."
 	},
@@ -49936,7 +49936,7 @@ QuestInfoList = {
 		Title = "Concurso de Bonecos de Neve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Volte a falar com <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> no local do evento."
+			"Volte a falar com <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>, no local do evento."
 		},
 		Summary = "Fale com Krem."
 	},
@@ -49992,9 +49992,9 @@ QuestInfoList = {
 		Title = "[Espera] Concurso de Bonecos de Neve",
 		IconName = "ico_ev.bmp",
 		Description = {
-			"Volte a falar com <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI> quando o sol raiar."
+			"Quando o sol raiar, volte a falar com <NAVI>[Krem]<INFO>aldebaran,122,112,0,101,0</INFO></NAVI>."
 		},
-		Summary = "Reinicia às 04:00 (UTC-3)",
+		Summary = "Reinicia às 04:00",
 		CoolTimeQuest = 1
 	},
 	[17606] = {
@@ -50537,6 +50537,382 @@ QuestInfoList = {
 		IconName = "ico_ev.bmp",
 		Description = {""},
 		Summary = ""
+	},
+	[17956] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Você iniciou a experiência 'A Jovem Nobre de Berço de Ouro Quer Viver em Paz' de <NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>. Encontre <NAVI>[Ink]<INFO>vr_cas,83,73,0,101,0</INFO></NAVI> no jardim e ouça as instruções."
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17957] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Vamos conversar com <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>, que participará com você da experiência do Livro de Ilusões."
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17958] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,83,69,0,101,0</INFO></NAVI> vai explicar o incidente que Agnes teria sofrido."
+		},
+		Summary = "Fale com Seraphina"
+	},
+	[17959] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"O Rei está procurando Agnes. Vamos seguir a orientação de <NAVI>[Seraphina]<INFO>vr_cas,51,335,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Orientação de Seraphina"
+	},
+	[17960] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"O grupo de aventureiros veio ter uma audiência com o <NAVI>[Rei]<INFO>vr_cas,236,220,0,101,0</INFO></NAVI>, que procura Agnes. Qual será o motivo?"
+		},
+		Summary = "Audiência com o Rei"
+	},
+	[17961] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Blue]<INFO>vr_cas,236,223,0,101,0</INFO></NAVI>, que chegou durante a audiência, relata um assunto urgente ao Rei. Parece ser uma notícia sinistra..."
+		},
+		Summary = "Notícia Sinistra"
+	},
+	[17962] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,240,222,0,101,0</INFO></NAVI>, que ouviu a conversa do Rei, está com os olhos brilhando. O que será que ela está pensando?"
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17963] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quer saber o que aconteceu na biblioteca. Ela precisa da orientação de <NAVI>[Selkine]<INFO>vr_cas,49,340,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Até Selkine"
+	},
+	[17964] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes e o aventureiro decidiram ir à <NAVI>[Biblioteca]<INFO>vr_cas,348,54,0,101,0</INFO></NAVI>, onde o incidente ocorreu."
+		},
+		Summary = "À biblioteca"
+	},
+	[17965] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Você encontrou <NAVI>[Blue]<INFO>vr_cas,341,51,0,101,0</INFO></NAVI>, que investigava o incidente na biblioteca. Algo parece ter irritado Blue..."
+		},
+		Summary = "Fale com Blue"
+	},
+	[17966] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"O banquete finalmente começou. <NAVI>[Agnes]<INFO>vr_cas,108,222,0,101,0</INFO></NAVI> decidiu comparecer ao banquete. Vamos escoltar Agnes."
+		},
+		Summary = "Ao salão de banquetes"
+	},
+	[17967] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quer obter informações de <NAVI>[Outras Pessoas]<INFO>vr_cas,104,232,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escutar Conversa 01"
+	},
+	[17968] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quer obter informações de <NAVI>[Outras Pessoas]<INFO>vr_cas,79,242,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escutar Conversa 02"
+	},
+	[17969] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Agnes quer obter informações de <NAVI>[Outras Pessoas]<INFO>vr_cas,85,227,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Escutar Conversa 03"
+	},
+	[17970] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"O <NAVI>[Rei]<INFO>vr_cas,94,247,0,101,0</INFO></NAVI> compareceu ao banquete. Agnes vai ao encontro do Rei."
+		},
+		Summary = "Ao Rei"
+	},
+	[17971] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Um indivíduo suspeito apareceu durante o banquete. <NAVI>[Agnes]<INFO>vr_cas,92,245,0,101,0</INFO></NAVI> demonstra curiosidade."
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17972] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Com a confusão causada pelo indivíduo suspeito durante o banquete, todos os convidados ilustres se refugiaram na <NAVI>[Sala dos Cavaleiros]<INFO>vr_cas,261,87,0,101,0</INFO></NAVI>."
+		},
+		Summary = "À sala dos Cavaleiros"
+	},
+	[17973] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar ao <NAVI>[Rei]<INFO>vr_cas,261,93,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Fale com o Rei"
+	},
+	[17974] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,251,77,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 01"
+	},
+	[17975] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,243,100,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 02"
+	},
+	[17976] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,251,94,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 03"
+	},
+	[17977] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes quer ir ao <NAVI>[Salão de Banquetes]<INFO>vr_cas,104,242,0,101,0</INFO></NAVI>. Vamos escoltar Agnes até o salão de jantar."
+		},
+		Summary = "Ao salão de banquetes"
+	},
+	[17978] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,88,238,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 04"
+	},
+	[17979] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,76,234,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 05"
+	},
+	[17980] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,87,218,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 06"
+	},
+	[17981] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes quer ir ao <NAVI>[Salão de Jantar]<INFO>vr_cas,385,138,0,101,0</INFO></NAVI>. Vamos escoltar Agnes até o salão de jantar."
+		},
+		Summary = "Ao salão de jantar"
+	},
+	[17982] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,368,149,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 07"
+	},
+	[17983] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,380,152,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 08"
+	},
+	[17984] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,377,130,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 09"
+	},
+	[17985] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Para investigar o incidente, Agnes decide perguntar a <NAVI>[Outras Pessoas]<INFO>vr_cas,361,124,0,101,0</INFO></NAVI> sobre o que a deixou curiosa."
+		},
+		Summary = "Investigação 10"
+	},
+	[17986] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Ao ouvir que há algo importante no <NAVI>[Aposento Reservado]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI>, Agnes decide ir até lá."
+		},
+		Summary = "Ao aposento reservado"
+	},
+	[17987] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Vamos investigar o <NAVI>[Aposento Reservado]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> com Agnes e procurar pistas."
+		},
+		Summary = "Investigar aposento reservado"
+	},
+	[17988] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Uma carta foi encontrada no aposento reservado. Os olhos de <NAVI>[Agnes]<INFO>vr_cas,330,338,0,101,0</INFO></NAVI> estão brilhando."
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17989] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Enquanto conversava com Agnes, <NAVI>[Selkine]<INFO>vr_cas,332,336,0,101,0</INFO></NAVI> veio procurá-lo. O que será?"
+		},
+		Summary = "Fale com Selkine"
+	},
+	[17990] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Selkine avisou que a <NAVI>[Reunião da Corte]<INFO>vr_cas,93,293,0,101,0</INFO></NAVI> vai começar. Vamos participar o quanto antes."
+		},
+		Summary = "Participar da Reunião da Corte"
+	},
+	[17991] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> contestou as palavras de Seraphina. O que será que ela vai dizer?"
+		},
+		Summary = "Declaração de Agnes"
+	},
+	[17992] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Seraphina]<INFO>vr_cas,94,287,0,101,0</INFO></NAVI> começou a falar para esclarecer as suspeitas."
+		},
+		Summary = "Declaração de Seraphina"
+	},
+	[17993] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"<NAVI>[Agnes]<INFO>vr_cas,91,291,0,101,0</INFO></NAVI> parece feliz por ter resolvido o caso. Vamos conversar com Agnes."
+		},
+		Summary = "Fale com Agnes"
+	},
+	[17994] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Depois de resolver o caso, Agnes decide descansar no <NAVI>[Jardim]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Ao jardim"
+	},
+	[17995] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"<NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>",
+			"Depois de capturar o ladrão que revelou sua verdadeira identidade, vamos relatar a <NAVI>[Agnes]<INFO>vr_cas,79,72,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Levi capturado"
+	},
+	[17996] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz - Em espera",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Após o amanhecer, será possível reler 'A Jovem Nobre de Berço de Ouro Quer Viver em Paz' em <NAVI>[Livro de Ilusões-001]<INFO>prt_elib,51,61,0,101,0</INFO></NAVI>. Volte novamente depois disso."
+		},
+		Summary = "Reinicia às 04h",
+		CoolTimeQuest = 1
+	},
+	[17997] = {
+		Title = "A Jovem Nobre de Berço de Ouro Quer Viver em Paz",
+		IconName = "ico_vr.bmp",
+		Description = {
+			"Experiência de 'A Jovem Nobre de Berço de Ouro Quer Viver em Paz' do Livro de Ilusões concluída!"
+		},
+		Summary = "Experiência concluída"
 	},
 	[18000] = {
 		Title = "O Legado do Sábio",

@@ -1517,7 +1517,7 @@
     "j5xjCg": {
         "en-US": "[Rumin]\nNo. It's too tough for you at the moment.\nFor now, let's go to Schwarzwald and train there for a while. We can go to Rachel afterward.\nFor a starter, how does Al De Baran sound? Come there. I'll wait for you.",
         "pt-BR": "[Rumin]\nNão. É muito difícil para você no momento.\nPor enquanto, vamos para Schwartzwald e treinar lá por um tempo. Depois, podemos ir para Rachel.\nPara começar, o que acha de Al De Baran? Vá até lá. Vou esperar por você.",
-        "es-ES": "[Rumin]\nNo. Es demasiado duro para ti en este momento.\nPor ahora, vayamos a Schwarzwald y entrenemos allí por un tiempo. Podemos ir a Rachel después.\nPara empezar, ¿qué te parece Al De Baran? Ve allí. Te esperaré."
+        "es-ES": "[Rumin]\nNo. Es demasiado duro para ti en este momento.\nPor ahora, vayamos a Schwartzwald y entrenemos allí por un tiempo. Podemos ir a Rachel después.\nPara empezar, ¿qué te parece Al De Baran? Ve allí. Te esperaré."
     },
     "kJxjCg": {
         "en-US": "[Leno]\nErr... You heard him.\nLet's go to <NAVI>[Al De Baran]<INFO>aldebaran,117,167,0,101,1</INFO></NAVI>.\nRumin... For some reason, I feel as if I've seen the side of him that I shouldn't have...",
@@ -1647,7 +1647,7 @@
     "qZxjCg": {
         "en-US": "[Rumin]\nExcellent! Then, let me tell you our plan.\nWe're going to cross the national border from Al De Baran and go north toward Schwarzwald.\nWe're also going to complete some Eden Group requests along the way.",
         "pt-BR": "[Rumin]\nExcelente! Então, deixe-me contar-lhe nosso plano.\nVamos cruzar a fronteira de Al De Baran e seguir para o norte, em direção a Schwartzwald.\nTambém vamos concluir algumas solicitações do Grupo do Éden ao longo do caminho.",
-        "es-ES": "[Rumin]\n¡Excelente! Entonces, déjame contarte nuestro plan.\nVamos a cruzar la frontera nacional de Al De Baran e ir al norte hacia Schwarzwald.\nTambién vamos a completar algunas peticiones del Grupo Eden por el camino."
+        "es-ES": "[Rumin]\n¡Excelente! Entonces, déjame contarte nuestro plan.\nVamos a cruzar la frontera nacional de Al De Baran e ir al norte hacia Schwartzwald.\nTambién vamos a completar algunas peticiones del Grupo Eden por el camino."
     },
     "qpxjCg": {
         "en-US": "[Leno]\nHelp people and gain experience--it's like catching Peco Pecos and eating their eggs, too!",
@@ -1692,7 +1692,7 @@
     "spxjCg": {
         "en-US": "[Rumin]\nWell, does it matter? I'm going with you, anyway.\nFor now, why don't we cross the national border from Al De Baran and go to Schwarzwald?\nWe can also accept and complete some Eden Group requests along the way to boost our training.",
         "pt-BR": "[Rumin]\nBem, isso importa? Eu vou com você, de qualquer forma.\nPor enquanto, por que não cruzamos a fronteira de Al De Baran e vamos para Schwartzwald?\nTambém podemos aceitar e concluir algumas solicitações do Grupo do Éden ao longo do caminho para aumentar nosso treinamento.",
-        "es-ES": "[Rumin]\nBueno, ¿importa? Iré contigo, de todos modos.\nPor ahora, ¿por qué no cruzamos la frontera nacional de Al De Baran y vamos a Schwarzwald?\nTambién podemos aceptar y completar algunas peticiones del Grupo del Edén por el camino para potenciar nuestro entrenamiento."
+        "es-ES": "[Rumin]\nBueno, ¿importa? Iré contigo, de todos modos.\nPor ahora, ¿por qué no cruzamos la frontera nacional de Al De Baran y vamos a Schwartzwald?\nTambién podemos aceptar y completar algunas peticiones del Grupo del Edén por el camino para potenciar nuestro entrenamiento."
     },
     "s5xjCg": {
         "en-US": "[Leno]\nGood! You're coming with us, right, {0}?",
@@ -1712,7 +1712,7 @@
     "tpxjCg": {
         "en-US": "[Rumin]\nIf you have unfinished business in Rune-Midgarts, you'd better finish it first.\nNeither Schwarzwald nor Arunafeltz is known for good transportation services.",
         "pt-BR": "[Rumin]\nSe você tem assuntos pendentes em Rune-Midgard, é melhor terminá-los primeiro.\nNem Schwartzwald nem Arunafeltz são conhecidos por bons serviços de transporte.",
-        "es-ES": "[Rumin]\nSi tienes asuntos pendientes en Rune-Midgarts, será mejor que los termines primero.\nNi Schwarzwald ni Arunafeltz son conocidos por sus buenos servicios de transporte."
+        "es-ES": "[Rumin]\nSi tienes asuntos pendientes en Rune-Midgarts, será mejor que los termines primero.\nNi Schwartzwald ni Arunafeltz son conocidos por sus buenos servicios de transporte."
     },
     "t5xjCg": {
         "en-US": "[Rumin]\nAlright, the <NAVI>[lady]<INFO>aldebaran,114,180,0,101,1</INFO></NAVI> over there is looking for someone who's going to the national border.\nLet's ask her what we can do to help.\nFrom then on, we can accept and complete the other requests that follow hers as we go to the <NAVI>[Kiel Hyre Academy]<INFO>yuno_fild08,171,183,0,101,1</INFO></NAVI>.",
@@ -1722,7 +1722,7 @@
     "uJxjCg": {
         "en-US": "[Rumin]\nLet's take care of some Eden Group requests as we travel to Schwarzwald.\nThe <NAVI>[lady]<INFO>aldebaran,114,180,0,101,1</INFO></NAVI> over there is looking for someone who's going to the national border. Let's talk to her first,",
         "pt-BR": "[Rumin]\nVamos cuidar de alguns pedidos do Grupo do Éden enquanto viajamos para Schwartzwald.\nA <NAVI>[senhora]<INFO>aldebaran,114,180,0,101,1</INFO></NAVI> ali está procurando alguém que está indo para a fronteira. Vamos falar com ela primeiro,",
-        "es-ES": "[Rumin]\nVamos a ocuparnos de algunas peticiones del Grupo del Edén mientras viajamos a Schwarzwald.\nLa <NAVI>[dama]<INFO>aldebaran,114,180,0,101,1</INFO></NAVI> de allí está buscando a alguien que se dirige a la frontera nacional. Hablemos con ella primero,"
+        "es-ES": "[Rumin]\nVamos a ocuparnos de algunas peticiones del Grupo del Edén mientras viajamos a Schwartzwald.\nLa <NAVI>[dama]<INFO>aldebaran,114,180,0,101,1</INFO></NAVI> de allí está buscando a alguien que se dirige a la frontera nacional. Hablemos con ella primero,"
     },
     "uZxjCg": {
         "en-US": "[Rumin]\nand we can accept and complete the other requests that follow hers as we go to the <NAVI>[Kiel Hyre Academy]<INFO>yuno_fild08,171,183,0,101,1</INFO></NAVI>.",
@@ -1732,7 +1732,7 @@
     "upxjCg": {
         "en-US": "[Leno]\nHm, it seems the air in this place smells different, probably because of its proximity to Schwarzwald. I'm so excited!\nAlright, I'm ready to train and beat up some villains!",
         "pt-BR": "[Leno]\nHm, parece que o ar desse lugar tem um cheiro diferente, provavelmente por causa da proximidade com Schwartzwald. Estou muito animado!\nMuito bem, estou pronto para treinar e derrotar alguns vilões!",
-        "es-ES": "[Leno]\nHm, parece que el aire en este lugar huele diferente, probablemente debido a su proximidad a Schwarzwald. ¡Estoy tan emocionado!\nMuy bien, ¡estoy listo para entrenar y golpear a algunos villanos!"
+        "es-ES": "[Leno]\nHm, parece que el aire en este lugar huele diferente, probablemente debido a su proximidad a Schwartzwald. ¡Estoy tan emocionado!\nMuy bien, ¡estoy listo para entrenar y golpear a algunos villanos!"
     },
     "u5xjCg": {
         "en-US": "[Rumin]\nYou're so childlike. That's why I like you.",
@@ -1762,7 +1762,7 @@
     "wJxjCg": {
         "en-US": "[Rumin]\nBut right now, I'm so weak that Anopheleses can walk all over me.\nThat's why we've decided to train around Schwarzwald first.\nIf you want to know more about these goddess worshippers, want to come with us?",
         "pt-BR": "[Rumin]\nMas, no momento, estou tão fraco que os Anopheleses podem me dominar.\nÉ por isso que decidimos treinar primeiro em Schwartzwald.\nSe quiser saber mais sobre esses adoradores de deusas, quer vir conosco?",
-        "es-ES": "[Rumin]\nPero ahora mismo, estoy tan débil que los Anopheleses pueden pasarme por encima.\nPor eso hemos decidido entrenar primero en los alrededores de Schwarzwald.\nSi quieres saber más sobre estos adoradores de diosas, ¿quieres venir con nosotros?"
+        "es-ES": "[Rumin]\nPero ahora mismo, estoy tan débil que los Anopheleses pueden pasarme por encima.\nPor eso hemos decidido entrenar primero en los alrededores de Schwartzwald.\nSi quieres saber más sobre estos adoradores de diosas, ¿quieres venir con nosotros?"
     },
     "wZxjCg": {
         "en-US": "No. I want to go alone.",
@@ -3312,7 +3312,7 @@
     "9p1jCg": {
         "en-US": "[Rumin]\nIf you still have questions, maybe you can find the answers in the Schwarzwald Republic.\nMore specifically, Lighthalzen.",
         "pt-BR": "[Rumin]\nSe você ainda tiver dúvidas, talvez possa encontrar as respostas na República de Schwartzwald.\nMais especificamente, em Lighthalzen.",
-        "es-ES": "[Rumin]\nSi aún tienes preguntas, quizá puedas encontrar las respuestas en la República de Schwarzwald.\nMás concretamente, en Lighthalzen."
+        "es-ES": "[Rumin]\nSi aún tienes preguntas, quizá puedas encontrar las respuestas en la República de Schwartzwald.\nMás concretamente, en Lighthalzen."
     },
     "951jCg": {
         "en-US": "[Rumin]\nYou don't have to go there, but if you have time, you should.\nSometimes it's good to just travel and meet new people, away from serious responsibilities.",

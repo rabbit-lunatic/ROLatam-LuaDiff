@@ -377,6 +377,6 @@
     "K3GnDA": {
         "en-US": "[<ITEM>{0}<INFO>{1}</INFO></ITEM>] Artifact enhancement is complete.",
         "pt-BR": "Encantei o item [<ITEM>{0}<INFO>{1}</INFO></ITEM>].",
-        "es-ES": "Encanté el ítem [<ITEM>{0}<INFO>{1}</INFO></ITEM>]."
+        "es-ES": "Encanté el objeto [<ITEM>{0}<INFO>{1}</INFO></ITEM>]."
     }
 }

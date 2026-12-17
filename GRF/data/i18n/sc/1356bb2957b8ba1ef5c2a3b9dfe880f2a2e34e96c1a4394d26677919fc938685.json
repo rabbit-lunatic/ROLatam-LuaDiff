@@ -1797,12 +1797,12 @@
     "Jwg7Aw": {
         "en-US": "[Daewoon]\nThe next person you have to meet\nis ^CE0000Jornim^000000. People say\nhe's bound to Al De Barran.\nI don't like his feeble physique,\nbut he's a good kid. Always full of\npassion for research!",
         "pt-BR": "[Daewoon]\nA próxima pessoa que você precisa encontrar\né ^CE0000Jornim^000000. Dizem que\nele está ligado a Al De Barran.\nNão gosto do físico fraco dele,\nmas é um bom garoto. Sempre cheio de\npaixão pela pesquisa!",
-        "es-ES": "[Daewoon]\nA la próxima persona que tienes que encontrar\nes a ^CE0000Jornim^000000. La gente dice que\nestá ligado a Aldebaran.\nNo me gusta su físico débil,\npero es un buen chico. ¡Siempre lleno de\npasión por la investigación!"
+        "es-ES": "[Daewoon]\nA la próxima persona que tienes que encontrar\nes a ^CE0000Jornim^000000. La gente dice que\nestá ligado a Al De Baran.\nNo me gusta su físico débil,\npero es un buen chico. ¡Siempre lleno de\npasión por la investigación!"
     },
     "KAg7Aw": {
         "en-US": "[Daewoon]\nNow, fly to Al De Baran!",
         "pt-BR": "[Daewoon]\nAgora voe para Al De Baran!",
-        "es-ES": "[Daewoon]\n¡Ahora, vuela hacia Aldebaran!"
+        "es-ES": "[Daewoon]\n¡Ahora, vuela hacia Al De Baran!"
     },
     "KQg7Aw": {
         "en-US": "[Daewoon]\n.................",
@@ -1827,7 +1827,7 @@
     "LQg7Aw": {
         "en-US": "[Daewoon]\nThe next person you have to meet\nis ^CE0000Jornim^000000. People say\nhe's bound to Al De Barran.\nI don't like his feeble physique,\nbut he's always burning with\npassion for research!",
         "pt-BR": "[Daewoon]\nA próxima pessoa que você precisa encontrar\né ^CE0000Jornim^000000. Dizem que\nele está ligado a Al De Barran.\nNão gosto do físico fraco dele,\nmas ele está sempre ardendo de\npaixão pela pesquisa!",
-        "es-ES": "[Daewoon]\nA la próxima persona que tienes que encontrar\nes a ^CE0000Jornim^000000. La gente dice que\nestá ligado a Aldebaran.\nNo me gusta su físico débil,\npero siempre arde de\npasión por la investigación!"
+        "es-ES": "[Daewoon]\nA la próxima persona que tienes que encontrar\nes a ^CE0000Jornim^000000. La gente dice que\nestá ligado a Al De Baran.\nNo me gusta su físico débil,\npero siempre arde de\npasión por la investigación!"
     },
     "Lgg7Aw": {
         "en-US": "[Daewoon]\nHmmmm.\nSomething's missing...\nYou're going to retake the test!!!\nThink about what you're lacking yourself!",
@@ -1887,7 +1887,7 @@
     "OQg7Aw": {
         "en-US": "[Daewoon]\nWhy are you still here?\nYou don't know your destination?\nI told you just a moment ago, remember?\nGo to ^CE0000Jornim^000000 in Al De Baran. Now Run!",
         "pt-BR": "[Daewoon]\nPor que ainda está aqui?\nNão sabe seu destino?\nEu já disse, esqueceu?\nVá para ^CE0000Jornim^000000 em Al De Baran. Pode ir!",
-        "es-ES": "[Daewoon]\n¿Por qué sigues aquí?\n¿No sabes a dónde tienes que ir?\nTe lo dije hace un momento, ¿recuerdas?\nBusca a ^CE0000Jornim^000000 en Aldebaran. ¡Ahora apúrate!"
+        "es-ES": "[Daewoon]\n¿Por qué sigues aquí?\n¿No sabes a dónde tienes que ir?\nTe lo dije hace un momento, ¿recuerdas?\nBusca a ^CE0000Jornim^000000 en Al De Baran. ¡Ahora apúrate!"
     },
     "Ogg7Aw": {
         "en-US": "[Daewoon]\nHe's a timid guy, so he must be\nin some corner of the village while\nbeing covered in dust.",
@@ -3342,7 +3342,7 @@
     "XAk7Aw": {
         "en-US": "Al De Baran",
         "pt-BR": "Al De Baran",
-        "es-ES": "Aldebaran"
+        "es-ES": "Al De Baran"
     },
     "XQk7Aw": {
         "en-US": "Alberta",
@@ -4222,7 +4222,7 @@
     "DAo7Aw": {
         "en-US": "[Seylin]\nI'm not sure where he'd be\nright now.\nMm... Since he was at Mt. Mjolnir...\nPerhaps he went over the mountain to go to\nthe Republic of Schwartzwald?",
         "pt-BR": "[Seylin]\nNão tenho certeza de onde ele estaria\nneste momento.\nHm... Como ele estava no Monte Mjolnir...\nTalvez ele tenha atravessado a montanha para ir à\nRepública de Schwartzwald?",
-        "es-ES": "[Seylin]\nNo estoy segura de dónde podría estar\nen este momento.\nMmm... Dado que estaba en el Monte Mjolnir...\n¿Tal vez cruzó la montaña para ir a\nla República de Schwarzwald?"
+        "es-ES": "[Seylin]\nNo estoy segura de dónde podría estar\nen este momento.\nMmm... Dado que estaba en el Monte Mjolnir...\n¿Tal vez cruzó la montaña para ir a\nla República de Schwartzwald?"
     },
     "DQo7Aw": {
         "en-US": "[Seylin]\nUgh......\nThis is not good...\n....\nEh?!\nWhy are you there, trying to\neavesdrop on me?",
@@ -4317,7 +4317,7 @@
     "Hwo7Aw": {
         "en-US": "[Seylin]\nFrom what I heard,\nthere's a person who can make\nthat medicine in Al De Baran.\nHe's supposed to be related\nto the Alchemist Guild,\nbut I don't know the exact details.",
         "pt-BR": "[Seylin]\nPelo que ouvi,\ntem uma pessoa em Al De Baran\nque pode produzir esse medicamento. \nParece que ele é relacionado\ncom a Guilda dos Alquimistas,\nmas não sei de todos os detalhes.",
-        "es-ES": "[Seylin]\nPor lo que oí,\nhay una persona de Aldebaran\nque puede preparar esa medicina.\nSe supone que está relacionado\ncon el gremio de Alquimistas,\npero no conozco los detalles exactos."
+        "es-ES": "[Seylin]\nPor lo que oí,\nhay una persona de Al De Baran\nque puede preparar esa medicina.\nSe supone que está relacionado\ncon el gremio de Alquimistas,\npero no conozco los detalles exactos."
     },
     "IAo7Aw": {
         "en-US": "[Seylin]\nI'm sorry for not providing you\nwith detailed information\neven though I'm asking you a favor.\nStill, please do your best.\nI'll surely reward you if you get it for me.",

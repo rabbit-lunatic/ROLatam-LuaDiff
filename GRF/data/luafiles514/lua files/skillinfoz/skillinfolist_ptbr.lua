@@ -1291,7 +1291,9 @@ SkillInfoList_string = {
 	[SKID.AM_TWILIGHT4] = {
 		SkillName = "Magia do Crepúsculo"
 	},
-	[SKID.DE_BERSERKAIZER] = {SkillName = "Frenético"},
+	[SKID.DE_BERSERKAIZER] = {
+		SkillName = "Modo Remoto"
+	},
 	[SKID.DA_DARKPOWER] = {
 		SkillName = "Espírito Negro"
 	},

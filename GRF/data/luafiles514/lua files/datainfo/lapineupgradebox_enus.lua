@@ -500,6 +500,9 @@ tblLapineUpgradeBox_string = {
 		},
 		Vampire_Box_IL = {
 			NeedSource_String = "Illusion of Vampire"
+		},
+		E_Auto_Up = {
+			NeedSource_String = "Support Automatron Equipment"
 		}
 	}
 }

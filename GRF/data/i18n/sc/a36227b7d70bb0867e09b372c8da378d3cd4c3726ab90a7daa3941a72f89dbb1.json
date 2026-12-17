@@ -7,7 +7,7 @@
     "gayaBg": {
         "en-US": "#ERROR!\nWe would like to inform that the Hunter Job Change Location\nhas been moved to ^FF0000Hugel^000000 in Schwartzwald Republic.",
         "pt-BR": "'============ Comunicado ============\nInformamos que o aluguel de Payon era muito caro e, por isso, a Guilda\ndos Caçadores mudou para ^FF0000Hugel^000000 na República de Schwartzwald.",
-        "es-ES": "============Aviso============\nNos gustaría informarte que la ubicación de cambio de clase de Cazadores\nse trasladó a ^FF0000Hugel^000000 República de Schwarzwald."
+        "es-ES": "#ERROR!"
     },
     "gqyaBg": {
         "en-US": "You can now use the Hugel airline, so please use the airship to visit Hugel.",

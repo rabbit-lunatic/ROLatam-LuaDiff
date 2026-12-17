@@ -341,7 +341,7 @@
     },
     "ZPHK": {
         "en-US": "[Airship Engineer]\nH-hey! Don't\ntouch my precious\nBurielle! I just finished\nher tune-up and now she's\nsleeping! J-just step away!",
-        "pt-BR": "[Engenheiro de dirigível]\nEi! Não\ntoque na minha preciosa\nBurielle! Acabei de terminar\no ajuste dela e agora ela está\ndormindo! A-Afaste-se!",
+        "pt-BR": "[Engenheiro de Aeroplano]\nEi! Não\ntoque na minha preciosa\nBurielle! Acabei de terminar\no ajuste dela e agora ela está\ndormindo! A-Afaste-se!",
         "es-ES": "[Ingeniero aeronáutico]\n¡O-oye...! ¡No\ntoques a mi preciosa\nBurielle! ¡Recién terminé de\narreglarla y ahora está \ndurmiendo! ¡S-solo aléjate!"
     },
     "ZfHK": {
@@ -356,7 +356,7 @@
     },
     "Z/HK": {
         "en-US": "[Airship Engineer]\nBurielle is the prettiest\nmodel among all the Airships\nmade within the last ten years!\nShe might be grounded now, but\nwith my healing hands, she'll\nconquer the skies again!",
-        "pt-BR": "[Engenheiro de dirigível]\nBurielle é o modelo mais bonito\nentre todos os dirigíveis\nfabricados nos últimos dez anos!\nEla pode estar no chão agora, mas\ncom minhas mãos curadoras, vai\nconquistar os céus novamente!",
+        "pt-BR": "[Engenheiro de Aeroplano]\nBurielle é o modelo mais bonito\nentre todos os dirigíveis\nfabricados nos últimos dez anos!\nEla pode estar no chão agora, mas\ncom minhas mãos curadoras, vai\nconquistar os céus novamente!",
         "es-ES": "[Ingeniero aeronáutico]\nBurielle es el modelo más bonito\nentre todas las aeronaves fabricadas\nen los últimos diez años.\nQuizá ahora está en tierra, pero\ncon mis manos sanadoras,\n¡volverá a conquistar los cielos!"
     },
     "aPHK": {
@@ -371,12 +371,12 @@
     },
     "avHK": {
         "en-US": "[{0}]\nAh~\nI see, so you're\nworking on restoring\nthis magnificent specimen\nof an Airship. Best of luck~",
-        "pt-BR": "[{0}]\nAh~\nEntendo, então você está\ntrabalhando na restauração\ndesse magnífico exemplar\nde um dirigível. Boa sorte!",
+        "pt-BR": "[{0}]\nAh~\nEntendo, então você está\ntrabalhando na restauração\ndesse magnífico exemplar\nde um Aeroplano. Boa sorte!",
         "es-ES": "[{0}]\nAh.\nYa veo, así que\ntrabajas en la restauración de\neste magnífico ejemplar\nde aeronave. Toda la suerte del mundo."
     },
     "a/HK": {
         "en-US": "[Airship Engineer]\nYeah. I'd appreciate\nit if you'd just be careful.\nI've put a lot of love into\nfixing up Burielle...",
-        "pt-BR": "[Engenheiro de dirigível]\nSim. Eu agradeceria\nse você fosse cuidadoso.\nEu me dediquei com muito amor\npra consertar Burielle...",
+        "pt-BR": "[Engenheiro de Aeroplano]\nSim. Eu agradeceria\nse você fosse cuidadoso.\nEu me dediquei com muito amor\npra consertar Burielle...",
         "es-ES": "[Ingeniero aeronáutico]\nSí. Te agradecería\nque tuvieras cuidado.\nLe he dedicado mucho amor\na reparar a Burielle..."
     },
     "bPHK": {
@@ -391,12 +391,12 @@
     },
     "bvHK": {
         "en-US": "[Airship Engineer]\nWh-what...?!",
-        "pt-BR": "[Engenheiro de dirigível]\nO quê...?!",
+        "pt-BR": "[Engenheiro de Aeroplano]\nO quê...?!",
         "es-ES": "[Ingeniero aeronáutico]\n¡¿Q-qué...?!"
     },
     "b/HK": {
         "en-US": "[Airship Engineer]\nWell, at least you know\nwhat you did wrong. Now\nquit disturbing her and git!",
-        "pt-BR": "[Engenheiro de dirigível]\nBem, pelo menos você sabe\no que fez de errado. Agora\npare de incomodá-la e vá embora!",
+        "pt-BR": "[Engenheiro de Aeroplano]\nBem, pelo menos você sabe\no que fez de errado. Agora\npare de incomodá-la e vá embora!",
         "es-ES": "[Ingeniero aeronáutico]\nBueno, al menos sabes\nlo que hiciste mal. ¡Ya\ndeja de molestarla y vete!"
     },
     "cPHK": {
@@ -461,7 +461,7 @@
     },
     "fPHK": {
         "en-US": "[Sleik]\nSurprisingly, we have\na Train Station that everyone\nhas been calling a victory for\nscience. I mean, shouldn't we\nbe more amazed by the Airship?",
-        "pt-BR": "[Sleik]\nSurpreendentemente, temos\numa estação de trem que todos\nestão chamando de uma vitória para a\nciência. Quero dizer, não deveríamos\nficar mais impressionados com o dirigível?",
+        "pt-BR": "[Sleik]\nSurpreendentemente, temos\numa estação de trem que todos\nestão chamando de uma vitória para a\nciência. Quero dizer, não deveríamos\nficar mais impressionados com o Aeroplano?",
         "es-ES": "[Sleik]\nSorprendentemente, tenemos\nuna Estación de trenes que todo el mundo\nconsidera una victoria para la\nciencia. Digo, ¿no deberíamos\nasombrarnos más con la aeronave?"
     },
     "ffHK": {
@@ -681,12 +681,12 @@
     },
     "qPHK": {
         "en-US": "Airship Crew",
-        "pt-BR": "Tripulação do dirigível",
+        "pt-BR": "Tripulação do Aeroplano",
         "es-ES": "Tripulación de aeronave"
     },
     "qfHK": {
         "en-US": "[Airship Crew]\nIf we've landed at\nyour destination and\nyou'd like to leave the\nAirship, please use the\nstairs up ahead. Thank\nyou for your patronage.",
-        "pt-BR": "[Tripulação do dirigível]\nSe tivermos aterrissado em\nseu destino e\nvocê gostaria de deixar a\naeronave, por favor, use as\nescadas à frente.\nObrigado por seu patrocínio.",
+        "pt-BR": "[Tripulação do Aeroplano]\nSe tivermos aterrissado em\nseu destino e\nvocê gostaria de deixar a\naeronave, por favor, use as\nescadas à frente.\nObrigado por seu patrocínio.",
         "es-ES": "[Tripulación de aeronave]\nSi aterrizamos en\ntu destino y\nquieres bajarte de la\naeronave, usa las\nescaleras que están más adelante. Gracias\npor tu preferencia."
     },
     "qvHK": {
@@ -767,7 +767,7 @@
     "ufHK": {
         "en-US": "[Tollaf]\nPeople everywhere else\nlive so much better than we\ndo, especially those snobs in\nEinbroch! Einbech must be the\nworst town Schwartzwald Republic. No, it's the worst in the world!",
         "pt-BR": "[Tollaf]\nAs pessoas em outros lugares\nvivem muito melhor do que nós,\nespecialmente aqueles esnobes de\nEinbroch! Einbech deve ser a\npior cidade da República de Schwartzwald. Não, é a pior do mundo!",
-        "es-ES": "[Tollaf]\nEn todas partes, la gente vive\nmucho mejor que nosotros,\n¡especialmente esos engreídos de\nEinbroch! Einbech debe ser la\npeor ciudad de la República de Schwarzwald. No, ¡es la peor del mundo!"
+        "es-ES": "[Tollaf]\nEn todas partes, la gente vive\nmucho mejor que nosotros,\n¡especialmente esos engreídos de\nEinbroch! Einbech debe ser la\npeor ciudad de la República de Schwartzwald. No, ¡es la peor del mundo!"
     },
     "uvHK": {
         "en-US": "Raust",
@@ -1176,7 +1176,7 @@
     },
     "C/LK": {
         "en-US": "[Einbroch Guide]\nThe ^FF0000Airport^000000 is located\nin the northwestern part\nof the city. There you can\nsee our city's pride and joy, the Airship. Remember that you must pay admission to board the Airship.",
-        "pt-BR": "[Guia Einbroch]\nO ^FF0000Aeroporto^000000 está localizado\nna parte noroeste\nda cidade. Lá você pode\nver o orgulho e a alegria de nossa cidade, o dirigível. Lembre-se de que você deve pagar a entrada para embarcar no dirigível.",
+        "pt-BR": "[Guia Einbroch]\nO ^FF0000Aeroporto^000000 está localizado\nna parte noroeste\nda cidade. Lá você pode\nver o orgulho e a alegria de nossa cidade, o Aeroplano. Lembre-se de que você deve pagar a entrada para embarcar no Aeroplano.",
         "es-ES": "[Guía de Einbroch]\nEl ^FF0000aeropuerto^000000 está ubicado\nen la parte noroeste\nde la ciudad. Allí podrás\nver el orgullo de nuestra ciudad: la aeronave. Recuerda que debes pagar entrada para subir a bordo de la aeronave."
     },
     "DPLK": {
@@ -1232,7 +1232,7 @@
     "FvLK": {
         "en-US": "[Einbroch Guide]\nThrough the technology of\nthe Schwaltzvalt Republic,\nwe've upgraded to a digital\ninformation system that allows\nus to mark locations on your\nMini-Map for easier navigation.",
         "pt-BR": "[Guia Einbroch]\nPor meio da tecnologia da\nRepública Schwartzwald,\natualizamos para um sistema\nde informação digital que permite\nmarcar locais em seu\nMini-Mapa para facilitar a navegação.",
-        "es-ES": "[Guía de Einbroch]\nGracias a la tecnología de\nla República de Schwarzwald,\nnos actualizamos a un sistema\nde información digital que nos permite\nmarcar ubicaciones en tu minimapa\npara facilitar la exploración."
+        "es-ES": "[Guía de Einbroch]\nGracias a la tecnología de\nla República de Schwartzwald,\nnos actualizamos a un sistema\nde información digital que nos permite\nmarcar ubicaciones en tu minimapa\npara facilitar la exploración."
     },
     "F/LK": {
         "en-US": "[Einbroch Guide]\nYour Mini-Map is located\nin the upper right corner\nof the screen. If you can't\nsee it, press the Ctrl + Tab\nkeys or click the ''Map'' button  in your Basic Info Window.",
@@ -1317,7 +1317,7 @@
     "J/LK": {
         "en-US": "[Einbech Guide]\nThrough the technology of\nthe Schwaltzvalt Republic,\nwe've upgraded to a digital\ninformation system that allows\nus to mark locations on your\nMini-Map for easier navigation.",
         "pt-BR": "[Guia Einbech]\nPor meio da tecnologia da\nRepública Schwartzwald,\natualizamos para um sistema de\ninformação digital que permite\npermite marcar locais em seu\nMini-Mapa para facilitar a navegação.",
-        "es-ES": "[Guía de Einbech]\nGracias a la tecnología de\nla República de Schwarzwald,\nnos actualizamos a un sistema\nde información digital que nos permite\nmarcar ubicaciones en tu minimapa\npara facilitar la exploración."
+        "es-ES": "[Guía de Einbech]\nGracias a la tecnología de\nla República de Schwartzwald,\nnos actualizamos a un sistema\nde información digital que nos permite\nmarcar ubicaciones en tu minimapa\npara facilitar la exploración."
     },
     "KPLK": {
         "en-US": "[Einbech Guide]\nYour Mini-Map is located\nin the upper right corner\nof the screen. If you can't\nsee it, press the Ctrl + Tab\nkeys or click the ''Map'' button  in your Basic Info Window.",

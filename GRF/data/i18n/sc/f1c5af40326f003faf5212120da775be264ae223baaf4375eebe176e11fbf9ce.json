@@ -1592,7 +1592,7 @@
     "3tBLAw": {
         "en-US": "[Guildsman]\nFirst, I want you to\ngo to Al De Baran.\nFind our guy, and help\nhim out any way you can.\nUs Rogues are hard to\nfind, but you'll figure it out.",
         "pt-BR": "[Membro da Guilda]\nPrimeiro, quero que você \nvá a Al De Baran.\nEncontre nosso homem lá,\ne ajude-o como puder.\nNós Arruaceiros somos difíceis\nde encontrar, mas você pode dar um jeito.",
-        "es-ES": "[Gremialista]\nEn primer lugar, quiero que\nvayas a Aldebaran.\nEncuentra al tipo de nuestra clase y ayúdalo\ncomo puedas.\nLos Pícaros somos difíciles de\nencontrar, pero te darás cuenta."
+        "es-ES": "[Gremialista]\nEn primer lugar, quiero que\nvayas a Al De Baran.\nEncuentra al tipo de nuestra clase y ayúdalo\ncomo puedas.\nLos Pícaros somos difíciles de\nencontrar, pero te darás cuenta."
     },
     "39BLAw": {
         "en-US": "[Guildsman]\nI know that's probably\nnot enough instruction,\nbut that's just the first\nstep, anyway. Good luck.",
@@ -1602,7 +1602,7 @@
     "4NBLAw": {
         "en-US": "[Guildsman]\nHey, you gotta get\ngoin' to Al De Baran,\nand find one of us Rogues\nworking on the investigation.\nI thought you wanted to help?",
         "pt-BR": "[Membro da Guilda]\nEi, você tem de\nir a Al De Baran.\ne encontrar um dos Arruaceiros\nque estão investigando.\nVocê não queria ajudar?",
-        "es-ES": "[Gremialista]\nOye, tienes que irte\nhacia Aldebaran,\ny encontrar a uno de nuestros Pícaros\nque está trabajando en la investigación.\nPensé que querías ayudar."
+        "es-ES": "[Gremialista]\nOye, tienes que irte\nhacia Al De Baran,\ny encontrar a uno de nuestros Pícaros\nque está trabajando en la investigación.\nPensé que querías ayudar."
     },
     "4dBLAw": {
         "en-US": "[Guildsman]\nHere's a bit of a tip~\nUs Rogue agents usually\ntry to hide out in the\nsouth side of towns.\nBit of a tradition.",
@@ -1612,7 +1612,7 @@
     "4tBLAw": {
         "en-US": "[Guildsman]\nWhat's this, a report\nfrom Al De Baran? 'Kay,\nlet me give it a read...",
         "pt-BR": "[Membro da Guilda]\nO que é isso, um relatório\nde Al De Baran? Legal,\nme deixa dar uma lida...",
-        "es-ES": "[Gremialista]\n¿Qué es esto, un informe\nde Aldebaran? De acuerdo,\ndéjame leerlo..."
+        "es-ES": "[Gremialista]\n¿Qué es esto, un informe\nde Al De Baran? De acuerdo,\ndéjame leerlo..."
     },
     "49BLAw": {
         "en-US": "[Guildsman]\nHuh, okay. Looks like\nyour next stop is gonna\nbe in Geffen. Look for our\nGeffen agent somewhere in\nthe South Geffen area, okay?\nAh, and take this note too.",
@@ -1657,7 +1657,7 @@
     "69BLAw": {
         "en-US": "[Agent]\nThey sent you to help me?\nEh, thanks for comin' so\nfar. I've been collecting\nintel here in Al De Baran.\nI'm pretty sure the Z Gang's\nspreading rumors around here.",
         "pt-BR": "[Agente]\nMandaram você vir me ajudar? \nHe, obrigado por vir de tão\nlonge. Estive reunindo\ninformações em Al De Baran.\nTenho certeza de que a Gangue Z\nanda espalhando rumores por aqui.",
-        "es-ES": "[Agente]\n¿Te enviaron para ayudarme?\nEh, gracias por venir\ntan lejos. Estuve recopilando\ninformación aquí en Aldebaran.\nEstoy bastante seguro de que la Pandilla Z\nesparce rumores por aquí."
+        "es-ES": "[Agente]\n¿Te enviaron para ayudarme?\nEh, gracias por venir\ntan lejos. Estuve recopilando\ninformación aquí en Al De Baran.\nEstoy bastante seguro de que la Pandilla Z\nesparce rumores por aquí."
     },
     "7NBLAw": {
         "en-US": "[Agent]\nThey've been telling\npeople there's gonna be\na war comin', but... It\nseems like a load of huey.\nThe Z Gang's captured so\nthe rumor'll just die out...",
@@ -1677,7 +1677,7 @@
     "79BLAw": {
         "en-US": "[Agent]\nThey sent you to help me?\nEh, thanks for comin' so\nfar. I've been collecting\nintel here in Al De Baran.",
         "pt-BR": "[Agente]\nMandaram você vir me ajudar? \nHe, obrigado por vir de tão\nlonge. Estive reunindo\ninformações em Al De Baran.",
-        "es-ES": "[Agente]\n¿Te enviaron para ayudarme?\nEh, gracias por venir\ntan lejos. Estuve recopilando\ninformación aquí en Aldebaran."
+        "es-ES": "[Agente]\n¿Te enviaron para ayudarme?\nEh, gracias por venir\ntan lejos. Estuve recopilando\ninformación aquí en Al De Baran."
     },
     "8NBLAw": {
         "en-US": "[Agent]\nThere's this rumor goin'\naround that war's comin'\nbut... I don't see any real\nsigns of it. Trains, teleports,\nairships, they still keep\non doin' what they do.",
@@ -1742,7 +1742,7 @@
     "/NBLAw": {
         "en-US": "[Rogue Guild Agent]\nThis is from the\nAl De Baran agent?\nThanks! It musta been\nkinda hard to find me, eh?",
         "pt-BR": "[Agente da Guilda]\nIsso é do\nagente de Al De Baran? \nObrigado! Deve ter sido\ndifícil me encontrar, não foi?",
-        "es-ES": "[Agente del gremio de Pícaros]\n¿Esto es del\nagente de Aldebaran?\n¡Gracias! Seguro fue\nun poco difícil encontrarme, ¿eh?"
+        "es-ES": "[Agente del gremio de Pícaros]\n¿Esto es del\nagente de Al De Baran?\n¡Gracias! Seguro fue\nun poco difícil encontrarme, ¿eh?"
     },
     "/dBLAw": {
         "en-US": "[Rogue Guild Agent]\nThe Z Gang's been\nspreading rumors about\nghosts pouring out of\nGeffen Tower. Just to be\nsure, I want you to check\nit out. Will you do that?",
@@ -1767,7 +1767,7 @@
     "AdFLAw": {
         "en-US": "[Rogue Guild Agent]\nThis report is from the\nRogue agent in Al De Baran?\nHey, this says that this is\nfor the Rogue Guild. You\nbetter take this over there.",
         "pt-BR": "[Agente da Guilda]\nEste relatório é do\nagente Arruaceiro em Al De Baran? \nEi, aqui diz que é \npara a Guilda de Arruaceiros. Você \nprecisa levar isso para lá.",
-        "es-ES": "[Agente del gremio de Pícaros]\n¿Este informe es del\nagente Pícaro de Aldebaran?\nOye, aquí dice que esto es\nen el gremio de Pícaros. Será \nmejor que lleves esto allí."
+        "es-ES": "[Agente del gremio de Pícaros]\n¿Este informe es del\nagente Pícaro de Al De Baran?\nOye, aquí dice que esto es\nen el gremio de Pícaros. Será \nmejor que lleves esto allí."
     },
     "AtFLAw": {
         "en-US": "[Rogue Guild Agent]\nHey, you done hunting\ndown the monsters in\nGeffen Tower yet?\nI hope you brought\nthe stuff...",
@@ -2127,17 +2127,17 @@
     "SdFLAw": {
         "en-US": "[Agent]\nMake sure to take\nthis to the guy in\nAl De Baran, okay?",
         "pt-BR": "[Agente]\nTrate de levar\nisto para o cara em\nAl De Baran, certo?",
-        "es-ES": "[Agente]\nAsegúrate de llevarle\nesto al tipo de\nAldebaran, ¿está bien?"
+        "es-ES": "[Agente]\nAsegúrate de llevarle\nesto al tipo de\nAl De Baran, ¿está bien?"
     },
     "StFLAw": {
         "en-US": "[Agent]\nBe sure that the\nRogue agent over\nin Al De Baran gets\nmy report, okay?",
         "pt-BR": "[Agente]\nTrate de fazer com que\no agente Arruaceiro\nem Al De Baran receba\nmeu relatório, OK?",
-        "es-ES": "[Agente]\nAsegúrate de que el\nagente Pícaro de\nAldebaran reciba\nmi informe, ¿de acuerdo?"
+        "es-ES": "[Agente]\nAsegúrate de que el\nagente Pícaro de\nAl De Baran reciba\nmi informe, ¿de acuerdo?"
     },
     "S9FLAw": {
         "en-US": "[Agent]\nHuh, the guy in\nAl De Baran wouldn't\ntake it? Oh! That's why!\nI meant Comodo! You gotta\ngo to Comodo! Heh, my bad~",
         "pt-BR": "[Agente]\nHum, o cara em\nAl De Baran não\naceitou? Oh! É por isso! \nEu quis dizer Comodo! Você precisa ir a Comodo! Hehe, mancada minha!",
-        "es-ES": "[Agente]\nEh, ¿el tipo de\nAldebaran no lo quiere\nrecibir? ¡Ah! ¡Por eso!\n¡Quise decir Comodo! ¡Tienes que\nir a Comodo! Je, fue mi culpa."
+        "es-ES": "[Agente]\nEh, ¿el tipo de\nAl De Baran no lo quiere\nrecibir? ¡Ah! ¡Por eso!\n¡Quise decir Comodo! ¡Tienes que\nir a Comodo! Je, fue mi culpa."
     },
     "TNFLAw": {
         "en-US": "[Agent]\nBe sure that the\nRogue agent over\nin Comodo gets\nmy report, okay?",

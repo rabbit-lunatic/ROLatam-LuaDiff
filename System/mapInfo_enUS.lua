@@ -1782,14 +1782,14 @@ mapTbl_string = {
 		displayName = "Einbech, the Mining Village",
 		signName = {
 			mainTitle = "Einbech",
-			subTitle = "Mining village, Schwarzwald Republic"
+			subTitle = "Mining village, Schwartzwald Republic"
 		}
 	},
 	["einbroch.rsw"] = {
 		displayName = "Einbroch, the Industrial City",
 		signName = {
 			mainTitle = "Einbroch",
-			subTitle = "Industrial City, Schwarzwald Republic"
+			subTitle = "Industrial City, Schwartzwald Republic"
 		}
 	},
 	["evt_bomb.rsw"] = {
@@ -2416,7 +2416,7 @@ mapTbl_string = {
 		displayName = "Hugel, the Quaint Garden Village",
 		signName = {
 			mainTitle = "Hugel",
-			subTitle = "Garden Village, Schwarzwald Republic"
+			subTitle = "Garden Village, Schwartzwald Republic"
 		}
 	},
 	["hunter_1-1.rsw"] = {
@@ -3178,7 +3178,7 @@ mapTbl_string = {
 		displayName = "Lighthalzen, the Corporate City",
 		signName = {
 			mainTitle = "Lighthalzen",
-			subTitle = "Corporate City, Schwarzwald Republic"
+			subTitle = "Corporate City, Schwartzwald Republic"
 		}
 	},
 	["lou_dun01.rsw"] = {
@@ -6103,6 +6103,20 @@ mapTbl_string = {
 			mainTitle = "Corridor of Phantoms Floor 4"
 		}
 	},
+	["vr_cas.rsw"] = {
+		displayName = "Fantasy Book - Lilium Palace",
+		signName = {
+			mainTitle = "Lilium Palace",
+			subTitle = "Fantasy Book - 001"
+		}
+	},
+	["vr_gen.rsw"] = {
+		displayName = "Fantasy Book - Genetic Research Institute",
+		signName = {
+			mainTitle = "Genetic Research Institute",
+			subTitle = "Fantasy Book - 004"
+		}
+	},
 	["wizard_1-1.rsw"] = {
 		displayName = "Wizard Job Change Center"
 	},
@@ -6183,16 +6197,16 @@ mapTbl_string = {
 		}
 	},
 	["yuno.rsw"] = {
-		displayName = "Juno, the Capital of Schwarzwald Republic",
+		displayName = "Juno, the Capital of Schwartzwald Republic",
 		signName = {
 			mainTitle = "Juno",
-			subTitle = "The Capital of Schwarzwald Republic"
+			subTitle = "The Capital of Schwartzwald Republic"
 		}
 	},
 	["yuno_fild01.rsw"] = {
-		displayName = "Schwarzwald Border Checkpoint",
+		displayName = "Schwartzwald Border Checkpoint",
 		signName = {
-			mainTitle = "Schwarzwald Border Checkpoint"
+			mainTitle = "Schwartzwald Border Checkpoint"
 		}
 	},
 	["yuno_fild02.rsw"] = {
@@ -6233,9 +6247,9 @@ mapTbl_string = {
 		}
 	},
 	["yuno_fild09.rsw"] = {
-		displayName = "Schwarzwald Guards Camp",
+		displayName = "Schwartzwald Guards Camp",
 		signName = {
-			mainTitle = "Schwarzwald Guards Camp"
+			mainTitle = "Schwartzwald Guards Camp"
 		}
 	},
 	["yuno_fild11.rsw"] = {
@@ -6243,9 +6257,9 @@ mapTbl_string = {
 		signName = {mainTitle = "Juno Field"}
 	},
 	["yuno_fild12.rsw"] = {
-		displayName = "Schwarzwald Border Checkpoint",
+		displayName = "Schwartzwald Border Checkpoint",
 		signName = {
-			mainTitle = "Schwarzwald Border Checkpoint"
+			mainTitle = "Schwartzwald Border Checkpoint"
 		}
 	},
 	["yuno_in01.rsw"] = {
@@ -6270,9 +6284,9 @@ mapTbl_string = {
 		}
 	},
 	["yuno_pre.rsw"] = {
-		displayName = "Schwarzwald Government Buildings",
+		displayName = "Schwartzwald Government Buildings",
 		signName = {
-			mainTitle = "Schwarzwald Government Buildings"
+			mainTitle = "Schwartzwald Government Buildings"
 		}
 	},
 	["z_agit.rsw"] = {

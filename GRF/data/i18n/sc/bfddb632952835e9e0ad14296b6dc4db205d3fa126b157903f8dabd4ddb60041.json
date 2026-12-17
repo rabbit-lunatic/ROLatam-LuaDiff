@@ -51,42 +51,42 @@
     },
     "6rJDBg": {
         "en-US": "[Jiroker]\nUgh... I can't believe I actually ended up in a place like this...",
-        "pt-BR": "[Zeroker]\nOlá!!",
+        "pt-BR": "[Zeroker]\nArgh... Esse lugar me dá calafrios...",
         "es-ES": "[Giroker]\nUf... No puedo creer que haya terminado viniendo a un lugar como este..."
     },
     "67JDBg": {
         "en-US": "[Jiroker]\nI've always pretended to be brave. I guess I was trying to impress Elysia, a fellow team member I have a crush on.",
-        "pt-BR": "[Zeroker]\nEu me chamo Zeroker, detetive da Agência de Investigação Ilusional.",
+        "pt-BR": "[Zeroker]\nNormalmente, eu sou corajoso só na frente da Eliane... Ah~! Eliane~.",
         "es-ES": "[Giroker]\nSiempre fingía ser muy valiente. Supongo que quería impresionar a Elysia, una integrante de la expedición de la que estoy enamorado en secreto."
     },
     "7LJDBg": {
         "en-US": "[Jiroker]\nThe truth is, I'm more easily frightened than anyone else... *Sob*",
-        "pt-BR": "[Zeroker]\nArgh... Esse lugar me dá calafrios...",
+        "pt-BR": "[Zeroker]\nMas a verdade é que... eu morro de medo de lugares como esse...",
         "es-ES": "[Giroker]\nPero la verdad es que soy más miedoso que nadie... Buaaa..."
     },
     "7bJDBg": {
         "en-US": "[Jiroker]\nAnyway... I've been assigned to investigate this place.",
-        "pt-BR": "[Zeroker]\nNormalmente, eu sou corajoso só na frente da Eliane... Ah~! Eliane~.",
+        "pt-BR": "[Zeroker]\nEnfim... Eu estou encarregado da investigação nesse lugar.",
         "es-ES": "[Giroker]\nEn fin... Me han encargado investigar este lugar."
     },
     "7rJDBg": {
         "en-US": "[Jiroker]\nYou've already heard about the investigation from Leader Joel, right? You need to defeat 100 monsters entirely on your own.",
-        "pt-BR": "[Zeroker]\nMas a verdade é que... eu morro de medo de lugares como esse...",
+        "pt-BR": "[Zeroker] Se você ouviu o que Joel falou, você precisa caçar 100 monstros daqui.",
         "es-ES": "[Giroker]\nEl líder Joel ya te explicó los detalles de la investigación, ¿verdad? Debes derrotar 100 monstruos por tu cuenta."
     },
     "77JDBg": {
         "en-US": "[Jiroker]\nWould you like to participate in the phantom investigation here?",
-        "pt-BR": "[Zeroker]\nEnfim... Eu estou encarregado da investigação nesse lugar.",
+        "pt-BR": "[Zeroker] Deseja iniciar a investigação?",
         "es-ES": "[Giroker]\n¿Quieres participar en la investigación de las ilusiones de este lugar?"
     },
     "8LJDBg": {
         "en-US": "Participate.",
-        "pt-BR": "[Zeroker] Se você ouviu o que Joel falou, você precisa caçar 100 monstros daqui.",
+        "pt-BR": "Participar.",
         "es-ES": "Participar."
     },
     "8bJDBg": {
         "en-US": "Do not participate.",
-        "pt-BR": "[Zeroker] Deseja iniciar a investigação?",
+        "pt-BR": "Não participar.",
         "es-ES": "No participar."
     },
     "8rJDBg": {

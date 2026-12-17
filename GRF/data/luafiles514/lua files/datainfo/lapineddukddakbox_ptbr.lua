@@ -40,13 +40,13 @@ tblLapineDdukddakBox_string = {
 			NeedSource_String = "Fones de Ouvido"
 		},
 		Candy_Bag_Scroll_Magic = {
-			NeedSource_String = "Sacola Mágica de Antonio"
+			NeedSource_String = "Bolsa Mágica do Antonio"
 		},
 		Candy_Bag_Scroll_Melee = {
-			NeedSource_String = "Alforje Mágico do Antonio"
+			NeedSource_String = "Bolsa Física do Antonio"
 		},
 		Candy_Bag_Scroll_Range = {
-			NeedSource_String = "Bolsa Mágica do Antonio"
+			NeedSource_String = "Bolsa Certeira do Antonio"
 		},
 		ComposeShadow_Mix = {
 			NeedSource_String = "Sombrios de Lanças"
@@ -58,7 +58,7 @@ tblLapineDdukddakBox_string = {
 			NeedSource_String = "Sombrios Críticos"
 		},
 		D_Gw_Extractor = {
-			NeedSource_String = "Arma do Glaciar Sombrio"
+			NeedSource_String = "Arma Vil Invernal"
 		},
 		Demon_Hunt_Bible_Cube = {
 			NeedSource_String = "Tomo Primordial"
@@ -79,10 +79,10 @@ tblLapineDdukddakBox_string = {
 			NeedSource_String = "Equip. Preamar"
 		},
 		EnchantStone_Mix_Box_MS = {
-			NeedSource_String = "Pedras de Encantamento"
+			NeedSource_String = "Pedras de Visual"
 		},
 		EnchantStone_Recipe = {
-			NeedSource_String = "Pedra de Encantamento de Visual"
+			NeedSource_String = "Pedras de Visual"
 		},
 		EnchantStone_Recipe_LT = {
 			NeedSource_String = "Visual Malangdo de Março"
@@ -133,7 +133,7 @@ tblLapineDdukddakBox_string = {
 			NeedSource_String = "Shuriken Huuma Ancestral"
 		},
 		Ice_F_Stone_Box2 = {
-			NeedSource_String = "Gema Glacial"
+			NeedSource_String = "Flor Invernal"
 		},
 		Illusion_Module_Mix = {NeedSource_String = "Módulos"},
 		ImmunedAthena_Mix = {
@@ -296,7 +296,7 @@ tblLapineDdukddakBox_string = {
 			NeedSource_String = "Sombrio de Joias"
 		},
 		Trumpet_Shell_K_Cube = {
-			NeedSource_String = "Concha Musical"
+			NeedSource_String = "Ocarina Ancestral"
 		},
 		Undine_Spear_K_Cube = {
 			NeedSource_String = "Lança Ancestral"

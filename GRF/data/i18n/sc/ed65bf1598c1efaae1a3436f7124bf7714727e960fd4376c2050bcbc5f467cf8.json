@@ -46,7 +46,7 @@
     },
     "qZkSDg": {
         "en-US": "[Pabuyasabigand]\nGanurijamigand here.\nAnd Sumofwanugand, who went off to work... and a few others are direct subordinates. Yes.\nWe gather shells and offer them to Lord Rasgand. Yes.",
-        "pt-BR": "[Pabuyasabigand]\nEste aqui é Ganurijamigand.\nE Sumofwanugand, que foi trabalhar... e mais alguns são subordinados diretos. Sim.\nNosso trabalho é coletar cascas e oferecê-las ao senhor Ragand. Sim.",
+        "pt-BR": "[Pabuyasabigand]\nEste aqui é Ganurijamigand.\nE Sumofwanugand, que foi trabalhar... e mais alguns são subordinados diretos. Sim.\nNosso trabalho é coletar escamas e oferecê-las ao senhor Ragand. Sim.",
         "es-ES": "[Pabuyasabigand]\nGanurijamigand, aquí presente. Y Sumofwanugand, que se fue a trabajar... y algunos más somos sus subordinados directos. Sí. Nos dedicamos a recolectar caparazones y ofrecérselos al Lord Ragand. Sí."
     },
     "qpkSDg": {
@@ -61,7 +61,7 @@
     },
     "rJkSDg": {
         "en-US": "[Pabuyasabigand]\nThese days... our mission has been difficult.\nHumans who aren't Rgan keep coming and going through the area where we worked, so it's become hard to gather shells.",
-        "pt-BR": "[Pabuyasabigand]\nUltimamente... nossa missão está difícil.\nComo humanos que não são Rgan ficam entrando e saindo da área onde trabalhávamos, ficou difícil coletar as cascas.",
+        "pt-BR": "[Pabuyasabigand]\nUltimamente... nossa missão está difícil.\nComo humanos que não são Rgan ficam entrando e saindo da área onde trabalhávamos, ficou difícil coletar as escamas.",
         "es-ES": "[Pabuyasabigand]\nÚltimamente, nuestra misión se ha vuelto difícil.\nLos humanos que no son Rgan no dejan de entrar y salir de la zona donde trabajábamos, así que se ha vuelto difícil recolectar caparazones."
     },
     "rZkSDg": {
@@ -76,7 +76,7 @@
     },
     "r5kSDg": {
         "en-US": "[Ganurijamigand]\nWe're not in charge of the hatchery.\nOur job is to find shells in the Warmth of the Snake God and bring them as offerings to Lord Rasgand.",
-        "pt-BR": "[Ganurijamigand]\nNós não somos responsáveis pelo incubatório.\nNosso trabalho é buscar no Calor do Deus Serpente as cascas que serão oferecidas ao senhor Ragand.",
+        "pt-BR": "[Ganurijamigand]\nNós não somos responsáveis pelo incubatório.\nNosso trabalho é buscar no Interior da Serpente as escamas que serão oferecidas ao senhor Ragand.",
         "es-ES": "[Ganurijamigand]\nNo estamos a cargo del criadero. Nuestro trabajo consiste en buscar caparazones en la Calidez del Dios Serpiente y llevárselos como ofrenda al Lord Ragand."
     },
     "sJkSDg": {
@@ -91,7 +91,7 @@
     },
     "spkSDg": {
         "en-US": "[Pabuyasabigand]\nIf you have any spare <ITEM>[Shell]<INFO>1000822</INFO></ITEM>... we're going to give them to Lord Rasgand... just a few...\nOnly 30...",
-        "pt-BR": "[Pabuyasabigand]\nSe tiver <ITEM>[Cascas]<INFO>1000822</INFO></ITEM> sobrando... queremos oferecê-las ao senhor Ragand... só um pouquinho...\nSó 30...",
+        "pt-BR": "[Pabuyasabigand]\nSe tiver <ITEM>[Escamas de Rgan]<INFO>1000822</INFO></ITEM>... queremos oferecê-las ao senhor Ragand... só um pouquinho...\nSó 30...",
         "es-ES": "[Pabuyasabigand]\nSi te sobran \\<ITEM>[Caparazón]\\<INFO>1000822\\</INFO>\\</ITEM>... vamos a ofrecérselos al Lord Ragand... Solo unos poquitos..."
     },
     "s5kSDg": {
@@ -111,7 +111,7 @@
     },
     "tpkSDg": {
         "en-US": "[Pabuyasabigand]\nThank you-yes-very-much!\nWe'll be near the entrance here.",
-        "pt-BR": "[Pabuyasabigand]\nMuito obrigado-sim-senhor!\nVamos ficar aqui perto da entrada.",
+        "pt-BR": "[Pabuyasabigand]\nMuito obrigado!\nVamos ficar aqui perto da entrada.",
         "es-ES": "[Pabuyasabigand]\n¡Muchas-gracias-sí!\nEstaremos cerca de la entrada, por aquí."
     },
     "t5kSDg": {
@@ -121,17 +121,17 @@
     },
     "uJkSDg": {
         "en-US": "[Pabuyasabigand]\nPriest!\nYou gathered shells?\nFor us?",
-        "pt-BR": "[Pabuyasabigand]\nSacerdote!\nVocê trouxe as cascas?\nPara nós?",
+        "pt-BR": "[Pabuyasabigand]\nSacerdote!\nVocê trouxe as escamas?\nPara nós?",
         "es-ES": "[Pabuyasabigand]\n¡Sacerdote!\n¿Has recogido caparazones?\n¿Para nosotros?"
     },
     "uZkSDg": {
         "en-US": "[Pabuyasabigand]\nWe can't thank you enough!\nThe blessing of Lord Jormungand!\nThank you-yes-very-much!",
-        "pt-BR": "[Pabuyasabigand]\nNão sei nem como agradecer!\nUma bênção do senhor Jormungand!\nMuito obrigado-sim-senhor!",
+        "pt-BR": "[Pabuyasabigand]\nNão sei nem como agradecer!\nUma bênção do senhor Jormungand!\nMuito obrigado!",
         "es-ES": "[Pabuyasabigand]\n¡No sabemos cómo agradecértelo!\n¡La bendición de Lord Jormungand!\n¡Muchas-gracias-sí!"
     },
     "upkSDg": {
         "en-US": "Thank you-yes-very-much!",
-        "pt-BR": "Muito obrigadosimsenhor!",
+        "pt-BR": "Muito obrigado!",
         "es-ES": "¡Muchas-gracias-sí!"
     },
     "u5kSDg": {
@@ -141,22 +141,22 @@
     },
     "vJkSDg": {
         "en-US": "[Pabuyasabigand]\nWe need <ITEM>[Shell]<INFO>1000822</INFO></ITEM>...\nPriest...\n30...",
-        "pt-BR": "[Pabuyasabigand]\nPrecisamos de <ITEM>[Cascas]<INFO>1000822</INFO></ITEM>...\nSacerdote...\n30...",
+        "pt-BR": "[Pabuyasabigand]\nPrecisamos de <ITEM>[Escamas de Rgan]<INFO>1000822</INFO></ITEM>...\nSacerdote...\n30...",
         "es-ES": "[Pabuyasabigand]\nNecesitamos \\<ITEM>[Caparazón]\\<INFO>1000822\\</INFO>\\</ITEM>...\nSacerdote...\n30..."
     },
     "vZkSDg": {
         "en-US": "[Pabuyasabigand]\nPriest, thank you-yes-very-much for the shells you got us earlier!\nDon't worry, we won't eat them!",
-        "pt-BR": "[Pabuyasabigand]\nSacerdote, obrigado pelas cascas que conseguiu para nós antes!\nNão se preocupe, não vamos comê-las!",
+        "pt-BR": "[Pabuyasabigand]\nSacerdote, obrigado pelas escamas que conseguiu para nós antes!\nNão se preocupe, não vamos comê-las!",
         "es-ES": "[Pabuyasabigand]\n¡Sacerdote, muchas-gracias-sí por los caparazones que nos conseguiste!\n¡No te preocupes, no nos los vamos a comer!"
     },
     "vpkSDg": {
         "en-US": "[Pabuyasabigand]\nPriest... if you have any spare <ITEM>[Shell]<INFO>1000822</INFO></ITEM> today too... it's for our work... just a few...\nOnly 30...",
-        "pt-BR": "[Pabuyasabigand]\nSacerdote... se hoje também tiver <ITEM>[Cascas]<INFO>1000822</INFO></ITEM> sobrando... é para o nosso trabalho... só um pouquinho...\nSó 30...",
+        "pt-BR": "[Pabuyasabigand]\nSacerdote... se hoje também tiver <ITEM>[Escamas]<INFO>1000822</INFO></ITEM>... é para o nosso trabalho... só um pouquinho...\nSó 30...",
         "es-ES": "[Pabuyasabigand]\nSacerdote... si hoy también te sobran \\<ITEM>[Caparazón]\\<INFO>1000822\\</INFO>\\</ITEM>... es para nuestro trabajo... Solo unos poquitos...\nCon 30 basta..."
     },
     "v5kSDg": {
         "en-US": "[Pabuyasabigand]\nPriest... if you have any spare <ITEM>[Shell]<INFO>1000822</INFO></ITEM> today too... they're for Lord Rasgand... just a few...\nOnly 30...",
-        "pt-BR": "[Pabuyasabigand]\nSacerdote... se hoje também tiver <ITEM>[Cascas]<INFO>1000822</INFO></ITEM> sobrando... vamos oferecê-las ao senhor Ragand... só um pouquinho...\nSó 30...",
+        "pt-BR": "[Pabuyasabigand]\nSacerdote... se hoje também tiver <ITEM>[Escamas]<INFO>1000822</INFO></ITEM>... vamos oferecê-las ao senhor Ragand... só um pouquinho...\nSó 30...",
         "es-ES": "[Pabuyasabigand]\nSacerdote... si hoy también te sobran \\<ITEM>[Caparazón]\\<INFO>1000822\\</INFO>\\</ITEM>... es para nuestro trabajo... Solo unos poquitos...\nCon 30 basta..."
     },
     "wJkSDg": {
@@ -371,7 +371,7 @@
     },
     "6pkSDg": {
         "en-US": "[Delpanagand]\nThen I'll give you a test.\nTake a lap around this hatchery and talk to the laypeople guarding it.\n<NAVI>[Obedient One]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[Lazy One]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\nand <NAVI>[Disobedient One]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> should be enough, don't you think?",
-        "pt-BR": "[Delpanagand]\nEntão vou lhe dar uma prova.\nDê uma volta pelo incubatório e converse com os leigos que o protegem.\n<NAVI>[O obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[O preguiçoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[O desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> devem ser suficientes, não acha?",
+        "pt-BR": "[Delpanagand]\nEntão vou lhe dar uma prova.\nDê uma volta pelo incubatório e converse com os leigos que o protegem.\n<NAVI>[O obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[O preguiçoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[O desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI>\ndevem ser suficientes, não acha?",
         "es-ES": "[Delpanagand]\nEntonces te pondré una prueba.\nDa una vuelta por este criadero y habla con los laicos que lo vigilan.\n<NAVI>[El Obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[El Perezoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[El Desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> deberían bastar, ¿no crees?"
     },
     "65kSDg": {
@@ -386,7 +386,7 @@
     },
     "7ZkSDg": {
         "en-US": "[Delpanagand]\nTake a lap around the hatchery and talk to the laypeople.\n<NAVI>[Obedient One]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[Lazy One]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\nand <NAVI>[Disobedient One]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> should be enough, don't you think?",
-        "pt-BR": "[Delpanagand]\nDê uma volta pelo incubatório e converse com os leigos.\n<NAVI>[O obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[O preguiçoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[O desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> devem ser suficientes, não acha?",
+        "pt-BR": "[Delpanagand]\nDê uma volta pelo incubatório e converse com os leigos.\n<NAVI>[O obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[O preguiçoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[O desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI>\ndevem ser suficientes, não acha?",
         "es-ES": "[Delpanagand]\nDa una vuelta por el criadero y habla con los laicos.\n<NAVI>[El Obediente]<INFO>jor_nest,277,257,0,101,0</INFO></NAVI>,\n<NAVI>[El Perezoso]<INFO>jor_nest,220,279,0,101,0</INFO></NAVI>,\n<NAVI>[El Desobediente]<INFO>jor_nest,274,199,0,101,0</INFO></NAVI> deberían bastar, ¿no crees?"
     },
     "7pkSDg": {
@@ -406,7 +406,7 @@
     },
     "8ZkSDg": {
         "en-US": "You cannot proceed with the quest because you are carrying too many items. -",
-        "pt-BR": "Você não pode prosseguir com a missão porque está carregando itens demais. -",
+        "pt-BR": "- Você não pode prosseguir com a missão porque está carregando itens demais. -",
         "es-ES": "No puedes continuar con la misión porque llevas demasiados objetos."
     },
     "8pkSDg": {
@@ -426,7 +426,7 @@
     },
     "9ZkSDg": {
         "en-US": "Likes",
-        "pt-BR": "Do que gosta",
+        "pt-BR": "Do que gosta?",
         "es-ES": "Lo que te gusta"
     },
     "9pkSDg": {
@@ -476,7 +476,7 @@
     },
     "/5kSDg": {
         "en-US": "What You Want to Do",
-        "pt-BR": "O que quer fazer",
+        "pt-BR": "O que quer fazer?",
         "es-ES": "Lo que quiere hacer."
     },
     "AJoSDg": {
@@ -516,7 +516,7 @@
     },
     "B5oSDg": {
         "en-US": "Complaints",
-        "pt-BR": "Reclamações",
+        "pt-BR": "Reclamações?",
         "es-ES": "Quejas"
     },
     "CJoSDg": {
@@ -671,7 +671,7 @@
     },
     "JpoSDg": {
         "en-US": "[Aleigand]\n...So go get me about <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 15 of them.\nIf you don't have any, go find some.",
-        "pt-BR": "[Alleigand]\n...Então vá e traga uns 15 <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM>.\nSe não tiver, vá conseguir você mesmo.",
+        "pt-BR": "[Alleigand]\n...Então vá e traga uns 15 <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>.\nSe não tiver, vá conseguir você mesmo.",
         "es-ES": "[Aleigand]\n ...Así que ve y tráeme unos 15 \\<ITEM>[Núcleo Mágico Inferior de Rgan]\\<INFO>1000707\\</INFO>\\</ITEM>. Si no tienes, ve a conseguirlos."
     },
     "J5oSDg": {
@@ -696,7 +696,7 @@
     },
     "K5oSDg": {
         "en-US": "[Aleigand]\nHey, what did I tell you?\nI told you to bring <ITEM>[Low-quality Rgan Magic Core]<INFO>1000707</INFO></ITEM> 15 of them, didn't I?\nHurry!",
-        "pt-BR": "[Alleigand]\nEi, o que foi que eu disse?\nEu mandei trazer 15 <ITEM>[Núcleo Mágico Inferior de Rgan]<INFO>1000707</INFO></ITEM>, não mandei?\nAnde logo!",
+        "pt-BR": "[Alleigand]\nEi, o que foi que eu disse?\nEu mandei trazer 15 <ITEM>[Núcleo Mágico Inferior]<INFO>1000707</INFO></ITEM>, não mandei?\nAnde logo!",
         "es-ES": "[Aleigand]\nOye, ¿qué te dije? Te pedí que trajeras 15 \\<ITEM>[Núcleo Mágico Inferior de Rgan]\\<INFO>1000707\\</INFO>\\</ITEM>, ¿no? ¡Vamos!"
     },
     "LJoSDg": {
@@ -771,7 +771,7 @@
     },
     "OpoSDg": {
         "en-US": "Welcome!",
-        "pt-BR": "Bem-vindo!",
+        "pt-BR": "Boas-vindas!",
         "es-ES": "¡Bienvenido!"
     },
     "O5oSDg": {
@@ -1081,7 +1081,7 @@
     },
     "eJoSDg": {
         "en-US": "Ask if they've ever gotten what they wanted.",
-        "pt-BR": "Perguntar se já conseguiu o que queria",
+        "pt-BR": "Já conseguiu o que queria?",
         "es-ES": "Preguntar si alguna vez consiguió lo que quería"
     },
     "eZoSDg": {
@@ -1156,7 +1156,7 @@
     },
     "h5oSDg": {
         "en-US": "[Sidrgand]\nYour scales may be nice and shiny, but you're no help at all.\nThen go outside, think of it as sightseeing, and try taking down Primitive Rgan 20 of them.",
-        "pt-BR": "[Sidrugand]\nSuas escamas são bonitas, mas você não ajuda em nada.\nEntão saia como se fosse dar uma volta e tente derrotar Rgan Primitivo 20.",
+        "pt-BR": "[Sidrugand]\nSuas escamas são bonitas, mas você não ajuda em nada.\nEntão saia como se fosse dar uma volta e tente derrotar 20x Rgan Primitivo.",
         "es-ES": "[Sidrgand]\nTienes las escamas bonitas y relucientes, pero no sirves de nada.\nEntonces, sal a dar una vuelta, como si fueras de paseo, y prueba a derrotar a 20 Rgan Primitivo."
     },
     "iJoSDg": {
@@ -1191,7 +1191,7 @@
     },
     "jpoSDg": {
         "en-US": "[Sidrgand]\nI want you to defeat ^0000FFPrimitive Rgan^000000 20 of them and tell me what you think about the differences between you and them.",
-        "pt-BR": "[Sidrugand]\nQuero que derrote ^0000FFRgan Primitivo^000000 20 e depois me conte o que achou das diferenças entre eles e você.",
+        "pt-BR": "[Sidrugand]\nQuero que derrote 20x ^0000FFRgan Primitivo^000000 e depois me conte o que achou das diferenças entre eles e você.",
         "es-ES": "[Sidrgand]\nQuiero que derrotes a 20 ^0000FFRgan Primitivos^000000 y me cuentes qué opinas de las diferencias entre ellos y tú."
     },
     "j5oSDg": {
@@ -1231,7 +1231,7 @@
     },
     "lpoSDg": {
         "en-US": "[Sidrgand]\nThen how about ^0000FFPrimitive Rgan^000000 20 of them?",
-        "pt-BR": "[Sidrugand]\nEntão que tal ^0000FFRgan Primitivo^000000 20?",
+        "pt-BR": "[Sidrugand]\nEntão que tal 20x ^0000FFRgan Primitivo^000000?",
         "es-ES": "[Sidrgand]\nEntonces, ¿qué tal 20 ^0000FFRgan Primitivo^000000?"
     },
     "l5oSDg": {
@@ -1241,7 +1241,7 @@
     },
     "mJoSDg": {
         "en-US": "[Sidrgand]\nGo outside there and\ndefeat ^0000FFPrimitive Rgan^000000 20 of them.",
-        "pt-BR": "[Sidrugand]\nSaia por ali\ne derrote ^0000FFRgan Primitivo^000000 20.",
+        "pt-BR": "[Sidrugand]\nSaia por ali\ne derrote 20x ^0000FFRgan Primitivo^000000.",
         "es-ES": "[Sidrgand]\nVe ahí afuera y\nderrota a 20 ^0000FFRgan Primitivos^000000."
     },
     "mZoSDg": {

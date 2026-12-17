@@ -1,32 +1,32 @@
 {
     "wAUODg": {
         "en-US": "Gray Wolf Village Resident",
-        "pt-BR": "Residente da Aldeia dos Lobos Cinzentos",
+        "pt-BR": "Residente da Aldeia",
         "es-ES": "Habitante de la Aldea del Lobo Gris"
     },
     "wQUODg": {
         "en-US": "[Gray Wolf Village Resident]\nAre you here to help our village again today?\nWe're always grateful.",
-        "pt-BR": "[Residente da Aldeia dos Lobos Cinzentos]\nVeio ajudar nossa aldeia hoje também?\nAgradeço como sempre.",
+        "pt-BR": "[Residente da Aldeia]\nVeio ajudar nossa aldeia hoje também?\nAgradeço como sempre.",
         "es-ES": "[Habitante de la Aldea del Lobo Gris]\n¿Otra vez viniste a ayudar a nuestra aldea?\nSiempre te lo agradecemos."
     },
     "wgUODg": {
         "en-US": "^4D4DFFThere is a quest available for level 200 or higher.^000000",
-        "pt-BR": "^4D4DFFHá uma missão disponível para personagens de nível 200 ou superior.^000000",
+        "pt-BR": "^4D4DFFDisponível para personagens de nível 200 ou superior.^000000",
         "es-ES": "^4D4DFFHay una misión disponible para personajes de nivel 200 o superior.^000000"
     },
     "wwUODg": {
         "en-US": "[Gray Wolf Village Resident]\nCould you wait a moment?\nMaram has been looking for you.\nWait here for a bit. They'll be here soon.",
-        "pt-BR": "[Residente da Aldeia dos Lobos Cinzentos]\nVocê pode esperar um pouco?\nMaram estava procurando você.\nEspere aqui um pouco. Logo vai chegar.",
+        "pt-BR": "[Residente da Aldeia]\nVocê pode esperar um pouco?\nMaram estava procurando você.\nEspere aqui um pouco. Logo vai chegar.",
         "es-ES": "[Habitante de la Aldea del Lobo Gris]\nOye, ¿puedes esperar?\nMaram te estaba buscando.\nEspera un poco. Vendrá pronto."
     },
     "xAUODg": {
         "en-US": "[Gray Wolf Village Resident]\nCome to think of it, did you give Maram that doll you used to wear on your head for a while?\nI saw them talking to a doll that looked something like that.",
-        "pt-BR": "[Residente da Aldeia dos Lobos Cinzentos]\nPensando bem, você deu para Maram aquele boneco que carregava na cabeça?\nVi que estava conversando com um boneco parecido com aquele.",
+        "pt-BR": "[Residente da Aldeia]\nPensando bem, você deu para Maram aquele boneco que carregava na cabeça?\nVi que estava conversando com um boneco parecido com aquele.",
         "es-ES": "[Habitante de la Aldea del Lobo Gris]\nAhora que lo pienso, ¿le diste a Maram la muñeca que llevabas en la cabeza?\nLa vi hablando con una muñeca que se parecía a esa."
     },
     "xQUODg": {
         "en-US": "[Gray Wolf Village Resident]\nI thought Maram had been so busy lately that this was how they were relieving stress.\nCome to think of it, didn't you talk to that doll too?",
-        "pt-BR": "[Residente da Aldeia dos Lobos Cinzentos]\nAchei que Maram estivesse fazendo isso para aliviar o estresse, já que anda muito ocupado ultimamente.\nPensando bem, você também conversava com aquele boneco?",
+        "pt-BR": "[Residente da Aldeia]\nAchei que Maram estivesse fazendo isso para aliviar o estresse, já que anda muito ocupado ultimamente.\nPensando bem, você também conversava com aquele boneco?",
         "es-ES": "[Habitante de la Aldea del Lobo Gris]\nPensé que Maram estaba muy ocupado últimamente. ¿Así es como alivia el estrés?\nAhora que lo pienso, ¿tú también hablabas con una muñeca?"
     },
     "xgUODg": {
@@ -36,7 +36,7 @@
     },
     "xwUODg": {
         "en-US": "[Gray Wolf Village Resident]\nMaram is here.\nI'll let you two talk.",
-        "pt-BR": "[Residente da Aldeia dos Lobos Cinzentos]\nMaram chegou. Vou deixar vocês conversarem.",
+        "pt-BR": "[Residente da Aldeia]\nMaram chegou. Vou deixar vocês conversarem.",
         "es-ES": "[Habitante de la Aldea del Lobo Gris]\nYa llegó Maram.\nPueden hablar."
     },
     "yAUODg": {
@@ -51,12 +51,12 @@
     },
     "ygUODg": {
         "en-US": "I heard you were talking to a doll?",
-        "pt-BR": "Ouvi dizer que você estava falando com um boneco?",
+        "pt-BR": "Você falava com uma Autômata?",
         "es-ES": "¿Dicen que hablabas con una muñeca?"
     },
     "ywUODg": {
         "en-US": "[Maram]\nAh, well, yes. Technically, I did talk to a doll. I did, but...\nBut that was Ellie, you know?",
-        "pt-BR": "[Maram]\nAh, n-não, quer dizer... sim. É verdade, mas...\nSó que aquilo era Elly, entende?",
+        "pt-BR": "[Maram]\nAh, n-não, quer dizer... sim. É verdade, mas...\nSó que era Elly, entende?",
         "es-ES": "[Maram]\nAh, bueno, sí. Al final sí estaba hablando con una muñeca. Sí, pero...\n¡Pero era Elly!"
     },
     "zAUODg": {
@@ -76,17 +76,17 @@
     },
     "zwUODg": {
         "en-US": "[Maram]\nNow that everyone's here, I'll explain things one by one.\nFirst, the reason I asked you to come too, Adventurer, is because Ellie came to see me...",
-        "pt-BR": "[Maram]\nAgora que todos estão aqui, vou explicar uma coisa de cada vez.\nPrimeiro, chamei até você, viajante, porque Ellie veio me procurar...",
+        "pt-BR": "[Maram]\nAgora que todos estão aqui, vou explicar uma coisa de cada vez.\nPrimeiro, chamei até você, viajante, porque Elly veio me procurar...",
         "es-ES": "[Maram]\nAhora que estamos todos aquí, les explicaré todo paso a paso.\nPrimero, la razón por la que también te pedí que vinieras es que Elly vino a verme..."
     },
     "0AUODg": {
         "en-US": "[Maram]\nShe actually came all the way to Rachel as Mini Ellie without any fear.\nI ran into her while she was heading to the temple with a local kid guiding her.",
-        "pt-BR": "[Maram]\nEla veio até Rachel sem medo nenhum, na forma da Mini Ellie.\nEncontrei-a a caminho do templo, usando uma criança da região como guia.",
+        "pt-BR": "[Maram]\nEla veio até Rachel sem medo nenhum, na forma da Mini Elly.\nEncontrei-a a caminho do templo, usando uma criança da região como guia.",
         "es-ES": "[Maram]\nLlegó hasta Rachel sin miedo, con la apariencia de Mini Elly.\nLa encontré camino al templo, guiada por un niño del lugar."
     },
     "0QUODg": {
         "en-US": "[Maram]\nAfter that, Ellie went back and said she'd found a sea route to the north where Bagot went, the place where Jormungand is said to be sealed.\nShe said she'd figured out how to get there by sea.",
-        "pt-BR": "[Maram]\nDepois daquele incidente, Ellie voltou para o norte, para onde Bagot foi, ou seja, o lugar onde dizem que Jormungand está selado.\nEla disse que descobriu uma rota marítima até lá.",
+        "pt-BR": "[Maram]\nDepois daquele incidente, Elly voltou para o norte, para onde Bagot foi, ou seja, o lugar onde dizem que Jormungand está selado.\nEla disse que descobriu uma rota marítima até lá.",
         "es-ES": "[Maram]\nDespués de eso, Ellie regresó y me dijo que había encontrado una ruta marítima hacia el norte, adonde fue Bagot, es decir, el lugar donde se dice que Jormungand está sellado.\nMe contó que había descubierto cómo llegar por mar."
     },
     "0gUODg": {
@@ -96,7 +96,7 @@
     },
     "0wUODg": {
         "en-US": "[Miriam]\nThen can we find a Fragment of Ymir's Heart?\nWhere is Ellie now?",
-        "pt-BR": "[Miriam]\nEntão podemos encontrar o Fragmento do Coração de Ymir?\nOnde Ellie está agora?",
+        "pt-BR": "[Miriam]\nEntão podemos encontrar o Fragmento do Coração de Ymir?\nOnde Elly está agora?",
         "es-ES": "[Miriam]\nEntonces, ¿podemos encontrar un Fragmento del Corazón de Ymir?\n¿Dónde está Elly ahora?"
     },
     "1AUODg": {
@@ -116,7 +116,7 @@
     },
     "1wUODg": {
         "en-US": "[Suad]\n..... I don't like it, but I suppose there's no choice.\nThis is an important time for Gray Wolf Village and the natives.",
-        "pt-BR": "[Suad]\n... Não gosto disso, mas não há outro jeito.\nEste é um momento importante para a Vila dos Lobos Cinzentos e os nativos.",
+        "pt-BR": "[Suad]\n... Não gosto disso, mas não há outro jeito.\nEste é um momento importante para a Aldeia dos Lobos Cinzentos e os nativos.",
         "es-ES": "[Suad]\n... No me gusta, pero no hay otra opción.\nEste es un momento importante para el Pueblo del Lobo Gris y los nativos."
     },
     "2AUODg": {
@@ -131,7 +131,7 @@
     },
     "2gUODg": {
         "en-US": "[Suad]\nI suppose there's no choice.\nI'd like to talk more, but I need to go to the temple.\nI'm counting on you.",
-        "pt-BR": "[Suad]\nNão há outro jeito.\nGostaria de conversar mais, mas preciso ir ao templo.\nConto com vocês.",
+        "pt-BR": "[Suad]\nNão há outro jeito.\nGostaria de conversar mais, mas preciso ir ao Santuário.\nConto com vocês.",
         "es-ES": "[Suad]\nNo hay otra opción.\nMe gustaría seguir conversando, pero tengo que ir al templo.\nCuento con ustedes."
     },
     "2wUODg": {
@@ -141,12 +141,12 @@
     },
     "3AUODg": {
         "en-US": "[Maram]\nI think she said to come to the main building of Varmundt's Mansion.\nCould you show us the way?",
-        "pt-BR": "[Maram]\nAcho que disseram para irmos ao edifício principal da Mansão de Varmundt.\nVocê poderia nos mostrar o caminho?",
+        "pt-BR": "[Maram]\nAcho que disseram para irmos ao edifício principal da Mansão de Varmunt.\nVocê poderia nos mostrar o caminho?",
         "es-ES": "[Maram]\nCreo que dijo que fuéramos al edificio principal de la Mansión Varmundt.\n¿Podrías guiarnos hasta allí?"
     },
     "3QUODg": {
         "en-US": "[Gray Wolf Village Resident]\nI've been hearing a lot about you lately.\nThanks for everything you've done for our village.",
-        "pt-BR": "[Morador da Vila dos Lobos Cinzentos]\nTenho ouvido falar muito de você ultimamente.\nObrigado por tudo que tem feito pela nossa vila.",
+        "pt-BR": "[Residente da Aldeia]\nTenho ouvido falar muito de você ultimamente.\nObrigado por tudo que tem feito pela nossa vila.",
         "es-ES": "[Residente del Pueblo del Lobo Gris]\nHe oído hablar mucho de ti.\nGracias por todo lo que has hecho por nuestro pueblo."
     },
     "3gUODg": {
@@ -161,7 +161,7 @@
     },
     "4AUODg": {
         "en-US": "[Maram]\nShall we get going?\nVarmundt's Mansion... I'm looking forward to it.\nIf you head out first, I'll follow!",
-        "pt-BR": "[Maram]\nEntão, vamos?\nEstou ansioso para conhecer a Mansão de Varmundt.\nSe você for na frente, eu acompanho!",
+        "pt-BR": "[Maram]\nEntão, vamos?\nEstou ansioso para conhecer a Mansão de Varmunt.\nSe você for na frente, eu acompanho!",
         "es-ES": "[Maram]\nEntonces, ¿vamos?\nLa Mansión Varmundt... Me da mucha curiosidad.\n¡Si sales primero, te seguiré!"
     },
     "4QUODg": {
@@ -196,12 +196,12 @@
     },
     "5wUODg": {
         "en-US": "Smart Ellie",
-        "pt-BR": "Ellie Inteligente",
+        "pt-BR": "Autômata Elly",
         "es-ES": "Smart Ellie"
     },
     "6AUODg": {
         "en-US": "[Ellie]\nWelcome, guest.\nThe others are already here as well.\nI've already given them a general explanation of what happened.",
-        "pt-BR": "[Ellie]\nBem-vindo, convidado.\nOs outros já estão aqui.\nJá expliquei por alto o que aconteceu.",
+        "pt-BR": "[Elly]\nBoas-vindas, cliente.\nOs outros já estão aqui.\nJá expliquei por alto o que aconteceu.",
         "es-ES": "[Ellie]\nBienvenido, invitado.\nLos demás ya están aquí.\nYa les expliqué a grandes rasgos lo sucedido."
     },
     "6QUODg": {
@@ -221,8 +221,8 @@
     },
     "7AUODg": {
         "en-US": "[Leizi]\nYou two, since you're in Schwarzwald, have you been to Juno yet?\nOh? You stopped by while transferring? Then go again. Go twice!",
-        "pt-BR": "[Nalandro]\nVocês dois, já que vieram a Schwarzwald, já foram a Juno?\nOh? Passaram por lá numa conexão? Então vão mais uma vez. Vão duas vezes!",
-        "es-ES": "[Lazy]\nUstedes dos, ya que están en Schwarzwald, ¿ya visitaron Juno?\n¿Ah? ¿Pasaron por allí durante una escala? ¡Entonces vayan otra vez! ¡Vayan dos veces!"
+        "pt-BR": "[Nalandro]\nVocês dois, já que vieram a Schwartzwald, já foram a Juno?\nOh? Passaram por lá numa conexão? Então vão mais uma vez. Vão duas vezes!",
+        "es-ES": "[Lazy]\nUstedes dos, ya que están en Schwartzwald, ¿ya visitaron Juno?\n¿Ah? ¿Pasaron por allí durante una escala? ¡Entonces vayan otra vez! ¡Vayan dos veces!"
     },
     "7QUODg": {
         "en-US": "[Maram]\nHaha! Leizi? You're quite the cheerful person!\nOf course. Could you tell me about some good places to eat in Juno later?\nI have a feeling we'll be relying on you quite a bit from now on, so I look forward to working with you.",
@@ -246,62 +246,62 @@
     },
     "8QUODg": {
         "en-US": "[Leizi]\nThat place was up north, Issgard, wasn't it?\nThat's where it is, right?",
-        "pt-BR": "[Nalandro]\nAquele lugar ao norte, era Isgard, certo?\nÉ lá, não é?",
+        "pt-BR": "[Nalandro]\nAquele lugar ao norte, era Issgard, certo?\nÉ lá, não é?",
         "es-ES": "[Lazy]\nEse lugar estaba al norte, en Issgard, ¿verdad?\nEs allí, ¿no?"
     },
     "8gUODg": {
         "en-US": "[Ellie]\nExactly.\nHe mentioned the legendary Jormungand, so the only northern continent connected to Jormungand is Issgard.",
-        "pt-BR": "[Ellie]\nExatamente.\nEle mencionou o lendário Jormungand, então o único continente ao norte relacionado a Jormungand é Isgard.",
+        "pt-BR": "[Elly]\nExatamente.\nEle mencionou o lendário Jormungand, então o único continente ao norte relacionado a Jormungand é Issgard.",
         "es-ES": "[Elly]\nExactamente.\nMencionó al legendario Jormungand, así que Issgard es el único continente del norte relacionado con él."
     },
     "8wUODg": {
         "en-US": "[Ellie]\nAnd Master's Collection No. 3, which they took, was an airship containing navigation records for Issgard.",
-        "pt-BR": "[Ellie]\nE a Coleção nº 3 do mestre que eles levaram era uma aeronave com registros de navegação de Isgard.",
+        "pt-BR": "[Elly]\nE a Coleção nº 3 do mestre que eles levaram era um aeroplano com registros de navegação de Issgard.",
         "es-ES": "[Elly]\nAdemás, la Colección N.º 3 del Maestro, que ellos se llevaron, era una aeronave que contenía registros de navegación de Issgard."
     },
     "9AUODg": {
         "en-US": "[Miriam]\nThen does that mean Bagot already had Issgard in mind even before speaking with Father?",
-        "pt-BR": "[Miriam]\nEntão Bagot já tinha Isgard em mente antes mesmo de conversar com meu pai?",
+        "pt-BR": "[Miriam]\nEntão Bagot já tinha Issgard em mente antes mesmo de conversar com meu pai?",
         "es-ES": "[Miriam]\nEntonces, ¿eso significa que Bagot ya tenía en mente ir a Issgard incluso antes de hablar con mi Padre?"
     },
     "9QUODg": {
         "en-US": "[Ellie]\nThat's highly likely, new guest.\nI suspect Illusion discovered the route stored in the airship and added it to the list of possible destinations.",
-        "pt-BR": "[Ellie]\nÉ bem provável, nova convidada.\nPresumo que a Ilusión tenha encontrado a rota armazenada na aeronave e a colocado entre os possíveis destinos.",
+        "pt-BR": "[Elly]\nÉ bem provável, nova convidada.\nPresumo que a Ilusión tenha encontrado a rota armazenada no aeroplano e a colocado entre os possíveis destinos.",
         "es-ES": "[Elly]\nEs muy probable, nuevo visitante.\nSospecho que Ilusión descubrió la ruta almacenada en la aeronave y la agregó a la lista de posibles destinos."
     },
     "9gUODg": {
         "en-US": "[Ellie]\nWhile you guests were active in Arunafeltz, the airship was quite busy.\nIt traveled throughout the Midgard continent, including Arunafeltz and Schwarzwald, and always left traces of heading north in the end.",
-        "pt-BR": "[Ellie]\nEnquanto vocês estavam atuando em Arunafeltz, a aeronave esteve bastante ocupada.\nEla transitou por vários pontos do continente de Midgard, incluindo Arunafeltz e Schwarzwald, e sempre deixou rastros de que, por fim, seguia para o norte.",
-        "es-ES": "[Elly]\nMientras ustedes estaban activos en Arunafeltz, la aeronave estuvo bastante ocupada.\nRecorrió todo el continente de Midgard, incluidas las regiones de Arunafeltz y Schwarzwald, y siempre dejaba rastros de que se dirigía al norte."
+        "pt-BR": "[Elly]\nEnquanto vocês estavam atuando em Arunafeltz, o aeroplano esteve bastante ocupado.\nEle transitou por vários pontos do continente de Midgard, incluindo Arunafeltz e Schwartzwald, e sempre deixou rastros de que, por fim, seguia para o norte.",
+        "es-ES": "[Elly]\nMientras ustedes estaban activos en Arunafeltz, la aeronave estuvo bastante ocupada.\nRecorrió todo el continente de Midgard, incluidas las regiones de Arunafeltz y Schwartzwald, y siempre dejaba rastros de que se dirigía al norte."
     },
     "9wUODg": {
         "en-US": "[Ellie]\nWyl(1), that is, Master's Collection No. 3.\nAlthough we lost connection with Wyl(1)'s core, I somehow managed to crack the code.",
-        "pt-BR": "[Ellie]\nWile(1), ou seja, a Coleção nº 3 do mestre.\nApesar de termos perdido a conexão com o núcleo da Wile(1), conseguimos decifrar o código de algum modo.",
+        "pt-BR": "[Elly]\nA Coleção nº 3 do mestre Varmunt se chama Wile(1).\nApesar de termos perdido a conexão com o núcleo da Wile(1), conseguimos decifrar o código de algum modo.",
         "es-ES": "[Elly]\nWyl(1), es decir, la Colección N.º 3 del Maestro.\nAunque perdimos la conexión con el núcleo de Wyl(1), de alguna manera logré descifrar el código"
     },
     "+AUODg": {
         "en-US": "Saenggangi: Reporting. Everything's normal!",
-        "pt-BR": "Saenggangi: Relatório. Tudo normal!",
+        "pt-BR": "Navegadora Ginger: Relatório. Tudo normal!",
         "es-ES": "Saenggangi: Reportando. ¡Todo normal!"
     },
     "+QUODg": {
         "en-US": "[Ellie]\nRight on time.\nSaenggangi will report the results of the test flight.",
-        "pt-BR": "[Ellie]\nChegou bem na hora.\nSaenggangi vai informar os resultados do voo de teste.",
+        "pt-BR": "[Elly]\nChegou bem na hora.\nGinger vai informar os resultados do voo de teste.",
         "es-ES": "[Eli]\nJusto acaba de llegar.\nSaenggangi les informará los resultados del vuelo de prueba."
     },
     "+gUODg": {
         "en-US": "[Saenggangi]\nHuh? I already reported it. Everything's normal!\nConfirmed the barrier around Issgard.\nEntry impossible.",
-        "pt-BR": "[Saenggangi]\nEi, eu já informei, está tudo normal!\nConfirmei a barreira de Isgard.\nEntrada impossível.",
+        "pt-BR": "[Navegadora Ginger]\nEi, eu já informei, está tudo normal!\nConfirmei a barreira de Issgard.\nEntrada impossível.",
         "es-ES": "[Saenggangi]\nOye, ya reporté, ¡todo normal!\nConfirmé la barrera de Isgard.\nNo se puede ingresar."
     },
     "+wUODg": {
         "en-US": "[Saenggangi]\nDetected a high-level energy flow near the barrier. Traces of Wyl(1).\nBut how did Wyl(1) and Master travel back and forth?",
-        "pt-BR": "[Saenggangi]\nDetectei um fluxo de energia de alta intensidade perto da barreira. Rastros da Wile(1).\nMas como Wile(1) e o mestre iam e voltavam?",
+        "pt-BR": "[Navegadora Ginger]\nDetectei um fluxo de energia de alta intensidade perto da barreira. Rastros da Wile(1).\nMas como Wile(1) e o mestre iam e voltavam?",
         "es-ES": "[Saenggangi]\nDetecté un flujo de energía de alta intensidad cerca de la barrera. Rastros del Wile(1).\nPero ¿cómo viajaban Wile(1) y el amo de un lado a otro?"
     },
     "/AUODg": {
         "en-US": "[Leizi]\nLord Varmundt is a great sage, after all. Maybe he used some special method?\nLike the power of a Fragment of Ymir's Heart, for example.",
-        "pt-BR": "[Nalandro]\nO senhor Varmundt é um grande sábio, afinal. Será que ele não usou algum método especial?\nPor exemplo, o poder de um Fragmento do Coração de Ymir.",
+        "pt-BR": "[Nalandro]\nO senhor Varmunt é um grande sábio, afinal. Será que ele não usou algum método especial?\nPor exemplo, o poder de um Fragmento do Coração de Ymir.",
         "es-ES": "[Lazy]\nVarmunt es un gran sabio. ¿Quizá utilizó algún método especial?\nPor ejemplo, el poder de un Fragmento del Corazón de Ymir."
     },
     "/QUODg": {
@@ -321,7 +321,7 @@
     },
     "AAYODg": {
         "en-US": "[Crux]\nI understand that several members of the Geoborg family are currently in the north researching Jormungand.\nI was wondering if that place might be the Issgard you're talking about...",
-        "pt-BR": "[Crux]\nPelo que sei, alguns membros da família Gaebolg estão no norte pesquisando Jormungand.\nEntão pensei que esse lugar talvez fosse justamente Isgard, de que vocês estão falando...",
+        "pt-BR": "[Crux]\nPelo que sei, alguns membros da família Gaebolg estão no norte pesquisando Jormungand.\nEntão pensei que esse lugar talvez fosse justamente Issgard, de que vocês estão falando...",
         "es-ES": "[Crux]\nTengo entendido que algunos miembros de la familia Gaebolg están en el norte investigando a Jormungand.\nMe preguntaba si ese lugar no sería Issgard, del que están hablando..."
     },
     "AQYODg": {
@@ -331,12 +331,12 @@
     },
     "AgYODg": {
         "en-US": "[Ellie]\nYou said they travel back and forth to the northern lands for their research, correct?\nThen are they able to freely cross beyond the barrier?",
-        "pt-BR": "[Ellie]\nVocê disse que eles fazem pesquisas indo e vindo pelas terras do norte, certo?\nEntão essas pessoas conseguem atravessar livremente para além da barreira de proteção?",
+        "pt-BR": "[Elly]\nVocê disse que eles fazem pesquisas indo e vindo pelas terras do norte, certo?\nEntão essas pessoas conseguem atravessar livremente para além da barreira de proteção?",
         "es-ES": "[Elly]\nDijeron que viajan de un lado a otro por las tierras del norte mientras realizan sus investigaciones, ¿verdad?\nEntonces, ¿esas personas pueden cruzar libremente al otro lado de la barrera del campo de protección?"
     },
     "AwYODg": {
         "en-US": "[Ellie]\nHumans, we've confirmed the route, and all that's left is to find a way through the path blocked by the barrier.\nHurry and find a solution.\nSaenggangi and I will get the airship ready.",
-        "pt-BR": "[Ellie]\nHumanos, já definimos a rota, e agora só falta encontrar um jeito de atravessar o caminho bloqueado pela barreira.\nVão logo descobrir uma solução.\nGinger e eu vamos fazer a manutenção da aeronave.",
+        "pt-BR": "[Elly]\nHumanos, já definimos a rota, e agora só falta encontrar um jeito de atravessar o caminho bloqueado pela barreira.\nVão logo descobrir uma solução.\nGinger e eu vamos fazer a manutenção do aeroplano.",
         "es-ES": "[Elly]\nHumanos, ya confirmamos la ruta y solo nos queda encontrar la manera de atravesar el camino bloqueado por la barrera.\nDense prisa y encuentren una solución.\nSaenggangi y yo prepararemos la aeronave."
     },
     "BAYODg": {
@@ -351,7 +351,7 @@
     },
     "BgYODg": {
         "en-US": "[Leizi]\nThen let's do this.\n{0}, you go to Prontera with Crux.\nEllie and Saenggangi will prepare the airship, and I'll get ready for the journey with our guests from Rachel.",
-        "pt-BR": "[Nalandro]\nEntão vamos fazer assim.\n{0}, vá até Prontera com Crux.\nEllie e Ginger vão fazer a manutenção da aeronave, e eu vou preparar a viagem com o pessoal que veio de Rachel.",
+        "pt-BR": "[Nalandro]\nEntão vamos fazer assim.\n{0}, vá até Prontera com Crux.\nElly e Ginger vão fazer a manutenção do aeroplano, e eu vou preparar a viagem com o pessoal que veio de Rachel.",
         "es-ES": "[Lazy]\nEntonces, hagamos esto.\n{0}, ve a Prontera con Crux.\nElly y Saenggangi prepararán la aeronave, y yo me prepararé para el viaje con nuestros invitados de Rachel."
     },
     "BwYODg": {
@@ -366,7 +366,7 @@
     },
     "CQYODg": {
         "en-US": "[Ellie]\nHmm, then Ellie and Saenggangi will go prepare the airship, okay?",
-        "pt-BR": "[Ellie]\nHum, então Ellie e Ginger vão fazer a manutenção da aeronave?",
+        "pt-BR": "[Elly]\nHum, então eu e Ginger vamos fazer a manutenção do aeroplano?",
         "es-ES": "[Elly]\nMmm, entonces Saenggangi y yo iremos a preparar la aeronave, ¿de acuerdo?"
     },
     "CgYODg": {
@@ -376,7 +376,7 @@
     },
     "CwYODg": {
         "en-US": "[Ellie]\nThen, guests, go take care of your respective tasks.\nWe'll inspect the route we used for the test flight.",
-        "pt-BR": "[Ellie]\nEntão, convidados, cada um cuide do que precisa fazer.\nNós vamos verificar a rota usada no voo de teste.",
+        "pt-BR": "[Elly]\nEntão, clientes, cada um cuide do que precisa fazer.\nNós vamos verificar a rota usada no voo de teste.",
         "es-ES": "[Elly]\nEntonces, invitados, ocúpense cada uno de sus respectivas tareas.\nNosotros revisaremos la ruta que seguimos en el vuelo de prueba."
     },
     "DAYODg": {
@@ -390,9 +390,9 @@
         "es-ES": "[Lazy]\n¿Qué tal estuvo Rachel?\nJuno sigue siendo la mejor, ¿verdad?"
     },
     "DgYODg": {
-        "en-US": "[Leizi]\nI heard we have to cross the Orum Mountains and then the sea?\nThat means we're going much farther than Lutie. It's going to be freezing, isn't it?",
+        "en-US": "[Leizi]\nI heard we have to cross the Orm Mountains and then the sea?\nThat means we're going much farther than Lutie. It's going to be freezing, isn't it?",
         "pt-BR": "[Nalandro]\nOuvi dizer que vamos ter que atravessar a Cordilheira de Orm e cruzar o mar, não é?\nIsso significa que vamos muito além de Lutie. Deve ser um frio absurdo, hein?",
-        "es-ES": "[Lazy]\nPor lo que escuché, ¿hay que cruzar la Cordillera de Orum y atravesar el mar?\nEntonces, iremos mucho más lejos que Lutie. ¿No hará muchísimo frío?"
+        "es-ES": "[Lazy]\nPor lo que escuché, ¿hay que cruzar la Cordillera de Orm y atravesar el mar?\nEntonces, iremos mucho más lejos que Lutie. ¿No hará muchísimo frío?"
     },
     "DwYODg": {
         "en-US": "[Leizi]\nWhile you're in Prontera, I'll do some shopping.\nMaybe I'll take our guests from Rachel to the Lighthalzen Department Store.",
@@ -436,7 +436,7 @@
     },
     "FwYODg": {
         "en-US": "[Miriam]\nI think I understand just how remarkable Varmundt is.\nYou can tell just by looking at the grandeur of this mansion.",
-        "pt-BR": "[Miriam]\nAcho que agora entendo o quanto o senhor Varmundt é extraordinário.\nBasta olhar para a imponência desta mansão.",
+        "pt-BR": "[Miriam]\nAcho que agora entendo o quanto o senhor Varmunt é extraordinário.\nBasta olhar para a imponência desta mansão.",
         "es-ES": "[Miriam]\nCreo que ahora entiendo lo extraordinario que es Varmunt.\nBasta con ver la majestuosidad de esta mansión."
     },
     "GAYODg": {
@@ -446,7 +446,7 @@
     },
     "GQYODg": {
         "en-US": "[Maram]\nI never thought I'd get to visit a place like this in my life.\nWow....\nNow I see why Ellie was always bragging about her master. Hahaha.",
-        "pt-BR": "[Maram]\nNunca imaginei que um dia viria a um lugar destes.\nNossa...\nAgora entendo por que Ellie vivia se gabando do mestre. Hahaha.",
+        "pt-BR": "[Maram]\nNunca imaginei que um dia viria a um lugar destes.\nNossa...\nAgora entendo por que Elly vivia se gabando do mestre. Hahaha.",
         "es-ES": "[Maram]\nNunca imaginé que llegaría a visitar un lugar como este.\n¡Vaya...!\nAhora entiendo por qué Elly siempre presumía de su maestro. ¡Ja, ja, ja!"
     },
     "GgYODg": {
@@ -461,7 +461,7 @@
     },
     "HAYODg": {
         "en-US": "[Saenggangi]\nI'm in charge of the airship If!\nThe new route is amazing!\nLooking forward to working with you.",
-        "pt-BR": "[Ginger]\nSou responsável pela aeronave If!\nEssa nova rota é incrível!\nConto com você.",
+        "pt-BR": "[Ginger]\nSou responsável pelo aeroplano If!\nEssa nova rota é incrível!\nConto com você.",
         "es-ES": "[Ginger]\n¡Estoy a cargo de la aeronave If!\n¡La nueva ruta es increíble!\n¡Espero que trabajemos bien juntos!"
     },
     "HQYODg": {
@@ -481,7 +481,7 @@
     },
     "IAYODg": {
         "en-US": "This is where Nihill, who fulfilled his duty and responsibility in recovering Terra Gloria, was crowned.\nI wasn't able to attend in person because I couldn't make the time......",
-        "pt-BR": "Foi aqui que ocorreu a coroação de Nihill, que cumpriu seu dever e sua responsabilidade na recuperação de Terra Glória.\nNão pude comparecer pessoalmente por falta de tempo...",
+        "pt-BR": "Foi aqui que ocorreu a coroação de Nihil, que cumpriu seu dever e sua responsabilidade na recuperação de Terra Gloria.\nNão pude comparecer pessoalmente por falta de tempo...",
         "es-ES": "Aquí fue coronado Nihill, quien cumplió con su deber y su responsabilidad al recuperar Terra Gloria.\nNo pude asistir en persona porque no tuve tiempo..."
     },
     "IQYODg": {
@@ -491,7 +491,7 @@
     },
     "IgYODg": {
         "en-US": "[Nihill]\nThe day has finally come when I can be of help to you.\nStrictly speaking, this is a secret tied to the royal family, and the Geoborg family is directly involved,\nbut all seven royal families of Rune-Midgarts share a sense of responsibility for it.",
-        "pt-BR": "[Nihill]\nFinalmente chegou o dia em que posso ser útil a você.\nA rigor, trata-se de uma história secreta envolvendo a família real e também a família Gaebolg,\nmas as sete famílias reais de Rune-Midgard sentem-se responsáveis por esse assunto.",
+        "pt-BR": "[Nihil]\nFinalmente chegou o dia em que posso ser útil a você.\nA rigor, trata-se de uma história secreta envolvendo a família real e também a família Gaebolg,\nmas as sete famílias reais de Rune-Midgard sentem-se responsáveis por esse assunto.",
         "es-ES": "[Nyhill]\nPor fin llegó el día en que puedo serte de ayuda.\nEstrictamente hablando, este es un secreto relacionado con la familia real, y la familia Gaebolg está directamente involucrada,\npero las siete familias reales de Rune-Midgarts comparten el sentido de responsabilidad por este asunto."
     },
     "IwYODg": {
@@ -531,22 +531,22 @@
     },
     "KgYODg": {
         "en-US": "[Nihill]\nSurprising, isn't it? I only learned the details from the palace archives after I was formally crowned.",
-        "pt-BR": "[Nihill]\nSurpreendente, não é? Eu também só soube disso pelos registros secretos do palácio depois de assumir oficialmente o trono.",
+        "pt-BR": "[Nihil]\nSurpreendente, não é? Eu também só soube disso pelos registros secretos do palácio depois de assumir oficialmente o trono.",
         "es-ES": "[Nyhill]\nSorprendente, ¿verdad? Yo también me enteré de los detalles en los archivos secretos del palacio después de mi coronación oficial."
     },
     "KwYODg": {
         "en-US": "[Nihill]\nWhat's even more surprising is the land of ice, that Issgard where Jormungand is said to be sealed.",
-        "pt-BR": "[Nihill]\nO mais surpreendente é aquela terra de gelo, ou seja, Isgard, onde dizem que Jormungand foi selado.",
+        "pt-BR": "[Nihil]\nO mais surpreendente é aquela terra de gelo, ou seja, Issgard, onde dizem que Jormungand foi selado.",
         "es-ES": "[Nyhill]\nPero lo más sorprendente es esa tierra helada, Issgard, donde se dice que está sellado Jormungand."
     },
     "LAYODg": {
         "en-US": "[Nihill]\nMembers of the Geoborg family have apparently been traveling to and from Issgard for quite some time.\nThat's also why I invited former Queen Catherine here today.",
-        "pt-BR": "[Nihill]\nDizem que membros da família Gaebolg já viajavam regularmente para Isgard há muito tempo.\nFoi por isso que convidei Sua Majestade, a rainha viúva Catherine, para estar aqui hoje.",
+        "pt-BR": "[Nihil]\nDizem que membros da família Gaebolg já viajavam regularmente para Issgard há muito tempo.\nFoi por isso que convidei Sua Majestade, a rainha viúva Catherine, para estar aqui hoje.",
         "es-ES": "[Nyhill]\nAl parecer, los miembros de la familia Gaebolg llevan bastante tiempo viajando hacia y desde Issgard.\nPor eso también invité hoy a la reina Catherine."
     },
     "LQYODg": {
         "en-US": "[Catherine]\nThat's right.\nTristan III has three sisters.\nTwo of them are currently in Issgard.",
-        "pt-BR": "[Catherine]\nIsso mesmo.\nTristan III tem três irmãs.\nDuas delas estão atualmente em Isgard.",
+        "pt-BR": "[Catherine]\nIsso mesmo.\nTristan III tem três irmãs.\nDuas delas estão atualmente em Issgard.",
         "es-ES": "[Catherine]\nAsí es.\nTristan III tiene tres hermanas.\nDos de ellas se encuentran actualmente en Issgard."
     },
     "LgYODg": {
@@ -566,12 +566,12 @@
     },
     "MQYODg": {
         "en-US": "[Catherine]\nMy nephew should be here by now, so hear what he has to say.\nHe actually travels to and from Issgard, so he should know how to get there.",
-        "pt-BR": "[Catherine]\nPor acaso, meu sobrinho deve estar aqui, então ouça o que ele tem a dizer.\nComo ele realmente viaja de ida e volta para Isgard, deve saber como chegar lá.",
+        "pt-BR": "[Catherine]\nPor acaso, meu sobrinho deve estar aqui, então ouça o que ele tem a dizer.\nComo ele realmente viaja de ida e volta para Issgard, deve saber como chegar lá.",
         "es-ES": "[Catherine]\nMi sobrino debería estar por llegar, así que escuchen lo que tiene que decir.\nÉl viaja a Issgard con regularidad, así que debería saber cómo llegar."
     },
     "MgYODg": {
         "en-US": "[Nihill]\nI sent word for him to come here at once.\nHe should arrive if we wait a little.",
-        "pt-BR": "[Nihill]\nJá enviei uma mensagem pedindo que viesse direto para cá.\nSe esperarmos um pouco, deve chegar.",
+        "pt-BR": "[Nihil]\nJá enviei uma mensagem pedindo que viesse direto para cá.\nSe esperarmos um pouco, deve chegar.",
         "es-ES": "[Nyhill]\nYa envié un mensaje para que venga directamente aquí.\nSi esperamos un poco, debería llegar."
     },
     "MwYODg": {
@@ -591,7 +591,7 @@
     },
     "NgYODg": {
         "en-US": "[Lehar]\nOh, right. Right.\nBrother Nihill—no, Your Highness? Your Majesty?\nAh, I just can't get used to this.\nAnyway, why did you call me?\nI'm a little late because I was running errands for my aunts.",
-        "pt-BR": "[Lehar]\nAh, é verdade. É verdade.\nIrmão Nihill, quer dizer, Vossa Alteza? Vossa Majestade?\nAh, ainda não me acostumei com isso.\nEnfim, por que me chamou?\nCheguei um pouco atrasado porque estava fazendo uns favores para minhas tias.",
+        "pt-BR": "[Lehar]\nAh, é verdade. É verdade.\nIrmão Nihil, quer dizer, Vossa Alteza? Vossa Majestade?\nAh, ainda não me acostumei com isso.\nEnfim, por que me chamou?\nCheguei um pouco atrasado porque estava fazendo uns favores para minhas tias.",
         "es-ES": "[Lehar]\nAh, cierto. Cierto.\nAmigo Nyhill, no, ¿Su Alteza? ¿Su Majestad?\nAh, todavía no me acostumbro.\nEn fin, ¿para qué me llamaron?\nMe retrasé un poco porque estaba haciendo unos encargos para mis tías."
     },
     "NwYODg": {
@@ -606,7 +606,7 @@
     },
     "OQYODg": {
         "en-US": "[Nihill]\nTo get straight to the point, you're leaving for Issgard soon, aren't you?\nWhen you do, I'd like you to take this person and their companions with you.",
-        "pt-BR": "[Nihill]\nIndo direto ao ponto, você vai partir para Isgard em breve, certo?\nQuando for, gostaria que levasse esta pessoa e seus companheiros com você.",
+        "pt-BR": "[Nihil]\nIndo direto ao ponto, você vai partir para Issgard em breve, certo?\nQuando for, gostaria que levasse esta pessoa e seus companheiros com você.",
         "es-ES": "[Nyhill]\nPara ir directo al grano, pronto partirás hacia Issgard, ¿verdad?\nQuisiera que entonces llevaras contigo a esta persona y a sus compañeros."
     },
     "OgYODg": {
@@ -616,7 +616,7 @@
     },
     "OwYODg": {
         "en-US": "[Catherine]\nLehar. Calm down.\nThis person has a reason they absolutely must go to Issgard.",
-        "pt-BR": "[Catherine]\nLehar. Acalme-se.\nEsta pessoa precisa ir a Isgard por um motivo.",
+        "pt-BR": "[Catherine]\nLehar. Acalme-se.\nEsta pessoa precisa ir a Issgard por um motivo.",
         "es-ES": "[Catherine]\nLehar. Tranquilízate.\nEsta persona tiene una razón por la que debe ir a Issgard sin falta."
     },
     "PAYODg": {
@@ -631,7 +631,7 @@
     },
     "PgYODg": {
         "en-US": "[Nihill]\nVery well. Then, {0}, let's move to the next room.\nThe Guardian's Box is there.",
-        "pt-BR": "[Nihill]\nEstá bem. Então, {0}, vamos para a sala ao lado.\nA Caixa do Guardião está lá.",
+        "pt-BR": "[Nihil]\nEstá bem. Então, {0}, vamos para a sala ao lado.\nA Caixa do Guardião está lá.",
         "es-ES": "[Nyhill]\nMuy bien. Entonces, {0}, vayamos a la siguiente sala.\nLa Caja del Guardián está allí."
     },
     "PwYODg": {
@@ -666,12 +666,12 @@
     },
     "RQYODg": {
         "en-US": "[Lehar]\nI mean Brother Nihill—no, His Majesty's private room.\nLet's go.",
-        "pt-BR": "[Lehar]\nEstou falando do quarto particular do irmão Nihill, quer dizer, de Sua Majestade.\nVamos logo.",
+        "pt-BR": "[Lehar]\nEstou falando do quarto particular do irmão Nihil, quer dizer, de Sua Majestade.\nVamos logo.",
         "es-ES": "[Lehar]\nMe refiero a la habitación privada de mi amigo Nyhill... ¡No, de Su Majestad!\nVamos, rápido."
     },
     "RgYODg": {
         "en-US": "[Nihill]\nWhen it's just us, you can simply call me brother.\nYou're not bound to the palace anyway...",
-        "pt-BR": "[Nihill]\nQuando estivermos só entre nós, pode me chamar apenas de irmão.\nAfinal, você nem está preso às obrigações do palácio...",
+        "pt-BR": "[Nihil]\nQuando estivermos só entre nós, pode me chamar apenas de irmão.\nAfinal, você nem está preso às obrigações do palácio...",
         "es-ES": "[Nyhill]\nCuando estemos solos, puedes llamarme simplemente amigo.\nDe todos modos, tú no estás obligado a permanecer en el palacio..."
     },
     "RwYODg": {
@@ -681,12 +681,12 @@
     },
     "SAYODg": {
         "en-US": "Lehar: I'd rather undergo exorcism training at the monastery.",
-        "pt-BR": "Lehar: Prefiro fazer treinamento de exorcismo no monastério.",
+        "pt-BR": "Lehar: Prefiro fazer treinamento de exorcismo na Abadia.",
         "es-ES": "Lehar: Preferiría recibir entrenamiento de exorcismo en el monasterio."
     },
     "SQYODg": {
         "en-US": "Nihill",
-        "pt-BR": "Nihill",
+        "pt-BR": "Nihil",
         "es-ES": "Nihill"
     },
     "SgYODg": {
@@ -696,17 +696,17 @@
     },
     "SwYODg": {
         "en-US": "[Nihill]\nThis ordinary-looking book is the Guardian's Box.\nWhen you open the cover, a space like the inside of a box appears.",
-        "pt-BR": "[Nihill]\nEste objeto que parece um livro comum é a Caixa do Guardião.\nQuando se abre a capa, surge um espaço como o de uma caixa.",
+        "pt-BR": "[Nihil]\nEste objeto que parece um livro comum é a Caixa do Guardião.\nQuando se abre a capa, surge um espaço como o de uma caixa.",
         "es-ES": "[Nyhill]\nEsto que parece un libro común es la Caja del Guardián.\nCuando abres la cubierta, aparece un espacio parecido al interior de una caja."
     },
     "TAYODg": {
         "en-US": "[Nihill]\nOnly direct descendants of the seven royal families can actually use it.\nIn this case, we'll need my seal and Lehar's.",
-        "pt-BR": "[Nihill]\nNa verdade, apenas descendentes diretos das sete famílias reais podem usá-la.\nNeste caso, precisamos dos meus selos e dos de Lehar.",
+        "pt-BR": "[Nihil]\nNa verdade, apenas descendentes diretos das sete famílias reais podem usá-la.\nNeste caso, precisamos dos meus selos e dos de Lehar.",
         "es-ES": "[Nyhill]\nEn realidad, solo los descendientes directos de las siete familias reales pueden usarla.\nEn este caso, necesitamos mi sello y el de Lehar."
     },
     "TQYODg": {
         "en-US": "[Lehar]\nTo enter Issgard, you need to receive an ^4D4DFFinvitation^000000.\nHow many companions will be traveling with you, Adventurer?",
-        "pt-BR": "[Lehar]\nPara entrar em Isgard, é preciso receber um ^4D4DFFconvite^000000.\nQuantos companheiros ao todo irão com você?",
+        "pt-BR": "[Lehar]\nPara entrar em Issgard, é preciso receber um ^4D4DFFconvite^000000.\nQuantos companheiros ao todo irão com você?",
         "es-ES": "[Lehar]\nPara entrar en Issgard, necesitas recibir una ^4D4DFFinvitación^000000.\n¿Cuántos compañeros viajarán contigo, aventurero?"
     },
     "TgYODg": {
@@ -721,17 +721,17 @@
     },
     "UAYODg": {
         "en-US": "We'll take Lord Varmundt's airship.",
-        "pt-BR": "Vou embarcar na aeronave do mestre Varmundt.",
+        "pt-BR": "Aeroplano do sábio Varmunt.",
         "es-ES": "Tomaremos la aeronave de Lord Varmunt."
     },
     "UQYODg": {
         "en-US": "[Lehar]\nAh! An airship! Great.\nThen I'll send a request for entry permission.",
-        "pt-BR": "[Lehar]\nAh! Uma aeronave! Ótimo.\nEntão vou enviar uma solicitação de permissão de entrada.",
+        "pt-BR": "[Lehar]\nAh! Um aeroplano! Ótimo.\nEntão vou enviar uma solicitação de permissão de entrada.",
         "es-ES": "[Lehar]\n¡Ah! ¡Una aeronave! ¡Genial!\nEntonces enviaré una solicitud de permiso de entrada."
     },
     "UgYODg": {
         "en-US": "Lehar began writing something on fine paper bearing the royal seal.\nBeside him, Nihill seems to correct the wording from time to time.",
-        "pt-BR": "Lehar começou a escrever algo em um papel de alta qualidade com o selo oficial da família real.\nAo lado, Nihill parece corrigir algumas expressões de vez em quando.",
+        "pt-BR": "Lehar começou a escrever algo em um papel de alta qualidade com o selo oficial da família real.\nAo lado, Nihil parece corrigir alguns textos de vez em quando.",
         "es-ES": "Lehar comenzó a escribir algo en un papel de calidad con el sello real.\nA su lado, Nyhill parece corregir de vez en cuando algunas expresiones."
     },
     "UwYODg": {
@@ -741,7 +741,7 @@
     },
     "VAYODg": {
         "en-US": "[Nihill]\nI hope they find this in time.",
-        "pt-BR": "[Nihill]\nEspero que eles encontrem isto a tempo.",
+        "pt-BR": "[Nihil]\nEspero que eles encontrem isto a tempo.",
         "es-ES": "[Nyhill]\nEspero que la encuentren a tiempo."
     },
     "VQYODg": {
@@ -751,12 +751,12 @@
     },
     "VgYODg": {
         "en-US": "[Nihill]\nThis box was left behind by the first Tristan Gaebolg.\nIt was an artifact kept in the royal treasury under the pretense that it was one of his cherished possessions.",
-        "pt-BR": "[Nihill]\nEsta caixa foi deixada pelo primeiro Tristan Gaebolg.\nÉ uma relíquia que estava guardada no tesouro real sob o pretexto de ser um de seus objetos de estimação.",
+        "pt-BR": "[Nihil]\nEsta caixa foi deixada pelo Tristan Gaebolg I, o primeiro de sua linha.\nÉ uma relíquia que estava guardada no tesouro real sob o pretexto de ser um de seus objetos de estimação.",
         "es-ES": "[Nyhill]\nEsta caja fue dejada por el primer Tristan Gaebolg.\nEra un artefacto que se guardaba en el tesoro real bajo la excusa de que había sido una de sus posesiones más preciadas."
     },
     "VwYODg": {
         "en-US": "[Nihill]\nAccording to the records, it was a letter box frequently used by the founding king.\nThe instructions simply said to write a letter and place it inside, so several retainers tried putting letters in it, but nothing happened.",
-        "pt-BR": "[Nihill]\nSegundo os registros, era uma caixa de correspondência que o rei fundador costumava usar.\nComo diziam que bastava escrever uma carta e colocá-la dentro, alguns súditos tentaram fazer isso, mas nada aconteceu.",
+        "pt-BR": "[Nihil]\nSegundo os registros, era uma caixa de correspondência que o rei fundador costumava usar.\nComo diziam que bastava escrever uma carta e colocá-la dentro, alguns súditos tentaram fazer isso, mas nada aconteceu.",
         "es-ES": "[Nyhill]\nSegún los registros, era un buzón que el rey fundador usaba con frecuencia.\nLas instrucciones solo decían que había que escribir una carta y colocarla dentro. Por eso, varios funcionarios intentaron introducir cartas, pero no ocurrió nada."
     },
     "WAYODg": {
@@ -776,87 +776,87 @@
     },
     "WwYODg": {
         "en-US": "[Lehar]\nThat's right.\nThe reply came from those guarding the seal of Issgard.\nWith an invitation imbued with their blessing, you can come and go freely.",
-        "pt-BR": "[Lehar]\nIsso mesmo.\nQuem respondeu foram os responsáveis por proteger o selo de Isgard.\nCom um convite abençoado por eles, é possível entrar e sair de lá.",
+        "pt-BR": "[Lehar]\nIsso mesmo.\nQuem respondeu foram os responsáveis por proteger o selo de Issgard.\nCom um convite abençoado por eles, é possível entrar e sair de lá.",
         "es-ES": "[Lehar]\nAsí es.\nLa respuesta llegó de quienes custodian el sello de Issgard.\nCon una invitación imbuida con su bendición, podrás entrar y salir libremente."
     },
     "XAYODg": {
         "en-US": "[Nihill]\nIt looks like we've received a reply.",
-        "pt-BR": "[Nihill]\nParece que chegou uma resposta.",
+        "pt-BR": "[Nihil]\nParece que chegou uma resposta.",
         "es-ES": "[Nyhill]\nParece que llegó una respuesta."
     },
     "XQYODg": {
         "en-US": "[Lehar]\nIt's an invitation! Oh, there's another letter here too.\nIt says we're welcome.\nThey say it's been a long time since they've seen Varmundt's airship?",
-        "pt-BR": "[Lehar]\nÉ um convite! Ah, tem outra carta aqui também.\nDiz que somos bem-vindos.\nEles dizem que faz muito tempo desde a última vez que viram a aeronave de Varmundt.",
+        "pt-BR": "[Lehar]\nÉ um convite! Ah, tem outra carta aqui também.\nDiz que somos bem-vindos.\nEles dizem que faz muito tempo desde a última vez que viram o aeroplano de Varmunt.",
         "es-ES": "[Lehar]\n¡Es una invitación! ¡Ah, aquí también hay otra carta!\nDice que somos bienvenidos.\n¿Mencionan que hacía mucho tiempo que no veían la aeronave de Varmundt?"
     },
     "XgYODg": {
         "en-US": "[Lehar]\nGreat. With this, you and your companions can now go to Issgard.",
-        "pt-BR": "[Lehar]\nÓtimo. Com isso, você e seus companheiros poderão ir para Isgard.",
+        "pt-BR": "[Lehar]\nÓtimo. Com isso, você e seus companheiros poderão ir para Issgard.",
         "es-ES": "[Lehar]\nBien. Con esto, el aventurero y sus compañeros podrán ir a Issgard."
     },
     "XwYODg": {
         "en-US": "[Lehar]\nIt says we should give this to the kid in charge of the airship.",
-        "pt-BR": "[Lehar]\nDizem que basta entregar isto ao rapaz que cuida da aeronave.",
+        "pt-BR": "[Lehar]\nDizem que basta entregar isto ao responsável do aeroplano.",
         "es-ES": "[Lehar]\nDicen que solo hay que entregársela a quien está a cargo de la aeronave."
     },
     "YAYODg": {
         "en-US": "[Nihill]\nIt seems everything worked out well.",
-        "pt-BR": "[Nihill]\nParece que tudo foi resolvido.",
+        "pt-BR": "[Nihil]\nParece que tudo foi resolvido.",
         "es-ES": "[Nyhill]\nParece que todo salió bien."
     },
     "YQYODg": {
         "en-US": "[Lehar]\nI can board the airship too, right?\nI'll stop by the monastery and the cathedral before I go.",
-        "pt-BR": "[Lehar]\nEu também posso embarcar na aeronave, certo?\nVou passar pelo mosteiro e pela catedral antes de ir.",
+        "pt-BR": "[Lehar]\nEu também posso embarcar no aeroplano, certo?\nVou passar pela Abadia de Santa Capitolina e pela catedral antes de ir.",
         "es-ES": "[Lehar]\nYo también puedo subir a la aeronave, ¿verdad?\nPasaré por el monasterio y la catedral antes de irme."
     },
     "YgYODg": {
         "en-US": "[Nihill]\nLehar, ask Crux for directions to Varmundt's mansion.",
-        "pt-BR": "[Nihill]\nLehar, pergunte a Crux como chegar até a mansão do mestre Varmundt.",
+        "pt-BR": "[Nihil]\nLehar, pergunte a Crux como chegar até a mansão do mestre Varmunt.",
         "es-ES": "[Nyhill]\nLehar, pídele a Crux que te indique cómo llegar a la mansión Varmunt."
     },
     "YwYODg": {
         "en-US": "[Nihill]\nYou'll need a guide in Issgard as well, so it would be best to travel with Lehar.\nWill you leave right away?",
-        "pt-BR": "[Nihill]\nVocê também vai precisar de um guia em Isgard, então será melhor ir com Lehar.\nQuer ir agora?",
+        "pt-BR": "[Nihil]\nVocê também vai precisar de um guia em Issgard, então será melhor ir com Lehar.\nQuer ir agora?",
         "es-ES": "[Nyhill]\nTú también necesitarás un guía en Issgard, así que será mejor que vayas con Lehar.\n¿Te irás de inmediato?"
     },
     "ZAYODg": {
         "en-US": "Return to Varmundt's Mansion.",
-        "pt-BR": "Voltar para a Mansão de Varmundt.",
+        "pt-BR": "Voltar para a Mansão de Varmunt.",
         "es-ES": "Regresar a la Mansión Varmundt."
     },
     "ZQYODg": {
         "en-US": "Stop by Prontera first.",
-        "pt-BR": "Vou passar por Prontera.",
+        "pt-BR": "Vou ficar em Prontera.",
         "es-ES": "Pasar primero por Prontera."
     },
     "ZgYODg": {
         "en-US": "[Lehar]\nThen I'll find my own way to Varmundt's mansion, so let's take the airship together!\nI'm looking forward to it!",
-        "pt-BR": "[Lehar]\nEntão eu mesma encontrarei o caminho até a mansão do mestre Varmundt, então vamos juntos de aeronave!\nEstou ansiosa!",
+        "pt-BR": "[Lehar]\nEntão eu mesmo encontrarei o caminho até a mansão do mestre Varmunt, então vamos juntos de aeroplano!\nEstou ansioso!",
         "es-ES": "[Lehar]\nEntonces, buscaré por mi cuenta cómo llegar a la Mansión Varmunt. ¡Así que viajemos juntos en la aeronave!\n¡Qué emoción!"
     },
     "ZwYODg": {
         "en-US": "[Lehar]\nThen let's head out together.\nI need to stop by the cathedral.\nSee you later at Varmundt's mansion!",
-        "pt-BR": "[Lehar]\nEntão vamos sair juntos.\nPreciso passar na catedral.\nNos vemos depois na mansão do mestre Varmundt!",
+        "pt-BR": "[Lehar]\nEntão vamos sair juntos.\nPreciso passar na catedral.\nNos vemos depois na mansão do mestre Varmunt!",
         "es-ES": "[Lehar]\nEntonces, salgamos juntos.\nTengo que pasar por la catedral.\n¡Nos vemos más tarde en la Mansión Varmunt!"
     },
     "aAYODg": {
         "en-US": "[Nihill]\nSomehow, it feels like the peace and future of the continent are in your hands.\nThe royal family will provide whatever support it can through Lehar, so ask whenever you need anything.",
-        "pt-BR": "[Nihill]\nDe algum modo, parece que a paz e o futuro do continente estão em suas mãos.\nA família real prestará todo o apoio possível por meio de Lehar, então peça o que precisar a qualquer momento.",
+        "pt-BR": "[Nihil]\nDe algum modo, parece que a paz e o futuro do continente estão em suas mãos.\nA família real prestará todo o apoio possível por meio de Lehar, então peça o que precisar a qualquer momento.",
         "es-ES": "[Nyhill]\nParece que la paz y el futuro del continente están en tus manos.\nLa familia real brindará todo el apoyo posible a través de Lehar, así que pide lo que necesites en cualquier momento."
     },
     "aQYODg": {
         "en-US": "[Nihill]\nYou'll be traveling with Lehar from now on, won't you?\nI'm counting on you.",
-        "pt-BR": "[Nihill]\nDaqui para frente, você seguirá com Lehar, certo?\nConto com você.",
+        "pt-BR": "[Nihil]\nDaqui para frente, você seguirá com Lehar, certo?\nConto com você.",
         "es-ES": "[Nyhill]\nA partir de ahora viajarás con Lehar, ¿verdad?\nTe lo encargo."
     },
     "agYODg": {
         "en-US": "[Lehar]\nNow that we have the invitation, there shouldn't be any problem entering Issgard.\nShall we leave right away?",
-        "pt-BR": "[Lehar]\nComo já recebemos o convite, não deve haver problema para entrar em Isgard.\nQuer ir agora?",
+        "pt-BR": "[Lehar]\nComo já recebemos o convite, não deve haver problema para entrar em Issgard.\nQuer ir agora?",
         "es-ES": "[Lehar]\nYa tenemos la invitación, así que no debería haber problemas para entrar a Issgard.\n¿Nos vamos de inmediato?"
     },
     "awYODg": {
         "en-US": "Book-Shaped Box",
-        "pt-BR": "Caixa em forma de livro",
+        "pt-BR": "Caixa em Forma de Livro",
         "es-ES": "Caja con forma de libro"
     },
     "bAYODg": {
@@ -866,7 +866,7 @@
     },
     "bQYODg": {
         "en-US": "[Saenggangi]\nOh, perfect timing.\nWhile waiting for you, I finished preparing the airship for departure.\nI was waiting to send the other guests to the airship boarding area as soon as they arrived.",
-        "pt-BR": "[Ginger]\nAh, que bom encontrar você agora.\nEnquanto esperava os convidados, terminei os preparativos para a partida da aeronave.\nEu estava esperando para mandar os outros convidados para a plataforma de embarque assim que chegassem.",
+        "pt-BR": "[Ginger]\nAh, que bom encontrar você agora.\nEnquanto esperava os convidados, terminei os preparativos para a partida do aeroplano.\nEu estava esperando para mandar os outros convidados para a plataforma de embarque assim que chegassem.",
         "es-ES": "[Ginger]\nAh, justo a tiempo.\nMientras esperaba a los invitados, terminé de preparar la aeronave para partir.\nEstaba esperando para enviar a los demás pasajeros a la zona de embarque en cuanto llegaran."
     },
     "bgYODg": {
@@ -876,12 +876,12 @@
     },
     "bwYODg": {
         "en-US": "Lehar is a new member of our group.",
-        "pt-BR": "Lehar é a nova integrante do nosso grupo.",
+        "pt-BR": "Lehar também virá conosco.",
         "es-ES": "Lehar es nuestro nuevo compañero."
     },
     "cAYODg": {
         "en-US": "[Saenggangi]\nAha. Then don't worry. I showed the new guest around properly.",
-        "pt-BR": "[Ginger]\nAh, entendi. Então não precisa se preocupar, porque orientei direitinho a nova convidada.",
+        "pt-BR": "[Ginger]\nAh, entendi. Então não precisa se preocupar, porque orientei direitinho o novo convidado.",
         "es-ES": "[Ginger]\n¡Ah, ya veo! Entonces no te preocupes. Le mostré los alrededores al nuevo invitado como corresponde."
     },
     "cQYODg": {
@@ -901,12 +901,12 @@
     },
     "dAYODg": {
         "en-US": "[Miriam]\nWe can leave at any time.\nYou said you were going to Prontera to find a way to enter Issgard. Did everything go well?",
-        "pt-BR": "[Miriam]\nPodemos partir a qualquer momento.\nVocê disse que iria a Prontera descobrir uma forma de entrar em Isgard. Deu tudo certo?",
+        "pt-BR": "[Miriam]\nPodemos partir a qualquer momento.\nVocê disse que iria a Prontera descobrir uma forma de entrar em Issgard. Deu tudo certo?",
         "es-ES": "[Miriam]\nPodemos partir en cualquier momento.\nDijiste que irías a Prontera para averiguar cómo entrar en Issgard. ¿Todo salió bien?"
     },
     "dQYODg": {
         "en-US": "Show the Guardian's Invitation.",
-        "pt-BR": "Mostra o Convite do Guardião.",
+        "pt-BR": "Mostrar o Convite do Guardião.",
         "es-ES": "Mostrar la Invitación del Guardián."
     },
     "dgYODg": {
@@ -916,7 +916,7 @@
     },
     "dwYODg": {
         "en-US": "There are more people in the group.",
-        "pt-BR": "Ainda falta alguém do grupo.",
+        "pt-BR": "Ainda falta alguém.",
         "es-ES": "Hay más personas en el grupo."
     },
     "eAYODg": {
@@ -926,12 +926,12 @@
     },
     "eQYODg": {
         "en-US": "[Lehar]\nHello.\nI'm Lehar, and I'll be guiding you to Issgard.\nIt's nice to meet you.",
-        "pt-BR": "[Lehar]\nOlá.\nSou Lehar e vou guiá-los até Isgard.\nConto com vocês.",
+        "pt-BR": "[Lehar]\nOlá.\nSou Lehar e vou guiá-los até Issgard.\nConto com vocês.",
         "es-ES": "[Lehar]\nHola.\nSoy Lehar y los guiaré hasta Issgard.\nMucho gusto."
     },
     "egYODg": {
         "en-US": "[Saenggangi]\nSo, shall we get going?\nCome on, make up your mind already!",
-        "pt-BR": "[Ginger]\nEntão, vamos partir?\nDecida logo!",
+        "pt-BR": "[Ginger]\nEntão, vamos partir?\nDecidam logo!",
         "es-ES": "[Ginger]\nBueno, ¿nos vamos?\n¡Vamos, decídanse de una vez!"
     },
     "ewYODg": {
@@ -941,7 +941,7 @@
     },
     "fAYODg": {
         "en-US": "[Lehar]\nHuh? Of course. I transferred in Juno on the way here.\nAnyway, uh... let me check the passengers for a moment.",
-        "pt-BR": "[Lehar]\nHein? Claro. Eu vim fazendo baldeação em Juno.\nPrimeiro, é... vou só conferir os passageiros por um instante.",
+        "pt-BR": "[Lehar]\nHein? Claro. Eu vim aqui passando por Juno.\nPrimeiro, é... vou só conferir os passageiros por um instante.",
         "es-ES": "[Lehar]\n¿Eh? Claro. Vine haciendo conexión en Juno.\nEn fin, eh... déjenme comprobar la lista de pasajeros un momento."
     },
     "fQYODg": {
@@ -951,7 +951,7 @@
     },
     "fgYODg": {
         "en-US": "[Miriam]\n.....?\nDo you know me well?",
-        "pt-BR": "[Miriam]\n...?\nVocê me conhece bem?",
+        "pt-BR": "[Miriam]\n...?\nVocê me conhece?",
         "es-ES": "[Miriam]\n.....?\n¿Me conoce bien?"
     },
     "fwYODg": {
@@ -961,17 +961,17 @@
     },
     "gAYODg": {
         "en-US": "[Saenggangi]\nAll right, guests, head to the airship boarding platform.\nSaenggangi will get you there express~!",
-        "pt-BR": "[Ginger]\nEntão, convidados, vamos para a plataforma de embarque da aeronave.\nGinger vai levar vocês em serviço expresso!",
+        "pt-BR": "[Ginger]\nEntão, convidados, vamos para a plataforma de embarque do aeroplano.\nGinger vai levar vocês em serviço expresso!",
         "es-ES": "[Ginger]\nMuy bien, pasajeros, diríjanse a la plataforma de embarque de la aeronave.\n¡Ginger los llevará en servicio exprés!"
     },
     "gQYODg": {
         "en-US": "[Saenggangi]\nWe're going to Issgard aboard the If.\nYou're boarding right now, right?",
-        "pt-BR": "[Ginger]\nVamos para Isgard a bordo da If.\nVai embarcar agora, certo?",
+        "pt-BR": "[Ginger]\nVamos para Issgard a bordo do aeroplano If.\nVai embarcar agora, certo?",
         "es-ES": "[Ginger]\nIremos a Issgard a bordo del If.\nVan a embarcar ahora mismo, ¿verdad?"
     },
     "ggYODg": {
         "en-US": "Board the If!",
-        "pt-BR": "Embarcar na If!",
+        "pt-BR": "Embarcar no If!",
         "es-ES": "¡Subir al If!"
     },
     "gwYODg": {
@@ -996,7 +996,7 @@
     },
     "hwYODg": {
         "en-US": "[Saenggangi]\nWe're getting ready for full-scale operations, you know?\nBefore that, we'll run a few test flights to keep the airship in good condition.",
-        "pt-BR": "[Ginger]\nEstou preparando tudo para começarmos as operações de verdade.\nAntes disso, vou fazer alguns voos de teste para manter a aeronave em boas condições.",
+        "pt-BR": "[Ginger]\nEstou preparando tudo para começarmos as operações de verdade.\nAntes disso, vou fazer alguns voos de teste para manter o aeroplano em boas condições.",
         "es-ES": "[Ginger]\nEstoy preparándome para comenzar las operaciones regulares.\nAntes de eso, haremos algunos vuelos de prueba para mantener la aeronave en buenas condiciones."
     },
     "iAYODg": {
@@ -1071,7 +1071,7 @@
     },
     "lgYODg": {
         "en-US": "[Leizi]\nTraveling by airship sure is convenient.",
-        "pt-BR": "[Nalandro]\nViajar de aeronave é bem prático.",
+        "pt-BR": "[Nalandro]\nViajar de aeroplano é bem prático.",
         "es-ES": "[Lazy]\nViajar en aeronave es muy cómodo."
     },
     "lwYODg": {
@@ -1106,12 +1106,12 @@
     },
     "nQYODg": {
         "en-US": "[Lehar]\nI gave you the invitation granting permission to visit the Ice Castle, right?\nYou just need to give it to the person in charge of the airship...",
-        "pt-BR": "[Lehar]\nEu entreguei o convite que permite a visita ao Castelo de Gelo, certo?\nÉ só entregar para quem cuida da aeronave...",
+        "pt-BR": "[Lehar]\nEu entreguei o convite que permite a visita ao Castelo de Gelo, certo?\nÉ só entregar para quem cuida do aeroplano...",
         "es-ES": "[Lehar]\nTe di la invitación que autoriza la visita al Castillo de Hielo, ¿verdad?\nSolo tienes que entregársela a la persona encargada de la aeronave..."
     },
     "ngYODg": {
         "en-US": "Give the invitation to Saenggangi.",
-        "pt-BR": "Entrega o convite a Ginger.",
+        "pt-BR": "Entregar o convite a Ginger.",
         "es-ES": "Entregarle la invitación a Ginger."
     },
     "nwYODg": {
@@ -1131,7 +1131,7 @@
     },
     "ogYODg": {
         "en-US": "[Saenggangi]\nThen we'll have to turn back.\nReturning to Varmundt's Mansion.",
-        "pt-BR": "[Ginger]\nEntão temos que voltar.\nVamos retornar à Mansão de Varmundt.",
+        "pt-BR": "[Ginger]\nEntão temos que voltar.\nVamos retornar à Mansão de Varmunt.",
         "es-ES": "[Ginger]\nEntonces tendremos que dar media vuelta.\nRegresando a la Mansión Varmunt."
     },
     "owYODg": {
@@ -1141,7 +1141,7 @@
     },
     "pAYODg": {
         "en-US": "[Saenggangi]\nThis way, guest.\nSaenggangi has to stay here and guard the If.\nIf you want to return to Varmundt's Mansion, just ask anytime.",
-        "pt-BR": "[Ginger]\nÉ por aqui.\nGinger precisa ficar aqui para proteger a If.\nSe quiser voltar para a Mansão de Varmundt, é só pedir a qualquer momento.",
+        "pt-BR": "[Ginger]\nÉ por aqui.\nGinger precisa ficar aqui para proteger o aeroplano If.\nSe quiser voltar para a Mansão de Varmunt, é só pedir a qualquer momento.",
         "es-ES": "[Ginger]\nPor aquí, pasajero.\nGinger tiene que quedarse aquí para vigilar el If.\nSi quieres volver a la Mansión Varmunt, solo avísame."
     },
     "pQYODg": {
@@ -1166,17 +1166,17 @@
     },
     "qQYODg": {
         "en-US": "[Saenggangi]\nThe airship is always ready to fly.\nWhere would you like to go?",
-        "pt-BR": "[Ginger]\nA aeronave está sempre disponível.\nPara onde deseja ir?",
+        "pt-BR": "[Ginger]\nO aeroplano está sempre disponível.\nPara onde deseja ir?",
         "es-ES": "[Ginger]\nLa aeronave está siempre lista para volar.\n¿Adónde te gustaría ir?"
     },
     "qgYODg": {
         "en-US": "Varmundt's Mansion",
-        "pt-BR": "Mansão de Varmundt",
+        "pt-BR": "Mansão de Varmunt",
         "es-ES": "Mansión Varmunt"
     },
     "qwYODg": {
         "en-US": "Issgard",
-        "pt-BR": "Isgard",
+        "pt-BR": "Issgard",
         "es-ES": "Issgard"
     },
     "rAYODg": {
@@ -1186,12 +1186,12 @@
     },
     "rQYODg": {
         "en-US": "[Leizi]\nWhoa. Even the interior of the Great Sage's airship is on another level.\nI've ridden Valkyrie Air's airships a few times, but they were nothing like this.",
-        "pt-BR": "[Nalandro]\nUau. A aeronave do Grande Sábio é diferente até por dentro.\nJá viajei algumas vezes nas aeronaves da Valkyrie Airlines, mas nenhuma era assim.",
+        "pt-BR": "[Nalandro]\nUau. O aeroplano do Grande Sábio é diferente até por dentro.\nJá viajei algumas vezes nos aeroplanos da Valquírias Linhas Aéreas, mas nenhuma era assim.",
         "es-ES": "[Lazy]\n¡Guau! La aeronave del Gran Sabio está a otro nivel, incluso por dentro.\nViajé algunas veces en las aeronaves de Valkyrie Air, pero no se comparan con esta."
     },
     "rgYODg": {
         "en-US": "[Leizi]\nEver heard of airport fashion?\nWhat do you think? Looks good, right?",
-        "pt-BR": "[Nalandro]\nVocê conhece o tal visual de aeroporto?\nE aí, não está estiloso?",
+        "pt-BR": "[Nalandro]\nVocê conhece o tal estilo de aeroporto?\nE aí, não está fashion?",
         "es-ES": "[Lazy]\n¿Conoces eso de la moda de aeropuerto?\n¿Qué te parece? Me veo bien, ¿verdad?"
     },
     "rwYODg": {
@@ -1206,12 +1206,12 @@
     },
     "sQYODg": {
         "en-US": "Maram: This doesn't even compare to a commercial airship. So this is a private airship...!",
-        "pt-BR": "Maram: Nem dá para comparar com uma aeronave comercial. Então esta é uma aeronave particular...!",
+        "pt-BR": "Maram: Nem dá para comparar com um aeroplano comercial. Então este é um aeroplano particular...!",
         "es-ES": "Maram: Esto no se compara en absoluto con una aeronave comercial. ¡Así es una aeronave privada...!"
     },
     "sgYODg": {
         "en-US": "[Maram]\nLater, I'm planning to discuss with Saenggangi whether I can use the airship regularly.\nIf they need all kinds of resources, they'll need someone to deliver them too, right?",
-        "pt-BR": "[Maram]\nDepois, pretendo conversar com Ginger para saber se posso usar a aeronave regularmente.\nSe forem necessários vários recursos, também vão precisar de alguém para fazer as entregas, certo?",
+        "pt-BR": "[Maram]\nDepois, pretendo conversar com Ginger para saber se posso usar o aeroplano regularmente.\nSe forem necessários vários recursos, também vão precisar de alguém para fazer as entregas, certo?",
         "es-ES": "[Maram]\nMás tarde, planeo hablar con Ginger para ver si puedo usar la aeronave con regularidad.\nSi necesitan todo tipo de recursos, también necesitarán a alguien que los entregue, ¿verdad?"
     },
     "swYODg": {
@@ -1236,17 +1236,17 @@
     },
     "twYODg": {
         "en-US": "[Lehar]\nPlease give the invitation we received from the royal palace to Saenggangi.\nIt should allow the entire airship to be recognized as an authorized entity.",
-        "pt-BR": "[Lehar]\nEntregue à Ginger o convite que recebeu no palácio real.\nAssim, será possível reconhecer toda a aeronave como uma unidade autorizada.",
+        "pt-BR": "[Lehar]\nEntregue à Ginger o convite que recebeu no palácio real.\nAssim, será possível reconhecer todo o aeroplano como uma unidade autorizada.",
         "es-ES": "[Lehar]\nPor favor, entrégale a Ginger la invitación que recibimos del palacio real.\nDebería permitir que toda la aeronave sea reconocida como una entidad autorizada."
     },
     "uAYODg": {
         "en-US": "[Lehar]\nThings were hectic earlier because we boarded in a hurry, right?\nI'm Lehar from St. Capitolina Abbey.",
-        "pt-BR": "[Lehar]\nAntes estávamos tão ocupados embarcando às pressas que nem tivemos tempo, não é?\nSou Lehar, do Mosteiro de Santa Capitolina.",
+        "pt-BR": "[Lehar]\nAntes estávamos tão ocupados embarcando às pressas que nem tivemos tempo, não é?\nSou Lehar, da Abadia de Santa Capitolina.",
         "es-ES": "[Lehar]\nAntes tuvimos que embarcar deprisa y todo fue un poco caótico, ¿verdad?\nSoy Lehar, de la Abadía de Santa Capitolina."
     },
     "uQYODg": {
         "en-US": "[Lehar]\nWhile helping with research related to Jormungand, I somehow ended up traveling back and forth to Issgard, and that's how I came to accompany all of you.",
-        "pt-BR": "[Lehar]\nEnquanto ajudava nas pesquisas relacionadas a Jormungand, acabei indo e voltando de Isgard, e foi assim que vim acompanhá-los.",
+        "pt-BR": "[Lehar]\nEnquanto ajudava nas pesquisas relacionadas a Jormungand, acabei indo e voltando de Issgard, e foi assim que vim acompanhá-los.",
         "es-ES": "[Lehar]\nMientras ayudaba con las investigaciones relacionadas con Jormungand, terminé viajando de ida y vuelta a Issgard, y así fue como terminé acompañándolos."
     },
     "ugYODg": {
@@ -1276,12 +1276,12 @@
     },
     "vwYODg": {
         "en-US": "[Leizi]\nHey, young man.\nJudging by your outfit, are you an exorcist?",
-        "pt-BR": "[Nalandro]\nEi, jovem.\nPelo seu traje, você é do tipo exorcista?",
+        "pt-BR": "[Nalandro]\nEi, jovem.\nPelo seu traje, você é um Inquisidor?",
         "es-ES": "[Lazy]\nOye, joven.\nPor tu atuendo, ¿eres un exorcista?"
     },
     "wAYODg": {
         "en-US": "[Lehar]\nHuh? Ah, yes. That's right!\nI've lived at St. Capitolina Abbey since I was young, so...",
-        "pt-BR": "[Lehar]\nHein? Ah, sim. Isso mesmo!\nÉ que cresci no Mosteiro de Capitolina desde pequeno...",
+        "pt-BR": "[Lehar]\nHein? Ah, sim. Isso mesmo!\nÉ que cresci na Abadia de Santa Capitolina desde pequeno...",
         "es-ES": "[Lehar]\n¿Eh? Ah, ¡sí, así es!\nMe crié en la Abadía de Santa Capitolina, así que..."
     },
     "wQYODg": {
@@ -1296,12 +1296,12 @@
     },
     "wwYODg": {
         "en-US": "[Lehar]\nMy mother was concerned about her family's Curse, so she entrusted me to the abbey and raised me there...\nMy aunts were at the abbey too...",
-        "pt-BR": "[Lehar]\nMinha mãe se preocupava com a Maldição de sua família, então me deixou aos cuidados do mosteiro enquanto eu crescia...\nMinhas tias também estavam no mosteiro...",
+        "pt-BR": "[Lehar]\nMinha mãe se preocupava com a Maldição de sua família, então me deixou aos cuidados da Abadia enquanto eu crescia...\nMinhas tias também estavam na Abadia...",
         "es-ES": "[Lehar]\nA mi madre le preocupaba la Maldición de su familia, así que me confió a la abadía y me crio allí...\nMis tías también estaban en la abadía..."
     },
     "xAYODg": {
         "en-US": "[Maram]\nWere they at the abbey in order to break the Curse?",
-        "pt-BR": "[Maram]\nVocê estava no mosteiro para quebrar a Maldição?",
+        "pt-BR": "[Maram]\nVocê estava na Abadia para quebrar a Maldição?",
         "es-ES": "[Maram]\n¿Estaban en la abadía para romper la Maldición?"
     },
     "xQYODg": {
@@ -1311,12 +1311,12 @@
     },
     "xgYODg": {
         "en-US": "[Lehar]\nJust as they had resolved to break the family's Curse themselves, an opportunity arose, so they went to Issgard, which is practically the source of Jormungand.",
-        "pt-BR": "[Lehar]\nEnquanto estavam determinadas a romper pessoalmente a Maldição da família, surgiu uma oportunidade, e então foram para Isgard, que é praticamente a origem de Jormungand.",
+        "pt-BR": "[Lehar]\nEnquanto estavam determinadas a romper pessoalmente a Maldição da família, surgiu uma oportunidade, e então foram para Issgard, que é praticamente a origem de Jormungand.",
         "es-ES": "[Lehar]\nJusto cuando habían decidido romper por su cuenta la Maldición de la familia, surgió una oportunidad y se fueron a Issgard, que es prácticamente el origen de Jormungand."
     },
     "xwYODg": {
         "en-US": "[Miriam]\nWhat kind of place is Issgard?",
-        "pt-BR": "[Miriam]\nComo é Isgard?",
+        "pt-BR": "[Miriam]\nComo é Issgard?",
         "es-ES": "[Miriam]\n¿Qué clase de lugar es Issgard?"
     },
     "yAYODg": {
@@ -1331,7 +1331,7 @@
     },
     "ygYODg": {
         "en-US": "[Leizi]\nIs there anything in particular we should watch out for?\nIf Illusion is involved, something must have gone wrong.",
-        "pt-BR": "[Nalandro]\nNão tem nada em especial com que precisamos tomar cuidado?\nSe for coisa da Illusión, com certeza já deve ter acontecido alguma confusão.",
+        "pt-BR": "[Nalandro]\nNão tem nada em especial com que precisamos tomar cuidado?\nSe for coisa da Ilusión, com certeza já deve ter acontecido alguma confusão.",
         "es-ES": "[Lazy]\n¿Hay algo en particular de lo que debamos cuidarnos?\nSi se trata de Ilusión, seguro que ya ha causado algún problema."
     },
     "ywYODg": {
@@ -1341,7 +1341,7 @@
     },
     "zAYODg": {
         "en-US": "[Saenggangi]\nAirship If.\nWe will be landing shortly.\nPlease brace yourselves for any possible impact.",
-        "pt-BR": "[Ginger]\nAeronave If.\nVamos pousar em breve.\nPreparem-se para qualquer possível impacto.",
+        "pt-BR": "[Ginger]\nAviso do aeroplano If.\nVamos pousar em breve.\nPreparem-se para qualquer possível impacto.",
         "es-ES": "[Ginger]\nAeronave If.\nEstamos a punto de aterrizar.\nPor favor, prepárense para cualquier posible impacto."
     },
     "zQYODg": {
@@ -1351,17 +1351,17 @@
     },
     "zgYODg": {
         "en-US": "[Lehar]\nHellock's sled is nice, but the airship is even better!\nShall we get off first?\nI'll guide you to the Ice Castle!",
-        "pt-BR": "[Lehar]\nO trenó de Hellock é bom, mas a aeronave é ainda melhor, não acha?\nVamos descer primeiro?\nVou guiá-los até o Castelo de Gelo!",
+        "pt-BR": "[Lehar]\nO trenó de Hellock é bom, mas o aeroplano é ainda melhor, não acha?\nVamos descer primeiro?\nVou guiá-los até o Castelo de Gelo!",
         "es-ES": "[Lehar]\n¡El trineo de Hellrock está bien, pero la aeronave es aún mejor!\n¿Bajamos primero?\n¡Los guiaré hasta el Castillo de Hielo!"
     },
     "zwYODg": {
         "en-US": "[Saenggangi]\nSaenggangi will wait here.\nThe airship is ready to depart at any time!",
-        "pt-BR": "[Ginger]\nGinger vai esperar aqui.\nA aeronave pode partir a qualquer momento!",
+        "pt-BR": "[Ginger]\nGinger vai esperar aqui.\nO aeroplano pode partir a qualquer momento!",
         "es-ES": "[Ginger]\nGinger esperará aquí.\n¡La aeronave está lista para partir en cualquier momento!"
     },
     "0AYODg": {
         "en-US": "[Saenggangi]\nAre you taking the airship?",
-        "pt-BR": "[Ginger]\nVai ficar com a aeronave?",
+        "pt-BR": "[Ginger]\nVai ficar no aeroplano?",
         "es-ES": "[Ginger]\n¿Vas a subir a la aeronave?"
     },
     "0QYODg": {
@@ -1406,7 +1406,7 @@
     },
     "2QYODg": {
         "en-US": "[Windcy Soldier]\nWhaaat?\nIt was you, Lehar?\nSomething suspicious came flying in, so I thought it was those varmints.",
-        "pt-BR": "[Soldado Nevento]\nUai...\nEra você, Lehar?\nVi uma coisa suspeita voando e achei que fosse aquela cambada.",
+        "pt-BR": "[Soldado Nevento]\nUé...\nEra você, Lehar?\nVi uma coisa suspeita voando e achei que fosse aquela cambada.",
         "es-ES": "[Soldado Neviento]\n¿Eeeh?\n¡Pero si eres tú, Lehar!\nVi que se acercaba algo sospechoso volando y pensé que eran esos desgraciados."
     },
     "2gYODg": {
@@ -1436,7 +1436,7 @@
     },
     "3wYODg": {
         "en-US": "[Windcy Soldier]\nDon't worry about things here. You can go on ahead.\nWe'll keep an eye on this airship.",
-        "pt-BR": "[Soldado Nevento]\nPode ir sem se preocupar com este lugar.\nNós vamos proteger esta aeronave.",
+        "pt-BR": "[Soldado Nevento]\nPode ir sem se preocupar com este lugar.\nNós vamos proteger este aeroplano.",
         "es-ES": "[Soldado Neviento]\nNo se preocupen por lo de aquí. Pueden seguir adelante.\nNosotros vigilaremos esta aeronave."
     },
     "4AYODg": {
@@ -1446,7 +1446,7 @@
     },
     "4QYODg": {
         "en-US": "[Lehar]\nOnce we cross here, we'll reach the Ice Castle, the village of the guardians.\nLet's head inside.\nJust keep going straight in.",
-        "pt-BR": "[Lehar]\nPassando por aqui, chegamos ao Castelo de Gelo, a aldeia dos guardiões.\nVamos entrar logo.\nÉ só seguir em frente até o interior.",
+        "pt-BR": "[Lehar]\nPassando por aqui, chegamos ao Castelo de Gelo, o lar dos guardiões.\nVamos entrar logo.\nÉ só seguir em frente até o interior.",
         "es-ES": "[Lehar]\nAl cruzar por aquí, llegaremos al Castillo de Hielo, la aldea de los guardianes.\nEntremos de una vez.\nSolo tienen que seguir recto hacia el interior."
     },
     "4gYODg": {
@@ -1471,12 +1471,12 @@
     },
     "5gYODg": {
         "en-US": "[Leon Petit]\nLehar's letter said this was related to the recent disturbances in Issgard.\nCould you tell us exactly what happened?",
-        "pt-BR": "[Leon Petit]\nNa carta de Lehar, dizia que isso estava relacionado às recentes anomalias em Isgard.\nPoderia nos contar os detalhes?",
+        "pt-BR": "[Leon Petit]\nNa carta de Lehar, dizia que isso estava relacionado às recentes anomalias em Issgard.\nPoderia nos contar os detalhes?",
         "es-ES": "[Leon Petit]\nEn la carta de Lehar decía que esto estaba relacionado con los recientes sucesos extraños de Issgard.\n¿Podrían contarnos exactamente qué ocurrió?"
     },
     "5wYODg": {
         "en-US": "Tell them about Illusion and Bagot.",
-        "pt-BR": "Conta sobre a Illusión e Bagot.",
+        "pt-BR": "Contar sobre a Ilusión e Bagot.",
         "es-ES": "Contar sobre Ilusión y Bagot."
     },
     "6AYODg": {
@@ -1491,7 +1491,7 @@
     },
     "6gYODg": {
         "en-US": "[Aurelie Petit]\nThen there's a good chance those people called Illusion have joined forces with the Rgan.\nWe'll need to keep a closer watch on that area.",
-        "pt-BR": "[Aurelie Petit]\nEntão é muito provável que aqueles chamados Illusión tenham se aliado aos Rgan.\nPrecisamos reforçar ainda mais a vigilância daquele lado.",
+        "pt-BR": "[Aurelie Petit]\nEntão é muito provável que aqueles chamados Ilusión tenham se aliado aos Rgan.\nPrecisamos reforçar ainda mais a vigilância daquele lado.",
         "es-ES": "[Aurelie Petit]\nEntonces, es muy probable que esos llamados Ilusión se hayan aliado con los Rgan.\nTendremos que vigilar esa zona más de cerca."
     },
     "6wYODg": {
@@ -1536,8 +1536,8 @@
     },
     "8wYODg": {
         "en-US": "[Leizi]\nOh, that's understandable.\nAs for the details you want, my companions and I can tell you more later.\nMy apologies for the late introduction. I'm Leizi of Schwarzwald.",
-        "pt-BR": "[Nalandro]\nAh, isso pode acontecer.\nE, depois, eu e meu grupo contamos com mais detalhes tudo o que quiserem saber.\nPerdoem a demora em me apresentar. Sou Nalandro, de Schwarzwald.",
-        "es-ES": "[Lazy]\nAh, no se preocupen. Es comprensible.\nMis compañeros y yo podremos darles más detalles sobre lo que quieren saber más adelante.\nDisculpen que no me haya presentado antes. Soy Lazy, de Schwarzwald."
+        "pt-BR": "[Nalandro]\nAh, isso pode acontecer.\nE, depois, eu e meu grupo contamos com mais detalhes tudo o que quiserem saber.\nPerdoem a demora em me apresentar. Sou Nalandro, de Schwartzwald.",
+        "es-ES": "[Lazy]\nAh, no se preocupen. Es comprensible.\nMis compañeros y yo podremos darles más detalles sobre lo que quieren saber más adelante.\nDisculpen que no me haya presentado antes. Soy Lazy, de Schwartzwald."
     },
     "9AYODg": {
         "en-US": "[Miriam]\nThank you for your hospitality.\nI'm Miriam of Arunafeltz.",
@@ -1551,8 +1551,8 @@
     },
     "9gYODg": {
         "en-US": "[Voglinde]\nSchwarzwald, and now Arunafeltz too....\nThis doesn't sound like a short story.",
-        "pt-BR": "[Voglinde]\nPrimeiro Schwarzwald, agora até Arunafeltz...\nParece que essa história não vai ser curta.",
-        "es-ES": "[Voglinde]\nPrimero Schwarzwald y ahora también Arunafeltz...\nEsto parece ser un asunto bastante serio."
+        "pt-BR": "[Voglinde]\nPrimeiro Schwartzwald, agora até Arunafeltz...\nParece que essa história não vai ser curta.",
+        "es-ES": "[Voglinde]\nPrimero Schwartzwald y ahora también Arunafeltz...\nEsto parece ser un asunto bastante serio."
     },
     "9wYODg": {
         "en-US": "[Voglinde]\nYou newcomers know how to fight, don't you?\nThis place is harsh, so it'll be a problem if you're weak.",
@@ -1601,7 +1601,7 @@
     },
     "AAcODg": {
         "en-US": "[Aurelie Petit]\nWith so many people around, it's a little overwhelming.\nYou said your name was Leizi, right?\nCould you tell us what you know about Illusion?",
-        "pt-BR": "[Aurelie Petit]\nComo posso dizer... Com tanta gente, está difícil me concentrar.\nVocê aí, era Nalandro, não era?\nPode me passar informações sobre a Illusión?",
+        "pt-BR": "[Aurelie Petit]\nComo posso dizer... Com tanta gente, está difícil me concentrar.\nVocê aí, era Nalandro, não era?\nPode me passar informações sobre a Ilusión?",
         "es-ES": "[Aurelie Petit]\nCon tanta gente alrededor, me siento un poco abrumada.\nTe llamabas Lazy, ¿verdad?\n¿Podrías contarnos lo que sabes sobre Ilusión?"
     },
     "AQcODg": {
@@ -1651,7 +1651,7 @@
     },
     "CgcODg": {
         "en-US": "[Miriam]\nIt seems Maram will be handling supply procurement and transportation.\nHe's either busy hauling things around by airship or helping Vellgunde.",
-        "pt-BR": "[Miriam]\nParece que Maram vai ficar responsável pelo abastecimento e pelo transporte.\nEstá levando coisas sem parar de aeronave ou ajudando Vellgunde de perto.",
+        "pt-BR": "[Miriam]\nParece que Maram vai ficar responsável pelo abastecimento e pelo transporte.\nEstá levando coisas sem parar de aeroplano ou ajudando Vellgunde de perto.",
         "es-ES": "[Miriam]\nAl parecer, Maram se encargará de conseguir y transportar los suministros.\nO está ocupado transportando cosas en la aeronave o ayudando a Vellgunde."
     },
     "CwcODg": {
@@ -1686,17 +1686,17 @@
     },
     "EQcODg": {
         "en-US": "[Leon Petit]\nHaha... Have things settled down a bit?\nThen let me tell you about Issgard.",
-        "pt-BR": "[Leon Petit]\nHaha... Conseguiram se organizar um pouco?\nEntão agora vou contar um pouco sobre Isgard.",
+        "pt-BR": "[Leon Petit]\nHaha... Conseguiram se organizar um pouco?\nEntão agora vou contar um pouco sobre Issgard.",
         "es-ES": "[Leon Petit]\nJa, ja... ¿Ya se calmaron un poco las cosas?\nEntonces, permítanme contarles sobre Issgard."
     },
     "EgcODg": {
         "en-US": "[Leon Petit]\nIssgard is literally a land of ice, but it isn't actually land as you know it.\nGeologically speaking, that is.",
-        "pt-BR": "[Leon Petit]\nIsgard é literalmente uma terra de gelo, mas não é uma terra como vocês conhecem.\nQuero dizer, geologicamente falando.",
+        "pt-BR": "[Leon Petit]\nIssgard é literalmente uma terra de gelo, mas não é uma terra como vocês conhecem.\nQuero dizer, geologicamente falando.",
         "es-ES": "[Leon Petit]\nIssgard es literalmente una tierra de hielo, pero en realidad no es tierra en el sentido que ustedes conocen.\nMe refiero a su composición geológica."
     },
     "EwcODg": {
         "en-US": "[Aurelie Petit]\nIssgard is a land formed from the frozen body of Jormungand.\nAnd the Rgan, who formed the core of the Jormungand cult, became trapped here.",
-        "pt-BR": "[Aurelie Petit]\nIsgard é uma terra formada pelo corpo congelado de Jormungand.\nE os Rgan, que eram o núcleo do culto de Jormungand, ficaram presos aqui.",
+        "pt-BR": "[Aurelie Petit]\nIssgard é uma terra formada pelo corpo congelado de Jormungand.\nE os Rgan, que eram o núcleo do culto de Jormungand, ficaram presos aqui.",
         "es-ES": "[Aurelie Petit]\nIssgard es una tierra formada por el cuerpo congelado de Jormungand.\nY los Rgan, que constituían el núcleo del culto a Jormungand, quedaron atrapados aquí."
     },
     "FAcODg": {
@@ -1730,28 +1730,28 @@
         "es-ES": "[Miriam]\nCuando dice Neviento, ¿se refieren a esas personas que parecen aves gigantes...?\nNunca había visto algo así... Lo siento. Parece que todavía tengo mucho que aprender."
     },
     "GgcODg": {
-        "en-US": "[Aurelie Petit]\nHahahahaha. The Windcy really are birds originally.\nIn fact, they were a flock of migratory birds that traveled through the Orum Mountains, but...",
-        "pt-BR": "[Aurelie Petit]\nHahahahaha. Nevento eram pássaros mesmo originalmente.\nNa verdade, eram um grupo de aves migratórias que atravessava a Cordilheira de Orm,",
-        "es-ES": "[Aurelie Petit]\nJa, ja, ja, ja. En realidad, los Neviento sí que son aves.\nDe hecho, eran una bandada de aves migratorias que recorría la Cordillera de Orun, pero..."
+        "en-US": "[Aurelie Petit]\nHahahahaha. The Windcy really are birds originally.\nIn fact, they were a flock of migratory birds that traveled through the Orm Mountains, but...",
+        "pt-BR": "[Aurelie Petit]\nHahahahaha. Nevento eram pássaros mesmo originalmente.\nNa verdade, eram um grupo de aves migratórias que atravessava a Cordilheira de Orm.",
+        "es-ES": "[Aurelie Petit]\nJa, ja, ja, ja. En realidad, los Neviento sí que son aves.\nDe hecho, eran una bandada de aves migratorias que recorría la Cordillera de Orm, pero..."
     },
     "GwcODg": {
         "en-US": "[Aurelie Petit]\nThey stopped in Issgard for a short rest and ended up getting caught in the sealing.\nEver since then, they've guarded this place alongside us while keeping watch over the barrier.",
-        "pt-BR": "[Aurelie Petit]\nmas acabaram envolvidos no selamento enquanto descansavam por algum tempo em Isgard.\nDesde então, vigiam a barreira conosco e protegem este lugar.",
+        "pt-BR": "[Aurelie Petit]\nMas acabaram envolvidos no selamento enquanto descansavam por algum tempo em Issgard.\nDesde então, vigiam a barreira conosco e protegem este lugar.",
         "es-ES": "[Aurelie Petit]\nSe detuvieron un rato en Issgard para descansar y terminaron atrapados en el sello.\nDesde entonces, vigilan la barrera y protegen este lugar junto con nosotros."
     },
     "HAcODg": {
         "en-US": "[Leon Petit]\nSince we're on the subject, would you like to meet the Windcys?\nThey're always patrolling Issgard, so hearing what they have to say should be helpful.",
-        "pt-BR": "[Leon Petit]\nJá que estamos falando deles, que tal conhecer os Neventos?\nComo patrulham Isgard o tempo todo, ouvir o que eles têm a dizer também será útil.",
+        "pt-BR": "[Leon Petit]\nJá que estamos falando deles, que tal conhecer os Neventos?\nComo patrulham Issgard o tempo todo, ouvir o que eles têm a dizer também será útil.",
         "es-ES": "[Leon Petit]\nYa que estamos hablando de ellos, ¿les gustaría conocer a los Neviento?\nSiempre están patrullando Issgard, así que hablar con ellos podría serles útil."
     },
     "HQcODg": {
         "en-US": "[Leon Petit]\nThe rest of you, please make yourselves comfortable.\nFortunately, the places Varmundt built while traveling back and forth are still here...",
-        "pt-BR": "[Leon Petit]\nOs demais também podem ficar à vontade.\nFelizmente, os locais que o mestre Varmundt construiu quando vinha e ia ainda permanecem aqui...",
+        "pt-BR": "[Leon Petit]\nOs demais também podem ficar à vontade.\nFelizmente, os locais que o mestre Varmunt construiu quando vinha e ainda permanecem aqui...",
         "es-ES": "[Leon Petit]\nLos demás también pueden ponerse cómodos.\nPor suerte, los lugares que el señor Varmunt preparó cuando venía y se iba todavía siguen aquí..."
     },
     "HgcODg": {
         "en-US": "Varmundt?",
-        "pt-BR": "Varmundt?",
+        "pt-BR": "Varmunt?",
         "es-ES": "¿Varmunt?"
     },
     "HwcODg": {
@@ -1776,7 +1776,7 @@
     },
     "IwcODg": {
         "en-US": "[Maram]\nI'll also need to discuss it with Lord Saenggang.\nDon't worry about us. Please take care of what you need to do first.",
-        "pt-BR": "[Maram]\nTambém preciso conversar um pouco com o Sr. Saenggang.\nNão se preocupe conosco e cuide primeiro do que precisa fazer.",
+        "pt-BR": "[Maram]\nTambém preciso conversar um pouco com a Sra. Ginger.\nNão se preocupe conosco e cuide primeiro do que precisa fazer.",
         "es-ES": "[Maram]\nTambién tendré que consultarlo con Ginger.\nNo te preocupes por nosotros. Ocúpate primero de lo que tengas que hacer."
     },
     "JAcODg": {
@@ -1806,7 +1806,7 @@
     },
     "KQcODg": {
         "en-US": "Guardian Aurelie",
-        "pt-BR": "Guardião Aurelie",
+        "pt-BR": "Guardiã Aurelie",
         "es-ES": "Guardiana Aurelie"
     },
     "KgcODg": {

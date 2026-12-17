@@ -427,7 +427,7 @@
     "FSg+DA": {
         "en-US": "[Rebeginner Weapon Manager]\nThe ^0000CD{0}^000000 you have equipped!! I'll refine it to +7 right now. This is the part that excites me the most!",
         "pt-BR": "[Gerente de Armas]\nVou refinar o item '^0000CD{0}^000000' para o +7 agora mesmo. Essa é a parte que mais me anima!",
-        "es-ES": "[Gerente de Armas]\nVoy a refinar el ítem '^0000CD{0}^000000' a +7 ahora mismo. ¡Esta es la parte que más me emociona!"
+        "es-ES": "[Gerente de Armas]\nVoy a refinar el objeto '^0000CD{0}^000000' a +7 ahora mismo. ¡Esta es la parte que más me emociona!"
     },
     "Fig+DA": {
         "en-US": "[Rebeginner Weapon Manager]\nHere, your ^0000CD{0} refined to +7!^000000 It should be stronger than before.",

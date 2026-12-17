@@ -26,7 +26,7 @@
     },
     "xZv1DQ": {
         "en-US": "Patrol Captain: I'll come meet you around the time you finish the patrol.",
-        "pt-BR": "Capitão da Patrulha: Irei recebê-lo quando estiver terminando a patrulha.",
+        "pt-BR": "Capitão da Patrulha: Irei receber você quando estiver terminando a patrulha.",
         "es-ES": "Capitán de la Patrulla: Iré a recibirte cuando estés por terminar la patrulla."
     },
     "xpv1DQ": {
@@ -161,7 +161,7 @@
     },
     "4Jv1DQ": {
         "en-US": "To Ice Castle..",
-        "pt-BR": "Para o Castelo de Gelo...",
+        "pt-BR": "Para o Castelo de Gelo.",
         "es-ES": "Al Castillo de Hielo..."
     },
     "4Zv1DQ": {
@@ -191,7 +191,7 @@
     },
     "5pv1DQ": {
         "en-US": "[Patrol Captain]\nSince you didn't complete the patrol properly, I can't give you a reward. Well, if you go complete it alone now, I'll make sure you get one..",
-        "pt-BR": "[Capitão da Patrulha]\nComo você não fez a patrulha corretamente, não posso dar a recompensa. Bem, se ainda quiser fazer a ronda sozinho agora, eu posso separar uma para você...",
+        "pt-BR": "[Capitão da Patrulha]\nComo você não fez a patrulha corretamente, não posso dar a recompensa. Bem, se ainda quiser fazer a ronda só agora, eu posso separar uma para você...",
         "es-ES": "[Capitán de la Patrulla]\nComo no hicieron la patrulla correctamente, no puedo darles una recompensa. Bueno, si la haces por tu cuenta ahora mismo, podría darte una..."
     },
     "55v1DQ": {
@@ -201,7 +201,7 @@
     },
     "6Jv1DQ": {
         "en-US": "Mysterious Young Man",
-        "pt-BR": "Jovem misterioso",
+        "pt-BR": "Jovem Misterioso",
         "es-ES": "Joven Misterioso"
     },
     "6Zv1DQ": {
@@ -211,7 +211,7 @@
     },
     "6pv1DQ": {
         "en-US": "[Mysterious Young Man]\nEek! Did you come here to capture me?",
-        "pt-BR": "[Jovem misterioso]\nAaaah! Você veio me capturar?",
+        "pt-BR": "[Jovem Misterioso]\nAaaah! Você veio me capturar?",
         "es-ES": "[Joven Misterioso]\n¡Aaah! ¿Viniste a capturarme?"
     },
     "65v1DQ": {
@@ -221,22 +221,22 @@
     },
     "7Jv1DQ": {
         "en-US": "[Mysterious Young Man]\nOh! What a relief. I had a hard time escaping all the way here.",
-        "pt-BR": "[Jovem misterioso]\nOh! Ainda bem. Eu fugi com muita dificuldade até chegar aqui.",
+        "pt-BR": "[Jovem Misterioso]\nOh! Ainda bem. Eu fugi com muita dificuldade até chegar aqui.",
         "es-ES": "[Joven Misterioso]\n¡Oh! Qué alivio. Me costó muchísimo escapar hasta aquí."
     },
     "7Zv1DQ": {
         "en-US": "[{0}]\nBut you look a lot like Achimi. If I had to put it one way, I think Achimi would look like you after growing up.",
-        "pt-BR": "[{0}]\nMas você se parece muito com Achimi. Pensando bem, acho que Achimi ficaria parecido com você quando crescesse.",
+        "pt-BR": "[{0}]\nMas você se parece muito com Morning. Pensando bem, acho que Morning ficaria parecido com você quando crescesse.",
         "es-ES": "[{0}]\nPero te pareces mucho a Achimi. Si tuviera que describirlo, diría que Achimi se vería como tú cuando creciera."
     },
     "7pv1DQ": {
         "en-US": "[Mysterious Young Man]\nAchimi? Who's that?",
-        "pt-BR": "[Jovem misterioso]\nAchimi? Quem é?",
+        "pt-BR": "[Jovem Misterioso]\nMorning? Quem é?",
         "es-ES": "[Joven Misterioso]\n¿Achimi? ¿Quién es?"
     },
     "75v1DQ": {
         "en-US": "[{0}]\nHuh? You don't know Achimi? A kid who looks similar to you. I think I met them in Rudus?.",
-        "pt-BR": "[{0}]\nHã? Você não conhece Achimi? É uma criança parecida com você. Acho que encontrei Achimi em Rudus?.",
+        "pt-BR": "[{0}]\nHã? Você não conhece Morning? É uma criança parecida com você. Encontrei Morning em Rudus.",
         "es-ES": "[{0}]\n¿Eh? ¿No conoces a Achimi? Es un niño que se parece a ti. Creo que lo conocí en Rudus."
     },
     "8Jv1DQ": {
@@ -246,17 +246,17 @@
     },
     "8Zv1DQ": {
         "en-US": "[Mysterious Young Man]\nRudus? Rudus.. Rudus..",
-        "pt-BR": "[Jovem misterioso]\nRudus? Rudus... Rudus...",
+        "pt-BR": "[Jovem Misterioso]\nRudus? Rudus... Rudus...",
         "es-ES": "[Joven Misterioso]\n¿Rudus? Rudus... Rudus..."
     },
     "8pv1DQ": {
         "en-US": "[Mysterious Young Man]\nOh! There it is! My data says it's a place where discarded test subjects are dumped.",
-        "pt-BR": "[Jovem misterioso]\nOh! Achei! Meus dados dizem que é um lugar onde experimentos descartados são abandonados.",
+        "pt-BR": "[Jovem Misterioso]\nOh! Achei! Meus dados dizem que é um lugar onde experimentos descartados são abandonados.",
         "es-ES": "[Joven Misterioso]\n¡Oh! ¡Aquí está! Según mis datos, es un lugar donde desechan sujetos experimentales descartados."
     },
     "85v1DQ": {
         "en-US": "[Mysterious Young Man]\nJudging from the data, that kid named Achimi is probably an earlier model of me.",
-        "pt-BR": "[Jovem misterioso]\nPelo que posso deduzir dos dados, acho que essa criança chamada Achimi é um modelo inicial meu.",
+        "pt-BR": "[Jovem Misterioso]\nPelo que posso deduzir dos dados, acho que essa criança chamada Morning é um modelo inicial meu.",
         "es-ES": "[Joven Misterioso]\nPor lo que puedo deducir de los datos, ese niño llamado Achimi probablemente sea un modelo anterior al mío."
     },
     "9Jv1DQ": {
@@ -266,17 +266,17 @@
     },
     "9Zv1DQ": {
         "en-US": "[Mysterious Young Man]\nI'm one of Illusion's test subjects.",
-        "pt-BR": "[Jovem misterioso]\nEu sou um espécime experimental da Illusión.",
+        "pt-BR": "[Jovem Misterioso]\nEu sou um espécime experimental da Ilusión.",
         "es-ES": "[Joven Misterioso]\nSoy un sujeto experimental de Ilusión."
     },
     "9pv1DQ": {
         "en-US": "[Mysterious Young Man]\nI'm what Illusion's scientists created by improving and improving the test subject you call Achimi.",
-        "pt-BR": "[Jovem misterioso]\nOs cientistas da Illusión aprimoraram repetidamente o espécime que você chama de Achimi, e foi assim que eu fui criado.",
+        "pt-BR": "[Jovem Misterioso]\nOs cientistas da Ilusión aprimoraram repetidamente o espécime que você chama de Morning, e foi assim que eu fui criado.",
         "es-ES": "[Joven Misterioso]\nLos científicos de Ilusión mejoraron una y otra vez al sujeto experimental que llamas Achimi, y así fui creado yo."
     },
     "95v1DQ": {
         "en-US": "[Mysterious Young Man]\nCompared to that test subject called Achimi, you could say I'm about 210426 times superior!",
-        "pt-BR": "[Jovem misterioso]\nComparado ao espécime chamado Achimi, pode-se dizer que sou cerca de 210426 vezes superior!",
+        "pt-BR": "[Jovem Misterioso]\nComparado ao espécime chamado Morning, pode-se dizer que sou cerca de 210.426 vezes superior!",
         "es-ES": "[Joven Misterioso]\nComparado con ese sujeto experimental llamado Achimi, ¡podría decirse que soy unas 210426 veces superior!"
     },
     "+Jv1DQ": {
@@ -286,17 +286,17 @@
     },
     "+Zv1DQ": {
         "en-US": "[Mysterious Young Man]\nCold? Cold.. Cold..",
-        "pt-BR": "[Jovem misterioso]\nFrio? Frio.. Frio..",
+        "pt-BR": "[Jovem Misterioso]\nFrio? Frio.. Frio..",
         "es-ES": "[Joven misterioso]\n¿Frío? Frío... frío..."
     },
     "+pv1DQ": {
         "en-US": "[Mysterious Young Man]\nAh! You mean the state of being cooled down. If that's what you mean, I'm fine.",
-        "pt-BR": "[Jovem misterioso]\nAh! Você está falando do estado de resfriamento. Se for isso, não há problema.",
+        "pt-BR": "[Jovem Misterioso]\nAh! Você está falando do estado de resfriamento. Se for isso, não há problema.",
         "es-ES": "[Joven misterioso]\n¡Ah! Se refiere al estado de enfriamiento. Si es eso, no hay problema."
     },
     "+5v1DQ": {
         "en-US": "[Mysterious Young Man]\nI was made to withstand temperatures like this well enough.",
-        "pt-BR": "[Jovem misterioso]\nFui criado para suportar tranquilamente temperaturas deste nível.",
+        "pt-BR": "[Jovem Misterioso]\nFui criado para suportar tranquilamente temperaturas deste nível.",
         "es-ES": "[Joven misterioso]\nFui fabricado para soportar perfectamente temperaturas como esta."
     },
     "/Jv1DQ": {
@@ -306,17 +306,17 @@
     },
     "/Zv1DQ": {
         "en-US": "[Mysterious Young Man]\nI'm a test subject created by Illusion.",
-        "pt-BR": "[Jovem misterioso]\nEu sou um espécime experimental criado pela Illusión.",
+        "pt-BR": "[Jovem Misterioso]\nEu sou um espécime experimental criado pela Ilusión.",
         "es-ES": "[Joven Misterioso]\nSoy un sujeto experimental creado por Ilusión."
     },
     "/pv1DQ": {
         "en-US": "[Mysterious Young Man]\nI'm what the scientists created by improving and improving the #000001 test subject they happened to make.",
-        "pt-BR": "[Jovem misterioso]\nOs cientistas aprimoraram repetidamente o espécime #000001 que criaram por acaso, e foi assim que eu fui criado.",
+        "pt-BR": "[Jovem Misterioso]\nOs cientistas aprimoraram repetidamente o espécime #000001 que criaram por acaso, e foi assim que eu fui criado.",
         "es-ES": "[Joven Misterioso]\nLos científicos mejoraron una y otra vez el espécimen #000001 que crearon por casualidad, hasta que me crearon a mí."
     },
     "/5v1DQ": {
         "en-US": "[Mysterious Young Man]\nCompared to that #000001 test subject, you could say I'm about 210426 times superior!",
-        "pt-BR": "[Jovem misterioso]\nComparado ao espécime #000001, pode-se dizer que sou cerca de 210426 vezes superior!",
+        "pt-BR": "[Jovem Misterioso]\nComparado ao espécime #000001, pode-se dizer que sou cerca de 210.426 vezes superior!",
         "es-ES": "[Joven Misterioso]\nComparado con ese espécimen #000001, ¡podría decirse que soy unas 210426 veces superior!"
     },
     "AJz1DQ": {
@@ -326,27 +326,27 @@
     },
     "AZz1DQ": {
         "en-US": "[Mysterious Young Man]\nOh! That's a sharp question. But who knows? I don't really know either.",
-        "pt-BR": "[Jovem misterioso]\nOh! Essa foi uma pergunta perspicaz. Mas, quem sabe? Nem eu sei muito bem.",
+        "pt-BR": "[Jovem Misterioso]\nOh! Essa foi uma pergunta perspicaz. Mas, quem sabe? Nem eu sei muito bem.",
         "es-ES": "[Joven Misterioso]\n¡Oh! Qué buena pregunta. Pero... ¿Cómo saberlo? La verdad es que ni yo lo sé.."
     },
     "Apz1DQ": {
         "en-US": "[Mysterious Young Man]\nI only escaped after arriving here, when the scientists were busy with other experiments and weren't watching me as closely.",
-        "pt-BR": "[Jovem misterioso]\nDepois que cheguei aqui, fugi quando os cientistas estavam ocupados realizando outros experimentos.",
+        "pt-BR": "[Jovem Misterioso]\nDepois que cheguei aqui, fugi quando os cientistas estavam ocupados realizando outros experimentos.",
         "es-ES": "[Joven Misterioso]\nCuando me escapé, ya estábamos aquí. Aproveché que los científicos estaban ocupados con otros experimentos y dejaron de vigilarme tan de cerca."
     },
     "A5z1DQ": {
         "en-US": "[Mysterious Young Man]\nBut judging by those birds patrolling over there, this place doesn't seem very safe either.",
-        "pt-BR": "[Jovem misterioso]\nMas, vendo aquelas aves patrulhando por ali, este lugar também não parece muito seguro.",
+        "pt-BR": "[Jovem Misterioso]\nMas, vendo aquelas aves patrulhando por ali, este lugar também não parece muito seguro.",
         "es-ES": "[Joven Misterioso]\nPero, viendo esas aves patrullando por ahí, diría que este lugar no es muy seguro."
     },
     "BJz1DQ": {
         "en-US": "[Mysterious Young Man]\nI think the plains would be safer. I should probably head toward the plains now.. Maybe we'll meet again if we get the chance.",
-        "pt-BR": "[Jovem misterioso]\nAcho que a planície deve ser mais segura. Acho que preciso ir para lá agora... Quem sabe nos encontramos de novo se tivermos outra oportunidade?",
+        "pt-BR": "[Jovem Misterioso]\nAcho que a planície deve ser mais segura. Acho que preciso ir para lá agora... Quem sabe nos encontramos de novo se tivermos outra oportunidade?",
         "es-ES": "[Joven Misterioso]\nCreo que la Llanura debe ser más segura. Debería irme ahora para allá... ¿Quién sabe si no habrá otra oportunidad para encontrarnos?"
     },
     "BZz1DQ": {
         "en-US": "[Mysterious Young Man]\nIt was nice talking with you.",
-        "pt-BR": "[Jovem misterioso]\nFoi bom conversar com você.",
+        "pt-BR": "[Jovem Misterioso]\nFoi bom conversar com você.",
         "es-ES": "[Joven Misterioso]\nFue agradable conversar contigo."
     },
     "Bpz1DQ": {
@@ -356,17 +356,17 @@
     },
     "B5z1DQ": {
         "en-US": "[Mysterious Young Man]\nI should probably head toward the plains now.. Maybe we'll meet again if we get the chance.",
-        "pt-BR": "[Jovem misterioso]\nAcho que preciso ir para a planície agora... Quem sabe nos encontramos de novo se tivermos outra oportunidade?",
+        "pt-BR": "[Jovem Misterioso]\nAcho que preciso ir para a planície agora... Quem sabe nos encontramos de novo se tivermos outra oportunidade?",
         "es-ES": "[Joven Misterioso]\nDebería irme ahora para la Llanura... ¿Quién sabe si no habrá otra oportunidad para encontrarnos?"
     },
     "CJz1DQ": {
         "en-US": "Something Management",
-        "pt-BR": "Gerenciamento de alguma coisa",
+        "pt-BR": "Gerente Alguma cCoisa",
         "es-ES": "Gestión de algo"
     },
     "CZz1DQ": {
         "en-US": "Something",
-        "pt-BR": "Alguma coisa",
+        "pt-BR": "Alguma Coisa",
         "es-ES": "Algo"
     },
     "Cpz1DQ": {
@@ -376,7 +376,7 @@
     },
     "C5z1DQ": {
         "en-US": "It looks like 「^888888Something^000000」 is lightly covered with dirt. It seems to be moving, but that is dirt, right?",
-        "pt-BR": "Parece que \"^888888alguma coisa^000000\" está levemente coberta de terra. Parece estar se mexendo... isso é terra mesmo?",
+        "pt-BR": "Parece que ^888888alguma coisa^000000 está levemente coberta de terra. Parece estar se mexendo... isso é terra mesmo?",
         "es-ES": "Parece que ^888888algo^000000 tiene una ligera capa de tierra. Parece que se mueve... ¿Pero eso es tierra?"
     },
     "DJz1DQ": {
@@ -391,7 +391,7 @@
     },
     "Dpz1DQ": {
         "en-US": "Right! Something scary might come out of that 「Something」, so let's just leave it alone.",
-        "pt-BR": "Isso! Pode sair \"alguma coisa\" assustadora daí, então é melhor deixar como está.",
+        "pt-BR": "É, pode sair alguma coisa assustadora daí, então é melhor deixar como está.",
         "es-ES": "Podría aparecer algo aterrador, así que será mejor dejarlo como está."
     },
     "D5z1DQ": {
